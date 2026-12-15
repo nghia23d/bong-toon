@@ -2,8 +2,8 @@
 // từ chapters/chXX/script.json, characters/<id>/bible.json, world.json. In ra stdout cho Codex CLI. Khung đã có ảnh hoặc là khung "reuse" thì bỏ qua.
 // Chạy: node tools/ve-anh/tao-prompt.mjs <số chương>
 import { existsSync, readFileSync } from 'node:fs';
-import { STYLE, MOOD, AVOID, WORLD, BIBLE } from './khoi.mjs';
-const n = +process.argv[2], pad = (x) => String(x).padStart(2, '0'), dir = `chapters/ch${pad(n)}`;
+import { STYLE, MOOD, AVOID, WORLD, BIBLE, R, ROLE, MAU } from './khoi.mjs';
+const n = +process.argv[2], pad = (x) => String(x).padStart(2, '0'), dir = `${R === '.' ? '' : R + '/'}chapters/ch${pad(n)}`;
 const S = JSON.parse(readFileSync(`${dir}/script.json`, 'utf8'));
 const todo = S.panels.filter((p, i) => !p.reuse && !existsSync(`${dir}/out/${pad(i + 1)}.png`));
 const CLEAN = 'Keep the image clean and readable: large simple shapes, only the details that matter, a simple uncluttered background; one clear focal point.';
@@ -16,10 +16,10 @@ Characters: ${p.cast.length ? p.cast.map(who).join(' | ') : 'none (scenery or ob
 Expression and action: ${p.action_en}.
 Lighting: follow the mood. Scene tint over everything: ${p.scene_tint}.
 Background: ${p.background_en}.${tech ? `\nTechnique effect: ${tech.visual_en}.` : ''}`; };
-console.log(`You are the lead artist of an original murim webtoon. Draw ${todo.length} panels of chapter ${n} ("${S.title}"). Work inside the current directory.
+console.log(`You are the lead artist of ${ROLE}. Draw ${todo.length} panels of chapter ${n} ("${S.title}"). Work inside the current directory.
 For EACH panel below, in order: generate ONE high-quality portrait 2:3 image (1024x1536 or larger) with your image generation tool using that panel's full prompt, copy the result to the given path, then append "<panel number> ok" to ${dir}/out/done.txt. Retry a failed panel once, then move on. Do not skip panels, do not write other files, do not ask questions.
 
-ATTACHED IMAGES: the character sheets (characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly in every panel. style/anchor-A.png, anchor-B.png, anchor-C.png, anchor-D.png are APPROVED finished panels of THIS comic for moods A, B, C and D: match their line weight, shading, colour handling and level of detail exactly so every chapter looks like the same artist drew it. The remaining screenshots of published manhwa are the RENDERING TARGET only: copy their line, cel shading and face construction, never their characters, costumes or compositions; ignore their site UI and lettering.
+ATTACHED IMAGES: the character sheets (${R === '.' ? '' : R + '/'}characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly in every panel. style/anchor-A.png, anchor-B.png, anchor-C.png, anchor-D.png are APPROVED finished panels of THIS comic for moods A, B, C and D: match their line weight, shading, colour handling and level of detail exactly so every chapter looks like the same artist drew it. The remaining screenshots of published manhwa are the RENDERING TARGET only: copy their line, cel shading and face construction, never their characters, costumes or compositions; ignore their site UI and lettering.
 Leave the top 12% and bottom 12% of each frame free of faces: speech bubbles are added there later by code.
 
 HOW TO BUILD EACH IMAGE PROMPT: send the image tool, in this order: the STYLE block, the MOOD text for that panel's mood, the panel's lines (Shot, Characters, Expression and action, Lighting, Background, Technique effect), the CLEAN line, then the AVOID block. Copy these blocks word for word every time.

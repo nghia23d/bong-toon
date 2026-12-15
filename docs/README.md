@@ -8,6 +8,7 @@ Nghĩa Toon là web đọc truyện tranh cuộn dọc tiếng Việt, chứa **
 
 | Việc | Đọc (theo thứ tự) | Sửa ở đâu | Lệnh |
 | --- | --- | --- | --- |
+| **Phối hợp Claude + Codex**, chia việc song song | `quy-trinh/0-phan-vai.md` | | |
 | Làm **truyện mới** từ đầu | `quy-trinh/1-truyen-moi.md` → file thể loại trong `the-loai/` → `quy-trinh/2-kich-ban.md` | `docs/truyen/<slug>.md` + bộ dữ liệu truyện | xem file 1 |
 | Viết / sửa **lời thoại, kịch bản** | `truyen/<slug>.md` → `quy-trinh/2-kich-ban.md` | `chapters/chXX/script.json` | `npm run build` |
 | **Vẽ** chương / bản mẫu nhân vật | `quy-trinh/3-ve-anh.md` | `characters/`, `style/`, `tools/ve-anh/` | `bash tools/ve-anh/ve-het.sh 1 10` |
@@ -22,12 +23,15 @@ Nghĩa Toon là web đọc truyện tranh cuộn dọc tiếng Việt, chứa **
 CLAUDE.md, AGENTS.md     Lối vào cho AI: luật cứng + trỏ về trang này.
 docs/
   README.md              Trang này (mục lục).
-  quy-trinh/             Cách làm, chung cho MỌI truyện: 1 truyện mới, 2 kịch bản, 3 vẽ ảnh, 4 web, 5 chấm điểm.
+  quy-trinh/             Cách làm, chung cho MỌI truyện: 0 phân vai, 1 truyện mới, 2 kịch bản, 3 vẽ ảnh, 4 web, 5 chấm điểm.
   the-loai/              Gói văn phong + nét vẽ theo thể loại (murim-han.md, …). Truyện chọn 1 gói.
   truyen/<slug>.md       Thẻ truyện: tóm tắt, nhân vật, thuật ngữ, luật, tiến độ. Đọc file này thay vì đọc hết dữ liệu.
   bai-hoc.md             Lỗi đã gặp và cách tránh.
-world.json, glossary.json, characters/, story/, chapters/, style/   Dữ liệu của truyện đang làm (hiện là Gió Ngược).
-tools/ve-anh/            Script ghép prompt, gọi Codex vẽ, hậu kỳ ảnh.
+world.json, glossary.json, characters/, story/, chapters/, style/   Dữ liệu truyện đầu (Gió Ngược), để ở gốc repo.
+truyen/<slug>/           Dữ liệu các truyện sau, cùng bộ file + truyen.json (slug, goi, extra_speakers).
+tools/ve-anh/            Script ghép prompt, gọi Codex vẽ, hậu kỳ ảnh. Truyện khác truyện gốc: thêm TRUYEN=<slug> trước lệnh.
+tools/ve-anh/goi/        Gói thể loại bản máy đọc (STYLE/MOOD/AVOID/ROLE/MAU).
+tools/kiem-tra.mjs       Kiểm tra nhất quán mọi truyện (npm run check).
 src/                     Mã web. public/truyen/<slug>/ là ảnh đã nén.
 logs/                    Log vẽ, chi phí (cost.csv).
 ```

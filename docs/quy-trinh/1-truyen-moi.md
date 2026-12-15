@@ -6,7 +6,7 @@
 
 1. **Thể loại + gói văn phong**: chọn 1 file trong `docs/the-loai/` (chưa có thì tạo theo `the-loai/README.md`).
 2. **Ý tưởng một câu** (logline) và chủ đề.
-3. **Độ dài**: số chương, số khung mỗi chương (bản thử 10–18, bản thật 25–40).
+3. **Độ dài**: số chương, số khung mỗi chương (chủ dự án thích **20–25 khung**; 10–18 là hơi ngắn).
 4. **Slug** (chữ thường, gạch nối, không dấu), ví dụ `gio-nguoc`.
 
 ## Các bước
@@ -24,9 +24,12 @@
 
 Điểm DỪNG xin duyệt: sau bước 1, sau bước 3, sau chương 1 (bước 5). Nếu chủ dự án đã nói "tự quyết" thì làm tiếp nhưng vẫn gửi kết quả từng bước.
 
-## Hiện trạng: nhiều truyện
+## Nhiều truyện
 
-Dữ liệu truyện đang để ở gốc repo (một truyện). **Khi làm truyện thứ hai**, chuyển dữ liệu mỗi truyện vào `truyen/<slug>/` (`world.json`, `glossary.json`, `characters/`, `story/`, `chapters/`, `style/`) và cho script trong `tools/ve-anh/` nhận tham số slug (hiện đang ghi cứng `SLUG = 'gio-nguoc'` trong `nen-anh.mjs` và đọc đường dẫn gốc trong `khoi.mjs`, `tao-prompt.mjs`, `ve.sh`). Làm việc này một lần, trước khi vẽ truyện mới; không làm lúc đang có lượt vẽ chạy.
+- Truyện đầu (Gió Ngược) để ở gốc repo. **Truyện mới để ở `truyen/<slug>/`** với cùng bộ file, thêm `truyen.json`: `{"slug", "title", "goi", "extra_speakers": [id vai phụ không có bible]}`.
+- Gói thể loại bản máy đọc: `tools/ve-anh/goi/<goi>.mjs` (ROLE, STYLE, MOOD, AVOID, MAU = thư mục ảnh mẫu nét hoặc null).
+- Mọi script vẽ nhận truyện qua biến môi trường: `TRUYEN=<slug> bash tools/ve-anh/ve.sh 1`, `TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs`. Ảnh ra `public/truyen/<slug>/`.
+- Web: tạo `src/data/<slug>.js` (STORY, CAST, CHAPTERS đọc từ `truyen/<slug>/chapters`), thêm vào `STORIES` trong `src/data/index.js`.
 
 ## Mẫu thẻ truyện (`docs/truyen/<slug>.md`)
 
