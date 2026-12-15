@@ -24,6 +24,16 @@
 
 Điểm DỪNG xin duyệt: sau bước 1, sau bước 3, sau chương 1 (bước 5). Nếu chủ dự án đã nói "tự quyết" thì làm tiếp nhưng vẫn gửi kết quả từng bước.
 
+## Thiết kế nhân vật (làm kỹ ở bước 1)
+
+Nhân vật phải **nhìn vào là biết ai, biết tính**, không chung chung kiểu "AI đẹp".
+- **Bóng dáng khác nhau**: vóc người, chiều cao, kiểu tóc khác hẳn nhau. Thử: tô đen cả nhân vật, vẫn đoán đúng ai.
+- **Một màu chủ đạo** riêng và **1–2 món đồ đặc trưng** (sẹo, tay máy, tẩu, kính, khuyên tai…) có lý do trong truyện.
+- **Tính cách lộ ra ngoài hình**: dáng đứng, nét mặt quen, cách ăn mặc (gọn / bừa / lòe loẹt) khớp với tính cách.
+- **Một điểm "lệch"** làm nhân vật thật: tật xấu, thói quen buồn cười, nỗi sợ, mâu thuẫn bên trong.
+- Tránh: mặt đẹp đều như nhau, tóc dài đen ai cũng có, áo không đặc điểm, tính cách chỉ là "lạnh lùng" hoặc "dễ thương".
+- Mỗi nhân vật có `want` (muốn gì), `fear` (sợ gì), giọng nói riêng (`voice.json`); hai nhân vật không nói cùng một giọng.
+
 ## Nhiều truyện
 
 - Truyện đầu (Gió Ngược) để ở gốc repo. **Truyện mới để ở `truyen/<slug>/`** với cùng bộ file, thêm `truyen.json`: `{"slug", "title", "goi", "extra_speakers": [id vai phụ không có bible]}`.

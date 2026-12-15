@@ -17,12 +17,16 @@ function fix(cap) {
     const lim = el.offsetWidth / 2 - 18;
     el.style.marginLeft = dx + 'px'; el.style.setProperty('--tx', Math.max(-lim, Math.min(lim, -dx)) + 'px');
   }
-  for (const el of bs) {
+  // lời dẫn, thẻ tên đứng yên ở mép khung; bong bóng thoại né quanh chúng
+  const order = [...bs.filter((e) => e.classList.contains('bb-narr')), ...bs.filter((e) => !e.classList.contains('bb-narr'))];
+  for (const el of order) {
+    if (el.classList.contains('bb-narr')) { placed.push(box(el)); continue; }
     let b = box(el), dy = 0;
     for (let guard = 0; guard < 6; guard++) {
       const o = placed.find((p) => hit(p, b));
       if (!o) break;
-      const d = o.b + GAP - b.t; dy += d; b.t += d; b.b += d;
+      const d = o.t > H.top + H.height / 2 && o.b > b.b ? o.t - GAP - b.b : o.b + GAP - b.t; // vướng vật ở đáy thì né lên, còn lại né xuống
+      dy += d; b.t += d; b.b += d;
     }
     el.style.marginTop = dy ? dy + 'px' : '';
     placed.push(b);
@@ -30,7 +34,7 @@ function fix(cap) {
   // tràn đáy khung thì đẩy cả nhóm nửa dưới lên
   const over = Math.max(...placed.map((p) => p.b)) - (H.bottom - GAP);
   const mid = H.top + H.height / 2;
-  if (over > 0) bs.forEach((el, i) => { if (placed[i].b > mid) el.style.marginTop = (parseFloat(el.style.marginTop) || 0) - over + 'px'; });
+  if (over > 0) order.forEach((el, i) => { if (placed[i].b > mid && !el.classList.contains('bb-narr')) el.style.marginTop = (parseFloat(el.style.marginTop) || 0) - over + 'px'; });
   cap.classList.remove('bb-do');
 }
 

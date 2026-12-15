@@ -5,6 +5,7 @@
 | Gói | Dành cho | Trạng thái |
 | --- | --- | --- |
 | `murim-han.md` | Võ hiệp / huyền huyễn kiểu manhwa Hàn, màu, cuộn dọc | Đã dùng cho Gió Ngược, đã chỉnh qua 10 chương |
+| `ngon-tinh-hien-dai.md` | Ngôn tình hiện đại kiểu manhua Trung (đô thị, tên Hán Việt), màu, cuộn dọc, 16+ | Mới, dùng cho Hương Cuối; chưa vẽ thử 8 khung |
 | (tạo mới) manhua tu tiên, manga học đường, hiện đại lãng mạn… | | Chép mẫu dưới đây |
 
 ## Một gói gồm 7 mục (giữ đúng thứ tự, để AI đọc nhanh)
