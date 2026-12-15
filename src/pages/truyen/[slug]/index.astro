@@ -14,10 +14,10 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.t
 <Base page="truyen" type="article" title={`${s.title}: đọc truyện tranh trọn bộ ${s.chapters.length} chương`} description={`${s.short} Đọc miễn phí trọn bộ trên ${SITE.name}.`.slice(0, 158)} image={cover || undefined} ld={[ld]} crumbs={[{ name: s.title, url: `/truyen/${s.slug}/` }]}>
   <section class="story-top stage">
     {cover && <img class="stage-bg" src={cover} alt="" width="800" height="1200" aria-hidden="true">}
-    <Wind class="wind-hero" />
     <div class="wrap story-in">
       <div class="story-cover">{cover ? <img src={cover} alt={`Bìa truyện ${s.title}`} width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}</div>
       <div class="story-txt">
+        <Wind class="wind-hero" />
         <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <span>{s.title}</span></nav>
         <h1>{s.title}</h1>
         <p class="hero-tag">{s.tagline}</p>

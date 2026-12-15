@@ -10,7 +10,7 @@
   --sun:#FFF1C7; --sky:#E1F0FF; --leaf:#DDF6EC; --rose:#FFE5E1; --grape:#ECE6FF; /* nền pastel cho chip, ô số chương, thẻ */
   --strip:#fff; /* nền giữa các khung trong trang đọc */
   --glass:rgba(255,255,255,.86); --stage:#13141E;
-  --ink-line:#1A1D3A; --tone-dot:rgba(26,29,58,.09); /* nét viền và chấm lưới kiểu truyện tranh */
+  --ink-line:#1A1D3A; --tone-dot:rgba(26,29,58,.09); --tone:radial-gradient(rgba(255,255,255,.2) 1.3px,transparent 1.8px) 0 0/12px 12px; /* nét viền và chấm lưới kiểu truyện tranh */
   --r-s:12px; --r:22px; --r-l:30px; /* ba cỡ bo góc dùng chung: ảnh nhỏ, thẻ, khối lớn */
   --sh:0 14px 30px -20px rgba(26,29,58,.4); --sh-lg:0 30px 60px -30px rgba(26,29,58,.5);
   --ease:cubic-bezier(.2,.8,.2,1); --spring:cubic-bezier(.3,1.5,.5,1); --t-fast:.2s; --t:.35s; --t-slow:.6s;
@@ -166,13 +166,13 @@ html.vt-theme::view-transition-old(root),html.vt-theme::view-transition-new(root
 /* Danh sách chương: thẻ dọc như một khung truyện */
 .chaps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px 16px}
 .chaps a{display:grid;gap:10px;text-decoration:none;border-radius:var(--r)}
-.chap-thumb{position:relative;display:grid;place-items:center;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background-color:var(--sky);box-shadow:inset 0 0 0 2px var(--line);transition:transform var(--t) var(--spring),box-shadow var(--t) var(--ease)}
+.chap-thumb{position:relative;display:grid;place-items:center;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background-color:var(--sky);border:2px solid var(--line);transition:transform var(--t) var(--spring),box-shadow var(--t) var(--ease),border-color var(--t)}
 .chaps li:nth-child(4n+2) .chap-thumb{background-color:var(--sun)}.chaps li:nth-child(4n+3) .chap-thumb{background-color:var(--leaf)}.chaps li:nth-child(4n+4) .chap-thumb{background-color:var(--grape)}
 .chap-thumb.is-empty{background-image:radial-gradient(var(--tone-dot) 1.2px,transparent 1.7px);background-size:11px 11px}
 .chap-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform var(--t-slow) var(--ease)}
 .chap-thumb b{font:800 clamp(44px,5vw,64px)/1 var(--head);color:color-mix(in srgb,var(--ink) 75%,transparent)}
 .chap-thumb em{position:absolute;left:10px;bottom:10px;font-style:normal;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--card);color:var(--ink);box-shadow:0 0 0 1.5px var(--line)}
-.chaps a:hover .chap-thumb{transform:translateY(-4px) rotate(-1deg);box-shadow:inset 0 0 0 2.5px var(--ink-line),5px 5px 0 var(--ink-line)}
+.chaps a:hover .chap-thumb{transform:translateY(-4px) rotate(-1deg);border-color:var(--ink-line);box-shadow:5px 5px 0 var(--ink-line)}
 .chaps li:nth-child(even) a:hover .chap-thumb{transform:translateY(-4px) rotate(1deg)}
 .chaps a:hover .chap-thumb img{transform:scale(1.06)}
 .chaps a:active .chap-thumb{transform:scale(.97);transition-duration:.08s}
@@ -181,13 +181,13 @@ html.vt-theme::view-transition-old(root),html.vt-theme::view-transition-new(root
 .chap-txt strong{font-family:var(--head);font-size:19px;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .chap-state{position:absolute;top:8px;right:8px;display:none;place-items:center;width:28px;height:28px;border-radius:50%;font-size:14px;font-weight:800;box-shadow:0 0 0 2px var(--card)}
 a.is-read .chap-state{display:grid;background:var(--mint);color:#fff}a.is-read .chap-state::before{content:"✓"}
-a.is-now .chap-thumb{box-shadow:inset 0 0 0 3px var(--main)}
+a.is-now .chap-thumb{border-color:var(--main)}
 a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.is-now .chap-state::before{content:"▸"}
 
 /* Thẻ nhân vật (trang chủ): khung truyện màu riêng, nhân vật bước ra khỏi khung khi có ảnh tách nền */
 .ccards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 24px;padding-top:28px}
 .ccard{position:relative;display:grid;gap:14px;text-decoration:none;border-radius:var(--r)}
-.ccard-frame{position:relative;display:grid;place-items:center;aspect-ratio:5/4;border-radius:var(--r);background:var(--tone),radial-gradient(120% 90% at 30% 0%,color-mix(in srgb,var(--acc) 55%,#fff),var(--acc));box-shadow:inset 0 0 0 2.5px var(--ink-line),6px 6px 0 var(--ink-line);overflow:hidden;rotate:-1deg;transition:rotate var(--t) var(--spring),transform var(--t) var(--spring),box-shadow var(--t)}
+.ccard-frame{position:relative;display:grid;place-items:center;aspect-ratio:5/4;border-radius:var(--r);background:var(--tone),radial-gradient(120% 90% at 30% 0%,color-mix(in srgb,var(--acc) 55%,#fff),var(--acc));border:2.5px solid var(--ink-line);box-shadow:6px 6px 0 var(--ink-line);overflow:hidden;rotate:-1deg;transition:rotate var(--t) var(--spring),transform var(--t) var(--spring),box-shadow var(--t)}
 .ccards li:nth-child(even) .ccard-frame{rotate:1deg}
 .ccard-frame>img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
 .ccard-frame b{font:800 72px/1 var(--head);color:#fff}
@@ -214,9 +214,9 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .prof-av img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
 .prof-pick [aria-selected=true]{color:var(--ink)}
 .prof-pick [aria-selected=true] .prof-av{box-shadow:0 0 0 3px var(--card),0 0 0 6px var(--acc)}
-.prof-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);border-radius:var(--r-l);background:var(--card);box-shadow:inset 0 0 0 2.5px var(--ink-line),8px 8px 0 var(--ink-line);overflow:visible;scroll-margin-top:90px;margin-bottom:28px}
+.prof-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);border-radius:var(--r-l);background:var(--card);border:2.5px solid var(--ink-line);box-shadow:8px 8px 0 var(--ink-line);overflow:visible;scroll-margin-top:90px;margin-bottom:28px}
 .js .prof-card:not(.on){display:none}
-.prof-art{position:relative;display:grid;place-items:end center;min-height:420px;border-radius:var(--r-l) 0 0 var(--r-l);background:var(--tone),radial-gradient(120% 90% at 30% 0%,color-mix(in srgb,var(--acc) 55%,#fff),var(--acc));box-shadow:inset 0 0 0 2.5px var(--ink-line);overflow:hidden}
+.prof-art{position:relative;display:grid;place-items:end center;min-height:420px;border-radius:calc(var(--r-l) - 3px) 0 0 calc(var(--r-l) - 3px);background:var(--tone),radial-gradient(120% 90% at 30% 0%,color-mix(in srgb,var(--acc) 55%,#fff),var(--acc));border-right:2.5px solid var(--ink-line);overflow:hidden}
 .prof-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
 .prof-art b{align-self:center;font:800 120px/1 var(--head);color:#fff}
 .prof-art.has-cut{overflow:visible}
@@ -252,8 +252,10 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .wind{position:absolute;pointer-events:none;fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
 .wind path{stroke:url(#windG)}
 .wind .w1{stroke-width:9}.wind .w2{stroke-width:3.5;opacity:.7}.wind .w3{stroke-width:2.5;opacity:.5}
-.wind-hero{z-index:0;left:-4%;top:18%;width:min(1100px,108%);height:auto}
-.hero-in,.story-in{position:relative;z-index:1}
+.hero-txt,.story-txt{position:relative;isolation:isolate}
+.wind-hero{z-index:-1;left:-12%;top:12%;width:125%;height:auto}
+.story-txt .wind-hero{top:0}
+.story-txt .wind .w2{display:none} /* nét mảnh sẽ cắt ngang dòng giới thiệu */
 :root[data-theme="toi"] .wind path{opacity:.55}
 @media (prefers-reduced-motion:no-preference){
   .wind path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s var(--ease) .25s forwards}
@@ -278,8 +280,8 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 /* ---------- Trang đọc ---------- */
 .is-reader{background:var(--strip)}
 /* vạch tiến độ mảnh ở mép trên, luôn hiện kể cả khi thanh trên đã ẩn */
-.rprog{position:fixed;top:0;left:0;z-index:70;width:100%;height:8px;pointer-events:none;overflow:visible}
-.rprog path{fill:none;stroke:var(--coral);stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--p,0))}
+.rprog{position:fixed;top:0;left:0;z-index:70;width:100%;height:3px;pointer-events:none;overflow:visible}
+.rprog path{fill:none;stroke:var(--coral);stroke-width:3;stroke-linecap:butt;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--p,0))}
 .rbar{position:fixed;z-index:60;background:color-mix(in srgb,var(--bg) 93%,transparent);backdrop-filter:saturate(1.6) blur(16px);-webkit-backdrop-filter:saturate(1.6) blur(16px);transition:transform .38s var(--ease),opacity .38s var(--ease)}
 .rbar{inset:0 0 auto 0;display:grid;grid-template-columns:44px minmax(0,1fr) auto 44px;align-items:center;gap:10px;height:62px;padding:0 max(12px,calc(50% - 460px));border-bottom:1px solid var(--line)}
 .rbar.hide{transform:translateY(-100%)}
@@ -387,7 +389,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 @keyframes rise{from{opacity:0;transform:translateY(22px)}}
 @keyframes lift{from{opacity:0;transform:translateY(34px) scale(.96)}}
 @media (prefers-reduced-motion:no-preference){
-  .hero-txt>*,.story-txt>*{animation:rise .8s var(--ease) both}
+  .hero-txt>:not(.wind),.story-txt>:not(.wind){animation:rise .8s var(--ease) both}
   .hero-txt>:nth-child(2),.story-txt>:nth-child(2){animation-delay:.06s}.hero-txt>:nth-child(3),.story-txt>:nth-child(3){animation-delay:.12s}
   .hero-txt>:nth-child(4),.story-txt>:nth-child(4){animation-delay:.18s}.hero-txt>:nth-child(5),.story-txt>:nth-child(5){animation-delay:.24s}
   .hero-txt>:nth-child(n+6),.story-txt>:nth-child(n+6){animation-delay:.3s}
@@ -410,12 +412,13 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
   .hero-cover{justify-self:center;width:min(72vw,320px);order:-1}
   .story-cover{width:min(56vw,240px);justify-self:center}
   .hero-panel{justify-self:center;width:min(68vw,320px);order:-1;margin-top:64px}
-  .wind-hero{top:auto;bottom:14%;left:-25%;width:160%}
+  .wind-hero{left:-8%;top:30px;width:120%}
+  .story-txt .wind-hero{top:40px}
   .chaps{grid-template-columns:repeat(3,minmax(0,1fr))}
   .how-list{grid-template-columns:1fr}
   .ccards{grid-template-columns:repeat(2,minmax(0,1fr))}
   .prof-card{grid-template-columns:1fr}
-  .prof-art{min-height:300px;border-radius:var(--r-l) var(--r-l) 0 0}
+  .prof-art{min-height:300px;border-radius:calc(var(--r-l) - 3px) calc(var(--r-l) - 3px) 0 0;border-right:0;border-bottom:2.5px solid var(--ink-line)}
   .prof-art.has-cut{min-height:280px;margin-top:40px}
   .sec{padding:48px 0}
 }
@@ -449,7 +452,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
   .ccards::-webkit-scrollbar{display:none}
   .ccards li{flex:0 0 78%;scroll-snap-align:start}
   .prof-body{padding:22px 18px 22px}
-  .prof-card{box-shadow:inset 0 0 0 2.5px var(--ink-line),5px 5px 0 var(--ink-line)}
+  .prof-card{box-shadow:5px 5px 0 var(--ink-line)}
   .prof-tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:-18px;padding:2px 18px 4px;scrollbar-width:none}.prof-tabs::-webkit-scrollbar{display:none}
   .prof-tabs button{flex:none}
   .shelf-card{grid-template-columns:84px minmax(0,1fr);gap:14px}.shelf-card img{width:84px}

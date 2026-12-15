@@ -49,7 +49,7 @@ Ký hiệu: **[P]** khung poster, **[H]** nhịp hài, **[M]** móc cuối chư�
 7. Lốc chui ra như sương, nhìn thẳng mắt Vy.
 8. [M] Phong thư không tên người nhận, con ấn bắt đầu phát sáng.
 
-### Chương 2: Con ấn mười năm (22 khung)
+### Chương 2: Dấu sáp mười năm (22 khung)
 1. Nối thẳng: con ấn sáng, kéo tay Vy như nam châm.
 2. [D] Phố chợ không gió: người cãi nhau, hàng hóa kẹt trên dây.
 3. [H] Lốc ăn vụng bánh bao ở sạp, Vy bị chủ sạp đòi tiền.
@@ -151,6 +151,6 @@ Ký hiệu: **[P]** khung poster, **[H]** nhịp hài, **[M]** móc cuối chư�
 - Khi gió bị khóa, phong khí của mọi người chỉ bật được từng chớp: một nhát chém, một cú bật. Không ai bay lâu được nếu không có phong mạch. Vì thế Vy và Sấm cần Mộc Điểu, rồi Diều Tín.
 - Tường bão là vòng bão quấn các tầng giữa tháp. Tầng chín nằm trên nó. Diều Tín thả từ quảng trường trên đỉnh đối diện, bay vượt trên Tường bão tới cửa gió.
 - Sói bão đánh hơi Lốc, không phải thư. Ở chương 3 chúng lao vào Lốc trước, Sấm đỡ thay. Chương 5 Vy nhận ra điều đó.
-- Con ấn nhận chủ: tự sáng và kéo về phía người nhận.
+- Dấu sáp nhận chủ: tự sáng và kéo về phía người nhận.
 - Trấn thả cả nhóm ở chương 6 vì đã bắt được mảnh gió cần bắt. Ông không tin lá thư vì nghĩ là thư giả. Ở chương 9, Vy nói thật người làm lạc thư là Bà Tư, và lá thư nói "Con vẫn nhớ cha".
 - Sấm ở chương 9 chạy lên dây diều qua vực, rồi dùng chớp khí cuối để bật lên tháp.
