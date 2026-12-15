@@ -24,6 +24,17 @@
 
 Điểm DỪNG xin duyệt: sau bước 1, sau bước 3, sau chương 1 (bước 5). **Chủ dự án giao việc buổi tối / nói "làm full" / "tự quyết" thì không dừng: làm trọn gói chữ + ảnh + soát + deploy, sáng gửi báo cáo** (ghi rõ các quyết định đã tự chọn). Truyện phải mạch lạc, logic; mỗi chương có móc cuối (`2-kich-ban.md`).
 
+## Cốt truyện phải hay (làm trước mọi thứ khác)
+
+Chủ dự án chê Gió Ngược "làng nhàng": một chuyến giao thư qua từng chặng, trở ngại nào cũng vượt được, cái giá không đủ đau, không có cú lật. Truyện mới phải **đặc biệt, ấn tượng**:
+- **Ý tưởng một câu phải lạ**: đọc logline là muốn biết tiếp. Nếu dùng mô-típ quen (mất trí nhớ, hợp đồng hôn nhân, báo thù…) thì phải bẻ nó theo cách chưa ai làm.
+- **Plot twist khi hợp**: một cú lật làm người đọc nhìn lại mọi chương trước; manh mối gieo công bằng từ sớm. Có thể thêm một cú lật cảm xúc gần cuối.
+- **Cái giá thật**: nhân vật mất thứ quan trọng, lựa chọn nào cũng đau; phản diện có lý do riêng.
+- **Một "chữ ký" chỉ truyện này có** (một hình ảnh, một luật lệ, một cách kể lặp lại và leo thang).
+- **Đồng hồ đếm ngược** cho cả truyện; mỗi chương leo thang, không có chương "đi đường".
+- **Móc cuối mỗi chương** (`2-kich-ban.md`).
+- Chấm dàn ý bằng Codex thêm 2 tiêu chí "ấn tượng / đặc biệt" và "twist" (≥ 8,5) **trước khi viết kịch bản**. Truyện đã làm xong thì không sửa cốt truyện nữa.
+
 ## Thiết kế nhân vật (làm kỹ ở bước 1)
 
 Nhân vật phải **nhìn vào là biết ai, biết tính**, không chung chung kiểu "AI đẹp".

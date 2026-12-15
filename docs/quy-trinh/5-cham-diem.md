@@ -39,6 +39,7 @@ Vòng sau thêm: "Đây là bản đã sửa sau lượt chấm trước (x). Ch
 **Logic cốt truyện** (truyện có bí ẩn / twist: thêm câu cuối)
 ```
 Đọc outline.md, world.json và thoai.txt. Liệt kê mọi lỗ hổng: nhân quả, động cơ, thời gian, luật thế giới, chỗ nhân vật hành động tiện cho tác giả. Mỗi lỗi 1 dòng + cách vá bằng thoại. Chấm logic /10.
+[Ấn tượng] Ý tưởng có lạ không, có gì chỉ truyện này có, có đoạn nào "đi đường" nhạt không. Chấm ấn tượng /10.
 [Twist] Manh mối có công bằng không (gieo trước, đọc lại thấy hợp lý), người đọc mới đoán ra ở chương mấy, twist có bất ngờ không. Chấm twist /10.
 ```
 
