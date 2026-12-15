@@ -33,7 +33,7 @@ const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter
         {im ? <img src={im.src} width={im.w} height={im.h} alt={`Khung ${i + 1}${names.length ? ': ' + names.join(', ') : ''}`} loading={i < 3 ? 'eager' : 'lazy'} decoding="async" fetchpriority={i === 0 ? 'high' : undefined}>
             : <div class="panel-ph"><span>Khung {i + 1} đang vẽ</span></div>}
         {p.sfx && <span class="sfx" style={`left:${p.sfx[1]}%;top:${p.sfx[2]}%;--r:${p.sfx[3]}deg`} aria-hidden="true">{p.sfx[0]}</span>}
-        {p.b.length > 0 && <figcaption>{p.b.map((b) => <p class={`bb bb-${b[0]} ${b[2] < 50 ? 'bb-t' : 'bb-b'}`} style={`left:${b[1]}%;top:${b[2]}%`}>{b[3]}</p>)}</figcaption>}
+        {p.b.length > 0 && <figcaption>{p.b.map((b) => <p class={`bb bb-${b[0]} ${b[2] < 50 ? 'bb-t' : 'bb-b'}`} style={`--x:${b[1]}%;top:${b[2]}%`}>{b[3]}</p>)}</figcaption>}
       </figure>); })}
     <footer class="strip-end">
       <p class="end-k">Hết chương {c.n}</p>
