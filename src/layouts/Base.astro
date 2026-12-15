@@ -2,7 +2,7 @@
 // Khung chung mọi trang: thẻ SEO (tiêu đề, mô tả, canonical, ảnh chia sẻ, dữ liệu cấu trúc), header, footer, script.
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { SITE } from '../config.mjs';
+import { SITE, BUILD } from '../config.mjs';
 import '@fontsource/baloo-2/700.css';
 import '@fontsource/baloo-2/800.css';
 import '@fontsource/be-vietnam-pro/400.css';
@@ -20,14 +20,14 @@ const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.
 const bc = crumbs && { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ name: 'Trang chủ', url: '/' }, ...crumbs].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: abs(c.url).href })) };
 ---
 <!DOCTYPE html>
-<html lang="vi" data-base={B}>
+<html lang="vi" data-base={B} data-build={BUILD}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{full}</title>
   <meta name="description" content={description}>
   {noindex ? <meta name="robots" content="noindex"> : <link rel="canonical" href={canonical}>}
-  <meta name="theme-color" content="#FF6B5E">
+  <meta name="theme-color" content="#FAFAFC" id="themeColor">
   <link rel="icon" href="/assets/logo.webp" type="image/webp">
   <link rel="apple-touch-icon" href="/assets/logo-180.png">
   <link rel="sitemap" href="/sitemap-index.xml">
@@ -43,16 +43,18 @@ const bc = crumbs && { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
   {bc && <script type="application/ld+json" set:html={JSON.stringify(bc)} />}
   {ld.map((x) => <script type="application/ld+json" set:html={JSON.stringify(x)} />)}
   <script is:inline>
-    // Giao diện sáng là mặc định; chỉ tối khi người đọc tự bật. Đặt trước khi vẽ trang để không nháy.
-    (function (d) { d.classList.add('js'); try { if (localStorage.getItem('bt:theme') === 'toi') d.dataset.theme = 'toi'; if (localStorage.getItem('bt:tuyet') === '0') d.dataset.tuyet = '0'; } catch (e) {} })(document.documentElement);
+    // Chọn sáng/tối trước khi vẽ trang để không nháy: theo lựa chọn đã lưu, chưa chọn thì theo máy.
+    (function (d) { d.classList.add('js'); var t = null; try { t = localStorage.getItem('bt:theme'); } catch (e) {}
+      if (t === 'toi' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) d.dataset.theme = 'toi';
+      var m = document.getElementById('themeColor'); if (m && d.dataset.theme) m.content = '#0E0F15'; })(document.documentElement);
   </script>
   <slot name="head" />
 </head>
 <body class={reader ? 'is-reader' : undefined}>
-  <Header page={page} />
+  <a class="skip" href="#main">Bỏ qua, đến nội dung chính</a>
+  {!reader && <Header page={page} />}
   <main id="main"><slot /></main>
-  <Footer />
-  <div class="snow" id="snow" aria-hidden="true"></div>
+  {!reader && <Footer />}
   <script>import '../scripts/app.js';</script>
 </body>
 </html>

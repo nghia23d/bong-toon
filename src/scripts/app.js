@@ -1,22 +1,22 @@
-// Chạy ở mọi trang: đổi sáng/tối, tuyết rơi, nút "Đọc tiếp", dấu chương đã đọc, lưu tủ truyện, trang tủ truyện.
+// Chạy ở mọi trang: đổi sáng/tối, nút "Đọc tiếp", dấu chương đã đọc, lưu tủ truyện, trang tủ truyện.
 import { reads, shelf, toggleShelf } from './store.js';
 const d = document.documentElement, B = d.dataset.base || '', $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const keep = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 
-// Sáng / tối (sáng là mặc định)
-$('#themeBtn')?.addEventListener('click', () => { const toi = d.dataset.theme !== 'toi'; if (toi) d.dataset.theme = 'toi'; else delete d.dataset.theme; keep('bt:theme', toi ? 'toi' : 'sang'); });
-
-// Tuyết: 12 bông nhỏ, chậm, mờ. Tắt được; không tạo khi người dùng bật giảm chuyển động hoặc đang ở trang đọc.
-const snow = $('#snow'), sb = $('#snowBtn'), rnd = (a, b) => (a + Math.random() * (b - a)).toFixed(1);
-const makeSnow = () => {
-  if (!snow || snow.childElementCount || matchMedia('(prefers-reduced-motion: reduce)').matches || document.body.classList.contains('is-reader')) return;
-  for (let i = 0; i < 12; i++) { const f = document.createElement('i'); f.style.cssText = `left:${rnd(i * 8.3, i * 8.3 + 6)}%;--s:${rnd(4, 8)}px;--t:${rnd(14, 26)}s;--d:-${rnd(0, 20)}s;--x:${rnd(-30, 30)}px`; snow.append(f); }
-};
-if (sb) {
-  const on = () => d.dataset.tuyet !== '0';
-  sb.setAttribute('aria-pressed', on()); if (on()) makeSnow();
-  sb.addEventListener('click', () => { const now = !on(); if (now) delete d.dataset.tuyet; else d.dataset.tuyet = '0'; sb.setAttribute('aria-pressed', now); if (now) makeSnow(); keep('bt:tuyet', now ? '1' : '0'); });
-}
+// Sáng / tối: chưa chọn thì theo máy (đặt sẵn trong Base.astro); bấm nút thì nhớ lựa chọn.
+// Đổi màu bằng một vòng tròn lan ra từ nút (View Transitions), máy không hỗ trợ hoặc giảm chuyển động thì đổi ngay.
+const meta = $('#themeColor');
+const apply = (toi) => { if (toi) d.dataset.theme = 'toi'; else delete d.dataset.theme; if (meta) meta.content = toi ? '#0E0F15' : '#FAFAFC'; };
+$$('[data-theme-btn]').forEach((b) => b.addEventListener('click', () => {
+  const toi = d.dataset.theme !== 'toi'; keep('bt:theme', toi ? 'toi' : 'sang');
+  if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return apply(toi);
+  const r = b.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, R = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  d.classList.add('vt-theme');
+  const t = document.startViewTransition(() => apply(toi));
+  t.ready.then(() => d.animate({ clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${R}px at ${x}px ${y}px)`] }, { duration: 520, easing: 'cubic-bezier(.2,.8,.2,1)', pseudoElement: '::view-transition-new(root)' }));
+  t.finished.finally(() => d.classList.remove('vt-theme'));
+}));
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => { let t = null; try { t = localStorage.getItem('bt:theme'); } catch (_) {} if (!t) apply(e.matches); });
 
 // Nút "Đọc tiếp chương N" khi đang đọc dở; dấu đã đọc và đang đọc trong danh sách chương
 const R = reads();
@@ -38,4 +38,31 @@ if (box) {
       <div class="shelf-bar" role="img" aria-label="Đã đọc ${done} trên ${s.total} chương"><i style="width:${Math.round(done / s.total * 100)}%"></i></div><p>Đã đọc ${done}/${s.total} chương${cur ? ` · đang ở chương ${cur.n}: ${esc(cur.title)}` : ''}</p>
       <div class="cta"><a class="btn btn-main" href="${B + (cur ? cur.url : s.chaps[0].url)}">${cur ? `Đọc tiếp chương ${cur.n}` : 'Đọc từ chương 1'}</a></div></div></article>`;
   }).join('') : `<p class="prose">Tủ còn trống. Mở một truyện rồi bấm “Lưu vào tủ truyện”, hoặc cứ đọc, web sẽ tự nhớ.</p><div class="cta"><a class="btn btn-main" href="${B}/">Xem truyện</a></div>`;
+}
+
+// Có bản mới: so mã bản dựng của trang với /version.json khi mở trang, khi quay lại tab và mỗi 5 phút.
+// Trang đọc không bao giờ tự tải lại (mất chỗ đang đọc); trang khác tự tải lại nếu tab đang ẩn hoặc người đọc để yên hơn 2 phút.
+const build = d.dataset.build;
+if (build) {
+  let idle = Date.now(), toast = null;
+  ['pointerdown', 'keydown', 'scroll'].forEach((ev) => addEventListener(ev, () => { idle = Date.now(); }, { passive: true }));
+  const show = () => {
+    toast = document.createElement('div'); toast.className = 'toast'; toast.setAttribute('role', 'status');
+    toast.innerHTML = '<span>Có bản mới của web</span><button class="toast-go" type="button">Tải lại</button><button class="toast-x" type="button" aria-label="Đóng thông báo">×</button>';
+    $('.toast-go', toast).addEventListener('click', () => location.reload());
+    $('.toast-x', toast).addEventListener('click', () => { toast.classList.add('out'); setTimeout(() => toast.remove(), 300); }); // toast vẫn giữ trong biến: đóng rồi thì không hiện lại trong lần mở trang này
+    document.body.append(toast);
+  };
+  const check = async () => {
+    if (toast) return;
+    try {
+      const r = await fetch(`${B}/version.json`, { cache: 'no-store' }); if (!r.ok) return;
+      const { v } = await r.json(); if (!v || v === build) return;
+      if (!document.body.classList.contains('is-reader') && (document.hidden || Date.now() - idle > 120000)) return location.reload();
+      show();
+    } catch (e) {}
+  };
+  check();
+  setInterval(check, 5 * 60 * 1000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) check(); });
 }

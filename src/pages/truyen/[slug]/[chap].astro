@@ -1,6 +1,7 @@
 ---
 // Trang đọc chương: dải khung cuộn dọc, lời thoại và chữ hiệu ứng là HTML đặt đè lên ảnh theo tọa độ %.
 import Base from '../../../layouts/Base.astro';
+import ThemeBtn from '../../../components/ThemeBtn.astro';
 import { SITE } from '../../../config.mjs';
 import { STORIES, panelImg, chapUrl, asset } from '../../../data/index.js';
 export const getStaticPaths = () => STORIES.flatMap((s) => s.chapters.map((c) => ({ params: { slug: s.slug, chap: `chuong-${c.n}` }, props: { s, c } })));
@@ -10,24 +11,28 @@ const first = panelImg(s.slug, c.n, 0);
 const desc = `${s.title} chương ${c.n}: ${c.title}. ${c.panels.find((p) => p.b.some((b) => b[0] === 'narr'))?.b.find((b) => b[0] === 'narr')[3] || s.tagline}`.slice(0, 158);
 const ld = { '@context': 'https://schema.org', '@type': 'ComicIssue', name: `${s.title} – Chương ${c.n}: ${c.title}`, issueNumber: c.n, inLanguage: 'vi', url: abs(chapUrl(s.slug, c.n)), ...(first ? { image: abs(first.src) } : {}), isPartOf: { '@type': 'ComicSeries', name: s.title, url: abs(`/truyen/${s.slug}/`) } };
 // Chữ thoại không lặp lại cho trình đọc màn hình ở alt: alt mô tả cảnh bằng tiếng Việt ngắn gọn theo nhân vật có mặt
+const drawn = c.panels.filter((p, i) => panelImg(s.slug, c.n, i)).length, nextImg = next && (panelImg(s.slug, next.n, 0));
 const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter(Boolean);
 ---
 <Base page="doc" reader type="article" title={`${s.title} – Chương ${c.n}: ${c.title}`} description={desc} image={first?.src} ld={[ld]} crumbs={[{ name: s.title, url: `/truyen/${s.slug}/` }, { name: `Chương ${c.n}`, url: chapUrl(s.slug, c.n) }]}>
   {next && <link slot="head" rel="next" href={chapUrl(s.slug, next.n)}>}
   {prev && <link slot="head" rel="prev" href={chapUrl(s.slug, prev.n)}>}
-  <div class="rbar" id="rbar">
-    <a class="rbar-back" href={`/truyen/${s.slug}/`} aria-label={`Về trang truyện ${s.title}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span>{s.title}</span></a>
-    <label class="rbar-sel"><span class="sr">Chọn chương</span>
+  <i class="rprog" id="prog" aria-hidden="true"></i>
+  <header class="rbar" id="rbar">
+    <a class="ic-btn rbar-back" href={`/truyen/${s.slug}/`} aria-label={`Về trang truyện ${s.title}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></a>
+    <p class="rbar-title"><span>{s.title}</span><b>Chương {c.n}<em>: {c.title}</em></b></p>
+    <ThemeBtn />
+  </header>
+  <nav class="rnav" id="rnav" aria-label="Chuyển chương">
+    {prev ? <a class="ic-btn" href={chapUrl(s.slug, prev.n)} rel="prev" aria-label={`Chương trước: ${prev.n}`} title="Chương trước (phím ←)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></a> : <span class="ic-btn off" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></span>}
+    <label class="rnav-sel"><span class="sr">Chọn chương</span>
       <select id="chapSel">{s.chapters.map((x) => <option value={chapUrl(s.slug, x.n)} selected={x.n === c.n}>Chương {x.n}: {x.title}</option>)}</select></label>
-    <div class="rbar-nav">
-      {prev ? <a class="ic-btn" href={chapUrl(s.slug, prev.n)} rel="prev" aria-label="Chương trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></a> : <span class="ic-btn off" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></span>}
-      {next ? <a class="ic-btn" href={chapUrl(s.slug, next.n)} rel="next" aria-label="Chương sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a> : <span class="ic-btn off" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span>}
-    </div>
-    <i class="rbar-prog" id="prog" aria-hidden="true"></i>
-  </div>
+    {next ? <a class="ic-btn" href={chapUrl(s.slug, next.n)} rel="next" aria-label={`Chương sau: ${next.n}`} title="Chương sau (phím →)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a> : <span class="ic-btn off" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></span>}
+  </nav>
 
   <article class="strip" id="strip" data-slug={s.slug} data-ch={c.n} data-title={s.title} data-chtitle={c.title} data-total={s.chapters.length}>
-    <header class="strip-head"><p>{s.title}</p><h1>Chương {c.n}<span>{c.title}</span></h1></header>
+    <header class="strip-head"><p>{s.title}</p><h1>Chương {c.n}<span>{c.title}</span></h1>
+      {drawn < c.panels.length && <p class="strip-note">{drawn ? `Đã có tranh ${drawn}/${c.panels.length} khung.` : 'Chương này đang được vẽ.'} Lời thoại đã sẵn, tranh sẽ lên dần.</p>}</header>
     {c.panels.map((p, i) => { const own = panelImg(s.slug, c.n, i), src = p.reuse ? panelImg(s.slug, c.n, p.reuse.from - 1) : own, names = who(p);
       // Khung "reuse": không vẽ ảnh mới, cắt cận một vùng [x, y, w, h] % từ ảnh của khung trước
       const cr = p.reuse && src && p.reuse.crop, ar = cr ? (src.w * cr[2]) / (src.h * cr[3]) : src ? src.w / src.h : 0.667;
@@ -36,15 +41,19 @@ const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter
       <figure class={`panel${cr ? ' panel-crop' : ''}`} style={`--gap:${p.gap ?? 40};--ar:${ar};--bg:${src?.bg || 'var(--soft)'}`} data-i={i + 1}>
         {src ? (cr ? <img src={src.src} width={src.w} height={src.h} alt={alt} loading={lazy} decoding="async" style={`width:${(10000 / cr[2]).toFixed(2)}%;left:-${(cr[0] * 100 / cr[2]).toFixed(2)}%;top:-${(cr[1] * 100 / cr[3]).toFixed(2)}%`}>
                   : <img src={src.src} width={src.w} height={src.h} alt={alt} loading={lazy} decoding="async" fetchpriority={i === 0 ? 'high' : undefined}>)
-             : <div class="panel-ph"><span>Khung {i + 1} đang vẽ</span></div>}
+             : <div class="panel-ph"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16zM14 7l3 3"/></svg>Khung {i + 1}<small>Tranh đang được vẽ</small></span></div>}
         {p.sfx && <span class={`sfx sfx-${p.sfx[4] || 'M'}`} style={`left:${p.sfx[1]}%;top:${p.sfx[2]}%;--r:${p.sfx[3]}deg`} aria-hidden="true">{p.sfx[0]}</span>}
         {p.b.length > 0 && <figcaption>{p.b.map((b) => <p class={`bb bb-${b[0]} ${b[2] < 50 ? 'bb-t' : 'bb-b'}`} style={`--x:${b[1]}%;top:${b[2]}%`}>{b[3]}</p>)}</figcaption>}
       </figure>); })}
-    <footer class="strip-end">
+    <footer class="strip-end" id="end">
       <p class="end-k">Hết chương {c.n}</p>
       {next ? <>
         <p class="end-hook">{c.hook}</p>
-        <a class="btn btn-main btn-xl" href={chapUrl(s.slug, next.n)} rel="next">Đọc chương {next.n}: {next.title}</a>
+        <a class="end-next" href={chapUrl(s.slug, next.n)} rel="next">
+          <span class="end-thumb">{nextImg ? <img src={nextImg.src} alt="" width="160" height="160" loading="lazy" decoding="async"> : <b>{next.n}</b>}</span>
+          <span class="end-txt"><small>Đọc tiếp</small><strong>Chương {next.n}: {next.title}</strong></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </a>
       </> : <>
         <p class="end-hook">Bạn đã đọc hết phần một của {s.title}. Cảm ơn bạn đã cuộn tới đây.</p>
         <a class="btn btn-main btn-xl" href={`/truyen/${s.slug}/`}>Về trang truyện</a>

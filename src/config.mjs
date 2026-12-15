@@ -11,3 +11,5 @@ export const NAV = [
   { id: 'truyen', href: '/truyen/gio-nguoc/', label: 'Gió Ngược' },
   { id: 'tu', href: '/tu-truyen/', label: 'Tủ truyện' },
 ];
+// Mã bản dựng: ghi vào <html data-build> và /version.json; app.js so hai số này để báo "Có bản mới".
+export const BUILD = Date.now().toString(36);

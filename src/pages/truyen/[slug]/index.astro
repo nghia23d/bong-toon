@@ -10,7 +10,8 @@ const B = import.meta.env.BASE_URL.replace(/\/$/, ''), abs = (p) => new URL(B + 
 const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.title, description: s.short, inLanguage: 'vi', genre: s.genres, url: abs(`/truyen/${s.slug}/`), ...(cover ? { image: abs(cover) } : {}), datePublished: s.published, author: { '@type': 'Organization', name: s.author }, publisher: { '@type': 'Organization', name: SITE.name }, numberOfEpisodes: s.chapters.length };
 ---
 <Base page="truyen" type="article" title={`${s.title}: đọc truyện tranh trọn bộ ${s.chapters.length} chương`} description={`${s.short} Đọc miễn phí trọn bộ trên ${SITE.name}.`.slice(0, 158)} image={cover || undefined} ld={[ld]} crumbs={[{ name: s.title, url: `/truyen/${s.slug}/` }]}>
-  <section class="story-top">
+  <section class="story-top stage">
+    {cover && <img class="stage-bg" src={cover} alt="" width="800" height="1200" aria-hidden="true">}
     <div class="wrap story-in">
       <div class="story-cover">{cover ? <img src={cover} alt={`Bìa truyện ${s.title}`} width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}</div>
       <div class="story-txt">
@@ -55,8 +56,8 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.t
         {s.cast.map((c) => { const im = asset(`/truyen/${s.slug}/nv/${c.id}.webp`); return (
           <li class="cast-card" id={`nv-${c.id}`}>
             <span class="cast-pic">{im ? <img src={im} alt={`Bản mẫu nhân vật ${c.name}`} width="300" height="400" loading="lazy"> : <b>{c.name[0]}</b>}</span>
-            <div><h3>{c.name}</h3><p class="cast-role">{c.role}</p>
-              <dl><dt>Ngoại hình</dt><dd>{c.look}</dd><dt>Tính cách</dt><dd>{c.trait}</dd><dt>Muốn gì</dt><dd>{c.want}</dd><dt>Sợ gì</dt><dd>{c.fear}</dd><dt>Giọng nói</dt><dd>{c.voice}</dd></dl></div>
+            <div class="cast-head"><h3>{c.name}</h3><p class="cast-role">{c.role}</p></div>
+            <dl><dt>Ngoại hình</dt><dd>{c.look}</dd><dt>Tính cách</dt><dd>{c.trait}</dd><dt>Muốn gì</dt><dd>{c.want}</dd><dt>Sợ gì</dt><dd>{c.fear}</dd><dt>Giọng nói</dt><dd>{c.voice}</dd></dl>
           </li>); })}
       </ul>
     </div>

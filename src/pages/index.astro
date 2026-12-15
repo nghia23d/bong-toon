@@ -6,10 +6,11 @@ import { STORIES, chapUrl, asset } from '../data/index.js';
 const s = STORIES[0], cover = asset(`/truyen/${s.slug}/bia.webp`);
 ---
 <Base page="home" title={`${SITE.name}: đọc truyện tranh cuộn dọc tiếng Việt`} description={SITE.description} image={cover || undefined}>
-  <section class="hero">
+  <section class="hero stage">
+    {cover && <img class="stage-bg" src={cover} alt="" width="800" height="1200" aria-hidden="true">}
     <div class="wrap hero-in">
       <div class="hero-txt">
-        <p class="kicker">Truyện nổi bật · {s.status}</p>
+        <p class="kicker">Truyện nổi bật, {s.status.toLowerCase()}</p>
         <h1>{s.title}</h1>
         <p class="hero-tag">{s.tagline}</p>
         <p class="hero-short">{s.short}</p>
