@@ -17,6 +17,7 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - Model vẽ nữ tóc dài thành nam, linh thú thành người (cả ở chân dung) → câu đầu bible nói rõ giới tính/loài; script tự thêm "ANIMAL PORTRAIT" cho con vật.
 - Script tự chọn nhân vật lên bìa theo tên thư mục → bìa thiếu nhân vật chính. Luôn chỉ định `--main=` / `truyen.json → main`.
 - Khung chỉ thấy tay / một phần người dễ bị vẽ sai trang phục → trong `action_en` tả lại màu áo, món đồ của người đó và thêm họ vào `cast`.
+- Một ảnh điện thoại vẽ ở bệnh viện bị `reuse` cho mọi cảnh nhắn tin về sau → nhân vật vẫn mặc đồ bệnh viện khi đã về nhà. Ảnh nguồn của reuse phải cùng bối cảnh / trang phục với khung dùng lại; cần thì vẽ thêm một ảnh nguồn mới.
 - Khung `reuse` viết trước khi có ảnh hay cắt trượt sang người khác (Hương Cuối 3.11: định cắt Mạn mà trúng Vãn) → vẽ xong, soát mọi khung reuse trên lưới ảnh chụp, sửa `crop` theo tranh thật.
 - Ảnh khung từng đặt tên theo số thứ tự → chèn khung là lệch ảnh. Nay mỗi khung có trường `image` cố định (16/12/2026); khung mới dùng id + chữ cái.
 
