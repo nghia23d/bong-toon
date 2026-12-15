@@ -1,0 +1,55 @@
+# 3. Vẽ ảnh
+
+Đọc khi: vẽ bản mẫu nhân vật, vẽ khung, sửa nét vẽ. STYLE / MOOD / AVOID của thể loại nằm ở `docs/the-loai/<gói>.md` (bản máy đọc: `tools/ve-anh/khoi.mjs`).
+
+## Công cụ
+
+- **Codex CLI**: `/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex exec -s workspace-write --skip-git-repo-check -C <thư mục> -i <ảnh>... - < prompt`. Vẽ bằng công cụ `image_gen` có sẵn, trừ vào hạn mức gói ChatGPT, không cần API key. Mất 1,5–3 phút mỗi ảnh. Không chọn được model hay chất lượng bằng cờ, chỉ dặn được trong prompt.
+- Rẻ và nhanh hơn khi có khóa API trả phí: Gemini Batch (Nano Banana), khoảng 2 USD một chương, chạy qua đêm. Chưa dùng.
+- Sau mỗi đợt vẽ: xóa `~/.codex/sessions` và thư mục `generated_images` của Codex để đỡ đầy ổ.
+
+## Script (`tools/ve-anh/`)
+
+| File | Việc | Chạy |
+| --- | --- | --- |
+| `khoi.mjs` | STYLE, MOOD A–E, AVOID của gói thể loại + đọc `world.json`, `characters/*/bible.json`. **Nguồn duy nhất của khối prompt.** | (được import) |
+| `ve-sheet.mjs` | In prompt vẽ bản mẫu cho nhân vật chưa có `default.png` | `node tools/ve-anh/ve-sheet.mjs \| codex exec ... -` |
+| `tao-prompt.mjs` | Ghép prompt một chương từ `script.json` (bỏ qua khung đã có ảnh hoặc là `reuse`) | `node tools/ve-anh/tao-prompt.mjs 3` |
+| `ve.sh` | Gửi prompt + ảnh kèm cho Codex, lặp tối đa 4 lượt tới khi đủ khung, ghi `logs/cost.csv` | `bash tools/ve-anh/ve.sh 3` |
+| `ve-het.sh` | Vẽ nhiều chương liền, nén sau mỗi chương | `bash tools/ve-anh/ve-het.sh 1 10` |
+| `nen-anh.mjs` | Hậu kỳ + WebP 800px vào `public/truyen/<slug>/XX/NN.webp`, ghi `src/data/anh.json` | `node tools/ve-anh/nen-anh.mjs [--lai]` |
+
+Vẽ lại một khung: xóa `chapters/chXX/out/NN.png`, chạy `ve.sh XX` rồi `nen-anh.mjs --lai`.
+
+## Giữ nhân vật nhất quán
+
+1. Ngoại hình viết **một lần** trong `characters/<id>/bible.json` (`appearance_en`, `identity_keys` 3–5 điểm bắt buộc, `versions` trang phục theo chương). Script chèn nguyên văn.
+2. **Câu đầu mô tả nói rõ giới tính và loài**: "VY is a WOMAN", "LOC is a small white FOX, not a person". Thiếu câu này model vẽ nữ tóc dài thành nam, linh thú thành người.
+3. Mỗi lượt vẽ gửi kèm: bản mẫu nhân vật + ảnh chuẩn nét `style/anchor-*.png` + ảnh mẫu nét `tools/ve-anh/mau-net/` (chỉ ở máy).
+4. Vẽ bản mẫu **từng tấm một**, lưu ngay. Vẽ cả loạt dễ kẹt và lẫn tấm.
+5. Sau chương 1, chọn 1 khung đẹp nhất cho mỗi mood làm `style/anchor-<mood>.png`, gửi kèm mọi chương sau.
+6. Prompt ghi STYLE/MOOD/AVOID **một lần ở đầu** và dặn Codex chép nguyên văn vào từng ảnh (đỡ token). Thêm dòng CLEAN: "large simple shapes, only the details that matter, simple uncluttered background". Chủ dự án không thích ảnh rối.
+7. Chừa 12% trên và dưới khung không có mặt người, để đặt bong bóng.
+
+## Bản mẫu nhân vật
+
+Nền trắng phẳng, ánh sáng trung tính, khổ ngang 3:2: mặt trước, nghiêng, 3/4, 6 biểu cảm (thường, giận, cười, sốc, hài, đỏ mặt), 1 toàn thân. Thiết kế cũ để tham khảo ở `characters/_cu/`, không dùng làm mẫu nét.
+
+## Hậu kỳ (đã có trong `nen-anh.mjs`)
+
+Grain đơn sắc ~5% (mood E ~12%, giảm bão hòa). Mood A, D tăng tương phản; B, C tăng nhẹ bão hòa. Không làm mịn, không blur. Giữ bản gốc PNG.
+
+## Kiểm tra ảnh (dính ≥ 2 lỗi thì vẽ lại)
+
+- [ ] Sai `identity_keys` (giới tính, tóc, sẹo, tay máy, món đồ đặc trưng)
+- [ ] Da bóng airbrush, bóng đổ mềm, kiểu concept art
+- [ ] Chi tiết đều khắp khung, nền rối
+- [ ] Sai mood hoặc sai `scene_tint`
+- [ ] Có chữ, watermark
+- [ ] Tay, ngón tay lỗi
+
+Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact sheet) rồi nhìn một lượt.
+
+## Chi phí thực tế
+
+`logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.

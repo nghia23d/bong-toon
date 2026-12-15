@@ -14,8 +14,9 @@ export const NAV = [
 ];
 // Trang phụ, hiện nhỏ ở cuối menu điện thoại và chân trang
 export const NAV_SUB = [{ href: '/chinh-sach/', label: 'Chính sách & quyền riêng tư' }];
-// Màu riêng của từng nhân vật (thẻ nhân vật, hồ sơ nhân vật). Thêm truyện mới thì thêm id ở đây.
-export const ACCENT = { vy: '#C8283A', sam: '#2B3A8C', khoa: '#B07A3A', batu: '#3F3A78', tran: '#4A4E57', loc: '#39D0E0' };
+// Màu riêng của nhân vật, theo từng truyện; chỉ dùng trong trang của truyện đó (hồ sơ nhân vật), không dùng cho khung web chung.
+// shortcut: nên chuyển vào dữ liệu truyện (CAST[i].color) khi sửa src/data.
+export const CAST_COLOR = { 'gio-nguoc': { vy: '#C8283A', sam: '#2B3A8C', khoa: '#B07A3A', batu: '#3F3A78', tran: '#4A4E57', loc: '#39D0E0' } };
 
 // Mã bản dựng: ghi vào <html data-build> và /version.json; app.js so hai số này để báo "Có bản mới".
 export const BUILD = Date.now().toString(36);

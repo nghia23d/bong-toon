@@ -1,65 +1,98 @@
 ---
+// Trang chủ của nền tảng: một "trang truyện" ghép từ nhiều khung (giới thiệu, truyện nổi bật, đọc tiếp, thể loại),
+// rồi các mục tự dài ra theo số truyện: mới có tranh, tất cả truyện (lọc theo thể loại), cách đọc.
 import Base from '../layouts/Base.astro';
-import ChapterList from '../components/ChapterList.astro';
-import CastCards from '../components/CastCards.astro';
-import Wind from '../components/Wind.astro';
 import { castInfo } from '../components/cast.js';
 import { SITE } from '../config.mjs';
-import { STORIES, chapUrl, asset } from '../data/index.js';
-const s = STORIES[0], cover = asset(`/truyen/${s.slug}/bia.webp`), hero = s.cast[0] && castInfo(s.slug, s.cast[0]);
+import { STORIES, chapUrl, asset, panelImg } from '../data/index.js';
+const stories = STORIES.map((s) => ({ ...s, cover: asset(`/truyen/${s.slug}/bia.webp`) }));
+const feat = stories[0], lead = feat.cast[0] && castInfo(feat.slug, feat.cast[0]);
+const genres = [...new Set(stories.flatMap((s) => s.genres))];
+// "Mới có tranh": chương đã có ảnh, chương sau đứng trước (ảnh được vẽ và đăng lần lượt theo số chương)
+// "Đọc thử": một khung có ảnh và một câu thoại đủ dài, gần giữa chương 1 của truyện nổi bật
+const c1 = feat.chapters[0], mid = (c1?.panels.length || 0) / 2;
+const tease = c1?.panels.map((p, i) => ({ i, im: !p.reuse && panelImg(feat.slug, c1.n, i), line: p.b.find((b) => b[0] !== 'narr' && b[3].length >= 20)?.[3] }))
+  .filter((x) => x.im && x.line).sort((a, b) => Math.abs(a.i - mid) - Math.abs(b.i - mid) || b.i - a.i)[0];
+const fresh = stories.flatMap((s) => s.chapters.map((c) => ({ s, c, im: panelImg(s.slug, c.n, 1) || panelImg(s.slug, c.n, 0) })).filter((x) => x.im)).sort((a, b) => b.c.n - a.c.n).slice(0, 10);
 ---
-<Base page="home" title={`${SITE.name}: đọc truyện tranh cuộn dọc tiếng Việt`} description={SITE.description} image={cover || undefined}>
-  <section class="hero stage">
-    {cover && <img class="stage-bg" src={cover} alt="" width="800" height="1200" aria-hidden="true">}
-    <Wind class="wind-hero" />
-    <div class="wrap hero-in">
-      <div class="hero-txt">
-        <p class="kicker">Truyện nổi bật, {s.status.toLowerCase()}</p>
-        <h1>{s.title}</h1>
-        <p class="hero-tag">{s.tagline}</p>
-        <p class="hero-short">{s.short}</p>
-        <ul class="tags">{s.genres.map((g) => <li>{g}</li>)}<li class="tag-age">{s.age}</li></ul>
-        <div class="cta">
-          <a class="btn btn-main" href={chapUrl(s.slug, 1)} data-continue={s.slug} data-first={chapUrl(s.slug, 1)}>Đọc từ chương 1</a>
-          <a class="btn btn-line" href={`/truyen/${s.slug}/`}>Giới thiệu truyện</a>
-        </div>
+<Base page="home" title={`${SITE.name}: đọc truyện tranh cuộn dọc tiếng Việt`} description={SITE.description} image={feat.cover || undefined}>
+  <section class="home-top">
+    <div class="wrap comic-page">
+      <div class="cp cp-intro">
+        <p class="bubble">{SITE.slogan}</p>
+        <h1>Truyện tranh cuộn dọc tiếng Việt</h1>
+        <p class="cp-lead">Truyện gốc nhiều thể loại, đọc miễn phí trên điện thoại và máy tính. Web tự nhớ chỗ bạn đọc dở.</p>
       </div>
-      {hero?.cut ? (
-        <a class="hero-panel" href={`/truyen/${s.slug}/`} aria-label={`Trang truyện ${s.title}`} style={`--acc:${hero.acc}`}>
-          <span class="hero-panel-bg" aria-hidden="true"></span>
-          <img class="hero-cut" src={hero.cut} alt={`${s.cast[0].name}, nhân vật chính của ${s.title}`} width="1024" height="1536" fetchpriority="high">
-          <span class="hero-name" aria-hidden="true">{s.cast[0].name}</span>
-        </a>
-      ) : (
-        <a class="hero-cover" href={`/truyen/${s.slug}/`} aria-label={`Trang truyện ${s.title}`}>
-          {cover ? <img src={cover} alt={`Bìa truyện ${s.title}: Vy đứng trên phong đao giữa trời Vân Đô`} width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}
-        </a>
-      )}
+
+      <a class={`cp cp-feat${lead?.cut ? ' has-cut' : ''}`} href={`/truyen/${feat.slug}/`}>
+        {feat.cover ? <img class="cp-feat-img" src={feat.cover} alt="" width="800" height="1200" fetchpriority="high"> : <span class="ph"></span>}
+        {lead?.cut && <img class="cp-cut" src={lead.cut} alt="" width="1024" height="1536" decoding="async">}
+        <span class="cp-feat-txt">
+          <span class="badge-bubble">Truyện nổi bật</span>
+          <strong>{feat.title}</strong>
+          <small>{feat.tagline}</small>
+        </span>
+      </a>
+
+      <div class="cp cp-cont">
+        <h2 class="cp-h">Đọc tiếp</h2>
+        <p class="cp-sub">{feat.title}, {feat.chapters.length} chương</p>
+        <a class="btn btn-main" href={chapUrl(feat.slug, 1)} data-continue={feat.slug}>Đọc từ chương 1</a>
+        <a class="cp-link" href="/tu-truyen/">Mở tủ truyện</a>
+      </div>
+
+      <div class="cp cp-genre">
+        <h2 class="cp-h">Thể loại</h2>
+        <ul class="tags">{genres.map((g) => <li><a href="/#truyen" data-genre-link={g}>{g}</a></li>)}</ul>
+      </div>
     </div>
   </section>
 
-  <section class="sec" id="chuong">
+  {fresh.length > 0 && <section class="sec" id="moi">
     <div class="wrap">
-      <div class="sec-head"><h2>Đọc trọn {s.chapters.length} chương</h2><p>Mỗi chương khoảng ba phút cuộn. Web tự nhớ chỗ bạn đang đọc dở.</p></div>
-      <ChapterList s={s} />
+      <div class="sec-head"><h2>Mới cập nhật</h2><p>Những chương vừa có tranh, mới nhất đứng trước.</p></div>
+      <ol class="fresh">
+        {fresh.map(({ s, c, im }) => (
+          <li><a href={chapUrl(s.slug, c.n)}>
+            <span class="chap-thumb"><img src={im.src} alt="" width={im.w} height={im.h} loading="lazy" decoding="async"></span>
+            <span class="chap-txt"><small>{s.title}</small><strong>Chương {c.n}: {c.title}</strong>{c.hook && <span class="fresh-hook">{c.hook}</span>}</span>
+          </a></li>))}
+      </ol>
     </div>
-  </section>
+  </section>}
 
-  <section class="sec sec-soft" id="nhan-vat">
+  {tease && <section class="sec" id="doc-thu">
+    <div class="wrap teaser">
+      <a class="teaser-panel" href={`${chapUrl(feat.slug, c1.n)}#k${tease.i + 1}`} aria-label={`Đọc ${feat.title} chương ${c1.n} từ khung này`}>
+        <img src={tease.im.src} alt="" width={tease.im.w} height={tease.im.h} loading="lazy" decoding="async">
+        <span class="bubble teaser-line" aria-hidden="true">{tease.line}</span>
+      </a>
+      <div class="teaser-txt">
+        <span class="badge-bubble">Đọc thử</span>
+        <h2>{feat.title}, chương {c1.n}: {c1.title}</h2>
+        <p class="prose">{feat.short}</p>
+        <div class="cta"><a class="btn btn-main" href={`${chapUrl(feat.slug, c1.n)}#k${tease.i + 1}`}>Đọc từ khung này</a><a class="btn btn-line" href={chapUrl(feat.slug, c1.n)}>Đọc từ đầu chương</a></div>
+      </div>
+    </div>
+  </section>}
+
+  <section class="sec sec-soft" id="truyen">
     <div class="wrap">
-      <div class="sec-head"><h2>Gặp dàn nhân vật</h2><p>Năm con người và một con cáo gió, bị một phong thư kéo lên tầng chín Tháp Phong.</p></div>
-      <CastCards s={s} />
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="wrap how">
-      <div class="sec-head"><h2>Đọc kiểu {SITE.name}</h2></div>
-      <ul class="how-list">
-        <li><b>Không lật trang</b><span>Khung nối khung theo chiều dọc, không quảng cáo chen giữa.</span></li>
-        <li><b>Nhớ chỗ đọc dở</b><span>Tắt máy rồi mở lại vẫn về đúng khung. Không cần tạo tài khoản.</span></li>
-        <li><b>Chữ luôn nét</b><span>Lời thoại là chữ thật đặt trên tranh, phóng to thu nhỏ vẫn rõ dấu tiếng Việt.</span></li>
+      <div class="sec-head"><h2>Tất cả truyện</h2><p>Chọn thể loại để lọc. Truyện mới sẽ lên dần.</p></div>
+      <div class="filter" role="group" aria-label="Lọc theo thể loại">
+        <button type="button" aria-pressed="true" data-filter="">Tất cả</button>
+        {genres.map((g) => <button type="button" aria-pressed="false" data-filter={g}>{g}</button>)}
+      </div>
+      <ul class="stories">
+        {stories.map((s) => (
+          <li data-genres={s.genres.join('|')}><a class="story-card" href={`/truyen/${s.slug}/`}>
+            <span class="story-card-cover">{s.cover ? <img src={s.cover} alt="" width="800" height="1200" loading="lazy" decoding="async"> : <span class="ph"></span>}<i>{s.age}</i></span>
+            <span class="story-card-txt"><strong>{s.title}</strong><small>{s.genres.join(', ')}</small><small>{s.chapters.length} chương, {s.status.toLowerCase()}</small></span>
+          </a></li>))}
+        <li class="story-soon" aria-hidden="true"><span class="bubble bubble-sm">Truyện mới đang vẽ…</span></li>
       </ul>
+      <p class="filter-empty" hidden>Chưa có truyện thuộc thể loại này.</p>
     </div>
   </section>
+
 </Base>

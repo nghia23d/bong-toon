@@ -47,6 +47,8 @@ const bc = crumbs && { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     (function (d) { d.classList.add('js'); var t = null; try { t = localStorage.getItem('bt:theme'); } catch (e) {}
       if (t === 'toi' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) d.dataset.theme = 'toi';
       var m = document.getElementById('themeColor'); if (m && d.dataset.theme) m.content = '#0E0F15'; })(document.documentElement);
+    // chuyển trang mờ dần (CSS @view-transition): hủy giữa chừng thì trình duyệt ném lỗi vô hại, nuốt đi cho sạch console
+    ['pageswap', 'pagereveal'].forEach(function (t) { addEventListener(t, function (e) { if (e.viewTransition) { e.viewTransition.ready.catch(function () {}); e.viewTransition.finished.catch(function () {}); } }); });
   </script>
   <slot name="head" />
 </head>

@@ -1,0 +1,45 @@
+# 1. Làm truyện mới
+
+Đọc khi: bắt đầu một truyện từ con số 0. Thời gian thật của Gió Ngược (10 chương, 122 khung): chữ khoảng 1 buổi, vẽ khoảng 5 giờ máy chạy.
+
+## Trước khi bắt đầu, chốt 4 thứ với chủ dự án
+
+1. **Thể loại + gói văn phong**: chọn 1 file trong `docs/the-loai/` (chưa có thì tạo theo `the-loai/README.md`).
+2. **Ý tưởng một câu** (logline) và chủ đề.
+3. **Độ dài**: số chương, số khung mỗi chương (bản thử 10–18, bản thật 25–40).
+4. **Slug** (chữ thường, gạch nối, không dấu), ví dụ `gio-nguoc`.
+
+## Các bước
+
+| # | Làm gì | Ra file | Kiểm tra trước khi qua bước sau |
+| --- | --- | --- | --- |
+| 1 | Thế giới, từ điển thuật ngữ, nhân vật (ngoại hình + giọng), dàn ý | `world.json`, `glossary.json`, `characters/<id>/bible.json` + `voice.json`, `story/outline.md` | Rà logic dàn ý (file 5, prompt "Logic"). Luật mới ghi vào `world.json → rules`. |
+| 2 | Thẻ truyện | `docs/truyen/<slug>.md` (chép mẫu ở cuối file này) | Đủ mục, không mâu thuẫn với bước 1. |
+| 3 | Bản mẫu nhân vật | `characters/<id>/default.png` | Từng tấm: đúng giới tính, loài, `identity_keys`. Xem `3-ve-anh.md`. |
+| 4 | Kịch bản từng chương | `chapters/chXX/script.json` | Ba lượt rà chữ (`2-kich-ban.md`), chấm ≥ 8,5. **Rà chữ trước khi vẽ**: sửa thoại miễn phí, sửa cảnh tốn ảnh. |
+| 5 | Vẽ chương 1, chọn ảnh chuẩn nét | `chapters/ch01/out/`, `style/anchor-A…E.png` | Chủ dự án xem chương 1 trước khi vẽ tiếp. |
+| 6 | Vẽ các chương còn lại | `bash tools/ve-anh/ve-het.sh 2 10` | Xem tờ tổng hợp mọi khung sau mỗi chương; khung lệch thì xóa và vẽ lại. |
+| 7 | Đưa lên web | `src/data/<slug>.js`, `npm run build`, `npm run deploy` | Xem `4-web.md`: chụp 390 và 1440, không tràn, không đè chữ. |
+| 8 | Chấm cuối + báo cáo | | Chữ, tranh, giao diện đều ≥ 8. Cập nhật `docs/truyen/<slug>.md` và `bai-hoc.md`. |
+
+Điểm DỪNG xin duyệt: sau bước 1, sau bước 3, sau chương 1 (bước 5). Nếu chủ dự án đã nói "tự quyết" thì làm tiếp nhưng vẫn gửi kết quả từng bước.
+
+## Hiện trạng: nhiều truyện
+
+Dữ liệu truyện đang để ở gốc repo (một truyện). **Khi làm truyện thứ hai**, chuyển dữ liệu mỗi truyện vào `truyen/<slug>/` (`world.json`, `glossary.json`, `characters/`, `story/`, `chapters/`, `style/`) và cho script trong `tools/ve-anh/` nhận tham số slug (hiện đang ghi cứng `SLUG = 'gio-nguoc'` trong `nen-anh.mjs` và đọc đường dẫn gốc trong `khoi.mjs`, `tao-prompt.mjs`, `ve.sh`). Làm việc này một lần, trước khi vẽ truyện mới; không làm lúc đang có lượt vẽ chạy.
+
+## Mẫu thẻ truyện (`docs/truyen/<slug>.md`)
+
+```markdown
+# <Tên truyện> (`<slug>`)
+Thể loại: <...> · Gói văn phong: `docs/the-loai/<file>.md` · Độ tuổi: <...> · Trạng thái: <...>
+
+## Một câu
+## Chủ đề và giọng kể
+## Nhân vật (bảng: id · tên · vai trò · xưng / gọi người khác · tật nói)
+## Thuật ngữ dùng trong thoại (từ dễ hiểu → nghĩa) · Từ cấm
+## Luật thế giới đã chốt
+## Chương (bảng: số · tên · số khung · ảnh đã vẽ · điểm chữ)
+## File dữ liệu
+## Việc còn dở
+```

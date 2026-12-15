@@ -1,0 +1,33 @@
+# Gói thể loại (văn phong + nét vẽ)
+
+Đọc khi: chọn hoặc tạo phong cách cho một truyện. Mỗi truyện dùng **đúng 1 gói**, ghi tên gói trong thẻ truyện `docs/truyen/<slug>.md`.
+
+| Gói | Dành cho | Trạng thái |
+| --- | --- | --- |
+| `murim-han.md` | Võ hiệp / huyền huyễn kiểu manhwa Hàn, màu, cuộn dọc | Đã dùng cho Gió Ngược, đã chỉnh qua 10 chương |
+| (tạo mới) manhua tu tiên, manga học đường, hiện đại lãng mạn… | | Chép mẫu dưới đây |
+
+## Một gói gồm 7 mục (giữ đúng thứ tự, để AI đọc nhanh)
+
+```markdown
+# Gói <tên>
+Dành cho: <thể loại, nguồn gốc Hàn/Trung/Nhật/Việt, độ tuổi>
+
+## 1. Giọng kể      (tông, nhịp, mức hài, mức nghiêm; 3–5 gạch đầu dòng)
+## 2. Xưng hô       (bảng vai vế → cách xưng/gọi; từ đúng giọng / sai giọng, mỗi loại 2 ví dụ)
+## 3. Từ ngữ        (mức Hán Việt / từ ngoại / tiếng lóng được dùng; từ cấm)
+## 4. STYLE BLOCK   (tiếng Anh, chèn đầu mọi prompt vẽ)
+## 5. MOOD A–E      (tiếng Anh, mỗi mood 1–3 câu)
+## 6. AVOID BLOCK   (tiếng Anh, chèn cuối mọi prompt vẽ)
+## 7. SFX và giới hạn nội dung
+```
+
+Mục 4–6 phải chép **y nguyên** vào `tools/ve-anh/khoi.mjs` (đó là bản máy đọc). Khi có từ 2 gói trở lên: tách thành `tools/ve-anh/goi/<tên>.mjs` và cho `khoi.mjs` chọn theo truyện.
+
+## Gợi ý khởi đầu (chưa thử, phải vẽ thử 8 khung rồi mới chốt)
+
+- **Manhua Trung (tu tiên, cung đấu):** xưng bổn tọa / tại hạ / sư tôn / đồ nhi, Hán Việt dày hơn murim; nét: semi-realistic mềm hơn, màu pastel lạnh, áo lụa nhiều lớp bay, hiệu ứng linh khí phát sáng.
+- **Manga Nhật (học đường, hành động):** xưng tớ / cậu, tôi / anh, mày / tao khi đánh nhau; câu đời thường, nhiều câu cảm thán; nét: trắng đen + screentone (hoặc màu phẳng), mắt to hơn, speed lines mạnh, đọc vẫn cuộn dọc.
+- **Hiện đại Việt (lãng mạn, đời thường):** xưng anh / em, tôi / cậu theo tuổi; không Hán Việt; nét: màu sáng, nền thành phố đơn giản.
+
+Mỗi gói mới: vẽ thử 8 khung (2 A, 2 B, 1 C, 1 D, 1 E, 1 nhóm), cho Codex chấm, chỉnh STYLE tới khi đạt rồi mới vẽ cả chương.

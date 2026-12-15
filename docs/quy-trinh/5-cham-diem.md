@@ -1,0 +1,53 @@
+# 5. Chấm điểm và vòng sửa
+
+Đọc khi: xong một việc lớn (dàn ý, kịch bản, bản mẫu nhân vật, một chương tranh, giao diện).
+
+## Luật
+
+- Người chấm là **AI khác** với AI đã làm (đang dùng Codex CLI, chế độ chỉ đọc). Tự chấm thường cao hơn thật khoảng 1 điểm.
+- Mục tiêu 9/10, **8–9 là đạt**. Sửa theo danh sách rồi chấm lại; dừng khi đạt hoặc sau 3 vòng không lên (ghi rõ còn thiếu gì vào thẻ truyện).
+- Chỉ đưa cho người chấm đúng dữ liệu cần (bản in thoại gọn, ảnh chụp), không đưa cả repo: đỡ token.
+- Không nhận góp ý làm sai giọng nhân vật hoặc sai thuật ngữ đã chốt; ghi lý do bỏ.
+
+## Lệnh chạy Codex chấm
+
+```bash
+mkdir -p /tmp/cham && cd ~/bong-toon
+# in thoại gọn: [chương.khung] (mô tả cảnh 90 ký tự) rồi từng câu "người/loại: chữ"
+python3 -c "
+import json,glob
+o=[]
+for f in sorted(glob.glob('chapters/ch*/script.json')):
+    d=json.load(open(f)); o.append(f\"=== CH {d['n']} {d['title']}\")
+    for i,p in enumerate(d['panels'],1):
+        o.append(f\"[{d['n']}.{i}] ({p['action_en'][:90]})\")
+        o+= [f\"  {x['who'] or '-'}/{x['type']}: {x['text']}\" for x in p['dialogue']]
+open('/tmp/cham/thoai.txt','w').write('\n'.join(o))"
+codex exec -s read-only --skip-git-repo-check -C /tmp/cham - < /tmp/cham/p.txt
+```
+
+## Prompt mẫu (ghi vào `p.txt`)
+
+**Lời thoại**
+```
+Bạn là biên tập viên webtoon tiếng Việt khó tính. Đọc thoai.txt: toàn bộ lời thoại truyện "<tên>" (trong ngoặc là mô tả tranh). Nhân vật: <id: vai, xưng hô, tật nói — chép từ docs/truyen/<slug>.md>. narr = lời dẫn.
+Chấm LỜI THOẠI thang 10 theo: dễ hiểu khi đọc lướt, tự nhiên như người Việt nói, đúng giọng từng nhân vật, không thừa/lặp ý, có câu đáng nhớ, logic nối giữa các khung.
+Trả lời NGẮN: DIEM: x/10, rồi SUA: tối đa 12 dòng "[chương.khung] "câu cũ" -> "câu mới" | lý do ≤8 chữ". Giữ nguyên thuật ngữ: <danh sách>.
+```
+Vòng sau thêm: "Đây là bản đã sửa sau lượt chấm trước (x). Chấm lại công tâm, không cố tìm lỗi vặt."
+
+**Logic cốt truyện**
+```
+Đọc outline.md, world.json và thoai.txt. Liệt kê mọi lỗ hổng: nhân quả, động cơ, thời gian, luật thế giới, chỗ nhân vật hành động tiện cho tác giả. Mỗi lỗi 1 dòng + cách vá bằng thoại. Chấm logic /10.
+```
+
+**Đọc như người mới**
+```
+Bạn là người đọc lần đầu, không biết gì về truyện. Đọc thoai.txt theo thứ tự. Mỗi khi khựng lại (không biết ai nói, ai là ai, chuyện gì vừa xảy ra, từ lạ), ghi "[chương.khung] chỗ khựng → câu sửa". Tối đa 15 dòng.
+```
+
+**Tranh / giao diện**: gửi ảnh chụp bằng `-i`, yêu cầu tự đặt 6–8 tiêu chí, chấm /10, liệt kê lỗi cụ thể + cách sửa. Tranh: kèm bản mẫu nhân vật để so `identity_keys`. Giao diện: ảnh 390 và 1440, sáng và tối.
+
+## Kết quả đã có
+
+Ghi điểm từng vòng vào thẻ truyện `docs/truyen/<slug>.md`.

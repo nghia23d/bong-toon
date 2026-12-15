@@ -1,9 +1,9 @@
 ---
-// Hồ sơ nhân vật: chọn nhân vật ở hàng trên, mỗi hồ sơ có màu riêng, ảnh bước ra khỏi khung và các thẻ Ngoại hình / Tính cách / Muốn gì / Sợ gì / Giọng nói.
+// Hồ sơ nhân vật: chọn nhân vật ở hàng trên, mỗi hồ sơ có màu riêng, ảnh bước ra khỏi khung và 4 thẻ Ngoại hình / Con người / Trong truyện / Cách nói.
 // Không có JS thì mọi hồ sơ và mọi mục đều hiện; có JS (lớp .js) thì chỉ hiện mục đang chọn (app.js đổi lớp .on).
 import { castInfo } from './cast.js';
 const { s } = Astro.props;
-const F = [['look', 'Ngoại hình'], ['trait', 'Tính cách'], ['want', 'Muốn gì'], ['fear', 'Sợ gì'], ['voice', 'Giọng nói']];
+const F = [['look', 'Ngoại hình'], ['about', 'Con người'], ['story', 'Trong truyện'], ['voice', 'Cách nói']];
 ---
 <div class="prof" data-prof>
   <div class="prof-pick" role="tablist" aria-label="Chọn nhân vật">
@@ -13,6 +13,7 @@ const F = [['look', 'Ngoại hình'], ['trait', 'Tính cách'], ['want', 'Muốn
         <span>{c.name}</span>
       </button>); })}
   </div>
+  <div class="prof-stack">
   {s.cast.map((c, i) => { const k = castInfo(s.slug, c); return (
     <article class={`prof-card${i === 0 ? ' on' : ''}`} id={`nv-${c.id}`} role="tabpanel" aria-labelledby={`tab-${c.id}`} style={`--acc:${k.acc}`}>
       <div class={`prof-art${k.cut ? ' has-cut' : ''}`} aria-hidden="true">
@@ -27,7 +28,8 @@ const F = [['look', 'Ngoại hình'], ['trait', 'Tính cách'], ['want', 'Muốn
         <div class="prof-tabs" role="tablist" aria-label={`Hồ sơ ${c.name}`}>
           {F.map(([f, label], j) => <button type="button" role="tab" id={`t-${c.id}-${f}`} aria-selected={j === 0 ? 'true' : 'false'} aria-controls={`p-${c.id}-${f}`} tabindex={j === 0 ? 0 : -1}>{label}</button>)}
         </div>
-        {F.map(([f, label], j) => <div class={`prof-pane${j === 0 ? ' on' : ''}`} id={`p-${c.id}-${f}`} role="tabpanel" aria-labelledby={`t-${c.id}-${f}`}><h4 class="prof-h">{label}</h4><p>{c[f]}</p></div>)}
+        <div class="prof-panes">{F.map(([f, label], j) => <div class={`prof-pane${j === 0 ? ' on' : ''}`} id={`p-${c.id}-${f}`} role="tabpanel" aria-labelledby={`t-${c.id}-${f}`}><h4 class="prof-h">{label}</h4><p>{c[f]}</p></div>)}</div>
       </div>
     </article>); })}
+  </div>
 </div>

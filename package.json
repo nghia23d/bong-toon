@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
+    "check": "node tools/kiem-tra.mjs",
+    "prebuild": "node tools/kiem-tra.mjs",
     "build": "astro build",
     "preview": "astro preview",
     "deploy": "bash scripts/deploy.sh"

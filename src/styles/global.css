@@ -70,7 +70,7 @@ html.vt-theme::view-transition-old(root),html.vt-theme::view-transition-new(root
 }
 
 /* ---------- Khung chung: header, footer ---------- */
-.top{position:sticky;top:0;z-index:50;background:var(--glass);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:50;background:var(--bg);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
 .top-in{display:flex;align-items:center;gap:16px;height:64px}
 .brand{flex:none;display:inline-flex;min-height:44px;align-items:center;text-decoration:none;border-radius:var(--r-s)}
 .logo{display:inline-flex;align-items:center;gap:8px}
@@ -106,26 +106,21 @@ html.vt-theme::view-transition-old(root),html.vt-theme::view-transition-new(root
 .foot-note a{color:inherit;font-weight:600;text-underline-offset:3px;display:inline-block;padding:10px 0}.foot-note a:hover{color:var(--main)}
 
 /* ---------- Trang chủ và trang truyện ---------- */
-/* "Sân khấu" đầu trang. Sáng: trời pastel tươi, bìa truyện như tấm thẻ dán nghiêng nhẹ, lơ lửng.
+/* "Sân khấu" đầu trang truyện. Sáng: nền pastel có chấm lưới, bìa truyện như tấm thẻ dán.
    Tối: chính ảnh bìa làm mờ và tối lại, chữ trắng, cho cảm giác rạp chiếu. */
 .stage{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(160deg,#DCEEFF 0%,#FFF6DA 52%,#FFE3DE 100%);color:var(--ink);
   --ink2:#4B5175; --line:rgba(26,29,58,.12); --card:rgba(255,255,255,.75)}
 .stage-bg{position:absolute;inset:-12%;z-index:-2;width:124%;height:124%;max-width:none;object-fit:cover;filter:blur(48px) saturate(1.4);opacity:.1;transform:translateZ(0)}
-.stage::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 3% 96%,rgba(255,255,255,.85) 0 80px,transparent 81px),radial-gradient(circle at 92% 88%,rgba(255,214,107,.45) 0 120px,transparent 121px),radial-gradient(circle at 60% 6%,rgba(255,107,94,.16) 0 46px,transparent 47px)}
+.stage::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(rgba(26,29,58,.08) 1.2px,transparent 1.7px) 0 0/14px 14px} /* chấm lưới như trang chủ */
 :root[data-theme="toi"] .stage{background:var(--stage);--ink:#F5F5FA;--ink2:#C4C7D8;--line:rgba(255,255,255,.2);--card:rgba(255,255,255,.07);--soft:rgba(255,255,255,.12);--focus:#7BE3D2}
 :root[data-theme="toi"] .stage-bg{filter:blur(40px) saturate(1.35) brightness(.5);opacity:1}
 :root[data-theme="toi"] .stage::after{background:radial-gradient(90% 75% at 72% 40%,transparent,rgba(10,11,16,.6)),linear-gradient(180deg,rgba(10,11,16,.25),transparent 30%,rgba(10,11,16,.35))}
-.hero{padding:72px 0 88px}
-.hero-in,.story-in{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.story-in{display:grid;gap:56px}
 .story-in{grid-template-columns:minmax(0,340px) minmax(0,1fr);align-items:center}
-.kicker{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 10px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);color:var(--main);font-weight:700;font-size:14.5px;margin-bottom:16px}
-.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 4px color-mix(in srgb,var(--coral) 25%,transparent)}
-:root[data-theme="toi"] .kicker{color:var(--butter)}:root[data-theme="toi"] .kicker::before{background:var(--butter)}
-.hero h1{font-size:clamp(58px,8.4vw,116px);line-height:.92;letter-spacing:-.025em}
 .story-txt h1{font-size:clamp(46px,6vw,80px);line-height:.95;letter-spacing:-.02em}
 .hero-tag{font-family:var(--head);font-weight:700;font-size:clamp(20px,2.3vw,27px);line-height:1.25;color:var(--main);margin:16px 0 12px}
 :root[data-theme="toi"] .hero-tag{color:var(--butter)}
-.hero-short,.story-short{color:var(--ink2);max-width:34em;font-size:18px}
+.story-short{color:var(--ink2);max-width:34em;font-size:18px}
 /* chip: mỗi chip một màu pastel, đổi lần lượt */
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
 .tags li{padding:5px 14px;border-radius:999px;background:var(--sky);font-size:14px;font-weight:600;transition:transform var(--t) var(--spring)}
@@ -137,13 +132,9 @@ html.vt-theme::view-transition-old(root),html.vt-theme::view-transition-new(root
 :root[data-theme="toi"] .stage .tag-age{color:var(--stage)}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 :root[data-theme="toi"] .stage .btn-line{--lip:rgba(255,255,255,.14);background:rgba(255,255,255,.08);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.hero-cover,.story-cover{position:relative;display:block;border-radius:var(--r-l);overflow:hidden;aspect-ratio:2/3;background:#1B1D29;box-shadow:0 0 0 6px #fff,0 36px 70px -28px rgba(169,40,31,.5)}
-:root[data-theme="toi"] .hero-cover,:root[data-theme="toi"] .story-cover{box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.12)}
-.hero-cover{justify-self:end;width:min(100%,430px);rotate:2deg;transition:transform var(--t-slow) var(--spring),rotate var(--t-slow) var(--spring)}
-.hero-cover:hover{transform:translateY(-6px) scale(1.01);rotate:0deg}
-.hero-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.22) 50%,transparent 60%);transform:translateX(-100%);transition:transform .9s var(--ease)}
-.hero-cover:hover::after{transform:translateX(100%)}
-.hero-cover img,.story-cover img{width:100%;height:100%;object-fit:cover}
+.story-cover{position:relative;display:block;border-radius:var(--r-l);overflow:hidden;aspect-ratio:2/3;background:#1B1D29;box-shadow:0 0 0 6px #fff,0 36px 70px -28px rgba(169,40,31,.5)}
+:root[data-theme="toi"] .story-cover{box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.12)}
+.story-cover img{width:100%;height:100%;object-fit:cover}
 .story-top{padding:40px 0 72px}
 .crumbs{font-size:14.5px;color:var(--ink2);margin-bottom:14px}
 .crumbs a{font-weight:600;text-decoration:none;display:inline-block;padding:10px 0}.crumbs a:hover{color:var(--ink)}
@@ -185,26 +176,6 @@ a.is-now .chap-thumb{border-color:var(--main)}
 a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.is-now .chap-state::before{content:"▸"}
 
 /* Thẻ nhân vật (trang chủ): khung truyện màu riêng, nhân vật bước ra khỏi khung khi có ảnh tách nền */
-.ccards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 24px;padding-top:28px}
-.ccard{position:relative;display:grid;gap:14px;text-decoration:none;border-radius:var(--r)}
-.ccard-frame{position:relative;display:grid;place-items:center;aspect-ratio:5/4;border-radius:var(--r);background:var(--tone),radial-gradient(120% 90% at 30% 0%,color-mix(in srgb,var(--acc) 55%,#fff),var(--acc));border:2.5px solid var(--ink-line);box-shadow:6px 6px 0 var(--ink-line);overflow:hidden;rotate:-1deg;transition:rotate var(--t) var(--spring),transform var(--t) var(--spring),box-shadow var(--t)}
-.ccards li:nth-child(even) .ccard-frame{rotate:1deg}
-.ccard-frame>img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
-.ccard-frame b{font:800 72px/1 var(--head);color:#fff}
-.ccard-frame.has-cut{overflow:visible}
-.ccard-cut{position:absolute;left:50%;bottom:0;width:auto!important;height:128%!important;max-width:none;translate:-50% 0;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(0,0,0,.25));transition:transform var(--t) var(--spring);transform-origin:50% 100%}
-.ccard:hover .ccard-frame{rotate:0deg;transform:translateY(-4px)}
-.ccard:hover .ccard-cut{transform:scale(1.04) translateY(-4px)}
-.ccard:active .ccard-frame{transform:scale(.98)}
-.ccard-txt{display:grid;gap:2px;padding-right:56px}
-.ccard-txt strong{font-family:var(--head);font-size:26px;line-height:1.1}
-.ccard-txt small{color:var(--ink2);font-size:14px;line-height:1.4}
-.ccard-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.ccard-tags i{font-style:normal;font-size:12.5px;font-weight:600;padding:2px 10px;border-radius:999px;background:color-mix(in srgb,var(--acc) 14%,var(--card));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--acc) 30%,transparent)}
-.ccard-txt{position:relative}
-.ccard-go{position:absolute;right:0;top:0;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--acc);color:#fff;box-shadow:0 3px 0 color-mix(in srgb,var(--acc) 60%,#000);transition:transform var(--t) var(--spring)}
-.ccard-go svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
-.ccard:hover .ccard-go{transform:translateX(4px)}
 
 /* Hồ sơ nhân vật (trang truyện) */
 .prof-pick{display:flex;gap:10px;overflow-x:auto;padding:4px 4px 14px;margin:0 -4px 18px;scrollbar-width:none}.prof-pick::-webkit-scrollbar{display:none}
@@ -215,7 +186,13 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .prof-pick [aria-selected=true]{color:var(--ink)}
 .prof-pick [aria-selected=true] .prof-av{box-shadow:0 0 0 3px var(--card),0 0 0 6px var(--acc)}
 .prof-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);border-radius:var(--r-l);background:var(--card);border:2.5px solid var(--ink-line);box-shadow:8px 8px 0 var(--ink-line);overflow:visible;scroll-margin-top:90px;margin-bottom:28px}
-.js .prof-card:not(.on){display:none}
+/* có JS: các hồ sơ chồng trong một ô lưới, cao bằng hồ sơ cao nhất, đổi bằng mờ dần + trượt nhẹ (không giật, không nháy) */
+.js .prof-stack{display:grid}
+.js .prof-card{grid-area:1/1;margin-bottom:0;opacity:0;visibility:hidden;transform:translateY(10px) scale(.985);transition:opacity .3s var(--ease),transform .45s var(--ease),visibility 0s .45s}
+.js .prof-card.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s var(--ease) .06s,transform .5s var(--spring) .06s,visibility 0s}
+.js .prof-panes{display:grid}
+.js .prof-pane{grid-area:1/1;opacity:0;visibility:hidden;transform:translateX(8px);transition:opacity .25s var(--ease),transform .35s var(--ease),visibility 0s .35s}
+.js .prof-pane.on{opacity:1;visibility:visible;transform:none;transition:opacity .3s var(--ease) .05s,transform .4s var(--ease) .05s,visibility 0s}
 .prof-art{position:relative;display:grid;place-items:end center;min-height:420px;border-radius:calc(var(--r-l) - 3px) 0 0 calc(var(--r-l) - 3px);background:var(--tone),radial-gradient(120% 90% at 30% 0%,color-mix(in srgb,var(--acc) 55%,#fff),var(--acc));border-right:2.5px solid var(--ink-line);overflow:hidden}
 .prof-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
 .prof-art b{align-self:center;font:800 120px/1 var(--head);color:#fff}
@@ -232,50 +209,95 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .prof-tabs button:hover{color:var(--ink)}.prof-tabs button:active{transform:scale(.95)}
 .prof-tabs [aria-selected=true]{background:color-mix(in srgb,var(--acc) 18%,var(--card));color:var(--ink);box-shadow:inset 0 0 0 2px var(--acc)}
 .prof-pane p{font-size:17px;line-height:1.65;max-width:34em}
-.prof-pane+.prof-pane{margin-top:12px}
-.js .prof-pane+.prof-pane{margin-top:0}
-.js .prof-pane:not(.on){display:none}
+:root:not(.js) .prof-pane+.prof-pane{margin-top:12px}
+.prof-stack{margin-bottom:28px}
 .js .prof-h{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .prof-h{font-size:15px;margin-bottom:2px}
-.js .prof-card.on,.js .prof-pane.on{animation:pop .45s var(--spring)}
-@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.985)}}
 .sheet{margin:8px 0 0;border-radius:var(--r);overflow:hidden;box-shadow:inset 0 0 0 2px var(--line)}
 
-.how-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.how-list li{display:grid;align-content:start;gap:6px;padding:24px;border-radius:var(--r);background:var(--sky)}
-.how-list li:nth-child(2){background:var(--sun)}.how-list li:nth-child(3){background:var(--leaf)}
-.how-list b{font-family:var(--head);font-size:22px}
-.how-list span{color:var(--ink2);font-size:15.5px}
 
-/* ---------- Dấu ấn: nét gió (Gió Ngược) ---------- */
-/* Nét cọ gió: tự vẽ ra khi mở trang, nét mảnh trôi rất chậm. Cùng nét này làm gạch chân tiêu đề và thanh tiến độ trang đọc. */
-.wind{position:absolute;pointer-events:none;fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
-.wind path{stroke:url(#windG)}
-.wind .w1{stroke-width:9}.wind .w2{stroke-width:3.5;opacity:.7}.wind .w3{stroke-width:2.5;opacity:.5}
-.hero-txt,.story-txt{position:relative;isolation:isolate}
-.wind-hero{z-index:-1;left:-12%;top:12%;width:125%;height:auto}
-.story-txt .wind-hero{top:0}
-.story-txt .wind .w2{display:none} /* nét mảnh sẽ cắt ngang dòng giới thiệu */
-:root[data-theme="toi"] .wind path{opacity:.55}
-@media (prefers-reduced-motion:no-preference){
-  .wind path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s var(--ease) .25s forwards}
-  .wind .w2{animation-delay:.55s}.wind .w3{animation-delay:.8s}
-  @keyframes draw{to{stroke-dashoffset:0}}
-}
-/* gạch chân tiêu đề bằng nét gió nhỏ */
-.sec h2::after,.h-page::after{content:"";display:block;width:92px;height:14px;margin-top:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 14'%3E%3Cpath d='M3 9C20 2 36 2 51 8S78 13 89 4' fill='none' stroke='%23FF6B5E' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat}
+/* ---------- Dấu ấn của Nghĩa Toon: ngôn ngữ truyện tranh ---------- */
+/* Dùng được cho mọi truyện, mọi thể loại: khung có viền mực và rãnh (gutter), bong bóng thoại (như logo),
+   chấm lưới (halftone), gạch mực dưới tiêu đề. Màu riêng của từng truyện chỉ nằm trong trang truyện đó. */
+.sec h2::after,.h-page::after{content:"";display:block;width:56px;height:7px;margin-top:10px;background:var(--main);clip-path:polygon(0 45%,100% 0,97% 100%,3% 85%)} /* gạch mực: đầu nhọn, đuôi đậm */
 .center .h-page::after{margin-inline:auto}
 .policy h2::after{display:none}
-/* nhãn kiểu bong bóng thoại (logo cũng là bong bóng) */
-.kicker{position:relative}
-.kicker::after{content:"";position:absolute;left:20px;bottom:-6px;width:12px;height:12px;background:inherit;box-shadow:inset -1px -1px 0 var(--line);transform:rotate(45deg) skew(10deg,10deg);clip-path:polygon(100% 0,100% 100%,0 100%)}
+/* bong bóng thoại: viền mực, đuôi nhọn chéo xuống trái */
+.bubble{position:relative;display:inline-block;width:max-content;max-width:100%;margin:0 0 22px;padding:10px 20px 11px;border:2.5px solid var(--ink-line);border-radius:28px;background:var(--card);color:var(--ink);font:800 clamp(17px,1.8vw,21px)/1.25 var(--head);rotate:-1.5deg}
+.bubble::before,.bubble::after{content:"";position:absolute;left:30px;top:100%;border-style:solid;border-color:var(--ink-line) transparent transparent;border-width:16px 6px 0 10px}
+.bubble::after{left:33px;border-color:var(--card) transparent transparent;border-width:11px 4px 0 6px;margin-top:-1px}
+.bubble-sm{width:auto;max-width:88%;text-align:center;font-size:16px;margin:0;rotate:2deg}
+.badge-bubble{position:relative;display:inline-block;width:max-content;padding:3px 12px 4px;border-radius:999px 999px 999px 4px;background:var(--butter);color:#1A1D3A;font:800 14px/1.3 var(--head)}
 
-/* Hero khi đã có ảnh tách nền: khung truyện màu riêng, nhân vật bước ra khỏi khung */
-.hero-panel{position:relative;justify-self:end;display:block;width:min(100%,420px);aspect-ratio:4/5;margin-top:90px;border-radius:var(--r-l);text-decoration:none;--acc:#C8283A}
-.hero-panel-bg{position:absolute;inset:0;border-radius:inherit;background:radial-gradient(rgba(255,255,255,.2) 1.3px,transparent 1.8px) 0 0/12px 12px,radial-gradient(120% 90% at 30% 0%,color-mix(in srgb,var(--acc) 50%,#fff),var(--acc));box-shadow:inset 0 0 0 3px var(--ink-line),8px 8px 0 var(--ink-line);rotate:2deg;transition:rotate var(--t-slow) var(--spring)}
-.hero-cut{position:absolute;left:50%;bottom:0;height:126%;width:auto;max-width:none;translate:-50% 0;filter:drop-shadow(0 18px 24px rgba(0,0,0,.3));transform-origin:50% 100%;transition:transform var(--t-slow) var(--spring)}
-.hero-name{position:absolute;right:-10px;bottom:22px;padding:4px 16px 6px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 2px var(--ink-line),3px 3px 0 var(--ink-line);font:800 20px/1.2 var(--head);color:var(--ink);rotate:-4deg}
-.hero-panel:hover .hero-panel-bg{rotate:0deg}.hero-panel:hover .hero-cut{transform:scale(1.03)}
+/* Đầu trang chủ: một trang truyện ghép từ bốn khung, giữa các khung là rãnh trắng */
+.home-top{padding:28px 0 8px;background:radial-gradient(var(--tone-dot) 1.2px,transparent 1.7px) 0 0/14px 14px}
+.comic-page{display:grid;grid-template-columns:1.15fr .85fr 1fr;grid-template-areas:"intro intro feat" "cont genre feat";gap:14px}
+.cp{position:relative;border:2.5px solid var(--ink-line);border-radius:var(--r);background:var(--card);padding:24px;min-width:0}
+.cp-intro{grid-area:intro;padding:36px 36px 34px;background:radial-gradient(color-mix(in srgb,var(--butter) 55%,transparent) 1.6px,transparent 2.1px) 0 0/13px 13px,var(--sun)}
+:root[data-theme="toi"] .cp-intro{background:radial-gradient(rgba(255,214,107,.1) 1.4px,transparent 1.9px) 0 0/13px 13px,var(--card)}
+.cp-intro h1{font-size:clamp(40px,5.2vw,72px);line-height:.98;letter-spacing:-.02em;max-width:11em}
+.cp-lead{margin-top:16px;color:var(--ink2);font-size:18px;max-width:30em}
+.cp-feat{grid-area:feat;display:block;min-height:520px;padding:0;overflow:hidden;text-decoration:none;color:#fff;background:#1B1D29;box-shadow:6px 6px 0 var(--ink-line);transition:transform var(--t) var(--spring),box-shadow var(--t)}
+.cp-feat:hover{transform:translate(-2px,-3px);box-shadow:9px 9px 0 var(--ink-line)}
+.cp-feat:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink-line);transition-duration:.08s}
+.cp-feat-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:transform var(--t-slow) var(--ease)}
+.cp-feat:hover .cp-feat-img{transform:scale(1.04)}
+.cp-feat::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(10,11,16,.88))}
+.cp-feat-txt{position:absolute;left:20px;right:20px;bottom:20px;z-index:2;display:grid;justify-items:start;gap:4px}
+.cp-feat-txt strong{font:800 clamp(34px,3.6vw,48px)/1 var(--head);letter-spacing:-.015em}
+.cp-feat-txt small{font-size:15px;font-weight:600;opacity:.9;line-height:1.4}
+/* có ảnh nhân vật tách nền: nhân vật bước ra khỏi khung */
+.cp-feat.has-cut{overflow:visible}
+.cp-feat.has-cut .cp-feat-img{border-radius:calc(var(--r) - 3px);filter:saturate(.9) brightness(.8)}
+.cp-feat.has-cut::after{border-radius:0 0 calc(var(--r) - 3px) calc(var(--r) - 3px)}
+.cp-cut{position:absolute;z-index:1;left:50%;bottom:0;height:112%;width:auto;max-width:none;translate:-50% 0;filter:drop-shadow(0 12px 20px rgba(0,0,0,.35));pointer-events:none}
+.cp-cont{grid-area:cont;display:grid;align-content:start;justify-items:start;gap:8px}
+.cp-genre{grid-area:genre}
+.cp-h{font-size:24px}
+.cp-sub{color:var(--ink2);font-size:15px;margin-bottom:6px}
+.cp-link{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:15px;color:var(--ink2);text-underline-offset:3px}.cp-link:hover{color:var(--main)}
+.cp-genre .tags{margin:12px 0 0}
+.cp-genre .tags a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;text-decoration:none;color:inherit}
+.cp-genre .tags li{padding:2px 10px}
+
+/* Mới có tranh: dải khung chương (vuốt ngang trên điện thoại) */
+.fresh{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:20px 16px}
+.fresh a{display:grid;gap:10px;text-decoration:none;border-radius:var(--r)}
+.fresh .chap-thumb{aspect-ratio:3/4}
+.fresh a:hover .chap-thumb{transform:translateY(-4px) rotate(-1deg);border-color:var(--ink-line);box-shadow:5px 5px 0 var(--ink-line)}
+.fresh a:hover .chap-thumb img{transform:scale(1.06)}
+.fresh .chap-txt strong{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+
+/* Tất cả truyện: chip lọc thể loại và thẻ truyện */
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 24px}
+.filter button{min-height:44px;padding:0 18px;border:2px solid var(--line);border-radius:999px;background:var(--card);cursor:pointer;font-weight:700;font-size:15px;color:var(--ink2);transition:background-color var(--t-fast),color var(--t-fast),border-color var(--t-fast),transform var(--t) var(--spring)}
+.filter button:hover{color:var(--ink);border-color:color-mix(in srgb,var(--ink) 35%,transparent)}.filter button:active{transform:scale(.95)}
+.filter [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:28px 20px}
+.story-card{display:grid;gap:12px;text-decoration:none;border-radius:var(--r)}
+.story-card-cover{position:relative;display:block;aspect-ratio:2/3;border:2.5px solid var(--ink-line);border-radius:var(--r);overflow:hidden;background:var(--soft);box-shadow:5px 5px 0 var(--ink-line);transition:transform var(--t) var(--spring),box-shadow var(--t)}
+.story-card-cover img{width:100%;height:100%;object-fit:cover;transition:transform var(--t-slow) var(--ease)}
+.story-card-cover i{position:absolute;top:10px;right:10px;padding:1px 9px;border-radius:999px;background:#1A1D3A;color:#fff;font-style:normal;font-size:12.5px;font-weight:700}
+.story-card:hover .story-card-cover{transform:translate(-2px,-3px) rotate(-1deg);box-shadow:8px 8px 0 var(--ink-line)}
+.story-card:hover .story-card-cover img{transform:scale(1.05)}
+.story-card-txt{display:grid;gap:2px}
+.story-card-txt strong{font-family:var(--head);font-size:24px;line-height:1.15}
+.story-card-txt small{color:var(--ink2);font-size:14px;line-height:1.4}
+.story-soon{min-width:0;display:grid;place-items:center;aspect-ratio:2/3;border:2.5px dashed var(--line);border-radius:var(--r);background:radial-gradient(var(--tone-dot) 1.2px,transparent 1.7px) 0 0/12px 12px}
+.filter-empty{color:var(--ink2);margin-top:12px}
+.fresh-hook{margin-top:4px;color:var(--ink2);font-size:13.5px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* Đọc thử: một khung tranh thật kèm câu thoại trong bong bóng, bấm vào là đọc từ đúng khung đó */
+.teaser{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center}
+.teaser-panel{position:relative;display:block;aspect-ratio:4/5;border:2.5px solid var(--ink-line);border-radius:var(--r);box-shadow:6px 6px 0 var(--ink-line);text-decoration:none;transition:transform var(--t) var(--spring),box-shadow var(--t)}
+.teaser-panel img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:calc(var(--r) - 3px)}
+.teaser-panel:hover{transform:translate(-2px,-3px) rotate(-.5deg);box-shadow:9px 9px 0 var(--ink-line)}
+.teaser-line{position:absolute;left:-14px;top:22px;max-width:78%;width:auto;font-size:clamp(16px,1.7vw,20px);text-transform:uppercase;font-family:var(--talk);font-weight:400;letter-spacing:.02em;rotate:-2deg;background:#fff;color:#111318;border-color:#1A1D3A}
+.teaser-line::after{border-top-color:#fff}.teaser-line::before{border-top-color:#1A1D3A}
+.teaser-txt{display:grid;justify-items:start;gap:12px}
+.teaser-txt h2{font-size:clamp(28px,3.4vw,42px)}
+.teaser-txt .prose{margin-top:0}
+.teaser-txt .cta{margin-top:8px}
 
 /* ---------- Trang đọc ---------- */
 .is-reader{background:var(--strip)}
@@ -313,8 +335,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 /* thẻ cuối chương: các phần hiện lần lượt khi cuộn tới */
 .strip-end{padding:80px 20px 110px;text-align:center;display:grid;gap:16px;justify-items:center;line-height:1.5}
 .end-k{display:flex;align-items:center;gap:14px;font-weight:700;font-size:14.5px;color:var(--ink2)}
-.end-k::before,.end-k::after{content:"";width:46px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 12'%3E%3Cpath d='M2 8C11 2 19 2 26 6S39 10 44 4' fill='none' stroke='%23FF6B5E' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat}
-.end-k::after{transform:scaleX(-1)}
+.end-k::before,.end-k::after{content:"";width:28px;height:5px;border-radius:3px;background:var(--line)}
 .end-hook{font-family:var(--head);font-weight:700;font-size:clamp(24px,5cqw,34px);line-height:1.25;max-width:18em;text-wrap:balance}
 .end-next{display:grid;grid-template-columns:64px minmax(0,1fr) 24px;gap:16px;align-items:center;width:min(100%,480px);margin-top:10px;padding:10px 18px 10px 10px;border-radius:var(--r);background:var(--main);color:var(--on-main);text-decoration:none;text-align:left;box-shadow:0 5px 0 var(--main-d);transition:transform var(--t) var(--spring),box-shadow var(--t) var(--spring)}
 .end-next:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--main-d)}
@@ -341,12 +362,14 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .panel figcaption{position:absolute;inset:0;pointer-events:none;line-height:1.22;overflow:hidden}
 /* tâm bong bóng theo x trong kịch bản, nhưng kẹp vào giữa để bong bóng rộng nhất vẫn nằm trọn trong khung */
 .bb{left:clamp(30%,var(--x),70%)}
-.bb{position:absolute;transform:translate(-50%,-50%);max-width:52%;width:max-content;margin:0;padding:1em 1.5em;font-family:var(--talk);font-size:clamp(15px,2.75cqw,22px);line-height:1.18;text-transform:uppercase;letter-spacing:.02em;text-align:center;color:#111318;-webkit-text-stroke:.35px #111318;background:#F6F6F8;border:1.5px solid #2A2C33;border-radius:50%;text-wrap:balance;box-shadow:0 2px 0 rgba(0,0,0,.08)} /* bong bóng elip trắng xám, chữ in hoa viết tay đậm, như truyện chính hiệu */
-.bb-say::after{content:"";position:absolute;left:50%;width:.8em;height:.8em;background:#F6F6F8;border:1.5px solid #2A2C33;border-top:0;border-left:0;transform:translateX(-50%) rotate(45deg) skew(12deg,12deg)}
+.js .bb:not(.bb-narr){left:var(--x)}
+.bb-do .bb{scale:1!important;transition:none!important} /* có JS: bong bóng đặt đúng chỗ người nói, bubbles.js tự dịch thân cho vừa khung và giữ đuôi chỉ vào người nói */
+.bb{position:absolute;transform:translate(-50%,-50%);max-width:52%;width:max-content;margin:0;padding:1em 1.5em;font-family:var(--talk);font-size:clamp(13.5px,2.48cqw,19.8px);line-height:1.18;text-transform:uppercase;letter-spacing:.02em;text-align:center;color:#111318;-webkit-text-stroke:.35px #111318;background:#F6F6F8;border:1.5px solid #2A2C33;border-radius:50%;text-wrap:balance;box-shadow:0 2px 0 rgba(0,0,0,.08)} /* bong bóng elip trắng xám, chữ in hoa viết tay đậm, như truyện chính hiệu */
+.bb-say::after{content:"";position:absolute;left:calc(50% + var(--tx,0px));width:.8em;height:.8em;background:#F6F6F8;border:1.5px solid #2A2C33;border-top:0;border-left:0;transform:translateX(-50%) rotate(45deg) skew(12deg,12deg)}
 .bb-say.bb-t::after{bottom:-.47em}
 .bb-say.bb-b::after{top:-.47em;transform:translateX(-50%) rotate(225deg) skew(12deg,12deg)}
 
-.bb-shout{background:#fff;border-width:3px;border-radius:.4em;-webkit-text-stroke:0;font-family:var(--sfx);font-size:clamp(18px,3.5cqw,29px);letter-spacing:.04em;padding:.45em .9em;transform:translate(-50%,-50%) rotate(-2deg);box-shadow:5px 5px 0 #15171F}
+.bb-shout{background:#fff;border-width:3px;border-radius:.4em;-webkit-text-stroke:0;font-family:var(--sfx);font-size:clamp(16.2px,3.15cqw,26px);letter-spacing:.04em;padding:.45em .9em;transform:translate(-50%,-50%) rotate(-2deg);box-shadow:5px 5px 0 #15171F}
 /* lời dẫn: hộp chú thích nhỏ bám mép trên (y≈2) hoặc mép dưới (y≈98) của khung, không che giữa tranh */
 .bb.bb-narr{left:50%;max-width:72%;border:0;border-radius:4px;-webkit-text-stroke:0;background:rgba(16,18,26,.86);color:#fff;text-transform:none;text-align:left;font-family:var(--f);font-weight:600;font-size:clamp(12px,2cqw,15px);line-height:1.35;letter-spacing:0;padding:.45em .8em;border-left:3px solid var(--coral);box-shadow:none}
 .bb.bb-narr.bb-t{transform:translate(-50%,0)}.bb.bb-narr.bb-b{transform:translate(-50%,-100%)}
@@ -359,8 +382,8 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 
 /* khung cắt cận từ ảnh khung trước */
 .panel-crop{overflow:hidden}.panel-crop>img{position:absolute;max-width:none;height:auto}
-/* loại bong bóng theo PROMPT Phần 17: yell = chữ nhật méo viền run; inner = nội tâm, viền gai đen dày lan ra ngoài */
-.bb-yell{border-radius:6px 14px 5px 12px;border-width:3px;transform:translate(-50%,-50%) rotate(1.5deg);font-family:var(--sfx);letter-spacing:.04em;-webkit-text-stroke:0;font-size:clamp(17px,3.2cqw,26px)}
+/* loại bong bóng (docs/quy-trinh/2-kich-ban.md): yell = chữ nhật méo viền run; inner = nội tâm, viền gai đen dày lan ra ngoài */
+.bb-yell{border-radius:6px 14px 5px 12px;border-width:3px;transform:translate(-50%,-50%) rotate(1.5deg);font-family:var(--sfx);letter-spacing:.04em;-webkit-text-stroke:0;font-size:clamp(15.3px,2.88cqw,23.4px)}
 .bb-inner{isolation:isolate;background:#fff;border:0;padding:1.15em 1.6em}
 .bb-inner::before{content:"";position:absolute;inset:-.7em;z-index:-1;border-radius:50%;background:repeating-conic-gradient(#0B0C10 0 1.4deg,transparent 1.4deg 4deg);-webkit-mask:radial-gradient(closest-side,transparent 72%,#000 74%,#000 86%,transparent 100%);mask:radial-gradient(closest-side,transparent 72%,#000 74%,#000 86%,transparent 100%)}
 .bb-shout{isolation:isolate}
@@ -374,6 +397,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .toast button{min-height:44px;border:0;border-radius:999px;cursor:pointer;font-weight:700}
 .toast-go{padding:0 18px;background:var(--main);color:var(--on-main)}
 .toast-x{width:44px;background:transparent;font-size:22px;line-height:1;opacity:.7}.toast-x:hover{opacity:1}
+.toast::after{content:"";position:absolute;left:28px;bottom:100%;border-style:solid;border-color:transparent transparent var(--ink);border-width:0 6px 10px 10px} /* đuôi bong bóng */
 @keyframes toast-in{from{opacity:0;transform:translateY(-16px) scale(.96)}}
 
 /* ---------- Tủ truyện ---------- */
@@ -389,35 +413,31 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 @keyframes rise{from{opacity:0;transform:translateY(22px)}}
 @keyframes lift{from{opacity:0;transform:translateY(34px) scale(.96)}}
 @media (prefers-reduced-motion:no-preference){
-  .hero-txt>:not(.wind),.story-txt>:not(.wind){animation:rise .8s var(--ease) both}
-  .hero-txt>:nth-child(2),.story-txt>:nth-child(2){animation-delay:.06s}.hero-txt>:nth-child(3),.story-txt>:nth-child(3){animation-delay:.12s}
-  .hero-txt>:nth-child(4),.story-txt>:nth-child(4){animation-delay:.18s}.hero-txt>:nth-child(5),.story-txt>:nth-child(5){animation-delay:.24s}
-  .hero-txt>:nth-child(n+6),.story-txt>:nth-child(n+6){animation-delay:.3s}
-  .hero-cover,.story-cover{animation:lift 1s var(--ease) both .05s}
-  .hero-cover{animation:lift 1s var(--ease) both .05s,bob 6s ease-in-out 1.2s infinite}
-  @keyframes bob{50%{translate:0 -10px}}
+  .story-txt>*,.cp{animation:rise .8s var(--ease) both}
+  .cp:nth-child(2){animation-delay:.08s}.cp:nth-child(3){animation-delay:.16s}.cp:nth-child(4){animation-delay:.24s}
+  .story-txt>:nth-child(2){animation-delay:.06s}.story-txt>:nth-child(3){animation-delay:.12s}
+  .story-txt>:nth-child(4){animation-delay:.18s}.story-txt>:nth-child(5){animation-delay:.24s}
+  .story-txt>:nth-child(n+6){animation-delay:.3s}
+  .story-cover{animation:lift 1s var(--ease) both .05s}
   .stage-bg{animation:fadein 1.4s ease both}
   @keyframes fadein{from{opacity:0}}
   @supports (animation-timeline:view()){
-    .chaps li,.ccards li,.how-list li{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+    .chaps li,.fresh li,.stories li{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
   }
 }
 
 /* ---------- Màn hình vừa và nhỏ ---------- */
 @media (max-width:900px){
   body{font-size:16px}
-  .hero{padding:28px 0 56px}
   .story-top{padding:20px 0 52px}
-  .hero-in,.story-in{grid-template-columns:1fr;gap:28px}
-  .hero-cover{justify-self:center;width:min(72vw,320px);order:-1}
+  .story-in{grid-template-columns:1fr;gap:28px}
+  .comic-page{grid-template-columns:1fr 1fr;grid-template-areas:"intro intro" "feat cont" "feat genre"}
+  .cp-feat{min-height:440px}
+  .teaser{grid-template-columns:1fr;gap:28px}
+  .teaser-panel{width:min(100%,420px)}
   .story-cover{width:min(56vw,240px);justify-self:center}
-  .hero-panel{justify-self:center;width:min(68vw,320px);order:-1;margin-top:64px}
-  .wind-hero{left:-8%;top:30px;width:120%}
-  .story-txt .wind-hero{top:40px}
   .chaps{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .how-list{grid-template-columns:1fr}
-  .ccards{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .prof-card{grid-template-columns:1fr}
+    .prof-card{grid-template-columns:1fr}
   .prof-art{min-height:300px;border-radius:calc(var(--r-l) - 3px) calc(var(--r-l) - 3px) 0 0;border-right:0;border-bottom:2.5px solid var(--ink-line)}
   .prof-art.has-cut{min-height:280px;margin-top:40px}
   .sec{padding:48px 0}
@@ -441,16 +461,27 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
   .menu .menu-sub[aria-current=page]{background:transparent;color:var(--main)}
   .menu.open a{animation:rise .4s var(--ease) both}.menu.open a:nth-child(2){animation-delay:.04s}.menu.open a:nth-child(3){animation-delay:.08s}
   .foot-in{flex-direction:column;align-items:flex-start}
-  .hero h1{font-size:clamp(48px,13.5vw,68px)}
   .story-txt h1{font-size:clamp(44px,13vw,60px)}
-  .hero-short,.story-short,.prose{font-size:16.5px}
+  .story-short,.prose{font-size:16.5px}
   .cta .btn{flex:1 1 100%}
   .chaps{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+  .comic-page{grid-template-columns:1fr;grid-template-areas:"intro" "feat" "cont" "genre";gap:12px}
+  .home-top{padding-top:16px}
+  .cp-intro{padding:26px 22px 24px}
+  .cp-intro h1{font-size:clamp(36px,10.5vw,48px)}
+  .cp-lead{font-size:16.5px}
+  .cp-feat{min-height:0;aspect-ratio:4/5}
+  .cp-feat.has-cut{margin-top:48px}
+  .fresh{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding:4px 16px 12px;scroll-padding-inline:16px;scrollbar-width:none}
+  .fresh::-webkit-scrollbar{display:none}
+  .fresh li{flex:0 0 44%;min-width:0;scroll-snap-align:start}
+  .teaser-line{left:-6px;max-width:86%}
+  .stories{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+  .story-card-txt strong{font-size:20px}
+  .filter{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:2px 16px 6px;scrollbar-width:none}.filter::-webkit-scrollbar{display:none}
+  .filter button{flex:none}
   .chap-txt strong{font-size:17px}
   /* thẻ nhân vật: băng chuyền vuốt ngang, mỗi thẻ hít vào giữa */
-  .ccards{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding:36px 16px 16px;scroll-padding-inline:16px;scrollbar-width:none}
-  .ccards::-webkit-scrollbar{display:none}
-  .ccards li{flex:0 0 78%;scroll-snap-align:start}
   .prof-body{padding:22px 18px 22px}
   .prof-card{box-shadow:5px 5px 0 var(--ink-line)}
   .prof-tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:-18px;padding:2px 18px 4px;scrollbar-width:none}.prof-tabs::-webkit-scrollbar{display:none}

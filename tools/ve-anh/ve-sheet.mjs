@@ -1,4 +1,4 @@
-// Bước 2 (PROMPT Phần 7): in prompt vẽ character sheet cho mọi nhân vật, Codex lưu vào characters/<id>/default.png.
+// Vẽ bản mẫu nhân vật (docs/quy-trinh/3-ve-anh.md): in prompt vẽ character sheet cho mọi nhân vật, Codex lưu vào characters/<id>/default.png.
 // Chạy: node tools/ve-anh/ve-sheet.mjs | codex exec -s workspace-write -C . -i <ảnh mẫu nét> -i characters/_cu/design-a.png -i characters/_cu/design-b.png -
 import { existsSync } from 'node:fs';
 import { STYLE, AVOID, BIBLE } from './khoi.mjs';

@@ -13,8 +13,8 @@ $$('[data-theme-btn]').forEach((b) => b.addEventListener('click', () => {
   const r = b.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, R = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
   d.classList.add('vt-theme');
   const t = document.startViewTransition(() => apply(toi));
-  t.ready.then(() => d.animate({ clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${R}px at ${x}px ${y}px)`] }, { duration: 520, easing: 'cubic-bezier(.2,.8,.2,1)', pseudoElement: '::view-transition-new(root)' }));
-  t.finished.finally(() => d.classList.remove('vt-theme'));
+  t.ready.then(() => d.animate({ clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${R}px at ${x}px ${y}px)`] }, { duration: 520, easing: 'cubic-bezier(.2,.8,.2,1)', pseudoElement: '::view-transition-new(root)' })).catch(() => {}); // chuyển trang ngay giữa chừng thì hiệu ứng bị hủy, bỏ qua
+  t.finished.catch(() => {}).finally(() => d.classList.remove('vt-theme'));
 }));
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => { let t = null; try { t = localStorage.getItem('bt:theme'); } catch (_) {} if (!t) apply(e.matches); });
 
@@ -25,7 +25,8 @@ if (nb && menu) {
   const set = (o) => { nb.setAttribute('aria-expanded', o); nb.setAttribute('aria-label', o ? 'Đóng menu' : 'Mở menu'); menu.classList.toggle('open', o); if (o) $('a', menu)?.focus(); };
   nb.addEventListener('click', () => set(!isOpen()));
   menu.addEventListener('click', (e) => { if (e.target.closest('a')) set(false); });
-  document.addEventListener('click', (e) => { if (isOpen() && !e.target.closest('#menu,.nav-btn')) set(false); });
+  // chạm ra ngoài khi menu đang mở: chỉ đóng menu, không bấm nhầm vào link nằm bên dưới
+  document.addEventListener('click', (e) => { if (isOpen() && !e.target.closest('#menu,.nav-btn')) { e.preventDefault(); e.stopPropagation(); set(false); } }, true);
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && isOpen()) { set(false); nb.focus(); } });
 }
 
@@ -44,6 +45,19 @@ if (prof) {
   // Link #nv-<id> (từ thẻ nhân vật ở trang chủ): mở đúng hồ sơ rồi cuộn tới
   const fromHash = () => { const t = location.hash.startsWith('#nv-') && $(`[data-nv="${CSS.escape(location.hash.slice(4))}"]`, prof); if (t) { pick(t); t.scrollIntoView({ block: 'start' }); } };
   fromHash(); addEventListener('hashchange', fromHash);
+}
+
+// Trang chủ: lọc "Tất cả truyện" theo thể loại; chip thể loại ở đầu trang bấm vào thì lọc luôn và cuộn tới danh sách
+const filt = $('.filter');
+if (filt) {
+  const cards = $$('.stories [data-genres]'), empty = $('.filter-empty');
+  const pick = (g) => {
+    $$('[data-filter]', filt).forEach((b) => b.setAttribute('aria-pressed', b.dataset.filter === g));
+    let n = 0; cards.forEach((c) => { const on = !g || c.dataset.genres.split('|').includes(g); c.hidden = !on; n += on; });
+    if (empty) empty.hidden = n > 0;
+  };
+  filt.addEventListener('click', (e) => { const b = e.target.closest('[data-filter]'); if (b) pick(b.dataset.filter); });
+  $$('[data-genre-link]').forEach((a) => a.addEventListener('click', () => pick(a.dataset.genreLink)));
 }
 
 // Nút "Đọc tiếp chương N" khi đang đọc dở; dấu đã đọc và đang đọc trong danh sách chương

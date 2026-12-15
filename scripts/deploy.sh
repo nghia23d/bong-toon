@@ -7,6 +7,7 @@ OWNER=nghia23d
 REPO=bong-toon
 URL="https://github.com/$OWNER/$REPO.git"
 
+node tools/kiem-tra.mjs
 SITE_URL="https://$OWNER.github.io" BASE_PATH="/$REPO" npx astro build
 OUT=$(mktemp -d)
 if git clone -q --depth 1 --branch gh-pages "$URL" "$OUT" 2>/dev/null; then :; else

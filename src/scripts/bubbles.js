@@ -5,9 +5,18 @@ const hit = (a, b) => a.l < b.r && b.l < a.r && a.t < b.b + GAP && b.t < a.b + G
 
 function fix(cap) {
   const bs = [...cap.querySelectorAll('.bb')];
-  if (bs.length < 2) return;
-  bs.forEach((el) => (el.style.marginTop = ''));
-  const H = cap.getBoundingClientRect(), placed = [];
+  if (!bs.length) return;
+  cap.classList.add('bb-do'); // đo ở cỡ thật: hiệu ứng scale lúc chưa hiện làm lệch tâm
+  bs.forEach((el) => { el.style.marginTop = el.style.marginLeft = ''; el.style.removeProperty('--tx'); });
+  const H = cap.getBoundingClientRect(), placed = [], E = 6;
+  // tràn mép trái/phải: dịch thân bong bóng vào trong, đuôi dịch ngược lại để vẫn chỉ vào người nói
+  for (const el of bs) {
+    if (el.classList.contains('bb-narr')) continue;
+    const b = box(el), dx = b.l < H.left + E ? H.left + E - b.l : b.r > H.right - E ? H.right - E - b.r : 0;
+    if (!dx) continue;
+    const lim = el.offsetWidth / 2 - 18;
+    el.style.marginLeft = dx + 'px'; el.style.setProperty('--tx', Math.max(-lim, Math.min(lim, -dx)) + 'px');
+  }
   for (const el of bs) {
     let b = box(el), dy = 0;
     for (let guard = 0; guard < 6; guard++) {
@@ -22,12 +31,13 @@ function fix(cap) {
   const over = Math.max(...placed.map((p) => p.b)) - (H.bottom - GAP);
   const mid = H.top + H.height / 2;
   if (over > 0) bs.forEach((el, i) => { if (placed[i].b > mid) el.style.marginTop = (parseFloat(el.style.marginTop) || 0) - over + 'px'; });
+  cap.classList.remove('bb-do');
 }
 
 const caps = () => document.querySelectorAll('.panel figcaption');
-const run = () => caps().forEach(fix);
 if (caps().length) {
-  document.fonts?.ready.then(run);
-  addEventListener('load', run);
-  let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(run, 150); });
+  // bong bóng đổi cỡ (font tải xong, xoay màn hình, đổi bề rộng) thì căn lại đúng khung đó
+  const due = new Set(); let raf = 0;
+  const ro = new ResizeObserver((es) => { es.forEach((e) => due.add(e.target.closest('figcaption'))); if (!raf) raf = requestAnimationFrame(() => { raf = 0; due.forEach(fix); due.clear(); }); });
+  document.querySelectorAll('.panel figcaption .bb').forEach((b) => ro.observe(b));
 }

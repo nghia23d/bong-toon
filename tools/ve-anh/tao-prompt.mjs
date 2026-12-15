@@ -1,4 +1,4 @@
-// Ghép prompt vẽ một chương theo template PROMPT Phần 6 (STYLE + MOOD + Shot + Characters + Expression/action + Lighting/tint + Background + Technique + AVOID),
+// Ghép prompt vẽ một chương (docs/quy-trinh/3-ve-anh.md) (STYLE + MOOD + Shot + Characters + Expression/action + Lighting/tint + Background + Technique + AVOID),
 // từ chapters/chXX/script.json, characters/<id>/bible.json, world.json. In ra stdout cho Codex CLI. Khung đã có ảnh hoặc là khung "reuse" thì bỏ qua.
 // Chạy: node tools/ve-anh/tao-prompt.mjs <số chương>
 import { existsSync, readFileSync } from 'node:fs';

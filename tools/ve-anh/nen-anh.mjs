@@ -1,4 +1,4 @@
-// Hậu kỳ + nén ảnh (PROMPT Phần 10): chapters/chXX/out/NN.png → public/truyen/gio-nguoc/XX/NN.webp, ghi kích thước và màu nền chờ vào src/data/anh.json.
+// Hậu kỳ + nén ảnh (docs/quy-trinh/3-ve-anh.md): chapters/chXX/out/NN.png → public/truyen/gio-nguoc/XX/NN.webp, ghi kích thước và màu nền chờ vào src/data/anh.json.
 //   grain đơn sắc ~5% (mood E: ~12% và giảm bão hòa) · mood A, D: tăng tương phản, kéo vùng tối về gần đen · mood B, C: tăng nhẹ bão hòa · không làm mịn, không blur.
 // Ảnh chung: bìa, ảnh chia sẻ, logo (tools/ve-anh/ref/), bản mẫu nhân vật (characters/<id>/default.png).
 // Chạy: node tools/ve-anh/nen-anh.mjs   (thêm --lai để làm lại ảnh đã có)

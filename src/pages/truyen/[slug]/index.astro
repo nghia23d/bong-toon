@@ -3,7 +3,6 @@
 import Base from '../../../layouts/Base.astro';
 import ChapterList from '../../../components/ChapterList.astro';
 import CharProfiles from '../../../components/CharProfiles.astro';
-import Wind from '../../../components/Wind.astro';
 import { SITE } from '../../../config.mjs';
 import { STORIES, chapUrl, asset } from '../../../data/index.js';
 export const getStaticPaths = () => STORIES.map((s) => ({ params: { slug: s.slug }, props: { s } }));
@@ -17,7 +16,6 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.t
     <div class="wrap story-in">
       <div class="story-cover">{cover ? <img src={cover} alt={`Bìa truyện ${s.title}`} width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}</div>
       <div class="story-txt">
-        <Wind class="wind-hero" />
         <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <span>{s.title}</span></nav>
         <h1>{s.title}</h1>
         <p class="hero-tag">{s.tagline}</p>
