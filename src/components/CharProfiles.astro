@@ -1,0 +1,33 @@
+---
+// Hồ sơ nhân vật: chọn nhân vật ở hàng trên, mỗi hồ sơ có màu riêng, ảnh bước ra khỏi khung và các thẻ Ngoại hình / Tính cách / Muốn gì / Sợ gì / Giọng nói.
+// Không có JS thì mọi hồ sơ và mọi mục đều hiện; có JS (lớp .js) thì chỉ hiện mục đang chọn (app.js đổi lớp .on).
+import { castInfo } from './cast.js';
+const { s } = Astro.props;
+const F = [['look', 'Ngoại hình'], ['trait', 'Tính cách'], ['want', 'Muốn gì'], ['fear', 'Sợ gì'], ['voice', 'Giọng nói']];
+---
+<div class="prof" data-prof>
+  <div class="prof-pick" role="tablist" aria-label="Chọn nhân vật">
+    {s.cast.map((c, i) => { const k = castInfo(s.slug, c); return (
+      <button type="button" role="tab" id={`tab-${c.id}`} aria-selected={i === 0 ? 'true' : 'false'} aria-controls={`nv-${c.id}`} tabindex={i === 0 ? 0 : -1} style={`--acc:${k.acc}`} data-nv={c.id}>
+        <span class="prof-av">{k.pic ? <img src={k.pic} alt="" width="300" height="400" loading="lazy" decoding="async"> : <b>{c.name[0]}</b>}</span>
+        <span>{c.name}</span>
+      </button>); })}
+  </div>
+  {s.cast.map((c, i) => { const k = castInfo(s.slug, c); return (
+    <article class={`prof-card${i === 0 ? ' on' : ''}`} id={`nv-${c.id}`} role="tabpanel" aria-labelledby={`tab-${c.id}`} style={`--acc:${k.acc}`}>
+      <div class={`prof-art${k.cut ? ' has-cut' : ''}`} aria-hidden="true">
+        {k.cut ? <img class="prof-cut" src={k.cut} alt="" width="1024" height="1536" loading="lazy" decoding="async">
+          : k.pic ? <img src={k.pic} alt="" width="300" height="400" loading="lazy" decoding="async"> : <b>{c.name[0]}</b>}
+      </div>
+      <div class="prof-body">
+        <p class="prof-aka">{k.aka}</p>
+        <h3>{c.name}</h3>
+        {k.age && <p class="prof-age">{k.age}</p>}
+        {k.tags.length > 0 && <ul class="tags">{k.tags.map((t) => <li>{t}</li>)}</ul>}
+        <div class="prof-tabs" role="tablist" aria-label={`Hồ sơ ${c.name}`}>
+          {F.map(([f, label], j) => <button type="button" role="tab" id={`t-${c.id}-${f}`} aria-selected={j === 0 ? 'true' : 'false'} aria-controls={`p-${c.id}-${f}`} tabindex={j === 0 ? 0 : -1}>{label}</button>)}
+        </div>
+        {F.map(([f, label], j) => <div class={`prof-pane${j === 0 ? ' on' : ''}`} id={`p-${c.id}-${f}`} role="tabpanel" aria-labelledby={`t-${c.id}-${f}`}><h4 class="prof-h">{label}</h4><p>{c[f]}</p></div>)}
+      </div>
+    </article>); })}
+</div>

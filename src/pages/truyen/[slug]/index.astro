@@ -2,6 +2,8 @@
 // Trang truyện: bìa, mô tả ngắn và dài, thể loại, nút đọc, danh sách chương, bản mẫu nhân vật.
 import Base from '../../../layouts/Base.astro';
 import ChapterList from '../../../components/ChapterList.astro';
+import CharProfiles from '../../../components/CharProfiles.astro';
+import Wind from '../../../components/Wind.astro';
 import { SITE } from '../../../config.mjs';
 import { STORIES, chapUrl, asset } from '../../../data/index.js';
 export const getStaticPaths = () => STORIES.map((s) => ({ params: { slug: s.slug }, props: { s } }));
@@ -12,6 +14,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.t
 <Base page="truyen" type="article" title={`${s.title}: đọc truyện tranh trọn bộ ${s.chapters.length} chương`} description={`${s.short} Đọc miễn phí trọn bộ trên ${SITE.name}.`.slice(0, 158)} image={cover || undefined} ld={[ld]} crumbs={[{ name: s.title, url: `/truyen/${s.slug}/` }]}>
   <section class="story-top stage">
     {cover && <img class="stage-bg" src={cover} alt="" width="800" height="1200" aria-hidden="true">}
+    <Wind class="wind-hero" />
     <div class="wrap story-in">
       <div class="story-cover">{cover ? <img src={cover} alt={`Bìa truyện ${s.title}`} width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}</div>
       <div class="story-txt">
@@ -37,7 +40,6 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.t
     <div class="wrap narrow">
       <h2>Cốt truyện</h2>
       {s.long.map((p) => <p class="prose">{p}</p>)}
-      <p class="note">{s.art}.</p>
     </div>
   </section>
 
@@ -50,16 +52,9 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.t
 
   <section class="sec" id="nhan-vat">
     <div class="wrap">
-      <div class="sec-head"><h2>Bản mẫu nhân vật</h2><p>Mỗi nhân vật có một bản mẫu cố định: ngoại hình, tính cách, điều họ muốn, điều họ sợ và cách họ nói. Mọi khung tranh và mọi câu thoại đều bám theo bản này.</p></div>
+      <div class="sec-head"><h2>Hồ sơ nhân vật</h2><p>Chọn một người để xem họ là ai, muốn gì, sợ gì và nói năng ra sao.</p></div>
+      <CharProfiles s={s} />
       {sheet && <figure class="sheet"><img src={sheet} alt="Bản mẫu dàn nhân vật chính đứng cạnh nhau" width="1500" height="1000" loading="lazy"></figure>}
-      <ul class="cast">
-        {s.cast.map((c) => { const im = asset(`/truyen/${s.slug}/nv/${c.id}.webp`); return (
-          <li class="cast-card" id={`nv-${c.id}`}>
-            <span class="cast-pic">{im ? <img src={im} alt={`Bản mẫu nhân vật ${c.name}`} width="300" height="400" loading="lazy"> : <b>{c.name[0]}</b>}</span>
-            <div class="cast-head"><h3>{c.name}</h3><p class="cast-role">{c.role}</p></div>
-            <dl><dt>Ngoại hình</dt><dd>{c.look}</dd><dt>Tính cách</dt><dd>{c.trait}</dd><dt>Muốn gì</dt><dd>{c.want}</dd><dt>Sợ gì</dt><dd>{c.fear}</dd><dt>Giọng nói</dt><dd>{c.voice}</dd></dl>
-          </li>); })}
-      </ul>
     </div>
   </section>
 </Base>

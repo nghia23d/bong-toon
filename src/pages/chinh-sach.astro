@@ -1,0 +1,26 @@
+---
+// Chính sách & quyền riêng tư: nguồn gốc nội dung và tranh, dữ liệu lưu trên máy, quảng cáo/theo dõi, bản quyền.
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config.mjs';
+---
+<Base page="chinh-sach" title="Chính sách & quyền riêng tư" description={`${SITE.name} lưu gì trên máy bạn, tranh được vẽ thế nào, và vài điều về bản quyền.`} crumbs={[{ name: 'Chính sách & quyền riêng tư', url: '/chinh-sach/' }]}>
+  <section class="sec"><div class="wrap narrow policy">
+    <h1 class="h-page">Chính sách & quyền riêng tư</h1>
+    <p class="prose">Ngắn gọn, dễ đọc. Cập nhật lần cuối: 16/12/2026.</p>
+
+    <h2>Nội dung và tranh</h2>
+    <p class="prose">Truyện, nhân vật và kịch bản trên {SITE.name} do nhóm tự viết. Tranh được vẽ bằng công cụ AI, theo kịch bản và bản mẫu nhân vật của nhóm. Mỗi khung đều được nhóm xem lại, chọn lọc và biên tập trước khi đăng. Lời thoại là chữ thật đặt trên tranh, không nằm trong ảnh.</p>
+
+    <h2>Dữ liệu của bạn</h2>
+    <p class="prose">Bạn không cần tài khoản. Chương đang đọc dở, chương đã đọc, tủ truyện và lựa chọn sáng hay tối được lưu ngay trên máy bạn (localStorage của trình duyệt). Những dữ liệu này không gửi đi đâu cả. Xóa dữ liệu trình duyệt hoặc đổi máy thì chúng mất theo.</p>
+
+    <h2>Không quảng cáo, không theo dõi</h2>
+    <p class="prose">Hiện web không chạy quảng cáo, không dùng công cụ thống kê, không đặt cookie theo dõi. Nếu sau này có thay đổi, trang này sẽ ghi rõ trước.</p>
+
+    <h2>Bản quyền</h2>
+    <p class="prose">Truyện, tranh và nhân vật thuộc về {SITE.name}. Vui lòng không sao chép hay đăng lại ở nơi khác khi chưa được đồng ý. Chia sẻ đường dẫn thì cứ thoải mái.</p>
+
+    <h2>Liên hệ</h2>
+    <p class="prose">Liên hệ qua trang của nhóm.</p>
+  </div></section>
+</Base>

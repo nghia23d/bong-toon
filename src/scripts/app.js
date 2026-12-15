@@ -29,6 +29,23 @@ if (nb && menu) {
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && isOpen()) { set(false); nb.focus(); } });
 }
 
+// Hồ sơ nhân vật (trang truyện): thẻ chọn nhân vật và thẻ mục trong từng hồ sơ, theo chuẩn tab (← → Home End).
+const prof = $('[data-prof]');
+if (prof) {
+  const pick = (tab) => { // chọn một tab trong tablist của nó, hiện bảng tương ứng
+    $$('[role=tab]', tab.parentElement).forEach((t) => { const on = t === tab; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; document.getElementById(t.getAttribute('aria-controls'))?.classList.toggle('on', on); });
+  };
+  prof.addEventListener('click', (e) => { const t = e.target.closest('[role=tab]'); if (t) pick(t); });
+  prof.addEventListener('keydown', (e) => {
+    const t = e.target.closest('[role=tab]'); if (!t) return;
+    const all = $$('[role=tab]', t.parentElement), i = all.indexOf(t), n = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: all.length - 1 }[e.key];
+    if (n === undefined) return; e.preventDefault(); const to = all[(n + all.length) % all.length]; pick(to); to.focus();
+  });
+  // Link #nv-<id> (từ thẻ nhân vật ở trang chủ): mở đúng hồ sơ rồi cuộn tới
+  const fromHash = () => { const t = location.hash.startsWith('#nv-') && $(`[data-nv="${CSS.escape(location.hash.slice(4))}"]`, prof); if (t) { pick(t); t.scrollIntoView({ block: 'start' }); } };
+  fromHash(); addEventListener('hashchange', fromHash);
+}
+
 // Nút "Đọc tiếp chương N" khi đang đọc dở; dấu đã đọc và đang đọc trong danh sách chương
 const R = reads();
 $$('[data-continue]').forEach((a) => { const r = R[a.dataset.continue]; if (!r?.ch) return; a.setAttribute('href', a.getAttribute('href').replace(/chuong-\d+\/$/, `chuong-${r.ch}/`)); a.textContent = `Đọc tiếp chương ${r.ch}`; });

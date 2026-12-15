@@ -1,0 +1,11 @@
+---
+// Nét gió: dấu ấn của Nghĩa Toon (truyện Gió Ngược). Một nét cọ dày cuộn xoáy ở cuối và một nét mảnh bay theo.
+// Chỉ là SVG, tự vẽ ra khi mở trang (CSS .wind), không cần thư viện.
+const { class: cls = '' } = Astro.props;
+---
+<svg class={`wind ${cls}`} viewBox="0 0 600 120" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="windG" x1="0" x2="1"><stop offset="0" style="stop-color:var(--coral);stop-opacity:0"/><stop offset=".35" style="stop-color:var(--coral)"/><stop offset="1" style="stop-color:var(--butter)"/></linearGradient></defs>
+  <path class="w1" pathLength="1" d="M6 84C90 44 170 42 240 70S382 106 452 68C500 42 556 44 566 72C572 92 542 102 528 86C518 72 538 58 552 66"/>
+  <path class="w2" pathLength="1" d="M70 104C160 82 240 96 322 98S468 86 522 96"/>
+  <path class="w3" pathLength="1" d="M150 30C220 14 290 22 350 34"/>
+</svg>

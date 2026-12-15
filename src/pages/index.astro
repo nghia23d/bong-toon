@@ -1,13 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
 import ChapterList from '../components/ChapterList.astro';
+import CastCards from '../components/CastCards.astro';
+import Wind from '../components/Wind.astro';
+import { castInfo } from '../components/cast.js';
 import { SITE } from '../config.mjs';
 import { STORIES, chapUrl, asset } from '../data/index.js';
-const s = STORIES[0], cover = asset(`/truyen/${s.slug}/bia.webp`);
+const s = STORIES[0], cover = asset(`/truyen/${s.slug}/bia.webp`), hero = s.cast[0] && castInfo(s.slug, s.cast[0]);
 ---
 <Base page="home" title={`${SITE.name}: đọc truyện tranh cuộn dọc tiếng Việt`} description={SITE.description} image={cover || undefined}>
   <section class="hero stage">
     {cover && <img class="stage-bg" src={cover} alt="" width="800" height="1200" aria-hidden="true">}
+    <Wind class="wind-hero" />
     <div class="wrap hero-in">
       <div class="hero-txt">
         <p class="kicker">Truyện nổi bật, {s.status.toLowerCase()}</p>
@@ -20,9 +24,17 @@ const s = STORIES[0], cover = asset(`/truyen/${s.slug}/bia.webp`);
           <a class="btn btn-line" href={`/truyen/${s.slug}/`}>Giới thiệu truyện</a>
         </div>
       </div>
-      <a class="hero-cover" href={`/truyen/${s.slug}/`} aria-label={`Trang truyện ${s.title}`}>
-        {cover ? <img src={cover} alt={`Bìa truyện ${s.title}: Vy đứng trên phong đao giữa trời Vân Đô`} width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}
-      </a>
+      {hero?.cut ? (
+        <a class="hero-panel" href={`/truyen/${s.slug}/`} aria-label={`Trang truyện ${s.title}`} style={`--acc:${hero.acc}`}>
+          <span class="hero-panel-bg" aria-hidden="true"></span>
+          <img class="hero-cut" src={hero.cut} alt={`${s.cast[0].name}, nhân vật chính của ${s.title}`} width="1024" height="1536" fetchpriority="high">
+          <span class="hero-name" aria-hidden="true">{s.cast[0].name}</span>
+        </a>
+      ) : (
+        <a class="hero-cover" href={`/truyen/${s.slug}/`} aria-label={`Trang truyện ${s.title}`}>
+          {cover ? <img src={cover} alt={`Bìa truyện ${s.title}: Vy đứng trên phong đao giữa trời Vân Đô`} width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}
+        </a>
+      )}
     </div>
   </section>
 
@@ -36,10 +48,7 @@ const s = STORIES[0], cover = asset(`/truyen/${s.slug}/bia.webp`);
   <section class="sec sec-soft" id="nhan-vat">
     <div class="wrap">
       <div class="sec-head"><h2>Gặp dàn nhân vật</h2><p>Năm con người và một con cáo gió, bị một phong thư kéo lên tầng chín Tháp Phong.</p></div>
-      <ul class="cast-row">
-        {s.cast.map((c) => { const im = asset(`/truyen/${s.slug}/nv/${c.id}.webp`); return (
-          <li><a href={`/truyen/${s.slug}/#nv-${c.id}`}><span class="cast-pic">{im ? <img src={im} alt={`Nhân vật ${c.name}`} width="300" height="400" loading="lazy"> : <b>{c.name[0]}</b>}</span><strong>{c.name}</strong><small>{c.role}</small></a></li>); })}
-      </ul>
+      <CastCards s={s} />
     </div>
   </section>
 
@@ -47,7 +56,7 @@ const s = STORIES[0], cover = asset(`/truyen/${s.slug}/bia.webp`);
     <div class="wrap how">
       <div class="sec-head"><h2>Đọc kiểu {SITE.name}</h2></div>
       <ul class="how-list">
-        <li><b>Cuộn một mạch</b><span>Khung nối khung theo chiều dọc, không lật trang, không quảng cáo chen giữa.</span></li>
+        <li><b>Không lật trang</b><span>Khung nối khung theo chiều dọc, không quảng cáo chen giữa.</span></li>
         <li><b>Nhớ chỗ đọc dở</b><span>Tắt máy rồi mở lại vẫn về đúng khung. Không cần tạo tài khoản.</span></li>
         <li><b>Chữ luôn nét</b><span>Lời thoại là chữ thật đặt trên tranh, phóng to thu nhỏ vẫn rõ dấu tiếng Việt.</span></li>
       </ul>

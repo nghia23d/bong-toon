@@ -27,7 +27,7 @@ if (strip) {
   const hide = (h) => { if (h === hidden) return; hidden = h; bars.forEach((b) => b.classList.toggle('hide', h)); };
   const onScroll = () => {
     tick = 0; const y = scrollY, p = pos();
-    prog.style.transform = `scaleX(${p})`;
+    prog.style.setProperty('--p', p); // nét gió tiến độ tự vẽ dài ra theo chỗ đang đọc
     if (Math.abs(y - last) > 6) { hide(y > last && y > 200 && p < 0.98); last = y; } // cuộn xuống: ẩn thanh cho thoáng; cuộn lên hoặc gần hết chương: hiện lại
     fab.classList.toggle('top', y < 400);
     clearTimeout(saveT); saveT = setTimeout(() => saveRead(slug, ch, +p.toFixed(3), p > 0.9), 250);

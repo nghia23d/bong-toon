@@ -1,7 +1,8 @@
 // Thông tin chung của web, sửa ở đây thì mọi trang tự cập nhật.
 export const SITE = {
   name: 'Nghĩa Toon',
-  slogan: 'Truyện tranh cuộn dọc, đọc một mạch.',
+  slogan: 'Một chương nữa thôi… rồi ngủ.',
+  lead: 'Truyện tranh cuộn dọc tiếng Việt, đọc miễn phí.',
   description: 'Nghĩa Toon là web đọc truyện tranh cuộn dọc (webtoon) tiếng Việt: truyện gốc, đọc miễn phí, mượt trên điện thoại và máy tính.',
   url: 'https://nghia23d.github.io', // đổi thành tên miền thật khi có (canonical, sitemap, ảnh chia sẻ)
   lang: 'vi',
@@ -11,5 +12,10 @@ export const NAV = [
   { id: 'truyen', href: '/truyen/gio-nguoc/', label: 'Gió Ngược' },
   { id: 'tu', href: '/tu-truyen/', label: 'Tủ truyện' },
 ];
+// Trang phụ, hiện nhỏ ở cuối menu điện thoại và chân trang
+export const NAV_SUB = [{ href: '/chinh-sach/', label: 'Chính sách & quyền riêng tư' }];
+// Màu riêng của từng nhân vật (thẻ nhân vật, hồ sơ nhân vật). Thêm truyện mới thì thêm id ở đây.
+export const ACCENT = { vy: '#C8283A', sam: '#2B3A8C', khoa: '#B07A3A', batu: '#3F3A78', tran: '#4A4E57', loc: '#39D0E0' };
+
 // Mã bản dựng: ghi vào <html data-build> và /version.json; app.js so hai số này để báo "Có bản mới".
 export const BUILD = Date.now().toString(36);
