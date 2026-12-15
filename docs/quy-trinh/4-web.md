@@ -20,7 +20,7 @@ src/data/index.js              STORIES (tự gom các <slug>.json, đọc chươ
 src/data/anh.json              Do nen-anh.mjs ghi: [rộng, cao, màu chủ đạo] từng ảnh. Không sửa tay.
 src/layouts/Base.astro         Khung trang + SEO. Prop style = màu / kiểu chữ riêng của truyện (chỉ trang truyện và trang đọc).
 src/components/                Header (menu + nút tìm + hộp tìm nhanh), Footer, StoryCard, Rail (hàng vuốt ngang), ChapterList, CharProfiles…
-src/pages/index.astro                    Trang chủ: lời chào + ô tìm, Đề cử, Đọc tiếp, Mới cập nhật, Theo thể loại, Đọc thử, Tất cả truyện.
+src/pages/index.astro                    Trang chủ: lời chào + ô tìm, Đề cử, Đọc tiếp, Theo thể loại, Đọc thử, Tất cả truyện.
 src/pages/truyen/index.astro             Khám phá: tìm + lọc (thể loại, tình trạng, xuất xứ, độ tuổi) + sắp xếp.
 src/pages/truyen/[slug]/index.astro      Trang truyện (có ô đánh giá khi bật SITE.api).
 src/pages/truyen/[slug]/[chap].astro     Trang đọc.

@@ -30,7 +30,7 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 
 ## Chủ dự án (Nghĩa) thích / không thích
 
-- Thích: nhất quán hơn hết; mobile first rồi PC kỹ như nhau; menu hamburger; thanh tiến độ thẳng mảnh; chuyển cảnh mềm; nội dung hấp dẫn (chương mới, đọc thử, nổi bật); chương 20–25 khung; nhân vật có ngoại hình và tính cách riêng, nhìn là biết; làm tới đâu deploy tới đó; 8–9/10 là đạt.
+- Thích: nhất quán hơn hết; mobile first rồi PC kỹ như nhau; menu hamburger; thanh tiến độ thẳng mảnh; chuyển cảnh mềm; nội dung hấp dẫn nhưng trang chủ gọn (đề cử, đọc thử; bỏ mục "Mới cập nhật", không cần sâu vậy); chương 20–25 khung; nhân vật có ngoại hình và tính cách riêng, nhìn là biết; làm tới đâu deploy tới đó; 8–9/10 là đạt.
 - Không thích: điều hướng dưới đáy, số % tiến độ, họa tiết riêng của một truyện làm chữ ký cho cả web, slogan sáo, mục liệt kê tính năng cơ bản, ảnh rối nhiều chi tiết, nhân vật "AI" chung chung, bong bóng to.
 
 ## Quy trình

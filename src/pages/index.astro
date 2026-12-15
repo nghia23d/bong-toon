@@ -1,16 +1,14 @@
 ---
 // Trang chủ của nền tảng: lời chào + ô tìm, một truyện đề cử (gọn, không chiếm nửa màn hình), rồi các hàng khám phá
-// tự dài ra theo số truyện: Đọc tiếp (lịch sử trên máy), Mới cập nhật, Theo thể loại, Đọc thử, Tất cả truyện.
+// tự dài ra theo số truyện: Đọc tiếp (lịch sử trên máy), Theo thể loại, Đọc thử, Tất cả truyện.
 import Base from '../layouts/Base.astro';
 import StoryCard from '../components/StoryCard.astro';
 import Rail from '../components/Rail.astro';
 import { SITE } from '../config.mjs';
-import { STORIES, chapUrl, storyUrl, panelImg, chapThumb, brief } from '../data/index.js';
+import { STORIES, chapUrl, storyUrl, panelImg, brief } from '../data/index.js';
 const stories = STORIES;
 const feat = stories.find((s) => s.featured) || stories[0];
 const genres = [...new Set(stories.flatMap((s) => s.genres))].map((g) => ({ g, n: stories.filter((s) => s.genres.includes(g)).length })).sort((a, b) => b.n - a.n);
-// "Mới cập nhật": chương đã có tranh; truyện cập nhật gần nhất trước, trong một truyện chương sau đứng trước
-const fresh = stories.flatMap((s) => s.chapters.map((c) => ({ s, c, im: chapThumb(s.slug, c.n) })).filter((x) => x.im).reverse()).slice(0, 12);
 // "Đọc thử": một khung có ảnh và một câu thoại đủ dài, gần giữa chương 1 của truyện đề cử
 const c1 = feat?.chapters[0], mid = (c1?.panels.length || 0) / 2;
 const tease = c1?.panels.map((p, i) => ({ i, im: !p.reuse && panelImg(feat.slug, c1.n, i), line: p.b.find((b) => b[0] !== 'narr' && b[3].length >= 20)?.[3] }))
@@ -55,19 +53,6 @@ const genreUrl = (g) => `/truyen/?the-loai=${encodeURIComponent(g)}`;
       <Rail label="Truyện đang đọc dở" id="doc-tiep-list" />
     </div>
   </section>
-
-  {fresh.length > 0 && <section class="sec sec-row" id="moi" aria-labelledby="moi-h">
-    <div class="wrap">
-      <div class="row-head"><h2 id="moi-h">Mới cập nhật</h2><p>Chương vừa có tranh, mới nhất đứng trước.</p></div>
-      <Rail label="Chương mới cập nhật">
-        {fresh.map(({ s, c, im }) => (
-          <li><a class="chap-card" href={chapUrl(s.slug, c.n)}>
-            <span class="chap-thumb"><img src={im.src} alt="" width={im.w} height={im.h} loading="lazy" decoding="async"></span>
-            <span class="chap-txt"><small class="chap-of">{s.title}</small><strong>Chương {c.n}: {c.title}</strong>{c.hook && <span class="chap-hook">{c.hook}</span>}</span>
-          </a></li>))}
-      </Rail>
-    </div>
-  </section>}
 
   {genres.length > 0 && <section class="sec sec-row" id="the-loai" aria-labelledby="the-loai-h">
     <div class="wrap">
