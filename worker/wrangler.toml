@@ -1,0 +1,18 @@
+# Cloudflare Worker đếm lượt xem + đánh giá cho Nghĩa Toon. Hướng dẫn: README.md cùng thư mục.
+name = "nghia-toon-stats"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Trang được phép gọi (cách nhau dấu phẩy, không có "/" cuối). localhost và 127.0.0.1 luôn được phép.
+ORIGINS = "https://nghia23d.github.io"
+# Danh sách truyện của web để từ chối slug / chương không có thật. Đổi khi đổi tên miền.
+SITE_INDEX = "https://nghia23d.github.io/bong-toon/tim.json"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nghia-toon-stats"
+database_id = "DIEN_ID_SAU_KHI_TAO" # bước 3 trong README.md
+
+[triggers]
+crons = ["17 20 * * *"] # 3:17 sáng giờ Việt Nam: xóa dấu "đã xem" cũ

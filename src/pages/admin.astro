@@ -1,0 +1,86 @@
+---
+// /admin/: bảng điều khiển nội bộ (noindex, không có trong menu, không có trong sitemap). Không có khóa bí mật nào ở đây:
+// mọi số liệu tính từ dữ liệu trong repo lúc build (khung, ảnh đã vẽ từ anh.json), lượt xem / đánh giá lấy từ Worker công khai.
+import Base from '../layouts/Base.astro';
+import { SITE, BUILD } from '../config.mjs';
+import { STORIES, panelImg, asset, storyUrl, chapUrl } from '../data/index.js';
+const rows = STORIES.map((s) => {
+  const ch = s.chapters.map((c) => {
+    const need = c.panels.map((p, i) => (p.reuse ? null : i)).filter((i) => i !== null), drawn = need.filter((i) => panelImg(s.slug, c.n, i)).length;
+    return { n: c.n, title: c.title, panels: c.panels.length, bubbles: c.panels.reduce((t, p) => t + p.b.length, 0), need: need.length, drawn };
+  });
+  const sum = (k) => ch.reduce((t, c) => t + c[k], 0);
+  return { s, ch, panels: sum('panels'), need: sum('need'), drawn: sum('drawn'), pics: s.cast.filter((c) => asset(`/truyen/${s.slug}/nv/${c.id}.webp`)).length };
+});
+const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
+const built = new Date(parseInt(BUILD, 36)).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', dateStyle: 'short', timeStyle: 'short' });
+---
+<Base page="admin" title="Bảng điều khiển" description="Trang nội bộ." noindex>
+  <section class="sec adm">
+    <div class="wrap">
+      <div class="adm-head">
+        <div>
+          <h1 class="h-page">Bảng điều khiển</h1>
+          <p class="prose">Trang nội bộ, không có trong menu. Bản dựng lúc {built} đã qua bước kiểm tra nhất quán (<code>npm run check</code> chạy trước mỗi lần build, có lỗi thì build dừng).</p>
+        </div>
+        <div class="cta">
+          <a class="btn btn-main" href={SITE.cms} target="_blank" rel="noopener">Sửa nội dung (Pages CMS)</a>
+          <a class="btn btn-line" href="/truyen/">Xem trang Khám phá</a>
+        </div>
+      </div>
+
+      <ul class="adm-cards">
+        <li><b>{STORIES.length}</b><span>truyện đang hiện</span></li>
+        <li><b>{STORIES.reduce((t, s) => t + s.chapters.length, 0)}</b><span>chương</span></li>
+        <li><b>{rows.reduce((t, r) => t + r.panels, 0)}</b><span>khung</span></li>
+        <li><b>{rows.reduce((t, r) => t + r.drawn, 0)}/{rows.reduce((t, r) => t + r.need, 0)}</b><span>ảnh đã vẽ / cần vẽ</span></li>
+      </ul>
+
+      {!SITE.api && <p class="adm-note">Lượt xem và đánh giá đang tắt, web không hiện số nào. Muốn bật: làm theo <code>worker/README.md</code> (dựng Cloudflare Worker, khoảng 10 phút), rồi điền địa chỉ vào <code>SITE.api</code> trong <code>src/config.mjs</code> và build lại.</p>}
+
+      {rows.map(({ s, ch, panels, need, drawn, pics }) => (
+        <article class="adm-story" data-stat-slug={s.slug}>
+          <header class="adm-story-head">
+            {s.cover ? <img src={s.cover} alt="" width="80" height="120" loading="lazy"> : <span class="ph">Chưa có bìa</span>}
+            <div>
+              <h2><a href={storyUrl(s.slug)}>{s.title}</a></h2>
+              <p>{s.status}, {s.chapters.length} chương, {panels} khung. Cập nhật {s.updated || 'chưa ghi'}.</p>
+              <p>Bìa {s.cover ? 'có' : 'chưa có'}. Ảnh nhân vật {pics}/{s.cast.length}.</p>
+              <div class="adm-bar" role="img" aria-label={`Đã vẽ ${drawn} trên ${need} ảnh`}><i style={`width:${pct(drawn, need)}%`}></i></div>
+              <p>Đã vẽ {drawn}/{need} ảnh ({pct(drawn, need)}%).<span class="adm-stat" data-sv={s.slug} hidden></span></p>
+            </div>
+          </header>
+          {ch.length ? <div class="adm-scroll"><table class="adm-table">
+            <thead><tr><th scope="col">Chương</th><th scope="col">Khung</th><th scope="col">Lời thoại</th><th scope="col">Ảnh đã vẽ</th>{SITE.api && <th scope="col">Lượt xem</th>}</tr></thead>
+            <tbody>{ch.map((c) => (
+              <tr class={c.drawn < c.need ? 'is-todo' : undefined}>
+                <th scope="row"><a href={chapUrl(s.slug, c.n)}>{c.n}. {c.title}</a></th>
+                <td>{c.panels}</td><td>{c.bubbles}</td>
+                <td><span class="adm-mini" aria-hidden="true"><i style={`width:${pct(c.drawn, c.need)}%`}></i></span>{c.drawn}/{c.need}</td>
+                {SITE.api && <td data-cv={c.n}>–</td>}
+              </tr>))}
+            </tbody>
+          </table></div> : <p class="adm-note">Chưa có chương nào. Kịch bản đặt ở <code>truyen/{s.slug}/chapters/chXX/script.json</code>.</p>}
+        </article>))}
+
+      <details class="adm-help">
+        <summary>Thêm truyện, sửa nội dung, kiểm tra</summary>
+        <ul class="prose">
+          <li>Thêm truyện: tạo <code>src/data/&lt;slug&gt;.json</code> cùng dạng <code>gio-nguoc.json</code>; đặt <code>"draft": true</code> khi chưa muốn hiện.</li>
+          <li>Pages CMS sửa được: thông tin + nhân vật (<code>src/data/*.json</code>), lời thoại từng khung (<code>script.json</code>), thuật ngữ (<code>glossary.json</code>). Mỗi lần lưu là một commit.</li>
+          <li>Sau khi sửa: kéo về máy, chạy <code>npm run build</code> (tự kiểm tra từ cấm, người nói, khuôn kịch bản), rồi <code>npm run deploy</code>.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+  <script>
+    // Lượt xem / đánh giá từng truyện và từng chương (stats.js lấy từ Worker rồi phát sự kiện bt:stats)
+    import { compact } from '../scripts/stats.js';
+    const fill = (S: Record<string, any>) => document.querySelectorAll<HTMLElement>('[data-stat-slug]').forEach((a) => {
+      const s = S[a.dataset.statSlug!]; if (!s) return;
+      const sv = a.querySelector<HTMLElement>('[data-sv]')!; sv.textContent = ` ${compact(s.views)} lượt xem, ${s.rating_count ? `${String(s.rating_avg).replace('.', ',')} sao từ ${s.rating_count} lượt chấm` : 'chưa có đánh giá'}.`; sv.hidden = false;
+      a.querySelectorAll<HTMLElement>('[data-cv]').forEach((td) => { td.textContent = compact(s.chapters?.[td.dataset.cv!] || 0); });
+    });
+    if ((window as any).btStats) fill((window as any).btStats); else document.addEventListener('bt:stats', (e) => fill((e as CustomEvent).detail));
+  </script>
+</Base>

@@ -1,0 +1,13 @@
+---
+// Hàng vuốt ngang (Đọc tiếp, Mới cập nhật…): thẻ sau ló ra một phần để biết còn nữa, thanh nhỏ bên dưới cho biết đang ở đâu.
+// Máy có chuột thì có thêm nút lùi / tiếp. app.js gắn sự kiện qua [data-rail].
+const { label, id } = Astro.props;
+---
+<div class="rail" data-rail>
+  <ol class="rail-track" aria-label={label} id={id}><slot /></ol>
+  <div class="rail-ctl">
+    <button class="ic-btn rail-btn" type="button" data-dir="-1" aria-label="Lùi lại" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+    <span class="rail-bar" aria-hidden="true"><i></i></span>
+    <button class="ic-btn rail-btn" type="button" data-dir="1" aria-label="Xem tiếp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+</div>

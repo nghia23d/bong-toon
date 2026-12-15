@@ -1,4 +1,5 @@
-// Chạy ở mọi trang: đổi sáng/tối, nút "Đọc tiếp", dấu chương đã đọc, lưu tủ truyện, trang tủ truyện.
+// Chạy ở mọi trang: đổi sáng/tối, menu, hồ sơ nhân vật, hàng vuốt ngang, nút "Đọc tiếp" + hàng Đọc tiếp, dấu chương đã đọc, tủ truyện, báo bản mới.
+// Tìm kiếm ở search.js, lượt xem / đánh giá ở stats.js.
 import { reads, shelf, toggleShelf } from './store.js';
 const d = document.documentElement, B = d.dataset.base || '', $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const keep = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
@@ -47,24 +48,42 @@ if (prof) {
   fromHash(); addEventListener('hashchange', fromHash);
 }
 
-// Trang chủ: lọc "Tất cả truyện" theo thể loại; chip thể loại ở đầu trang bấm vào thì lọc luôn và cuộn tới danh sách
-const filt = $('.filter');
-if (filt) {
-  const cards = $$('.stories [data-genres]'), empty = $('.filter-empty');
-  const pick = (g) => {
-    $$('[data-filter]', filt).forEach((b) => b.setAttribute('aria-pressed', b.dataset.filter === g));
-    let n = 0; cards.forEach((c) => { const on = !g || c.dataset.genres.split('|').includes(g); c.hidden = !on; n += on; });
-    if (empty) empty.hidden = n > 0;
+// Hàng vuốt ngang (Rail.astro): thanh nhỏ cho biết đang ở đâu, nút lùi / tiếp (máy có chuột), mờ mép khi còn thẻ phía sau
+const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rail = (r) => {
+  const tr = $('.rail-track', r), [prev, next] = $$('.rail-btn', r);
+  const upd = () => {
+    const max = tr.scrollWidth - tr.clientWidth, x = tr.scrollLeft;
+    r.classList.toggle('is-flat', max < 4); r.classList.toggle('at-start', x < 4); r.classList.toggle('at-end', x > max - 4);
+    r.style.setProperty('--rw', Math.min(1, tr.clientWidth / Math.max(1, tr.scrollWidth))); r.style.setProperty('--rx', max > 0 ? x / max : 0);
+    prev.disabled = x < 4; next.disabled = x > max - 4;
   };
-  filt.addEventListener('click', (e) => { const b = e.target.closest('[data-filter]'); if (b) pick(b.dataset.filter); });
-  $$('[data-genre-link]').forEach((a) => a.addEventListener('click', () => pick(a.dataset.genreLink)));
-}
+  [prev, next].forEach((b) => b.addEventListener('click', () => tr.scrollBy({ left: +b.dataset.dir * tr.clientWidth * 0.85, behavior: calm() ? 'auto' : 'smooth' })));
+  tr.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true });
+  new ResizeObserver(upd).observe(tr); upd();
+};
 
 // Nút "Đọc tiếp chương N" khi đang đọc dở; dấu đã đọc và đang đọc trong danh sách chương
 const R = reads();
 $$('[data-continue]').forEach((a) => { const r = R[a.dataset.continue]; if (!r?.ch) return; a.setAttribute('href', a.getAttribute('href').replace(/chuong-\d+\/$/, `chuong-${r.ch}/`)); a.textContent = `Đọc tiếp chương ${r.ch}`; });
 $$('[data-chaps]').forEach((ol) => { const r = R[ol.dataset.chaps]; if (!r) return;
   $$('a[data-ch]', ol).forEach((a) => { const n = +a.dataset.ch; if (r.done?.includes(n)) { a.classList.add('is-read'); a.setAttribute('aria-label', `${a.textContent.trim()} (đã đọc)`); } else if (n === r.ch) a.classList.add('is-now'); }); });
+
+// Trang chủ: hàng "Đọc tiếp" từ lịch sử đọc trên máy (chỗ đã giữ sẵn nhờ <html data-reads>, xem Base.astro)
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const dt = $('#doc-tiep');
+if (dt) {
+  const S = JSON.parse(dt.dataset.stories), list = Object.entries(R).map(([slug, r]) => ({ s: S.find((x) => x.slug === slug), r })).filter((x) => x.s && x.s.total).sort((a, b) => (b.r.at || 0) - (a.r.at || 0));
+  $('#doc-tiep-list').innerHTML = list.map(({ s, r }) => {
+    const c = s.chaps.find((x) => x.n === r.ch) || s.chaps[0], done = r.done?.length || 0;
+    return `<li><a class="cont-card" href="${B + c.url}"><span class="cont-cover">${s.cover ? `<img src="${B + s.cover}" alt="" width="800" height="1200" loading="lazy" decoding="async">` : ''}</span><span class="cont-txt"><small>${esc(s.title)}</small><strong>Chương ${c.n}: ${esc(c.title)}</strong><span class="shelf-bar" role="img" aria-label="Đã đọc ${done} trên ${s.total} chương"><i style="width:${Math.round(done / s.total * 100)}%"></i></span><small>Đã đọc ${done}/${s.total} chương</small></span></a></li>`;
+  }).join('');
+  dt.classList.toggle('is-on', list.length > 0);
+  if (!list.length) d.removeAttribute('data-reads');
+}
+$$('[data-rail]').forEach(rail);
+// Hàng chip cuộn ngang ([data-fade]): mờ mép phải chỉ khi còn chip phía sau
+$$('[data-fade]').forEach((el) => { const upd = () => el.classList.toggle('at-end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4); el.addEventListener('scroll', upd, { passive: true }); new ResizeObserver(upd).observe(el); upd(); });
 
 // Lưu vào tủ truyện
 $$('[data-save]').forEach((b) => { const slug = b.dataset.save, show = (on) => { b.setAttribute('aria-pressed', on); b.textContent = on ? 'Đã lưu vào tủ ✓' : 'Lưu vào tủ truyện'; }; show(shelf().includes(slug)); b.addEventListener('click', () => show(toggleShelf(slug))); });
@@ -73,13 +92,12 @@ $$('[data-save]').forEach((b) => { const slug = b.dataset.save, show = (on) => {
 const box = $('#shelf');
 if (box) {
   const S = JSON.parse(box.dataset.stories), saved = shelf(), list = S.filter((s) => saved.includes(s.slug) || R[s.slug]);
-  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   box.innerHTML = list.length ? list.map((s) => {
     const r = R[s.slug], done = r?.done?.length || 0, cur = r?.ch && s.chaps.find((c) => c.n === r.ch);
     return `<article class="shelf-card">${s.cover ? `<img src="${B + s.cover}" alt="" width="110" height="165" loading="lazy">` : '<span class="ph"></span>'}<div><h2><a href="${B + s.url}" style="text-decoration:none">${esc(s.title)}</a></h2><p>${esc(s.tagline)}</p>
-      <div class="shelf-bar" role="img" aria-label="Đã đọc ${done} trên ${s.total} chương"><i style="width:${Math.round(done / s.total * 100)}%"></i></div><p>Đã đọc ${done}/${s.total} chương${cur ? ` · đang ở chương ${cur.n}: ${esc(cur.title)}` : ''}</p>
-      <div class="cta"><a class="btn btn-main" href="${B + (cur ? cur.url : s.chaps[0].url)}">${cur ? `Đọc tiếp chương ${cur.n}` : 'Đọc từ chương 1'}</a></div></div></article>`;
-  }).join('') : `<p class="prose">Tủ còn trống. Mở một truyện rồi bấm “Lưu vào tủ truyện”, hoặc cứ đọc, web sẽ tự nhớ.</p><div class="cta"><a class="btn btn-main" href="${B}/">Xem truyện</a></div>`;
+      <div class="shelf-bar" role="img" aria-label="Đã đọc ${done} trên ${s.total} chương"><i style="width:${s.total ? Math.round(done / s.total * 100) : 0}%"></i></div><p>Đã đọc ${done}/${s.total} chương${cur ? `, đang ở chương ${cur.n}: ${esc(cur.title)}` : ''}</p>
+      <div class="cta">${s.total ? `<a class="btn btn-main" href="${B + (cur ? cur.url : s.chaps[0].url)}">${cur ? `Đọc tiếp chương ${cur.n}` : 'Đọc từ chương 1'}</a>` : `<a class="btn btn-line" href="${B + s.url}">Xem trang truyện</a>`}</div></div></article>`;
+  }).join('') : `<p class="prose">Tủ còn trống. Mở một truyện rồi bấm “Lưu vào tủ truyện”, hoặc cứ đọc, web sẽ tự nhớ.</p><div class="cta"><a class="btn btn-main" href="${B}/truyen/">Khám phá truyện</a></div>`;
 }
 
 // Có bản mới: so mã bản dựng của trang với /version.json khi mở trang, khi quay lại tab và mỗi 5 phút.

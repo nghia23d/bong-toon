@@ -32,7 +32,8 @@ truyen/<slug>/           Dữ liệu các truyện sau, cùng bộ file + truyen
 tools/ve-anh/            Script ghép prompt, gọi Codex vẽ, hậu kỳ ảnh. Truyện khác truyện gốc: thêm TRUYEN=<slug> trước lệnh.
 tools/ve-anh/goi/        Gói thể loại bản máy đọc (STYLE/MOOD/AVOID/ROLE/MAU).
 tools/kiem-tra.mjs       Kiểm tra nhất quán mọi truyện (npm run check).
-src/                     Mã web. public/truyen/<slug>/ là ảnh đã nén.
+src/                     Mã web. public/truyen/<slug>/ là ảnh đã nén. Thông tin truyện trên web: src/data/<slug>.json.
+worker/, .pages.yml      Lượt xem + đánh giá (Cloudflare Worker, tùy chọn) và cấu hình Pages CMS. Xem quy-trinh/4-web.md.
 logs/                    Log vẽ, chi phí (cost.csv).
 ```
 

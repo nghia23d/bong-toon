@@ -30,5 +30,5 @@ const prefixBase = {
 export default defineConfig({
   site: process.env.SITE_URL || SITE.url,
   base,
-  integrations: [sitemap({ filter: (page) => !page.includes('/404') && !page.includes('/tu-truyen') && !page.includes('version.json') }), prefixBase],
+  integrations: [sitemap({ filter: (page) => !/\/(404|tu-truyen|admin)\b|\.json/.test(page) }), prefixBase],
 });

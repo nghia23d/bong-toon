@@ -1,0 +1,55 @@
+---
+// Khám phá: mọi truyện, tìm theo tên / tác giả / thể loại / nhân vật (gỡ dấu), lọc theo thể loại, tình trạng, xuất xứ, độ tuổi, và sắp xếp.
+// Lọc chạy ngay trên trình duyệt (search.js), trạng thái ghi lên địa chỉ (?q=&the-loai=…) để gửi link được. Không có JS thì hiện đủ danh sách.
+import Base from '../../layouts/Base.astro';
+import StoryCard from '../../components/StoryCard.astro';
+import { SITE, FILTERS } from '../../config.mjs';
+import { STORIES, haystack } from '../../data/index.js';
+const stories = STORIES;
+const genres = [...new Set(stories.flatMap((s) => s.genres))].sort((a, b) => a.localeCompare(b, 'vi'));
+const opts = (k) => [...new Set([...FILTERS[k], ...stories.map((s) => s[k]).filter(Boolean)])];
+const SEL = [['tinh-trang', 'status', 'Tình trạng'], ['xuat-xu', 'origin', 'Xuất xứ'], ['tuoi', 'age', 'Độ tuổi']];
+---
+<Base page="kham-pha" title="Khám phá truyện tranh: tìm theo tên, thể loại, nhân vật" description={`Mọi truyện trên ${SITE.name}: tìm theo tên, tác giả, thể loại hoặc tên nhân vật, lọc theo tình trạng, xuất xứ, độ tuổi.`} crumbs={[{ name: 'Khám phá', url: '/truyen/' }]}>
+  <section class="sec kp" id="kham-pha">
+    <div class="wrap">
+      <div class="kp-head">
+        <h1 class="h-page">Khám phá</h1>
+        <p class="prose">{stories.length} truyện, tìm theo tên, thể loại hoặc tên nhân vật.</p>
+      </div>
+
+      <div class="kp-tools" data-kp>
+        <div class="find find-lg">
+          <label class="sr" for="kp-q">Tìm truyện</label>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <input id="kp-q" type="search" placeholder="Tên truyện, tác giả, nhân vật…" autocomplete="off" enterkeyhint="search">
+        </div>
+        <div class="filter" role="group" aria-label="Thể loại" data-fade>
+          <button type="button" aria-pressed="true" data-genre="">Tất cả</button>
+          {genres.map((g) => <button type="button" aria-pressed="false" data-genre={g}>{g}</button>)}
+        </div>
+        <div class="kp-sel">
+          {SEL.map(([id, k, label]) => <label class="pick"><span>{label}</span><select id={`kp-${id}`} data-key={k}><option value="">Tất cả</option>{opts(k).map((v) => <option>{v}</option>)}</select></label>)}
+          <label class="pick"><span>Sắp xếp</span><select id="kp-sap-xep">
+            <option value="moi">Mới cập nhật</option>
+            <option value="xem" hidden disabled>Xem nhiều</option>
+            <option value="sao" hidden disabled>Đánh giá cao</option>
+            <option value="ten">Tên A–Z</option>
+            <option value="chuong">Nhiều chương</option>
+          </select></label>
+        </div>
+        <p class="kp-count"><span id="kp-count" aria-live="polite">{stories.length} truyện</span><button class="kp-reset" type="button" hidden>Xóa bộ lọc</button></p>
+      </div>
+
+      <ul class="stories" id="kp-list">
+        {stories.map((s, i) => <li data-find={haystack(s)} data-genres={s.genres.join('|')} data-status={s.status} data-origin={s.origin} data-age={s.age} data-updated={s.updated} data-title={s.title} data-chaps={s.chapters.length} data-slug={s.slug}><StoryCard s={s} eager={i < 4} /></li>)}
+      </ul>
+      <div class="kp-empty" id="kp-empty" hidden>
+        <img src="/assets/logo.webp" alt="" width="72" height="72">
+        <h2>Chưa có truyện khớp</h2>
+        <p id="kp-empty-why">Thử bỏ bớt bộ lọc hoặc gõ từ khác.</p>
+        <button class="btn btn-main" type="button" data-kp-clear>Xóa bộ lọc, xem mọi truyện</button>
+      </div>
+    </div>
+  </section>
+</Base>

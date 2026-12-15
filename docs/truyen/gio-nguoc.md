@@ -50,12 +50,14 @@ Từ cấm và từ thay: `glossary.json → _cam` (`npm run check` tự bắt).
 | 9 | Giao tận tay | 10 | 9 |
 | 10 | Gió về | 10 | 10 |
 
-Tiến độ vẽ thật: xem `chapters/chXX/out/` và `logs/cost.csv`.
+Đã vẽ đủ 116/116 ảnh (16/12/2026). Số lượt vẽ từng chương: `logs/cost.csv`.
 
 ## Điểm đã chấm (Codex)
 
 - Logic cốt truyện: 5 → khoảng 8 sau khi vá.
 - Lời thoại (16/12/2026): 7,5 → 8,5 → 8,5 (vòng 3 chỉ còn lỗi vặt, đã sửa). Góp ý bỏ qua: "Gọi ngươi là Lốc nhé" (sai giọng Vy).
+- Tranh 10 chương (16/12/2026): 8/10 (nhất quán 8, nét 9, sạch 9, kể chuyện 7). Hai khung bị nêu (6.05 Trấn không mũ, 10.08 Trấn cầm mũ) là cố ý: hồi tưởng dùng phiên bản `tre`, cảnh trà quán là cử chỉ hạ mình.
+- Vị trí bong bóng: soát bằng mắt từng khung có thoại chương 1–10, sửa khoảng 30 bong bóng sai người nói.
 
 ## File dữ liệu
 
@@ -63,6 +65,7 @@ Tiến độ vẽ thật: xem `chapters/chXX/out/` và `logs/cost.csv`.
 
 ## Việc còn dở
 
-- Vẽ xong chương 6–10.
-- Vẽ lại bìa (`tools/ve-anh/ref/bia.png` còn nét bóng bẩy kiểu cũ) và ảnh chân dung nhân vật theo nét mới.
+- Vẽ lại bìa và chân dung nhân vật theo nét mới (`node tools/ve-anh/ve-bia.mjs --bia | codex …`).
+- Ảnh nhân vật tách nền (`characters/_cutout/<id>.png`) cho hiệu ứng "bước ra khỏi khung": chưa có.
+- Kể chuyện bằng hình mới 7/10: chương đang 10–18 khung, ngắn so với chuẩn mới 20–25. Muốn kéo dài phải đổi cách đặt tên ảnh (đang theo số thứ tự khung) trước khi chèn khung.
 - Phần hai: kéo dài mỗi chương lên 25–40 khung (chèn khung, dùng `reuse`), móc ở 10.10: một dấu sáp lạ nữa.

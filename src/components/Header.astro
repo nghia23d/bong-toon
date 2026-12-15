@@ -4,7 +4,7 @@ import ThemeBtn from './ThemeBtn.astro';
 import { NAV, NAV_SUB, SITE } from '../config.mjs';
 const { page } = Astro.props;
 // Biểu tượng cho từng mục trong menu điện thoại, theo id trong NAV
-const ICON = { home: 'M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z', truyen: 'M5 4h9a5 5 0 0 1 5 5v11H10a5 5 0 0 1-5-5zM9 9h6M9 13h4', tu: 'M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z' };
+const ICON = { home: 'M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z', 'kham-pha': 'M4.5 4.5h6v6h-6zM13.5 4.5h6v6h-6zM4.5 13.5h6v6h-6zM13.5 13.5h6v6h-6z', tu: 'M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z' };
 ---
 <header class="top" id="top">
   <div class="wrap top-in">
@@ -13,7 +13,19 @@ const ICON = { home: 'M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z'
       {NAV.map((n) => <a href={n.href} aria-current={n.id === page ? 'page' : undefined}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={ICON[n.id]} /></svg><span>{n.label}</span></a>)}
       {NAV_SUB.map((n) => <a class="menu-sub" href={n.href} aria-current={page === 'chinh-sach' ? 'page' : undefined}>{n.label}</a>)}
     </nav>
+    <a class="ic-btn srch-btn" href="/truyen/" data-srch-open aria-label="Tìm truyện" title="Tìm truyện (phím /)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
     <ThemeBtn />
     <button class="ic-btn nav-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Mở menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg></button>
   </div>
 </header>
+<!-- Tìm nhanh: mở từ nút kính lúp (không có JS thì nút là link sang trang Khám phá). Gõ là có kết quả (dữ liệu /tim.json), Enter mở trang Khám phá. -->
+<dialog class="srch" id="srch" aria-labelledby="srch-h">
+  <h2 class="sr" id="srch-h">Tìm truyện</h2>
+  <form class="srch-box" action="/truyen/" method="get" role="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+    <label class="sr" for="srch-q">Tên truyện, thể loại, tác giả hoặc nhân vật</label>
+    <input id="srch-q" name="q" type="search" placeholder="Tên truyện, thể loại, nhân vật…" autocomplete="off" enterkeyhint="search">
+    <button class="srch-x" type="button" data-srch-close>Đóng</button>
+  </form>
+  <div class="srch-out" id="srch-out" aria-live="polite"></div>
+</dialog>

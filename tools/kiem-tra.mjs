@@ -1,10 +1,11 @@
 // Kiểm tra nhất quán chữ trước khi build/deploy. Chạy: node tools/kiem-tra.mjs  (lỗi thì thoát mã 1)
 // 1) từ cấm trong glossary._cam ở lời thoại + src/data/<truyện>.js · 2) người nói có trong characters/ hoặc danh sách vai phụ
-// 3) bong bóng ≤ 20 chữ, khung ≤ 3 bong bóng · 4) CAST trên web khớp characters/<id>/bible.json
+// 3) bong bóng ≤ 20 chữ, khung ≤ 3 bong bóng · 4) cast trên web (src/data/<slug>.json) có characters/<id>/bible.json
+// 5) script.json đúng khuôn (sửa bằng Pages CMS có thể làm hỏng: thiếu mảng, reuse rỗng, loại bong bóng lạ)
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 const loi = [], CAMS = {};
 const truyen = ['.', ...(existsSync('truyen') ? readdirSync('truyen').filter((d) => existsSync(`truyen/${d}/truyen.json`)).map((d) => `truyen/${d}`) : [])];
-const NV_ALL = new Set();
+const NV_ALL = new Set(), TYPES = ['say', 'shout', 'yell', 'inner', 'narr', 'sms'];
 for (const R of truyen) {
   const P = R === '.' ? '' : R + '/', META = existsSync(`${P}truyen.json`) ? JSON.parse(readFileSync(`${P}truyen.json`, 'utf8')) : {};
   if (!existsSync(`${P}chapters`)) continue;
@@ -15,11 +16,16 @@ for (const R of truyen) {
   const cam = (where, t) => { for (const [cu, moi] of Object.entries(CAM)) if (t.toLowerCase().includes(cu.toLowerCase())) loi.push(`${where}: "${cu}" → dùng "${moi}"`); };
   for (const d of readdirSync(`${P}chapters`).filter((d) => /^ch\d+$/.test(d)).sort()) {
     const s = JSON.parse(readFileSync(`${P}chapters/${d}/script.json`, 'utf8')), tag = `${META.slug || 'gio-nguoc'} ${d}`;
-    cam(`${tag} tên chương`, s.title);
+    cam(`${tag} tên chương`, s.title); if (s.hook) cam(`${tag} câu móc`, s.hook);
+    if (!Number.isInteger(s.n) || typeof s.title !== 'string' || !Array.isArray(s.panels)) { loi.push(`${tag}: thiếu n / title / panels`); continue; }
     s.panels.forEach((p, i) => {
       const k = `${tag}.${i + 1}`;
+      if (!['cast', 'dialogue', 'sfx'].every((f) => Array.isArray(p[f]))) { loi.push(`${k}: cast / dialogue / sfx phải là mảng`); return; }
+      if (!['short', 'mid', 'long'].includes(p.gap_after)) loi.push(`${k}: gap_after "${p.gap_after}" (chỉ short / mid / long)`);
+      if (p.reuse != null && !(typeof p.reuse.from === 'string' && Array.isArray(p.reuse.crop) && p.reuse.crop.length === 4)) loi.push(`${k}: reuse phải là null hoặc { from, crop: [x, y, w, h] }`);
       if (p.dialogue.filter((x) => x.type !== 'narr').length > 3) loi.push(`${k}: quá 3 bong bóng`);
       for (const x of p.dialogue) {
+        if (!TYPES.includes(x.type) || typeof x.text !== 'string' || !(x.x >= 0 && x.x <= 100 && x.y >= 0 && x.y <= 100)) { loi.push(`${k}: bong bóng sai khuôn (type ${TYPES.join('/')}, x/y 0–100)`); continue; }
         cam(k, x.text);
         if (!PHU.has(x.who || '') && !NV.includes(x.who)) loi.push(`${k}: người nói "${x.who}" không có trong characters/`);
         if (x.text.split(/\s+/).length > 20) loi.push(`${k}: bong bóng dài ${x.text.split(/\s+/).length} chữ (>20)`);
@@ -28,9 +34,10 @@ for (const R of truyen) {
   }
   CAMS[META.slug || 'gio-nguoc'] = cam;
 }
-for (const f of readdirSync('src/data').filter((f) => f.endsWith('.js') && f !== 'index.js')) {
-  const t = readFileSync(`src/data/${f}`, 'utf8'); CAMS[f.replace('.js', '')]?.(`src/data/${f}`, t.replace(/^\s*\/\/.*$/gm, ''));
-  const ids = [...t.matchAll(/\{ id: '([a-z]+)'/g)].map((m) => m[1]);
+// thông tin truyện trên web: src/data/<slug>.json (từ cấm ở mọi chữ, id nhân vật trong cast)
+for (const f of readdirSync('src/data').filter((f) => f.endsWith('.json') && f !== 'anh.json')) {
+  const t = readFileSync(`src/data/${f}`, 'utf8'), d = JSON.parse(t); CAMS[d.slug]?.(`src/data/${f}`, t);
+  const ids = (d.cast || []).map((c) => c.id);
   for (const id of ids) if (!NV_ALL.has(id)) loi.push(`src/data/${f}: CAST "${id}" không có characters/${id}/bible.json`);
 }
 console.log(loi.length ? loi.join('\n') + `\n✗ ${loi.length} lỗi nhất quán` : '✓ chữ nhất quán');

@@ -1,63 +1,80 @@
 ---
-// Trang chủ của nền tảng: một "trang truyện" ghép từ nhiều khung (giới thiệu, truyện nổi bật, đọc tiếp, thể loại),
-// rồi các mục tự dài ra theo số truyện: mới có tranh, tất cả truyện (lọc theo thể loại), cách đọc.
+// Trang chủ của nền tảng: lời chào + ô tìm, một truyện đề cử (gọn, không chiếm nửa màn hình), rồi các hàng khám phá
+// tự dài ra theo số truyện: Đọc tiếp (lịch sử trên máy), Mới cập nhật, Theo thể loại, Đọc thử, Tất cả truyện.
 import Base from '../layouts/Base.astro';
-import { castInfo } from '../components/cast.js';
+import StoryCard from '../components/StoryCard.astro';
+import Rail from '../components/Rail.astro';
 import { SITE } from '../config.mjs';
-import { STORIES, chapUrl, asset, panelImg } from '../data/index.js';
-const stories = STORIES.map((s) => ({ ...s, cover: asset(`/truyen/${s.slug}/bia.webp`) }));
-const feat = stories[0], lead = feat.cast[0] && castInfo(feat.slug, feat.cast[0]);
-const genres = [...new Set(stories.flatMap((s) => s.genres))];
-// "Mới có tranh": chương đã có ảnh, chương sau đứng trước (ảnh được vẽ và đăng lần lượt theo số chương)
-// "Đọc thử": một khung có ảnh và một câu thoại đủ dài, gần giữa chương 1 của truyện nổi bật
-const c1 = feat.chapters[0], mid = (c1?.panels.length || 0) / 2;
+import { STORIES, chapUrl, storyUrl, panelImg, chapThumb, brief } from '../data/index.js';
+const stories = STORIES;
+const feat = stories.find((s) => s.featured) || stories[0];
+const genres = [...new Set(stories.flatMap((s) => s.genres))].map((g) => ({ g, n: stories.filter((s) => s.genres.includes(g)).length })).sort((a, b) => b.n - a.n);
+// "Mới cập nhật": chương đã có tranh; truyện cập nhật gần nhất trước, trong một truyện chương sau đứng trước
+const fresh = stories.flatMap((s) => s.chapters.map((c) => ({ s, c, im: chapThumb(s.slug, c.n) })).filter((x) => x.im).reverse()).slice(0, 12);
+// "Đọc thử": một khung có ảnh và một câu thoại đủ dài, gần giữa chương 1 của truyện đề cử
+const c1 = feat?.chapters[0], mid = (c1?.panels.length || 0) / 2;
 const tease = c1?.panels.map((p, i) => ({ i, im: !p.reuse && panelImg(feat.slug, c1.n, i), line: p.b.find((b) => b[0] !== 'narr' && b[3].length >= 20)?.[3] }))
   .filter((x) => x.im && x.line).sort((a, b) => Math.abs(a.i - mid) - Math.abs(b.i - mid) || b.i - a.i)[0];
-const fresh = stories.flatMap((s) => s.chapters.map((c) => ({ s, c, im: panelImg(s.slug, c.n, 1) || panelImg(s.slug, c.n, 0) })).filter((x) => x.im)).sort((a, b) => b.c.n - a.c.n).slice(0, 10);
+const genreUrl = (g) => `/truyen/?the-loai=${encodeURIComponent(g)}`;
 ---
-<Base page="home" title={`${SITE.name}: đọc truyện tranh cuộn dọc tiếng Việt`} description={SITE.description} image={feat.cover || undefined}>
+<Base page="home" title={`${SITE.name}: đọc truyện tranh cuộn dọc tiếng Việt`} description={SITE.description} image={feat?.cover || undefined}>
   <section class="home-top">
-    <div class="wrap comic-page">
-      <div class="cp cp-intro">
+    <div class="wrap hero">
+      <div class="hero-intro">
         <p class="bubble">{SITE.slogan}</p>
         <h1>Truyện tranh cuộn dọc tiếng Việt</h1>
-        <p class="cp-lead">Truyện gốc nhiều thể loại, đọc miễn phí trên điện thoại và máy tính. Web tự nhớ chỗ bạn đọc dở.</p>
+        <p class="hero-lead">Truyện gốc nhiều thể loại, đọc miễn phí trên điện thoại và máy tính. Web tự nhớ chỗ bạn đọc dở.</p>
+        <form class="find" action="/truyen/" method="get" role="search">
+          <label class="sr" for="home-q">Tìm truyện</label>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <input id="home-q" name="q" type="search" placeholder="Tên truyện, nhân vật…" autocomplete="off" enterkeyhint="search">
+          <button class="btn btn-main" type="submit">Tìm</button>
+        </form>
+        {genres.length > 0 && <ul class="hero-genres" aria-label="Thể loại" data-fade>{genres.map(({ g }) => <li><a href={genreUrl(g)}>{g}</a></li>)}</ul>}
       </div>
 
-      <a class={`cp cp-feat${lead?.cut ? ' has-cut' : ''}`} href={`/truyen/${feat.slug}/`}>
-        {feat.cover ? <img class="cp-feat-img" src={feat.cover} alt="" width="800" height="1200" fetchpriority="high"> : <span class="ph"></span>}
-        {lead?.cut && <img class="cp-cut" src={lead.cut} alt="" width="1024" height="1536" decoding="async">}
-        <span class="cp-feat-txt">
-          <span class="badge-bubble">Truyện nổi bật</span>
-          <strong>{feat.title}</strong>
-          <small>{feat.tagline}</small>
-        </span>
-      </a>
-
-      <div class="cp cp-cont">
-        <h2 class="cp-h">Đọc tiếp</h2>
-        <p class="cp-sub">{feat.title}, {feat.chapters.length} chương</p>
-        <a class="btn btn-main" href={chapUrl(feat.slug, 1)} data-continue={feat.slug}>Đọc từ chương 1</a>
-        <a class="cp-link" href="/tu-truyen/">Mở tủ truyện</a>
-      </div>
-
-      <div class="cp cp-genre">
-        <h2 class="cp-h">Thể loại</h2>
-        <ul class="tags">{genres.map((g) => <li><a href="/#truyen" data-genre-link={g}>{g}</a></li>)}</ul>
-      </div>
+      {feat && <article class="feat" aria-labelledby="feat-h">
+        <a class="feat-cover" href={storyUrl(feat.slug)} tabindex="-1" aria-hidden="true">
+          {feat.cover ? <img src={feat.cover} alt="" width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}
+        </a>
+        <div class="feat-txt">
+          <span class="badge-bubble">Đề cử</span>
+          <h2 id="feat-h"><a href={storyUrl(feat.slug)}>{feat.title}</a></h2>
+          <p class="feat-tag">{feat.tagline}</p>
+          <p class="feat-short">{feat.short}</p>
+          <p class="feat-meta"><span>{feat.genres.join(', ')}</span><span>{feat.chapters.length} chương, {feat.status.toLowerCase()}</span><span class="stat" data-stat={feat.slug} hidden></span></p>
+          {feat.chapters.length > 0 && <a class="btn btn-main" href={chapUrl(feat.slug, feat.chapters[0].n)} data-continue={feat.slug}>Đọc từ chương 1</a>}
+        </div>
+      </article>}
     </div>
   </section>
 
-  {fresh.length > 0 && <section class="sec" id="moi">
+  <section class="sec sec-row" id="doc-tiep" aria-labelledby="doc-tiep-h" data-stories={JSON.stringify(stories.map(brief))}>
     <div class="wrap">
-      <div class="sec-head"><h2>Mới cập nhật</h2><p>Những chương vừa có tranh, mới nhất đứng trước.</p></div>
-      <ol class="fresh">
+      <div class="row-head"><h2 id="doc-tiep-h">Đọc tiếp</h2><a class="row-more" href="/tu-truyen/">Mở tủ truyện</a></div>
+      <Rail label="Truyện đang đọc dở" id="doc-tiep-list" />
+    </div>
+  </section>
+
+  {fresh.length > 0 && <section class="sec sec-row" id="moi" aria-labelledby="moi-h">
+    <div class="wrap">
+      <div class="row-head"><h2 id="moi-h">Mới cập nhật</h2><p>Chương vừa có tranh, mới nhất đứng trước.</p></div>
+      <Rail label="Chương mới cập nhật">
         {fresh.map(({ s, c, im }) => (
-          <li><a href={chapUrl(s.slug, c.n)}>
+          <li><a class="chap-card" href={chapUrl(s.slug, c.n)}>
             <span class="chap-thumb"><img src={im.src} alt="" width={im.w} height={im.h} loading="lazy" decoding="async"></span>
-            <span class="chap-txt"><small>{s.title}</small><strong>Chương {c.n}: {c.title}</strong>{c.hook && <span class="fresh-hook">{c.hook}</span>}</span>
+            <span class="chap-txt"><small class="chap-of">{s.title}</small><strong>Chương {c.n}: {c.title}</strong>{c.hook && <span class="chap-hook">{c.hook}</span>}</span>
           </a></li>))}
-      </ol>
+      </Rail>
+    </div>
+  </section>}
+
+  {genres.length > 0 && <section class="sec sec-row" id="the-loai" aria-labelledby="the-loai-h">
+    <div class="wrap">
+      <div class="row-head"><h2 id="the-loai-h">Theo thể loại</h2><a class="row-more" href="/truyen/">Mở trang Khám phá</a></div>
+      <ul class="genre-tiles">
+        {genres.map(({ g, n }) => <li><a href={genreUrl(g)}><strong>{g}</strong><small>{n} truyện</small></a></li>)}
+      </ul>
     </div>
   </section>}
 
@@ -76,23 +93,13 @@ const fresh = stories.flatMap((s) => s.chapters.map((c) => ({ s, c, im: panelImg
     </div>
   </section>}
 
-  <section class="sec sec-soft" id="truyen">
+  <section class="sec sec-soft" id="truyen" aria-labelledby="truyen-h">
     <div class="wrap">
-      <div class="sec-head"><h2>Tất cả truyện</h2><p>Chọn thể loại để lọc. Truyện mới sẽ lên dần.</p></div>
-      <div class="filter" role="group" aria-label="Lọc theo thể loại">
-        <button type="button" aria-pressed="true" data-filter="">Tất cả</button>
-        {genres.map((g) => <button type="button" aria-pressed="false" data-filter={g}>{g}</button>)}
-      </div>
+      <div class="row-head"><h2 id="truyen-h">Tất cả truyện</h2><a class="row-more" href="/truyen/">Tìm và lọc truyện</a></div>
       <ul class="stories">
-        {stories.map((s) => (
-          <li data-genres={s.genres.join('|')}><a class="story-card" href={`/truyen/${s.slug}/`}>
-            <span class="story-card-cover">{s.cover ? <img src={s.cover} alt="" width="800" height="1200" loading="lazy" decoding="async"> : <span class="ph"></span>}<i>{s.age}</i></span>
-            <span class="story-card-txt"><strong>{s.title}</strong><small>{s.genres.join(', ')}</small><small>{s.chapters.length} chương, {s.status.toLowerCase()}</small></span>
-          </a></li>))}
+        {stories.slice(0, 12).map((s) => <li><StoryCard s={s} /></li>)}
         <li class="story-soon" aria-hidden="true"><span class="bubble bubble-sm">Truyện mới đang vẽ…</span></li>
       </ul>
-      <p class="filter-empty" hidden>Chưa có truyện thuộc thể loại này.</p>
     </div>
   </section>
-
 </Base>

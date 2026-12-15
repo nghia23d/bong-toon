@@ -1,0 +1,20 @@
+---
+// Thẻ truyện dùng chung (trang chủ, Khám phá): bìa 2:3 có độ tuổi và tình trạng, tên, thể loại, số chương.
+// Lượt xem / đánh giá chỉ hiện khi bật SITE.api (stats.js điền vào [data-stat]); không bật thì không có số nào.
+import { storyUrl } from '../data/index.js';
+const { s, eager = false } = Astro.props;
+const n = s.chapters.length;
+---
+<a class="story-card" href={storyUrl(s.slug)}>
+  <span class="story-card-cover">
+    {s.cover ? <img src={s.cover} alt="" width="800" height="1200" loading={eager ? 'eager' : 'lazy'} decoding="async"> : <span class="ph">Bìa đang vẽ</span>}
+    {s.age && <i>{s.age}</i>}
+    {s.status && <b>{s.status}</b>}
+  </span>
+  <span class="story-card-txt">
+    <strong>{s.title}</strong>
+    <small>{s.genres.join(', ')}</small>
+    <small>{n ? `${n} chương` : 'Chưa có chương'}{s.origin && `, ${s.origin}`}</small>
+    <small class="stat" data-stat={s.slug} hidden></small>
+  </span>
+</a>

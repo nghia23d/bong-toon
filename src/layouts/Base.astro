@@ -11,7 +11,8 @@ import '@fontsource/be-vietnam-pro/700.css';
 import '@fontsource/patrick-hand/400.css'; // chữ trong bong bóng thoại
 import '@fontsource/bangers/400.css'; // chữ hiệu ứng (SFX)
 import '../styles/global.css';
-const { title, description = SITE.description, image = '/assets/og.jpg', page, type = 'website', ld = [], crumbs, reader = false, noindex = false } = Astro.props;
+// style = màu / kiểu chữ riêng của truyện (storyStyle trong src/data/index.js), chỉ truyền ở trang truyện và trang đọc
+const { title, description = SITE.description, image = '/assets/og.jpg', page, type = 'website', ld = [], crumbs, reader = false, noindex = false, style } = Astro.props;
 const B = import.meta.env.BASE_URL.replace(/\/$/, '');
 const abs = (p) => new URL(p.startsWith('/') && !p.startsWith(B + '/') ? B + p : p, Astro.site);
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -20,7 +21,7 @@ const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.
 const bc = crumbs && { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ name: 'Trang chủ', url: '/' }, ...crumbs].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: abs(c.url).href })) };
 ---
 <!DOCTYPE html>
-<html lang="vi" data-base={B} data-build={BUILD}>
+<html lang="vi" data-base={B} data-build={BUILD} data-api={SITE.api || undefined}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -46,17 +47,19 @@ const bc = crumbs && { '@context': 'https://schema.org', '@type': 'BreadcrumbLis
     // Chọn sáng/tối trước khi vẽ trang để không nháy: theo lựa chọn đã lưu, chưa chọn thì theo máy.
     (function (d) { d.classList.add('js'); var t = null; try { t = localStorage.getItem('bt:theme'); } catch (e) {}
       if (t === 'toi' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) d.dataset.theme = 'toi';
-      var m = document.getElementById('themeColor'); if (m && d.dataset.theme) m.content = '#0E0F15'; })(document.documentElement);
+      var m = document.getElementById('themeColor'); if (m && d.dataset.theme) m.content = '#0E0F15';
+      // có lịch sử đọc: giữ sẵn chỗ cho hàng "Đọc tiếp" ở trang chủ để trang không bị đẩy khi JS điền vào
+      try { if (Object.keys(JSON.parse(localStorage.getItem('bt:doc')) || {}).length) d.dataset.reads = '1'; } catch (e) {} })(document.documentElement);
     // chuyển trang mờ dần (CSS @view-transition): hủy giữa chừng thì trình duyệt ném lỗi vô hại, nuốt đi cho sạch console
-    ['pageswap', 'pagereveal'].forEach(function (t) { addEventListener(t, function (e) { if (e.viewTransition) { e.viewTransition.ready.catch(function () {}); e.viewTransition.finished.catch(function () {}); } }); });
+    ['pageswap', 'pagereveal'].forEach(function (t) { addEventListener(t, function (e) { if (e.viewTransition) { e.viewTransition.ready.catch(function () {}); e.viewTransition.finished.catch(function () {}); if (e.viewTransition.updateCallbackDone) e.viewTransition.updateCallbackDone.catch(function () {}); } }); });
   </script>
   <slot name="head" />
 </head>
-<body class={reader ? 'is-reader' : undefined}>
+<body class={[reader && 'is-reader', style && 'has-story'].filter(Boolean).join(' ') || undefined} style={style}>
   <a class="skip" href="#main">Bỏ qua, đến nội dung chính</a>
   {!reader && <Header page={page} />}
   <main id="main"><slot /></main>
   {!reader && <Footer />}
-  <script>import '../scripts/app.js';</script>
+  <script>import '../scripts/app.js'; import '../scripts/search.js'; import '../scripts/stats.js';</script>
 </body>
 </html>

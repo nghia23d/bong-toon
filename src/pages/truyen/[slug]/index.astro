@@ -1,40 +1,60 @@
 ---
-// Trang truyện: bìa, mô tả ngắn và dài, thể loại, nút đọc, danh sách chương, bản mẫu nhân vật.
+// Trang truyện: bìa, mô tả, thể loại, nút đọc, đánh giá (khi bật SITE.api), cốt truyện, danh sách chương, hồ sơ nhân vật.
+// Màu / kiểu chữ riêng của truyện (accent, font trong src/data/<slug>.json) chỉ dùng trong trang này và trang đọc.
 import Base from '../../../layouts/Base.astro';
 import ChapterList from '../../../components/ChapterList.astro';
 import CharProfiles from '../../../components/CharProfiles.astro';
 import { SITE } from '../../../config.mjs';
-import { STORIES, chapUrl, asset } from '../../../data/index.js';
+import { STORIES, chapUrl, asset, storyStyle } from '../../../data/index.js';
 export const getStaticPaths = () => STORIES.map((s) => ({ params: { slug: s.slug }, props: { s } }));
-const { s } = Astro.props, cover = asset(`/truyen/${s.slug}/bia.webp`), sheet = asset(`/truyen/${s.slug}/nv/sheet.webp`);
+const { s } = Astro.props, cover = s.cover, sheet = asset(`/truyen/${s.slug}/nv/sheet.webp`), n = s.chapters.length, first = s.chapters[0];
 const B = import.meta.env.BASE_URL.replace(/\/$/, ''), abs = (p) => new URL(B + p, Astro.site).href;
-const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.title, description: s.short, inLanguage: 'vi', genre: s.genres, url: abs(`/truyen/${s.slug}/`), ...(cover ? { image: abs(cover) } : {}), datePublished: s.published, author: { '@type': 'Organization', name: s.author }, publisher: { '@type': 'Organization', name: SITE.name }, numberOfEpisodes: s.chapters.length };
+const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.title, description: s.short, inLanguage: 'vi', genre: s.genres, url: abs(`/truyen/${s.slug}/`), ...(cover ? { image: abs(cover) } : {}), datePublished: s.published, author: { '@type': 'Organization', name: s.author }, publisher: { '@type': 'Organization', name: SITE.name }, numberOfEpisodes: n };
 ---
-<Base page="truyen" type="article" title={`${s.title}: đọc truyện tranh trọn bộ ${s.chapters.length} chương`} description={`${s.short} Đọc miễn phí trọn bộ trên ${SITE.name}.`.slice(0, 158)} image={cover || undefined} ld={[ld]} crumbs={[{ name: s.title, url: `/truyen/${s.slug}/` }]}>
+<Base page="truyen" type="article" title={`${s.title}: đọc truyện tranh ${n ? `${s.status === 'Trọn bộ' ? 'trọn bộ ' : ''}${n} chương` : 'sắp ra mắt'}`} description={`${s.short} Đọc miễn phí trên ${SITE.name}.`.slice(0, 158)} image={cover || undefined} ld={[ld]} crumbs={[{ name: 'Khám phá', url: '/truyen/' }, { name: s.title, url: `/truyen/${s.slug}/` }]} style={storyStyle(s)}>
   <section class="story-top stage">
     {cover && <img class="stage-bg" src={cover} alt="" width="800" height="1200" aria-hidden="true">}
     <div class="wrap story-in">
       <div class="story-cover">{cover ? <img src={cover} alt={`Bìa truyện ${s.title}`} width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}</div>
       <div class="story-txt">
-        <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <span>{s.title}</span></nav>
+        <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/truyen/">Khám phá</a> / <span>{s.title}</span></nav>
         <h1>{s.title}</h1>
         <p class="hero-tag">{s.tagline}</p>
-        <ul class="tags">{s.genres.map((g) => <li>{g}</li>)}<li class="tag-age">{s.age}</li></ul>
+        <ul class="tags">{s.genres.map((g) => <li>{g}</li>)}{s.age && <li class="tag-age">{s.age}</li>}</ul>
         <dl class="meta">
           <div><dt>Tình trạng</dt><dd>{s.status}</dd></div>
-          <div><dt>Tác giả</dt><dd>{s.author}</dd></div>
-          <div><dt>Số chương</dt><dd>{s.chapters.length}</dd></div>
+          <div><dt>Số chương</dt><dd>{n}</dd></div>
+          <div><dt>Xuất xứ</dt><dd>{s.origin || 'Chưa rõ'}</dd></div>
         </dl>
         <p class="story-short">{s.short}</p>
         <div class="cta">
-          <a class="btn btn-main" href={chapUrl(s.slug, 1)} data-continue={s.slug} data-first={chapUrl(s.slug, 1)}>Đọc từ chương 1</a>
+          {first ? <a class="btn btn-main" href={chapUrl(s.slug, first.n)} data-continue={s.slug}>Đọc từ chương {first.n}</a> : <span class="btn btn-main is-off" aria-disabled="true">Sắp ra mắt</span>}
           <button class="btn btn-line" type="button" data-save={s.slug} aria-pressed="false">Lưu vào tủ truyện</button>
         </div>
+        <p class="story-by">Tác giả: {s.author}{s.art && <>. {s.art}.</>}</p>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="cot-truyen">
+  <!-- Đánh giá: luôn ẩn, chỉ stats.js mở ra khi bật SITE.api và lấy được số thật từ Worker -->
+  <section class="rate-wrap" aria-labelledby="rate-h" data-rate={s.slug} hidden>
+    <div class="wrap">
+      <div class="rate">
+        <div class="rate-avg">
+          <h2 class="sr" id="rate-h">Đánh giá</h2>
+          <b class="rate-num">–</b>
+          <div><span class="rate-stars" role="img" aria-label="Chưa có đánh giá"></span><p><span class="rate-count"></span><span class="rate-views" hidden></span></p></div>
+        </div>
+        <fieldset class="rate-in">
+          <legend>Bạn chấm truyện này</legend>
+          <div class="rate-pick">{[1, 2, 3, 4, 5].map((v) => <label><input class="sr" type="radio" name="sao" value={v}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><span class="sr">{v} sao</span></label>)}</div>
+          <p class="rate-msg" aria-live="polite"></p>
+        </fieldset>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-plot" id="cot-truyen">
     <div class="wrap narrow">
       <h2>Cốt truyện</h2>
       {s.long.map((p) => <p class="prose">{p}</p>)}
@@ -43,16 +63,16 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.t
 
   <section class="sec sec-soft" id="chuong">
     <div class="wrap">
-      <div class="sec-head"><h2>Danh sách chương</h2><p>{s.chapters.length} chương, đọc theo thứ tự. Chương đã đọc có dấu tích.</p></div>
-      <ChapterList s={s} />
+      <div class="sec-head"><h2>Danh sách chương</h2><p>{n ? `${n} chương, đọc theo thứ tự. Chương đã đọc có dấu tích.` : 'Chương đầu đang được viết và vẽ. Lưu truyện vào tủ để quay lại sau.'}</p></div>
+      {n > 0 && <ChapterList s={s} />}
     </div>
   </section>
 
-  <section class="sec" id="nhan-vat">
+  {s.cast.length > 0 && <section class="sec" id="nhan-vat">
     <div class="wrap">
       <div class="sec-head"><h2>Hồ sơ nhân vật</h2><p>Chọn một người để xem ngoại hình, con người, vai trong truyện và cách họ nói.</p></div>
       <CharProfiles s={s} />
       {sheet && <figure class="sheet"><img src={sheet} alt="Bản mẫu dàn nhân vật chính đứng cạnh nhau" width="1500" height="1000" loading="lazy"></figure>}
     </div>
-  </section>
+  </section>}
 </Base>

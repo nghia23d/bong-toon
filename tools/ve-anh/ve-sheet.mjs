@@ -15,6 +15,6 @@ ${AVOID} (The white background is required for sheets; it is not a gray studio b
 
 IMPORTANT: the first sentence of each description states gender or species: follow it exactly (a WOMAN must look female, an animal is not a person). Draw one sheet at a time and save each before starting the next.
 
-${todo.map((b) => `- ${P}characters/${b.id}/default.png: ${b.appearance_en} MUST be correct in every drawing: ${b.identity_keys.join('; ')}.${/ is a (small |large )?[a-z ]*(FOX|WOLF|WOLVES|CAT|DOG|BIRD|creature)/i.test(b.appearance_en) ? ' (Animal sheet: replace the human expressions with six poses and moods of the creature.)' : ''}`).join('\n')}
+${todo.map((b) => `- ${P}characters/${b.id}/default.png: ${b.appearance_en} MUST be correct in every drawing: ${b.identity_keys.join('; ')}.${/\b(fox|wolf|wolves|creature|cat|dog|bird)\b/i.test(b.appearance_en.split('.')[0]) && !/\b(man|woman|girl|boy)\b/i.test(b.appearance_en.split('.')[0]) ? ' (Animal sheet: replace the human expressions with six poses and moods of the creature.)' : ''}`).join('\n')}
 
 When done, list ${P}characters/*/default.png and stop.`);

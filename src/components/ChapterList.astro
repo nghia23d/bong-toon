@@ -1,16 +1,16 @@
 ---
 // Danh sách chương dạng thẻ dọc như một khung truyện: ảnh cảnh của chương (khung thứ 2), số chương trong bong bóng thoại, tên chương.
-// Chương chưa có tranh: nền màu pastel chấm lưới, số chương to.
-import { panelImg, chapUrl } from '../data/index.js';
+// Chương chưa có tranh: nền màu pastel chấm lưới, số chương to. Lượt xem từng chương chỉ hiện khi bật SITE.api (stats.js).
+import { chapThumb, chapUrl } from '../data/index.js';
 const { s } = Astro.props;
 ---
 <ol class="chaps" data-chaps={s.slug}>
-  {s.chapters.map((c) => { const im = panelImg(s.slug, c.n, 1) || panelImg(s.slug, c.n, 0); return (
+  {s.chapters.map((c) => { const im = chapThumb(s.slug, c.n); return (
     <li><a href={chapUrl(s.slug, c.n)} data-ch={c.n}>
       <span class={`chap-thumb${im ? '' : ' is-empty'}`}>{im ? <img src={im.src} alt="" width={im.w} height={im.h} loading="lazy" decoding="async"> : <b aria-hidden="true">{c.n}</b>}
         {!im && <em>Đang vẽ tranh</em>}
         <span class="chap-state" aria-hidden="true"></span>
       </span>
-      <span class="chap-txt"><small>Chương {c.n}</small><strong>{c.title}</strong></span>
+      <span class="chap-txt"><small>Chương {c.n}</small><strong>{c.title}</strong><small class="chap-views" data-chv={c.n} hidden></small></span>
     </a></li>); })}
 </ol>

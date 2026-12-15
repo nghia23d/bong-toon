@@ -1,8 +1,8 @@
 ---
 // Tủ truyện: truyện đã lưu và lịch sử đọc, lưu ngay trên máy người đọc (localStorage), không cần tài khoản.
 import Base from '../layouts/Base.astro';
-import { STORIES, chapUrl, asset } from '../data/index.js';
-const data = STORIES.map((s) => ({ slug: s.slug, title: s.title, tagline: s.tagline, cover: asset(`/truyen/${s.slug}/bia.webp`), url: `/truyen/${s.slug}/`, total: s.chapters.length, chaps: s.chapters.map((c) => ({ n: c.n, title: c.title, url: chapUrl(s.slug, c.n) })) }));
+import { STORIES, brief } from '../data/index.js';
+const data = STORIES.map(brief);
 ---
 <Base page="tu" title="Tủ truyện của bạn" description="Truyện bạn đã lưu và chương đang đọc dở trên Nghĩa Toon. Lưu ngay trên máy, không cần tài khoản." noindex>
   <section class="sec"><div class="wrap narrow">

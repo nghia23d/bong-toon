@@ -1,0 +1,190 @@
+# Pages CMS (https://app.pagescms.org): đăng nhập GitHub, chọn repo này, sửa nội dung bằng biểu mẫu. Mỗi lần lưu là một commit.
+# Sau khi sửa: kéo về máy, `npm run build` (tự kiểm từ cấm, người nói, khuôn kịch bản), rồi `npm run deploy`.
+# Tên trường phải giữ đúng như trong file JSON. Khung trong script.json được khai đủ mọi khóa (khóa ẩn vẫn được lưu nguyên),
+# vì Pages CMS ghi lại cả danh sách khung khi lưu: khóa nào không khai sẽ mất.
+
+settings:
+  content:
+    merge: true # giữ các khóa không khai báo ở cấp ngoài cùng của file
+
+components:
+  # Một chương: chapters/chXX/script.json (Gió Ngược) và truyen/<slug>/chapters/chXX/script.json (các truyện sau)
+  khung:
+    label: Khung
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: "Khung {index}: {fields.action_en}"
+    fields:
+      - { name: id, label: Mã khung, type: string, readonly: true }
+      - { name: mood, type: string, hidden: true }
+      - { name: place, type: string, hidden: true }
+      - { name: scene_tint, type: string, hidden: true }
+      - { name: shot, type: string, hidden: true }
+      - { name: group_with, type: string, hidden: true, default: null }
+      - name: cast
+        type: object
+        list: true
+        hidden: true
+        fields:
+          - { name: id, type: string }
+          - { name: version, type: string }
+          - { name: position, type: string }
+          - { name: expression, type: string }
+      - { name: action_en, label: Cảnh (mô tả để vẽ), type: text, readonly: true }
+      - { name: background_en, type: string, hidden: true }
+      - { name: technique, type: string, hidden: true, default: null }
+      - name: dialogue
+        label: Lời thoại
+        description: "x, y = vị trí tâm bong bóng theo % khung (0–100). x phải đặt đúng chỗ người nói trong tranh. Lời dẫn: y = 2 (mép trên) hoặc 98 (mép dưới). Tối đa 3 bong bóng, mỗi bong bóng ≤ 20 chữ."
+        type: object
+        list:
+          collapsible:
+            summary: "{fields.who}: {fields.text}"
+        fields:
+          - { name: who, label: Người nói (id nhân vật, để trống nếu là lời dẫn), type: string }
+          - name: type
+            label: Loại
+            type: select
+            options:
+              values:
+                - { value: say, label: Nói thường }
+                - { value: shout, label: Hét (bong bóng gai) }
+                - { value: yell, label: Gào (khung méo) }
+                - { value: inner, label: Nghĩ trong đầu }
+                - { value: narr, label: Lời dẫn }
+                - { value: sms, label: Tin nhắn (x < 50 tin đến, x ≥ 50 tin gửi) }
+          - { name: text, label: Chữ, type: text, required: true }
+          - { name: x, label: "x (%)", type: number, required: true }
+          - { name: y, label: "y (%)", type: number, required: true }
+      - name: sfx
+        label: Chữ hiệu ứng (SFX)
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - { name: text, label: Chữ, type: string }
+          - { name: size, label: Cỡ, type: select, options: { values: [S, M, L] } }
+          - { name: x, type: number }
+          - { name: y, type: number }
+          - { name: rotate, label: Xoay (độ), type: number }
+      - { name: inset_portrait, type: string, hidden: true, default: null }
+      - name: gap_after
+        label: Khoảng nghỉ sau khung
+        type: select
+        options:
+          values:
+            - { value: short, label: Ngắn (liền mạch) }
+            - { value: mid, label: Vừa }
+            - { value: long, label: Dài (đổi cảnh, nín thở) }
+      - name: reuse
+        type: object
+        hidden: true
+        default: null
+        fields:
+          - { name: from, type: string }
+          - { name: crop, type: number, list: true }
+      - { name: image, type: string, hidden: true, default: null }
+
+
+content:
+  - name: truyen
+    label: Thông tin truyện + nhân vật
+    type: collection
+    path: src/data
+    exclude: [anh.json, index.js]
+    subfolders: false
+    operations: { create: false, rename: false, delete: false } # truyện mới: tạo src/data/<slug>.json theo docs/quy-trinh/4-web.md
+    view:
+      fields: [title, status, updated]
+      primary: title
+    fields:
+      - { name: slug, label: Slug (đường dẫn), type: string, readonly: true }
+      - { name: title, label: Tên truyện, type: string, required: true }
+      - { name: tagline, label: Câu giới thiệu một dòng, type: string }
+      - { name: short, label: Giới thiệu ngắn, type: text }
+      - { name: long, label: Cốt truyện (mỗi mục một đoạn), type: text, list: true }
+      - { name: genres, label: Thể loại, type: string, list: true }
+      - name: age
+        label: Độ tuổi
+        type: select
+        options: { values: ["Mọi lứa tuổi", "13+", "16+", "18+"] }
+      - name: status
+        label: Tình trạng
+        type: select
+        options: { values: ["Đang ra", "Trọn bộ", "Sắp ra"] }
+      - name: origin
+        label: Xuất xứ
+        type: select
+        options: { values: ["Việt Nam", "Hàn Quốc", "Trung Quốc", "Nhật Bản"] }
+      - { name: author, label: Tác giả, type: string }
+      - { name: art, label: Ghi chú về tranh, type: string }
+      - { name: published, label: Ngày ra mắt, type: date }
+      - { name: updated, label: Ngày cập nhật (sắp xếp "Mới cập nhật"), type: date }
+      - { name: featured, label: Đề cử ở trang chủ, type: boolean }
+      - { name: draft, label: Bản nháp (chưa hiện lên web), type: boolean }
+      - { name: accent, label: "Màu riêng của truyện (mã #RRGGBB)", type: string, pattern: { regex: "^(#[0-9A-Fa-f]{6})?$", message: "Dạng #C8283A" } }
+      - name: font
+        label: Kiểu chữ tên truyện
+        type: select
+        options:
+          values:
+            - { value: "", label: Mặc định (tròn, vui) }
+            - { value: serif, label: Có chân (cổ điển, lãng mạn) }
+      - name: cast
+        label: Nhân vật (hiện trên web; ngoại hình phải khớp characters/<id>/bible.json)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.name}: {fields.role}"
+        fields:
+          - { name: id, label: Mã (trùng tên thư mục characters/), type: string, required: true }
+          - { name: name, label: Tên, type: string, required: true }
+          - { name: role, label: "Vai (dạng: vai trò, NN tuổi)", type: string }
+          - { name: color, label: "Màu riêng (#RRGGBB)", type: string }
+          - { name: tags, label: Nét tính cách (2–3 chữ ngắn), type: string, list: true }
+          - { name: look, label: Ngoại hình, type: text }
+          - { name: about, label: Con người, type: text }
+          - { name: story, label: Trong truyện (không tiết lộ kết), type: text }
+          - { name: voice, label: Cách nói, type: text }
+
+  - name: gio-nguoc-chuong
+    label: "Gió Ngược: kịch bản chương"
+    type: collection
+    path: chapters
+    exclude: [out, done.txt]
+    operations: { create: false, rename: false, delete: false } # chương mới tạo bằng tools/ve-anh/tao-script.mjs
+    view:
+      fields: [n, title]
+      primary: title
+      default: { sort: n, order: asc }
+    fields: &chuong # dùng lại cho truyện khác (bên dưới)
+      - { name: n, label: Số chương, type: number, readonly: true }
+      - { name: title, label: Tên chương, type: string, required: true }
+      - { name: hook, label: Câu móc cuối chương, type: text }
+      - { name: panels, label: Các khung, component: khung }
+
+  # Truyện khác: duyệt thư mục truyen/<slug>/chapters/chXX/script.json (bỏ qua hồ sơ nhân vật, dàn ý…)
+  - name: truyen-khac-chuong
+    label: "Truyện khác: kịch bản chương"
+    type: collection
+    path: truyen
+    exclude: [characters, story, out, done.txt, truyen.json, glossary.json, world.json, outline.md]
+    operations: { create: false, rename: false, delete: false }
+    view:
+      fields: [n, title]
+      primary: title
+    fields: *chuong
+
+  # Thuật ngữ: sửa thẳng JSON (khóa tự do nên không làm biểu mẫu được). Khóa _cam = từ cấm → từ đúng, npm run build tự chặn.
+  - name: gio-nguoc-thuat-ngu
+    label: "Gió Ngược: thuật ngữ"
+    type: file
+    path: glossary.json
+  # Thuật ngữ truyện khác (bỏ dấu # khi file đã có trên GitHub):
+  # - name: huong-cuoi-thuat-ngu
+  #   label: "Hương Cuối: thuật ngữ"
+  #   type: file
+  #   path: truyen/huong-cuoi/glossary.json
