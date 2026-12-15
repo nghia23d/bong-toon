@@ -8,10 +8,10 @@ approval: never
 sandbox: workspace-write [workdir, /tmp, $TMPDIR]
 reasoning effort: none
 reasoning summaries: none
-session id: 01a27abf-c7b7-76a2-a43b-6d1c1ab9ce8f
+session id: 01a27afb-e8a8-7f52-bca3-2f0876e5eeac
 --------
 user
-You are the lead artist of an original murim webtoon. Draw 9 panels of chapter 6 ("Kẻ giữ gió"). Work inside the current directory.
+You are the lead artist of an original murim webtoon. Draw 1 panels of chapter 6 ("Kẻ giữ gió"). Work inside the current directory.
 For EACH panel below, in order: generate ONE high-quality portrait 2:3 image (1024x1536 or larger) with your image generation tool using that panel's full prompt, copy the result to the given path, then append "<panel number> ok" to chapters/ch06/out/done.txt. Retry a failed panel once, then move on. Do not skip panels, do not write other files, do not ask questions.
 
 ATTACHED IMAGES: the character sheets (characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly in every panel. style/anchor-A.png, anchor-B.png, anchor-C.png, anchor-D.png are APPROVED finished panels of THIS comic for moods A, B, C and D: match their line weight, shading, colour handling and level of detail exactly so every chapter looks like the same artist drew it. The remaining screenshots of published manhwa are the RENDERING TARGET only: copy their line, cel shading and face construction, never their characters, costumes or compositions; ignore their site UI and lettering.
@@ -20,82 +20,83 @@ Leave the top 12% and bottom 12% of each frame free of faces: speech bubbles are
 HOW TO BUILD EACH IMAGE PROMPT: send the image tool, in this order: the STYLE block, the MOOD text for that panel's mood, the panel's lines (Shot, Characters, Expression and action, Lighting, Background, Technique effect), the CLEAN line, then the AVOID block. Copy these blocks word for word every time.
 STYLE: Korean murim webtoon panel, modern digital manhwa style. Clean bold black digital lineart with tapered strokes and thicker outer contours. Cel coloring: flat base tones with hard-edged shadow shapes and solid black spot shadows in hair, eye sockets, under the chin and in deep cloth folds; soft gradients only for colored light overlays and hair sheen. Sharp angular faces, narrow eyes with a heavy upper lash line and small irises, minimal nose drawn with one line and a shadow shape, glossy lips with one sharp highlight. Hair in large clumps with sharp pointed tips, dark roots and crisp highlight bands. Fabric patterns such as brocade and florals applied as flat printed textures, not embossed embroidery. Rugged or older male faces get hatching lines and skin texture. Subtle film grain over the whole image. Dramatic crop designed for vertical scrolling.
 MOOD A: High-contrast cinematic lighting from one colored key light, cold blue or warm orange, with a thin rim light. Deep black shadows, limited palette of 2-3 hues. Background: vertical light streaks, hand-drawn lightning, swirling silk ribbons or a dark gradient.
-MOOD E: Desaturated palette, heavy grain and noise texture, translucent ghostly figures layered behind the main character, starry or misty background.
-MOOD D: Wide shot or top-down high-angle view of the location. Clean perspective background with a simplified cel-shaded 3D-model look: carved wooden lattice windows with repeating geometric patterns, heavy curtains, wooden floors, lanterns. Warm practical lighting from lanterns or candles. Characters smaller and simply rendered.
 CLEAN: Keep the image clean and readable: large simple shapes, only the details that matter, a simple uncluttered background; one clear focal point.
 AVOID: Avoid: painterly or semi-realistic rendering, soft airbrushed shading on skin, glossy plastic skin, glow haze over everything, gold trim and ornaments on every garment, embossed embroidery, evenly distributed detail, generic fantasy concept-art look, 3D render look on characters, stiff symmetrical standing pose, gray studio background, any text, letters, sound-effect lettering, speech bubbles, watermark or signature, gore, nudity.
 
-### Panel 01 → chapters/ch06/out/01.png · MOOD A
-Shot: extreme close-up.
-Characters: foreground: TRAN: 58-year-old tall gaunt Vietnamese man. Pale severe face with hollow cheeks and hatching lines, deep eye shadows, cold narrow grey eyes, long thin drooping black-grey moustache and a narrow goatee drawn as solid black shapes, iron-grey hair pulled tight under a tall black gauze official hat. Layered plain black and ash-grey robes with very wide sleeves. Signature items: a tall black staff topped with a small bronze weather vane, and a ring of heavy bronze keys at his sash. Expression: icy..
-Expression and action: TRAN's pale hollow face in the rain, cold grey eyes under the hat brim, water running off his moustache.
-Lighting: follow the mood. Scene tint over everything: cold indigo rain.
-Background: dark rain.
-
-### Panel 02 → chapters/ch06/out/02.png · MOOD A
-Shot: medium, low angle.
-Characters: foreground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: formal, steady..
-Expression and action: VY steps forward alone and holds the glowing envelope out at arm's length with both hands.
-Lighting: follow the mood. Scene tint over everything: cold indigo rain.
-Background: rain.
-
-### Panel 04 → chapters/ch06/out/04.png · MOOD A
-Shot: close-up.
-Characters: foreground: TRAN: 58-year-old tall gaunt Vietnamese man. Pale severe face with hollow cheeks and hatching lines, deep eye shadows, cold narrow grey eyes, long thin drooping black-grey moustache and a narrow goatee drawn as solid black shapes, iron-grey hair pulled tight under a tall black gauze official hat. Layered plain black and ash-grey robes with very wide sleeves. Signature items: a tall black staff topped with a small bronze weather vane, and a ring of heavy bronze keys at his sash. Expression: cold again..
-Expression and action: TRAN turning his face away.
-Lighting: follow the mood. Scene tint over everything: cold indigo rain.
-Background: rain.
-
-### Panel 05 → chapters/ch06/out/05.png · MOOD E
-Shot: medium.
-Characters: foreground: TRAN: 58-year-old tall gaunt Vietnamese man. Pale severe face with hollow cheeks and hatching lines, deep eye shadows, cold narrow grey eyes, long thin drooping black-grey moustache and a narrow goatee drawn as solid black shapes, iron-grey hair pulled tight under a tall black gauze official hat. Layered plain black and ash-grey robes with very wide sleeves. Signature items: a tall black staff topped with a small bronze weather vane, and a ring of heavy bronze keys at his sash. VERSION tre: flashback: same, 10 years younger, black moustache, no hat. Expression: waiting..
-Expression and action: flashback: a younger TRAN standing every dawn beside an empty bronze letter box at the gate while seasons blur behind him.
-Lighting: follow the mood. Scene tint over everything: cold indigo rain.
-Background: misty, ghostly translucent seasons.
-
-### Panel 06 → chapters/ch06/out/06.png · MOOD D
-Shot: wide interior.
-Characters: none (scenery or object shot).
-Expression and action: beyond the half-open gate: a colossal hall of silent bronze bellows, thousands of glowing cyan wisps sealed in glass cylinders stacked into the dark.
-Lighting: follow the mood. Scene tint over everything: cold indigo with cyan glow from glass cylinders.
-Background: cold indigo, cyan glow.
-
-### Panel 07 → chapters/ch06/out/07.png · MOOD A
-Shot: medium, dutch tilt.
-Characters: foreground: SAM: 25-year-old Vietnamese man, tall athletic build. Long dark-navy hair loose to the shoulders with one white streak falling over the RIGHT side of his face, sharp narrow arrogant eyes, thin smirk. Long plain navy outer robe over a black fitted inner tunic, with a flat-printed yellow zigzag lightning pattern only along the collar, black sash, black gloves, dark boots. Signature item: twin short sabres with yellow hilts crossed on his back. VERSION bang-tay: ch3-10: same, plus a white bandage wrapped around his LEFT forearm where the sleeve is torn. Expression: lunging, furious. | mid-ground: TRAN: 58-year-old tall gaunt Vietnamese man. Pale severe face with hollow cheeks and hatching lines, deep eye shadows, cold narrow grey eyes, long thin drooping black-grey moustache and a narrow goatee drawn as solid black shapes, iron-grey hair pulled tight under a tall black gauze official hat. Layered plain black and ash-grey robes with very wide sleeves. Signature items: a tall black staff topped with a small bronze weather vane, and a ring of heavy bronze keys at his sash. Expression: barely moving..
-Expression and action: SAM lunges with a sabre; TRAN barely tilts his staff and a wall of spiral wind slams SAM into the stones, cracks spreading.
-Lighting: follow the mood. Scene tint over everything: cold indigo rain.
-Background: rain, speed lines.
-Technique effect: a wall of dark grey spiral wind with bronze-coloured runes-free rings, slamming outward.
-
-### Panel 08 → chapters/ch06/out/08.png · MOOD A
-Shot: medium.
-Characters: mid-ground: TRAN: 58-year-old tall gaunt Vietnamese man. Pale severe face with hollow cheeks and hatching lines, deep eye shadows, cold narrow grey eyes, long thin drooping black-grey moustache and a narrow goatee drawn as solid black shapes, iron-grey hair pulled tight under a tall black gauze official hat. Layered plain black and ash-grey robes with very wide sleeves. Signature items: a tall black staff topped with a small bronze weather vane, and a ring of heavy bronze keys at his sash. Expression: hand extended. | foreground: LOC: a small sleek white fox the size of a cat, weightless, with a very long tail that dissolves into translucent white mist, narrow glowing cyan eyes and thin cyan swirl markings on its forehead and flanks; elegant and eerie, not cute. Expression: torn away, claws out. | foreground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: gripping its tail..
-Expression and action: an invisible current tears LOC off VY's shoulder; VY grips its tail with both hands, boots dragging furrows.
-Lighting: follow the mood. Scene tint over everything: cold indigo rain.
-Background: rain, wind streaks.
-
-### Panel 09 → chapters/ch06/out/09.png · MOOD A
-Shot: poster, wide.
-Characters: mid-ground: TRAN: 58-year-old tall gaunt Vietnamese man. Pale severe face with hollow cheeks and hatching lines, deep eye shadows, cold narrow grey eyes, long thin drooping black-grey moustache and a narrow goatee drawn as solid black shapes, iron-grey hair pulled tight under a tall black gauze official hat. Layered plain black and ash-grey robes with very wide sleeves. Signature items: a tall black staff topped with a small bronze weather vane, and a ring of heavy bronze keys at his sash. Expression: walking away. | mid-ground: LOC: a small sleek white fox the size of a cat, weightless, with a very long tail that dissolves into translucent white mist, narrow glowing cyan eyes and thin cyan swirl markings on its forehead and flanks; elegant and eerie, not cute. Expression: paw pressed to glass. | foreground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: pinned. | foreground: STORM WOLVES: wolf-sized spirits made of dark swirling storm cloud with hand-drawn pale-blue lightning crackling inside, narrow glowing white eyes, no solid body, trailing mist. Expression: pinning her..
-Expression and action: storm wolves pin VY, KHOA and SAM to the terrace as TRAN walks away carrying LOC sealed in a glass and bronze cylinder.
-Lighting: follow the mood. Scene tint over everything: cold indigo rain.
-Background: lightning and rain.
-
 ### Panel 10 → chapters/ch06/out/10.png · MOOD A
 Shot: close-up.
-Characters: none (scenery or object shot).
-Expression and action: the colossal gate slamming shut; the glowing envelope lies in a puddle, VY's bloodied hand reaching for it.
+Characters: foreground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: only her hand and sleeve visible..
+Expression and action: the colossal gate slamming shut; the glowing envelope lies in a puddle; VY's bloodied hand reaches for it: a WOMAN's hand in a black leather bracer, plain crimson sleeve (no pattern), part of her crimson tunic visible.
 Lighting: follow the mood. Scene tint over everything: cold indigo rain.
 Background: rain hammering.
 
 When all panels are saved, list chapters/ch06/out/ and stop.
 
 codex
-I’ll use the imagegen skill and the supplied character and style references to create the panels in the specified order, saving each completed image and recording its status.
+Tôi sẽ dùng skill imagegen để tạo panel 10 theo các ảnh tham chiếu và lưu đúng vị trí yêu cầu.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md && cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
  succeeded in 0ms:
+# Mục lục tài liệu Nghĩa Toon
+
+> **AI mới vào dự án: đọc hết trang này (khoảng 2 phút), rồi CHỈ mở những file mà bảng "Việc cần làm" chỉ tới.** Không đọc cả thư mục `docs/` một lượt: tốn token và không cần.
+
+Nghĩa Toon là web đọc truyện tranh cuộn dọc tiếng Việt, chứa **nhiều truyện, nhiều thể loại** (manhwa Hàn, manhua Trung, manga Nhật, hiện đại, cổ trang…). Web tĩnh Astro 7, deploy GitHub Pages, không có backend. Chữ do AI viết theo quy trình ở đây, tranh do Codex CLI vẽ.
+
+## Việc cần làm → đọc gì
+
+| Việc | Đọc (theo thứ tự) | Sửa ở đâu | Lệnh |
+| --- | --- | --- | --- |
+| **Phối hợp Claude + Codex**, chia việc song song | `quy-trinh/0-phan-vai.md` | | |
+| Làm **truyện mới** từ đầu | `quy-trinh/1-truyen-moi.md` → file thể loại trong `the-loai/` → `quy-trinh/2-kich-ban.md` | `docs/truyen/<slug>.md` + bộ dữ liệu truyện | xem file 1 |
+| Viết / sửa **lời thoại, kịch bản** | `truyen/<slug>.md` → `quy-trinh/2-kich-ban.md` | `chapters/chXX/script.json` | `npm run build` |
+| **Vẽ** chương / bản mẫu nhân vật | `quy-trinh/3-ve-anh.md` | `characters/`, `style/`, `tools/ve-anh/` | `bash tools/ve-anh/ve-het.sh 1 10` |
+| Sửa **giao diện web**, thêm truyện vào web | `quy-trinh/4-web.md` | `src/` | `npm run build`, `npm run deploy` |
+| **Chấm điểm** chữ / tranh / giao diện | `quy-trinh/5-cham-diem.md` | (chỉ đọc) | prompt mẫu có sẵn |
+| Thêm **thể loại / văn phong mới** | `the-loai/README.md` | `the-loai/<ten>.md`, `tools/ve-anh/khoi.mjs` | |
+| Tránh lỗi cũ | `bai-hoc.md` | thêm dòng mới khi gặp lỗi mới | |
+
+## Bản đồ thư mục
+
+```
+CLAUDE.md, AGENTS.md     Lối vào cho AI: luật cứng + trỏ về trang này.
+docs/
+  README.md              Trang này (mục lục).
+  quy-trinh/             Cách làm, chung cho MỌI truyện: 0 phân vai, 1 truyện mới, 2 kịch bản, 3 vẽ ảnh, 4 web, 5 chấm điểm.
+  the-loai/              Gói văn phong + nét vẽ theo thể loại (murim-han.md, …). Truyện chọn 1 gói.
+  truyen/<slug>.md       Thẻ truyện: tóm tắt, nhân vật, thuật ngữ, luật, tiến độ. Đọc file này thay vì đọc hết dữ liệu.
+  bai-hoc.md             Lỗi đã gặp và cách tránh.
+world.json, glossary.json, characters/, story/, chapters/, style/   Dữ liệu truyện đầu (Gió Ngược), để ở gốc repo.
+truyen/<slug>/           Dữ liệu các truyện sau, cùng bộ file + truyen.json (slug, goi, extra_speakers).
+tools/ve-anh/            Script ghép prompt, gọi Codex vẽ, hậu kỳ ảnh. Truyện khác truyện gốc: thêm TRUYEN=<slug> trước lệnh.
+tools/ve-anh/goi/        Gói thể loại bản máy đọc (STYLE/MOOD/AVOID/ROLE/MAU).
+tools/kiem-tra.mjs       Kiểm tra nhất quán mọi truyện (npm run check).
+src/                     Mã web. public/truyen/<slug>/ là ảnh đã nén. Thông tin truyện trên web: src/data/<slug>.json.
+worker/, .pages.yml      Lượt xem + đánh giá (Cloudflare Worker, tùy chọn) và cấu hình Pages CMS. Xem quy-trinh/4-web.md.
+logs/                    Log vẽ, chi phí (cost.csv).
+```
+
+## Luật cứng (mọi việc)
+
+1. **Nhất quán là ưu tiên số 1**, từ chữ tới hình: nhân vật, thuật ngữ, xưng hô, giao diện giống nhau ở mọi nơi. Đổi một thứ thì đổi ở mọi file.
+2. **Dễ hiểu trước, hay sau.** Người đọc lướt trên điện thoại phải hiểu ngay.
+3. Mỗi thông tin chỉ có **một nguồn**: ngoại hình ở `bible.json`, giọng ở `voice.json`, thuật ngữ ở `glossary.json`, kịch bản ở `script.json`. Không chép tay sang nơi khác.
+4. AI vẽ **không bao giờ vẽ chữ vào ảnh**. Mọi chữ là HTML trên web.
+5. Không bịa lượt đọc, đánh giá, xếp hạng. Không đưa ảnh chụp truyện của người khác lên git (`tools/ve-anh/mau-net/`, `mau-ui/` chỉ để ở máy).
+6. Việc lớn xong phải **chấm điểm** (file 5). 8–9/10 là đạt.
+7. Giao diện web là của **nền tảng**, không gắn vào một truyện. Màu, họa tiết riêng của truyện chỉ nằm trong trang của truyện đó.
+8. Sau mỗi bài học mới: thêm 1 dòng vào `bai-hoc.md`. Quy trình sai thì sửa thẳng file quy trình.
+
+## Giao việc cho AI khác (prompt mẫu)
+
+Dán nguyên khối, thay phần trong `<>`:
+
+```
+Dự án ở ~/bong-toon. Đọc docs/README.md rồi chỉ đọc các file nó chỉ cho việc này.
+Việc: <ví dụ: viết kịch bản chương 11 của truyện gio-nguoc, 25–30 khung>.
+Ràng buộc: giữ nhất quán với docs/truyen/<slug>.md; làm xong tự chấm theo docs/quy-trinh/5-cham-diem.md;
+chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Không commit/deploy nếu tôi chưa nói.
+```
 ---
 name: "imagegen"
 description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
@@ -413,43 +414,66 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/zsh -lc "mkdir -p chapters/ch06/out && cp /Users/nghialt1/.codex/generated_images/01a27abf-c7b7-76a2-a43b-6d1c1ab9ce8f/exec-ded19cf5-4f49-41fe-abbc-71dc53250a9e.png chapters/ch06/out/01.png && printf '01 ok\\n' >> chapters/ch06/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
  succeeded in 0ms:
-codex
-Panel 01 is saved. I’m continuing through the remaining panels in the requested sequence.
+# 3. Vẽ ảnh
+
+Đọc khi: vẽ bản mẫu nhân vật, vẽ khung, sửa nét vẽ. STYLE / MOOD / AVOID của thể loại nằm ở `docs/the-loai/<gói>.md` (bản máy đọc: `tools/ve-anh/khoi.mjs`).
+
+## Công cụ
+
+- **Codex CLI**: `/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex exec -s workspace-write --skip-git-repo-check -C <thư mục> -i <ảnh>... - < prompt`. Vẽ bằng công cụ `image_gen` có sẵn, trừ vào hạn mức gói ChatGPT, không cần API key. Mất 1,5–3 phút mỗi ảnh. Không chọn được model hay chất lượng bằng cờ, chỉ dặn được trong prompt.
+- Rẻ và nhanh hơn khi có khóa API trả phí: Gemini Batch (Nano Banana), khoảng 2 USD một chương, chạy qua đêm. Chưa dùng.
+- Sau mỗi đợt vẽ: xóa `~/.codex/sessions` và thư mục `generated_images` của Codex để đỡ đầy ổ.
+
+## Script (`tools/ve-anh/`)
+
+| File | Việc | Chạy |
+| --- | --- | --- |
+| `khoi.mjs` | Chọn truyện (`TRUYEN=<slug>`), nạp gói thể loại `goi/<goi>.mjs` (STYLE, MOOD, AVOID, ROLE, MAU), đọc `world.json`, `characters/*/bible.json`. | (được import) |
+| `ve-sheet.mjs` | In prompt vẽ bản mẫu cho nhân vật chưa có `default.png` | `node tools/ve-anh/ve-sheet.mjs \| codex exec ... -` |
+| `tao-prompt.mjs` | Ghép prompt một chương từ `script.json` (bỏ qua khung đã có ảnh hoặc là `reuse`) | `node tools/ve-anh/tao-prompt.mjs 3` |
+| `ve.sh` | Gửi prompt + ảnh kèm cho Codex, lặp tối đa 4 lượt tới khi đủ khung, ghi `logs/cost.csv` | `bash tools/ve-anh/ve.sh 3` |
+| `ve-het.sh` | Vẽ nhiều chương liền, nén sau mỗi chương | `bash tools/ve-anh/ve-het.sh 1 10` |
+| `nen-anh.mjs` | Hậu kỳ + WebP 800px vào `public/truyen/<slug>/XX/NN.webp`, ghi `src/data/anh.json` | `node tools/ve-anh/nen-anh.mjs [--lai]` |
+
+Vẽ lại một khung: xóa `chapters/chXX/out/NN.png`, chạy `ve.sh XX` rồi `nen-anh.mjs --lai`.
+
+## Giữ nhân vật nhất quán
+
+1. Ngoại hình viết **một lần** trong `characters/<id>/bible.json`: `appearance_en` (câu đầu nói giới tính/loài), `identity_keys` (3–5 điểm bắt buộc), `versions` (`{"default": "ch1-10", "<tên>": "chX-Y: mô tả trang phục tiếng Anh"}`: phần trước dấu `:` là chương áp dụng, script chỉ đưa phần mô tả vào prompt), thêm `want`, `fear`, `flaw`, `color` cho nhân vật chính. Script chèn nguyên văn.
+2. **Câu đầu mô tả nói rõ giới tính và loài**: "VY is a WOMAN", "LOC is a small white FOX, not a person". Thiếu câu này model vẽ nữ tóc dài thành nam, linh thú thành người.
+3. Mỗi lượt vẽ gửi kèm: bản mẫu nhân vật + ảnh chuẩn nét `style/anchor-*.png` + ảnh mẫu nét `tools/ve-anh/mau-net/` (chỉ ở máy).
+4. Vẽ bản mẫu **từng tấm một**, lưu ngay. Vẽ cả loạt dễ kẹt và lẫn tấm.
+5. Sau chương 1, chọn 1 khung đẹp nhất cho mỗi mood làm `style/anchor-<mood>.png`, gửi kèm mọi chương sau.
+6. Prompt ghi STYLE/MOOD/AVOID **một lần ở đầu** và dặn Codex chép nguyên văn vào từng ảnh (đỡ token). Thêm dòng CLEAN: "large simple shapes, only the details that matter, simple uncluttered background". Chủ dự án không thích ảnh rối.
+7. Chừa 12% trên và dưới khung không có mặt người, để đặt bong bóng.
+
+## Bản mẫu nhân vật
+
+Nền trắng phẳng, ánh sáng trung tính, khổ ngang 3:2: mặt trước, nghiêng, 3/4, 6 biểu cảm (thường, giận, cười, sốc, hài, đỏ mặt), 1 toàn thân. Thiết kế cũ để tham khảo ở `characters/_cu/`, không dùng làm mẫu nét.
+
+## Hậu kỳ (đã có trong `nen-anh.mjs`)
+
+Grain đơn sắc ~5% (mood E ~12%, giảm bão hòa). Mood A, D tăng tương phản; B, C tăng nhẹ bão hòa. Không làm mịn, không blur. Giữ bản gốc PNG.
+
+## Kiểm tra ảnh (dính ≥ 2 lỗi thì vẽ lại)
+
+- [ ] Sai `identity_keys` (giới tính, tóc, sẹo, tay máy, món đồ đặc trưng)
+- [ ] Da bóng airbrush, bóng đổ mềm, kiểu concept art
+- [ ] Chi tiết đều khắp khung, nền rối
+- [ ] Sai mood hoặc sai `scene_tint`
+- [ ] Có chữ, watermark
+- [ ] Tay, ngón tay lỗi
+
+Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact sheet) rồi nhìn một lượt.
+
+## Chi phí thực tế
+
+`logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
+
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27abf-c7b7-76a2-a43b-6d1c1ab9ce8f/exec-813e2882-612e-4a8f-a8af-51a23e00b560.png chapters/ch06/out/02.png && printf '02 ok\\n' >> chapters/ch06/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-codex
-Panels 01 and 02 are recorded; panel 04 is rendering now.
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27abf-c7b7-76a2-a43b-6d1c1ab9ce8f/exec-ffc8082e-6afd-4635-82ec-7dc8f1b90221.png chapters/ch06/out/04.png && printf '04 ok\\n' >> chapters/ch06/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27abf-c7b7-76a2-a43b-6d1c1ab9ce8f/exec-d5871900-085d-4d37-9add-a6f621f849a7.png chapters/ch06/out/05.png && printf '05 ok\\n' >> chapters/ch06/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-codex
-Panel 05 is saved, and the hall scene for panel 06 is rendering.
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27abf-c7b7-76a2-a43b-6d1c1ab9ce8f/exec-ecebd16f-aa3b-48c0-83ab-d08f890dad06.png chapters/ch06/out/06.png && printf '06 ok\\n' >> chapters/ch06/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-codex
-Panel 06 is saved. The action panel with Sam and Tran is still rendering.
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27abf-c7b7-76a2-a43b-6d1c1ab9ce8f/exec-bc69a8f5-e918-4cc7-8922-1198bf9fe92d.png chapters/ch06/out/07.png && printf '07 ok\\n' >> chapters/ch06/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-codex
-Panel 07 is recorded; panel 08 is rendering.
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27abf-c7b7-76a2-a43b-6d1c1ab9ce8f/exec-06a338c9-0ddb-45ac-afc7-1f67c5008d80.png chapters/ch06/out/08.png && printf '08 ok\\n' >> chapters/ch06/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-codex
-Panel 08 is saved. The terrace confrontation is rendering for panel 09.
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27abf-c7b7-76a2-a43b-6d1c1ab9ce8f/exec-43760dba-a3bb-4999-9a43-8f33c5c27c3f.png chapters/ch06/out/09.png && printf '09 ok\\n' >> chapters/ch06/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27abf-c7b7-76a2-a43b-6d1c1ab9ce8f/exec-4c0c24af-daa9-46e3-84fa-8f424b59b00e.png chapters/ch06/out/10.png && printf '10 ok\\n' >> chapters/ch06/out/done.txt && ls -1 chapters/ch06/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27afb-e8a8-7f52-bca3-2f0876e5eeac/exec-9172bfc8-3181-4997-8988-9d854b59d3e1.png chapters/ch06/out/10.png && printf '10 ok\\n' >> chapters/ch06/out/done.txt && ls chapters/ch06/out/" in /Users/nghialt1/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -478,7 +502,7 @@ codex
 done.txt
 ```
 tokens used
-49,539
+12,459
 `chapters/ch06/out/`:
 
 ```text
