@@ -21,15 +21,7 @@
    "action_en": "VAN's nose over the tea cup, steam curling, her eyes open and focused above the rim",
    "background_en": "soft dark blur",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "van",
-     "type": "inner",
-     "text": "Hương đầu: hoa cúc.",
-     "x": 50,
-     "y": 12
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -88,6 +80,13 @@
    "background_en": "soft dark blur",
    "technique": null,
    "dialogue": [
+    {
+     "who": "van",
+     "type": "inner",
+     "text": "Hoa cúc. Mật ong.",
+     "x": 50,
+     "y": 12
+    },
     {
      "who": "van",
      "type": "inner",
@@ -210,14 +209,14 @@
      "who": "man",
      "type": "say",
      "text": "Đặc vụ Tiểu Mạn nhận nhiệm vụ!",
-     "x": 40,
+     "x": 48,
      "y": 14
     },
     {
      "who": "man",
      "type": "say",
      "text": "Bạn em làm phòng xét nghiệm. Chiều có kết quả.",
-     "x": 40,
+     "x": 48,
      "y": 86
     }
    ],
@@ -341,7 +340,7 @@
      "who": "van",
      "type": "inner",
      "text": "Những buổi tối tôi quên... có lẽ không phải vì tôi giống mẹ.",
-     "x": 40,
+     "x": 50,
      "y": 86
     }
    ],
@@ -361,47 +360,41 @@
   },
   {
    "id": "ch08-p10",
-   "mood": "A",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "crop of ch08-p07",
+   "mood": "E",
+   "place": "can-ho",
+   "scene_tint": "soft morning light",
+   "shot": "crop of ch06-p02",
    "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "very still"
-    },
-    {
-     "id": "man",
-     "version": "default",
-     "position": "mid",
-     "expression": "pale, sunglasses off, holding a paper"
-    }
-   ],
-   "action_en": "reuse crop of ch08-p07: MAN, fierce",
-   "background_en": "long amber light, dust",
+   "cast": [],
+   "action_en": "reuse crop of ch06-p02: the notebook on the breakfast table, remembered",
+   "background_en": "morning light, cold edges",
    "technique": null,
    "dialogue": [
     {
-     "who": "man",
-     "type": "say",
-     "text": "Em đem mẫu trà nộp công an liền!",
-     "x": 70,
+     "who": "van",
+     "type": "inner",
+     "text": "Cuốn sổ trên bàn ăn, mép xếp thẳng hàng... Chắc anh ta đã đọc lời giải.",
+     "x": 50,
+     "y": 12
+    },
+    {
+     "who": "van",
+     "type": "inner",
+     "text": "Kẻ bỏ thuốc vào trà, sao lại dặn tôi ngửi trà?",
+     "x": 50,
      "y": 86
     }
    ],
    "sfx": [],
    "inset_portrait": null,
-   "gap_after": "short",
+   "gap_after": "long",
    "reuse": {
-    "from": "ch08-p07",
+    "from": "ch06-p02",
     "crop": [
-     45,
      0,
-     55,
-     60
+     0,
+     100,
+     100
     ]
    },
    "image": null
@@ -427,23 +420,30 @@
      "expression": "pale, sunglasses off, holding a paper"
     }
    ],
-   "action_en": "reuse crop of ch08-p07: VAN wiping her eyes, thinking clearly",
+   "action_en": "reuse crop of ch08-p07: MAN fierce, VAN wiping her eyes, thinking clearly",
    "background_en": "long amber light, dust",
    "technique": null,
    "dialogue": [
+    {
+     "who": "man",
+     "type": "say",
+     "text": "Em đem mẫu trà nộp công an liền!",
+     "x": 70,
+     "y": 12
+    },
     {
      "who": "van",
      "type": "say",
      "text": "Ừ. Nhưng kết quả này chưa chứng minh được anh ta bỏ thuốc.",
      "x": 30,
-     "y": 12
+     "y": 50
     },
     {
      "who": "van",
      "type": "say",
      "text": "Anh ta cứ lùng một cây bút ghi âm. Trong đó chắc có thứ anh ta sợ.",
      "x": 30,
-     "y": 86
+     "y": 88
     }
    ],
    "sfx": [],
@@ -454,8 +454,8 @@
     "crop": [
      0,
      0,
-     55,
-     60
+     100,
+     100
     ]
    },
    "image": null
@@ -528,7 +528,7 @@
      "who": "man",
      "type": "say",
      "text": "Lý do kinh điển!",
-     "x": 30,
+     "x": 50,
      "y": 86
     }
    ],
@@ -598,18 +598,10 @@
      "expression": "frozen, arms half raised"
     }
    ],
-   "action_en": "reuse crop of ch08-p14: LUC looking down at her",
+   "action_en": "reuse crop of ch08-p14: LUC looking down at her, noticing her tears",
    "background_en": "warm golden backlight, floating particles",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "luc",
-     "type": "say",
-     "text": "...Cô khóc.",
-     "x": 60,
-     "y": 12
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -652,8 +644,8 @@
     {
      "who": "van",
      "type": "say",
-     "text": "Không. Tôi dị ứng tuyết tùng.",
-     "x": 30,
+     "text": "Tôi không khóc. Tôi dị ứng tuyết tùng.",
+     "x": 50,
      "y": 86
     }
    ],
@@ -754,7 +746,7 @@
      "who": "van",
      "type": "say",
      "text": "Bốn tháng trước, chúng ta là gì của nhau?",
-     "x": 30,
+     "x": 50,
      "y": 86
     }
    ],
@@ -840,7 +832,7 @@
      "who": "luc",
      "type": "say",
      "text": "Tôi đã hứa. Tôi tin cô sẽ tự tìm ra.",
-     "x": 55,
+     "x": 50,
      "y": 86
     }
    ],

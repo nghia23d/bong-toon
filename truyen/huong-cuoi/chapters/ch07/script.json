@@ -119,7 +119,7 @@
      "who": "van",
      "type": "say",
      "text": "Một người phụ nữ?",
-     "x": 30,
+     "x": 55,
      "y": 86
     }
    ],
@@ -160,14 +160,14 @@
      "who": "luc",
      "type": "say",
      "text": "...Phải.",
-     "x": 60,
+     "x": 48,
      "y": 12
     },
     {
      "who": "luc",
      "type": "say",
      "text": "Tôi không nói dối cô. Nên tôi im lặng.",
-     "x": 60,
+     "x": 48,
      "y": 86
     }
    ],
@@ -314,18 +314,10 @@
      "expression": "dramatic pose, finger raised"
     }
    ],
-   "action_en": "reuse crop of ch07-p07: VAN, flat",
+   "action_en": "reuse crop of ch07-p07: VAN, flat, blank stare",
    "background_en": "pastel background, sparkles",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "van",
-     "type": "say",
-     "text": "Bạch nguyệt... gì?",
-     "x": 70,
-     "y": 86
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -369,7 +361,7 @@
      "who": "man",
      "type": "say",
      "text": "Mối tình đầu không quên được! Trong truyện người ta toàn thế!",
-     "x": 35,
+     "x": 67,
      "y": 86
     }
    ],
@@ -439,7 +431,7 @@
      "expression": "alarmed"
     }
    ],
-   "action_en": "a small old iron safe standing open and empty in the back office, VAN kneeling in front of it, MAN bending over her shoulder",
+   "action_en": "a small old iron safe standing open and empty in the back office, fresh scratches around its lock, VAN kneeling in front of it, MAN bending over her shoulder",
    "background_en": "dim desk lamp, filing shelves",
    "technique": null,
    "dialogue": [
@@ -466,45 +458,6 @@
   },
   {
    "id": "ch07-p12",
-   "mood": "A",
-   "place": "tiem",
-   "scene_tint": "dim back office light",
-   "shot": "crop of ch07-p11",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "grim"
-    },
-    {
-     "id": "man",
-     "version": "default",
-     "position": "mid",
-     "expression": "alarmed"
-    }
-   ],
-   "action_en": "reuse crop of ch07-p11: fresh scratches around the empty safe's lock",
-   "background_en": "dim desk lamp, filing shelves",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": {
-    "from": "ch07-p11",
-    "crop": [
-     20,
-     30,
-     60,
-     50
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch07-p13",
    "mood": "A",
    "place": "tiem",
    "scene_tint": "dim back office light",
@@ -549,7 +502,7 @@
    "image": null
   },
   {
-   "id": "ch07-p14",
+   "id": "ch07-p13",
    "mood": "C",
    "place": "can-ho",
    "scene_tint": "warm evening beige",
@@ -595,11 +548,11 @@
    "image": null
   },
   {
-   "id": "ch07-p15",
+   "id": "ch07-p14",
    "mood": "C",
    "place": "can-ho",
    "scene_tint": "warm evening beige",
-   "shot": "crop of ch07-p14",
+   "shot": "crop of ch07-p13",
    "group_with": null,
    "cast": [
     {
@@ -615,7 +568,7 @@
      "expression": "earnest, pained"
     }
    ],
-   "action_en": "reuse crop of ch07-p14: VAN, frozen",
+   "action_en": "reuse crop of ch07-p13: VAN, frozen",
    "background_en": "city lights bokeh",
    "technique": null,
    "dialogue": [],
@@ -623,7 +576,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": {
-    "from": "ch07-p14",
+    "from": "ch07-p13",
     "crop": [
      0,
      10,
@@ -634,11 +587,11 @@
    "image": null
   },
   {
-   "id": "ch07-p16",
+   "id": "ch07-p15",
    "mood": "C",
    "place": "can-ho",
    "scene_tint": "warm evening beige",
-   "shot": "crop of ch07-p14",
+   "shot": "crop of ch07-p13",
    "group_with": null,
    "cast": [
     {
@@ -654,7 +607,7 @@
      "expression": "earnest, pained"
     }
    ],
-   "action_en": "reuse crop of ch07-p14: GIANG, sincere eyes",
+   "action_en": "reuse crop of ch07-p13: GIANG, sincere eyes",
    "background_en": "city lights bokeh",
    "technique": null,
    "dialogue": [
@@ -662,14 +615,14 @@
      "who": "giang",
      "type": "say",
      "text": "\"Đừng cho ai xem những tin này.\" Anh viết đó.",
-     "x": 70,
+     "x": 45,
      "y": 12
     },
     {
      "who": "giang",
      "type": "say",
      "text": "Anh sợ em tin Lục tổng hơn tin anh.",
-     "x": 70,
+     "x": 45,
      "y": 86
     }
    ],
@@ -677,7 +630,7 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": {
-    "from": "ch07-p14",
+    "from": "ch07-p13",
     "crop": [
      45,
      0,
@@ -688,7 +641,7 @@
    "image": null
   },
   {
-   "id": "ch07-p17",
+   "id": "ch07-p16",
    "mood": "A",
    "place": "can-ho",
    "scene_tint": "warm evening beige",
@@ -710,7 +663,7 @@
      "who": "van",
      "type": "say",
      "text": "Vậy tin đầu tiên anh viết gì?",
-     "x": 40,
+     "x": 48,
      "y": 86
     }
    ],
@@ -721,7 +674,7 @@
    "image": null
   },
   {
-   "id": "ch07-p18",
+   "id": "ch07-p17",
    "mood": "A",
    "place": "can-ho",
    "scene_tint": "warm evening beige",
@@ -749,14 +702,7 @@
      "who": "giang",
      "type": "say",
      "text": "Anh bảo em đừng ký gì cả.",
-     "x": 70,
-     "y": 12
-    },
-    {
-     "who": "giang",
-     "type": "say",
-     "text": "Lúc đó anh chưa biết Lục tổng muốn gì.",
-     "x": 70,
+     "x": 45,
      "y": 86
     }
    ],
@@ -775,11 +721,65 @@
    "image": null
   },
   {
+   "id": "ch07-p18",
+   "mood": "C",
+   "place": "can-ho",
+   "scene_tint": "warm evening beige",
+   "shot": "crop of ch07-p13",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "stunned"
+    },
+    {
+     "id": "giang",
+     "version": "default",
+     "position": "mid",
+     "expression": "earnest, pained"
+    }
+   ],
+   "action_en": "reuse crop of ch07-p13: GIANG leaning closer, voice low and sure",
+   "background_en": "city lights bokeh",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "giang",
+     "type": "say",
+     "text": "Còn đêm thứ Năm: hương giữa của \"Vãn\" thiếu vỏ cam đắng.",
+     "x": 50,
+     "y": 12
+    },
+    {
+     "who": "giang",
+     "type": "say",
+     "text": "Ngoài em ra, còn ai biết chuyện đó?",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch07-p13",
+    "crop": [
+     40,
+     0,
+     60,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
    "id": "ch07-p19",
    "mood": "A",
    "place": "can-ho",
    "scene_tint": "warm evening beige",
-   "shot": "crop of ch07-p17",
+   "shot": "crop of ch07-p16",
    "group_with": null,
    "cast": [
     {
@@ -789,28 +789,20 @@
      "expression": "eyes narrowed, testing"
     }
    ],
-   "action_en": "reuse crop of ch07-p17: VAN, unreadable",
+   "action_en": "reuse crop of ch07-p16: VAN's eyes wide, shaken",
    "background_en": "cool city light on one side of her face",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "van",
-     "type": "inner",
-     "text": "Đúng một nửa. Anh ấy không nhắc chuyện đừng uống.",
-     "x": 40,
-     "y": 86
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
-   "gap_after": "short",
+   "gap_after": "long",
    "reuse": {
-    "from": "ch07-p17",
+    "from": "ch07-p16",
     "crop": [
-     0,
-     0,
-     100,
-     100
+     15,
+     10,
+     70,
+     55
     ]
    },
    "image": null
@@ -850,8 +842,8 @@
     {
      "who": "giang",
      "type": "say",
-     "text": "Uống chút trà đi em.",
-     "x": 40,
+     "text": "Uống chút trà đi em. Thứ Ba ký xong là hết lo, nhé.",
+     "x": 70,
      "y": 86
     }
    ],
@@ -863,6 +855,45 @@
   },
   {
    "id": "ch07-p21",
+   "mood": "C",
+   "place": "can-ho",
+   "scene_tint": "warm lamp in a dark apartment",
+   "shot": "crop of ch07-p20",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "bg",
+     "expression": "watching"
+    },
+    {
+     "id": "giang",
+     "version": "default",
+     "position": "fg",
+     "expression": "gentle smile, both hands on the thermos"
+    }
+   ],
+   "action_en": "reuse crop of ch07-p20: pale tea streaming into the small cup, steam rising",
+   "background_en": "lamp light, dark balcony glass",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch07-p20",
+    "crop": [
+     30,
+     40,
+     60,
+     50
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch07-p22",
    "mood": "A",
    "place": "can-ho",
    "scene_tint": "warm lamp in a dark apartment",
@@ -903,7 +934,7 @@
    "image": null
   },
   {
-   "id": "ch07-p22",
+   "id": "ch07-p23",
    "mood": "A",
    "place": "benh-vien",
    "scene_tint": "dark night blue with a cold phone glow",
@@ -944,7 +975,7 @@
    "image": null
   },
   {
-   "id": "ch07-p23",
+   "id": "ch07-p24",
    "mood": "A",
    "place": "can-ho",
    "scene_tint": "warm lamp in a dark apartment",
@@ -966,14 +997,14 @@
      "who": "van",
      "type": "say",
      "text": "Cảm ơn anh.",
-     "x": 30,
+     "x": 48,
      "y": 12
     },
     {
      "who": "van",
      "type": "inner",
-     "text": "Người nhắn tin bảo tôi ngửi. Không phải uống.",
-     "x": 30,
+     "text": "Anh vừa rót trà... lại vừa nhắn tôi ngửi nó?",
+     "x": 48,
      "y": 86
     }
    ],

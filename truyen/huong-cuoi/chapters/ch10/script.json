@@ -176,14 +176,14 @@
      "who": "van",
      "type": "say",
      "text": "Tôi ký.",
-     "x": 30,
+     "x": 48,
      "y": 12
     },
     {
      "who": "van",
      "type": "say",
-     "text": "Nhưng là phương án gia hạn nợ của Lục Thị. Vãn Hương không bán.",
-     "x": 30,
+     "text": "Nhưng là phương án gia hạn nợ, Lục Thị đã ký sẵn. Vãn Hương không bán.",
+     "x": 48,
      "y": 86
     }
    ],
@@ -216,7 +216,7 @@
      "who": "khach",
      "type": "say",
      "text": "Cô Tô, thế này là sao?",
-     "x": 70,
+     "x": 40,
      "y": 12
     }
    ],
@@ -298,14 +298,14 @@
      "who": "giang",
      "type": "say",
      "text": "Trà của cô ấy, uống vào là quên.",
-     "x": 50,
+     "x": 48,
      "y": 12
     },
     {
      "who": "giang",
      "type": "say",
-     "text": "Cuộc họp thứ Ba ký xong, chia tiền như đã hứa.",
-     "x": 50,
+     "text": "Thứ Ba sau tiệc, cô ấy ký xong, chia tiền như đã hứa.",
+     "x": 48,
      "y": 86
     }
    ],
@@ -404,7 +404,7 @@
      "who": "van",
      "type": "say",
      "text": "Không. Tôi chỉ đọc tin nhắn của chính mình.",
-     "x": 40,
+     "x": 48,
      "y": 86
     }
    ],
@@ -494,7 +494,7 @@
      "who": "luc",
      "type": "say",
      "text": "Cảnh sát đang đợi dưới sảnh.",
-     "x": 70,
+     "x": 40,
      "y": 86
     }
    ],
@@ -631,6 +631,45 @@
   {
    "id": "ch10-p17",
    "mood": "C",
+   "place": "san-thuong",
+   "scene_tint": "deep night blue with warm string lights",
+   "shot": "crop of ch10-p16",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "hop",
+     "position": "mid",
+     "expression": "peaceful"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "quiet"
+    }
+   ],
+   "action_en": "reuse crop of ch10-p16: their hands resting side by side on the railing, almost touching",
+   "background_en": "deep night blue, warm string lights",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch10-p16",
+    "crop": [
+     30,
+     50,
+     40,
+     40
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch10-p18",
+   "mood": "C",
    "place": "benh-vien",
    "scene_tint": "dark night blue with a cold phone glow",
    "shot": "crop of ch01-p19",
@@ -684,7 +723,7 @@
    "image": null
   },
   {
-   "id": "ch10-p18",
+   "id": "ch10-p19",
    "mood": "C",
    "place": "san-thuong",
    "scene_tint": "deep night blue with warm string lights",
@@ -706,7 +745,7 @@
      "who": "luc",
      "type": "say",
      "text": "Anh tên là Lục Cảnh Thâm.",
-     "x": 60,
+     "x": 48,
      "y": 86
     }
    ],
@@ -717,7 +756,7 @@
    "image": null
   },
   {
-   "id": "ch10-p19",
+   "id": "ch10-p20",
    "mood": "B",
    "place": "san-thuong",
    "scene_tint": "deep night blue with warm string lights",
@@ -745,7 +784,7 @@
      "who": "van",
      "type": "say",
      "text": "Em biết rồi.",
-     "x": 30,
+     "x": 50,
      "y": 86
     }
    ],
@@ -764,11 +803,11 @@
    "image": null
   },
   {
-   "id": "ch10-p20",
+   "id": "ch10-p21",
    "mood": "C",
    "place": "san-thuong",
    "scene_tint": "deep night blue with warm string lights",
-   "shot": "crop of ch10-p18",
+   "shot": "crop of ch10-p19",
    "group_with": null,
    "cast": [
     {
@@ -778,7 +817,7 @@
      "expression": "nervous for the first time, sincere"
     }
    ],
-   "action_en": "reuse crop of ch10-p18: LUC, steady",
+   "action_en": "reuse crop of ch10-p19: LUC, steady",
    "background_en": "night bokeh",
    "technique": null,
    "dialogue": [
@@ -786,14 +825,14 @@
      "who": "luc",
      "type": "say",
      "text": "Anh yêu em từ tháng Chín.",
-     "x": 60,
+     "x": 48,
      "y": 12
     },
     {
      "who": "luc",
      "type": "say",
      "text": "Tuần này, anh lại yêu em từ đầu.",
-     "x": 60,
+     "x": 48,
      "y": 86
     }
    ],
@@ -801,7 +840,7 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": {
-    "from": "ch10-p18",
+    "from": "ch10-p19",
     "crop": [
      10,
      0,
@@ -812,7 +851,7 @@
    "image": null
   },
   {
-   "id": "ch10-p21",
+   "id": "ch10-p22",
    "mood": "C",
    "place": "san-thuong",
    "scene_tint": "deep night blue with warm string lights",
@@ -843,7 +882,7 @@
    "image": null
   },
   {
-   "id": "ch10-p22",
+   "id": "ch10-p23",
    "mood": "C",
    "place": "xuong",
    "scene_tint": "soft spring morning light",
@@ -896,11 +935,11 @@
    "image": null
   },
   {
-   "id": "ch10-p23",
+   "id": "ch10-p24",
    "mood": "B",
    "place": "xuong",
    "scene_tint": "soft spring morning light",
-   "shot": "crop of ch10-p22",
+   "shot": "crop of ch10-p23",
    "group_with": null,
    "cast": [
     {
@@ -916,7 +955,7 @@
      "expression": "leaning over her shoulder"
     }
    ],
-   "action_en": "reuse crop of ch10-p22: LUC, deadpan; VAN grinning up at him",
+   "action_en": "reuse crop of ch10-p23: LUC, deadpan; VAN grinning up at him",
    "background_en": "bright morning, full shelves",
    "technique": null,
    "dialogue": [
@@ -939,7 +978,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": {
-    "from": "ch10-p22",
+    "from": "ch10-p23",
     "crop": [
      30,
      0,

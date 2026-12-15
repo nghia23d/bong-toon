@@ -2,7 +2,7 @@
 //   grain đơn sắc ~5% (mood E: ~12% và giảm bão hòa) · mood A, D: tăng tương phản, kéo vùng tối về gần đen · mood B, C: tăng nhẹ bão hòa · không làm mịn, không blur.
 // Ảnh chung: bìa, ảnh chia sẻ, logo (tools/ve-anh/ref/), bản mẫu nhân vật (characters/<id>/default.png).
 // Chạy: node tools/ve-anh/nen-anh.mjs   (thêm --lai để làm lại ảnh đã có; truyện khác: TRUYEN=<slug> node ...)
-import { readdirSync, existsSync, mkdirSync, writeFileSync, readFileSync } from 'node:fs';
+import { readdirSync, existsSync, mkdirSync, writeFileSync, readFileSync, statSync } from 'node:fs';
 import sharp from 'sharp';
 import { R, SLUG } from './khoi.mjs';
 const P = R === '.' ? '' : R + '/', REF = R === '.' ? 'tools/ve-anh/ref' : `${R}/ref`, MAN = 'src/data/anh.json', W = 800, LAI = process.argv.includes('--lai');
@@ -26,7 +26,7 @@ for (const d of existsSync(`${P}chapters`) ? readdirSync(`${P}chapters`).filter(
     await save(await hauKy(src, p.mood), dst); n++;
   }
 }
-if (existsSync(`${REF}/bia.png`) && (LAI || !man[`/truyen/${SLUG}/bia.webp`])) {
+if (existsSync(`${REF}/bia.png`) && (LAI || !man[`/truyen/${SLUG}/bia.webp`] || statSync(`${REF}/bia.png`).mtimeMs > statSync(`public/truyen/${SLUG}/bia.webp`).mtimeMs)) {
   await save(await hauKy(`${REF}/bia.png`, 'A'), `/truyen/${SLUG}/bia.webp`);
   if (R === '.') await sharp(`${REF}/bia.png`).resize(1200, 630, { fit: 'cover', position: 'attention' }).jpeg({ quality: 82 }).toFile('public/assets/og.jpg'); // ảnh chia sẻ chung của web lấy từ truyện đầu
 }
@@ -34,6 +34,12 @@ if (R === '.' && existsSync(`${REF}/logo.png`) && !existsSync('public/assets/log
 for (const id of readdirSync(`${P}characters`).filter((x) => existsSync(`${P}characters/${x}/default.png`))) {
   const dst = `/truyen/${SLUG}/nv/${id}-sheet.webp`; if (man[dst] && !LAI) continue;
   await save(sharp(`${P}characters/${id}/default.png`).resize({ width: 1400 }), dst, 82);
+}
+// Chân dung nhân vật (characters/<id>/portrait.png, vẽ bằng ve-bia.mjs) → nv/<id>.webp dùng cho thẻ và hồ sơ nhân vật
+for (const id of readdirSync(`${P}characters`).filter((x) => existsSync(`${P}characters/${x}/portrait.png`))) {
+  const dst = `/truyen/${SLUG}/nv/${id}.webp`, src = `${P}characters/${id}/portrait.png`;
+  if (man[dst] && !LAI && statSync(src).mtimeMs < statSync(`public${dst}`).mtimeMs) continue;
+  await save(sharp(src).resize({ width: 600 }), dst, 84);
 }
 // Ảnh nhân vật cắt nền (characters/_cutout/<id>.png) cho giao diện: giữ nền trong suốt
 for (const f of existsSync(`${P}characters/_cutout`) ? readdirSync(`${P}characters/_cutout`).filter((x) => x.endsWith('.png')) : []) {

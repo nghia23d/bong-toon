@@ -173,7 +173,7 @@
      "who": "van",
      "type": "inner",
      "text": "Tôi sợ nhất là quên. Giờ thì tôi quên thật.",
-     "x": 50,
+     "x": 48,
      "y": 12
     }
    ],
@@ -211,7 +211,7 @@
     {
      "who": "man",
      "type": "say",
-     "text": "Tủ công thức cũng lấy sinh nhật mẹ làm mật mã! Cái gì chị cũng đặt số đó!",
+     "text": "Tủ công thức cũng dùng sinh nhật mẹ làm mật mã! Cái gì chị cũng đặt số đó!",
      "x": 70,
      "y": 12
     }
@@ -244,15 +244,15 @@
     {
      "who": "van",
      "type": "inner",
-     "text": "\"Vãn\". Chai nước hoa cuối cùng của mẹ.",
-     "x": 50,
+     "text": "\"Vãn\". Chai nước hoa mẹ để dở, tôi làm tiếp.",
+     "x": 48,
      "y": 12
     },
     {
      "who": "van",
      "type": "inner",
      "text": "Hương đầu: quýt. Hương cuối: tuyết tùng. Hương giữa... bỏ trống.",
-     "x": 50,
+     "x": 48,
      "y": 86
     }
    ],
@@ -285,7 +285,7 @@
      "who": "van",
      "type": "inner",
      "text": "Tuyết tùng? Tôi chưa từng thích tuyết tùng.",
-     "x": 50,
+     "x": 47,
      "y": 86
     }
    ],
@@ -378,7 +378,7 @@
      "who": "man",
      "type": "say",
      "text": "Em hỏi xe ai, chị bảo: \"Xe ôm.\"",
-     "x": 70,
+     "x": 45,
      "y": 86
     }
    ],
@@ -425,7 +425,7 @@
      "who": "man",
      "type": "say",
      "text": "Theo kinh nghiệm đọc truyện của em, đó là người tình bí mật!",
-     "x": 65,
+     "x": 50,
      "y": 12
     }
    ],
@@ -464,21 +464,13 @@
      "expression": "gossipy, sipping milk tea"
     }
    ],
-   "action_en": "reuse crop of ch03-p10: VAN deadpan",
+   "action_en": "reuse crop of ch03-p10: VAN deadpan, unimpressed",
    "background_en": "beakers and blotter strips",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "van",
-     "type": "say",
-     "text": "Mạn. Em đọc ít tiểu thuyết lại giùm chị.",
-     "x": 30,
-     "y": 86
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
-   "gap_after": "short",
+   "gap_after": "long",
    "reuse": {
     "from": "ch03-p10",
     "crop": [
@@ -558,7 +550,7 @@
      "who": "giang",
      "type": "say",
      "text": "À, em có thấy cây bút ghi âm màu bạc nào không? Đồ của công ty.",
-     "x": 45,
+     "x": 50,
      "y": 86
     }
    ],
@@ -597,18 +589,10 @@
      "expression": "smiling, eyes scanning the room"
     }
    ],
-   "action_en": "reuse crop of ch03-p14: VAN, puzzled",
+   "action_en": "reuse crop of ch03-p14: VAN, puzzled, shaking her head",
    "background_en": "warm light, his face half shadowed",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "van",
-     "type": "say",
-     "text": "Bút ghi âm nào? Em không thấy.",
-     "x": 65,
-     "y": 86
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -765,18 +749,10 @@
      "expression": "asleep curled up"
     }
    ],
-   "action_en": "reuse crop of ch03-p17: VAN turning her head toward the dark organ",
+   "action_en": "reuse crop of ch03-p17: VAN turning her head toward the dark organ, listening",
    "background_en": "dark beams, one warm lamp",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "van",
-     "type": "say",
-     "text": "...Tiếng gì vậy?",
-     "x": 40,
-     "y": 12
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -820,7 +796,7 @@
      "who": "man",
      "type": "say",
      "text": "Chuột đó chị... Ngủ đi.",
-     "x": 70,
+     "x": 50,
      "y": 86
     }
    ],
@@ -840,6 +816,47 @@
   },
   {
    "id": "ch03-p22",
+   "mood": "E",
+   "place": "xuong",
+   "scene_tint": "warm lamplight amber",
+   "shot": "crop of ch03-p03",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "bg",
+     "expression": "awed"
+    }
+   ],
+   "action_en": "reuse crop of ch03-p03: the perfume organ at dawn, quiet",
+   "background_en": "sloped wooden beams",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Sáng hôm sau.",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch03-p03",
+    "crop": [
+     20,
+     50,
+     60,
+     50
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch03-p23",
    "mood": "D",
    "place": "ca-phe",
    "scene_tint": "fresh morning light",
@@ -872,7 +889,7 @@
    "image": null
   },
   {
-   "id": "ch03-p23",
+   "id": "ch03-p24",
    "mood": "A",
    "place": "ca-phe",
    "scene_tint": "fresh morning light",

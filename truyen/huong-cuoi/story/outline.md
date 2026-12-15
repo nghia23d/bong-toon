@@ -37,6 +37,7 @@ Ký ức có thể mất, nhưng điều mình thật lòng chọn thì ở lạ
 | 10 | Lúc tin tới, hai tay Lục đều đang ở trước mặt Vãn | ch6 | ch6 |
 | 11 | Tin "Ngửi kỹ hương cuối" tới khi Giang đang cầm ấm trà | ch7 | ch8 |
 | 12 | Giang không biết sinh nhật mẹ Vãn (thử sai mã máy ở ch5, mã ngăn ở ch9) | ch5 | ch9 |
+| 17 | Sổ công thức nằm trên bàn ăn, mép xếp thẳng hàng (Giang đã đọc lời giải "vỏ cam đắng") | ch6 | ch8 |
 | 16 | Người nhắn gọi "mẹ" chứ không phải "mẹ cô" ("chỗ mẹ cất hương", "ngày của mẹ") | ch6, ch8 | ch9 |
 | 15 | Trà 'trước khi ngủ' của Giang luôn tới khoảng 23 giờ, ngay trước tin | ch1, ch7 | ch9 |
 | 13 | Giang đẩy gọng kính khi nói dối, xếp thẳng đồ (kiểm soát) | ch2, ch5 | ch10 |
@@ -44,7 +45,7 @@ Ký ức có thể mất, nhưng điều mình thật lòng chọn thì ở lạ
 
 Ch6 Vãn hỏi "Hay anh nhờ người khác gửi?", Lục: "Không. Tôi chưa từng gửi tin nào cho cô từ số đó." (loại Lục mà chưa lộ cơ chế hẹn giờ).
 
-Mồi nhử: mùi tuyết tùng (Lục), xe đen đón Vãn ban đêm (Lục), số đăng ký tên Công ty Lục Thị (ch4), "Số đó là của tôi" (ch5), buổi cà phê thứ Năm khớp tin nhắn (ch3–4). Mồi nhử thứ hai: Giang nhận là người nhắn (ch7).
+Mồi nhử: mùi tuyết tùng (Lục), xe đen đón Vãn ban đêm (Lục), số đăng ký tên Công ty Lục Thị (ch4), "Số đó là của tôi" (ch5), buổi cà phê thứ Năm khớp tin nhắn (ch3–4). Mồi nhử thứ hai: Giang nhận là người nhắn (ch7) và đưa "bằng chứng": anh biết tin đêm thứ Năm (vỏ cam đắng). Ch8 giải: anh đọc sổ công thức.
 
 ## Beat sheet
 
@@ -67,10 +68,10 @@ Lễ tân: "Hẹn từ bốn tháng trước." Phòng Lục: "Số đó là củ
 Giang ngọt hơn, rủ đi biển sau họp. Mạn: "Chị pha cho ai mà cuối toàn tuyết tùng?" "Cho chính tôi." Vãn nhắn Lục, anh trả lời ngay "Tôi tới." Lục trả lời tin của cô sau mười giây (Mạn: "người kia hỏi cả tuần không đáp"). Đêm xưởng: anh đưa đúng lọ, "Tôi từng ngồi đây xem cô làm." Nước hoa xong; hương cuối tuyết tùng; suýt hôn. 23:11 rung: hai tay Lục đều ở trước mặt cô. Tin: "Bằng chứng ở chỗ mẹ cất hương quý nhất." "Hay anh nhờ người khác gửi?" "Không. Tôi chưa từng gửi tin nào cho cô từ số đó." **Móc:** "Không phải anh. Vậy ai đang nhắn cho tôi?"
 
 ### Ch7 — Người thứ ba (ngày 6 đêm – ngày 7)
-Lục: đưa máy cho "một người", đã hứa không nói. "Tôi không nói dối cô. Nên tôi im lặng." Anh để quên áo. Mạn: "Bạch nguyệt quang!" Két sắt bị mở, trống. Giang "thú nhận": anh là người nhắn, dẫn tin "Đừng cho ai xem"; Vãn thử "tin đầu tiên anh viết gì?", Giang đoán "đừng ký gì cả" (đúng một nửa: anh không nhắc "đừng uống"). Đưa trà trước khi ngủ. 23:11 tin tới khi hai tay Giang đang cầm ấm: "Trà hoa cúc. Ngửi kỹ hương cuối." **Móc:** Vãn cười nhận ly: người nhắn chưa bao giờ bảo cô uống trà của anh.
+Lục: đưa máy cho "một người", đã hứa không nói. "Tôi không nói dối cô. Nên tôi im lặng." Anh để quên áo. Mạn: "Bạch nguyệt quang!" Két sắt bị mở, trống. Giang "thú nhận": anh là người nhắn, dẫn tin "Đừng cho ai xem"; Vãn thử "tin đầu tiên anh viết gì?", Giang đoán "đừng ký gì cả", rồi tung "bằng chứng": "hương giữa thiếu vỏ cam đắng. Ngoài em ra, ai biết câu đó?" Đưa trà trước khi ngủ. 23:11 tin tới khi hai tay Giang đang cầm ấm: "Trà hoa cúc. Ngửi kỹ hương cuối." **Móc:** Vãn cười nhận ly: người nhắn chưa bao giờ bảo cô uống trà của anh.
 
 ### Ch8 — Trà hoa cúc (ngày 7 đêm – ngày 8)
-Ngửi ba tầng hương: đắng như thuốc. Đổ trà vào chậu. Nghe lén Giang gọi Hoa Thịnh. Mạn mang mẫu đi thử: thuốc ngủ. Những buổi tối mất không phải vì giống mẹ. Một bình trà chưa đủ làm bằng. Lục tới "lấy áo"; cô ôm anh; "Tôi dị ứng tuyết tùng." "Cô nói dối." "Bốn tháng trước chúng ta là gì?" "Tôi đã hứa không nói. Nhưng câu trả lời đang tới với cô." Giang nói đi công ty. 23:11: "Đàn hương. Ngăn thứ bảy. Mã là ngày của mẹ." **Móc:** đèn xưởng sáng, Giang đang lục đàn hương.
+Ngửi ba tầng hương: đắng như thuốc. Đổ trà vào chậu. Nghe lén Giang gọi Hoa Thịnh. Mạn mang mẫu đi thử: thuốc ngủ. Vãn nhớ cuốn sổ trên bàn ăn: Giang đọc lời giải từ sổ; kẻ bỏ thuốc không thể là người dặn ngửi trà. Những buổi tối mất không phải vì giống mẹ. Một bình trà chưa đủ làm bằng. Lục tới "lấy áo"; cô ôm anh; "Tôi dị ứng tuyết tùng." "Cô nói dối." "Bốn tháng trước chúng ta là gì?" "Tôi đã hứa không nói. Nhưng câu trả lời đang tới với cô." Giang nói đi công ty. 23:11: "Đàn hương. Ngăn thứ bảy. Mã là ngày của mẹ." **Móc:** đèn xưởng sáng, Giang đang lục đàn hương.
 
 ### Ch9 — Ngăn thứ bảy (đêm ngày 8)
 Vãn nấp. Giang thử mã (ngày cưới, sinh nhật Vãn), không biết sinh nhật mẹ cô; "Sáng mai cho thợ tới phá", bỏ đi. 2311: máy cũ đang sạc, bút ghi âm. Màn hình máy cũ: chính những tin đó, nằm bên phải, là tin ĐÃ GỬI. Tin nháp đầu: "Tôi là cô, trước khi cô quên." Giải thích vì sao viết, vì sao không nói ngay (sợ tưởng mình bệnh giống mẹ), vì sao chia nhỏ, và "Người có mùi tuyết tùng là người cô yêu." Mảnh ký ức lóe. Gọi Lục: anh đang ở dưới nhà. "Anh đã hứa với em." "Em bắt anh hứa." (đổi xưng hô). **Móc:** còn một tin hẹn 23:11 tối mai; "Mai họp, em sẽ ký."

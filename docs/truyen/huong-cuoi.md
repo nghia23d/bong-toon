@@ -39,16 +39,16 @@ Mất trí nhớ bốn tháng sau cú ngã, điều hương sư Tô Vãn đượ
 | --- | --- | --- | --- | --- | --- |
 | 1 | Tin nhắn lúc 23 giờ 11 | 25 | 17 | 0 | |
 | 2 | Mùi tuyết tùng | 24 | 13 | 0 | |
-| 3 | Đàn hương của mẹ | 23 | 14 | 0 | |
-| 4 | Bàn cạnh cửa sổ | 24 | 11 | 0 | |
-| 5 | Số đó là của tôi | 24 | 15 | 0 | |
+| 3 | Đàn hương của mẹ | 24 | 14 | 0 | |
+| 4 | Bàn cạnh cửa sổ | 25 | 11 | 0 | |
+| 5 | Số đó là của tôi | 25 | 15 | 0 | |
 | 6 | Hương giữa | 23 | 13 | 0 | |
-| 7 | Người thứ ba | 23 | 12 | 0 | |
+| 7 | Người thứ ba | 24 | 12 | 0 | |
 | 8 | Trà hoa cúc | 24 | 11 | 0 | |
 | 9 | Ngăn thứ bảy | 25 | 13 | 0 | |
-| 10 | Hương cuối | 23 | 15 | 0 | |
+| 10 | Hương cuối | 24 | 15 | 0 | |
 
-Tổng: 238 khung, 134 ảnh mới (56%), 104 khung `reuse`, 77 khung không thoại (32%). Điểm chữ chấm cho cả bộ, xem "Vòng chấm".
+Tổng: 243 khung, 134 ảnh mới (55%), 109 khung `reuse`, 93 khung không thoại (38%). Điểm chữ chấm cho cả bộ, xem "Vòng chấm".
 
 ## Vòng chấm
 Codex CLI, chế độ chỉ đọc, đọc bản in thoại gọn. Logic gồm cả độ công bằng của cú lật.
@@ -60,9 +60,10 @@ Codex CLI, chế độ chỉ đọc, đọc bản in thoại gọn. Logic gồm 
 | 1 (cả bộ) | | 5 | 6 | 7,5 | ch6 |
 | 2 | | 6,5 | 7 | 8 | ch3 (do lộ "2311") |
 | 3 | | 7,5 | 7,5 | 8 | ch7, và vẫn thấy bất ngờ |
+| 4 (sau vòng cải thiện) | | 8 | 8 | 8,5 | (không chạy lượt người mới) |
 
-Sau vòng 3 đã sửa tiếp nhưng chưa chấm lại: đánh dấu ngày (thứ Bảy, Chủ nhật, thứ Hai), Vãn phát hiện Giang "đúng một nửa", Giang có lý do chờ thợ tới sáng, bản nháp giải thích vì sao không nêu tên Giang, Lục nêu lý do mua nợ.
-**Chưa đạt 8,5 sau 3 vòng.** Còn lại: (1) mồi nhử Giang ở ch7 ngắn và bị lật ngay; (2) người đọc tinh vẫn có thể đoán từ cách người nhắn gọi "mẹ" và tả người bằng mùi (đây là manh mối cố ý, giữ lại); (3) 32% khung không thoại, dưới mục tiêu 40%; ch7, ch8 thấp nhất (25–26%).
+Vòng cải thiện (trước vòng 4): Giang có "bằng chứng" giả ở ch7 (biết tin đêm thứ Năm "vỏ cam đắng"), được giải ở ch8 (sổ công thức trên bàn ăn ch6, mép xếp thẳng theo tật của Giang; Vãn ghi lời giải vào sổ ở ch4); ngăn kéo có ổ điện; bản nháp giải thích tiếng rè và vì sao Lục phải chờ; đánh dấu ngày; 16 khung chuyển thành khung im; `x` của khung `reuse` tính lại từ vị trí người nói trong ảnh gốc qua vùng cắt.
+Sau vòng 4 đã sửa nhỏ theo góp ý (chưa chấm lại). Còn lại: mồi nhử Giang vẫn bị Codex chê "còn yếu"; người đọc tinh có thể đoán sớm từ chữ "mẹ" và tiếng rè (manh mối cố ý). Logic và twist 8, chưa tới 8,5.
 Góp ý bỏ qua có lý do: "Số đó là của tôi" (ch5) giữ nguyên vì là mồi nhử đúng nghĩa đen, đúng luật Lục không nói dối; "Tôi không nói dối cô" giữ cả 2 lần (ch2, ch7) vì là câu gieo và câu trả; tin cuối của Vãn gửi chính mình giữ "cô" để khớp giọng người nhắn.
 
 ## File dữ liệu
@@ -77,5 +78,5 @@ Góp ý bỏ qua có lý do: "Số đó là của tôi" (ch5) giữ nguyên vì 
 - Vẽ bản mẫu 4 nhân vật (`default.png`; Vãn thêm `benhvien`, `tiec`, `hop`). Mẹ Vãn chỉ xuất hiện 2 khung hồi ức, tả trong `action_en`.
 - Bong bóng `sms`: web đang thêm kiểu này. Kịch bản đặt tin nhắn ở y 30–62 (giữa khung, xếp chồng), không theo dải trên/dưới; x < 50 là tin nhận (trái, xám), x ≥ 50 là tin gửi (phải, xanh). Ch9 cố ý đổi các tin cũ sang bên phải (người gửi là `van`): đó là cú lật bằng hình.
 - Khung điện thoại dùng chung ảnh: `ch01-p19` (máy của Vãn ban đêm), `ch06-p05` (ban ngày), `ch09-p08` (máy cũ). Vẽ kỹ 3 ảnh này.
-- Tỉ lệ khung không thoại hiện thấp hơn mục tiêu 40% (xem vòng chấm).
+- Khung không thoại 38% (ch7, ch8 thấp nhất: 33%).
 - Tạo `src/data/huong-cuoi.js` và thêm vào `STORIES` khi có tranh.

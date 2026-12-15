@@ -61,7 +61,7 @@
    "mood": "A",
    "place": "ca-phe",
    "scene_tint": "fresh morning light",
-   "shot": "crop of ch03-p23",
+   "shot": "crop of ch03-p24",
    "group_with": null,
    "cast": [
     {
@@ -77,7 +77,7 @@
      "expression": "calm, almost gentle"
     }
    ],
-   "action_en": "reuse crop of ch03-p23: LUC looking out the window",
+   "action_en": "reuse crop of ch03-p24: LUC looking out the window",
    "background_en": "café window light, glass tower behind",
    "technique": null,
    "dialogue": [
@@ -85,7 +85,7 @@
      "who": "luc",
      "type": "say",
      "text": "Tuần này thì một mình.",
-     "x": 65,
+     "x": 38,
      "y": 86
     }
    ],
@@ -93,7 +93,7 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": {
-    "from": "ch03-p23",
+    "from": "ch03-p24",
     "crop": [
      35,
      0,
@@ -150,7 +150,7 @@
      "who": "van",
      "type": "say",
      "text": "Sao anh biết tôi uống kiểu này?",
-     "x": 30,
+     "x": 45,
      "y": 86
     }
    ],
@@ -173,7 +173,7 @@
    "mood": "A",
    "place": "ca-phe",
    "scene_tint": "fresh morning light",
-   "shot": "crop of ch03-p23",
+   "shot": "crop of ch03-p24",
    "group_with": null,
    "cast": [
     {
@@ -189,7 +189,7 @@
      "expression": "calm, almost gentle"
     }
    ],
-   "action_en": "reuse crop of ch03-p23: LUC answering plainly",
+   "action_en": "reuse crop of ch03-p24: LUC answering plainly",
    "background_en": "café window light, glass tower behind",
    "technique": null,
    "dialogue": [
@@ -197,7 +197,7 @@
      "who": "luc",
      "type": "say",
      "text": "Cô nói với tôi.",
-     "x": 60,
+     "x": 43,
      "y": 86
     }
    ],
@@ -205,7 +205,7 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": {
-    "from": "ch03-p23",
+    "from": "ch03-p24",
     "crop": [
      30,
      0,
@@ -236,18 +236,10 @@
      "expression": "calm"
     }
    ],
-   "action_en": "reuse crop of ch04-p01: VAN leaning in",
+   "action_en": "reuse crop of ch04-p01: VAN leaning in, waiting for an answer",
    "background_en": "glass tower blurred through the window",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "van",
-     "type": "say",
-     "text": "Khi nào?",
-     "x": 30,
-     "y": 12
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -310,14 +302,14 @@
      "who": "van",
      "type": "inner",
      "text": "Nếu là anh ta nhắn, sao không nói thẳng?",
-     "x": 50,
+     "x": 48,
      "y": 12
     },
     {
      "who": "van",
      "type": "inner",
      "text": "Nếu không phải, tôi không nên để lộ.",
-     "x": 50,
+     "x": 48,
      "y": 86
     }
    ],
@@ -356,7 +348,7 @@
      "who": "van",
      "type": "say",
      "text": "Anh muốn gì ở Vãn Hương?",
-     "x": 30,
+     "x": 42,
      "y": 86
     }
    ],
@@ -397,7 +389,7 @@
      "who": "luc",
      "type": "say",
      "text": "Muốn giữ lại mùi hương của mẹ cô.",
-     "x": 60,
+     "x": 48,
      "y": 86
     }
    ],
@@ -475,7 +467,7 @@
      "who": "van",
      "type": "say",
      "text": "Chủ tịch Lục Thị sợ hoa?",
-     "x": 30,
+     "x": 50,
      "y": 12
     }
    ],
@@ -522,7 +514,7 @@
      "who": "luc",
      "type": "say",
      "text": "Dị ứng. Không phải sợ.",
-     "x": 65,
+     "x": 50,
      "y": 86
     }
    ],
@@ -570,14 +562,14 @@
      "who": "man",
      "type": "shout",
      "text": "Chị ơi! Em dò cái số nhắn tin cho chị trên ứng dụng chuyển khoản rồi!",
-     "x": 40,
+     "x": 48,
      "y": 30
     },
     {
      "who": "man",
      "type": "shout",
      "text": "Tên hiện ra là: Công ty Lục Thị!",
-     "x": 40,
+     "x": 48,
      "y": 86
     }
    ],
@@ -686,14 +678,14 @@
      "who": "van",
      "type": "say",
      "text": "Vai anh ướt hết rồi.",
-     "x": 30,
+     "x": 50,
      "y": 12
     },
     {
      "who": "luc",
      "type": "say",
      "text": "Không sao.",
-     "x": 70,
+     "x": 50,
      "y": 86
     }
    ],
@@ -713,6 +705,45 @@
   },
   {
    "id": "ch04-p18",
+   "mood": "C",
+   "place": "duong-mua",
+   "scene_tint": "rainy blue dusk",
+   "shot": "crop of ch04-p16",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "mid",
+     "expression": "surprised"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "neutral"
+    }
+   ],
+   "action_en": "reuse crop of ch04-p16: their shoes side by side on the wet pavement, rain splashing",
+   "background_en": "rainy blue dusk, wet reflections",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch04-p16",
+    "crop": [
+     30,
+     40,
+     50,
+     50
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p19",
    "mood": "E",
    "place": "duong-mua",
    "scene_tint": "rainy blue dusk",
@@ -743,7 +774,7 @@
    "image": null
   },
   {
-   "id": "ch04-p19",
+   "id": "ch04-p20",
    "mood": "C",
    "place": "duong-mua",
    "scene_tint": "rainy blue dusk",
@@ -797,7 +828,7 @@
    "image": null
   },
   {
-   "id": "ch04-p20",
+   "id": "ch04-p21",
    "mood": "A",
    "place": "can-ho",
    "scene_tint": "warm evening beige",
@@ -850,11 +881,11 @@
    "image": null
   },
   {
-   "id": "ch04-p21",
+   "id": "ch04-p22",
    "mood": "A",
    "place": "can-ho",
    "scene_tint": "warm evening beige",
-   "shot": "crop of ch04-p20",
+   "shot": "crop of ch04-p21",
    "group_with": null,
    "cast": [
     {
@@ -870,7 +901,7 @@
      "expression": "thin smile, arms folded"
     }
    ],
-   "action_en": "reuse crop of ch04-p20: VAN turning sharply; GIANG unbothered",
+   "action_en": "reuse crop of ch04-p21: VAN turning sharply; GIANG unbothered",
    "background_en": "warm beige light, city lights behind the balcony glass",
    "technique": null,
    "dialogue": [
@@ -893,7 +924,7 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": {
-    "from": "ch04-p20",
+    "from": "ch04-p21",
     "crop": [
      0,
      0,
@@ -904,7 +935,7 @@
    "image": null
   },
   {
-   "id": "ch04-p22",
+   "id": "ch04-p23",
    "mood": "A",
    "place": "benh-vien",
    "scene_tint": "dark night blue with a cold phone glow",
@@ -952,7 +983,7 @@
    "image": null
   },
   {
-   "id": "ch04-p23",
+   "id": "ch04-p24",
    "mood": "C",
    "place": "xuong",
    "scene_tint": "lamplight in a dark night studio",
@@ -966,10 +997,18 @@
      "expression": "breathless, eyes wide"
     }
    ],
-   "action_en": "late night: VAN letting drops of bitter orange oil fall from a pipette into a small beaker, then lifting a blotter strip to her nose; warm glowing particles rising from it",
+   "action_en": "late night: VAN letting drops of bitter orange oil fall from a pipette into a small beaker, then lifting a blotter strip to her nose, her other hand writing in the open leather formula notebook; warm glowing particles rising",
    "background_en": "dark studio, one lamp",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "inner",
+     "text": "Vỏ cam đắng. Ghi vào sổ, kẻo lại quên.",
+     "x": 48,
+     "y": 86
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -977,7 +1016,7 @@
    "image": null
   },
   {
-   "id": "ch04-p24",
+   "id": "ch04-p25",
    "mood": "A",
    "place": "benh-vien",
    "scene_tint": "dark night blue with a cold phone glow",
@@ -998,7 +1037,7 @@
     {
      "who": "van",
      "type": "inner",
-     "text": "Mấy hôm nay tôi thử mãi không ra hương giữa. Sao người này biết lời giải?",
+     "text": "Tôi thử mãi vẫn không tìm ra hương giữa. Sao người này biết lời giải?",
      "x": 50,
      "y": 12
     },
