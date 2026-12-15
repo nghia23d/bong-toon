@@ -30,6 +30,7 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - Đuôi bong bóng chỉ lệch người nói khi bong bóng bị đẩy cho vừa màn hình → `bubbles.js` dịch thân bong bóng vào trong khung còn đuôi (`--tx`) giữ nguyên chỗ người nói.
 - Bong bóng quá to so với khung trên điện thoại → cỡ chữ thoại hiện tại `clamp(13.5px, 2.48cqw, 19.8px)` (đã giảm 10% theo chủ dự án).
 - Chuyển hồ sơ / tab bị nháy, giật → luôn có chuyển cảnh mềm (mờ dần + trượt nhẹ), giữ chiều cao, ảnh giải mã xong mới hiện.
+- Sau `npm run deploy`, `dist/` mang đường dẫn `/bong-toon/` nên bản xem ở máy mất CSS → chạy lại `npm run build` trước khi chụp / kiểm tra ở máy.
 - Script chụp màn hình tắt `transform` của bong bóng → tưởng bong bóng tràn. Đừng đụng `transform` khi chụp.
 - Chủ dự án không thích: điều hướng dưới đáy, số % tiến độ, thanh tiến độ lượn sóng, họa tiết "gió" làm chữ ký cho cả web, slogan sáo ("Cuộn là cuốn"), mục liệt kê tính năng cơ bản ("không lật trang", "nhớ chỗ đọc"). Thích: menu hamburger, thanh tiến độ thẳng mảnh, nội dung hấp dẫn (chương mới, đọc thử), hiệu ứng chuyển mềm.
 - Giao diện phải hợp nhiều truyện, nhiều thể loại → màu và họa tiết riêng chỉ trong trang của truyện.
