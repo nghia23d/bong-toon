@@ -11,7 +11,7 @@ const feat = stories.find((s) => s.featured) || stories[0];
 const genres = [...new Set(stories.flatMap((s) => s.genres))].map((g) => ({ g, n: stories.filter((s) => s.genres.includes(g)).length })).sort((a, b) => b.n - a.n);
 // "Đọc thử": một khung có ảnh và một câu thoại đủ dài, gần giữa chương 1 của truyện đề cử
 const c1 = feat?.chapters[0], mid = (c1?.panels.length || 0) / 2;
-const tease = c1?.panels.map((p, i) => ({ i, im: !p.reuse && panelImg(feat.slug, c1.n, i), line: p.b.find((b) => b[0] !== 'narr' && b[3].length >= 20)?.[3] }))
+const tease = c1?.panels.map((p, i) => ({ i, im: panelImg(feat.slug, c1.n, p.im), line: p.b.find((b) => b[0] !== 'narr' && b[3].length >= 20)?.[3] }))
   .filter((x) => x.im && x.line).sort((a, b) => Math.abs(a.i - mid) - Math.abs(b.i - mid) || b.i - a.i)[0];
 const genreUrl = (g) => `/truyen/?the-loai=${encodeURIComponent(g)}`;
 ---

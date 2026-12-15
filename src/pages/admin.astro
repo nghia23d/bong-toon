@@ -6,7 +6,7 @@ import { SITE, BUILD } from '../config.mjs';
 import { STORIES, panelImg, asset, storyUrl, chapUrl } from '../data/index.js';
 const rows = STORIES.map((s) => {
   const ch = s.chapters.map((c) => {
-    const need = c.panels.map((p, i) => (p.reuse ? null : i)).filter((i) => i !== null), drawn = need.filter((i) => panelImg(s.slug, c.n, i)).length;
+    const need = c.panels.filter((p) => p.im), drawn = need.filter((p) => panelImg(s.slug, c.n, p.im)).length;
     return { n: c.n, title: c.title, panels: c.panels.length, bubbles: c.panels.reduce((t, p) => t + p.b.length, 0), need: need.length, drawn };
   });
   const sum = (k) => ch.reduce((t, c) => t + c[k], 0);

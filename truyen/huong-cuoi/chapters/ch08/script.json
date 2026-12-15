@@ -1,1014 +1,1014 @@
 {
- "n": 8,
- "title": "Trà hoa cúc",
- "hook": "Nửa đêm, đèn xưởng Vãn Hương đang sáng. Giang đang lục đàn hương của mẹ cô.",
- "panels": [
-  {
-   "id": "ch08-p01",
-   "mood": "A",
-   "place": "can-ho",
-   "scene_tint": "warm lamp in a dark apartment",
-   "shot": "extreme close-up",
-   "group_with": null,
-   "cast": [
+  "n": 8,
+  "title": "Trà hoa cúc",
+  "hook": "Nửa đêm, đèn xưởng Vãn Hương đang sáng. Giang đang lục đàn hương của mẹ cô.",
+  "panels": [
     {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "eyes open, sharp"
-    }
-   ],
-   "action_en": "VAN's nose over the tea cup, steam curling, her eyes open and focused above the rim",
-   "background_en": "soft dark blur",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": null,
-   "image": null
-  },
-  {
-   "id": "ch08-p02",
-   "mood": "A",
-   "place": "can-ho",
-   "scene_tint": "warm lamp in a dark apartment",
-   "shot": "crop of ch08-p01",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "eyes open, sharp"
-    }
-   ],
-   "action_en": "reuse crop of ch08-p01: the steam",
-   "background_en": "soft dark blur",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": {
-    "from": "ch08-p01",
-    "crop": [
-     0,
-     20,
-     100,
-     60
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p03",
-   "mood": "A",
-   "place": "can-ho",
-   "scene_tint": "warm lamp in a dark apartment",
-   "shot": "crop of ch08-p01",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "eyes open, sharp"
-    }
-   ],
-   "action_en": "reuse crop of ch08-p01: VAN's eyes hardening",
-   "background_en": "soft dark blur",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "van",
-     "type": "inner",
-     "text": "Hoa cúc. Mật ong.",
-     "x": 50,
-     "y": 12
+      "id": "ch08-p01",
+      "mood": "A",
+      "place": "can-ho",
+      "scene_tint": "warm lamp in a dark apartment",
+      "shot": "extreme close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "eyes open, sharp"
+        }
+      ],
+      "action_en": "VAN's nose over the tea cup, steam curling, her eyes open and focused above the rim",
+      "background_en": "soft dark blur",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "01"
     },
     {
-     "who": "van",
-     "type": "inner",
-     "text": "Hương cuối: đắng. Như thuốc.",
-     "x": 50,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": {
-    "from": "ch08-p01",
-    "crop": [
-     20,
-     0,
-     60,
-     50
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p04",
-   "mood": "A",
-   "place": "can-ho",
-   "scene_tint": "warm lamp in a dark apartment",
-   "shot": "medium, from behind the sofa",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "calm, quick"
+      "id": "ch08-p02",
+      "mood": "A",
+      "place": "can-ho",
+      "scene_tint": "warm lamp in a dark apartment",
+      "shot": "crop of ch08-p01",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "eyes open, sharp"
+        }
+      ],
+      "action_en": "reuse crop of ch08-p01: the steam",
+      "background_en": "soft dark blur",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch08-p01",
+        "crop": [
+          0,
+          20,
+          100,
+          60
+        ]
+      },
+      "image": null
     },
     {
-     "id": "giang",
-     "version": "default",
-     "position": "bg",
-     "expression": "turned away, phone to ear"
-    }
-   ],
-   "action_en": "GIANG turning away to answer his phone; VAN quietly pouring a little of the tea into an empty tiny perfume vial hidden in her palm, then tipping the rest into the potted plant behind her",
-   "background_en": "lamp, dark balcony",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": null,
-   "image": null
-  },
-  {
-   "id": "ch08-p05",
-   "mood": "A",
-   "place": "can-ho",
-   "scene_tint": "warm lamp in a dark apartment",
-   "shot": "medium, inside by the glass door",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "hand over mouth, pressed to the wall"
+      "id": "ch08-p03",
+      "mood": "A",
+      "place": "can-ho",
+      "scene_tint": "warm lamp in a dark apartment",
+      "shot": "crop of ch08-p01",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "eyes open, sharp"
+        }
+      ],
+      "action_en": "reuse crop of ch08-p01: VAN's eyes hardening",
+      "background_en": "soft dark blur",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "van",
+          "type": "inner",
+          "text": "Hoa cúc. Mật ong.",
+          "x": 50,
+          "y": 12
+        },
+        {
+          "who": "van",
+          "type": "inner",
+          "text": "Hương cuối: đắng. Như thuốc.",
+          "x": 50,
+          "y": 86
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": {
+        "from": "ch08-p01",
+        "crop": [
+          20,
+          0,
+          60,
+          50
+        ]
+      },
+      "image": null
     },
     {
-     "id": "giang",
-     "version": "default",
-     "position": "bg",
-     "expression": "silhouette on the phone"
-    }
-   ],
-   "action_en": "VAN flattened against the wall beside the balcony glass door; outside, GIANG's silhouette on the balcony talking on the phone",
-   "background_en": "city lights behind his silhouette, cold blue",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "giang",
-     "type": "say",
-     "text": "Thứ Ba cô ấy sẽ ký. Chuẩn bị tiền đi.",
-     "x": 75,
-     "y": 12
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": null,
-   "image": null
-  },
-  {
-   "id": "ch08-p06",
-   "mood": "B",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "medium, comic heroic pose",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "man",
-     "version": "default",
-     "position": "fg",
-     "expression": "serious spy face, sunglasses on"
-    }
-   ],
-   "action_en": "next day: MAN in big sunglasses holding a small zip bag with a vial of tea like a secret weapon, headphones on like an agent",
-   "background_en": "pastel background, speed lines",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Sáng thứ Hai.",
-     "x": 50,
-     "y": 2
+      "id": "ch08-p04",
+      "mood": "A",
+      "place": "can-ho",
+      "scene_tint": "warm lamp in a dark apartment",
+      "shot": "medium, from behind the sofa",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "calm, quick"
+        },
+        {
+          "id": "giang",
+          "version": "default",
+          "position": "bg",
+          "expression": "turned away, phone to ear"
+        }
+      ],
+      "action_en": "GIANG turning away to answer his phone; VAN quietly pouring a little of the tea into an empty tiny perfume vial hidden in her palm, then tipping the rest into the potted plant behind her",
+      "background_en": "lamp, dark balcony",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "04"
     },
     {
-     "who": "man",
-     "type": "say",
-     "text": "Đặc vụ Tiểu Mạn nhận nhiệm vụ!",
-     "x": 48,
-     "y": 14
+      "id": "ch08-p05",
+      "mood": "A",
+      "place": "can-ho",
+      "scene_tint": "warm lamp in a dark apartment",
+      "shot": "medium, inside by the glass door",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "hand over mouth, pressed to the wall"
+        },
+        {
+          "id": "giang",
+          "version": "default",
+          "position": "bg",
+          "expression": "silhouette on the phone"
+        }
+      ],
+      "action_en": "VAN flattened against the wall beside the balcony glass door; outside, GIANG's silhouette on the balcony talking on the phone",
+      "background_en": "city lights behind his silhouette, cold blue",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "giang",
+          "type": "say",
+          "text": "Thứ Ba cô ấy sẽ ký. Chuẩn bị tiền đi.",
+          "x": 75,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "05"
     },
     {
-     "who": "man",
-     "type": "say",
-     "text": "Bạn em làm phòng xét nghiệm. Chiều có kết quả.",
-     "x": 48,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": null,
-   "image": null
-  },
-  {
-   "id": "ch08-p07",
-   "mood": "A",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "medium two-shot",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "very still"
+      "id": "ch08-p06",
+      "mood": "B",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "medium, comic heroic pose",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "man",
+          "version": "default",
+          "position": "fg",
+          "expression": "serious spy face, sunglasses on"
+        }
+      ],
+      "action_en": "next day: MAN in big sunglasses holding a small zip bag with a vial of tea like a secret weapon, headphones on like an agent",
+      "background_en": "pastel background, speed lines",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Sáng thứ Hai.",
+          "x": 50,
+          "y": 2
+        },
+        {
+          "who": "man",
+          "type": "say",
+          "text": "Đặc vụ Tiểu Mạn nhận nhiệm vụ!",
+          "x": 48,
+          "y": 14
+        },
+        {
+          "who": "man",
+          "type": "say",
+          "text": "Bạn em làm phòng xét nghiệm. Chiều có kết quả.",
+          "x": 48,
+          "y": 86
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "06"
     },
     {
-     "id": "man",
-     "version": "default",
-     "position": "mid",
-     "expression": "pale, sunglasses off, holding a paper"
-    }
-   ],
-   "action_en": "late afternoon: MAN back at the studio, sunglasses pushed up, holding a folded test result; VAN standing by the perfume organ",
-   "background_en": "long amber light, dust",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Chiều hôm đó.",
-     "x": 50,
-     "y": 2
+      "id": "ch08-p07",
+      "mood": "A",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "medium two-shot",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "very still"
+        },
+        {
+          "id": "man",
+          "version": "default",
+          "position": "mid",
+          "expression": "pale, sunglasses off, holding a paper"
+        }
+      ],
+      "action_en": "late afternoon: MAN back at the studio, sunglasses pushed up, holding a folded test result; VAN standing by the perfume organ",
+      "background_en": "long amber light, dust",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Chiều hôm đó.",
+          "x": 50,
+          "y": 2
+        },
+        {
+          "who": "man",
+          "type": "say",
+          "text": "Chị... trong trà có thuốc ngủ.",
+          "x": 70,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "07"
     },
     {
-     "who": "man",
-     "type": "say",
-     "text": "Chị... trong trà có thuốc ngủ.",
-     "x": 70,
-     "y": 12
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": null,
-   "image": null
-  },
-  {
-   "id": "ch08-p08",
-   "mood": "E",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "medium, soft focus",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "mid",
-     "expression": "dazed, waking at a desk"
+      "id": "ch08-p08",
+      "mood": "E",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "medium, soft focus",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "mid",
+          "expression": "dazed, waking at a desk"
+        },
+        {
+          "id": "giang",
+          "version": "default",
+          "position": "fg",
+          "expression": "worried face, hand on her shoulder"
+        }
+      ],
+      "action_en": "memory: VAN waking up slumped over the workbench, confused; GIANG's hand on her shoulder, his face full of fake concern",
+      "background_en": "faded sepia-lilac",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "giang",
+          "type": "say",
+          "text": "Em lại quên nữa rồi. Giống mẹ em quá.",
+          "x": 70,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "08"
     },
     {
-     "id": "giang",
-     "version": "default",
-     "position": "fg",
-     "expression": "worried face, hand on her shoulder"
-    }
-   ],
-   "action_en": "memory: VAN waking up slumped over the workbench, confused; GIANG's hand on her shoulder, his face full of fake concern",
-   "background_en": "faded sepia-lilac",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "giang",
-     "type": "say",
-     "text": "Em lại quên nữa rồi. Giống mẹ em quá.",
-     "x": 70,
-     "y": 12
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": null,
-   "image": null
-  },
-  {
-   "id": "ch08-p09",
-   "mood": "A",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "crop of ch08-p07",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "very still"
+      "id": "ch08-p09",
+      "mood": "A",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "crop of ch08-p07",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "very still"
+        },
+        {
+          "id": "man",
+          "version": "default",
+          "position": "mid",
+          "expression": "pale, sunglasses off, holding a paper"
+        }
+      ],
+      "action_en": "reuse crop of ch08-p07: VAN, tears welling, jaw clenched",
+      "background_en": "long amber light, dust",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "van",
+          "type": "inner",
+          "text": "Những buổi tối tôi quên... có lẽ không phải vì tôi giống mẹ.",
+          "x": 50,
+          "y": 86
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": {
+        "from": "ch08-p07",
+        "crop": [
+          0,
+          10,
+          55,
+          70
+        ]
+      },
+      "image": null
     },
     {
-     "id": "man",
-     "version": "default",
-     "position": "mid",
-     "expression": "pale, sunglasses off, holding a paper"
-    }
-   ],
-   "action_en": "reuse crop of ch08-p07: VAN, tears welling, jaw clenched",
-   "background_en": "long amber light, dust",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "van",
-     "type": "inner",
-     "text": "Những buổi tối tôi quên... có lẽ không phải vì tôi giống mẹ.",
-     "x": 50,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": {
-    "from": "ch08-p07",
-    "crop": [
-     0,
-     10,
-     55,
-     70
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p10",
-   "mood": "E",
-   "place": "can-ho",
-   "scene_tint": "soft morning light",
-   "shot": "crop of ch06-p02",
-   "group_with": null,
-   "cast": [],
-   "action_en": "reuse crop of ch06-p02: the notebook on the breakfast table, remembered",
-   "background_en": "morning light, cold edges",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "van",
-     "type": "inner",
-     "text": "Cuốn sổ trên bàn ăn, mép xếp thẳng hàng... Chắc anh ta đã đọc lời giải.",
-     "x": 50,
-     "y": 12
+      "id": "ch08-p10",
+      "mood": "E",
+      "place": "can-ho",
+      "scene_tint": "soft morning light",
+      "shot": "crop of ch06-p02",
+      "group_with": null,
+      "cast": [],
+      "action_en": "reuse crop of ch06-p02: the notebook on the breakfast table, remembered",
+      "background_en": "morning light, cold edges",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "van",
+          "type": "inner",
+          "text": "Cuốn sổ trên bàn ăn, mép xếp thẳng hàng... Chắc anh ta đã đọc lời giải.",
+          "x": 50,
+          "y": 12
+        },
+        {
+          "who": "van",
+          "type": "inner",
+          "text": "Kẻ bỏ thuốc vào trà, sao lại dặn tôi ngửi trà?",
+          "x": 50,
+          "y": 86
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": {
+        "from": "ch06-p02",
+        "crop": [
+          0,
+          0,
+          100,
+          100
+        ]
+      },
+      "image": null
     },
     {
-     "who": "van",
-     "type": "inner",
-     "text": "Kẻ bỏ thuốc vào trà, sao lại dặn tôi ngửi trà?",
-     "x": 50,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": {
-    "from": "ch06-p02",
-    "crop": [
-     0,
-     0,
-     100,
-     100
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p11",
-   "mood": "A",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "crop of ch08-p07",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "very still"
+      "id": "ch08-p11",
+      "mood": "A",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "crop of ch08-p07",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "very still"
+        },
+        {
+          "id": "man",
+          "version": "default",
+          "position": "mid",
+          "expression": "pale, sunglasses off, holding a paper"
+        }
+      ],
+      "action_en": "reuse crop of ch08-p07: MAN fierce, VAN wiping her eyes, thinking clearly",
+      "background_en": "long amber light, dust",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "man",
+          "type": "say",
+          "text": "Em đem mẫu trà nộp công an liền!",
+          "x": 70,
+          "y": 12
+        },
+        {
+          "who": "van",
+          "type": "say",
+          "text": "Ừ. Nhưng kết quả này chưa chứng minh được anh ta bỏ thuốc.",
+          "x": 30,
+          "y": 50
+        },
+        {
+          "who": "van",
+          "type": "say",
+          "text": "Anh ta cứ lùng một cây bút ghi âm. Trong đó chắc có thứ anh ta sợ.",
+          "x": 30,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch08-p07",
+        "crop": [
+          0,
+          0,
+          100,
+          100
+        ]
+      },
+      "image": null
     },
     {
-     "id": "man",
-     "version": "default",
-     "position": "mid",
-     "expression": "pale, sunglasses off, holding a paper"
-    }
-   ],
-   "action_en": "reuse crop of ch08-p07: MAN fierce, VAN wiping her eyes, thinking clearly",
-   "background_en": "long amber light, dust",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "man",
-     "type": "say",
-     "text": "Em đem mẫu trà nộp công an liền!",
-     "x": 70,
-     "y": 12
+      "id": "ch08-p12",
+      "mood": "B",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "medium, top of the stairs",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "luc",
+          "version": "default",
+          "position": "mid",
+          "expression": "awkward, stiff"
+        },
+        {
+          "id": "man",
+          "version": "default",
+          "position": "fg",
+          "expression": "hand over her mouth"
+        }
+      ],
+      "action_en": "LUC standing awkwardly at the top of the stairs in a navy turtleneck, no coat; MAN in the foreground covering her mouth",
+      "background_en": "warm studio light, small sparkles",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "luc",
+          "type": "say",
+          "text": "Tôi tới lấy áo.",
+          "x": 60,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "12"
     },
     {
-     "who": "van",
-     "type": "say",
-     "text": "Ừ. Nhưng kết quả này chưa chứng minh được anh ta bỏ thuốc.",
-     "x": 30,
-     "y": 50
+      "id": "ch08-p13",
+      "mood": "B",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "crop of ch08-p12",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "luc",
+          "version": "default",
+          "position": "mid",
+          "expression": "awkward, stiff"
+        },
+        {
+          "id": "man",
+          "version": "default",
+          "position": "fg",
+          "expression": "hand over her mouth"
+        }
+      ],
+      "action_en": "reuse crop of ch08-p12: MAN whispering",
+      "background_en": "warm studio light, small sparkles",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "man",
+          "type": "say",
+          "text": "Lý do kinh điển!",
+          "x": 50,
+          "y": 86
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch08-p12",
+        "crop": [
+          0,
+          30,
+          50,
+          60
+        ]
+      },
+      "image": null
     },
     {
-     "who": "van",
-     "type": "say",
-     "text": "Anh ta cứ lùng một cây bút ghi âm. Trong đó chắc có thứ anh ta sợ.",
-     "x": 30,
-     "y": 88
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": {
-    "from": "ch08-p07",
-    "crop": [
-     0,
-     0,
-     100,
-     100
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p12",
-   "mood": "B",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "medium, top of the stairs",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "luc",
-     "version": "default",
-     "position": "mid",
-     "expression": "awkward, stiff"
+      "id": "ch08-p14",
+      "mood": "C",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "medium, slightly low",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "face hidden in his chest"
+        },
+        {
+          "id": "luc",
+          "version": "default",
+          "position": "fg",
+          "expression": "frozen, arms half raised"
+        }
+      ],
+      "action_en": "VAN walking straight into LUC's chest and holding on; LUC frozen for a beat, arms hovering, then closing around her",
+      "background_en": "warm golden backlight, floating particles",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "14"
     },
     {
-     "id": "man",
-     "version": "default",
-     "position": "fg",
-     "expression": "hand over her mouth"
-    }
-   ],
-   "action_en": "LUC standing awkwardly at the top of the stairs in a navy turtleneck, no coat; MAN in the foreground covering her mouth",
-   "background_en": "warm studio light, small sparkles",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "luc",
-     "type": "say",
-     "text": "Tôi tới lấy áo.",
-     "x": 60,
-     "y": 12
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": null,
-   "image": null
-  },
-  {
-   "id": "ch08-p13",
-   "mood": "B",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "crop of ch08-p12",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "luc",
-     "version": "default",
-     "position": "mid",
-     "expression": "awkward, stiff"
+      "id": "ch08-p15",
+      "mood": "C",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "crop of ch08-p14",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "face hidden in his chest"
+        },
+        {
+          "id": "luc",
+          "version": "default",
+          "position": "fg",
+          "expression": "frozen, arms half raised"
+        }
+      ],
+      "action_en": "reuse crop of ch08-p14: LUC looking down at her, noticing her tears",
+      "background_en": "warm golden backlight, floating particles",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch08-p14",
+        "crop": [
+          30,
+          0,
+          60,
+          50
+        ]
+      },
+      "image": null
     },
     {
-     "id": "man",
-     "version": "default",
-     "position": "fg",
-     "expression": "hand over her mouth"
-    }
-   ],
-   "action_en": "reuse crop of ch08-p12: MAN whispering",
-   "background_en": "warm studio light, small sparkles",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "man",
-     "type": "say",
-     "text": "Lý do kinh điển!",
-     "x": 50,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": {
-    "from": "ch08-p12",
-    "crop": [
-     0,
-     30,
-     50,
-     60
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p14",
-   "mood": "C",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "medium, slightly low",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "face hidden in his chest"
+      "id": "ch08-p16",
+      "mood": "B",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "crop of ch08-p14",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "face hidden in his chest"
+        },
+        {
+          "id": "luc",
+          "version": "default",
+          "position": "fg",
+          "expression": "frozen, arms half raised"
+        }
+      ],
+      "action_en": "reuse crop of ch08-p14: VAN, muffled against his sweater",
+      "background_en": "warm golden backlight, floating particles",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "van",
+          "type": "say",
+          "text": "Tôi không khóc. Tôi dị ứng tuyết tùng.",
+          "x": 50,
+          "y": 86
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch08-p14",
+        "crop": [
+          0,
+          30,
+          60,
+          50
+        ]
+      },
+      "image": null
     },
     {
-     "id": "luc",
-     "version": "default",
-     "position": "fg",
-     "expression": "frozen, arms half raised"
-    }
-   ],
-   "action_en": "VAN walking straight into LUC's chest and holding on; LUC frozen for a beat, arms hovering, then closing around her",
-   "background_en": "warm golden backlight, floating particles",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": null,
-   "image": null
-  },
-  {
-   "id": "ch08-p15",
-   "mood": "C",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "crop of ch08-p14",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "face hidden in his chest"
+      "id": "ch08-p17",
+      "mood": "C",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "crop of ch08-p14",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "face hidden in his chest"
+        },
+        {
+          "id": "luc",
+          "version": "default",
+          "position": "fg",
+          "expression": "frozen, arms half raised"
+        }
+      ],
+      "action_en": "reuse crop of ch08-p14: LUC, very gently",
+      "background_en": "warm golden backlight, floating particles",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "luc",
+          "type": "say",
+          "text": "Cô nói dối.",
+          "x": 70,
+          "y": 12
+        },
+        {
+          "who": "van",
+          "type": "say",
+          "text": "Ừ.",
+          "x": 30,
+          "y": 86
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch08-p14",
+        "crop": [
+          0,
+          0,
+          100,
+          100
+        ]
+      },
+      "image": null
     },
     {
-     "id": "luc",
-     "version": "default",
-     "position": "fg",
-     "expression": "frozen, arms half raised"
-    }
-   ],
-   "action_en": "reuse crop of ch08-p14: LUC looking down at her, noticing her tears",
-   "background_en": "warm golden backlight, floating particles",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": {
-    "from": "ch08-p14",
-    "crop": [
-     30,
-     0,
-     60,
-     50
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p16",
-   "mood": "B",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "crop of ch08-p14",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "face hidden in his chest"
+      "id": "ch08-p18",
+      "mood": "C",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "crop of ch08-p14",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "face hidden in his chest"
+        },
+        {
+          "id": "luc",
+          "version": "default",
+          "position": "fg",
+          "expression": "frozen, arms half raised"
+        }
+      ],
+      "action_en": "reuse crop of ch08-p14: VAN looking up at him",
+      "background_en": "warm golden backlight, floating particles",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "van",
+          "type": "say",
+          "text": "Bốn tháng trước, chúng ta là gì của nhau?",
+          "x": 50,
+          "y": 86
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch08-p14",
+        "crop": [
+          10,
+          20,
+          60,
+          60
+        ]
+      },
+      "image": null
     },
     {
-     "id": "luc",
-     "version": "default",
-     "position": "fg",
-     "expression": "frozen, arms half raised"
-    }
-   ],
-   "action_en": "reuse crop of ch08-p14: VAN, muffled against his sweater",
-   "background_en": "warm golden backlight, floating particles",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "van",
-     "type": "say",
-     "text": "Tôi không khóc. Tôi dị ứng tuyết tùng.",
-     "x": 50,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": {
-    "from": "ch08-p14",
-    "crop": [
-     0,
-     30,
-     60,
-     50
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p17",
-   "mood": "C",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "crop of ch08-p14",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "face hidden in his chest"
+      "id": "ch08-p19",
+      "mood": "C",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "crop of ch08-p14",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "face hidden in his chest"
+        },
+        {
+          "id": "luc",
+          "version": "default",
+          "position": "fg",
+          "expression": "frozen, arms half raised"
+        }
+      ],
+      "action_en": "reuse crop of ch08-p14: LUC, a long silence",
+      "background_en": "warm golden backlight, floating particles",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": {
+        "from": "ch08-p14",
+        "crop": [
+          35,
+          0,
+          55,
+          45
+        ]
+      },
+      "image": null
     },
     {
-     "id": "luc",
-     "version": "default",
-     "position": "fg",
-     "expression": "frozen, arms half raised"
-    }
-   ],
-   "action_en": "reuse crop of ch08-p14: LUC, very gently",
-   "background_en": "warm golden backlight, floating particles",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "luc",
-     "type": "say",
-     "text": "Cô nói dối.",
-     "x": 70,
-     "y": 12
+      "id": "ch08-p20",
+      "mood": "A",
+      "place": "xuong",
+      "scene_tint": "warm lamplight amber",
+      "shot": "crop of ch08-p12",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "luc",
+          "version": "default",
+          "position": "mid",
+          "expression": "awkward, stiff"
+        },
+        {
+          "id": "man",
+          "version": "default",
+          "position": "fg",
+          "expression": "hand over her mouth"
+        }
+      ],
+      "action_en": "reuse crop of ch08-p12: LUC, quiet promise",
+      "background_en": "warm studio light, small sparkles",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "luc",
+          "type": "say",
+          "text": "Tôi đã hứa. Tôi tin cô sẽ tự tìm ra.",
+          "x": 50,
+          "y": 86
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch08-p12",
+        "crop": [
+          30,
+          0,
+          60,
+          60
+        ]
+      },
+      "image": null
     },
     {
-     "who": "van",
-     "type": "say",
-     "text": "Ừ.",
-     "x": 30,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": {
-    "from": "ch08-p14",
-    "crop": [
-     0,
-     0,
-     100,
-     100
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p18",
-   "mood": "C",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "crop of ch08-p14",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "face hidden in his chest"
+      "id": "ch08-p21",
+      "mood": "A",
+      "place": "can-ho",
+      "scene_tint": "dark night beige",
+      "shot": "medium, apartment entrance",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "bg",
+          "expression": "in bed pretending to sleep"
+        },
+        {
+          "id": "giang",
+          "version": "default",
+          "position": "fg",
+          "expression": "putting on a camel coat"
+        }
+      ],
+      "action_en": "night: GIANG at the front door putting on a camel coat; through the bedroom door VAN lies under the blanket, eyes open in the dark",
+      "background_en": "dim hallway light",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "giang",
+          "type": "say",
+          "text": "Em ngủ sớm đi. Anh qua công ty làm nốt hồ sơ, nhé.",
+          "x": 40,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "21"
     },
     {
-     "id": "luc",
-     "version": "default",
-     "position": "fg",
-     "expression": "frozen, arms half raised"
-    }
-   ],
-   "action_en": "reuse crop of ch08-p14: VAN looking up at him",
-   "background_en": "warm golden backlight, floating particles",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "van",
-     "type": "say",
-     "text": "Bốn tháng trước, chúng ta là gì của nhau?",
-     "x": 50,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": {
-    "from": "ch08-p14",
-    "crop": [
-     10,
-     20,
-     60,
-     60
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p19",
-   "mood": "C",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "crop of ch08-p14",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "face hidden in his chest"
+      "id": "ch08-p22",
+      "mood": "A",
+      "place": "benh-vien",
+      "scene_tint": "dark night blue with a cold phone glow",
+      "shot": "crop of ch01-p19",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "benhvien",
+          "position": "bg",
+          "expression": "squinting"
+        }
+      ],
+      "action_en": "reuse crop of ch01-p19: the phone under the blanket",
+      "background_en": "dark room",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "23 giờ 11.",
+          "x": 50,
+          "y": 2
+        },
+        {
+          "who": "nguoila",
+          "type": "sms",
+          "text": "Đàn hương của mẹ. Ngăn thứ bảy.",
+          "x": 20,
+          "y": 38
+        },
+        {
+          "who": "nguoila",
+          "type": "sms",
+          "text": "Mã là ngày của mẹ.",
+          "x": 20,
+          "y": 54
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch01-p19",
+        "crop": [
+          5,
+          5,
+          90,
+          85
+        ]
+      },
+      "image": null
     },
     {
-     "id": "luc",
-     "version": "default",
-     "position": "fg",
-     "expression": "frozen, arms half raised"
-    }
-   ],
-   "action_en": "reuse crop of ch08-p14: LUC, a long silence",
-   "background_en": "warm golden backlight, floating particles",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": {
-    "from": "ch08-p14",
-    "crop": [
-     35,
-     0,
-     55,
-     45
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p20",
-   "mood": "A",
-   "place": "xuong",
-   "scene_tint": "warm lamplight amber",
-   "shot": "crop of ch08-p12",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "luc",
-     "version": "default",
-     "position": "mid",
-     "expression": "awkward, stiff"
+      "id": "ch08-p23",
+      "mood": "D",
+      "place": "tiem",
+      "scene_tint": "deep night blue, one lit window",
+      "shot": "wide, street level at night",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "out of breath"
+        }
+      ],
+      "action_en": "VAN in a coat over pajamas stopping on the dark old street in front of the shophouse; upstairs, the studio window is lit and a shadow moves behind it",
+      "background_en": "empty night street, one streetlamp",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Nửa đêm.",
+          "x": 50,
+          "y": 2
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "23"
     },
     {
-     "id": "man",
-     "version": "default",
-     "position": "fg",
-     "expression": "hand over her mouth"
+      "id": "ch08-p24",
+      "mood": "A",
+      "place": "tiem",
+      "scene_tint": "deep night blue, one lit window",
+      "shot": "close-up through a door gap",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "giang",
+          "version": "default",
+          "position": "mid",
+          "expression": "searching frantically, glasses glinting"
+        }
+      ],
+      "action_en": "through the gap of the studio door: GIANG yanking out drawers at the base of the perfume organ, tiny bottles rattling, his neat hair messy",
+      "background_en": "dark studio, a phone flashlight",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [
+        {
+          "text": "lạch cạch",
+          "size": "M",
+          "x": 70,
+          "y": 70,
+          "rotate": 8
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "24"
     }
-   ],
-   "action_en": "reuse crop of ch08-p12: LUC, quiet promise",
-   "background_en": "warm studio light, small sparkles",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "luc",
-     "type": "say",
-     "text": "Tôi đã hứa. Tôi tin cô sẽ tự tìm ra.",
-     "x": 50,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": {
-    "from": "ch08-p12",
-    "crop": [
-     30,
-     0,
-     60,
-     60
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p21",
-   "mood": "A",
-   "place": "can-ho",
-   "scene_tint": "dark night beige",
-   "shot": "medium, apartment entrance",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "bg",
-     "expression": "in bed pretending to sleep"
-    },
-    {
-     "id": "giang",
-     "version": "default",
-     "position": "fg",
-     "expression": "putting on a camel coat"
-    }
-   ],
-   "action_en": "night: GIANG at the front door putting on a camel coat; through the bedroom door VAN lies under the blanket, eyes open in the dark",
-   "background_en": "dim hallway light",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "giang",
-     "type": "say",
-     "text": "Em ngủ sớm đi. Anh qua công ty làm nốt hồ sơ, nhé.",
-     "x": 40,
-     "y": 12
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": null,
-   "image": null
-  },
-  {
-   "id": "ch08-p22",
-   "mood": "A",
-   "place": "benh-vien",
-   "scene_tint": "dark night blue with a cold phone glow",
-   "shot": "crop of ch01-p19",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "benhvien",
-     "position": "bg",
-     "expression": "squinting"
-    }
-   ],
-   "action_en": "reuse crop of ch01-p19: the phone under the blanket",
-   "background_en": "dark room",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "23 giờ 11.",
-     "x": 50,
-     "y": 2
-    },
-    {
-     "who": "nguoila",
-     "type": "sms",
-     "text": "Đàn hương của mẹ. Ngăn thứ bảy.",
-     "x": 20,
-     "y": 38
-    },
-    {
-     "who": "nguoila",
-     "type": "sms",
-     "text": "Mã là ngày của mẹ.",
-     "x": 20,
-     "y": 54
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": {
-    "from": "ch01-p19",
-    "crop": [
-     5,
-     5,
-     90,
-     85
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch08-p23",
-   "mood": "D",
-   "place": "tiem",
-   "scene_tint": "deep night blue, one lit window",
-   "shot": "wide, street level at night",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "van",
-     "version": "default",
-     "position": "fg",
-     "expression": "out of breath"
-    }
-   ],
-   "action_en": "VAN in a coat over pajamas stopping on the dark old street in front of the shophouse; upstairs, the studio window is lit and a shadow moves behind it",
-   "background_en": "empty night street, one streetlamp",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Nửa đêm.",
-     "x": 50,
-     "y": 2
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": null,
-   "image": null
-  },
-  {
-   "id": "ch08-p24",
-   "mood": "A",
-   "place": "tiem",
-   "scene_tint": "deep night blue, one lit window",
-   "shot": "close-up through a door gap",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "giang",
-     "version": "default",
-     "position": "mid",
-     "expression": "searching frantically, glasses glinting"
-    }
-   ],
-   "action_en": "through the gap of the studio door: GIANG yanking out drawers at the base of the perfume organ, tiny bottles rattling, his neat hair messy",
-   "background_en": "dark studio, a phone flashlight",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [
-    {
-     "text": "lạch cạch",
-     "size": "M",
-     "x": 70,
-     "y": 70,
-     "rotate": 8
-    }
-   ],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": null,
-   "image": null
-  }
- ]
+  ]
 }

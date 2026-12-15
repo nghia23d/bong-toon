@@ -21,7 +21,7 @@ let n = 0;
 for (const d of existsSync(`${P}chapters`) ? readdirSync(`${P}chapters`).filter((x) => /^ch\d\d$/.test(x)).sort() : []) {
   const S = JSON.parse(readFileSync(`${P}chapters/${d}/script.json`, 'utf8'));
   for (const [i, p] of S.panels.entries()) {
-    const src = `${P}chapters/${d}/out/${pad(i + 1)}.png`, dst = `/truyen/${SLUG}/${d.slice(2)}/${pad(i + 1)}.webp`;
+    const im = p.image || pad(i + 1), src = `${P}chapters/${d}/out/${im}.png`, dst = `/truyen/${SLUG}/${d.slice(2)}/${im}.webp`; // tên ảnh: trường image, chưa có thì số thứ tự
     if (p.reuse || !existsSync(src) || (man[dst] && existsSync(`public${dst}`) && !LAI)) continue;
     await save(await hauKy(src, p.mood), dst); n++;
   }

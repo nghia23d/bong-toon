@@ -14,12 +14,16 @@ for (const R of truyen) {
   const NV = existsSync(`${P}characters`) ? readdirSync(`${P}characters`).filter((d) => existsSync(`${P}characters/${d}/bible.json`)) : [];
   NV.forEach((x) => NV_ALL.add(x));
   const cam = (where, t) => { for (const [cu, moi] of Object.entries(CAM)) if (t.toLowerCase().includes(cu.toLowerCase())) loi.push(`${where}: "${cu}" → dùng "${moi}"`); };
+  const ALL = new Map(readdirSync(`${P}chapters`).filter((d) => /^ch\d+$/.test(d)).flatMap((d) => JSON.parse(readFileSync(`${P}chapters/${d}/script.json`, 'utf8')).panels.map((p) => [p.id, p])));
   for (const d of readdirSync(`${P}chapters`).filter((d) => /^ch\d+$/.test(d)).sort()) {
     const s = JSON.parse(readFileSync(`${P}chapters/${d}/script.json`, 'utf8')), tag = `${META.slug || 'gio-nguoc'} ${d}`;
     cam(`${tag} tên chương`, s.title); if (s.hook) cam(`${tag} câu móc`, s.hook);
     if (!Number.isInteger(s.n) || typeof s.title !== 'string' || !Array.isArray(s.panels)) { loi.push(`${tag}: thiếu n / title / panels`); continue; }
+    const ims = s.panels.filter((p) => !p.reuse).map((p) => p.image);
+    ims.forEach((im, j) => { if (!im) loi.push(`${tag}: khung vẽ thiếu trường image`); else if (ims.indexOf(im) !== j) loi.push(`${tag}: trùng tên ảnh "${im}"`); });
     s.panels.forEach((p, i) => {
       const k = `${tag}.${i + 1}`;
+      if (p.reuse) { const src = ALL.get(p.reuse.from); if (!src) loi.push(`${k}: reuse trỏ tới "${p.reuse.from}" không có`); else if (src.reuse) loi.push(`${k}: reuse trỏ tới khung cũng là reuse`); }
       if (!['cast', 'dialogue', 'sfx'].every((f) => Array.isArray(p[f]))) { loi.push(`${k}: cast / dialogue / sfx phải là mảng`); return; }
       if (!['short', 'mid', 'long'].includes(p.gap_after)) loi.push(`${k}: gap_after "${p.gap_after}" (chỉ short / mid / long)`);
       if (p.reuse != null && !(typeof p.reuse.from === 'string' && Array.isArray(p.reuse.crop) && p.reuse.crop.length === 4)) loi.push(`${k}: reuse phải là null hoặc { from, crop: [x, y, w, h] }`);

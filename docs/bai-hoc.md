@@ -17,7 +17,7 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - Model vẽ nữ tóc dài thành nam, linh thú thành người (cả ở chân dung) → câu đầu bible nói rõ giới tính/loài; script tự thêm "ANIMAL PORTRAIT" cho con vật.
 - Script tự chọn nhân vật lên bìa theo tên thư mục → bìa thiếu nhân vật chính. Luôn chỉ định `--main=` / `truyen.json → main`.
 - Khung chỉ thấy tay / một phần người dễ bị vẽ sai trang phục → trong `action_en` tả lại màu áo, món đồ của người đó và thêm họ vào `cast`.
-- Ảnh khung đặt tên theo số thứ tự (`out/05.png`) → chèn khung vào chương đã vẽ là lệch hết ảnh. Chốt đủ số khung TRƯỚC khi vẽ.
+- Ảnh khung từng đặt tên theo số thứ tự → chèn khung là lệch ảnh. Nay mỗi khung có trường `image` cố định (16/12/2026); khung mới dùng id + chữ cái.
 
 ## Web
 

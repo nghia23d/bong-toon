@@ -4,28 +4,31 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import ANH from './anh.json';
 
 const ROOT = 'gio-nguoc'; // truyện đầu để ở gốc repo (chapters/, characters/…)
+const pad = (n) => String(n).padStart(2, '0');
 const GAP = { short: 8, mid: 40, long: 150 }; // khoảng nghỉ trước khung, px ở bề rộng 800
 const BB = { say: 'say', shout: 'shout', yell: 'yell', inner: 'inner', narr: 'narr', sms: 'sms' };
 // Chuyển khung từ script.json sang dạng trang đọc dùng: c = id nhân vật, b = [loại, x, y, chữ], sfx, gap, reuse
-const toPanel = (p) => ({ c: p.cast.map((x) => x.id), b: p.dialogue.map((d) => [BB[d.type], d.x, d.y, d.text]), sfx: p.sfx[0] ? [p.sfx[0].text, p.sfx[0].x, p.sfx[0].y, p.sfx[0].rotate, p.sfx[0].size] : null, gap: GAP[p.gap_after] ?? 40, mood: p.mood, reuse: p.reuse?.from ? { ch: +(p.reuse.from.match(/ch(\d+)/)?.[1] || 0), from: +p.reuse.from.slice(-2), crop: p.reuse.crop } : null }); // reuse.from = "ch01-p19": khung của chương này hoặc chương khác
+const toPanel = (p, i) => ({ id: p.id, c: p.cast.map((x) => x.id), b: p.dialogue.map((d) => [BB[d.type], d.x, d.y, d.text]), sfx: p.sfx[0] ? [p.sfx[0].text, p.sfx[0].x, p.sfx[0].y, p.sfx[0].rotate, p.sfx[0].size] : null, gap: GAP[p.gap_after] ?? 40, mood: p.mood, reuse: p.reuse?.from ? { ch: +(p.reuse.from.match(/ch(\d+)/)?.[1] || 0), id: p.reuse.from, crop: p.reuse.crop } : null,
+  im: p.reuse ? null : p.image || pad(i + 1) }); // im = tên file ảnh của khung (trường image; chưa có thì theo số thứ tự). reuse.from = id khung nguồn (chương này hoặc chương khác)
 const chaptersOf = (slug) => {
   const dir = slug === ROOT ? 'chapters' : `truyen/${slug}/chapters`;
   if (!existsSync(dir)) return [];
   return readdirSync(dir).filter((d) => /^ch\d+$/.test(d) && existsSync(`${dir}/${d}/script.json`))
     .map((d) => JSON.parse(readFileSync(`${dir}/${d}/script.json`, 'utf8'))).sort((a, b) => a.n - b.n);
 };
+// khung reuse trỏ tới khung nguồn theo id: gắn sẵn chương + tên ảnh của khung nguồn
+const linkReuse = (chs) => { const byId = new Map(chs.flatMap((c) => c.panels.map((p) => [p.id, { ch: c.n, im: p.im }]))); chs.forEach((c) => c.panels.forEach((p) => { if (p.reuse) Object.assign(p.reuse, byId.get(p.reuse.id) || {}); })); return chs; };
 export const asset = (src) => (ANH[src] || existsSync('public' + src) ? src : null);
 // draft: true = chưa hiện lên web. Truyện cập nhật gần nhất đứng trước.
 const FILES = import.meta.glob('./*.json', { eager: true, import: 'default' });
 export const STORIES = Object.entries(FILES).filter(([f]) => !f.endsWith('/anh.json')).map(([, d]) => d).filter((d) => d.slug && !d.draft)
-  .map(({ cast = [], ...s }) => ({ genres: [], long: [], ...s, cast, cover: asset(`/truyen/${s.slug}/bia.webp`), chapters: chaptersOf(s.slug).map((c) => ({ ...c, panels: c.panels.map(toPanel) })) }))
+  .map(({ cast = [], ...s }) => ({ genres: [], long: [], ...s, cast, cover: asset(`/truyen/${s.slug}/bia.webp`), chapters: linkReuse(chaptersOf(s.slug).map((c) => ({ ...c, panels: c.panels.map(toPanel) }))) }))
   .sort((a, b) => (b.updated || '').localeCompare(a.updated || '') || a.title.localeCompare(b.title, 'vi'));
 export const story = (slug) => STORIES.find((s) => s.slug === slug);
-const pad = (n) => String(n).padStart(2, '0');
 // Đường dẫn ảnh của một khung; null nếu ảnh chưa vẽ (web hiện khung tạm). anh.json do tools/ve-anh/nen-anh.mjs ghi: { "<đường dẫn>": [rộng, cao, màu] }.
-export const panelImg = (slug, ch, i) => { const src = `/truyen/${slug}/${pad(ch)}/${pad(i + 1)}.webp`; return ANH[src] ? { src, w: ANH[src][0], h: ANH[src][1], bg: ANH[src][2] } : null; };
-// Ảnh đại diện của một chương: khung thứ 2 (thường là cận cảnh), không có thì khung 1
-export const chapThumb = (slug, n) => panelImg(slug, n, 1) || panelImg(slug, n, 0);
+export const panelImg = (slug, ch, im) => { if (!im) return null; const src = `/truyen/${slug}/${pad(ch)}/${im}.webp`; return ANH[src] ? { src, w: ANH[src][0], h: ANH[src][1], bg: ANH[src][2] } : null; };
+// Ảnh đại diện của một chương: khung có ảnh thứ 2 (thường là cận cảnh), không có thì khung đầu
+export const chapThumb = (slug, c) => { const ims = c.panels.filter((p) => p.im).map((p) => p.im); return panelImg(slug, c.n, ims[1]) || panelImg(slug, c.n, ims[0]); };
 export const chapUrl = (slug, n) => `/truyen/${slug}/chuong-${n}/`;
 export const storyUrl = (slug) => `/truyen/${slug}/`;
 // Màu và kiểu chữ riêng của truyện, chỉ dùng trong trang của truyện đó (Base.astro gắn vào <body>)

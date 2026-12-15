@@ -5,7 +5,7 @@ import { chapThumb, chapUrl } from '../data/index.js';
 const { s } = Astro.props;
 ---
 <ol class="chaps" data-chaps={s.slug}>
-  {s.chapters.map((c) => { const im = chapThumb(s.slug, c.n); return (
+  {s.chapters.map((c) => { const im = chapThumb(s.slug, c); return (
     <li><a href={chapUrl(s.slug, c.n)} data-ch={c.n}>
       <span class={`chap-thumb${im ? '' : ' is-empty'}`}>{im ? <img src={im.src} alt="" width={im.w} height={im.h} loading="lazy" decoding="async"> : <b aria-hidden="true">{c.n}</b>}
         {!im && <em>Đang vẽ tranh</em>}

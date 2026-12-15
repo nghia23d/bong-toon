@@ -5,14 +5,15 @@ import { existsSync, readFileSync } from 'node:fs';
 import { STYLE, MOOD, AVOID, WORLD, BIBLE, R, ROLE, MAU } from './khoi.mjs';
 const n = +process.argv[2], pad = (x) => String(x).padStart(2, '0'), dir = `${R === '.' ? '' : R + '/'}chapters/ch${pad(n)}`;
 const S = JSON.parse(readFileSync(`${dir}/script.json`, 'utf8'));
-const todo = S.panels.filter((p, i) => !p.reuse && !existsSync(`${dir}/out/${pad(i + 1)}.png`));
+const stem = (p) => p.image || pad(S.panels.indexOf(p) + 1); // tên file ảnh: trường image, chưa có thì số thứ tự
+const todo = S.panels.filter((p) => !p.reuse && !existsSync(`${dir}/out/${stem(p)}.png`));
 const CLEAN = 'Keep the image clean and readable: large simple shapes, only the details that matter, a simple uncluttered background; one clear focal point.';
 // versions trong bible = "chX-Y: mô tả trang phục": bỏ phần chương, chỉ đưa mô tả vào prompt
 const who = (c) => { const b = BIBLE[c.id]; if (!b) return c.id; const vt = (b.versions?.[c.version] || '').replace(/^[^:]*\bch[\d\s,\-–]*[^:]*:\s*|^(ch[\d\s,\-–]+|flashback[^:]*)$/i, '').trim(); const v = vt ? ` OUTFIT (${c.version}): ${vt.replace(/\.$/, '')}.` : ''; return `${c.position === 'fg' ? 'foreground' : c.position === 'bg' ? 'background, small' : 'mid-ground'}: ${b.appearance_en}${v}${c.expression && c.expression !== '-' ? ` Expression: ${c.expression.replace(/\.$/, '')}.` : ''}`; };
 const used = [...new Set(todo.map((p) => p.mood))];
 const ANCHORS = ['A', 'B', 'C', 'D', 'E'].map((m) => `${R === '.' ? '' : R + '/'}style/anchor-${m}.png`).filter(existsSync); // ảnh chuẩn nét đã chọn của truyện
 const panel = (p) => { const i = S.panels.indexOf(p) + 1, tech = p.technique && WORLD.techniques[p.technique];
-  return `### Panel ${pad(i)} → ${dir}/out/${pad(i)}.png · MOOD ${p.mood}
+  return `### Panel ${pad(i)} → ${dir}/out/${stem(p)}.png · MOOD ${p.mood}
 Shot: ${p.shot}.
 Characters: ${p.cast.length ? p.cast.map(who).join(' | ') : 'none (scenery or object shot)'}.
 Expression and action: ${p.action_en}.

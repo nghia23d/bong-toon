@@ -7,12 +7,14 @@ N=$1; CH=$(printf '%02d' "$N"); R=${TRUYEN:+truyen/$TRUYEN}; R=${R:-.}; OUT=$R/c
 mkdir -p "$OUT" logs
 MAU=$(node --input-type=module -e "const m=await import('./tools/ve-anh/khoi.mjs');console.log(m.MAU||'/khong-co')")
 REFS=(); for f in "$R"/characters/*/default.png "$R"/style/anchor-*.png "$MAU"/*; do [ -f "$f" ] && REFS+=(-i "$f"); done
+# số khung (không reuse) đã có ảnh; tên ảnh = trường image, chưa có thì số thứ tự
+have() { node -e "const fs=require('fs'),s=require('./$R/chapters/ch$CH/script.json');console.log(s.panels.filter((p,i)=>!p.reuse&&fs.existsSync('$OUT/'+(p.image||String(i+1).padStart(2,'0'))+'.png')).length)"; }
 NEED=$(node -e "const s=require('./$R/chapters/ch$CH/script.json');console.log(s.panels.filter(p=>!p.reuse).length)")
 for TRY in 1 2 3 4; do
-  HAVE=$(ls "$OUT"/[0-9][0-9].png 2>/dev/null | wc -l | tr -d ' ')
+  HAVE=$(have)
   [ "$HAVE" -ge "$NEED" ] && break
   node tools/ve-anh/tao-prompt.mjs "$N" | "$CODEX" exec -s workspace-write --skip-git-repo-check -C . "${REFS[@]}" - > "logs/ve-${TAG}ch$CH-$TRY.txt" 2>&1
 done
-HAVE=$(ls "$OUT"/[0-9][0-9].png 2>/dev/null | wc -l | tr -d ' ')
+HAVE=$(have)
 echo "$(date '+%Y-%m-%d %H:%M'),${TAG}ch$CH,$HAVE/$NEED khung,$TRY lượt" >> logs/cost.csv
 echo "chương $N: $HAVE/$NEED khung"
