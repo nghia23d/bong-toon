@@ -1,12 +1,13 @@
-# PROMPT DỰ ÁN WEBTOON MURIM — BẢN ĐẦY ĐỦ
+# Hướng dẫn làm webtoon murim (bản sống)
 
-> Gửi nguyên file này cho AI làm dự án (Claude Code / Codex). Mọi phần đều bắt buộc trừ khi ghi "tùy chọn".
+> Gửi nguyên file này cho AI làm dự án (Claude Code / Codex).
+> Đây là **hướng dẫn sống, không phải luật cứng**. Sau mỗi chương, AI tự rà lại: chỗ nào làm ra ảnh hoặc chữ chưa tốt thì sửa luôn file này và ghi vào mục "Nhật ký thay đổi" ở cuối. Phần nào ghi "tùy chọn" thì làm khi cần.
 
 ---
 
 ## PHẦN 0 — NHIỆM VỤ VÀ NGUYÊN TẮC CHUNG
 
-**Nhiệm vụ:** Làm lại toàn bộ hình ảnh và văn phong của dự án truyện theo chuẩn **webtoon võ hiệp Hàn Quốc (murim) hiện đại, dịch sang tiếng Việt**, đọc kiểu cuộn dọc trên web.
+**Nhiệm vụ:** Làm truyện tranh cuộn dọc theo chuẩn **webtoon võ hiệp Hàn Quốc (murim) hiện đại, dịch sang tiếng Việt**: tranh đẹp, nhân vật nhất quán, cốt truyện chặt chẽ, lời thoại tự nhiên, đọc mượt trên web.
 
 **Vấn đề hiện tại cần sửa:** Ảnh đang ra kiểu "AI fantasy concept art":
 - Render mượt như sơn dầu, da bóng, bóng đổ mềm.
@@ -19,7 +20,8 @@ Character sheet hiện tại cũng bị như vậy và đang kéo mọi khung sa
 1. ĐƯỢC dùng ảnh chụp truyện đã xuất bản làm ảnh mẫu NÉT VẼ (Nghĩa cho phép 15/12/2026). Ảnh lưu ở `tools/ve-anh/mau-net/` (chỉ trên máy, không đưa lên git), gửi kèm mỗi lượt vẽ cùng character sheet và ảnh chuẩn nét của dự án. Chỉ học nét, màu, cách đổ bóng và dựng mặt; KHÔNG chép nhân vật, trang phục, bố cục hay chữ của truyện đó. Không dùng làm dữ liệu huấn luyện model.
 2. Không bắt chước một họa sĩ hay một bộ truyện cụ thể. Chỉ theo đặc điểm chung của thể loại.
 3. AI KHÔNG BAO GIỜ vẽ chữ vào ảnh. Mọi chữ (thoại, lời dẫn, SFX) làm bằng code trên web.
-4. Làm theo đúng **THỨ TỰ LÀM** (Phần 22). Dừng lại xin duyệt ở các điểm đã ghi.
+4. Làm theo **THỨ TỰ LÀM** (Phần 22). Các điểm "DỪNG" là để chủ dự án duyệt; nếu chủ dự án đã cho phép tự quyết thì làm tiếp, nhưng vẫn gửi kết quả từng bước để xem.
+5. Mọi việc về hình và chữ đều qua vòng **chấm điểm** (Phần 23) trước khi coi là xong.
 
 ---
 
@@ -165,7 +167,9 @@ Background: carved red wooden lattice windows with repeating geometric patterns,
 - Gửi kèm ảnh mẫu nét trong `tools/ve-anh/mau-net/` làm chuẩn nét vẽ.
 - Giữ thiết kế cũ (kiểu tóc, màu sắc, món đồ đặc trưng). Trang phục giản lược, hoa văn chuyển thành họa tiết in phẳng.
 - Sheet cũ chỉ dùng để tham khảo thiết kế, KHÔNG dùng làm ảnh mẫu nét vẽ.
-- Mỗi lần vẽ khung chỉ gửi kèm sheet của nhân vật CÓ MẶT trong khung (tối đa 4).
+- Mỗi lần vẽ khung chỉ gửi kèm sheet của nhân vật CÓ MẶT trong khung (tối đa 4). Nếu công cụ chỉ cho gửi ảnh theo cả lượt (như Codex CLI), gửi đủ sheet một lần ở đầu lượt.
+- Ghi rõ giới tính và loài ngay đầu mô tả ("VY is a WOMAN", "LOC is a FOX, not a person"): model hay vẽ nhầm nhân vật nữ tóc dài thành nam, và vẽ linh thú thành người.
+- Vẽ từng sheet một rồi lưu ngay; vẽ cả loạt cùng lúc dễ bị kẹt và lẫn sheet của nhau.
 
 **→ DỪNG: gửi tôi duyệt toàn bộ sheet trước khi vẽ khung truyện.**
 
@@ -181,6 +185,8 @@ Background: carved red wooden lattice windows with repeating geometric patterns,
 ## PHẦN 9 — MODEL, THIẾT LẬP VÀ TEST
 
 - **GPT Image:** quality `high` (khung poster dùng `xhigh`), khổ dọc 1024x1536 trở lên.
+  - Vẽ qua Codex CLI (công cụ `image_gen` có sẵn, trừ vào hạn mức gói ChatGPT, không cần API key): mỗi ảnh khoảng 1,5–3 phút; không chọn được model hay quality bằng cờ, chỉ dặn trong prompt. Prompt dài nên ghi STYLE/MOOD/AVOID một lần ở đầu và dặn Codex chép nguyên văn vào từng ảnh, đừng lặp lại mỗi khung (đỡ tốn token).
+  - Muốn chọn đúng model `gpt-image-2` và quality thì phải gọi API bằng OPENAI_API_KEY (tốn tiền riêng).
 - **Nano Banana 3:** 2K, tỉ lệ 3:4, 9:16 hoặc 1:4.
 - **Test A/B — 8 khung trên CẢ HAI model:** 2 khung mood A, 2 khung B, 1 khung C, 1 khung D (nội thất), 1 khung E, 1 ảnh nhóm 3 người. Ghép thành bảng so sánh.
 
@@ -231,9 +237,10 @@ Giọng chuẩn: **truyện võ hiệp Hàn dịch sang tiếng Việt**. Cổ t
    - Sai giọng: "Okê, giờ mình làm gì tiếp nhỉ?" / "Bạn đang dạy tôi à?"
 4. **Độ dài:** mỗi bong bóng tối đa khoảng 20 chữ, mỗi khung tối đa 3 bong bóng. Câu dài thì tách thành nhiều bóng liên tiếp.
 5. **Không giải thích** những gì hình đã cho thấy. Lời dẫn ngắn, giọng kể trầm.
-6. **Nội tâm hoặc câu "chốt" kịch tính:** ngắn, ngắt quãng bằng "…", đặt trong bóng viền gai đen.
-7. **Dấu câu:** "?!" khi vừa hỏi vừa sốc, "…" khi ngập ngừng. Không dùng emoji.
-8. **Cảnh hài:** được chen từ hiện đại nhẹ ("Hả?!", "Cái quái gì…", "Khoan đã!"). Không dùng teencode hay tiếng lóng mạng.
+6. **Dễ hiểu trước, hay sau.** Người đọc lướt nhanh trên điện thoại: mỗi bong bóng một ý, chủ ngữ rõ, không đảo ngữ khó đọc, không dùng hai từ Hán Việt hiếm trong một câu. Đọc to lên mà vấp thì viết lại.
+7. **Nội tâm hoặc câu "chốt" kịch tính:** ngắn, ngắt quãng bằng "…", đặt trong bóng viền gai đen.
+8. **Dấu câu:** "?!" khi vừa hỏi vừa sốc, "…" khi ngập ngừng. Không dùng emoji.
+9. **Cảnh hài:** được chen từ hiện đại nhẹ ("Hả?!", "Cái quái gì…", "Khoan đã!"). Không dùng teencode hay tiếng lóng mạng.
 
 ---
 
@@ -264,7 +271,11 @@ Viết thoại phải đối chiếu voice sheet. **Hai nhân vật không đư�
 
 **Cấu trúc:**
 1. Dàn ý cả bộ → dàn ý từng arc → beat sheet từng chương → kịch bản khung.
-2. Mỗi chương 20–25 khung.
+2. **Độ dài chương:**
+   - Bản thử (pilot) được phép ngắn, 10–18 khung, để chạy trọn quy trình.
+   - **Bản thật: 25–40 khung mỗi chương** (đọc khoảng 4–6 phút), gần với webtoon Hàn thương mại (40–70 khung).
+   - Không cần vẽ ảnh mới cho mọi khung. Dùng `reuse` (cắt cận một vùng từ ảnh đã có) cho khung phản ứng, cận mắt, cận tay, khung im lặng. Mục tiêu: khoảng 60–70% số khung là ảnh mới.
+   - Khi kéo dài một chương đã có: chèn khung vào giữa, giữ ảnh cũ. Ưu tiên chèn nhịp phản ứng, nhịp im lặng trước cao trào, đánh nhau nhiều nhịp hơn, và một nhịp hài.
 3. Mở chương bằng một khung mạnh, hoặc nối thẳng vào cliffhanger chương trước.
 4. Kết chương bằng cliffhanger hoặc một câu thoại "móc".
 
@@ -311,6 +322,7 @@ Mỗi khung là một object:
 - `type` của thoại: `say` | `shout` | `yell` | `inner` | `narr`.
 - `x`, `y`: vị trí bong bóng theo % khung.
 - `image`: đường dẫn ảnh đã chọn; `null` thì web hiện khung tạm.
+- `reuse`: `{ "from": "ch01-p05", "crop": [x, y, w, h] }` (tính theo %): khung này không vẽ ảnh mới mà phóng to một vùng của ảnh khung khác. `null` nếu vẽ riêng.
 - Prompt vẽ được script tự ghép từ các trường trên theo template Phần 6. Không ai viết prompt tay.
 
 ---
@@ -367,6 +379,9 @@ Mỗi SFX có 3 cỡ (S/M/L). Màu theo mood của khung.
 - [ ] Hai nhân vật nói cùng một giọng
 - [ ] Chương thiếu cliffhanger hoặc thiếu khung poster
 - [ ] Chính tả, dấu tiếng Việt
+- [ ] Câu đọc một lần là hiểu (không phải đọc lại)
+
+**Kiểm tra logic cốt truyện (trước khi vẽ mỗi arc):** cho một AI khác đọc `story/outline.md`, `world.json` và kịch bản, liệt kê mọi lỗ hổng nhân quả, động cơ, thời gian, luật thế giới, chỗ nhân vật hành động tiện cho tác giả. Vá bằng thoại trước; chỉ sửa cảnh nếu chưa vẽ. Ghi luật mới vào `world.json → rules` để chương sau không phạm.
 
 ---
 
@@ -400,3 +415,17 @@ logs/cost.csv                   # chi phí từng chương
 5. Vẽ chương 1 bằng batch, hậu kỳ, kiểm tra ảnh (Phần 10–11), đưa lên web với bong bóng và SFX (Phần 17–18).
    **→ DỪNG, gửi link chương 1 + chi phí thực tế + số lần vẽ trung bình mỗi khung.**
 6. Chạy chương 2–10 bằng batch mỗi đêm. Mỗi chương xong thì cập nhật `logs/cost.csv`.
+
+---
+
+## PHẦN 23 — CHẤM ĐIỂM VÀ VÒNG SỬA
+
+- Sau mỗi việc lớn (bản mẫu nhân vật, mỗi chương, giao diện web, kịch bản), cho một AI khác (Codex) chấm theo rubric 6–8 tiêu chí do nó tự đặt, điểm /10, kèm danh sách lỗi cụ thể và cách sửa.
+- Mục tiêu 9/10. Sửa theo danh sách rồi chấm lại; dừng khi đạt 9 hoặc sau 3 vòng mà không lên thêm (khi đó ghi rõ còn thiếu gì).
+- Chấm trên ảnh chụp thật: tranh (cận mặt, toàn thân, góc nghiêng), trang web ở 360px, 390px và 1440px, sáng và tối.
+
+---
+
+## NHẬT KÝ THAY ĐỔI
+
+- **15/12/2026:** cho phép dùng ảnh chụp truyện đã xuất bản làm mẫu nét (Phần 0). Thêm độ dài chương bản thật 25–40 khung và cơ chế `reuse` (Phần 15, 16). Ghi kinh nghiệm vẽ qua Codex CLI (Phần 7, 9). Thêm quy tắc văn phong dễ hiểu (Phần 12), bước rà logic (Phần 20), vòng chấm điểm (Phần 23). Đổi file thành hướng dẫn sống, AI được tự cập nhật.
