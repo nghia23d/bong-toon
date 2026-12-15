@@ -47,9 +47,10 @@
 3. **Không giải thích điều hình đã cho thấy.** Lời dẫn ngắn, chỉ để nối cảnh, đổi thời gian, giới thiệu tên.
 4. Mỗi nhân vật nói đúng `voice.json` của mình (xưng hô, độ dài câu, tật nói, từ cấm). Hai nhân vật không được nói cùng một giọng.
 5. Thuật ngữ đúng `glossary.json`. Tên riêng lạ phải kèm nghĩa ở lần đầu ("Mộc Điểu, máy bay gỗ của Khoa").
-6. Bước nhảy cảnh (đổi nơi, đổi giờ, thoát nạn) luôn có một câu dẫn nối.
+6. Bước nhảy cảnh (đổi nơi, đổi giờ, thoát nạn) luôn có một câu dẫn nối. Lời dẫn luôn ở ngôi thứ ba (không dùng "lão nương", "ta" trong lời dẫn).
 7. Không lặp một thông tin quá 2 lần trong cả truyện (lỗi hay gặp: nhân vật xin lỗi đi xin lỗi lại).
-8. Câu đáp phải khớp câu hỏi ngay trước nó ("Gửi cho ai?" → "Gửi lão Trấn…", không phải "Lão Trấn.").
+8. Thứ tự đọc: bong bóng nói trước nằm cao hơn / bên trái, câu đáp thấp hơn / bên phải.
+9. Câu đáp phải khớp câu hỏi ngay trước nó ("Gửi cho ai?" → "Gửi lão Trấn…", không phải "Lão Trấn.").
 
 ## Ba lượt rà chữ (trước khi vẽ)
 
