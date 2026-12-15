@@ -6,8 +6,19 @@
 
 1. Dàn ý cả bộ → arc → beat sheet từng chương → kịch bản từng khung (`story/outline.md` giữ ba tầng đầu).
 2. Chuỗi nhân quả phải liền: mỗi chương trả lời "vì sao nhân vật làm vậy" bằng động cơ đã gieo trước, không nhờ trùng hợp.
-3. Mở chương bằng một khung mạnh hoặc nối thẳng cliffhanger chương trước. Kết chương bằng một cái móc.
+3. Mở chương bằng một khung mạnh hoặc nối thẳng cliffhanger chương trước. Kết chương bằng một cái móc (xem mục "Móc cuối chương").
 4. Độ dài: **20–25 khung một chương** (chủ dự án chọn: 10–18 hơi ngắn, quá dài thì ngán). Khoảng 60–70% là ảnh mới, còn lại dùng `reuse` (phóng một vùng ảnh có sẵn) cho khung phản ứng, cận mắt, cận tay.
+
+## Móc cuối chương (bắt buộc)
+
+Khung cuối mỗi chương phải làm người đọc **muốn bấm chương sau ngay**. Chọn một kiểu, đừng lặp một kiểu hai chương liền:
+- **Tiết lộ nửa chừng:** thấy một phần sự thật, phần còn lại để chương sau.
+- **Nguy hiểm ập tới:** nhân vật vừa thắng thì mối đe dọa mới xuất hiện ở khung cuối.
+- **Câu hỏi mở:** một chi tiết lạ không ai giải thích (một dấu sáp lạ nữa, tin nhắn lúc 23:11).
+- **Lựa chọn khó:** nhân vật phải chọn, chương dừng ngay trước lúc chọn.
+- **Cú lật nhỏ:** điều người đọc tin bị đảo ngược ở khung cuối.
+
+Cách làm: khung kế cuối im lặng hoặc `gap_after: "long"`, khung cuối cận mặt hoặc cận vật, câu ngắn. Ghi câu móc vào trường `hook` của chương (hiện ở cuối trang đọc). Chương cuối của phần: khép chuyện chính nhưng để lại một móc cho phần sau.
 
 ## Nhịp cuộn dọc
 

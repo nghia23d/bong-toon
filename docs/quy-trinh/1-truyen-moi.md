@@ -22,7 +22,7 @@
 | 7 | Đưa lên web | `src/data/<slug>.json`, `npm run build`, `npm run deploy` | Xem `4-web.md`: chụp 390 và 1440, không tràn, không đè chữ. |
 | 8 | Chấm cuối + báo cáo | | Chữ, tranh, giao diện đều ≥ 8. Cập nhật `docs/truyen/<slug>.md` và `bai-hoc.md`. |
 
-Điểm DỪNG xin duyệt: sau bước 1, sau bước 3, sau chương 1 (bước 5). Nếu chủ dự án đã nói "tự quyết" thì làm tiếp nhưng vẫn gửi kết quả từng bước.
+Điểm DỪNG xin duyệt: sau bước 1, sau bước 3, sau chương 1 (bước 5). **Chủ dự án giao việc buổi tối / nói "làm full" / "tự quyết" thì không dừng: làm trọn gói chữ + ảnh + soát + deploy, sáng gửi báo cáo** (ghi rõ các quyết định đã tự chọn). Truyện phải mạch lạc, logic; mỗi chương có móc cuối (`2-kich-ban.md`).
 
 ## Thiết kế nhân vật (làm kỹ ở bước 1)
 
