@@ -7,5 +7,5 @@ import { NAV, SITE } from '../config.mjs';
     <div><Logo size={34} /><p>{SITE.slogan}</p></div>
     <nav aria-label="Liên kết cuối trang">{NAV.map((n) => <a href={n.href}>{n.label}</a>)}</nav>
   </div>
-  <p class="wrap foot-note">Truyện và nhân vật là sáng tác gốc của Bồng Toon. Tranh do AI vẽ theo kịch bản và bản mẫu nhân vật của nhóm. © {new Date().getFullYear()} {SITE.name}.</p>
+  <p class="wrap foot-note">Truyện và nhân vật là sáng tác gốc của {SITE.name}. Tranh do AI vẽ theo kịch bản và bản mẫu nhân vật của nhóm. © {new Date().getFullYear()} {SITE.name}.</p>
 </footer>

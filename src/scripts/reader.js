@@ -1,10 +1,10 @@
 // Trang đọc chương: thanh tiến độ, nhớ vị trí đang đọc, hiện dần khung và lời thoại khi cuộn tới,
-// thanh trên và thanh chuyển chương tự ẩn khi cuộn xuống (chạm vào tranh để bật/tắt), nút lên đầu / xuống cuối, phím ← → đổi chương, chọn chương bằng ô chọn.
+// thanh trên (có nút chuyển chương) tự ẩn khi cuộn xuống (chạm vào tranh để bật/tắt), nút lên đầu / xuống cuối, phím ← → đổi chương, chọn chương bằng ô chọn.
 import { reads, saveRead } from './store.js';
 const strip = document.getElementById('strip');
 if (strip) {
   const { slug } = strip.dataset, ch = +strip.dataset.ch, prog = document.getElementById('prog'), fab = document.getElementById('fab'), end = document.getElementById('end');
-  const bars = [document.getElementById('rbar'), document.getElementById('rnav'), fab];
+  const bars = [document.getElementById('rbar'), fab];
   const max = () => Math.max(1, document.documentElement.scrollHeight - innerHeight), pos = () => Math.min(1, scrollY / max());
 
   // Mở lại đúng chỗ đang đọc dở của chương này (không áp dụng khi link có #, hoặc đã đọc gần hết)

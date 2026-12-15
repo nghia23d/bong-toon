@@ -1,0 +1,466 @@
+Reading prompt from stdin...
+OpenAI Codex v0.165.0-alpha.1.2
+--------
+workdir: /Users/nghialt1/bong-toon
+model: gpt-6.1-terra
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27aa3-ccfb-7170-856a-077de479aa45
+--------
+user
+You are the lead artist of an original murim webtoon. Draw 12 panels of chapter 4 ("Mộc Điểu"). Work inside the current directory.
+For EACH panel below, in order: generate ONE high-quality portrait 2:3 image (1024x1536 or larger) with your image generation tool using that panel's full prompt, copy the result to the given path, then append "<panel number> ok" to chapters/ch04/out/done.txt. Retry a failed panel once, then move on. Do not skip panels, do not write other files, do not ask questions.
+
+ATTACHED IMAGES: the character sheets (characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly in every panel. The remaining screenshots of published manhwa are the RENDERING TARGET only: copy their line, cel shading and face construction, never their characters, costumes or compositions; ignore their site UI and lettering.
+Leave the top 12% and bottom 12% of each frame free of faces: speech bubbles are added there later by code.
+
+HOW TO BUILD EACH IMAGE PROMPT: send the image tool, in this order: the STYLE block, the MOOD text for that panel's mood, the panel's lines (Shot, Characters, Expression and action, Lighting, Background, Technique effect), the CLEAN line, then the AVOID block. Copy these blocks word for word every time.
+STYLE: Korean murim webtoon panel, modern digital manhwa style. Clean bold black digital lineart with tapered strokes and thicker outer contours. Cel coloring: flat base tones with hard-edged shadow shapes and solid black spot shadows in hair, eye sockets, under the chin and in deep cloth folds; soft gradients only for colored light overlays and hair sheen. Sharp angular faces, narrow eyes with a heavy upper lash line and small irises, minimal nose drawn with one line and a shadow shape, glossy lips with one sharp highlight. Hair in large clumps with sharp pointed tips, dark roots and crisp highlight bands. Fabric patterns such as brocade and florals applied as flat printed textures, not embossed embroidery. Rugged or older male faces get hatching lines and skin texture. Subtle film grain over the whole image. Dramatic crop designed for vertical scrolling.
+MOOD D: Wide shot or top-down high-angle view of the location. Clean perspective background with a simplified cel-shaded 3D-model look: carved wooden lattice windows with repeating geometric patterns, heavy curtains, wooden floors, lanterns. Warm practical lighting from lanterns or candles. Characters smaller and simply rendered.
+MOOD A: High-contrast cinematic lighting from one colored key light, cold blue or warm orange, with a thin rim light. Deep black shadows, limited palette of 2-3 hues. Background: vertical light streaks, hand-drawn lightning, swirling silk ribbons or a dark gradient.
+MOOD B: Bright saturated flat colors with minimal shading. Exaggerated simplified expressions: huge open mouth, side-eye, smug half-lidded eyes, sweat drops, anger marks. Background: radial speed lines or focus lines in one bright color such as pink, red or purple.
+MOOD C: Soft bright pastel palette, warm backlight, sparkles and small light dots, gentle blush. Lighter shadows but linework stays crisp. Wink, soft smile or confident gaze.
+CLEAN: Keep the image clean and readable: large simple shapes, only the details that matter, a simple uncluttered background; one clear focal point.
+AVOID: Avoid: painterly or semi-realistic rendering, soft airbrushed shading on skin, glossy plastic skin, glow haze over everything, gold trim and ornaments on every garment, embossed embroidery, evenly distributed detail, generic fantasy concept-art look, 3D render look on characters, stiff symmetrical standing pose, gray studio background, any text, letters, sound-effect lettering, speech bubbles, watermark or signature, gore, nudity.
+
+### Panel 01 → chapters/ch04/out/01.png · MOOD D
+Shot: top-down.
+Characters: mid-ground: KHOA: 24-year-old Vietnamese man, lean muscular build, light stubble. Messy black hair in a rough low topknot with a black cloth headband, calm half-lidded dark eyes. Sleeveless charcoal tunic, plain brown leather work apron with a flat-printed gear outline, dark trousers, worn boots. Ink tattoos of mechanism diagrams cover his whole LEFT arm. Signature item: an articulated bronze mechanical RIGHT forearm and hand with visible gears at the wrist. Expression: explaining. | mid-ground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: leaning in. | background, small: SAM: 25-year-old Vietnamese man, tall athletic build. Long dark-navy hair loose to the shoulders with one white streak falling over the RIGHT side of his face, sharp narrow arrogant eyes, thin smirk. Long plain navy outer robe over a black fitted inner tunic, with a flat-printed yellow zigzag lightning pattern only along the collar, black sash, black gloves, dark boots. Signature item: twin short sabres with yellow hilts crossed on his back. VERSION bang-tay: ch3-10: same, plus a white bandage wrapped around his LEFT forearm where the sleeve is torn. Expression: arms crossed. | mid-ground: LOC: a small sleek white fox the size of a cat, weightless, with a very long tail that dissolves into translucent white mist, narrow glowing cyan eyes and thin cyan swirl markings on its forehead and flanks; elegant and eerie, not cute. Expression: sniffing..
+Expression and action: a large mechanism drawing spread across the bench (shapes only, no writing): a bird-shaped glider with a great flywheel.
+Lighting: follow the mood. Scene tint over everything: forge orange.
+Background: workbench, tools, forge glow.
+
+### Panel 02 → chapters/ch04/out/02.png · MOOD A
+Shot: medium, dutch tilt.
+Characters: foreground: KHOA: 24-year-old Vietnamese man, lean muscular build, light stubble. Messy black hair in a rough low topknot with a black cloth headband, calm half-lidded dark eyes. Sleeveless charcoal tunic, plain brown leather work apron with a flat-printed gear outline, dark trousers, worn boots. Ink tattoos of mechanism diagrams cover his whole LEFT arm. Signature item: an articulated bronze mechanical RIGHT forearm and hand with visible gears at the wrist. Expression: hammering. | mid-ground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: lashing a wing..
+Expression and action: KHOA hammering red-hot bronze with his mechanical arm, sparks flying; VY lashing a wing frame with cord in her teeth.
+Lighting: follow the mood. Scene tint over everything: forge orange.
+Background: forge orange, sparks.
+
+### Panel 03 → chapters/ch04/out/03.png · MOOD B
+Shot: wide.
+Characters: mid-ground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: flying off, flailing..
+Expression and action: the wooden glider snaps in half in mid-air off a cliff ramp, VY tumbling into a cargo net.
+Lighting: follow the mood. Scene tint over everything: forge orange.
+Background: bright yellow speed lines.
+
+### Panel 04 → chapters/ch04/out/04.png · MOOD B
+Shot: medium.
+Characters: foreground: SAM: 25-year-old Vietnamese man, tall athletic build. Long dark-navy hair loose to the shoulders with one white streak falling over the RIGHT side of his face, sharp narrow arrogant eyes, thin smirk. Long plain navy outer robe over a black fitted inner tunic, with a flat-printed yellow zigzag lightning pattern only along the collar, black sash, black gloves, dark boots. Signature item: twin short sabres with yellow hilts crossed on his back. VERSION bang-tay: ch3-10: same, plus a white bandage wrapped around his LEFT forearm where the sleeve is torn. Expression: laughing, holding his stomach. | background, small: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: hanging upside down in the net, anger mark..
+Expression and action: SAM rolling with laughter on a crate; VY tangled upside down in the net behind him with an anger mark.
+Lighting: follow the mood. Scene tint over everything: forge orange.
+Background: pink radial lines.
+
+### Panel 05 → chapters/ch04/out/05.png · MOOD B
+Shot: close-up.
+Characters: foreground: KHOA: 24-year-old Vietnamese man, lean muscular build, light stubble. Messy black hair in a rough low topknot with a black cloth headband, calm half-lidded dark eyes. Sleeveless charcoal tunic, plain brown leather work apron with a flat-printed gear outline, dark trousers, worn boots. Ink tattoos of mechanism diagrams cover his whole LEFT arm. Signature item: an articulated bronze mechanical RIGHT forearm and hand with visible gears at the wrist. Expression: deadpan, singed hair smoking..
+Expression and action: KHOA with his hair singed and smoking after an explosion, holding a charred gear.
+Lighting: follow the mood. Scene tint over everything: forge orange.
+Background: orange radial lines.
+
+### Panel 06 → chapters/ch04/out/06.png · MOOD A
+Shot: medium, low angle.
+Characters: foreground: SAM: 25-year-old Vietnamese man, tall athletic build. Long dark-navy hair loose to the shoulders with one white streak falling over the RIGHT side of his face, sharp narrow arrogant eyes, thin smirk. Long plain navy outer robe over a black fitted inner tunic, with a flat-printed yellow zigzag lightning pattern only along the collar, black sash, black gloves, dark boots. Signature item: twin short sabres with yellow hilts crossed on his back. VERSION bang-tay: ch3-10: same, plus a white bandage wrapped around his LEFT forearm where the sleeve is torn. Expression: jaw tight..
+Expression and action: night: SAM alone on the workshop roof drilling sabre forms without wind, robe off his shoulders, moonlight on the blades.
+Lighting: follow the mood. Scene tint over everything: moonlit blue.
+Background: moonlit sky, vertical light streaks.
+
+### Panel 07 → chapters/ch04/out/07.png · MOOD C
+Shot: medium two-shot.
+Characters: mid-ground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: tired. | mid-ground: KHOA: 24-year-old Vietnamese man, lean muscular build, light stubble. Messy black hair in a rough low topknot with a black cloth headband, calm half-lidded dark eyes. Sleeveless charcoal tunic, plain brown leather work apron with a flat-printed gear outline, dark trousers, worn boots. Ink tattoos of mechanism diagrams cover his whole LEFT arm. Signature item: an articulated bronze mechanical RIGHT forearm and hand with visible gears at the wrist. Expression: tired. | foreground: LOC: a small sleek white fox the size of a cat, weightless, with a very long tail that dissolves into translucent white mist, narrow glowing cyan eyes and thin cyan swirl markings on its forehead and flanks; elegant and eerie, not cute. Expression: asleep on her boots..
+Expression and action: VY and KHOA sitting on the workshop floor among broken wings, sharing a pot of cold tea, blue pre-dawn light.
+Lighting: follow the mood. Scene tint over everything: moonlit blue.
+Background: soft blue.
+
+### Panel 09 → chapters/ch04/out/09.png · MOOD A
+Shot: medium.
+Characters: foreground: SAM: 25-year-old Vietnamese man, tall athletic build. Long dark-navy hair loose to the shoulders with one white streak falling over the RIGHT side of his face, sharp narrow arrogant eyes, thin smirk. Long plain navy outer robe over a black fitted inner tunic, with a flat-printed yellow zigzag lightning pattern only along the collar, black sash, black gloves, dark boots. Signature item: twin short sabres with yellow hilts crossed on his back. VERSION bang-tay: ch3-10: same, plus a white bandage wrapped around his LEFT forearm where the sleeve is torn. Expression: looking away. | mid-ground: KHOA: 24-year-old Vietnamese man, lean muscular build, light stubble. Messy black hair in a rough low topknot with a black cloth headband, calm half-lidded dark eyes. Sleeveless charcoal tunic, plain brown leather work apron with a flat-printed gear outline, dark trousers, worn boots. Ink tattoos of mechanism diagrams cover his whole LEFT arm. Signature item: an articulated bronze mechanical RIGHT forearm and hand with visible gears at the wrist. Expression: surprised. | mid-ground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: surprised..
+Expression and action: SAM drops one of his yellow-hilted sabres on the bench; a glowing gem core is set in its guard.
+Lighting: follow the mood. Scene tint over everything: forge orange.
+Background: forge glow.
+
+### Panel 10 → chapters/ch04/out/10.png · MOOD A
+Shot: close-up.
+Characters: foreground: LOC: a small sleek white fox the size of a cat, weightless, with a very long tail that dissolves into translucent white mist, narrow glowing cyan eyes and thin cyan swirl markings on its forehead and flanks; elegant and eerie, not cute. Expression: eyes closed..
+Expression and action: LOC presses its forehead to the flywheel core; cyan light floods the wooden ribs.
+Lighting: follow the mood. Scene tint over everything: forge orange.
+Background: darkness, cyan glow.
+
+### Panel 11 → chapters/ch04/out/11.png · MOOD A
+Shot: poster, low angle.
+Characters: foreground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: ready. | mid-ground: KHOA: 24-year-old Vietnamese man, lean muscular build, light stubble. Messy black hair in a rough low topknot with a black cloth headband, calm half-lidded dark eyes. Sleeveless charcoal tunic, plain brown leather work apron with a flat-printed gear outline, dark trousers, worn boots. Ink tattoos of mechanism diagrams cover his whole LEFT arm. Signature item: an articulated bronze mechanical RIGHT forearm and hand with visible gears at the wrist. Expression: arms crossed. | mid-ground: SAM: 25-year-old Vietnamese man, tall athletic build. Long dark-navy hair loose to the shoulders with one white streak falling over the RIGHT side of his face, sharp narrow arrogant eyes, thin smirk. Long plain navy outer robe over a black fitted inner tunic, with a flat-printed yellow zigzag lightning pattern only along the collar, black sash, black gloves, dark boots. Signature item: twin short sabres with yellow hilts crossed on his back. VERSION bang-tay: ch3-10: same, plus a white bandage wrapped around his LEFT forearm where the sleeve is torn. Expression: smirk. | foreground: LOC: a small sleek white fox the size of a cat, weightless, with a very long tail that dissolves into translucent white mist, narrow glowing cyan eyes and thin cyan swirl markings on its forehead and flanks; elegant and eerie, not cute. Expression: on her shoulder..
+Expression and action: the three standing before the finished Wooden Bird glider at sunrise on the cliff edge.
+Lighting: follow the mood. Scene tint over everything: bright morning sky blue with warm sun.
+Background: swirling silk ribbons, vertical light streaks.
+
+### Panel 12 → chapters/ch04/out/12.png · MOOD A
+Shot: wide, dutch tilt.
+Characters: foreground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: crouched at the front. | mid-ground: SAM: 25-year-old Vietnamese man, tall athletic build. Long dark-navy hair loose to the shoulders with one white streak falling over the RIGHT side of his face, sharp narrow arrogant eyes, thin smirk. Long plain navy outer robe over a black fitted inner tunic, with a flat-printed yellow zigzag lightning pattern only along the collar, black sash, black gloves, dark boots. Signature item: twin short sabres with yellow hilts crossed on his back. VERSION bang-tay: ch3-10: same, plus a white bandage wrapped around his LEFT forearm where the sleeve is torn. Expression: braced. | mid-ground: KHOA: 24-year-old Vietnamese man, lean muscular build, light stubble. Messy black hair in a rough low topknot with a black cloth headband, calm half-lidded dark eyes. Sleeveless charcoal tunic, plain brown leather work apron with a flat-printed gear outline, dark trousers, worn boots. Ink tattoos of mechanism diagrams cover his whole LEFT arm. Signature item: an articulated bronze mechanical RIGHT forearm and hand with visible gears at the wrist. Expression: working a lever..
+Expression and action: the glider drops off the cliff and catches speed, clouds tearing past.
+Lighting: follow the mood. Scene tint over everything: bright morning sky blue with warm sun.
+Background: speed lines.
+
+### Panel 13 → chapters/ch04/out/13.png · MOOD A
+Shot: wide, from behind the glider.
+Characters: foreground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: back view..
+Expression and action: a colossal wall of black storm stretching across the whole sky ahead, hand-drawn lightning inside, the glider a tiny speck flying in.
+Lighting: follow the mood. Scene tint over everything: cold blue-black with white lightning flashes.
+Background: black storm.
+
+When all panels are saved, list chapters/ch04/out/ and stop.
+
+codex
+Tôi sẽ tạo lần lượt 12 khung theo đúng thứ tự và ghi tiến độ sau mỗi ảnh. Tôi dùng kỹ năng imagegen để giữ các ảnh nhân vật làm tham chiếu nhất quán.
+exec
+/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for image generation, editing, and transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for or confirms the CLI/API/model path. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- For transparent images, ask built-in `image_gen` for a transparent background and preserve the generated alpha.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`; ask the user first unless they explicitly requested `gpt-image-1.5`.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including transparent-output requests; fallback CLI only if explicitly requested or confirmed.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, ask built-in `image_gen` for a transparent background and preserve the generated alpha channel.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Ask built-in `image_gen` for a genuinely transparent background and preserve its alpha.
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural — candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup — product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup — app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram — diagrams/infographics with structured layout and text.
+- scientific-educational — classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing — campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual — slide, chart, workflow, and data-heavy business visuals.
+- logo-brand — logo/mark exploration, vector-friendly.
+- illustration-story — comics, children’s book art, narrative scenes.
+- stylized-concept — style-driven concept art, 3D/stylized renders.
+- historical-scene — period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization — translate/replace in-image text, preserve layout.
+- identity-preserve — try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit — remove/replace a specific element (including interior swaps).
+- lighting-weather — time-of-day/season/atmosphere changes only.
+- background-extraction — transparent background / clean cutout. Ask built-in `image_gen` for actual transparency.
+- style-transfer — apply reference style while changing subject/scene.
+- compositing — multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render — drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, ask built-in `image_gen` for actual transparency and preserve its alpha.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+## Guidance by asset type
+Asset-type templates (website assets, game assets, wireframes, logo) are consolidated in `references/sample-prompts.md`.
+
+## gpt-image-2 guidance for CLI fallback
+
+The fallback CLI defaults to `gpt-image-2`.
+
+- Use `gpt-image-2` for new CLI/API workflows unless the user confirms a different model.
+- CLI `gpt-image-2` does not support `background=transparent`; ask before using `gpt-image-1.5` unless the user explicitly requested that model.
+- `gpt-image-2` always uses high fidelity for image inputs; do not set `input_fidelity` with this model.
+- `gpt-image-2` supports `quality` values `low`, `medium`, `high`, and `auto`.
+- Use `quality low` for fast drafts, thumbnails, and quick iterations. Use `medium`, `high`, or `auto` for final assets, dense text, diagrams, identity-sensitive edits, or high-resolution outputs.
+- Square images are typically fastest to generate. Use `1024x1024` for fast square drafts.
+- If the user asks for 4K-style output, use `3840x2160` for landscape or `2160x3840` for portrait.
+- `gpt-image-2` size may be `auto` or `WIDTHxHEIGHT` if all constraints hold: max edge `<= 3840px`, both edges multiples of `16px`, long-to-short ratio `<= 3:1`, total pixels between `655,360` and `8,294,400`.
+
+Popular `gpt-image-2` sizes:
+- `1024x1024` square
+- `1536x1024` landscape
+- `1024x1536` portrait
+- `2048x2048` 2K square
+- `2048x1152` 2K landscape
+- `3840x2160` 4K landscape
+- `2160x3840` 4K portrait
+- `auto`
+
+## Fallback CLI mode only
+
+### Temp and output conventions
+These conventions apply only to the CLI fallback. They do not describe built-in `image_gen` output behavior.
+- Use `tmp/imagegen/` for intermediate files (for example JSONL batches); delete them when done.
+- Write final artifacts under `output/imagegen/`.
+- Use `--out` or `--out-dir` to control output paths; keep filenames stable and descriptive.
+
+### Dependencies
+Prefer `uv` for dependency management in this repo.
+
+Required Python package:
+```bash
+uv pip install openai
+```
+
+Optional for image inspection and downscaling:
+```bash
+uv pip install pillow
+```
+
+Portability note:
+- If you are using the installed skill outside this repo, install dependencies into that environment with its package manager.
+- In uv-managed environments, `uv pip install ...` remains the preferred path.
+
+### Environment
+- `OPENAI_API_KEY` must be set for live API calls.
+- Do not ask the user for `OPENAI_API_KEY` when using the built-in `image_gen` tool.
+- Never ask the user to paste the full key in chat. Ask them to set it locally and confirm when ready.
+
+If the key is missing, give the user these steps:
+1. Create an API key in the OpenAI platform UI: https://platform.openai.com/api-keys
+2. Set `OPENAI_API_KEY` as an environment variable in their system.
+3. Offer to guide them through setting the environment variable for their OS/shell if needed.
+
+If installation is not possible in this environment, tell the user which dependency is missing and how to install it into their active environment.
+
+### Script-mode notes
+- CLI commands + examples: `references/cli.md`
+- API parameter quick reference: `references/image-api.md`
+- Network approvals / sandbox settings for CLI mode: `references/codex-network.md`
+
+## Reference map
+- `references/prompting.md`: shared prompting principles for both modes.
+- `references/sample-prompts.md`: shared copy/paste prompt recipes for both modes.
+- `references/cli.md`: fallback-only CLI usage via `scripts/image_gen.py`.
+- `references/image-api.md`: fallback-only API/CLI parameter reference.
+- `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
+- `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
+
+2026-12-15T16:58:44.764031Z ERROR codex_core::tools::router: error=`referenced_image_paths` must contain at most 5 paths
+exec
+/bin/zsh -lc "mkdir -p chapters/ch04/out && cp /Users/nghialt1/.codex/generated_images/01a27aa3-ccfb-7170-856a-077de479aa45/exec-bad30e2e-bfa2-4925-9ea1-1ba24276700b.png chapters/ch04/out/01.png && printf '01 ok\\n' >> chapters/ch04/out/done.txt && ls -la chapters/ch04/out" in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+total 5536
+drwxr-xr-x@ 4 nghialt1  staff      128 Dec 16 00:00 .
+drwxr-xr-x@ 4 nghialt1  staff      128 Dec 15 23:58 ..
+-rw-r--r--@ 1 nghialt1  staff  2828716 Dec 16 00:00 01.png
+-rw-r--r--@ 1 nghialt1  staff        6 Dec 16 00:00 done.txt
+
+codex
+Khung 01 đã được lưu và ghi vào tệp tiến độ. Tôi tiếp tục với cảnh rèn ở khung 02.
+exec
+/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27aa3-ccfb-7170-856a-077de479aa45/exec-c7a0a1d5-efb1-40db-98f6-18d77289ef16.png chapters/ch04/out/02.png && printf '02 ok\\n' >> chapters/ch04/out/done.txt" in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+exec
+/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27aa3-ccfb-7170-856a-077de479aa45/exec-8a4bbd98-169f-4520-8093-56e497b04cb2.png chapters/ch04/out/03.png && printf '03 ok\\n' >> chapters/ch04/out/done.txt" in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+codex
+Đã lưu các khung 01–03. Tiếp theo là hai khung hài sau lần thử tàu lượn thất bại.
+exec
+/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27aa3-ccfb-7170-856a-077de479aa45/exec-1175e753-044d-432f-b053-6977052e0d86.png chapters/ch04/out/04.png && printf '04 ok\\n' >> chapters/ch04/out/done.txt" in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+exec
+/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27aa3-ccfb-7170-856a-077de479aa45/exec-9b5a02a2-f93d-47d3-a357-e145b02fb00e.png chapters/ch04/out/05.png && printf '05 ok\\n' >> chapters/ch04/out/done.txt" in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+codex
+Đã lưu đến khung 05; tôi chuyển sang cảnh luyện kiếm ban đêm và khoảng nghỉ trước bình minh.
+exec
+/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27aa3-ccfb-7170-856a-077de479aa45/exec-118dccd1-7d10-4b1c-a58b-f9b1493f2ece.png chapters/ch04/out/06.png && printf '06 ok\\n' >> chapters/ch04/out/done.txt" in /Users/nghialt1/bong-toon
+ succeeded in 0ms:

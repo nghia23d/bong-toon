@@ -5,7 +5,7 @@ export const STORY = {
   slug: 'gio-nguoc',
   title: 'Gió Ngược',
   tagline: 'Gió chết. Một tín sứ. Một phong thư trễ mười năm.',
-  short: 'Vân Đô sống bằng gió, cho tới ngày gió tắt. Tín sứ Vy nhặt được một phong thư niêm ấn không đề tên người nhận, và từ khắc đó bầy bão lang của Tháp Phong săn nàng.',
+  short: 'Vân Đô sống bằng gió, cho tới ngày gió tắt. Tín sứ Vy nhặt được một phong thư niêm ấn không đề tên người nhận, và từ khắc đó bầy sói bão của Tháp Phong săn nàng.',
   long: [
     'Vân Đô dựng trên những đỉnh núi xuyên mây. Thư từ, hàng hóa, cả lửa đèn đều đi theo phong mạch, những dòng gió chảy giữa các đỉnh. Người cưỡi phong đao trên phong mạch để giao tin gọi là tín sứ.',
     'Ngày Vy, 22 tuổi, chạy chuyến đầu tiên dưới tên mình cũng là ngày phong mạch tắt. Trong ống thư của nàng có một linh thú gió trốn chạy và một phong thư mang con ấn đã mười năm không ai thấy.',
@@ -14,8 +14,8 @@ export const STORY = {
   genres: ['Hành động', 'Cổ trang', 'Huyền huyễn'],
   age: '16+',
   status: 'Trọn bộ 10 chương',
-  author: 'Bồng Toon',
-  art: 'Tranh do AI vẽ theo kịch bản và bản mẫu nhân vật của Bồng Toon',
+  author: 'Nghĩa Toon',
+  art: 'Tranh do AI vẽ theo kịch bản và bản mẫu nhân vật của Nghĩa Toon',
   published: '2026-12-15',
 };
 

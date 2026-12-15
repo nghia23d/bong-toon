@@ -1,8 +1,8 @@
 // Thông tin chung của web, sửa ở đây thì mọi trang tự cập nhật.
 export const SITE = {
-  name: 'Bồng Toon',
+  name: 'Nghĩa Toon',
   slogan: 'Truyện tranh cuộn dọc, đọc một mạch.',
-  description: 'Bồng Toon là web đọc truyện tranh cuộn dọc (webtoon) tiếng Việt: truyện gốc, đọc miễn phí, mượt trên điện thoại và máy tính.',
+  description: 'Nghĩa Toon là web đọc truyện tranh cuộn dọc (webtoon) tiếng Việt: truyện gốc, đọc miễn phí, mượt trên điện thoại và máy tính.',
   url: 'https://nghia23d.github.io', // đổi thành tên miền thật khi có (canonical, sitemap, ảnh chia sẻ)
   lang: 'vi',
 };

@@ -4,7 +4,7 @@
 set -uo pipefail
 N=$1; CH=$(printf '%02d' "$N"); OUT=chapters/ch$CH/out; CODEX=${CODEX:-/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex}
 mkdir -p "$OUT" logs
-REFS=(); for f in characters/*/default.png tools/ve-anh/mau-net/*; do [ -f "$f" ] && REFS+=(-i "$f"); done
+REFS=(); for f in characters/*/default.png style/anchor-*.png tools/ve-anh/mau-net/*; do [ -f "$f" ] && REFS+=(-i "$f"); done
 NEED=$(node -e "const s=require('./chapters/ch$CH/script.json');console.log(s.panels.filter(p=>!p.reuse).length)")
 for TRY in 1 2 3 4; do
   HAVE=$(ls "$OUT"/[0-9][0-9].png 2>/dev/null | wc -l | tr -d ' ')

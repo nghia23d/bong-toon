@@ -25,7 +25,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Dấu sáp trên thư kéo về phía người nhận. Càng gần, nó càng sáng.",
+          "text": "Dấu sáp kéo lá thư về phía người nhận. Càng gần, dấu càng sáng.",
           "x": 50,
           "y": 88
         }
@@ -66,7 +66,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Dòng gió tắt. Nội lực gió bị khóa; mọi người chỉ còn dùng được một lát.",
+          "text": "Gió bị khóa. Người biết dùng sức gió chỉ còn chút sức dự trữ.",
           "x": 50,
           "y": 8
         }
@@ -177,7 +177,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Tối đó, dấu sáp dẫn Vy tới trà quán ở hẻm Chuông Gió.",
+          "text": "Tối đó, dấu sáp kéo lá thư về phía trà quán hẻm Chuông Gió.",
           "x": 50,
           "y": 88
         }
@@ -223,9 +223,16 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Ta không uống trà. Ta hỏi đường.",
+          "text": "Ta tìm người nhận thư.",
           "x": 30,
           "y": 88
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Bà Tư — chủ trà quán, từng là tín sứ.",
+          "x": 50,
+          "y": 24
         }
       ],
       "sfx": [],
@@ -327,7 +334,7 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Bỏ xuống, nha đầu. Lão nương mất một chân vì nó.",
+          "text": "Bỏ thư xuống, nha đầu. Lão nương mất một chân vì chuyến đưa nó.",
           "x": 64,
           "y": 10
         },
@@ -367,7 +374,7 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Bà biết ai là người nhận.",
+          "text": "Bà nhận ra lá thư. Người nhận là ai?",
           "x": 40,
           "y": 10
         }
@@ -408,7 +415,7 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Người nhận là kẻ giữ gió. Lão ở tầng chín Tháp Phong.",
+          "text": "Lão Trấn, người coi gió, ở tầng chín Tháp Phong.",
           "x": 50,
           "y": 88
         }
@@ -434,7 +441,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Bão lang: sói mây giông, chó canh của Phong Các ở Tháp Phong.",
+          "text": "Sói bão — đàn chó canh bằng mây giông của lão Trấn.",
           "x": 50,
           "y": 88
         }
@@ -479,7 +486,7 @@
         {
           "who": "batu",
           "type": "inner",
-          "text": "Lão nương nợ lão Trấn một lời giải thích… mà chưa đủ gan gặp.",
+          "text": "Lão nương nợ lão Trấn chuyện lá thư… mà chưa đủ gan gặp.",
           "x": 66,
           "y": 88
         }
@@ -515,6 +522,13 @@
           "text": "Ngươi!",
           "x": 30,
           "y": 88
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Vy vừa cất thư vào ống.",
+          "x": 50,
+          "y": 8
         }
       ],
       "sfx": [

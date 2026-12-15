@@ -7,7 +7,7 @@
 Nguồn dữ liệu truyện: `world.json`, `glossary.json`, `characters/<id>/bible.json` + `voice.json`, `story/outline.md`, `chapters/chXX/script.json`.
 
 ## Bối cảnh
-- Bồng Toon: web đọc truyện tranh cuộn dọc tiếng Việt. Astro 7, tĩnh, deploy GitHub Pages (`npm run deploy`). Không có backend.
+- Nghĩa Toon: web đọc truyện tranh cuộn dọc tiếng Việt. Astro 7, tĩnh, deploy GitHub Pages (`npm run deploy`). Không có backend.
 - Truyện "Gió Ngược": cổ trang huyền huyễn, tông manhwa hành động trưởng thành (16+). **Không** vẽ hay viết theo kiểu thiếu nhi, dễ thương.
 - Giao diện web thì sáng, vui, thân thiện (nền trắng, san hô + vàng bơ); nội dung truyện thì nghiêm.
 

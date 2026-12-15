@@ -1,4 +1,4 @@
-# Bồng Toon
+# Nghĩa Toon
 
 Web đọc truyện tranh cuộn dọc (webtoon) tiếng Việt. Astro 7, web tĩnh, không có backend. Truyện đầu tiên: **Gió Ngược** (cổ trang huyền huyễn, 10 chương, mỗi chương 9 khung).
 

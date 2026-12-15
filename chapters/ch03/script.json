@@ -21,7 +21,15 @@
       "action_en": "SAM standing on a roof ridge against the dusk sky, robe and white hair streak lifting, holding the glowing envelope between two gloved fingers",
       "background_en": "vertical light streaks and swirling silk ribbons",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Sấm — tín sứ hạng nhất, còn được gọi là Lôi Điện.",
+          "x": 50,
+          "y": 8
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -57,7 +65,7 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Thư lên tháp là việc của hạng nhất.",
+          "text": "Thư lên tháp để hạng nhất hội tín sứ giao.",
           "x": 40,
           "y": 88
         }
@@ -183,7 +191,7 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Bão lang? Dám xuống tận phố?!",
+          "text": "Sói bão? Dám xuống tận phố?!",
           "x": 36,
           "y": 10
         }
@@ -230,7 +238,7 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Chúng đuổi theo lá thư.",
+          "text": "Chắc chúng đuổi theo thư.",
           "x": 32,
           "y": 10
         },
@@ -272,7 +280,15 @@
       "action_en": "VY cleaves a wolf apart with a rising crescent of wind while SAM cuts the other two with crossing lightning arcs",
       "background_en": "dark sky, speed lines",
       "technique": "Lưu Phong Trảm",
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Hai tín sứ dùng chút sức còn lại để chống trả.",
+          "x": 50,
+          "y": 8
+        }
+      ],
       "sfx": [
         {
           "text": "XOẸT",
@@ -389,7 +405,15 @@
       "action_en": "a tall workshop of hanging wooden wings and gears; the two couriers in a heap of canvas, KHOA at his bench filing a gear with his bronze hand",
       "background_en": "forge glow",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Khoa — thợ máy, chủ xưởng dưới mái nhà.",
+          "x": 50,
+          "y": 8
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -510,7 +534,7 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Luật hội tín sứ: ai nhận thư trước, người đó phải giao.",
+          "text": "Ta nhận nó trong ống thư. Theo luật, ta phải giao.",
           "x": 34,
           "y": 10
         },
@@ -520,6 +544,13 @@
           "text": "Hừ. Lần này thôi.",
           "x": 66,
           "y": 88
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Sau trận đánh, Sấm trả thư cho Vy.",
+          "x": 50,
+          "y": 24
         }
       ],
       "sfx": [],
@@ -583,9 +614,16 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Gió không tắt. Có kẻ đang nhốt nó.",
+          "text": "Kim vẫn tìm thấy gió ở tháp. Có thể gió bị nhốt trong đó.",
           "x": 50,
           "y": 88
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Muốn giao thư và tìm gió, họ phải lên tháp.",
+          "x": 50,
+          "y": 24
         }
       ],
       "sfx": [],

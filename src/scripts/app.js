@@ -18,6 +18,17 @@ $$('[data-theme-btn]').forEach((b) => b.addEventListener('click', () => {
 }));
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => { let t = null; try { t = localStorage.getItem('bt:theme'); } catch (_) {} if (!t) apply(e.matches); });
 
+// Menu điện thoại: nút ba gạch mở/đóng; đóng khi chọn mục, chạm ra ngoài hoặc bấm Esc
+const nb = $('.nav-btn'), menu = $('#menu');
+if (nb && menu) {
+  const isOpen = () => nb.getAttribute('aria-expanded') === 'true';
+  const set = (o) => { nb.setAttribute('aria-expanded', o); nb.setAttribute('aria-label', o ? 'Đóng menu' : 'Mở menu'); menu.classList.toggle('open', o); if (o) $('a', menu)?.focus(); };
+  nb.addEventListener('click', () => set(!isOpen()));
+  menu.addEventListener('click', (e) => { if (e.target.closest('a')) set(false); });
+  document.addEventListener('click', (e) => { if (isOpen() && !e.target.closest('#menu,.nav-btn')) set(false); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && isOpen()) { set(false); nb.focus(); } });
+}
+
 // Nút "Đọc tiếp chương N" khi đang đọc dở; dấu đã đọc và đang đọc trong danh sách chương
 const R = reads();
 $$('[data-continue]').forEach((a) => { const r = R[a.dataset.continue]; if (!r?.ch) return; a.setAttribute('href', a.getAttribute('href').replace(/chuong-\d+\/$/, `chuong-${r.ch}/`)); a.textContent = `Đọc tiếp chương ${r.ch}`; });
