@@ -34,5 +34,10 @@ for (const id of readdirSync('characters').filter((x) => existsSync(`characters/
   const dst = `/truyen/${SLUG}/nv/${id}-sheet.webp`; if (man[dst] && !LAI) continue;
   await save(sharp(`characters/${id}/default.png`).resize({ width: 1400 }), dst, 82);
 }
+// Ảnh nhân vật cắt nền (characters/_cutout/<id>.png) cho giao diện: giữ nền trong suốt
+for (const f of existsSync('characters/_cutout') ? readdirSync('characters/_cutout').filter((x) => x.endsWith('.png')) : []) {
+  const dst = `/truyen/${SLUG}/nv/${f.replace('.png', '')}-cut.webp`; if (man[dst] && !LAI) continue;
+  mkdirSync(`public/truyen/${SLUG}/nv`, { recursive: true }); const i = await sharp(`characters/_cutout/${f}`).trim().resize({ height: 1100, withoutEnlargement: true }).webp({ quality: 84, alphaQuality: 90 }).toFile(`public${dst}`); man[dst] = [i.width, i.height, 'transparent'];
+}
 writeFileSync(MAN, JSON.stringify(Object.fromEntries(Object.entries(man).sort())) + '\n');
 console.log(`nen-anh: ${n} khung mới, ${Object.keys(man).length} ảnh trong anh.json`);
