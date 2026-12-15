@@ -36,7 +36,7 @@ const built = new Date(parseInt(BUILD, 36)).toLocaleString('vi-VN', { timeZone: 
         <li><b>{rows.reduce((t, r) => t + r.drawn, 0)}/{rows.reduce((t, r) => t + r.need, 0)}</b><span>ảnh đã vẽ / cần vẽ</span></li>
       </ul>
 
-      {!SITE.api && <p class="adm-note">Lượt xem và đánh giá đang tắt, web không hiện số nào. Muốn bật: làm theo <code>worker/README.md</code> (dựng Cloudflare Worker, khoảng 10 phút), rồi điền địa chỉ vào <code>SITE.api</code> trong <code>src/config.mjs</code> và build lại.</p>}
+      {!SITE.api && <p class="adm-note">Lượt xem và đánh giá đang tắt, web không hiện số nào. Muốn bật: đặt api: 'abacus' trong src/config.mjs, hoặc làm theo <code>worker/README.md</code> (dựng Cloudflare Worker, khoảng 10 phút), rồi điền địa chỉ vào <code>SITE.api</code> trong <code>src/config.mjs</code> và build lại.</p>}
 
       {rows.map(({ s, ch, panels, need, drawn, pics }) => (
         <article class="adm-story" data-stat-slug={s.slug}>
@@ -74,11 +74,11 @@ const built = new Date(parseInt(BUILD, 36)).toLocaleString('vi-VN', { timeZone: 
     </div>
   </section>
   <script>
-    // Lượt xem / đánh giá từng truyện và từng chương (stats.js lấy từ Worker rồi phát sự kiện bt:stats)
+    // Lượt xem / đánh giá từng truyện và từng chương (stats.js lấy từ bộ đếm rồi phát sự kiện bt:stats)
     import { compact } from '../scripts/stats.js';
     const fill = (S: Record<string, any>) => document.querySelectorAll<HTMLElement>('[data-stat-slug]').forEach((a) => {
       const s = S[a.dataset.statSlug!]; if (!s) return;
-      const sv = a.querySelector<HTMLElement>('[data-sv]')!; sv.textContent = ` ${compact(s.views)} lượt xem, ${s.rating_count ? `${String(s.rating_avg).replace('.', ',')} sao từ ${s.rating_count} lượt chấm` : 'chưa có đánh giá'}.`; sv.hidden = false;
+      const sv = a.querySelector<HTMLElement>('[data-sv]')!; sv.textContent = ` ${compact(s.views)} lượt xem, ${s.rating_count ? `${(Math.round(s.rating_avg * 10) / 10).toString().replace('.', ',')} sao từ ${s.rating_count} lượt chấm` : 'chưa có đánh giá'}.`; sv.hidden = false;
       a.querySelectorAll<HTMLElement>('[data-cv]').forEach((td) => { td.textContent = compact(s.chapters?.[td.dataset.cv!] || 0); });
     });
     if ((window as any).btStats) fill((window as any).btStats); else document.addEventListener('bt:stats', (e) => fill((e as CustomEvent).detail));

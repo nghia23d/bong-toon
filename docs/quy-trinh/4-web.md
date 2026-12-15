@@ -14,7 +14,7 @@ node worker/test.mjs   # tự kiểm Worker lượt xem / đánh giá (không c�
 ## Mã nằm ở đâu
 
 ```
-src/config.mjs                 Tên web, slogan, menu, tên miền, SITE.api (Worker), SITE.cms, FILTERS (lựa chọn bộ lọc). Thông tin chung chỉ sửa ở đây.
+src/config.mjs                 Tên web, slogan, menu, tên miền, SITE.api ('abacus' hoặc địa chỉ Worker), SITE.cms, FILTERS (lựa chọn bộ lọc). Thông tin chung chỉ sửa ở đây.
 src/data/<slug>.json           Thông tin một truyện + cast (hồ sơ hiện trên web). Web tự nhận mọi file .json ở đây (trừ anh.json).
 src/data/index.js              STORIES (tự gom các <slug>.json, đọc chương từ chapters/ hoặc truyen/<slug>/chapters/), panelImg, chapUrl, storyStyle…
 src/data/anh.json              Do nen-anh.mjs ghi: [rộng, cao, màu chủ đạo] từng ảnh. Không sửa tay.
@@ -74,7 +74,7 @@ Vào https://app.pagescms.org, đăng nhập GitHub, chọn repo. Sửa được
 
 ## Lượt xem và đánh giá
 
-Tắt mặc định (`SITE.api: ''`): web không hiện số nào, không có ô chấm sao. Bật: làm theo `worker/README.md`, điền địa chỉ Worker vào `SITE.api`, build, deploy. Khi bật: thẻ truyện và trang truyện hiện "1,2K lượt xem" và sao trung bình; trang truyện có ô chấm 1–5 sao; danh sách chương có lượt xem từng chương; Khám phá có thêm sắp xếp "Xem nhiều", "Đánh giá cao"; trang Chính sách tự thêm đoạn nói về việc đếm. Worker lỗi thì web im lặng, không hiện gì.
+`SITE.api` trong `src/config.mjs`: **`'abacus'` (đang dùng)** = bộ đếm miễn phí abacus.jasoncameron.dev, không cần tài khoản, số thật, giới hạn 30 yêu cầu / 10 giây mỗi máy (stats.js nhớ tạm 2 phút), mỗi máy chấm sao một lần, chạy ở localhost thì đếm vào `nghiatoon-dev` để không cộng vào số thật. Địa chỉ `https://…` = Cloudflare Worker riêng (`worker/README.md`, chặn trùng theo ngày, đổi được số sao). `''` = tắt, không hiện số nào. Khi bật: thẻ truyện và trang truyện hiện "1,2K lượt xem" và sao trung bình; trang truyện có ô chấm 1–5 sao; danh sách chương và đầu trang đọc có lượt xem từng chương; Khám phá có thêm sắp xếp "Xem nhiều", "Đánh giá cao"; trang Chính sách tự thêm đoạn nói về việc đếm. Worker lỗi thì web im lặng, không hiện gì.
 
 ## Luật giao diện
 

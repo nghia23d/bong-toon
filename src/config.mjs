@@ -8,7 +8,7 @@ export const SITE = {
   lang: 'vi',
   // Địa chỉ Cloudflare Worker đếm lượt xem + đánh giá (xem worker/README.md), không có "/" ở cuối.
   // Để trống '' thì web KHÔNG hiện lượt xem, đánh giá ở bất cứ đâu (không bao giờ hiện số giả).
-  api: '',
+  api: 'abacus', // lượt xem + chấm sao: 'abacus' (bộ đếm miễn phí, không cần tài khoản) hoặc địa chỉ Cloudflare Worker riêng (worker/README.md); '' = tắt
   // Trang nội bộ /admin/: nút "Sửa nội dung" mở Pages CMS (đăng nhập GitHub, sửa file trong repo)
   cms: 'https://app.pagescms.org',
 };

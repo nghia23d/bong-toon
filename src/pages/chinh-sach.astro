@@ -15,7 +15,9 @@ import { SITE } from '../config.mjs';
     <p class="prose">Bạn không cần tài khoản. Chương đang đọc dở, chương đã đọc, tủ truyện và lựa chọn sáng hay tối được lưu ngay trên máy bạn (localStorage của trình duyệt). Những dữ liệu này không gửi đi đâu cả. Xóa dữ liệu trình duyệt hoặc đổi máy thì chúng mất theo.</p>
 
     <h2>Không quảng cáo, không theo dõi</h2>
-    {SITE.api
+    {SITE.api === 'abacus'
+      ? <p class="prose">Web không chạy quảng cáo, không đặt cookie theo dõi. Web đếm lượt xem từng truyện, từng chương và số sao bạn chấm bằng bộ đếm công cộng Abacus (abacus.jasoncameron.dev): web chỉ gửi tên truyện và số chương, không gửi tên, email hay bất cứ thông tin cá nhân nào. Như mọi máy chủ web, dịch vụ đếm có thể thấy địa chỉ mạng của bạn khi nhận yêu cầu. Số sao bạn đã chấm chỉ lưu trên máy bạn.</p>
+      : SITE.api
       ? <p class="prose">Web không chạy quảng cáo, không đặt cookie theo dõi. Web có đếm lượt xem và lưu điểm bạn chấm cho từng truyện: máy chủ chỉ giữ một mã băm từ địa chỉ mạng và tên trình duyệt (không giữ địa chỉ thật) để mỗi người mỗi ngày tính một lượt xem và mỗi người một phiếu chấm. Dấu lượt xem tự xóa sau hai ngày.</p>
       : <p class="prose">Hiện web không chạy quảng cáo, không dùng công cụ thống kê, không đặt cookie theo dõi. Nếu sau này có thay đổi, trang này sẽ ghi rõ trước.</p>}
 

@@ -11,7 +11,7 @@ const first = panelImg(s.slug, c.n, c.panels.find((p) => p.im)?.im);
 const desc = `${s.title} chương ${c.n}: ${c.title}. ${c.panels.find((p) => p.b.some((b) => b[0] === 'narr'))?.b.find((b) => b[0] === 'narr')[3] || s.tagline}`.slice(0, 158);
 const ld = { '@context': 'https://schema.org', '@type': 'ComicIssue', name: `${s.title} – Chương ${c.n}: ${c.title}`, issueNumber: c.n, inLanguage: 'vi', url: abs(chapUrl(s.slug, c.n)), ...(first ? { image: abs(first.src) } : {}), isPartOf: { '@type': 'ComicSeries', name: s.title, url: abs(`/truyen/${s.slug}/`) } };
 // Chữ thoại không lặp lại cho trình đọc màn hình ở alt: alt mô tả cảnh bằng tiếng Việt ngắn gọn theo nhân vật có mặt
-const drawn = c.panels.filter((p) => panelImg(s.slug, c.n, p.im)).length, nextImg = next && panelImg(s.slug, next.n, next.panels.find((p) => p.im)?.im);
+const drawn = c.panels.filter((p) => (p.reuse ? panelImg(s.slug, p.reuse.ch || c.n, p.reuse.im) : panelImg(s.slug, c.n, p.im))).length, nextImg = next && panelImg(s.slug, next.n, next.panels.find((p) => p.im)?.im);
 const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter(Boolean);
 ---
 <Base page="doc" reader type="article" title={`${s.title} – Chương ${c.n}: ${c.title}`} description={desc} image={first?.src} ld={[ld]} crumbs={[{ name: 'Khám phá', url: '/truyen/' }, { name: s.title, url: `/truyen/${s.slug}/` }, { name: `Chương ${c.n}`, url: chapUrl(s.slug, c.n) }]} style={storyStyle(s)}>
@@ -31,7 +31,7 @@ const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter
   </header>
 
   <article class="strip" id="strip" data-slug={s.slug} data-ch={c.n} data-title={s.title} data-chtitle={c.title} data-total={s.chapters.length}>
-    <header class="strip-head"><p>{s.title}</p><h1>Chương {c.n}<span>{c.title}</span></h1>
+    <header class="strip-head"><p>{s.title}</p><h1>Chương {c.n}<span>{c.title}</span></h1><p class="chap-views" data-chview={`${s.slug}:${c.n}`} hidden></p>
       {drawn < c.panels.length && <p class="strip-note">{drawn ? `Đã có tranh ${drawn}/${c.panels.length} khung.` : 'Chương này đang được vẽ.'} Lời thoại đã sẵn, tranh sẽ lên dần.</p>}</header>
     {c.panels.map((p, i) => { const own = panelImg(s.slug, c.n, p.im), src = p.reuse ? panelImg(s.slug, p.reuse.ch || c.n, p.reuse.im) : own, names = who(p);
       // Khung "reuse": không vẽ ảnh mới, cắt cận một vùng [x, y, w, h] % từ ảnh của một khung đã vẽ (cùng chương hoặc chương trước)
