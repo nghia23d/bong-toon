@@ -21,7 +21,7 @@ const linkReuse = (chs) => { const byId = new Map(chs.flatMap((c) => c.panels.ma
 export const asset = (src) => (ANH[src] || existsSync('public' + src) ? src : null);
 // draft: true = chưa hiện lên web. Truyện cập nhật gần nhất đứng trước.
 const FILES = import.meta.glob('./*.json', { eager: true, import: 'default' });
-export const STORIES = Object.entries(FILES).filter(([f]) => !f.endsWith('/anh.json')).map(([, d]) => d).filter((d) => d.slug && !d.draft)
+export const STORIES = Object.entries(FILES).filter(([f]) => !f.endsWith('/anh.json')).map(([, d]) => d).filter((d) => d.slug && (!d.draft || process.env.DRAFT)) // DRAFT=1 npm run build: hiện cả truyện nháp để soát ở máy
   .map(({ cast = [], ...s }) => ({ genres: [], long: [], ...s, cast, cover: asset(`/truyen/${s.slug}/bia.webp`), chapters: linkReuse(chaptersOf(s.slug).map((c) => ({ ...c, panels: c.panels.map(toPanel) }))) }))
   .sort((a, b) => (b.updated || '').localeCompare(a.updated || '') || a.title.localeCompare(b.title, 'vi'));
 export const story = (slug) => STORIES.find((s) => s.slug === slug);
