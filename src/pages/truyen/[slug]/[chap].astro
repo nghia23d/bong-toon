@@ -28,11 +28,16 @@ const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter
 
   <article class="strip" id="strip" data-slug={s.slug} data-ch={c.n} data-title={s.title} data-chtitle={c.title} data-total={s.chapters.length}>
     <header class="strip-head"><p>{s.title}</p><h1>Chương {c.n}<span>{c.title}</span></h1></header>
-    {c.panels.map((p, i) => { const im = panelImg(s.slug, c.n, i), names = who(p); return (
-      <figure class="panel" style={`--gap:${p.gap ?? 28};--ar:${im ? im.w / im.h : 0.667};--bg:${im?.bg || 'var(--soft)'}`} data-i={i + 1}>
-        {im ? <img src={im.src} width={im.w} height={im.h} alt={`Khung ${i + 1}${names.length ? ': ' + names.join(', ') : ''}`} loading={i < 3 ? 'eager' : 'lazy'} decoding="async" fetchpriority={i === 0 ? 'high' : undefined}>
-            : <div class="panel-ph"><span>Khung {i + 1} đang vẽ</span></div>}
-        {p.sfx && <span class="sfx" style={`left:${p.sfx[1]}%;top:${p.sfx[2]}%;--r:${p.sfx[3]}deg`} aria-hidden="true">{p.sfx[0]}</span>}
+    {c.panels.map((p, i) => { const own = panelImg(s.slug, c.n, i), src = p.reuse ? panelImg(s.slug, c.n, p.reuse.from - 1) : own, names = who(p);
+      // Khung "reuse": không vẽ ảnh mới, cắt cận một vùng [x, y, w, h] % từ ảnh của khung trước
+      const cr = p.reuse && src && p.reuse.crop, ar = cr ? (src.w * cr[2]) / (src.h * cr[3]) : src ? src.w / src.h : 0.667;
+      const alt = `Khung ${i + 1}${names.length ? ': ' + names.join(', ') : ''}`, lazy = i < 3 ? 'eager' : 'lazy';
+      return (
+      <figure class={`panel${cr ? ' panel-crop' : ''}`} style={`--gap:${p.gap ?? 40};--ar:${ar};--bg:${src?.bg || 'var(--soft)'}`} data-i={i + 1}>
+        {src ? (cr ? <img src={src.src} width={src.w} height={src.h} alt={alt} loading={lazy} decoding="async" style={`width:${(10000 / cr[2]).toFixed(2)}%;left:-${(cr[0] * 100 / cr[2]).toFixed(2)}%;top:-${(cr[1] * 100 / cr[3]).toFixed(2)}%`}>
+                  : <img src={src.src} width={src.w} height={src.h} alt={alt} loading={lazy} decoding="async" fetchpriority={i === 0 ? 'high' : undefined}>)
+             : <div class="panel-ph"><span>Khung {i + 1} đang vẽ</span></div>}
+        {p.sfx && <span class={`sfx sfx-${p.sfx[4] || 'M'}`} style={`left:${p.sfx[1]}%;top:${p.sfx[2]}%;--r:${p.sfx[3]}deg`} aria-hidden="true">{p.sfx[0]}</span>}
         {p.b.length > 0 && <figcaption>{p.b.map((b) => <p class={`bb bb-${b[0]} ${b[2] < 50 ? 'bb-t' : 'bb-b'}`} style={`--x:${b[1]}%;top:${b[2]}%`}>{b[3]}</p>)}</figcaption>}
       </figure>); })}
     <footer class="strip-end">

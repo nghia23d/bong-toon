@@ -16,7 +16,7 @@
 Character sheet hiện tại cũng bị như vậy và đang kéo mọi khung sau theo.
 
 **Nguyên tắc:**
-1. KHÔNG dùng ảnh chụp hoặc scan từ truyện đã xuất bản làm ảnh mẫu, ảnh tham chiếu hay dữ liệu huấn luyện. Chỉ dùng mô tả kỹ thuật bằng chữ trong file này, cùng character sheet và ảnh chuẩn nét vẽ do chính dự án tạo ra.
+1. ĐƯỢC dùng ảnh chụp truyện đã xuất bản làm ảnh mẫu NÉT VẼ (Nghĩa cho phép 15/12/2026). Ảnh lưu ở `tools/ve-anh/mau-net/` (chỉ trên máy, không đưa lên git), gửi kèm mỗi lượt vẽ cùng character sheet và ảnh chuẩn nét của dự án. Chỉ học nét, màu, cách đổ bóng và dựng mặt; KHÔNG chép nhân vật, trang phục, bố cục hay chữ của truyện đó. Không dùng làm dữ liệu huấn luyện model.
 2. Không bắt chước một họa sĩ hay một bộ truyện cụ thể. Chỉ theo đặc điểm chung của thể loại.
 3. AI KHÔNG BAO GIỜ vẽ chữ vào ảnh. Mọi chữ (thoại, lời dẫn, SFX) làm bằng code trên web.
 4. Làm theo đúng **THỨ TỰ LÀM** (Phần 22). Dừng lại xin duyệt ở các điểm đã ghi.
@@ -162,6 +162,7 @@ Background: carved red wooden lattice windows with repeating geometric patterns,
 - 1 toàn thân.
 
 **7.3. Quy tắc:**
+- Gửi kèm ảnh mẫu nét trong `tools/ve-anh/mau-net/` làm chuẩn nét vẽ.
 - Giữ thiết kế cũ (kiểu tóc, màu sắc, món đồ đặc trưng). Trang phục giản lược, hoa văn chuyển thành họa tiết in phẳng.
 - Sheet cũ chỉ dùng để tham khảo thiết kế, KHÔNG dùng làm ảnh mẫu nét vẽ.
 - Mỗi lần vẽ khung chỉ gửi kèm sheet của nhân vật CÓ MẶT trong khung (tối đa 4).

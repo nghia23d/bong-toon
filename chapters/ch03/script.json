@@ -1,0 +1,598 @@
+{
+  "n": 3,
+  "title": "Lôi Điện",
+  "hook": "La bàn của Khoa chỉ thẳng lên Tháp Phong.",
+  "panels": [
+    {
+      "id": "ch03-p01",
+      "mood": "A",
+      "place": "pho-cho",
+      "scene_tint": "cold blue night, moonlight",
+      "shot": "poster, low angle",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "default",
+          "position": "fg",
+          "expression": "arrogant smirk"
+        }
+      ],
+      "action_en": "SAM standing on a roof ridge against the dusk sky, robe and white hair streak lifting, holding the glowing envelope between two gloved fingers",
+      "background_en": "vertical light streaks and swirling silk ribbons",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p02",
+      "mood": "A",
+      "place": "pho-cho",
+      "scene_tint": "cold blue night, moonlight",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "default",
+          "position": "fg",
+          "expression": "smirk"
+        }
+      ],
+      "action_en": "SAM looking down past his shoulder",
+      "background_en": "dark gradient",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Nắp ống không khóa. Tân binh sơ ý quá.",
+          "x": 60,
+          "y": 10
+        },
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Thư lên tháp là việc của hạng nhất.",
+          "x": 40,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p03",
+      "mood": "A",
+      "place": "pho-cho",
+      "scene_tint": "cold blue night, moonlight",
+      "shot": "medium, from below",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "hard grin"
+        }
+      ],
+      "action_en": "VY running straight up the alley wall, kicking off beams and lattice",
+      "background_en": "speed lines",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "shout",
+          "text": "Thư của ta. Trả!",
+          "x": 34,
+          "y": 10
+        }
+      ],
+      "sfx": [
+        {
+          "text": "RẦM",
+          "size": "M",
+          "x": 70,
+          "y": 66,
+          "rotate": 8
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p04",
+      "mood": "A",
+      "place": "pho-cho",
+      "scene_tint": "cold blue night, moonlight",
+      "shot": "wide, dutch tilt",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "default",
+          "position": "mg",
+          "expression": "easy grace"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "right behind"
+        }
+      ],
+      "action_en": "rooftop pursuit with no wind: SAM vaulting a gap between roofs, VY sliding under a beam behind him, tiles flying",
+      "background_en": "roofs and dusk sky",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Hết gió mà cũng đuổi kịp?",
+          "x": 64,
+          "y": 10
+        },
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Tầng đáy không có gió. Ta vẫn chạy.",
+          "x": 32,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p05",
+      "mood": "A",
+      "place": "pho-cho",
+      "scene_tint": "cold blue night, moonlight",
+      "shot": "medium",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "default",
+          "position": "fg",
+          "expression": "shocked"
+        },
+        {
+          "id": "hound",
+          "version": "default",
+          "position": "mg",
+          "expression": "lunging"
+        }
+      ],
+      "action_en": "three STORM WOLVES burst over the ridge and lunge at the white fox on VY's shoulder; SAM steps into their path and one bites his left forearm, tearing the sleeve",
+      "background_en": "hand-drawn lightning",
+      "technique": "Lôi Lang Phệ",
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Bão lang? Dám xuống tận phố?!",
+          "x": 36,
+          "y": 10
+        }
+      ],
+      "sfx": [
+        {
+          "text": "GRÀO",
+          "size": "L",
+          "x": 66,
+          "y": 60,
+          "rotate": -8
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p06",
+      "mood": "A",
+      "place": "pho-cho",
+      "scene_tint": "cold blue night, moonlight",
+      "shot": "medium two-shot",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "sabre drawn low"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "both sabres out"
+        }
+      ],
+      "action_en": "back to back on the rooftop, wolves circling, static between them",
+      "background_en": "dark blue gradient, lightning",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Chúng theo phong thư.",
+          "x": 32,
+          "y": 10
+        },
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Hừ. Bên trái ngươi!",
+          "x": 66,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p07",
+      "mood": "A",
+      "place": "pho-cho",
+      "scene_tint": "cold blue night, moonlight",
+      "shot": "wide action, dutch tilt",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "mid-slash"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "mg",
+          "expression": "mid-strike"
+        }
+      ],
+      "action_en": "VY cleaves a wolf apart with a rising crescent of wind while SAM cuts the other two with crossing lightning arcs",
+      "background_en": "dark sky, speed lines",
+      "technique": "Lưu Phong Trảm",
+      "dialogue": [],
+      "sfx": [
+        {
+          "text": "XOẸT",
+          "size": "L",
+          "x": 50,
+          "y": 30,
+          "rotate": -12
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p08",
+      "mood": "A",
+      "place": "pho-cho",
+      "scene_tint": "cold blue night, moonlight",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "grudging respect"
+        }
+      ],
+      "action_en": "SAM glancing sideways at her as the mist of the wolves fades",
+      "background_en": "dark gradient",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch03-p07",
+        "crop": [
+          50,
+          5,
+          50,
+          50
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch03-p09",
+      "mood": "A",
+      "place": "pho-cho",
+      "scene_tint": "cold blue night, moonlight",
+      "shot": "medium, from above",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mg",
+          "expression": "falling"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "mg",
+          "expression": "falling"
+        }
+      ],
+      "action_en": "the weakened roof gives way; both drop through broken tiles and rafters",
+      "background_en": "dust and debris",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [
+        {
+          "text": "RẦMMM",
+          "size": "L",
+          "x": 50,
+          "y": 30,
+          "rotate": -6
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p10",
+      "mood": "D",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "wide, interior",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "mg",
+          "expression": "seated, unbothered"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "groaning"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "groaning"
+        }
+      ],
+      "action_en": "a tall workshop of hanging wooden wings and gears; the two couriers in a heap of canvas, KHOA at his bench filing a gear with his bronze hand",
+      "background_en": "forge glow",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p11",
+      "mood": "B",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "dry half-lidded stare"
+        }
+      ],
+      "action_en": "KHOA not even standing up, pointing a file at the hole in the roof",
+      "background_en": "orange speed lines",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Mái nhà ta. Lần thứ hai trong tuần.",
+          "x": 50,
+          "y": 10
+        },
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Ai trả? Mười hai lượng.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p12",
+      "mood": "B",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "medium two-shot",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "pointing at Vy"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mg",
+          "expression": "pointing at Sam"
+        }
+      ],
+      "action_en": "VY and SAM pointing at each other at the same time, sweat drops",
+      "background_en": "pink radial lines",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Nó.",
+          "x": 30,
+          "y": 10
+        },
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Hắn.",
+          "x": 70,
+          "y": 10
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p13",
+      "mood": "A",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "medium",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "holding the envelope"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "mg",
+          "expression": "sulking"
+        }
+      ],
+      "action_en": "VY holding the envelope back in her hand; SAM sitting with crossed arms",
+      "background_en": "forge glow",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Luật Đường: tín sứ nhận thư trước, chịu trách nhiệm giao.",
+          "x": 34,
+          "y": 10
+        },
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Hừ. Lần này thôi.",
+          "x": 66,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p14",
+      "mood": "A",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "serious for the first time"
+        }
+      ],
+      "action_en": "KHOA holding up a bronze wind compass in his mechanical hand; the needle shudders and points straight up",
+      "background_en": "dark gradient",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [
+        {
+          "text": "tách tách",
+          "size": "S",
+          "x": 70,
+          "y": 40,
+          "rotate": 6
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch03-p15",
+      "mood": "A",
+      "place": "xuong-khoa",
+      "scene_tint": "moonlit blue",
+      "shot": "wide through the roof hole",
+      "group_with": null,
+      "cast": [],
+      "action_en": "through the broken roof, far above, the black nine-storey Wind Pagoda on the highest peak",
+      "background_en": "moonlit clouds",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Kim chỉ gió tự do. Giờ nó mắc cứng vào tháp.",
+          "x": 50,
+          "y": 10
+        },
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Gió không tắt. Có kẻ đang nhốt nó.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": null
+    }
+  ]
+}

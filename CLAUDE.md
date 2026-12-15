@@ -2,7 +2,7 @@
 
 Đọc `README.md` trước: cấu trúc, cách trang đọc hoạt động, quy trình vẽ ảnh.
 
-**Quy trình làm truyện bắt buộc theo `docs/PROMPT_webtoon_murim.md`** (style block, mood A–E, voice sheet, thứ tự làm và các điểm DỪNG xin duyệt). Không dùng ảnh chụp truyện đã xuất bản làm ảnh mẫu.
+**Quy trình làm truyện bắt buộc theo `docs/PROMPT_webtoon_murim.md`** (style block, mood A–E, voice sheet, thứ tự làm và các điểm DỪNG xin duyệt). Ngoại lệ do Nghĩa cho phép (15/12/2026): được dùng ảnh chụp truyện đã xuất bản trong `tools/ve-anh/mau-net/` làm mẫu NÉT VẼ (không chép nhân vật, bố cục); thư mục này chỉ để ở máy, không đưa lên git.
 
 Nguồn dữ liệu truyện: `world.json`, `glossary.json`, `characters/<id>/bible.json` + `voice.json`, `story/outline.md`, `chapters/chXX/script.json`.
 

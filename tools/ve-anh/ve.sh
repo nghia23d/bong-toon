@@ -1,17 +1,16 @@
 #!/usr/bin/env bash
-# Vẽ các khung còn thiếu của một chương bằng Codex CLI (công cụ vẽ ảnh có sẵn trong Codex, không cần API key).
-# Chạy từ gốc repo: bash tools/ve-anh/ve.sh <số chương>   → ảnh PNG vào tools/ve-anh/out/<chương>/, sau đó chạy node tools/ve-anh/nen-anh.mjs
-# Lặp tối đa 4 lượt cho tới khi đủ khung; khung đã có thì không vẽ lại (muốn vẽ lại một khung: xóa file PNG của khung đó).
+# Vẽ các khung còn thiếu của một chương bằng Codex CLI. Chạy từ gốc repo: bash tools/ve-anh/ve.sh <số chương>
+# Ảnh PNG vào chapters/chXX/out/; sau đó chạy node tools/ve-anh/nen-anh.mjs. Lặp tối đa 4 lượt tới khi đủ; khung đã có thì bỏ qua.
 set -uo pipefail
-CH=$(printf '%02d' "$1"); DIR=tools/ve-anh; CODEX=${CODEX:-/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex}
-mkdir -p "$DIR/out/$CH" "$DIR/log"
-REFS=(-i "$DIR/ref/sheet-a.png" -i "$DIR/ref/sheet-b.png" -i "$DIR/ref/sheet-mat.png"); [ -f "$DIR/ref/neo.png" ] && REFS+=(-i "$DIR/ref/neo.png")
-# Ảnh mẫu nét vẽ (chỉ để ở máy, không đưa lên git vì là ảnh chụp truyện của người khác): tools/ve-anh/mau-net/*.jpg
-for f in "$DIR"/mau-net/*.jpg "$DIR"/mau-net/*.png; do [ -f "$f" ] && REFS+=(-i "$f"); done
-TOTAL=$(node -e "import('./src/data/gio-nguoc.js').then(m=>console.log(m.CHAPTERS.find(c=>c.n===$1).panels.length))")
+N=$1; CH=$(printf '%02d' "$N"); OUT=chapters/ch$CH/out; CODEX=${CODEX:-/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex}
+mkdir -p "$OUT" logs
+REFS=(); for f in characters/*/default.png tools/ve-anh/mau-net/*; do [ -f "$f" ] && REFS+=(-i "$f"); done
+NEED=$(node -e "const s=require('./chapters/ch$CH/script.json');console.log(s.panels.filter(p=>!p.reuse).length)")
 for TRY in 1 2 3 4; do
-  HAVE=$(ls "$DIR/out/$CH"/[0-9][0-9].png 2>/dev/null | wc -l | tr -d ' ')
-  [ "$HAVE" -ge "$TOTAL" ] && break
-  node "$DIR/tao-prompt.mjs" "$1" | "$CODEX" exec -s workspace-write --skip-git-repo-check -C "$DIR" "${REFS[@]}" - > "$DIR/log/$CH-$TRY.txt" 2>&1
+  HAVE=$(ls "$OUT"/[0-9][0-9].png 2>/dev/null | wc -l | tr -d ' ')
+  [ "$HAVE" -ge "$NEED" ] && break
+  node tools/ve-anh/tao-prompt.mjs "$N" | "$CODEX" exec -s workspace-write --skip-git-repo-check -C . "${REFS[@]}" - > "logs/ve-ch$CH-$TRY.txt" 2>&1
 done
-echo "chương $1: $(ls "$DIR/out/$CH"/[0-9][0-9].png 2>/dev/null | wc -l | tr -d ' ')/$TOTAL khung"
+HAVE=$(ls "$OUT"/[0-9][0-9].png 2>/dev/null | wc -l | tr -d ' ')
+echo "$(date '+%Y-%m-%d %H:%M'),ch$CH,$HAVE/$NEED khung,$TRY lượt" >> logs/cost.csv
+echo "chương $N: $HAVE/$NEED khung"

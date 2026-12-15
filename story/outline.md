@@ -145,3 +145,12 @@ Ký hiệu: **[P]** khung poster, **[H]** nhịp hài, **[M]** móc cuối chư�
 - Giữ tên truyện **Gió Ngược** và tên Vân Đô, Tháp Phong, Phong Các?
 - Xưng hô của Bà Tư là **lão nương** (đanh đá) và Trấn là **lão phu**: đúng ý chưa?
 - Mỗi chương 22–24 khung theo PROMPT (bản cũ chỉ 9 khung/chương).
+
+## Quy tắc thế giới đã chốt sau lượt rà logic (chi tiết trong world.json → rules)
+
+- Khi gió bị khóa, phong khí của mọi người chỉ bật được từng chớp: một nhát chém, một cú bật. Không ai bay lâu được nếu không có phong mạch. Vì thế Vy và Sấm cần Mộc Điểu, rồi Diều Tín.
+- Bức Màn là vòng bão quấn các tầng giữa tháp. Tầng chín nằm trên nó. Diều Tín thả từ quảng trường trên đỉnh đối diện, bay vượt trên Bức Màn tới cửa gió.
+- Bão lang đánh hơi Lốc, không phải thư. Ở chương 3 chúng lao vào Lốc trước, Sấm đỡ thay. Chương 5 Vy nhận ra điều đó.
+- Con ấn nhận chủ: tự sáng và kéo về phía người nhận.
+- Trấn thả cả nhóm ở chương 6 vì đã bắt được mảnh gió cần bắt. Ông không tin lá thư vì nghĩ là thư giả. Ở chương 9, Vy nói thật người làm lạc thư là Bà Tư, và lá thư nói "Con vẫn nhớ cha".
+- Sấm ở chương 9 chạy lên dây diều qua vực, rồi dùng chớp khí cuối để bật lên tháp.

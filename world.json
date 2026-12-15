@@ -2,54 +2,189 @@
   "title": "Gió Ngược",
   "genre": "Võ hiệp huyền huyễn (murim), 16+",
   "premise": "Vân Đô là thành võ lâm dựng trên các đỉnh núi xuyên mây. Thư từ, hàng hóa và cả tin tức giang hồ đi theo phong mạch, những dòng gió chảy giữa các đỉnh. Tín sứ là người luyện phong khí, đứng trên phi đao cưỡi phong mạch để giao tin. Mười năm trước, Phong Các nắm quyền giữ gió. Ngày truyện mở đầu, phong mạch cả thành tắt.",
-
   "realms": {
     "_note": "Cảnh giới luyện phong khí. Màu khí và cường độ hào quang dùng để vẽ nhất quán.",
     "list": [
-      { "order": 1, "name": "Dẫn Phong", "meaning": "cảm được gió, chạy trên phong mạch có sẵn", "visual_en": "faint pale-white wisps around the feet only" },
-      { "order": 2, "name": "Ngự Phong", "meaning": "điều khiển phi đao, bay ngắn khi không có phong mạch", "visual_en": "thin pale-cyan wind ribbons around the body" },
-      { "order": 3, "name": "Phong Tâm", "meaning": "tạo được phong mạch nhỏ, xuất kiếm khí bằng gió", "visual_en": "bright cyan ribbons and short cutting arcs of air" },
-      { "order": 4, "name": "Hóa Phong", "meaning": "thân pháp hòa vào gió, nhìn như biến mất", "visual_en": "body edges dissolving into streaks, white-cyan afterimages" },
-      { "order": 5, "name": "Thiên Phong", "meaning": "khóa hoặc mở gió cả một vùng trời", "visual_en": "a vast spiral of storm cloud with hand-drawn lightning around the user" }
+      {
+        "order": 1,
+        "name": "Dẫn Phong",
+        "meaning": "cảm được gió, chạy trên phong mạch có sẵn",
+        "visual_en": "faint pale-white wisps around the feet only"
+      },
+      {
+        "order": 2,
+        "name": "Ngự Phong",
+        "meaning": "điều khiển phi đao, bay ngắn khi không có phong mạch",
+        "visual_en": "thin pale-cyan wind ribbons around the body"
+      },
+      {
+        "order": 3,
+        "name": "Phong Tâm",
+        "meaning": "tạo được phong mạch nhỏ, xuất kiếm khí bằng gió",
+        "visual_en": "bright cyan ribbons and short cutting arcs of air"
+      },
+      {
+        "order": 4,
+        "name": "Hóa Phong",
+        "meaning": "thân pháp hòa vào gió, nhìn như biến mất",
+        "visual_en": "body edges dissolving into streaks, white-cyan afterimages"
+      },
+      {
+        "order": 5,
+        "name": "Thiên Phong",
+        "meaning": "khóa hoặc mở gió cả một vùng trời",
+        "visual_en": "a vast spiral of storm cloud with hand-drawn lightning around the user"
+      }
     ],
-    "who": { "vy": "Ngự Phong", "sam": "Phong Tâm", "khoa": "không luyện khí, dùng cơ quan", "batu": "từng Hóa Phong, nay tổn thương kinh mạch", "tran": "Thiên Phong" }
+    "who": {
+      "vy": "Ngự Phong",
+      "sam": "Phong Tâm",
+      "khoa": "không luyện khí, dùng cơ quan",
+      "batu": "từng Hóa Phong, nay tổn thương kinh mạch",
+      "tran": "Thiên Phong"
+    }
   },
-
   "factions": [
-    { "id": "phong-tin-duong", "name": "Phong Tín Đường", "role": "hội tín sứ, chính phái, giao thư cho cả Vân Đô", "color": "đỏ thẫm và đen", "emblem_en": "a small black wing shape printed flat on the left chest", "disciples": "kỷ luật, tự hào về chữ tín, khinh kẻ trễ hẹn" },
-    { "id": "phong-cac", "name": "Phong Các", "role": "nơi giữ và điều hòa gió, đứng đầu là Các chủ Trấn; đứng ngoài chính tà", "color": "đen và xám tro", "emblem_en": "a spiral weather-vane mark printed flat in dull bronze", "disciples": "lạnh lùng, im lặng, nuôi bão lang làm chó canh" },
-    { "id": "thien-co-phuong", "name": "Thiên Cơ Phường", "role": "phường thợ cơ quan ở tầng đáy, không thuộc môn phái nào", "color": "nâu da và đồng", "emblem_en": "a simple gear outline printed on a leather apron", "disciples": "thực dụng, mỉa mai, ghét võ giả coi thường thợ" }
+    {
+      "id": "phong-tin-duong",
+      "name": "Phong Tín Đường",
+      "role": "hội tín sứ, chính phái, giao thư cho cả Vân Đô",
+      "color": "đỏ thẫm và đen",
+      "emblem_en": "a small black wing shape printed flat on the left chest",
+      "disciples": "kỷ luật, tự hào về chữ tín, khinh kẻ trễ hẹn"
+    },
+    {
+      "id": "phong-cac",
+      "name": "Phong Các",
+      "role": "nơi giữ và điều hòa gió, đứng đầu là Các chủ Trấn; đứng ngoài chính tà",
+      "color": "đen và xám tro",
+      "emblem_en": "a spiral weather-vane mark printed flat in dull bronze",
+      "disciples": "lạnh lùng, im lặng, nuôi bão lang làm chó canh"
+    },
+    {
+      "id": "thien-co-phuong",
+      "name": "Thiên Cơ Phường",
+      "role": "phường thợ cơ quan ở tầng đáy, không thuộc môn phái nào",
+      "color": "nâu da và đồng",
+      "emblem_en": "a simple gear outline printed on a leather apron",
+      "disciples": "thực dụng, mỉa mai, ghét võ giả coi thường thợ"
+    }
   ],
-
   "places": [
-    { "id": "tang-day", "name": "Tầng Đáy", "visual_en": "the lowest ring of the city under the clouds: stacked timber shacks, hanging laundry, chains and pulleys, no wind, dim grey light", "tint": "grey-blue dim" },
-    { "id": "san-phong", "name": "Sân Phóng", "visual_en": "a stone launch terrace on a cliff edge with rows of wind banners and a bronze bell frame, open sky below", "tint": "dawn orange-violet" },
-    { "id": "pho-cho", "name": "Phố Chợ Vân Đô", "visual_en": "a steep market lane of tiled roofs, paper lanterns and cargo baskets on ropes, crowded", "tint": "warm daylight" },
-    { "id": "tra-quan", "name": "Trà quán hẻm Chuông Gió", "visual_en": "a narrow dark-timber teahouse with carved lattice windows in repeating geometric patterns, low tables, a notched old sabre hung above the door, lantern light", "tint": "deep amber" },
-    { "id": "xuong-khoa", "name": "Xưởng Thiên Cơ của Khoa", "visual_en": "a tall workshop full of hanging wooden wings, gears and pulleys, a forge glowing in the corner, roof with a hole", "tint": "forge orange" },
-    { "id": "buc-man", "name": "Bức Màn", "visual_en": "a colossal wall of black storm cloud across the sky with hand-drawn lightning inside", "tint": "cold blue-black" },
-    { "id": "thap-phong", "name": "Tháp Phong (Phong Các)", "visual_en": "a colossal black nine-storey pagoda on the highest peak, bronze weather vane on top, round wind-door on the ninth storey; inside: halls of bronze bellows and shelves of glass cylinders holding glowing wind spirits", "tint": "cold indigo" },
-    { "id": "quang-truong", "name": "Quảng trường Phong Tín", "visual_en": "a wide stone square with stone lions and a great wooden winch, the black pagoda visible far above", "tint": "clear morning gold" }
+    {
+      "id": "tang-day",
+      "name": "Tầng Đáy",
+      "visual_en": "the lowest ring of the city under the clouds: stacked timber shacks, hanging laundry, chains and pulleys, no wind, dim grey light",
+      "tint": "grey-blue dim"
+    },
+    {
+      "id": "san-phong",
+      "name": "Sân Phóng",
+      "visual_en": "a stone launch terrace on a cliff edge with rows of wind banners and a bronze bell frame, open sky below",
+      "tint": "dawn orange-violet"
+    },
+    {
+      "id": "pho-cho",
+      "name": "Phố Chợ Vân Đô",
+      "visual_en": "a steep market lane of tiled roofs, paper lanterns and cargo baskets on ropes, crowded",
+      "tint": "warm daylight"
+    },
+    {
+      "id": "tra-quan",
+      "name": "Trà quán hẻm Chuông Gió",
+      "visual_en": "a narrow dark-timber teahouse with carved lattice windows in repeating geometric patterns, low tables, a notched old sabre hung above the door, lantern light",
+      "tint": "deep amber"
+    },
+    {
+      "id": "xuong-khoa",
+      "name": "Xưởng Thiên Cơ của Khoa",
+      "visual_en": "a tall workshop full of hanging wooden wings, gears and pulleys, a forge glowing in the corner, roof with a hole",
+      "tint": "forge orange"
+    },
+    {
+      "id": "buc-man",
+      "name": "Bức Màn",
+      "visual_en": "a colossal wall of black storm cloud across the sky with hand-drawn lightning inside",
+      "tint": "cold blue-black"
+    },
+    {
+      "id": "thap-phong",
+      "name": "Tháp Phong (Phong Các)",
+      "visual_en": "a colossal black nine-storey pagoda on the highest peak, bronze weather vane on top, round wind-door on the ninth storey; inside: halls of bronze bellows and shelves of glass cylinders holding glowing wind spirits",
+      "tint": "cold indigo"
+    },
+    {
+      "id": "quang-truong",
+      "name": "Quảng trường Phong Tín",
+      "visual_en": "a wide stone square on the peak facing the Wind Pagoda across a deep gap, level with its upper storeys; stone lions and a great timber winch; the pagoda's ninth storey visible above a ring of storm cloud",
+      "tint": "clear morning gold"
+    }
   ],
-
   "techniques": {
     "_note": "Tên Hán Việt 4 chữ + hình ảnh hiệu ứng cố định. Mỗi lần xuất hiện, chèn đúng visual_en vào dòng Technique effect.",
-    "Lưu Phong Trảm": { "user": "vy", "visual_en": "a thin pale-cyan crescent slash of wind trailing white sparks" },
-    "Phong Ảnh Bộ": { "user": "vy", "visual_en": "three fading white afterimages of the body along a curved wind streak" },
-    "Song Lôi Thiểm": { "user": "sam", "visual_en": "two crossing gold-yellow lightning arcs in an X shape, hand-drawn zigzag edges" },
-    "Phong Tỏa Thiên Quan": { "user": "tran", "visual_en": "a wall of dark grey spiral wind with bronze-coloured runes-free rings, slamming outward" },
-    "Phá Vân Cước": { "user": "batu", "visual_en": "a single downward kick that splits a cloud bank in two with a white shockwave ring" },
-    "Lôi Lang Phệ": { "user": "hound", "visual_en": "a wolf-shaped mass of storm cloud lunging with pale-blue crackling jaws" }
+    "Lưu Phong Trảm": {
+      "user": "vy",
+      "visual_en": "a thin pale-cyan crescent slash of wind trailing white sparks"
+    },
+    "Phong Ảnh Bộ": {
+      "user": "vy",
+      "visual_en": "three fading white afterimages of the body along a curved wind streak"
+    },
+    "Song Lôi Thiểm": {
+      "user": "sam",
+      "visual_en": "two crossing gold-yellow lightning arcs in an X shape, hand-drawn zigzag edges"
+    },
+    "Phong Tỏa Thiên Quan": {
+      "user": "tran",
+      "visual_en": "a wall of dark grey spiral wind with bronze-coloured runes-free rings, slamming outward"
+    },
+    "Phá Vân Cước": {
+      "user": "batu",
+      "visual_en": "a single downward kick that splits a cloud bank in two with a white shockwave ring"
+    },
+    "Lôi Lang Phệ": {
+      "user": "hound",
+      "visual_en": "a wolf-shaped mass of storm cloud lunging with pale-blue crackling jaws"
+    }
   },
-
   "items": {
-    "phi-dao-vy": { "name": "Phi đao bạc của Vy", "visual_en": "a slim silver single-edged sabre with a plain black wrapped hilt and a short red tassel; it hovers horizontally under her boots when she rides" },
-    "song-dao-sam": { "name": "Song đao Lôi Điện", "visual_en": "twin short sabres with gold-yellow hilts and black scabbards, carried crossed on the back" },
-    "ong-thu": { "name": "Ống thư tín sứ", "visual_en": "a dark leather courier tube with a bronze cap, worn on the hip on a strap" },
-    "phong-thu": { "name": "Phong thư con ấn xoáy", "visual_en": "an old cream envelope sealed with dark red wax pressed with a spiral emblem, no writing; the seal glows soft gold when it is near its addressee" },
-    "moc-dieu": { "name": "Mộc Điểu", "visual_en": "a narrow dark-timber glider shaped like a bird with bronze ribs and a spinning flywheel at its centre" },
-    "dieu-tin": { "name": "Diều Tín", "visual_en": "an enormous swept-wing kite of bamboo ribs skinned with hundreds of pasted letters and envelopes in pale colours" },
-    "tay-dong-khoa": { "name": "Tay đồng của Khoa", "visual_en": "an articulated bronze mechanical right forearm and hand with visible gears at the wrist" },
-    "chan-dong-batu": { "name": "Chân đồng của Bà Tư", "visual_en": "a bronze mechanical left leg below the knee, plain and worn" }
+    "phi-dao-vy": {
+      "name": "Phi đao bạc của Vy",
+      "visual_en": "a slim silver single-edged sabre with a plain black wrapped hilt and a short red tassel; it hovers horizontally under her boots when she rides"
+    },
+    "song-dao-sam": {
+      "name": "Song đao Lôi Điện",
+      "visual_en": "twin short sabres with gold-yellow hilts and black scabbards, carried crossed on the back"
+    },
+    "ong-thu": {
+      "name": "Ống thư tín sứ",
+      "visual_en": "a dark leather courier tube with a bronze cap, worn on the hip on a strap"
+    },
+    "phong-thu": {
+      "name": "Phong thư con ấn xoáy",
+      "visual_en": "an old cream envelope sealed with dark red wax pressed with a spiral emblem, no writing; the seal glows soft gold when it is near its addressee"
+    },
+    "moc-dieu": {
+      "name": "Mộc Điểu",
+      "visual_en": "a narrow dark-timber glider shaped like a bird with bronze ribs and a spinning flywheel at its centre"
+    },
+    "dieu-tin": {
+      "name": "Diều Tín",
+      "visual_en": "an enormous swept-wing kite of bamboo ribs skinned with hundreds of pasted letters and envelopes in pale colours"
+    },
+    "tay-dong-khoa": {
+      "name": "Tay đồng của Khoa",
+      "visual_en": "an articulated bronze mechanical right forearm and hand with visible gears at the wrist"
+    },
+    "chan-dong-batu": {
+      "name": "Chân đồng của Bà Tư",
+      "visual_en": "a bronze mechanical left leg below the knee, plain and worn"
+    }
+  },
+  "rules": {
+    "khoa_gio": "Khi Phong Các khóa gió: phong mạch tắt và phong khí của mọi võ giả trong thành bị đè xuống, chỉ bật được từng chớp ngắn (một nhát chém, một cú bật). Không ai bay được lâu nếu không có phong mạch.",
+    "buc_man": "Bức Màn là vòng bão quấn quanh các tầng giữa Tháp Phong, sinh ra từ gió bị nhốt. Muốn tới chân tháp bằng đường không phải xuyên qua nó. Tầng chín và cửa gió nằm PHÍA TRÊN Bức Màn.",
+    "bao_lang": "Bão lang đánh hơi mảnh gió bỏ trốn (Lốc), không đánh hơi thư.",
+    "con_an": "Con ấn trên phong thư nhận chủ: tự sáng và kéo về phía người nhận, càng gần càng sáng. Không cần đề tên."
   }
 }

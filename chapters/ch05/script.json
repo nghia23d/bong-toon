@@ -1,0 +1,475 @@
+{
+  "n": 5,
+  "title": "Mắt bão",
+  "hook": "Dưới chân tháp, một bóng người cao gầy đã đứng chờ.",
+  "panels": [
+    {
+      "id": "ch05-p01",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "cold blue-black with white lightning flashes",
+      "shot": "wide, dutch tilt",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mg",
+          "expression": "clinging"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "mg",
+          "expression": "clinging"
+        },
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "mg",
+          "expression": "clinging"
+        }
+      ],
+      "action_en": "inside the storm wall the glider is thrown sideways through black cloud canyons, lightning exploding close",
+      "background_en": "hand-drawn lightning",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "shout",
+          "text": "Giữ thăng bằng!",
+          "x": 50,
+          "y": 10
+        }
+      ],
+      "sfx": [
+        {
+          "text": "ĐÙNG",
+          "size": "L",
+          "x": 70,
+          "y": 60,
+          "rotate": -10
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch05-p02",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "cold blue-black with white lightning flashes",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "panicking, fur on end"
+        }
+      ],
+      "action_en": "LOC inside VY's collar, eyes blazing cyan, small bolts arcing off its body",
+      "background_en": "black, white lightning",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [
+        {
+          "text": "tách",
+          "size": "S",
+          "x": 60,
+          "y": 40,
+          "rotate": 8
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch05-p03",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "cold blue-black with white lightning flashes",
+      "shot": "medium",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "shielding the flywheel"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "mg",
+          "expression": "shouting"
+        }
+      ],
+      "action_en": "a spiral of lightning forms around the glider; KHOA shields the flywheel with his bronze arm",
+      "background_en": "lightning spiral",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "shout",
+          "text": "Con cáo đang gọi sét!",
+          "x": 34,
+          "y": 10
+        },
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Bánh đà quá tải. Ba mươi nhịp thở.",
+          "x": 66,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch05-p04",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "cold blue-black with white lightning flashes",
+      "shot": "extreme close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "eyes closed, rain on her face"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "trembling"
+        }
+      ],
+      "action_en": "VY lets go of the frame with one hand to press LOC to her chest, forehead to its glowing mark",
+      "background_en": "rain streaks",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Nhìn ta. Ta không buông ngươi. Thở đi.",
+          "x": 50,
+          "y": 10
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch05-p05",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "cold blue-black with white lightning flashes",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "calm decision"
+        }
+      ],
+      "action_en": "KHOA unclipping his own harness to reach the jammed lever, trusting her to hold the glider",
+      "background_en": "storm dark",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Ngươi lái. Ta tin ngươi đúng một lần.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch05-p06",
+      "mood": "C",
+      "place": "buc-man",
+      "scene_tint": "pale gold light in still air",
+      "shot": "poster, wide",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mg",
+          "expression": "awed"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "calm now"
+        }
+      ],
+      "action_en": "the eye of the storm: sudden vast stillness, a cathedral of cloud walls around a shaft of sunlight, hundreds of faint cyan fox-shaped wisps drifting toward the distant black pagoda",
+      "background_en": "shaft of golden light, floating dust",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Mắt bão.",
+          "x": 50,
+          "y": 8
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch05-p07",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "pale gold light in still air",
+      "shot": "medium two-shot",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "surprised"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "mg",
+          "expression": "looking at the fox"
+        }
+      ],
+      "action_en": "KHOA's compass needle points at LOC",
+      "background_en": "soft gold",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Kim nhận ra khí bị nhốt. Con cáo là một mảnh gió.",
+          "x": 34,
+          "y": 10
+        },
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Thư với cáo. Chúng săn thứ nào?",
+          "x": 66,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch05-p08",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "pale gold light in still air",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "realising"
+        }
+      ],
+      "action_en": "VY looking from LOC to the envelope",
+      "background_en": "gold gradient",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "inner",
+          "text": "Trên mái nhà… chúng lao vào ngươi trước.",
+          "x": 50,
+          "y": 10
+        },
+        {
+          "who": "vy",
+          "type": "inner",
+          "text": "Chúng săn ngươi. Không phải thư.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch05-p09",
+      "mood": "B",
+      "place": "buc-man",
+      "scene_tint": "pale gold light in still air",
+      "shot": "medium",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "coughing"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "mg",
+          "expression": "disgusted"
+        }
+      ],
+      "action_en": "LOC coughs up a soggy postage stamp onto SAM's boot",
+      "background_en": "bright green radial lines",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "yell",
+          "text": "Nó nôn lên giày ta!",
+          "x": 60,
+          "y": 10
+        }
+      ],
+      "sfx": [
+        {
+          "text": "ọe",
+          "size": "M",
+          "x": 30,
+          "y": 60,
+          "rotate": -6
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch05-p10",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "wide",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mg",
+          "expression": ""
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "mg",
+          "expression": ""
+        },
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "mg",
+          "expression": ""
+        }
+      ],
+      "action_en": "the glider skids across a rain-black stone terrace at the foot of the colossal pagoda, sparks; a towering gate ahead",
+      "background_en": "rain",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Chân Tháp Phong.",
+          "x": 50,
+          "y": 8
+        }
+      ],
+      "sfx": [
+        {
+          "text": "KÉTTT",
+          "size": "L",
+          "x": 40,
+          "y": 70,
+          "rotate": 6
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch05-p11",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "low angle, silhouettes",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "mg",
+          "expression": "motionless"
+        },
+        {
+          "id": "hound",
+          "version": "default",
+          "position": "bg",
+          "expression": "seated like statues"
+        }
+      ],
+      "action_en": "TRAN standing before the gate in the rain, tall black hat, wide sleeves straight, staff planted, a ring of storm wolves sitting around him; the three small in the foreground from behind",
+      "background_en": "rain, cold indigo",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "tran",
+          "type": "say",
+          "text": "Bão lang báo có kẻ mang mảnh gió tới.",
+          "x": 50,
+          "y": 10
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": null
+    }
+  ]
+}

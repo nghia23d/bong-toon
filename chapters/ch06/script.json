@@ -1,0 +1,410 @@
+{
+  "n": 6,
+  "title": "Kẻ giữ gió",
+  "hook": "Cổng tháp đóng sầm. Lốc ở bên trong.",
+  "panels": [
+    {
+      "id": "ch06-p01",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "extreme close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "fg",
+          "expression": "icy"
+        }
+      ],
+      "action_en": "TRAN's pale hollow face in the rain, cold grey eyes under the hat brim, water running off his moustache",
+      "background_en": "dark rain",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "tran",
+          "type": "say",
+          "text": "Phong Các không tiếp khách. Lui.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch06-p02",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "medium, low angle",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "formal, steady"
+        }
+      ],
+      "action_en": "VY steps forward alone and holds the glowing envelope out at arm's length with both hands",
+      "background_en": "rain",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Tín sứ Vy, tuyến Bắc. Có thư gửi ông.",
+          "x": 50,
+          "y": 10
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch06-p03",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "extreme close-up of eyes",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "fg",
+          "expression": "flicker of shock"
+        }
+      ],
+      "action_en": "a flicker of shock in TRAN's eyes, instantly buried",
+      "background_en": "black",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": {
+        "from": "ch06-p01",
+        "crop": [
+          20,
+          15,
+          60,
+          35
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch06-p04",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "fg",
+          "expression": "cold again"
+        }
+      ],
+      "action_en": "TRAN turning his face away",
+      "background_en": "rain",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "tran",
+          "type": "say",
+          "text": "Thư giả không lừa được lão phu.",
+          "x": 50,
+          "y": 10
+        },
+        {
+          "who": "tran",
+          "type": "say",
+          "text": "Mười năm nay chẳng ai gửi.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch06-p05",
+      "mood": "E",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "medium",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "tre",
+          "position": "fg",
+          "expression": "waiting"
+        }
+      ],
+      "action_en": "flashback: a younger TRAN standing every dawn beside an empty bronze letter box at the gate while seasons blur behind him",
+      "background_en": "misty, ghostly translucent seasons",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Sáng nào lão cũng ra hòm thư.",
+          "x": 50,
+          "y": 8
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Sáng nào hòm thư cũng trống.",
+          "x": 50,
+          "y": 90
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch06-p06",
+      "mood": "D",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo with cyan glow from glass cylinders",
+      "shot": "wide interior",
+      "group_with": null,
+      "cast": [],
+      "action_en": "beyond the half-open gate: a colossal hall of silent bronze bellows, thousands of glowing cyan wisps sealed in glass cylinders stacked into the dark",
+      "background_en": "cold indigo, cyan glow",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "“Gió mang con ta đi. Nó đã trả lại được gì?”",
+          "x": 50,
+          "y": 10
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Mười năm chờ đủ rồi. Năm nay, lão khóa gió.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch06-p07",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "medium, dutch tilt",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "lunging, furious"
+        },
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "mg",
+          "expression": "barely moving"
+        }
+      ],
+      "action_en": "SAM lunges with a sabre; TRAN barely tilts his staff and a wall of spiral wind slams SAM into the stones, cracks spreading",
+      "background_en": "rain, speed lines",
+      "technique": "Phong Tỏa Thiên Quan",
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "shout",
+          "text": "Vì một lá thư mà lão bắt cả thành chờ cùng?!",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "sfx": [
+        {
+          "text": "ẦMMM",
+          "size": "L",
+          "x": 62,
+          "y": 56,
+          "rotate": -6
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch06-p08",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "medium",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "mg",
+          "expression": "hand extended"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "torn away, claws out"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "gripping its tail"
+        }
+      ],
+      "action_en": "an invisible current tears LOC off VY's shoulder; VY grips its tail with both hands, boots dragging furrows",
+      "background_en": "rain, wind streaks",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "tran",
+          "type": "say",
+          "text": "Mảnh gió đó về chỗ của nó.",
+          "x": 66,
+          "y": 10
+        },
+        {
+          "who": "vy",
+          "type": "shout",
+          "text": "Không!",
+          "x": 30,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch06-p09",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "poster, wide",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "mg",
+          "expression": "walking away"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "mg",
+          "expression": "paw pressed to glass"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "pinned"
+        },
+        {
+          "id": "hound",
+          "version": "default",
+          "position": "fg",
+          "expression": "pinning her"
+        }
+      ],
+      "action_en": "storm wolves pin VY, KHOA and SAM to the terrace as TRAN walks away carrying LOC sealed in a glass and bronze cylinder",
+      "background_en": "lightning and rain",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "shout",
+          "text": "LỐC!",
+          "x": 40,
+          "y": 10
+        },
+        {
+          "who": "tran",
+          "type": "say",
+          "text": "Bắt được mảnh gió rồi. Thả chúng.",
+          "x": 64,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch06-p10",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [],
+      "action_en": "the colossal gate slamming shut; the glowing envelope lies in a puddle, VY's bloodied hand reaching for it",
+      "background_en": "rain hammering",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "inner",
+          "text": "Ta đã bảo không buông ngươi…",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [
+        {
+          "text": "SẦMMM",
+          "size": "L",
+          "x": 50,
+          "y": 28,
+          "rotate": -6
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": null
+    }
+  ]
+}

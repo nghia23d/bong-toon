@@ -1,0 +1,609 @@
+{
+  "n": 4,
+  "title": "Mộc Điểu",
+  "hook": "Phía trước là Bức Màn, bức tường bão chưa ai vượt qua.",
+  "panels": [
+    {
+      "id": "ch04-p01",
+      "mood": "D",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "top-down",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "mg",
+          "expression": "explaining"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mg",
+          "expression": "leaning in"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "bg",
+          "expression": "arms crossed"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "mg",
+          "expression": "sniffing"
+        }
+      ],
+      "action_en": "a large mechanism drawing spread across the bench (shapes only, no writing): a bird-shaped glider with a great flywheel",
+      "background_en": "workbench, tools, forge glow",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Không có gió thì tự tạo đà. Bánh đà trữ lực.",
+          "x": 50,
+          "y": 10
+        },
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Bay được bao xa?",
+          "x": 34,
+          "y": 88
+        },
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Chín tầng. Nếu không gãy.",
+          "x": 70,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch04-p02",
+      "mood": "A",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "medium, dutch tilt",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "hammering"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mg",
+          "expression": "lashing a wing"
+        }
+      ],
+      "action_en": "KHOA hammering red-hot bronze with his mechanical arm, sparks flying; VY lashing a wing frame with cord in her teeth",
+      "background_en": "forge orange, sparks",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Lần thử thứ nhất.",
+          "x": 50,
+          "y": 8
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch04-p03",
+      "mood": "B",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "wide",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mg",
+          "expression": "flying off, flailing"
+        }
+      ],
+      "action_en": "the wooden glider snaps in half in mid-air off a cliff ramp, VY tumbling into a cargo net",
+      "background_en": "bright yellow speed lines",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Gãy ở nhịp thở thứ ba.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [
+        {
+          "text": "RẮC",
+          "size": "M",
+          "x": 60,
+          "y": 36,
+          "rotate": 10
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch04-p04",
+      "mood": "B",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "medium",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "laughing, holding his stomach"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "bg",
+          "expression": "hanging upside down in the net, anger mark"
+        }
+      ],
+      "action_en": "SAM rolling with laughter on a crate; VY tangled upside down in the net behind him with an anger mark",
+      "background_en": "pink radial lines",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Ha! Tân binh biết bay rồi kìa!",
+          "x": 40,
+          "y": 10
+        },
+        {
+          "who": "vy",
+          "type": "shout",
+          "text": "Câm!",
+          "x": 70,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch04-p05",
+      "mood": "B",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "deadpan, singed hair smoking"
+        }
+      ],
+      "action_en": "KHOA with his hair singed and smoking after an explosion, holding a charred gear",
+      "background_en": "orange radial lines",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Lần thứ bảy.",
+          "x": 30,
+          "y": 8
+        },
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Nổ đẹp hơn lần sáu.",
+          "x": 60,
+          "y": 88
+        }
+      ],
+      "sfx": [
+        {
+          "text": "ĐÙNG",
+          "size": "L",
+          "x": 70,
+          "y": 30,
+          "rotate": -8
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch04-p06",
+      "mood": "A",
+      "place": "xuong-khoa",
+      "scene_tint": "moonlit blue",
+      "shot": "medium, low angle",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "jaw tight"
+        }
+      ],
+      "action_en": "night: SAM alone on the workshop roof drilling sabre forms without wind, robe off his shoulders, moonlight on the blades",
+      "background_en": "moonlit sky, vertical light streaks",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "inner",
+          "text": "Không có gió… hạng nhất cũng chỉ là kẻ chạy bộ.",
+          "x": 50,
+          "y": 10
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch04-p07",
+      "mood": "C",
+      "place": "xuong-khoa",
+      "scene_tint": "moonlit blue",
+      "shot": "medium two-shot",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mg",
+          "expression": "tired"
+        },
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "mg",
+          "expression": "tired"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "asleep on her boots"
+        }
+      ],
+      "action_en": "VY and KHOA sitting on the workshop floor among broken wings, sharing a pot of cold tea, blue pre-dawn light",
+      "background_en": "soft blue",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Chín cái gãy rồi. Sao ngươi chưa bỏ?",
+          "x": 32,
+          "y": 10
+        },
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Hỏng chín, còn một.",
+          "x": 68,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch04-p08",
+      "mood": "A",
+      "place": "xuong-khoa",
+      "scene_tint": "moonlit blue",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "looking at his bronze hand"
+        }
+      ],
+      "action_en": "KHOA flexing his bronze mechanical fingers, face unreadable",
+      "background_en": "dark gradient",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Tay này mất vì tin nhầm người. Máy thì không phản ta.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch04-p07",
+        "crop": [
+          50,
+          10,
+          50,
+          60
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch04-p09",
+      "mood": "A",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "medium",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "looking away"
+        },
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "mg",
+          "expression": "surprised"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mg",
+          "expression": "surprised"
+        }
+      ],
+      "action_en": "SAM drops one of his yellow-hilted sabres on the bench; a glowing gem core is set in its guard",
+      "background_en": "forge glow",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Lõi phong ngọc. Lắp đi.",
+          "x": 34,
+          "y": 10
+        },
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Đừng hiểu lầm. Ta ghét phải chờ tân binh.",
+          "x": 64,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch04-p10",
+      "mood": "A",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "eyes closed"
+        }
+      ],
+      "action_en": "LOC presses its forehead to the flywheel core; cyan light floods the wooden ribs",
+      "background_en": "darkness, cyan glow",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Lõi cấp lực, bánh đà giữ lực. Con cáo thì… làm nó sáng gấp ba.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [
+        {
+          "text": "ù",
+          "size": "M",
+          "x": 70,
+          "y": 40,
+          "rotate": 0
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch04-p11",
+      "mood": "A",
+      "place": "san-phong",
+      "scene_tint": "bright morning sky blue with warm sun",
+      "shot": "poster, low angle",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "ready"
+        },
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "mg",
+          "expression": "arms crossed"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "mg",
+          "expression": "smirk"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "on her shoulder"
+        }
+      ],
+      "action_en": "the three standing before the finished Wooden Bird glider at sunrise on the cliff edge",
+      "background_en": "swirling silk ribbons, vertical light streaks",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Lần thứ mười.",
+          "x": 50,
+          "y": 8
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch04-p12",
+      "mood": "A",
+      "place": "san-phong",
+      "scene_tint": "bright morning sky blue with warm sun",
+      "shot": "wide, dutch tilt",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "crouched at the front"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "mg",
+          "expression": "braced"
+        },
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "mg",
+          "expression": "working a lever"
+        }
+      ],
+      "action_en": "the glider drops off the cliff and catches speed, clouds tearing past",
+      "background_en": "speed lines",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "shout",
+          "text": "Lên rồi!",
+          "x": 40,
+          "y": 10
+        }
+      ],
+      "sfx": [
+        {
+          "text": "VÚÚT",
+          "size": "L",
+          "x": 70,
+          "y": 70,
+          "rotate": -14
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": null
+    },
+    {
+      "id": "ch04-p13",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "cold blue-black with white lightning flashes",
+      "shot": "wide, from behind the glider",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "back view"
+        }
+      ],
+      "action_en": "a colossal wall of black storm stretching across the whole sky ahead, hand-drawn lightning inside, the glider a tiny speck flying in",
+      "background_en": "black storm",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Bức Màn. Từ ngày gió bị khóa, chưa ai qua được.",
+          "x": 50,
+          "y": 10
+        },
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Thì ta là người đầu.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": null
+    }
+  ]
+}

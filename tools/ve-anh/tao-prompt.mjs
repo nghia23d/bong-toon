@@ -1,26 +1,33 @@
-// Ghép prompt vẽ cho một chương từ kịch bản (src/data/gio-nguoc.js) + hồ sơ nhân vật cố định (bible.mjs), in ra stdout cho Codex CLI.
-// Chạy: node tools/ve-anh/tao-prompt.mjs <số chương>   (ve.sh gọi sẵn). Khung đã có file out/<chương>/<khung>.png thì bỏ qua.
-import { existsSync } from 'node:fs';
-import { CHAPTERS } from '../../src/data/gio-nguoc.js';
-import { STYLE, WORLD, CAST } from './bible.mjs';
-const n = +process.argv[2], ch = CHAPTERS.find((c) => c.n === n), pad = (x) => String(x).padStart(2, '0');
-if (!ch) { console.error('Không có chương ' + process.argv[2]); process.exit(1); }
-const todo = ch.panels.map((p, i) => ({ p, i })).filter(({ i }) => !existsSync(`tools/ve-anh/out/${pad(n)}/${pad(i + 1)}.png`));
-const used = [...new Set(todo.flatMap(({ p }) => p.c))];
-console.log(`You are the lead artist of an original murim action webtoon. Draw ${todo.length} panels of chapter ${n}. Work only inside the current directory.
-For each panel below: generate ONE high-quality, high-resolution portrait 2:3 image (1024x1536 or larger) with your image generation tool, copy the result to out/${pad(n)}/<panel number>.png, then append "<panel number> ok" to out/${pad(n)}/done.txt. If a generation fails, retry once, then go on to the next panel. Do not skip a panel, do not write any other file, do not ask questions.
+// Ghép prompt vẽ một chương theo template PROMPT Phần 6 (STYLE + MOOD + Shot + Characters + Expression/action + Lighting/tint + Background + Technique + AVOID),
+// từ chapters/chXX/script.json, characters/<id>/bible.json, world.json. In ra stdout cho Codex CLI. Khung đã có ảnh hoặc là khung "reuse" thì bỏ qua.
+// Chạy: node tools/ve-anh/tao-prompt.mjs <số chương>
+import { existsSync, readFileSync } from 'node:fs';
+import { STYLE, MOOD, AVOID, WORLD, BIBLE } from './khoi.mjs';
+const n = +process.argv[2], pad = (x) => String(x).padStart(2, '0'), dir = `chapters/ch${pad(n)}`;
+const S = JSON.parse(readFileSync(`${dir}/script.json`, 'utf8'));
+const todo = S.panels.filter((p, i) => !p.reuse && !existsSync(`${dir}/out/${pad(i + 1)}.png`));
+const CLEAN = 'Keep the image clean and readable: large simple shapes, only the details that matter, a simple uncluttered background; one clear focal point.';
+const who = (c) => { const b = BIBLE[c.id]; if (!b) return c.id; const v = c.version !== 'default' ? ` VERSION ${c.version}: ${b.versions[c.version]}.` : ''; return `${c.position === 'fg' ? 'foreground' : c.position === 'bg' ? 'background, small' : 'mid-ground'}: ${b.appearance_en}${v}${c.expression && c.expression !== '-' ? ` Expression: ${c.expression.replace(/\.$/, '')}.` : ''}`; };
+const used = [...new Set(todo.map((p) => p.mood))];
+const panel = (p) => { const i = S.panels.indexOf(p) + 1, tech = p.technique && WORLD.techniques[p.technique];
+  return `### Panel ${pad(i)} → ${dir}/out/${pad(i)}.png · MOOD ${p.mood}
+Shot: ${p.shot}.
+Characters: ${p.cast.length ? p.cast.map(who).join(' | ') : 'none (scenery or object shot)'}.
+Expression and action: ${p.action_en}.
+Lighting: follow the mood. Scene tint over everything: ${p.scene_tint}.
+Background: ${p.background_en}.${tech ? `\nTechnique effect: ${tech.visual_en}.` : ''}`; };
+console.log(`You are the lead artist of an original murim webtoon. Draw ${todo.length} panels of chapter ${n} ("${S.title}"). Work inside the current directory.
+For EACH panel below, in order: generate ONE high-quality portrait 2:3 image (1024x1536 or larger) with your image generation tool using that panel's full prompt, copy the result to the given path, then append "<panel number> ok" to ${dir}/out/done.txt. Retry a failed panel once, then move on. Do not skip panels, do not write other files, do not ask questions.
 
-REFERENCE IMAGES (attached, in this order): ref/sheet-a.png = VY with LOC, KHOA, SAM. ref/sheet-b.png = BA TU, TRAN, a STORM HOUND. ref/sheet-mat.png = close-up face portraits of VY, KHOA, SAM / BA TU, TRAN, LOC.${existsSync('tools/ve-anh/mau-net') ? ' Any further attached images are the RENDERING TARGET (screenshots of published manhwa): match their composition energy and character acting, but the rendering must follow the STYLE text below (hand-inked, heavy black shadows, hatching, hard two-tone cel shading), never copy their characters or compositions, ignore the site UI and lettering in them.' : ''}${existsSync('tools/ve-anh/ref/neo.png') ? ' ref/neo.png = an approved finished panel: match its line weight, shading and colour grading exactly.' : ''}
-Character identity (face, hair, scars, clothes, colours, gear) must match the reference sheets in EVERY panel; pass the relevant sheet as the reference image whenever a listed character appears.
+ATTACHED IMAGES: the character sheets (characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly in every panel. The remaining screenshots of published manhwa are the RENDERING TARGET only: copy their line, cel shading and face construction, never their characters, costumes or compositions; ignore their site UI and lettering.
+Leave the top 12% and bottom 12% of each frame free of faces: speech bubbles are added there later by code.
 
-STYLE (every panel): ${STYLE}
-${WORLD}
-Composition rules: the image is one beat of a vertical-scroll comic read on a phone: one clear focal point, bold silhouette, no collage, no split screen, no inset frames. Keep faces away from the very top and bottom 12% of the frame where lettering will be overlaid later.
+HOW TO BUILD EACH IMAGE PROMPT: send the image tool, in this order: the STYLE block, the MOOD text for that panel's mood, the panel's lines (Shot, Characters, Expression and action, Lighting, Background, Technique effect), the CLEAN line, then the AVOID block. Copy these blocks word for word every time.
+STYLE: ${STYLE}
+${used.map((m) => `MOOD ${m}: ${MOOD[m]}`).join('\n')}
+CLEAN: ${CLEAN}
+AVOID: ${AVOID}
 
-CHARACTERS IN THIS BATCH (fixed designs, never change them):
-${used.map((id) => '- ' + CAST[id]).join('\n')}
+${todo.map(panel).join('\n\n')}
 
-PANELS:
-${todo.map(({ p, i }) => `${pad(i + 1)}. ${p.s}${p.c.length ? ` [Characters: ${p.c.map((id) => id.toUpperCase()).join(', ')}]` : ' [No named characters]'}`).join('\n')}
-
-When all panels are saved, print the list of files in out/${pad(n)}/ and stop.`);
+When all panels are saved, list ${dir}/out/ and stop.`);
