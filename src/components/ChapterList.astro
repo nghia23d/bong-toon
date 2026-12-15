@@ -1,0 +1,13 @@
+---
+// Danh sách chương dạng thẻ có ảnh nhỏ (lấy khung thứ 2 của chương, chưa có thì hiện số chương).
+import { panelImg, chapUrl } from '../data/index.js';
+const { s } = Astro.props;
+---
+<ol class="chaps" data-chaps={s.slug}>
+  {s.chapters.map((c) => { const im = panelImg(s.slug, c.n, 1) || panelImg(s.slug, c.n, 0); return (
+    <li><a href={chapUrl(s.slug, c.n)} data-ch={c.n}>
+      <span class="chap-thumb">{im ? <img src={im.src} alt="" width="160" height="160" loading="lazy" decoding="async"> : <b>{c.n}</b>}</span>
+      <span class="chap-txt"><small>Chương {c.n}</small><strong>{c.title}</strong></span>
+      <span class="chap-state" aria-hidden="true"></span>
+    </a></li>); })}
+</ol>

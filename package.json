@@ -1,0 +1,23 @@
+{
+  "name": "bong-toon",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource/baloo-2": "^5.3.1",
+    "@fontsource/bangers": "^5.3.1",
+    "@fontsource/be-vietnam-pro": "^5.3.1",
+    "@fontsource/patrick-hand": "^5.3.1",
+    "astro": "^7.4.1",
+    "lucide-static": "^1.88.0"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0"
+  }
+}

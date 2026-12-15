@@ -1,0 +1,18 @@
+---
+import Logo from './Logo.astro';
+import { NAV, SITE } from '../config.mjs';
+const { page } = Astro.props;
+---
+<a class="skip" href="#main">Bỏ qua, đến nội dung chính</a>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label={`${SITE.name} – Trang chủ`}><Logo /></a>
+    <nav class="menu" aria-label="Điều hướng chính">
+      {NAV.map((n) => <a href={n.href} aria-current={n.id === page ? 'page' : undefined}>{n.label}</a>)}
+    </nav>
+    <div class="top-tools">
+      <button class="ic-btn" type="button" id="snowBtn" aria-pressed="true" aria-label="Bật hoặc tắt tuyết rơi" title="Tuyết rơi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M4.2 6.5l15.6 11M19.8 6.5l-15.6 11M12 6l-2.5-2.5M12 6l2.5-2.5M12 18l-2.5 2.5M12 18l2.5 2.5"/></svg></button>
+      <button class="ic-btn" type="button" id="themeBtn" aria-label="Đổi giao diện sáng hoặc tối" title="Sáng / tối"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,11 @@
+---
+import Logo from './Logo.astro';
+import { NAV, SITE } from '../config.mjs';
+---
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div><Logo size={34} /><p>{SITE.slogan}</p></div>
+    <nav aria-label="Liên kết cuối trang">{NAV.map((n) => <a href={n.href}>{n.label}</a>)}</nav>
+  </div>
+  <p class="wrap foot-note">Truyện và nhân vật là sáng tác gốc của Bồng Toon. Tranh do AI vẽ theo kịch bản và bản mẫu nhân vật của nhóm. © {new Date().getFullYear()} {SITE.name}.</p>
+</footer>

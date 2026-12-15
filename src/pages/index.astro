@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import ChapterList from '../components/ChapterList.astro';
+import { SITE } from '../config.mjs';
+import { STORIES, chapUrl, asset } from '../data/index.js';
+const s = STORIES[0], cover = asset(`/truyen/${s.slug}/bia.webp`);
+---
+<Base page="home" title={`${SITE.name}: đọc truyện tranh cuộn dọc tiếng Việt`} description={SITE.description} image={cover || undefined}>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-txt">
+        <p class="kicker">Truyện nổi bật · {s.status}</p>
+        <h1>{s.title}</h1>
+        <p class="hero-tag">{s.tagline}</p>
+        <p class="hero-short">{s.short}</p>
+        <ul class="tags">{s.genres.map((g) => <li>{g}</li>)}<li class="tag-age">{s.age}</li></ul>
+        <div class="cta">
+          <a class="btn btn-main" href={chapUrl(s.slug, 1)} data-continue={s.slug} data-first={chapUrl(s.slug, 1)}>Đọc từ chương 1</a>
+          <a class="btn btn-line" href={`/truyen/${s.slug}/`}>Giới thiệu truyện</a>
+        </div>
+      </div>
+      <a class="hero-cover" href={`/truyen/${s.slug}/`} aria-label={`Trang truyện ${s.title}`}>
+        {cover ? <img src={cover} alt={`Bìa truyện ${s.title}: Vy đứng trên phong đao giữa trời Vân Đô`} width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}
+      </a>
+    </div>
+  </section>
+
+  <section class="sec" id="chuong">
+    <div class="wrap">
+      <div class="sec-head"><h2>Đọc trọn {s.chapters.length} chương</h2><p>Mỗi chương khoảng ba phút cuộn. Web tự nhớ chỗ bạn đang đọc dở.</p></div>
+      <ChapterList s={s} />
+    </div>
+  </section>
+
+  <section class="sec sec-soft" id="nhan-vat">
+    <div class="wrap">
+      <div class="sec-head"><h2>Gặp dàn nhân vật</h2><p>Năm con người và một con cáo gió, bị một phong thư kéo lên tầng chín Tháp Phong.</p></div>
+      <ul class="cast-row">
+        {s.cast.map((c) => { const im = asset(`/truyen/${s.slug}/nv/${c.id}.webp`); return (
+          <li><a href={`/truyen/${s.slug}/#nv-${c.id}`}><span class="cast-pic">{im ? <img src={im} alt={`Nhân vật ${c.name}`} width="300" height="400" loading="lazy"> : <b>{c.name[0]}</b>}</span><strong>{c.name}</strong><small>{c.role}</small></a></li>); })}
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap how">
+      <div class="sec-head"><h2>Đọc kiểu Bồng Toon</h2></div>
+      <ul class="how-list">
+        <li><b>Cuộn một mạch</b><span>Khung nối khung theo chiều dọc, không lật trang, không quảng cáo chen giữa.</span></li>
+        <li><b>Nhớ chỗ đọc dở</b><span>Tắt máy rồi mở lại vẫn về đúng khung. Không cần tạo tài khoản.</span></li>
+        <li><b>Chữ luôn nét</b><span>Lời thoại là chữ thật đặt trên tranh, phóng to thu nhỏ vẫn rõ dấu tiếng Việt.</span></li>
+      </ul>
+    </div>
+  </section>
+</Base>

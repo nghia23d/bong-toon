@@ -1,0 +1,14 @@
+---
+// Tủ truyện: truyện đã lưu và lịch sử đọc, lưu ngay trên máy người đọc (localStorage), không cần tài khoản.
+import Base from '../layouts/Base.astro';
+import { STORIES, chapUrl, asset } from '../data/index.js';
+const data = STORIES.map((s) => ({ slug: s.slug, title: s.title, tagline: s.tagline, cover: asset(`/truyen/${s.slug}/bia.webp`), url: `/truyen/${s.slug}/`, total: s.chapters.length, chaps: s.chapters.map((c) => ({ n: c.n, title: c.title, url: chapUrl(s.slug, c.n) })) }));
+---
+<Base page="tu" title="Tủ truyện của bạn" description="Truyện bạn đã lưu và chương đang đọc dở trên Bồng Toon. Lưu ngay trên máy, không cần tài khoản." noindex>
+  <section class="sec"><div class="wrap narrow">
+    <h1 class="h-page">Tủ truyện</h1>
+    <p class="prose">Truyện bạn lưu và chỗ đang đọc dở nằm ngay trên máy này. Đổi máy hoặc xóa dữ liệu trình duyệt thì tủ sẽ trống lại.</p>
+    <div id="shelf" data-stories={JSON.stringify(data)}><p class="note">Đang mở tủ…</p></div>
+    <noscript><p class="note">Tủ truyện cần bật JavaScript. Bạn vẫn đọc được mọi chương từ <a href="/">trang chủ</a>.</p></noscript>
+  </div></section>
+</Base>

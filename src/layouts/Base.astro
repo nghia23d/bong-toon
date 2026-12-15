@@ -1,0 +1,58 @@
+---
+// Khung chung mọi trang: thẻ SEO (tiêu đề, mô tả, canonical, ảnh chia sẻ, dữ liệu cấu trúc), header, footer, script.
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE } from '../config.mjs';
+import '@fontsource/baloo-2/700.css';
+import '@fontsource/baloo-2/800.css';
+import '@fontsource/be-vietnam-pro/400.css';
+import '@fontsource/be-vietnam-pro/600.css';
+import '@fontsource/be-vietnam-pro/700.css';
+import '@fontsource/patrick-hand/400.css'; // chữ trong bong bóng thoại
+import '@fontsource/bangers/400.css'; // chữ hiệu ứng (SFX)
+import '../styles/global.css';
+const { title, description = SITE.description, image = '/assets/og.jpg', page, type = 'website', ld = [], crumbs, reader = false, noindex = false } = Astro.props;
+const B = import.meta.env.BASE_URL.replace(/\/$/, '');
+const abs = (p) => new URL(p.startsWith('/') && !p.startsWith(B + '/') ? B + p : p, Astro.site);
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const full = page === 'home' ? title : `${title} | ${SITE.name}`;
+const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: abs('/').href, inLanguage: 'vi', description: SITE.description };
+const bc = crumbs && { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ name: 'Trang chủ', url: '/' }, ...crumbs].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: abs(c.url).href })) };
+---
+<!DOCTYPE html>
+<html lang="vi" data-base={B}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{full}</title>
+  <meta name="description" content={description}>
+  {noindex ? <meta name="robots" content="noindex"> : <link rel="canonical" href={canonical}>}
+  <meta name="theme-color" content="#FF6B5E">
+  <link rel="icon" href="/assets/logo.webp" type="image/webp">
+  <link rel="apple-touch-icon" href="/assets/logo-180.png">
+  <link rel="sitemap" href="/sitemap-index.xml">
+  <meta property="og:type" content={type}>
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content={SITE.name}>
+  <meta property="og:title" content={full}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={canonical}>
+  <meta property="og:image" content={abs(image)}>
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json" set:html={JSON.stringify(site)} />
+  {bc && <script type="application/ld+json" set:html={JSON.stringify(bc)} />}
+  {ld.map((x) => <script type="application/ld+json" set:html={JSON.stringify(x)} />)}
+  <script is:inline>
+    // Giao diện sáng là mặc định; chỉ tối khi người đọc tự bật. Đặt trước khi vẽ trang để không nháy.
+    (function (d) { d.classList.add('js'); try { if (localStorage.getItem('bt:theme') === 'toi') d.dataset.theme = 'toi'; if (localStorage.getItem('bt:tuyet') === '0') d.dataset.tuyet = '0'; } catch (e) {} })(document.documentElement);
+  </script>
+  <slot name="head" />
+</head>
+<body class={reader ? 'is-reader' : undefined}>
+  <Header page={page} />
+  <main id="main"><slot /></main>
+  <Footer />
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <script>import '../scripts/app.js';</script>
+</body>
+</html>

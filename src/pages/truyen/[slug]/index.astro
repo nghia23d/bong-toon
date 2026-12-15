@@ -1,0 +1,64 @@
+---
+// Trang truyện: bìa, mô tả ngắn và dài, thể loại, nút đọc, danh sách chương, bản mẫu nhân vật.
+import Base from '../../../layouts/Base.astro';
+import ChapterList from '../../../components/ChapterList.astro';
+import { SITE } from '../../../config.mjs';
+import { STORIES, chapUrl, asset } from '../../../data/index.js';
+export const getStaticPaths = () => STORIES.map((s) => ({ params: { slug: s.slug }, props: { s } }));
+const { s } = Astro.props, cover = asset(`/truyen/${s.slug}/bia.webp`), sheet = asset(`/truyen/${s.slug}/nv/sheet.webp`);
+const B = import.meta.env.BASE_URL.replace(/\/$/, ''), abs = (p) => new URL(B + p, Astro.site).href;
+const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.title, description: s.short, inLanguage: 'vi', genre: s.genres, url: abs(`/truyen/${s.slug}/`), ...(cover ? { image: abs(cover) } : {}), datePublished: s.published, author: { '@type': 'Organization', name: s.author }, publisher: { '@type': 'Organization', name: SITE.name }, numberOfEpisodes: s.chapters.length };
+---
+<Base page="truyen" type="article" title={`${s.title}: đọc truyện tranh trọn bộ ${s.chapters.length} chương`} description={`${s.short} Đọc miễn phí trọn bộ trên ${SITE.name}.`.slice(0, 158)} image={cover || undefined} ld={[ld]} crumbs={[{ name: s.title, url: `/truyen/${s.slug}/` }]}>
+  <section class="story-top">
+    <div class="wrap story-in">
+      <div class="story-cover">{cover ? <img src={cover} alt={`Bìa truyện ${s.title}`} width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}</div>
+      <div class="story-txt">
+        <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <span>{s.title}</span></nav>
+        <h1>{s.title}</h1>
+        <p class="hero-tag">{s.tagline}</p>
+        <ul class="tags">{s.genres.map((g) => <li>{g}</li>)}<li class="tag-age">{s.age}</li></ul>
+        <dl class="meta">
+          <div><dt>Tình trạng</dt><dd>{s.status}</dd></div>
+          <div><dt>Tác giả</dt><dd>{s.author}</dd></div>
+          <div><dt>Số chương</dt><dd>{s.chapters.length}</dd></div>
+        </dl>
+        <p class="story-short">{s.short}</p>
+        <div class="cta">
+          <a class="btn btn-main" href={chapUrl(s.slug, 1)} data-continue={s.slug} data-first={chapUrl(s.slug, 1)}>Đọc từ chương 1</a>
+          <button class="btn btn-line" type="button" data-save={s.slug} aria-pressed="false">Lưu vào tủ truyện</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="cot-truyen">
+    <div class="wrap narrow">
+      <h2>Cốt truyện</h2>
+      {s.long.map((p) => <p class="prose">{p}</p>)}
+      <p class="note">{s.art}.</p>
+    </div>
+  </section>
+
+  <section class="sec sec-soft" id="chuong">
+    <div class="wrap">
+      <div class="sec-head"><h2>Danh sách chương</h2><p>{s.chapters.length} chương, đọc theo thứ tự. Chương đã đọc có dấu tích.</p></div>
+      <ChapterList s={s} />
+    </div>
+  </section>
+
+  <section class="sec" id="nhan-vat">
+    <div class="wrap">
+      <div class="sec-head"><h2>Bản mẫu nhân vật</h2><p>Mỗi nhân vật có một bản mẫu cố định: ngoại hình, tính cách, điều họ muốn, điều họ sợ và cách họ nói. Mọi khung tranh và mọi câu thoại đều bám theo bản này.</p></div>
+      {sheet && <figure class="sheet"><img src={sheet} alt="Bản mẫu dàn nhân vật chính đứng cạnh nhau" width="1500" height="1000" loading="lazy"></figure>}
+      <ul class="cast">
+        {s.cast.map((c) => { const im = asset(`/truyen/${s.slug}/nv/${c.id}.webp`); return (
+          <li class="cast-card" id={`nv-${c.id}`}>
+            <span class="cast-pic">{im ? <img src={im} alt={`Bản mẫu nhân vật ${c.name}`} width="300" height="400" loading="lazy"> : <b>{c.name[0]}</b>}</span>
+            <div><h3>{c.name}</h3><p class="cast-role">{c.role}</p>
+              <dl><dt>Ngoại hình</dt><dd>{c.look}</dd><dt>Tính cách</dt><dd>{c.trait}</dd><dt>Muốn gì</dt><dd>{c.want}</dd><dt>Sợ gì</dt><dd>{c.fear}</dd><dt>Giọng nói</dt><dd>{c.voice}</dd></dl></div>
+          </li>); })}
+      </ul>
+    </div>
+  </section>
+</Base>
