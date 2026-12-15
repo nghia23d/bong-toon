@@ -80,3 +80,7 @@ Góp ý bỏ qua có lý do: "Số đó là của tôi" (ch5) giữ nguyên vì 
 - Khung điện thoại dùng chung ảnh: `ch01-p19` (máy của Vãn ban đêm), `ch06-p05` (ban ngày), `ch09-p08` (máy cũ). Vẽ kỹ 3 ảnh này.
 - Khung không thoại 38% (ch7, ch8 thấp nhất: 33%).
 - Tạo `src/data/huong-cuoi.js` và thêm vào `STORIES` khi có tranh.
+
+## Chấm của Claude (16/12/2026, sau khi vẽ chương 1–8)
+
+Cốt truyện + logic 8,5 · thoại 8,5 · móc cuối chương 8,5. Manh mối công bằng, twist ch9 tự hiện bằng chính các tin đã gửi. Sửa: 9.4 bỏ câu lặp của Giang. Soát vẽ chương 1–8: sửa khoảng 20 bong bóng sai người nói, 3 vùng cắt reuse trượt sang Vãn (ch3), thay ảnh điện thoại bệnh viện bằng ảnh ở nhà (3.18) cho mọi cảnh nhắn tin từ ch4.
