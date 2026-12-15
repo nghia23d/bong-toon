@@ -23,7 +23,7 @@ Dành cho: <thể loại, nguồn gốc Hàn/Trung/Nhật/Việt, độ tuổi>
 ## 7. SFX và giới hạn nội dung
 ```
 
-Mục 4–6 phải chép **y nguyên** vào `tools/ve-anh/khoi.mjs` (đó là bản máy đọc). Khi có từ 2 gói trở lên: tách thành `tools/ve-anh/goi/<tên>.mjs` và cho `khoi.mjs` chọn theo truyện.
+Mục 4–6 phải chép **y nguyên** vào `tools/ve-anh/goi/<tên gói>.mjs` (bản máy đọc: `ROLE`, `STYLE`, `MOOD`, `AVOID`, `MAU` = thư mục ảnh mẫu nét hoặc `null`). Truyện chọn gói qua `truyen.json → goi`.
 
 ## Gợi ý khởi đầu (chưa thử, phải vẽ thử 8 khung rồi mới chốt)
 

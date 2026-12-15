@@ -11,7 +11,7 @@
 
 ## Nhịp cuộn dọc
 
-- Khoảng 40% số khung không có thoại: để hình kể.
+- Khoảng 40% số khung không có thoại (khung chỉ có lời dẫn `narr` vẫn tính là không thoại): để hình kể.
 - Trước khoảnh khắc lớn: 1–2 khung im + khoảng trắng dài (`gap_after: "long"`).
 - Mỗi chương có ít nhất 1 khung poster và 1 nhịp hài (trừ chương bi kịch).
 - Hội thoại dài: cận A → cận B → hai người → phản ứng người thứ ba. Không quá 2 khung liền cùng góc máy.
@@ -31,12 +31,13 @@
 ]}
 ```
 
-- `mood`: A–E, định nghĩa trong gói thể loại. `position`: `fg` / `mid` / `bg`.
-- `type`: `say` thoại · `shout` hét (viền gai) · `yell` gào (khung méo) · `inner` nội tâm / câu chốt · `narr` lời dẫn.
+- `mood`: A–E, định nghĩa trong gói thể loại. `position`: `fg` (tiền cảnh) / `mid` hoặc `mg` (trung cảnh) / `bg` (hậu cảnh, nhỏ).
+- `hook` (tùy chọn, ở cấp chương): câu móc cuối chương, trang chủ hiện ở mục "Mới cập nhật". `group_with`, `inset_portrait`: chưa dùng, để `null`.
+- `type`: `say` thoại · `shout` hét (viền gai) · `yell` gào (khung méo) · `inner` nội tâm / câu chốt · `narr` lời dẫn · `sms` tin nhắn điện thoại (`x` < 50 = tin đến, xám, bên trái; `x` ≥ 50 = tin mình gửi, xanh, bên phải; xếp chồng giữa khung màn hình điện thoại được).
 - `narr` dạng `"Tên — vai trò"` tự hiện thành **thẻ tên** góc trên trái: dùng cho lần đầu mỗi nhân vật xuất hiện.
 - `x`, `y`: theo % khung. **`x` = vị trí ngang của người nói trong tranh** (đuôi bong bóng chỉ vào đó; web tự dịch thân bong bóng cho vừa khung). Viết trước khi vẽ thì chỉ là ước lượng: vẽ xong phải đối chiếu tranh và sửa lại. Bong bóng đặt ở dải trên (y ≈ 8–20) hoặc dải dưới (y ≈ 80–92); `narr` đặt y = 2 hoặc 98. Câu cùng hàng bị đè thì web tự tách (`src/scripts/bubbles.js`), nhưng vẫn nên đặt so le.
 - `gap_after`: `short` cùng cảnh · `mid` đổi góc · `long` thời gian trôi / chuyển cảnh.
-- `reuse`: `{ "from": "ch01-p05", "crop": [x, y, w, h] }` theo %, không vẽ ảnh mới.
+- `reuse`: `{ "from": "ch01-p05", "crop": [x, y, w, h] }` theo %, không vẽ ảnh mới. `from` được trỏ sang **chương trước** nhưng phải là khung có ảnh vẽ thật (không trỏ vào một khung reuse khác).
 - Prompt vẽ được ghép tự động từ các trường này. **Không ai viết prompt vẽ tay.**
 
 ## Lời thoại

@@ -7,7 +7,8 @@ const n = +process.argv[2], pad = (x) => String(x).padStart(2, '0'), dir = `${R 
 const S = JSON.parse(readFileSync(`${dir}/script.json`, 'utf8'));
 const todo = S.panels.filter((p, i) => !p.reuse && !existsSync(`${dir}/out/${pad(i + 1)}.png`));
 const CLEAN = 'Keep the image clean and readable: large simple shapes, only the details that matter, a simple uncluttered background; one clear focal point.';
-const who = (c) => { const b = BIBLE[c.id]; if (!b) return c.id; const v = c.version !== 'default' ? ` VERSION ${c.version}: ${b.versions[c.version]}.` : ''; return `${c.position === 'fg' ? 'foreground' : c.position === 'bg' ? 'background, small' : 'mid-ground'}: ${b.appearance_en}${v}${c.expression && c.expression !== '-' ? ` Expression: ${c.expression.replace(/\.$/, '')}.` : ''}`; };
+// versions trong bible = "chX-Y: mô tả trang phục": bỏ phần chương, chỉ đưa mô tả vào prompt
+const who = (c) => { const b = BIBLE[c.id]; if (!b) return c.id; const vt = (b.versions?.[c.version] || '').replace(/^[^:]*\bch[\d\s,\-–]*[^:]*:\s*|^(ch[\d\s,\-–]+|flashback[^:]*)$/i, '').trim(); const v = vt ? ` OUTFIT (${c.version}): ${vt.replace(/\.$/, '')}.` : ''; return `${c.position === 'fg' ? 'foreground' : c.position === 'bg' ? 'background, small' : 'mid-ground'}: ${b.appearance_en}${v}${c.expression && c.expression !== '-' ? ` Expression: ${c.expression.replace(/\.$/, '')}.` : ''}`; };
 const used = [...new Set(todo.map((p) => p.mood))];
 const panel = (p) => { const i = S.panels.indexOf(p) + 1, tech = p.technique && WORLD.techniques[p.technique];
   return `### Panel ${pad(i)} → ${dir}/out/${pad(i)}.png · MOOD ${p.mood}

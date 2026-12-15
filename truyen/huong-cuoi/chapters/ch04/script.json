@@ -1,0 +1,1035 @@
+{
+ "n": 4,
+ "title": "Bàn cạnh cửa sổ",
+ "hook": "Người nhắn tin biết công thức chỉ Vãn biết. Cô nhắn lại: \"Mai tôi sẽ tới tìm anh. Đừng trốn nữa.\"",
+ "panels": [
+  {
+   "id": "ch04-p01",
+   "mood": "A",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "medium two-shot, side view across the table",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "guarded, arms on the table"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "calm"
+    }
+   ],
+   "action_en": "VAN and LUC facing each other at the window table, a gap of marble between them",
+   "background_en": "glass tower blurred through the window",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Anh hẹn tôi ra đây?",
+     "x": 25,
+     "y": 12
+    },
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Thứ Năm nào tôi cũng ngồi đây.",
+     "x": 75,
+     "y": 50
+    },
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Một mình?",
+     "x": 25,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch04-p02",
+   "mood": "A",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "crop of ch03-p23",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "startled"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "calm, almost gentle"
+    }
+   ],
+   "action_en": "reuse crop of ch03-p23: LUC looking out the window",
+   "background_en": "café window light, glass tower behind",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Tuần này thì một mình.",
+     "x": 65,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch03-p23",
+    "crop": [
+     35,
+     0,
+     65,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p03",
+   "mood": "C",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "close-up on the table",
+   "group_with": null,
+   "cast": [],
+   "action_en": "a waiter's hand setting down a tall iced milk coffee with a fresh orange slice on the rim in front of VAN's place; LUC's black coffee already there",
+   "background_en": "marble, morning light",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch04-p04",
+   "mood": "A",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "crop of ch04-p01",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "guarded, arms on the table"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "calm"
+    }
+   ],
+   "action_en": "reuse crop of ch04-p01: VAN staring at the drink, then at him",
+   "background_en": "glass tower blurred through the window",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Sao anh biết tôi uống kiểu này?",
+     "x": 30,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch04-p01",
+    "crop": [
+     0,
+     0,
+     55,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p05",
+   "mood": "A",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "crop of ch03-p23",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "startled"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "calm, almost gentle"
+    }
+   ],
+   "action_en": "reuse crop of ch03-p23: LUC answering plainly",
+   "background_en": "café window light, glass tower behind",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Cô nói với tôi.",
+     "x": 60,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch03-p23",
+    "crop": [
+     30,
+     0,
+     70,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p06",
+   "mood": "A",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "crop of ch04-p01",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "guarded, arms on the table"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "calm"
+    }
+   ],
+   "action_en": "reuse crop of ch04-p01: VAN leaning in",
+   "background_en": "glass tower blurred through the window",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Khi nào?",
+     "x": 30,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch04-p01",
+    "crop": [
+     0,
+     10,
+     55,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p07",
+   "mood": "A",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "looking down, silent"
+    }
+   ],
+   "action_en": "LUC glancing down at the cheap black digital watch on his left wrist instead of answering",
+   "background_en": "soft blurred window",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch04-p08",
+   "mood": "A",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "close-up, under the table",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "thinking hard"
+    }
+   ],
+   "action_en": "VAN's hands under the table holding her white phone, thumb hovering over the chat with the unknown number",
+   "background_en": "shadow under the marble table",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "inner",
+     "text": "Nếu là anh ta nhắn, sao không nói thẳng?",
+     "x": 50,
+     "y": 12
+    },
+    {
+     "who": "van",
+     "type": "inner",
+     "text": "Nếu không phải, tôi không nên để lộ.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch04-p09",
+   "mood": "A",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "crop of ch04-p01",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "guarded, arms on the table"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "calm"
+    }
+   ],
+   "action_en": "reuse crop of ch04-p01: VAN putting the phone away, businesslike",
+   "background_en": "glass tower blurred through the window",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Anh muốn gì ở Vãn Hương?",
+     "x": 30,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch04-p01",
+    "crop": [
+     0,
+     0,
+     60,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p10",
+   "mood": "A",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "close-up, eye level, softer light",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "quiet, sincere"
+    }
+   ],
+   "action_en": "LUC meeting her eyes directly for the first time, the frown line easing a little",
+   "background_en": "warm window glow",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Muốn giữ lại mùi hương của mẹ cô.",
+     "x": 60,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch04-p11",
+   "mood": "B",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "medium two-shot, comic",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "laughing out loud"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "sneezing, eyes watering"
+    }
+   ],
+   "action_en": "a passing girl with a big flower bouquet brushes by their table; LUC sneezing into his elbow; VAN bursting into laughter, a hand over her mouth",
+   "background_en": "pastel background with sparkles",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "hắt xì",
+     "size": "M",
+     "x": 70,
+     "y": 30,
+     "rotate": 10
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch04-p12",
+   "mood": "B",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "crop of ch04-p11",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "laughing out loud"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "sneezing, eyes watering"
+    }
+   ],
+   "action_en": "reuse crop of ch04-p11: VAN still laughing",
+   "background_en": "pastel background with sparkles",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Chủ tịch Lục Thị sợ hoa?",
+     "x": 30,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch04-p11",
+    "crop": [
+     0,
+     10,
+     55,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p13",
+   "mood": "B",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "crop of ch04-p11",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "laughing out loud"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "sneezing, eyes watering"
+    }
+   ],
+   "action_en": "reuse crop of ch04-p11: LUC wiping his nose with dignity",
+   "background_en": "pastel background with sparkles",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Dị ứng. Không phải sợ.",
+     "x": 65,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch04-p11",
+    "crop": [
+     45,
+     0,
+     55,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p14",
+   "mood": "B",
+   "place": "tiem",
+   "scene_tint": "soft amber afternoon",
+   "shot": "medium close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "man",
+     "version": "default",
+     "position": "fg",
+     "expression": "excited, phone to ear"
+    }
+   ],
+   "action_en": "MAN behind the boutique counter with the phone pressed to her ear, other hand waving, milk tea toppled",
+   "background_en": "amber shelves",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Điện thoại Vãn đổ chuông. Mạn gọi.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "man",
+     "type": "shout",
+     "text": "Chị ơi! Em dò cái số nhắn tin cho chị trên ứng dụng chuyển khoản rồi!",
+     "x": 40,
+     "y": 30
+    },
+    {
+     "who": "man",
+     "type": "shout",
+     "text": "Tên hiện ra là: Công ty Lục Thị!",
+     "x": 40,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch04-p15",
+   "mood": "A",
+   "place": "ca-phe",
+   "scene_tint": "fresh morning light",
+   "shot": "crop of ch04-p01",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "guarded, arms on the table"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "calm"
+    }
+   ],
+   "action_en": "reuse crop of ch04-p01: VAN with the phone at her ear, staring across the table at LUC, who sips his coffee",
+   "background_en": "glass tower blurred through the window",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch04-p01",
+    "crop": [
+     0,
+     0,
+     100,
+     100
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p16",
+   "mood": "C",
+   "place": "duong-mua",
+   "scene_tint": "rainy blue dusk",
+   "shot": "medium, street level in the rain",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "mid",
+     "expression": "surprised"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "neutral"
+    }
+   ],
+   "action_en": "LUC holding a big black umbrella tilted entirely over VAN as they walk to a black sedan; his own right shoulder soaked dark",
+   "background_en": "rainy blue dusk, wet reflections",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch04-p17",
+   "mood": "C",
+   "place": "duong-mua",
+   "scene_tint": "rainy blue dusk",
+   "shot": "crop of ch04-p16",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "mid",
+     "expression": "surprised"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "neutral"
+    }
+   ],
+   "action_en": "reuse crop of ch04-p16: LUC's soaked shoulder and calm face",
+   "background_en": "rainy blue dusk, wet reflections",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Vai anh ướt hết rồi.",
+     "x": 30,
+     "y": 12
+    },
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Không sao.",
+     "x": 70,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch04-p16",
+    "crop": [
+     50,
+     0,
+     50,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p18",
+   "mood": "E",
+   "place": "duong-mua",
+   "scene_tint": "rainy blue dusk",
+   "shot": "medium, soft dreamy blur",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "mid",
+     "expression": "laughing"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "soft smile"
+    }
+   ],
+   "action_en": "memory flash: the same black umbrella in the rain, VAN laughing and leaning on LUC's arm, both blurred into the light",
+   "background_en": "faded sepia-lilac rain",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch04-p19",
+   "mood": "C",
+   "place": "duong-mua",
+   "scene_tint": "rainy blue dusk",
+   "shot": "crop of ch04-p16",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "mid",
+     "expression": "surprised"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "neutral"
+    }
+   ],
+   "action_en": "reuse crop of ch04-p16: at the car door",
+   "background_en": "rainy blue dusk, wet reflections",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "inner",
+     "text": "Mùi tuyết tùng gặp mưa. Tôi từng ngửi thấy mùi này.",
+     "x": 30,
+     "y": 12
+    },
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Thứ Ba, tôi sẽ có mặt ở cuộc họp.",
+     "x": 70,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch04-p16",
+    "crop": [
+     0,
+     10,
+     100,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p20",
+   "mood": "A",
+   "place": "can-ho",
+   "scene_tint": "warm evening beige",
+   "shot": "medium two-shot, from the doorway",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "wary, wet hair"
+    },
+    {
+     "id": "giang",
+     "version": "default",
+     "position": "mid",
+     "expression": "thin smile, arms folded"
+    }
+   ],
+   "action_en": "evening: GIANG waiting at the kitchen island beside the cream tea set, arms folded, smile thin; VAN just coming in, shaking rain off",
+   "background_en": "warm beige light, city lights behind the balcony glass",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "giang",
+     "type": "say",
+     "text": "Em đi đâu cả buổi sáng?",
+     "x": 70,
+     "y": 12
+    },
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Đi uống cà phê.",
+     "x": 25,
+     "y": 50
+    },
+    {
+     "who": "giang",
+     "type": "say",
+     "text": "Với Lục tổng?",
+     "x": 70,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch04-p21",
+   "mood": "A",
+   "place": "can-ho",
+   "scene_tint": "warm evening beige",
+   "shot": "crop of ch04-p20",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "wary, wet hair"
+    },
+    {
+     "id": "giang",
+     "version": "default",
+     "position": "mid",
+     "expression": "thin smile, arms folded"
+    }
+   ],
+   "action_en": "reuse crop of ch04-p20: VAN turning sharply; GIANG unbothered",
+   "background_en": "warm beige light, city lights behind the balcony glass",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Anh cho người theo em?",
+     "x": 25,
+     "y": 12
+    },
+    {
+     "who": "giang",
+     "type": "say",
+     "text": "Anh chỉ lo cho em thôi. Ngoan, đừng giận anh nhé.",
+     "x": 70,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch04-p20",
+    "crop": [
+     0,
+     0,
+     100,
+     80
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p22",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "dark night blue with a cold phone glow",
+   "shot": "crop of ch01-p19",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "bg",
+     "expression": "squinting"
+    }
+   ],
+   "action_en": "reuse crop of ch01-p19: night, the phone on the sofa lighting up",
+   "background_en": "dark room",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "23 giờ 11.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "nguoila",
+     "type": "sms",
+     "text": "Hương giữa của \"Vãn\" thiếu vỏ cam đắng.",
+     "x": 20,
+     "y": 45
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch01-p19",
+    "crop": [
+     0,
+     5,
+     100,
+     80
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch04-p23",
+   "mood": "C",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "close-up, side light",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "breathless, eyes wide"
+    }
+   ],
+   "action_en": "late night: VAN letting drops of bitter orange oil fall from a pipette into a small beaker, then lifting a blotter strip to her nose; warm glowing particles rising from it",
+   "background_en": "dark studio, one lamp",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch04-p24",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "dark night blue with a cold phone glow",
+   "shot": "crop of ch01-p19",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "bg",
+     "expression": "squinting"
+    }
+   ],
+   "action_en": "reuse crop of ch01-p19: VAN typing slowly",
+   "background_en": "dark room",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "inner",
+     "text": "Mấy hôm nay tôi thử mãi không ra hương giữa. Sao người này biết lời giải?",
+     "x": 50,
+     "y": 12
+    },
+    {
+     "who": "van",
+     "type": "inner",
+     "text": "Trừ khi... người đó từng ngồi cạnh tôi những đêm pha hương.",
+     "x": 50,
+     "y": 30
+    },
+    {
+     "who": "van",
+     "type": "sms",
+     "text": "Mai tôi sẽ tới tìm anh. Đừng trốn nữa.",
+     "x": 78,
+     "y": 62
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch01-p19",
+    "crop": [
+     10,
+     10,
+     80,
+     80
+    ]
+   },
+   "image": null
+  }
+ ]
+}

@@ -1,0 +1,937 @@
+{
+ "n": 6,
+ "title": "Hương giữa",
+ "hook": "Tin nhắn tới lúc cả hai tay Lục đều đang ở trước mặt Vãn. \"Không phải anh. Vậy ai đang nhắn cho tôi?\"",
+ "panels": [
+  {
+   "id": "ch06-p01",
+   "mood": "C",
+   "place": "can-ho",
+   "scene_tint": "soft morning light",
+   "shot": "medium two-shot at the breakfast table",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "distracted"
+    },
+    {
+     "id": "giang",
+     "version": "default",
+     "position": "mid",
+     "expression": "sweet smile, serving"
+    }
+   ],
+   "action_en": "GIANG in his cream cardigan setting a plate of toast in front of VAN, leaning close with a sweet smile",
+   "background_en": "bright apartment, balcony glass",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Sáng thứ Bảy.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "giang",
+     "type": "say",
+     "text": "Họp xong, mình đi biển nghỉ vài hôm nhé.",
+     "x": 70,
+     "y": 12
+    },
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Ừ.",
+     "x": 30,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch06-p02",
+   "mood": "A",
+   "place": "can-ho",
+   "scene_tint": "soft morning light",
+   "shot": "extreme close-up, top-down",
+   "group_with": null,
+   "cast": [],
+   "action_en": "two cups on the table, VAN's and GIANG's, turned so both handles point in exactly the same direction, perfectly parallel, a teaspoon set straight between them",
+   "background_en": "morning light, cold edges",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch06-p03",
+   "mood": "B",
+   "place": "xuong",
+   "scene_tint": "warm lamplight amber",
+   "shot": "medium two-shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "mid",
+     "expression": "flustered"
+    },
+    {
+     "id": "man",
+     "version": "default",
+     "position": "fg",
+     "expression": "sniffing a blotter strip, face scrunched"
+    }
+   ],
+   "action_en": "afternoon: MAN holding a blotter strip under her nose with a dramatic grimace; VAN beside her at the workbench, caught off guard",
+   "background_en": "warm studio light",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "man",
+     "type": "say",
+     "text": "Chị pha cho ai mà hương cuối toàn tuyết tùng vậy?",
+     "x": 30,
+     "y": 12
+    },
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Cho... chính chị.",
+     "x": 70,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch06-p04",
+   "mood": "B",
+   "place": "xuong",
+   "scene_tint": "warm lamplight amber",
+   "shot": "crop of ch06-p03",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "mid",
+     "expression": "flustered"
+    },
+    {
+     "id": "man",
+     "version": "default",
+     "position": "fg",
+     "expression": "sniffing a blotter strip, face scrunched"
+    }
+   ],
+   "action_en": "reuse crop of ch06-p03: MAN with a slow, smug grin",
+   "background_en": "warm studio light",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch06-p03",
+    "crop": [
+     0,
+     0,
+     60,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch06-p05",
+   "mood": "C",
+   "place": "xuong",
+   "scene_tint": "warm lamplight amber",
+   "shot": "close-up over VAN's shoulder",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "hesitant, biting her lip"
+    },
+    {
+     "id": "man",
+     "version": "default",
+     "position": "bg",
+     "expression": "peeking"
+    }
+   ],
+   "action_en": "VAN's hand holding the white phone in daylight, the screen showing blurred chat bubbles; MAN peeking over her shoulder",
+   "background_en": "blurred studio",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Vãn nhắn vào số riêng trên danh thiếp của Lục.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "van",
+     "type": "sms",
+     "text": "Tối nay anh rảnh không? Tôi cần một cái mũi không dị ứng gỗ.",
+     "x": 78,
+     "y": 30
+    },
+    {
+     "who": "luc",
+     "type": "sms",
+     "text": "Tôi tới.",
+     "x": 22,
+     "y": 52
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch06-p06",
+   "mood": "B",
+   "place": "xuong",
+   "scene_tint": "warm lamplight amber",
+   "shot": "crop of ch06-p05",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "hesitant, biting her lip"
+    },
+    {
+     "id": "man",
+     "version": "default",
+     "position": "bg",
+     "expression": "peeking"
+    }
+   ],
+   "action_en": "reuse crop of ch06-p05: MAN gasping",
+   "background_en": "blurred studio",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "man",
+     "type": "say",
+     "text": "Trả lời sau mười giây! Còn số kia, chị hỏi mãi chẳng thấy trả lời!",
+     "x": 60,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch06-p05",
+    "crop": [
+     50,
+     0,
+     50,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch06-p07",
+   "mood": "B",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "medium, top of the stairs",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "taking off his coat"
+    },
+    {
+     "id": "man",
+     "version": "default",
+     "position": "fg",
+     "expression": "flustered, grabbing her bag"
+    }
+   ],
+   "action_en": "night: LUC at the top of the stairs taking off his long charcoal coat for the first time, navy turtleneck underneath; MAN scrambling past him with her bag and milk tea",
+   "background_en": "warm lamp, dark beams",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "man",
+     "type": "say",
+     "text": "Em... em về trước! Hai người pha hương vui vẻ!",
+     "x": 30,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch06-p08",
+   "mood": "C",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "medium two-shot at the workbench",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "reaching"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "calm"
+    }
+   ],
+   "action_en": "VAN reaching toward a shelf of tiny bottles; LUC, without looking, already holding out the exact small bottle she wants",
+   "background_en": "warm lamplight, beakers glowing",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch06-p09",
+   "mood": "C",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "crop of ch06-p08",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "reaching"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "calm"
+    }
+   ],
+   "action_en": "reuse crop of ch06-p08: VAN turning, surprised",
+   "background_en": "warm lamplight, beakers glowing",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Sao anh biết tôi cần lọ này?",
+     "x": 30,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch06-p08",
+    "crop": [
+     0,
+     0,
+     60,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch06-p10",
+   "mood": "C",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "close-up, warm side light",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "quiet, unguarded"
+    }
+   ],
+   "action_en": "LUC leaning on the workbench, looking at the bottles instead of at her",
+   "background_en": "soft lamplight, bokeh",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Tôi từng ngồi đây xem cô làm.",
+     "x": 60,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch06-p11",
+   "mood": "C",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "crop of ch06-p08",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "reaching"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "calm"
+    }
+   ],
+   "action_en": "reuse crop of ch06-p08: VAN, sharp",
+   "background_en": "warm lamplight, beakers glowing",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "\"Từng\"?",
+     "x": 30,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch06-p08",
+    "crop": [
+     0,
+     10,
+     55,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch06-p12",
+   "mood": "C",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "crop of ch06-p10",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "quiet, unguarded"
+    }
+   ],
+   "action_en": "reuse crop of ch06-p10: LUC silent, looking away",
+   "background_en": "soft lamplight, bokeh",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch06-p10",
+    "crop": [
+     20,
+     0,
+     70,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch06-p13",
+   "mood": "C",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "close-up, side view",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "eyes closed, calm"
+    }
+   ],
+   "action_en": "VAN spraying the finished perfume from the square bottle with the olive-green stopper onto the inside of her wrist, a fine mist sparkling in the lamplight",
+   "background_en": "dark studio, warm glow",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch06-p14",
+   "mood": "C",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "close two-shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "holding her breath"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "eyes closed, breathing in"
+    }
+   ],
+   "action_en": "LUC gently holding VAN's wrist below his nose, eyes closed; VAN watching his face",
+   "background_en": "warm golden lamplight, floating particles",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Tuyết tùng.",
+     "x": 70,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch06-p15",
+   "mood": "C",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "crop of ch06-p14",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "holding her breath"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "eyes closed, breathing in"
+    }
+   ],
+   "action_en": "reuse crop of ch06-p14: VAN, soft and confused",
+   "background_en": "warm golden lamplight, floating particles",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Tôi chưa từng thích tuyết tùng. Vậy mà tôi lại chọn nó.",
+     "x": 30,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch06-p14",
+    "crop": [
+     0,
+     10,
+     60,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch06-p16",
+   "mood": "C",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "extreme close-up, profile",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "eyes half closed"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "leaning in"
+    }
+   ],
+   "action_en": "their faces almost touching, foreheads an inch apart, his hand still around her wrist",
+   "background_en": "warm bloom, bokeh",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "thịch",
+     "size": "M",
+     "x": 50,
+     "y": 20,
+     "rotate": 0
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch06-p17",
+   "mood": "C",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "crop of ch06-p16",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "eyes half closed"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "leaning in"
+    }
+   ],
+   "action_en": "reuse crop of ch06-p16: LUC's lips, a whisper",
+   "background_en": "warm bloom, bokeh",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Vãn.",
+     "x": 60,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch06-p16",
+    "crop": [
+     45,
+     20,
+     55,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch06-p18",
+   "mood": "A",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "medium, slightly high angle",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "startled"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "startled"
+    }
+   ],
+   "action_en": "both turning their heads toward the workbench where VAN's white phone lights up and buzzes between the beakers",
+   "background_en": "warm lamp suddenly cut by blue screen light",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "23 giờ 11.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [
+    {
+     "text": "rè rè",
+     "size": "M",
+     "x": 50,
+     "y": 70,
+     "rotate": 0
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch06-p19",
+   "mood": "A",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "extreme close-up, top-down on the workbench",
+   "group_with": null,
+   "cast": [],
+   "action_en": "LUC's left hand around VAN's wrist, his bandaged right hand flat on the workbench; his own black phone lies face-down and dark beside a beaker; VAN's white phone glowing",
+   "background_en": "dark wood, blue glow",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch06-p20",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "dark night blue with a cold phone glow",
+   "shot": "crop of ch01-p19",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "bg",
+     "expression": "squinting"
+    }
+   ],
+   "action_en": "reuse crop of ch01-p19: the glowing message",
+   "background_en": "dark room",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "nguoila",
+     "type": "sms",
+     "text": "Bằng chứng ở chỗ mẹ cất hương quý nhất.",
+     "x": 20,
+     "y": 50
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch01-p19",
+    "crop": [
+     5,
+     10,
+     90,
+     75
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch06-p21",
+   "mood": "A",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "crop of ch06-p14",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "fg",
+     "expression": "holding her breath"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "eyes closed, breathing in"
+    }
+   ],
+   "action_en": "reuse crop of ch06-p14: VAN looking down at his hands, then up at him",
+   "background_en": "warm golden lamplight, floating particles",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "inner",
+     "text": "Hai tay anh ấy đều ở đây.",
+     "x": 30,
+     "y": 12
+    },
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Hay anh nhờ người khác gửi?",
+     "x": 30,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch06-p14",
+    "crop": [
+     0,
+     0,
+     60,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch06-p22",
+   "mood": "A",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "crop of ch06-p10",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "quiet, unguarded"
+    }
+   ],
+   "action_en": "reuse crop of ch06-p10: LUC meeting her eyes",
+   "background_en": "soft lamplight, bokeh",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Không. Tôi chưa từng gửi tin nào cho cô từ số đó.",
+     "x": 60,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch06-p10",
+    "crop": [
+     0,
+     0,
+     100,
+     100
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch06-p23",
+   "mood": "A",
+   "place": "xuong",
+   "scene_tint": "lamplight in a dark night studio",
+   "shot": "wide, the lamp between them",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "default",
+     "position": "mid",
+     "expression": "stepping back, pale"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "still"
+    }
+   ],
+   "action_en": "VAN stepping back from LUC, the desk lamp between them throwing long shadows on the beams; the perfume organ dark behind",
+   "background_en": "cold blue screen light mixing with warm lamp",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Không phải anh.",
+     "x": 30,
+     "y": 12
+    },
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Vậy thì ai đang nhắn cho tôi?",
+     "x": 30,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": null
+  }
+ ]
+}

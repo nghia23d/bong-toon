@@ -1,0 +1,989 @@
+{
+ "n": 2,
+ "title": "Mùi tuyết tùng",
+ "hook": "Giang đưa giấy ủy quyền cho Vãn ký; cô xin đọc trước, và nụ cười của anh khựng lại.",
+ "panels": [
+  {
+   "id": "ch02-p01",
+   "mood": "B",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "medium, eye level",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "mid",
+     "expression": "calm, mischievous"
+    },
+    {
+     "id": "man",
+     "version": "default",
+     "position": "fg",
+     "expression": "gasping"
+    }
+   ],
+   "action_en": "VAN calmly pouring the leftover tea from the cream thermos into the potted pothos plant; MAN in a chair with her milk tea, mouth open in shock",
+   "background_en": "bright morning window",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Sáng hôm sau.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p02",
+   "mood": "B",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "crop of ch02-p01",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "mid",
+     "expression": "calm, mischievous"
+    },
+    {
+     "id": "man",
+     "version": "default",
+     "position": "fg",
+     "expression": "gasping"
+    }
+   ],
+   "action_en": "reuse crop of ch02-p01: MAN pointing, scandalized",
+   "background_en": "bright morning window",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "man",
+     "type": "say",
+     "text": "Chị nghe lời cái tin nhắn lạ đó thật à?",
+     "x": 35,
+     "y": 12
+    },
+    {
+     "who": "man",
+     "type": "say",
+     "text": "Hỏi gì cũng không thèm trả lời. Kiêu ghê!",
+     "x": 40,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch02-p01",
+    "crop": [
+     0,
+     15,
+     55,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch02-p03",
+   "mood": "B",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "crop of ch02-p01",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "mid",
+     "expression": "calm, mischievous"
+    },
+    {
+     "id": "man",
+     "version": "default",
+     "position": "fg",
+     "expression": "gasping"
+    }
+   ],
+   "action_en": "reuse crop of ch02-p01: VAN shrugging",
+   "background_en": "bright morning window",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Người này đâu xin tiền. Chỉ dặn chị cẩn thận.",
+     "x": 60,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch02-p01",
+    "crop": [
+     40,
+     0,
+     60,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch02-p04",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "full shot, low angle from inside the room",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "deadpan, still"
+    }
+   ],
+   "action_en": "the door swinging open: LUC standing in the doorway, very tall, long charcoal overcoat open, hands in pockets, filling the frame; everyone looks small",
+   "background_en": "corridor light behind him like a rim",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Lục Cảnh Thâm — chủ tịch tập đoàn Lục Thị",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p05",
+   "mood": "B",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "medium, slightly comic angle",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "sneezing, eyes squeezed"
+    },
+    {
+     "id": "man",
+     "version": "default",
+     "position": "bg",
+     "expression": "startled, sweat drop"
+    }
+   ],
+   "action_en": "LUC passing a vase of white lilies on the table and sneezing hard into his elbow, his deadpan dignity broken; MAN jumping in her chair",
+   "background_en": "pastel background with small sparkles",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "hắt xì",
+     "size": "M",
+     "x": 30,
+     "y": 30,
+     "rotate": -10
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p06",
+   "mood": "B",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "crop of ch02-p04",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "deadpan, still"
+    }
+   ],
+   "action_en": "reuse crop of ch02-p04: MAN off to the side hurrying the lilies away, whispering",
+   "background_en": "corridor light behind him like a rim",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "man",
+     "type": "say",
+     "text": "Ông chủ tịch mặt lạnh... hắt xì cũng đẹp trai.",
+     "x": 30,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch02-p04",
+    "crop": [
+     0,
+     40,
+     40,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch02-p07",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "close-up, slightly low angle",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "flat, serious"
+    }
+   ],
+   "action_en": "LUC standing by the bed, chin down, faint frown line, coat collar up, setting a plain black business card on the bedside table",
+   "background_en": "blurred window light, cool tones",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Tô tiểu thư. Lục Thị đang giữ khoản nợ của Vãn Hương.",
+     "x": 60,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p08",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "medium close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "fg",
+     "expression": "sharp, arms folded"
+    }
+   ],
+   "action_en": "VAN sitting up in bed with arms folded, chin raised, eyes narrowed at him",
+   "background_en": "white sheets, cool window light",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Nghe nói anh muốn nuốt Vãn Hương.",
+     "x": 40,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p09",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "crop of ch02-p07",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "flat, serious"
+    }
+   ],
+   "action_en": "reuse crop of ch02-p07: LUC unmoved",
+   "background_en": "blurred window light, cool tones",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Tôi muốn cô đừng ký bán nó.",
+     "x": 55,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch02-p07",
+    "crop": [
+     15,
+     10,
+     80,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch02-p10",
+   "mood": "C",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "medium two-shot, side view",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "fg",
+     "expression": "eyes closed, sniffing curiously"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "frozen stiff, ears pink"
+    }
+   ],
+   "action_en": "VAN leaning far out of the bed toward LUC, nose almost at his coat collar, openly sniffing him; LUC frozen like a statue",
+   "background_en": "soft warm light, faint sparkles",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "inner",
+     "text": "Tuyết tùng. Và mùi mưa.",
+     "x": 30,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p11",
+   "mood": "C",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "crop of ch02-p10",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "fg",
+     "expression": "eyes closed, sniffing curiously"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "frozen stiff, ears pink"
+    }
+   ],
+   "action_en": "reuse crop of ch02-p10: LUC's face, startled softness",
+   "background_en": "soft warm light, faint sparkles",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Cô vẫn ngửi người như vậy.",
+     "x": 60,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch02-p10",
+    "crop": [
+     45,
+     0,
+     55,
+     55
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch02-p12",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "crop of ch02-p08",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "fg",
+     "expression": "sharp, arms folded"
+    }
+   ],
+   "action_en": "reuse crop of ch02-p08: VAN suspicious",
+   "background_en": "white sheets, cool window light",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "\"Vẫn\"? Chúng ta quen nhau à?",
+     "x": 40,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch02-p08",
+    "crop": [
+     0,
+     0,
+     80,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch02-p13",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "crop of ch02-p07",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "flat, serious"
+    }
+   ],
+   "action_en": "reuse crop of ch02-p07: LUC's eyes, silent",
+   "background_en": "blurred window light, cool tones",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch02-p07",
+    "crop": [
+     25,
+     15,
+     55,
+     45
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch02-p14",
+   "mood": "B",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "close-up on hands",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "neutral"
+    }
+   ],
+   "action_en": "LUC's large right hand resting on the white bed rail, a thin bandage across the back of the hand; VAN's small hand with the red string bracelet pointing at it",
+   "background_en": "white sheets",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Tay anh bị sao vậy?",
+     "x": 30,
+     "y": 12
+    },
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Mảnh chai.",
+     "x": 70,
+     "y": 50
+    },
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Hôm tôi ngã... anh có ở cầu thang không?",
+     "x": 30,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p15",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "crop of ch02-p07",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "flat, serious"
+    }
+   ],
+   "action_en": "reuse crop of ch02-p07: LUC answering without blinking",
+   "background_en": "blurred window light, cool tones",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Có.",
+     "x": 55,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch02-p07",
+    "crop": [
+     15,
+     0,
+     70,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch02-p16",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "medium three-shot, from the door",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "bg",
+     "expression": "tense"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "cold"
+    },
+    {
+     "id": "giang",
+     "version": "default",
+     "position": "fg",
+     "expression": "polite tight smile, holding the thermos"
+    }
+   ],
+   "action_en": "GIANG stepping in with the cream thermos, smiling with his mouth only, placing himself between LUC and the bed",
+   "background_en": "hospital room, cold light",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "giang",
+     "type": "say",
+     "text": "Lục tổng. Vợ sắp cưới của tôi cần nghỉ ngơi.",
+     "x": 30,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p17",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "medium, LUC at the door, half turned back over his shoulder",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "fg",
+     "expression": "hesitant for a moment"
+    }
+   ],
+   "action_en": "LUC pausing at the doorway, one hand on the frame, looking back at VAN",
+   "background_en": "corridor light",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Thứ Ba tới họp hội đồng. Đừng ký bán Vãn Hương.",
+     "x": 60,
+     "y": 12
+    },
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "Vãn...",
+     "x": 60,
+     "y": 50
+    },
+    {
+     "who": "luc",
+     "type": "say",
+     "text": "...Tô tiểu thư. Tôi không nói dối cô.",
+     "x": 60,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p18",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "extreme close-up on a tray",
+   "group_with": null,
+   "cast": [],
+   "action_en": "GIANG's fingers neatly turning a tea cup on the tray so its handle lines up exactly with the tray edge",
+   "background_en": "white tray, cold light",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p19",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "crop of ch02-p16",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "bg",
+     "expression": "tense"
+    },
+    {
+     "id": "luc",
+     "version": "default",
+     "position": "mid",
+     "expression": "cold"
+    },
+    {
+     "id": "giang",
+     "version": "default",
+     "position": "fg",
+     "expression": "polite tight smile, holding the thermos"
+    }
+   ],
+   "action_en": "reuse crop of ch02-p16: GIANG bending close to VAN, soft voice",
+   "background_en": "hospital room, cold light",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "giang",
+     "type": "say",
+     "text": "Đừng tin anh ta, nhé. Anh ta muốn Vãn Hương, không phải em.",
+     "x": 70,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch02-p16",
+    "crop": [
+     50,
+     0,
+     50,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch02-p20",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "dark night blue with a cold phone glow",
+   "shot": "crop of ch01-p19",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "bg",
+     "expression": "squinting"
+    }
+   ],
+   "action_en": "reuse crop of ch01-p19: night, the phone glowing again",
+   "background_en": "dark room",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm đó, 23 giờ 11.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "nguoila",
+     "type": "sms",
+     "text": "Người có mùi tuyết tùng không phải kẻ thù.",
+     "x": 20,
+     "y": 40
+    },
+    {
+     "who": "van",
+     "type": "sms",
+     "text": "Anh là Lục Cảnh Thâm?",
+     "x": 78,
+     "y": 58
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Lại không có hồi âm.",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch01-p19",
+    "crop": [
+     5,
+     10,
+     90,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch02-p21",
+   "mood": "C",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "medium, over-the-shoulder from GIANG",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "mid",
+     "expression": "hesitant"
+    },
+    {
+     "id": "giang",
+     "version": "default",
+     "position": "fg",
+     "expression": "gentle"
+    }
+   ],
+   "action_en": "morning, VAN sitting on the bed edge ready to leave, GIANG offering a document on a clipboard and a pen",
+   "background_en": "bright window, a packed bag on the bed",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Sáng thứ Tư, ngày ra viện.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "giang",
+     "type": "say",
+     "text": "Em ký giấy ủy quyền này, cuộc họp để anh lo thay, nhé.",
+     "x": 30,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p22",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "extreme close-up, top-down",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "fg",
+     "expression": "hesitating"
+    }
+   ],
+   "action_en": "VAN's hand holding the pen above a signature line, the red string bracelet and glass vial charm hanging from her wrist; the paper shows only blurred lines",
+   "background_en": "white paper, cold light",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p23",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "medium two-shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "mid",
+     "expression": "reading carefully"
+    },
+    {
+     "id": "giang",
+     "version": "default",
+     "position": "fg",
+     "expression": "smile frozen, pushing his glasses up with one finger"
+    }
+   ],
+   "action_en": "VAN pulling the clipboard toward herself to read; GIANG in the foreground pushing his gold glasses up with one finger, his smile stiff",
+   "background_en": "window glare on his lenses",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "van",
+     "type": "say",
+     "text": "Để em đọc đã.",
+     "x": 40,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": null
+  },
+  {
+   "id": "ch02-p24",
+   "mood": "A",
+   "place": "benh-vien",
+   "scene_tint": "pale blue-white",
+   "shot": "crop of ch02-p23",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "van",
+     "version": "benhvien",
+     "position": "mid",
+     "expression": "reading carefully"
+    },
+    {
+     "id": "giang",
+     "version": "default",
+     "position": "fg",
+     "expression": "smile frozen, pushing his glasses up with one finger"
+    }
+   ],
+   "action_en": "reuse crop of ch02-p23: GIANG's glasses glinting, smile not reaching his eyes",
+   "background_en": "window glare on his lenses",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch02-p23",
+    "crop": [
+     0,
+     0,
+     60,
+     60
+    ]
+   },
+   "image": null
+  }
+ ]
+}

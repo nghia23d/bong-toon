@@ -43,6 +43,7 @@ Codex đã: <việc đã làm, file đã đổi>. Cần Claude: <việc>. Xong c
 - Được chạy cùng lúc: một lượt vẽ (Codex) + viết chữ truyện khác (Claude) + sửa giao diện (agent khác). Mỗi bên một vùng file, ghi rõ trong lời giao việc.
 - Không chạy hai lượt vẽ cùng lúc (tranh hạn mức, lẫn ảnh mẫu giữa hai truyện).
 - Không sửa tại chỗ file `.sh` đang chạy: ghi file mới rồi `mv` đè lên.
+- Cần deploy khi agent khác đang sửa dở `src/`: commit phần của mình, rồi deploy từ bản sạch: `git worktree add /tmp/wt HEAD && ln -s $PWD/node_modules /tmp/wt/ && (cd /tmp/wt && npm run deploy) && git worktree remove --force /tmp/wt`.
 
 ## Tiết kiệm token
 

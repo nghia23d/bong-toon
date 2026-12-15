@@ -24,7 +24,7 @@ Ngày gió của Vân Đô tắt, tín sứ tập sự Vy nhặt được một 
 | tran | Lão Trấn | Người giữ gió ở tầng chín Tháp Phong | lão phu | Câu cụt, im một nhịp rồi mới đáp |
 | hound | Sói bão | Đàn sói mây giông canh tháp | không nói | |
 
-Ngoại hình: `characters/<id>/bible.json` (vẽ) và `src/data/gio-nguoc.js → CAST` (hiện trên web) phải khớp nhau.
+Ngoại hình: `characters/<id>/bible.json` (vẽ) và `src/data/gio-nguoc.json → cast` (hiện trên web) phải khớp nhau.
 
 ## Thuật ngữ dùng trong thoại
 
@@ -59,7 +59,7 @@ Tiến độ vẽ thật: xem `chapters/chXX/out/` và `logs/cost.csv`.
 
 ## File dữ liệu
 
-`world.json`, `glossary.json`, `characters/<id>/`, `story/outline.md`, `chapters/chXX/script.json`, `style/anchor-*.png`, `src/data/gio-nguoc.js`, ảnh ở `public/truyen/gio-nguoc/`.
+`world.json`, `glossary.json`, `characters/<id>/`, `story/outline.md`, `chapters/chXX/script.json`, `style/anchor-*.png`, `src/data/gio-nguoc.json`, ảnh ở `public/truyen/gio-nguoc/`.
 
 ## Việc còn dở
 

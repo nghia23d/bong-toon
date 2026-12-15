@@ -1,0 +1,81 @@
+# Hương Cuối (`huong-cuoi`)
+Thể loại: ngôn tình hiện đại, bí ẩn nhẹ, có cú lật · Gói văn phong: `docs/the-loai/ngon-tinh-hien-dai.md` · Độ tuổi: 16+ · Trạng thái: xong chữ 10 chương (đã qua vòng chấm Codex), chưa vẽ bản mẫu nhân vật, chưa vẽ thử 8 khung cho gói mới.
+
+## Một câu
+Mất trí nhớ bốn tháng sau cú ngã, điều hương sư Tô Vãn được một số lạ nhắn tin dẫn đường mỗi đêm lúc 23:11; cô tin đó là vị chủ tịch lạnh lùng Lục Cảnh Thâm, nhưng người nhắn là chính cô của trước cú ngã.
+
+## Chủ đề và giọng kể
+- Ký ức mất được, điều mình thật lòng chọn thì ở lại, như hương cuối của chai nước hoa. Tin chính mình trước khi tin câu chuyện người khác kể về mình.
+- Giọng bản dịch ngôn tình: thanh lịch, hơi kịch, câu ngắn dễ hiểu. Ngầu ở cảnh đối đầu, mỗi chương một nhịp hài (thường là Mạn, hoặc Lục hắt xì vì hoa).
+- Bẻ sáo ngữ: mất trí nhớ được giải bằng kế hoạch của chính nữ chính; chủ tịch "lạnh" vì không bao giờ nói dối và đang giữ lời hứa; hôn phu dịu dàng là kẻ kiểm soát; "bạch nguyệt quang" có thật, và đó là Vãn.
+
+## Nhân vật
+
+| id | Tên | Vai trò | Xưng / gọi | Tật nói | Nhìn là nhận ra |
+| --- | --- | --- | --- | --- | --- |
+| `van` | Tô Vãn | Điều hương sư 26t, chủ Vãn Hương, mất trí nhớ 4 tháng | tôi – anh (Lục, tới ch8), em – anh (Giang; Lục từ ch9), chị – em (Mạn) | Nội tâm tả người bằng mùi; ngửi người công khai; "Mùi không biết nói dối." | Tóc bob lệch màu đồng, que thử mùi giắt tai trái, vòng chỉ đỏ có lọ thủy tinh, tàn nhang, màu ô liu |
+| `luc` | Lục Cảnh Thâm | Chủ tịch Lục Thị 31t, giữ khoản nợ của Vãn Hương | tôi – cô, "Tô tiểu thư" (lỡ "Vãn" ở ch2, ch6); anh – em từ ch9; gọi thẳng "Giang Dật" | Cực ngắn; không bao giờ nói dối, không được nói thì im; "Tôi không nói dối cô." (2 lần) | Rất cao, măng tô xám than, đồng hồ nhựa đen rẻ tiền tay trái, tay phải băng (vết mảnh chai), dị ứng hoa |
+| `giang` | Giang Dật | Hôn phu 29t, giám đốc tài chính Vãn Hương, phản diện | anh – em, "Vãn Vãn"; "Lục tổng" | Dài, mềm, "nhé", "ngoan", "anh chỉ lo cho em"; luôn mời trà; đẩy gọng kính khi nói dối; xếp thẳng đồ | Tóc nâu mật ong gợn sóng, kính tròn gọng vàng, cardigan kem, bình trà sứ kem |
+| `man` | Hạ Tiểu Mạn | Thợ học việc 22t, như em gái của Vãn | em – chị; "Lục tổng" / "ông chủ tịch mặt lạnh" | Nhanh, ồn, đoán mọi chuyện theo tiểu thuyết và đoán sai; "Trong truyện người ta toàn thế!" | Nhỏ người, hai búi tóc đầu nhuộm tím, hoodie tím rộng, tai nghe trắng, ly trà sữa khoai môn |
+| `nguoila` | (người nhắn tin) | Số lạ lúc 23:11; thật ra là tin hẹn giờ của chính Vãn | tôi – cô | Câu mệnh lệnh ngắn, tả người bằng mùi, không bao giờ hỏi hay trả lời câu hỏi | Không có bản vẽ (chỉ là bong bóng tin nhắn) |
+| vai phụ | `me` (mẹ Vãn, hồi ức), `bacsi`, `letan`, `khach` (ông Hà, Hoa Thịnh) | | | | Không có bible; ghi trong `truyen.json → extra_speakers` |
+
+## Thuật ngữ dùng trong thoại · Từ cấm
+- Vãn Hương (nhà hương của mẹ Vãn), Lục Thị (tập đoàn họ Lục), Hoa Thịnh (bên muốn mua Vãn Hương), Hải Thành (thành phố).
+- đàn hương (tủ gỗ nhiều tầng đựng lọ tinh dầu), hương đầu / hương giữa / hương cuối, que thử mùi, tuyết tùng, họp hội đồng, tin hẹn giờ.
+- Từ cấm (`glossary.json → _cam`): "tổng tài" → "Lục tổng"; "đàn organ" → "đàn hương"; "nốt hương" → "hương đầu/giữa/cuối"; "giấy thử" → "que thử mùi".
+
+## Luật thế giới đã chốt (chi tiết ở `world.json → rules`)
+- Tin lạ là 9 tin hẹn giờ Vãn soạn trên máy cũ của Lục (sim tên Công ty Lục Thị) 3 ngày trước tiệc; gửi lúc 23:11 mỗi đêm từ đêm sau tiệc, trừ khi cô nhập mã hủy. Máy giấu trong ngăn thứ bảy của đàn hương, khóa số 2311.
+- Người nhắn không bao giờ hỏi, không trả lời câu hỏi, không biết gì sau cú ngã; chỉ nói điều Vãn của quá khứ đoán trước được.
+- 2311 = sinh nhật mẹ (23/11), mọi mật mã của Vãn. Điện thoại Vãn mở bằng vân tay. Giang không biết số này.
+- Giang mang trà hoa cúc "trước khi ngủ" khoảng 23 giờ; trong trà có thuốc ngủ từ tháng Mười.
+- Lục không bao giờ nói dối; chỉ hứa hai điều: không nói hai người là gì của nhau, không nói ai cầm máy.
+- Lịch: ngày 0 Chủ nhật (tiệc, ngã) → ngày 9 thứ Ba (họp 10 giờ, tin cuối 23:11).
+
+## Chương
+
+| Số | Tên | Khung | Ảnh mới cần vẽ | Ảnh đã vẽ | Điểm chữ |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Tin nhắn lúc 23 giờ 11 | 25 | 17 | 0 | |
+| 2 | Mùi tuyết tùng | 24 | 13 | 0 | |
+| 3 | Đàn hương của mẹ | 23 | 14 | 0 | |
+| 4 | Bàn cạnh cửa sổ | 24 | 11 | 0 | |
+| 5 | Số đó là của tôi | 24 | 15 | 0 | |
+| 6 | Hương giữa | 23 | 13 | 0 | |
+| 7 | Người thứ ba | 23 | 12 | 0 | |
+| 8 | Trà hoa cúc | 24 | 11 | 0 | |
+| 9 | Ngăn thứ bảy | 25 | 13 | 0 | |
+| 10 | Hương cuối | 23 | 15 | 0 | |
+
+Tổng: 238 khung, 134 ảnh mới (56%), 104 khung `reuse`, 77 khung không thoại (32%). Điểm chữ chấm cho cả bộ, xem "Vòng chấm".
+
+## Vòng chấm
+Codex CLI, chế độ chỉ đọc, đọc bản in thoại gọn. Logic gồm cả độ công bằng của cú lật.
+
+| Vòng | Dàn ý (logic / twist) | Logic | Twist | Thoại | Người đọc mới đoán ra người nhắn |
+| --- | --- | --- | --- | --- | --- |
+| 0 (dàn ý) | 5 / 7 | | | | |
+| ch1–5 | | | | 8 | |
+| 1 (cả bộ) | | 5 | 6 | 7,5 | ch6 |
+| 2 | | 6,5 | 7 | 8 | ch3 (do lộ "2311") |
+| 3 | | 7,5 | 7,5 | 8 | ch7, và vẫn thấy bất ngờ |
+
+Sau vòng 3 đã sửa tiếp nhưng chưa chấm lại: đánh dấu ngày (thứ Bảy, Chủ nhật, thứ Hai), Vãn phát hiện Giang "đúng một nửa", Giang có lý do chờ thợ tới sáng, bản nháp giải thích vì sao không nêu tên Giang, Lục nêu lý do mua nợ.
+**Chưa đạt 8,5 sau 3 vòng.** Còn lại: (1) mồi nhử Giang ở ch7 ngắn và bị lật ngay; (2) người đọc tinh vẫn có thể đoán từ cách người nhắn gọi "mẹ" và tả người bằng mùi (đây là manh mối cố ý, giữ lại); (3) 32% khung không thoại, dưới mục tiêu 40%; ch7, ch8 thấp nhất (25–26%).
+Góp ý bỏ qua có lý do: "Số đó là của tôi" (ch5) giữ nguyên vì là mồi nhử đúng nghĩa đen, đúng luật Lục không nói dối; "Tôi không nói dối cô" giữ cả 2 lần (ch2, ch7) vì là câu gieo và câu trả; tin cuối của Vãn gửi chính mình giữ "cô" để khớp giọng người nhắn.
+
+## File dữ liệu
+- `truyen/huong-cuoi/truyen.json` (slug, gói, vai phụ), `world.json` (nơi chốn, đồ vật, luật, lịch), `glossary.json`.
+- `truyen/huong-cuoi/characters/{van,luc,giang,man}/bible.json` + `voice.json` (có `want`, `fear`, `flaw`, `color`).
+- `truyen/huong-cuoi/story/outline.md` (chuỗi nhân quả, bảng manh mối, beat sheet).
+- `truyen/huong-cuoi/chapters/ch01..ch10/script.json`.
+- Gói: `docs/the-loai/ngon-tinh-hien-dai.md`, `tools/ve-anh/goi/ngon-tinh-hien-dai.mjs`.
+
+## Việc còn dở
+- Vẽ thử 8 khung cho gói `ngon-tinh-hien-dai` (2 A, 2 B, 1 C, 1 D, 1 E, 1 nhóm), chỉnh STYLE rồi mới vẽ chương.
+- Vẽ bản mẫu 4 nhân vật (`default.png`; Vãn thêm `benhvien`, `tiec`, `hop`). Mẹ Vãn chỉ xuất hiện 2 khung hồi ức, tả trong `action_en`.
+- Bong bóng `sms`: web đang thêm kiểu này. Kịch bản đặt tin nhắn ở y 30–62 (giữa khung, xếp chồng), không theo dải trên/dưới; x < 50 là tin nhận (trái, xám), x ≥ 50 là tin gửi (phải, xanh). Ch9 cố ý đổi các tin cũ sang bên phải (người gửi là `van`): đó là cú lật bằng hình.
+- Khung điện thoại dùng chung ảnh: `ch01-p19` (máy của Vãn ban đêm), `ch06-p05` (ban ngày), `ch09-p08` (máy cũ). Vẽ kỹ 3 ảnh này.
+- Tỉ lệ khung không thoại hiện thấp hơn mục tiêu 40% (xem vòng chấm).
+- Tạo `src/data/huong-cuoi.js` và thêm vào `STORIES` khi có tranh.

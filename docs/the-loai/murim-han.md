@@ -1,7 +1,7 @@
 # Gói murim Hàn (võ hiệp / huyền huyễn, manhwa màu)
 
 Dành cho: truyện cổ trang võ hiệp, huyền huyễn kiểu webtoon Hàn dịch sang tiếng Việt, 16+. Đang dùng: Gió Ngược.
-Bản máy đọc của mục 4–6: `tools/ve-anh/khoi.mjs` (sửa ở đây thì sửa cả ở đó).
+Bản máy đọc của mục 4–6: `tools/ve-anh/goi/murim-han.mjs` (sửa ở đây thì sửa cả ở đó).
 
 ## 1. Giọng kể
 

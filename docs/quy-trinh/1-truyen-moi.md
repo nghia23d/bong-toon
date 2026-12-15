@@ -19,7 +19,7 @@
 | 4 | Kịch bản từng chương | `chapters/chXX/script.json` | Ba lượt rà chữ (`2-kich-ban.md`), chấm ≥ 8,5. **Rà chữ trước khi vẽ**: sửa thoại miễn phí, sửa cảnh tốn ảnh. |
 | 5 | Vẽ chương 1, chọn ảnh chuẩn nét | `chapters/ch01/out/`, `style/anchor-A…E.png` | Chủ dự án xem chương 1 trước khi vẽ tiếp. |
 | 6 | Vẽ các chương còn lại | `bash tools/ve-anh/ve-het.sh 2 10` | Xem tờ tổng hợp mọi khung sau mỗi chương; khung lệch thì xóa và vẽ lại. |
-| 7 | Đưa lên web | `src/data/<slug>.js`, `npm run build`, `npm run deploy` | Xem `4-web.md`: chụp 390 và 1440, không tràn, không đè chữ. |
+| 7 | Đưa lên web | `src/data/<slug>.json`, `npm run build`, `npm run deploy` | Xem `4-web.md`: chụp 390 và 1440, không tràn, không đè chữ. |
 | 8 | Chấm cuối + báo cáo | | Chữ, tranh, giao diện đều ≥ 8. Cập nhật `docs/truyen/<slug>.md` và `bai-hoc.md`. |
 
 Điểm DỪNG xin duyệt: sau bước 1, sau bước 3, sau chương 1 (bước 5). Nếu chủ dự án đã nói "tự quyết" thì làm tiếp nhưng vẫn gửi kết quả từng bước.
@@ -39,7 +39,7 @@ Nhân vật phải **nhìn vào là biết ai, biết tính**, không chung chun
 - Truyện đầu (Gió Ngược) để ở gốc repo. **Truyện mới để ở `truyen/<slug>/`** với cùng bộ file, thêm `truyen.json`: `{"slug", "title", "goi", "extra_speakers": [id vai phụ không có bible]}`.
 - Gói thể loại bản máy đọc: `tools/ve-anh/goi/<goi>.mjs` (ROLE, STYLE, MOOD, AVOID, MAU = thư mục ảnh mẫu nét hoặc null).
 - Mọi script vẽ nhận truyện qua biến môi trường: `TRUYEN=<slug> bash tools/ve-anh/ve.sh 1`, `TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs`. Ảnh ra `public/truyen/<slug>/`.
-- Web: tạo `src/data/<slug>.js` (STORY, CAST, CHAPTERS đọc từ `truyen/<slug>/chapters`), thêm vào `STORIES` trong `src/data/index.js`.
+- Web: tạo `src/data/<slug>.json` (thông tin truyện + `cast`, xem `quy-trinh/4-web.md`); chương tự đọc từ `truyen/<slug>/chapters`. Đặt `"draft": true` để chưa hiện lên web.
 
 ## Mẫu thẻ truyện (`docs/truyen/<slug>.md`)
 
