@@ -45,6 +45,45 @@
       "image": "01"
     },
     {
+      "id": "ch02-p01a",
+      "mood": "A",
+      "place": "pho-cho",
+      "scene_tint": "cold grey-violet overcast",
+      "shot": "medium close-up, slight high angle",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "grim, resigned"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "peeking from her collar"
+        }
+      ],
+      "action_en": "VY being tugged forward down a roof ladder by the glowing envelope in her outstretched hand, her arm pulled straight like a leash, jaw set; LOC peeking from her collar",
+      "background_en": "grey rooftops and dead banners, the street below",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "inner",
+          "text": "Được. Dẫn đường đi.",
+          "x": 60,
+          "y": 10
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "01a"
+    },
+    {
       "id": "ch02-p02",
       "mood": "D",
       "place": "pho-cho",
@@ -76,6 +115,39 @@
       "gap_after": "long",
       "reuse": null,
       "image": "02"
+    },
+    {
+      "id": "ch02-p02a",
+      "mood": "D",
+      "place": "pho-cho",
+      "scene_tint": "warm muted daylight",
+      "shot": "wide, eye level",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "bg",
+          "expression": "hood up, glancing in"
+        }
+      ],
+      "action_en": "the great hall of the couriers' guild with its doors open: grounded couriers sitting idle on benches, flying sabres stacked against a wall, mountains of undelivered letters and parcels piled under oilcloth up to the rafters; VY small in the doorway, hood up",
+      "background_en": "dark timber hall, dead wind banners hanging from the beams, dust in the light from the door",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Phong Tín Đường, hội tín sứ.",
+          "x": 50,
+          "y": 2
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "02a"
     },
     {
       "id": "ch02-p03",
@@ -420,6 +492,80 @@
       "image": "11"
     },
     {
+      "id": "ch02-p11a",
+      "mood": "A",
+      "place": "tra-quan",
+      "scene_tint": "deep amber lantern light",
+      "shot": "close-up, slight low angle",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "jaw set, unblinking"
+        }
+      ],
+      "action_en": "VY taking the glowing envelope back off the counter and pressing it to her chest, lantern light on one side of her face",
+      "background_en": "carved lattice window behind her, dark alley beyond",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Vậy ta lên tầng chín.",
+          "x": 50,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "11a"
+    },
+    {
+      "id": "ch02-p11b",
+      "mood": "A",
+      "place": "tra-quan",
+      "scene_tint": "deep amber lantern light",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "batu",
+          "version": "default",
+          "position": "fg",
+          "expression": "dry, half-lidded"
+        }
+      ],
+      "action_en": "BA TU exhaling pipe smoke, unimpressed",
+      "background_en": "amber gradient, translucent smoke ribbon",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "batu",
+          "type": "say",
+          "text": "Chín tầng. Nha đầu định leo bộ?",
+          "x": 55,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": {
+        "from": "ch02-p11",
+        "crop": [
+          20,
+          5,
+          65,
+          50
+        ]
+      },
+      "image": null
+    },
+    {
       "id": "ch02-p12",
       "mood": "A",
       "place": "tra-quan",
@@ -444,6 +590,39 @@
       "gap_after": "long",
       "reuse": null,
       "image": "12"
+    },
+    {
+      "id": "ch02-p12a",
+      "mood": "D",
+      "place": "tra-quan",
+      "scene_tint": "deep amber lantern light",
+      "shot": "medium close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "batu",
+          "version": "default",
+          "position": "fg",
+          "expression": "face hardening, silent"
+        }
+      ],
+      "action_en": "BA TU setting the teapot down, face hardening",
+      "background_en": "carved lattice windows, lanterns",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch02-p06",
+        "crop": [
+          25,
+          15,
+          50,
+          45
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch02-p13",
@@ -489,6 +668,43 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "13"
+    },
+    {
+      "id": "ch02-p13a",
+      "mood": "A",
+      "place": "tra-quan",
+      "scene_tint": "cold blue night",
+      "shot": "poster, low angle, full figure",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mid",
+          "expression": "walking out, alert"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "mid",
+          "expression": "on her shoulder, ears flat"
+        },
+        {
+          "id": "sam",
+          "version": "default",
+          "position": "bg",
+          "expression": "tiny silhouette, watching"
+        }
+      ],
+      "action_en": "VY stepping out of the teahouse into the empty black alley, LOC on her shoulder with ears flat; high above on a roof ridge against the full moon, a tall silhouette in a long navy robe with two sabre hilts crossed on its back watches her",
+      "background_en": "wet cobbles, dead paper lanterns, tiled rooftops, full moon",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "13a"
     },
     {
       "id": "ch02-p14",

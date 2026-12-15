@@ -71,6 +71,45 @@
       "image": "01"
     },
     {
+      "id": "ch10-p01a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "white daylight through the round wind-door, indigo shadows",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "holding the opened cylinder"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "mid",
+          "expression": "slipping out"
+        }
+      ],
+      "action_en": "VY holding the opened cylinder while LOC slips out beside her",
+      "background_en": "light flooding in",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch10-p01",
+        "crop": [
+          55,
+          10,
+          45,
+          45
+        ]
+      },
+      "image": null
+    },
+    {
       "id": "ch10-p02",
       "mood": "C",
       "place": "thap-phong",
@@ -95,6 +134,31 @@
       "gap_after": "long",
       "reuse": null,
       "image": "02"
+    },
+    {
+      "id": "ch10-p02a",
+      "mood": "C",
+      "place": "san-phong",
+      "scene_tint": "bright morning sky blue with warm sun",
+      "shot": "medium, from below",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "eyes closed, falling"
+        }
+      ],
+      "action_en": "SAM falling on his back toward the sea of clouds, eyes closed, his coreless sabre tumbling beside him; a thread of cyan wind light dives down from above toward him",
+      "background_en": "sea of clouds, bright sky",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "02a"
     },
     {
       "id": "ch10-p03",
@@ -128,6 +192,32 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "03"
+    },
+    {
+      "id": "ch10-p03a",
+      "mood": "B",
+      "place": "san-phong",
+      "scene_tint": "bright morning sky blue with warm sun",
+      "shot": "medium",
+      "group_with": null,
+      "cast": [],
+      "action_en": "the portly old courier (grey topknot, headband, drooping moustache, brown robe) launches on his flying sabre along a reborn wind stream with a fat bundle of letters under his arm; the gust blows the tea straight out of the cup in his other hand into his face",
+      "background_en": "glowing wind stream, pagoda roofs",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [
+        {
+          "text": "phụt",
+          "size": "M",
+          "x": 65,
+          "y": 30,
+          "rotate": 10
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "03a"
     },
     {
       "id": "ch10-p04",
@@ -204,9 +294,42 @@
       ],
       "sfx": [],
       "inset_portrait": null,
-      "gap_after": "long",
+      "gap_after": "short",
       "reuse": null,
       "image": "05"
+    },
+    {
+      "id": "ch10-p05a",
+      "mood": "C",
+      "place": "thap-phong",
+      "scene_tint": "white daylight through the round wind-door, indigo shadows",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "crooked smile, wet eyes"
+        }
+      ],
+      "action_en": "VY holding out her fist, smiling through wet eyes",
+      "background_en": "gold backlight, sparkles",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": {
+        "from": "ch10-p05",
+        "crop": [
+          45,
+          20,
+          55,
+          50
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch10-p06",
@@ -248,6 +371,45 @@
       "image": "06"
     },
     {
+      "id": "ch10-p06a",
+      "mood": "C",
+      "place": "thap-phong",
+      "scene_tint": "white daylight through the round wind-door, indigo shadows",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "snuggled in, content"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "laughing"
+        }
+      ],
+      "action_en": "LOC wrapped around her neck, nuzzling her cheek",
+      "background_en": "warm backlight",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch10-p06",
+        "crop": [
+          5,
+          5,
+          55,
+          45
+        ]
+      },
+      "image": null
+    },
+    {
       "id": "ch10-p07",
       "mood": "B",
       "place": "thap-phong",
@@ -283,9 +445,43 @@
       ],
       "sfx": [],
       "inset_portrait": null,
-      "gap_after": "short",
+      "gap_after": "long",
       "reuse": null,
       "image": "07"
+    },
+    {
+      "id": "ch10-p07a",
+      "mood": "D",
+      "place": "tra-quan",
+      "scene_tint": "warm sunset gold",
+      "shot": "wide, eye level",
+      "group_with": null,
+      "cast": [],
+      "action_en": "the old teahouse at the end of the alley at sunset, lattice windows glowing; the bronze wind chimes along the eaves swing and ring in the breeze; the notched old sabre above the door",
+      "background_en": "alley, warm sky, wind banners moving again",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Chiều hôm đó, hẻm Chuông Gió.",
+          "x": 50,
+          "y": 2
+        }
+      ],
+      "sfx": [
+        {
+          "text": "leng keng",
+          "size": "S",
+          "x": 70,
+          "y": 40,
+          "rotate": 0
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "07a"
     },
     {
       "id": "ch10-p08",
@@ -336,9 +532,73 @@
       ],
       "sfx": [],
       "inset_portrait": null,
-      "gap_after": "long",
+      "gap_after": "short",
       "reuse": null,
       "image": "08"
+    },
+    {
+      "id": "ch10-p08a",
+      "mood": "D",
+      "place": "tra-quan",
+      "scene_tint": "deep amber lantern light",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "batu",
+          "version": "default",
+          "position": "fg",
+          "expression": "faint smile"
+        }
+      ],
+      "action_en": "steam rising from the cup she holds out",
+      "background_en": "warm lanterns",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch10-p08",
+        "crop": [
+          50,
+          25,
+          50,
+          50
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch10-p08b",
+      "mood": "C",
+      "place": "tra-quan",
+      "scene_tint": "deep amber lantern light",
+      "shot": "close-up, top-down",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "fg",
+          "expression": "hands only"
+        },
+        {
+          "id": "batu",
+          "version": "default",
+          "position": "fg",
+          "expression": "hand only"
+        }
+      ],
+      "action_en": "on a low table two cups of hot tea side by side, steam curling; TRAN's tall black gauze hat set down beside them; BA TU's hand in a dark sleeve pours, TRAN's long hands in wide black sleeves hold a cup",
+      "background_en": "warm wooden table, lantern light",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "08b"
     },
     {
       "id": "ch10-p09",
@@ -390,6 +650,80 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "09"
+    },
+    {
+      "id": "ch10-p09a",
+      "mood": "C",
+      "place": "quang-truong",
+      "scene_tint": "clear morning gold",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "proud"
+        }
+      ],
+      "action_en": "VY touching the new badge",
+      "background_en": "gold light, sparkles",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch10-p09",
+        "crop": [
+          25,
+          25,
+          50,
+          50
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch10-p09b",
+      "mood": "C",
+      "place": "quang-truong",
+      "scene_tint": "clear morning gold",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "looking away, smirk"
+        }
+      ],
+      "action_en": "SAM looking away with a smirk",
+      "background_en": "gold light, sparkles",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Tín sứ. Đuổi kịp ta đi.",
+          "x": 75,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": {
+        "from": "ch10-p09",
+        "crop": [
+          45,
+          0,
+          50,
+          45
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch10-p10",

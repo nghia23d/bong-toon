@@ -57,6 +57,45 @@
       "image": "01"
     },
     {
+      "id": "ch05-p01a",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "cold blue-black with white lightning flashes",
+      "shot": "medium close-up, dutch tilt",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "teeth gritted"
+        },
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "mid",
+          "expression": "bracing"
+        }
+      ],
+      "action_en": "lightning cracks a bronze wing rib and the canvas tears loose; VY (crimson tunic, black collar) grabs the flapping strut with both hands while KHOA (bronze right forearm, leather apron) braces the frame",
+      "background_en": "black cloud canyons, hand-drawn lightning",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [
+        {
+          "text": "RẮC",
+          "size": "L",
+          "x": 70,
+          "y": 30,
+          "rotate": 12
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "01a"
+    },
+    {
       "id": "ch05-p02",
       "mood": "A",
       "place": "buc-man",
@@ -136,6 +175,80 @@
       "image": "03"
     },
     {
+      "id": "ch05-p03a",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "cold blue-black with white lightning flashes",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "shouting"
+        }
+      ],
+      "action_en": "SAM shouting over the storm, pointing at the fox",
+      "background_en": "lightning spiral",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "shout",
+          "text": "Đưa nó ra xa bánh đà!",
+          "x": 40,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch05-p03",
+        "crop": [
+          10,
+          0,
+          60,
+          40
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch05-p03b",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "cold blue-black with white lightning flashes",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "tense, protective"
+        }
+      ],
+      "action_en": "VY pulling LOC closer inside her collar, not moving an inch",
+      "background_en": "black, white lightning",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch05-p02",
+        "crop": [
+          20,
+          0,
+          65,
+          50
+        ]
+      },
+      "image": null
+    },
+    {
       "id": "ch05-p04",
       "mood": "A",
       "place": "buc-man",
@@ -208,6 +321,45 @@
       "image": "05"
     },
     {
+      "id": "ch05-p05a",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "cold blue-black with white lightning flashes",
+      "shot": "wide, dutch tilt, from below the glider",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "calm, focused"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mid",
+          "expression": "steering"
+        }
+      ],
+      "action_en": "KHOA, unclipped, hangs out over the void by his left hand and hammers the jammed lever free with his bronze right fist; VY behind him at the controls holding the glider level",
+      "background_en": "lightning and black cloud walls",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [
+        {
+          "text": "CẠCH",
+          "size": "M",
+          "x": 60,
+          "y": 45,
+          "rotate": -8
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "05a"
+    },
+    {
       "id": "ch05-p06",
       "mood": "C",
       "place": "buc-man",
@@ -245,6 +397,39 @@
       "gap_after": "long",
       "reuse": null,
       "image": "06"
+    },
+    {
+      "id": "ch05-p06a",
+      "mood": "C",
+      "place": "buc-man",
+      "scene_tint": "pale gold light in still air",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "calm, ears up"
+        }
+      ],
+      "action_en": "LOC watching the fox-shaped wisps drift toward the pagoda",
+      "background_en": "shaft of golden light, floating dust",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": {
+        "from": "ch05-p06",
+        "crop": [
+          45,
+          45,
+          55,
+          55
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch05-p07",
@@ -326,6 +511,39 @@
       "image": "08"
     },
     {
+      "id": "ch05-p08a",
+      "mood": "A",
+      "place": "buc-man",
+      "scene_tint": "pale gold light in still air",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "ears up, looking upward"
+        }
+      ],
+      "action_en": "LOC looking up toward the distant pagoda",
+      "background_en": "soft gold",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch05-p07",
+        "crop": [
+          0,
+          55,
+          45,
+          45
+        ]
+      },
+      "image": null
+    },
+    {
       "id": "ch05-p09",
       "mood": "B",
       "place": "buc-man",
@@ -371,6 +589,47 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "09"
+    },
+    {
+      "id": "ch05-p09a",
+      "mood": "B",
+      "place": "buc-man",
+      "scene_tint": "pale gold light in still air",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "deadpan"
+        }
+      ],
+      "action_en": "KHOA looking at the soggy stamp on the boot",
+      "background_en": "soft gold",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Tem hai đồng. Phí của.",
+          "x": 65,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": {
+        "from": "ch05-p07",
+        "crop": [
+          40,
+          40,
+          55,
+          50
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch05-p10",
@@ -424,6 +683,68 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "10"
+    },
+    {
+      "id": "ch05-p10a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "hand only"
+        }
+      ],
+      "action_en": "KHOA's bronze mechanical right hand resting on the smoking flywheel of the wrecked glider; one wooden wing lies snapped on the rain-black stone",
+      "background_en": "rain, sparks dying on wet stone",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "10a"
+    },
+    {
+      "id": "ch05-p10b",
+      "mood": "D",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "wide, extreme low angle looking straight up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "bg",
+          "expression": "looking up"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "bg",
+          "expression": "looking up"
+        },
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "bg",
+          "expression": "looking up"
+        }
+      ],
+      "action_en": "the colossal black nine-storey pagoda rising into the rain from the stone terrace; high above, the storm wall they just flew through still churns around its middle storeys; the ninth storey lost in cloud; the three tiny at the bottom edge",
+      "background_en": "rain, storm wall, black sky",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "10b"
     },
     {
       "id": "ch05-p11",

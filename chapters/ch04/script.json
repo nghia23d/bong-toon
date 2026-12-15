@@ -69,6 +69,47 @@
       "image": "01"
     },
     {
+      "id": "ch04-p01a",
+      "mood": "D",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "arms crossed, skeptical"
+        }
+      ],
+      "action_en": "SAM looking down at the drawing with crossed arms",
+      "background_en": "workbench, tools, forge glow",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Hừ. Ván gỗ có cánh mà đòi lên tầng chín?",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": {
+        "from": "ch04-p01",
+        "crop": [
+          30,
+          0,
+          40,
+          35
+        ]
+      },
+      "image": null
+    },
+    {
       "id": "ch04-p02",
       "mood": "A",
       "place": "xuong-khoa",
@@ -243,6 +284,43 @@
       "image": "05"
     },
     {
+      "id": "ch04-p05a",
+      "mood": "D",
+      "place": "xuong-khoa",
+      "scene_tint": "dusk orange-violet",
+      "shot": "wide, eye level",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "mid",
+          "expression": "perched on top, smug"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mid",
+          "expression": "sitting, bandaged hand, exhausted"
+        },
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "mid",
+          "expression": "sketching on a plank"
+        }
+      ],
+      "action_en": "outside the workshop at dusk: a heap of snapped wing ribs, torn canvas and burnt gears piled against the wall, LOC perched on top of the pile; VY sitting on the ground with a bandaged hand; KHOA beside her sketching a new wing on a plank with charcoal (shapes only)",
+      "background_en": "workshop wall with hanging pulleys, the roof hole, dusk sky over tiled roofs",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "05a"
+    },
+    {
       "id": "ch04-p06",
       "mood": "A",
       "place": "xuong-khoa",
@@ -271,9 +349,42 @@
       ],
       "sfx": [],
       "inset_portrait": null,
-      "gap_after": "long",
+      "gap_after": "short",
       "reuse": null,
       "image": "06"
+    },
+    {
+      "id": "ch04-p06a",
+      "mood": "A",
+      "place": "xuong-khoa",
+      "scene_tint": "moonlit blue",
+      "shot": "extreme close-up of hand and sabre guard",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "hand only"
+        }
+      ],
+      "action_en": "SAM's LEFT hand, forearm wrapped in a white bandage, navy sleeve, gripping one of his yellow-hilted sabres; a small gem core set in the guard glows faintly and lets off one weak spark of wind",
+      "background_en": "moonlit roof tiles, dark sky",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [
+        {
+          "text": "tách",
+          "size": "S",
+          "x": 70,
+          "y": 60,
+          "rotate": 0
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "06a"
     },
     {
       "id": "ch04-p07",
@@ -369,6 +480,37 @@
       "image": null
     },
     {
+      "id": "ch04-p08a",
+      "mood": "C",
+      "place": "xuong-khoa",
+      "scene_tint": "moonlit blue",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "tired, steady, looking straight at him"
+        },
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "bronze shoulder cropped at the edge"
+        }
+      ],
+      "action_en": "VY lowering her cup of cold tea and looking straight at KHOA, whose bronze mechanical shoulder and leather apron strap are cut off at the left edge",
+      "background_en": "broken wings, blue pre-dawn light through the roof hole",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "08a"
+    },
+    {
       "id": "ch04-p09",
       "mood": "A",
       "place": "xuong-khoa",
@@ -419,6 +561,53 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "09"
+    },
+    {
+      "id": "ch04-p09a",
+      "mood": "A",
+      "place": "xuong-khoa",
+      "scene_tint": "forge orange",
+      "shot": "medium close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "fg",
+          "expression": "frowning"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "mid",
+          "expression": "surprised"
+        }
+      ],
+      "action_en": "KHOA eyeing the sabre on the bench, VY beside him",
+      "background_en": "forge glow",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Tháo lõi ra, đao ngươi chỉ còn là sắt thường.",
+          "x": 55,
+          "y": 10
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch04-p09",
+        "crop": [
+          0,
+          15,
+          60,
+          45
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch04-p10",
@@ -513,6 +702,53 @@
       "image": "11"
     },
     {
+      "id": "ch04-p11a",
+      "mood": "A",
+      "place": "san-phong",
+      "scene_tint": "bright morning sky blue with warm sun",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "ready"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "on her shoulder"
+        }
+      ],
+      "action_en": "VY tightening her grip, eyes on the cliff edge",
+      "background_en": "swirling silk ribbons, vertical light streaks",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Một lá thư. Lên tháp.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": {
+        "from": "ch04-p11",
+        "crop": [
+          30,
+          15,
+          40,
+          45
+        ]
+      },
+      "image": null
+    },
+    {
       "id": "ch04-p12",
       "mood": "A",
       "place": "san-phong",
@@ -564,6 +800,43 @@
       "gap_after": "short",
       "reuse": null,
       "image": "12"
+    },
+    {
+      "id": "ch04-p12a",
+      "mood": "C",
+      "place": "san-phong",
+      "scene_tint": "bright morning sky blue with warm sun",
+      "shot": "wide, high angle",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "bg",
+          "expression": "crouched at the front"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "bg",
+          "expression": "braced"
+        },
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "bg",
+          "expression": "working a lever"
+        }
+      ],
+      "action_en": "the Wooden Bird glider skimming low over the tiled roofs of the windless city; people on rooftops and bridges stop and point up, a child waving; dead banners hanging below",
+      "background_en": "pagoda roofs, stone bridges between peaks, sea of clouds",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "12a"
     },
     {
       "id": "ch04-p13",

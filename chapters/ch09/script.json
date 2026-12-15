@@ -29,6 +29,73 @@
       "image": "01"
     },
     {
+      "id": "ch09-p01a",
+      "mood": "A",
+      "place": "san-phong",
+      "scene_tint": "bright morning sky blue with warm sun",
+      "shot": "medium",
+      "group_with": null,
+      "cast": [],
+      "action_en": "the letter-kite folding away above as its letters scatter like white birds",
+      "background_en": "silk ribbons of paper",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch09-p01",
+        "crop": [
+          0,
+          0,
+          60,
+          45
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch09-p01b",
+      "mood": "A",
+      "place": "san-phong",
+      "scene_tint": "bright morning sky blue with warm sun",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "falling, eyes searching"
+        }
+      ],
+      "action_en": "VY falling, eyes searching the sky",
+      "background_en": "silk ribbons of paper",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "inner",
+          "text": "Chưa. Chưa hết.",
+          "x": 40,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch09-p01",
+        "crop": [
+          30,
+          10,
+          55,
+          40
+        ]
+      },
+      "image": null
+    },
+    {
       "id": "ch09-p02",
       "mood": "A",
       "place": "san-phong",
@@ -130,6 +197,37 @@
       "image": "03"
     },
     {
+      "id": "ch09-p03a",
+      "mood": "A",
+      "place": "san-phong",
+      "scene_tint": "bright morning sky blue with warm sun",
+      "shot": "medium close-up two-shot, sun behind",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "fierce grin"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "eyes widening"
+        }
+      ],
+      "action_en": "mid-air, SAM (navy robe shredded, bandaged LEFT forearm) holding VY by the wrist, his flickering sabre still under his boots; she reads in his face what he is about to do",
+      "background_en": "blinding sun, open sky, scattered letters",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "03a"
+    },
+    {
       "id": "ch09-p04",
       "mood": "A",
       "place": "san-phong",
@@ -167,6 +265,37 @@
       "gap_after": "short",
       "reuse": null,
       "image": "04"
+    },
+    {
+      "id": "ch09-p04a",
+      "mood": "A",
+      "place": "san-phong",
+      "scene_tint": "bright morning sky blue with warm sun",
+      "shot": "close-up, high angle looking down past her",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "eyes wide, looking back"
+        },
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "bg",
+          "expression": "falling away, small"
+        }
+      ],
+      "action_en": "VY flying upward toward the wind-door, the envelope clenched in her teeth, twisting to look back down at SAM falling away far below",
+      "background_en": "open sky, the pagoda wall rushing past",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "04a"
     },
     {
       "id": "ch09-p05",
@@ -222,6 +351,64 @@
       "image": "05"
     },
     {
+      "id": "ch09-p05a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "white daylight through the round wind-door, indigo shadows",
+      "shot": "close-up through glass",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "paws on the glass, eyes wide"
+        }
+      ],
+      "action_en": "LOC pressed against the inside of its glass cylinder, ears up, cyan eyes wide at the sight of VY",
+      "background_en": "blurred bronze chamber, glowing wisps",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "05a"
+    },
+    {
+      "id": "ch09-p05b",
+      "mood": "D",
+      "place": "thap-phong",
+      "scene_tint": "white daylight through the round wind-door, indigo shadows",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "sliding to a stop, eyes up"
+        }
+      ],
+      "action_en": "VY sliding to a stop on the bronze floor, one hand braced",
+      "background_en": "white light from the wind-door",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": {
+        "from": "ch09-p05",
+        "crop": [
+          0,
+          55,
+          55,
+          45
+        ]
+      },
+      "image": null
+    },
+    {
       "id": "ch09-p06",
       "mood": "A",
       "place": "thap-phong",
@@ -268,6 +455,47 @@
       "image": "06"
     },
     {
+      "id": "ch09-p06a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "white daylight through the round wind-door, indigo shadows",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "fg",
+          "expression": "cold"
+        }
+      ],
+      "action_en": "TRAN looking down at her along the staff",
+      "background_en": "indigo shadows",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "tran",
+          "type": "say",
+          "text": "Lão phu tha ngươi một lần. Không có lần hai.",
+          "x": 70,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": {
+        "from": "ch09-p06",
+        "crop": [
+          50,
+          5,
+          50,
+          45
+        ]
+      },
+      "image": null
+    },
+    {
       "id": "ch09-p07",
       "mood": "A",
       "place": "thap-phong",
@@ -308,6 +536,45 @@
       "image": "07"
     },
     {
+      "id": "ch09-p07a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "white daylight through the round wind-door, indigo shadows",
+      "shot": "extreme close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "unflinching"
+        },
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "bg",
+          "expression": "staff only"
+        }
+      ],
+      "action_en": "TRAN extends his black staff with its bronze weather vane the last step; the coiling wind-blade at its tip touches VY's throat; a strand of her black ponytail is cut and drifts away; she does not blink, still holding the envelope out",
+      "background_en": "white light from the wind-door",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Ông chờ đủ rồi. Đọc đi.",
+          "x": 45,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "07a"
+    },
+    {
       "id": "ch09-p08",
       "mood": "A",
       "place": "thap-phong",
@@ -336,9 +603,42 @@
         }
       ],
       "inset_portrait": null,
-      "gap_after": "long",
+      "gap_after": "short",
       "reuse": null,
       "image": "08"
+    },
+    {
+      "id": "ch09-p08a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "white daylight through the round wind-door, indigo shadows",
+      "shot": "extreme close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "fg",
+          "expression": "stern, eyes lowered"
+        }
+      ],
+      "action_en": "TRAN's face, eyes lowered, unreadable",
+      "background_en": "black",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": {
+        "from": "ch09-p08",
+        "crop": [
+          20,
+          5,
+          60,
+          45
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch09-p09",
@@ -376,9 +676,35 @@
       ],
       "sfx": [],
       "inset_portrait": null,
-      "gap_after": "long",
+      "gap_after": "mid",
       "reuse": null,
       "image": "09"
+    },
+    {
+      "id": "ch09-p09a",
+      "mood": "C",
+      "place": "thap-phong",
+      "scene_tint": "white daylight through the round wind-door, indigo shadows",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [],
+      "action_en": "the pressed flower spinning down past his robe",
+      "background_en": "white light, small light dots",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch09-p09",
+        "crop": [
+          35,
+          60,
+          40,
+          40
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch09-p10",

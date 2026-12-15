@@ -37,6 +37,45 @@
       "image": "01"
     },
     {
+      "id": "ch06-p01a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "medium close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "smirking, hand near a hilt"
+        },
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "staring up, wary"
+        }
+      ],
+      "action_en": "SAM and VY on the wrecked glider in the rain, staring up at TRAN",
+      "background_en": "rain",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch05-p10",
+        "crop": [
+          5,
+          25,
+          60,
+          45
+        ]
+      },
+      "image": null
+    },
+    {
       "id": "ch06-p02",
       "mood": "A",
       "place": "thap-phong",
@@ -68,6 +107,39 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "02"
+    },
+    {
+      "id": "ch06-p02a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "extreme close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "hands only"
+        }
+      ],
+      "action_en": "the wax seal blazing gold between her hands, rain hissing off it",
+      "background_en": "rain",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch06-p02",
+        "crop": [
+          20,
+          42,
+          60,
+          40
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch06-p03",
@@ -143,6 +215,105 @@
       "image": "04"
     },
     {
+      "id": "ch06-p04a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "steady"
+        }
+      ],
+      "action_en": "VY not lowering the letter",
+      "background_en": "rain",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Thư thật. Ông nhìn kỹ đi.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch06-p02",
+        "crop": [
+          25,
+          0,
+          50,
+          40
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch06-p04b",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "fg",
+          "expression": "silent, turned away"
+        }
+      ],
+      "action_en": "TRAN silent, rain running off his hat brim",
+      "background_en": "rain",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": {
+        "from": "ch06-p04",
+        "crop": [
+          35,
+          0,
+          55,
+          45
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch06-p04c",
+      "mood": "E",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "wide, high angle from behind",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "tre",
+          "position": "fg",
+          "expression": "still, one hand half raised"
+        }
+      ],
+      "action_en": "flashback: the younger TRAN (no hat, black moustache, plain dark robe) alone on the tower terrace at dawn, watching a great cloud ship sail away from the city into the clouds, one hand half raised and never finishing the wave",
+      "background_en": "pale dawn sky, sea of clouds, heavy grain, desaturated",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "04c"
+    },
+    {
       "id": "ch06-p05",
       "mood": "E",
       "place": "thap-phong",
@@ -216,6 +387,52 @@
       "image": "06"
     },
     {
+      "id": "ch06-p06a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "medium two-shot, over the shoulder",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "jaw clenched, hand on hilt"
+        },
+        {
+          "id": "khoa",
+          "version": "default",
+          "position": "mid",
+          "expression": "calm, holding him back"
+        }
+      ],
+      "action_en": "SAM gripping a sabre hilt, ready to lunge; KHOA's bronze right hand clamps on his shoulder; storm wolves circling in the rain behind",
+      "background_en": "rain-black stone terrace, the half-open gate",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Ba mươi con sói. Ta đếm rồi.",
+          "x": 65,
+          "y": 12
+        },
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Thì sao?",
+          "x": 30,
+          "y": 86
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "06a"
+    },
+    {
       "id": "ch06-p07",
       "mood": "A",
       "place": "thap-phong",
@@ -261,6 +478,47 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "07"
+    },
+    {
+      "id": "ch06-p07a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "sam",
+          "version": "bang-tay",
+          "position": "fg",
+          "expression": "slammed down, teeth gritted"
+        }
+      ],
+      "action_en": "SAM face-down on the cracked stones, trying to rise",
+      "background_en": "rain, speed lines",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [
+        {
+          "text": "hự",
+          "size": "S",
+          "x": 70,
+          "y": 20,
+          "rotate": 0
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch06-p07",
+        "crop": [
+          0,
+          35,
+          60,
+          50
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch06-p08",
@@ -313,6 +571,76 @@
       "gap_after": "short",
       "reuse": null,
       "image": "08"
+    },
+    {
+      "id": "ch06-p08a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "medium close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "tran",
+          "version": "default",
+          "position": "fg",
+          "expression": "hand extended"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "mid",
+          "expression": "torn away"
+        }
+      ],
+      "action_en": "TRAN pulling LOC through the air with an open hand",
+      "background_en": "rain, wind streaks",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch06-p08",
+        "crop": [
+          0,
+          0,
+          55,
+          45
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch06-p08b",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "extreme close-up of hands",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "hands only"
+        },
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "fg",
+          "expression": "looking back"
+        }
+      ],
+      "action_en": "VY's hands (black leather bracers, crimson sleeves) clenched on LOC's misty tail as it thins and slips through her fingers like smoke; LOC's cyan eyes look back at her",
+      "background_en": "rain streaks, dark stone",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "08b"
     },
     {
       "id": "ch06-p09",
@@ -371,6 +699,39 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "09"
+    },
+    {
+      "id": "ch06-p09a",
+      "mood": "A",
+      "place": "thap-phong",
+      "scene_tint": "cold indigo rain",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vy",
+          "version": "default",
+          "position": "fg",
+          "expression": "pinned, teeth gritted"
+        }
+      ],
+      "action_en": "VY pinned under a storm wolf, watching the cylinder go",
+      "background_en": "lightning and rain",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": {
+        "from": "ch06-p09",
+        "crop": [
+          20,
+          52,
+          55,
+          45
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch06-p10",
