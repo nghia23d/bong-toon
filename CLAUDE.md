@@ -2,6 +2,10 @@
 
 Đọc `README.md` trước: cấu trúc, cách trang đọc hoạt động, quy trình vẽ ảnh.
 
+**Quy trình làm truyện bắt buộc theo `docs/PROMPT_webtoon_murim.md`** (style block, mood A–E, voice sheet, thứ tự làm và các điểm DỪNG xin duyệt). Không dùng ảnh chụp truyện đã xuất bản làm ảnh mẫu.
+
+Nguồn dữ liệu truyện: `world.json`, `glossary.json`, `characters/<id>/bible.json` + `voice.json`, `story/outline.md`, `chapters/chXX/script.json`.
+
 ## Bối cảnh
 - Bồng Toon: web đọc truyện tranh cuộn dọc tiếng Việt. Astro 7, tĩnh, deploy GitHub Pages (`npm run deploy`). Không có backend.
 - Truyện "Gió Ngược": cổ trang huyền huyễn, tông manhwa hành động trưởng thành (16+). **Không** vẽ hay viết theo kiểu thiếu nhi, dễ thương.
