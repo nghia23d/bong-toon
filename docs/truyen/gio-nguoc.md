@@ -50,7 +50,7 @@ Từ cấm và từ thay: `glossary.json → _cam` (`npm run check` tự bắt).
 | 9 | Giao tận tay | 10 | 9 |
 | 10 | Gió về | 10 | 10 |
 
-Đã vẽ đủ 116/116 ảnh (16/12/2026). Số lượt vẽ từng chương: `logs/cost.csv`.
+Đã vẽ đủ 116/116 ảnh, bìa và 6 chân dung theo nét mới (16/12/2026). Số lượt vẽ từng chương: `logs/cost.csv`.
 
 ## Điểm đã chấm (Codex)
 
@@ -65,7 +65,6 @@ Từ cấm và từ thay: `glossary.json → _cam` (`npm run check` tự bắt).
 
 ## Việc còn dở
 
-- Vẽ lại bìa và chân dung nhân vật theo nét mới (`node tools/ve-anh/ve-bia.mjs --bia | codex …`).
 - Ảnh nhân vật tách nền (`characters/_cutout/<id>.png`) cho hiệu ứng "bước ra khỏi khung": chưa có.
 - Kể chuyện bằng hình mới 7/10: chương đang 10–18 khung, ngắn so với chuẩn mới 20–25. Muốn kéo dài phải đổi cách đặt tên ảnh (đang theo số thứ tự khung) trước khi chèn khung.
 - Phần hai: kéo dài mỗi chương lên 25–40 khung (chèn khung, dùng `reuse`), móc ở 10.10: một dấu sáp lạ nữa.
