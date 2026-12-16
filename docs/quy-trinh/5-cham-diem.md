@@ -4,7 +4,7 @@
 
 ## Luật
 
-- Người chấm là **AI khác** với AI đã làm (đang dùng Codex CLI, chế độ chỉ đọc). Tự chấm thường cao hơn thật khoảng 1 điểm.
+- Người chấm là **agent Claude mới** (không phải agent đã viết/sửa), model `sonnet`, dặn chấm khắt khe. Tự chấm thường cao hơn thật khoảng 1 điểm. **Codex chỉ dùng để vẽ** (Nghĩa chốt 16/12: credit Codex dồn cho ảnh). Lệnh Codex chấm bên dưới chỉ để tham khảo.
 - Mục tiêu 9/10, **8–9 là đạt**. Sửa theo danh sách rồi chấm lại; dừng khi đạt hoặc sau 3 vòng không lên (ghi rõ còn thiếu gì vào thẻ truyện).
 - Chỉ đưa cho người chấm đúng dữ liệu cần (bản in thoại gọn, ảnh chụp), không đưa cả repo: đỡ token.
 - Không nhận góp ý làm sai giọng nhân vật hoặc sai thuật ngữ đã chốt; ghi lý do bỏ.
