@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Vẽ nốt mọi ảnh còn thiếu của mọi truyện (truyện gốc + truyen/*), rồi nén. Chạy từ gốc repo: bash tools/ve-anh/ve-con-thieu.sh [số luồng, mặc định 3]
+# Chỉ vẽ vài truyện: CHI="huong-cuoi" bash tools/ve-anh/ve-con-thieu.sh 5 (truyện mới chưa có bảng nhân vật thì đừng để bị vẽ).
 # Chạy song song nhiều luồng Codex: mỗi chương bị khoá (thư mục out/.dang-ve chứa PID) nên hai luồng không bao giờ vẽ trùng một chương.
 # Không lẫn ảnh giữa các luồng: mỗi phiên Codex lưu ảnh ở ~/.codex/generated_images/<mã phiên>/ riêng.
 # Hết credit / hết hạn mức thì mọi luồng dừng (log có dòng "ERROR: ...", cờ logs/.dung), không thử tiếp vô ích.
@@ -10,6 +11,7 @@ luong() { # một luồng: đi qua mọi chương, chương nào thiếu ảnh v
   for R in . truyen/*; do
     [ -d "$R/chapters" ] || continue
     SLUG=; [ "$R" != . ] && SLUG=$(basename "$R")
+    [ -n "${CHI:-}" ] && [[ " $CHI " != *" ${SLUG:-gio-nguoc} "* ]] && continue # CHI="huong-cuoi gio-nguoc": chỉ vẽ các truyện này
     for D in "$R"/chapters/ch*/; do
       D=${D%/}; N=$((10#${D##*ch}))
       [ -e logs/.dung ] && return
