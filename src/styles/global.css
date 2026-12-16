@@ -5,12 +5,12 @@
    Tối: xanh mực đêm, không đen tuyền; trang đọc tối sâu hơn để tranh nổi bật. Truyện thì nghiêm, khung web thì vui. */
 :root{
   color-scheme:light;
-  --bg:#F8F6F0; --soft:#EFF1F8; --card:#FFFEFB; --page-dot:rgba(26,29,58,.09); --ink:#1A1D3A; --ink2:#5C6285; --line:#E3E7F3;
+  --bg:#F8F6F0; --soft:#EFF1F8; --card:#FFFEFB; --page-dot:rgba(26,29,58,.065); --ink:#1A1D3A; --ink2:#5C6285; --line:#E3E7F3;
   --coral:#FF6B5E; --main:#D93A2F; --main-d:#A9281F; --on-main:#fff; --butter:#FFD66B; --focus:#0F8F7D; --mint:#0F9D8A;
   --sun:#FFF1C7; --sky:#E1F0FF; --leaf:#DDF6EC; --rose:#FFE5E1; --grape:#ECE6FF; /* nền pastel cho chip, ô số chương, thẻ */
   --strip:#F8F6F0; /* nền giữa các khung trong trang đọc */
   --glass:rgba(255,255,255,.86); --stage:#13141E;
-  --ink-line:#1A1D3A; --tone-dot:rgba(26,29,58,.09); --tone:radial-gradient(rgba(255,255,255,.2) 1.3px,transparent 1.8px) 0 0/12px 12px; /* nét viền và chấm lưới kiểu truyện tranh */
+  --ink-line:#1A1D3A; --tone-dot:rgba(26,29,58,.09); --tone:radial-gradient(rgba(255,255,255,.2) 1.3px,transparent 1.8px) 0 0/18px 18px; /* nét viền và chấm lưới kiểu truyện tranh */
   --r-s:12px; --r:22px; --r-l:30px; /* ba cỡ bo góc dùng chung: ảnh nhỏ, thẻ, khối lớn */
   --sh:0 14px 30px -20px rgba(26,29,58,.4); --sh-lg:0 30px 60px -30px rgba(26,29,58,.5);
   --ease:cubic-bezier(.2,.8,.2,1); --spring:cubic-bezier(.3,1.5,.5,1); --t-fast:.2s; --t:.35s; --t-slow:.6s;
@@ -18,7 +18,7 @@
 }
 :root[data-theme="toi"]{
   color-scheme:dark;
-  --bg:#1A1C27; --soft:#232633; --card:#262938; --ink:#ECEDF4; --ink2:#B4B9CE; --line:#343849; --page-dot:rgba(255,255,255,.07);
+  --bg:#1A1C27; --soft:#232633; --card:#262938; --ink:#ECEDF4; --ink2:#B4B9CE; --line:#343849; --page-dot:rgba(255,255,255,.05);
   --main:#FF7166; --main-d:#C9483D; --on-main:#1A0E0D; --focus:#5FD8C4; --mint:#2BB8A3;
   --sun:rgba(255,214,107,.13); --sky:rgba(120,180,255,.13); --leaf:rgba(80,210,160,.12); --rose:rgba(255,113,102,.14); --grape:rgba(170,140,255,.14);
   --strip:#161821; --glass:rgba(26,28,39,.86); --stage:#14161F; --ink-line:#525878; --tone-dot:rgba(255,255,255,.07);
@@ -28,7 +28,7 @@
 /* ---------- Nền tảng ---------- */
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:80px;background:var(--bg)}
-body{margin:0;font-family:var(--f);font-size:17px;line-height:1.65;color:var(--ink);background:radial-gradient(var(--page-dot) 1.2px,transparent 1.7px) 0 0/14px 14px,var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;font-family:var(--f);font-size:17px;line-height:1.65;color:var(--ink);background:radial-gradient(var(--page-dot) 1.2px,transparent 1.7px) 0 0/22px 22px,var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.1;margin:0;letter-spacing:-.015em;text-wrap:balance}
@@ -137,7 +137,7 @@ html.vt-theme::view-transition-old(root),html.vt-theme::view-transition-new(root
 .stage{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(160deg,color-mix(in srgb,var(--story,#7DB7FF) 18%,#fff) 0%,#FFF6DA 52%,#FFE3DE 100%);color:var(--ink);
   --ink2:#4B5175; --line:rgba(26,29,58,.12); --card:rgba(255,255,255,.75)}
 .stage-bg{position:absolute;inset:-12%;z-index:-2;width:124%;height:124%;max-width:none;object-fit:cover;filter:blur(48px) saturate(1.4);opacity:.1;transform:translateZ(0)}
-.stage::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(rgba(26,29,58,.05) 1.2px,transparent 1.7px) 0 0/14px 14px} /* chấm lưới như trang chủ */
+.stage::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(rgba(26,29,58,.04) 1.2px,transparent 1.7px) 0 0/22px 22px} /* chấm lưới như trang chủ */
 :root[data-theme="toi"] .stage{background:var(--stage);--ink:#F5F5FA;--ink2:#C4C7D8;--line:rgba(255,255,255,.2);--card:rgba(255,255,255,.07);--soft:rgba(255,255,255,.12);--focus:#7BE3D2}
 :root[data-theme="toi"] .stage-bg{filter:blur(40px) saturate(1.35) brightness(.5);opacity:1}
 :root[data-theme="toi"] .stage::after{background:radial-gradient(90% 75% at 72% 40%,transparent,rgba(10,11,16,.6)),linear-gradient(180deg,rgba(10,11,16,.25),transparent 30%,rgba(10,11,16,.35))}
@@ -229,7 +229,7 @@ html.vt-theme::view-transition-old(root),html.vt-theme::view-transition-new(root
 .chaps a{display:grid;gap:10px;text-decoration:none;border-radius:var(--r)}
 .chap-thumb{position:relative;display:grid;place-items:center;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background-color:var(--sky);border:2px solid var(--line);transition:transform var(--t) var(--spring),box-shadow var(--t) var(--ease),border-color var(--t)}
 .chaps li:nth-child(4n+2) .chap-thumb{background-color:var(--sun)}.chaps li:nth-child(4n+3) .chap-thumb{background-color:var(--leaf)}.chaps li:nth-child(4n+4) .chap-thumb{background-color:var(--grape)}
-.chap-thumb.is-empty{background-image:radial-gradient(var(--tone-dot) 1.2px,transparent 1.7px);background-size:11px 11px}
+.chap-thumb.is-empty{background-image:radial-gradient(var(--tone-dot) 1.2px,transparent 1.7px);background-size:18px 18px}
 .chap-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform var(--t-slow) var(--ease)}
 .chap-thumb b{font:800 clamp(44px,5vw,64px)/1 var(--head);color:color-mix(in srgb,var(--ink) 75%,transparent)}
 .chap-thumb em{position:absolute;left:10px;bottom:10px;font-style:normal;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--card);color:var(--ink);box-shadow:0 0 0 1.5px var(--line)}
@@ -304,8 +304,8 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .home-top{padding:24px 0 8px}
 .hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:16px;align-items:stretch}
 .hero-intro,.feat{position:relative;min-width:0;border:2.5px solid var(--ink-line);border-radius:var(--r)}
-.hero-intro{padding:28px 32px 24px;background:radial-gradient(color-mix(in srgb,var(--butter) 55%,transparent) 1.6px,transparent 2.1px) 0 0/13px 13px,var(--sun)}
-:root[data-theme="toi"] .hero-intro{background:radial-gradient(rgba(255,214,107,.1) 1.4px,transparent 1.9px) 0 0/13px 13px,var(--card)}
+.hero-intro{padding:28px 32px 24px;background:radial-gradient(color-mix(in srgb,var(--butter) 55%,transparent) 1.6px,transparent 2.1px) 0 0/20px 20px,var(--sun)}
+:root[data-theme="toi"] .hero-intro{background:radial-gradient(rgba(255,214,107,.1) 1.4px,transparent 1.9px) 0 0/20px 20px,var(--card)}
 .hero-intro .bubble{margin-bottom:16px}
 .hero-intro h1{font-size:clamp(36px,4.2vw,56px);line-height:1;letter-spacing:-.02em;max-width:11em}
 .hero-lead{margin-top:12px;color:var(--ink2);font-size:17px;max-width:32em}
@@ -374,7 +374,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .cont-txt .shelf-bar{margin:8px 0 2px}
 /* Theo thể loại: ô màu pastel, bấm mở trang Khám phá đã lọc sẵn */
 .genre-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
-.genre-tiles a{display:grid;align-content:end;gap:2px;min-height:96px;padding:14px 18px;border:2.5px solid var(--ink-line);border-radius:var(--r);background:radial-gradient(var(--tone-dot) 1.2px,transparent 1.7px) 0 0/11px 11px,var(--sky);text-decoration:none;transition:transform var(--t) var(--spring),box-shadow var(--t)}
+.genre-tiles a{display:grid;align-content:end;gap:2px;min-height:96px;padding:14px 18px;border:2.5px solid var(--ink-line);border-radius:var(--r);background:radial-gradient(var(--tone-dot) 1.2px,transparent 1.7px) 0 0/18px 18px,var(--sky);text-decoration:none;transition:transform var(--t) var(--spring),box-shadow var(--t)}
 .genre-tiles li:nth-child(5n+2) a{background-color:var(--sun)}.genre-tiles li:nth-child(5n+3) a{background-color:var(--leaf)}.genre-tiles li:nth-child(5n+4) a{background-color:var(--grape)}.genre-tiles li:nth-child(5n+5) a{background-color:var(--rose)}
 .genre-tiles a:hover{transform:translate(-2px,-3px) rotate(-1deg);box-shadow:5px 5px 0 var(--ink-line)}
 .genre-tiles a:active{transform:scale(.97);transition-duration:.08s}
@@ -417,7 +417,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .kp-count{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;min-height:44px;color:var(--ink2);font-weight:600;font-size:15px}
 .kp-reset{min-height:44px;padding:0 16px;border:0;border-radius:999px;background:var(--rose);color:var(--main);font-weight:700;font-size:14.5px;cursor:pointer;transition:transform var(--t) var(--spring)}
 .kp-reset:active{transform:scale(.95)}
-.kp-empty{display:grid;justify-items:center;gap:10px;padding:44px 20px;border:2.5px dashed var(--line);border-radius:var(--r);background:radial-gradient(var(--tone-dot) 1.2px,transparent 1.7px) 0 0/12px 12px;text-align:center}
+.kp-empty{display:grid;justify-items:center;gap:10px;padding:44px 20px;border:2.5px dashed var(--line);border-radius:var(--r);background:radial-gradient(var(--tone-dot) 1.2px,transparent 1.7px) 0 0/18px 18px;text-align:center}
 .sec .kp-empty h2{font-size:28px}.sec .kp-empty h2::after{display:none}
 .kp-empty p{max-width:30em;color:var(--ink2)}
 .kp-empty .btn{margin-top:6px}
