@@ -53,7 +53,15 @@
    "action_en": "two square red seal impressions side by side, one on the cream divorce letter and one on the yellow pawn ticket, identical in shape",
    "background_en": "workbench",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Son Tiên làm cho Diễn ngâm nước không phai. Son thường gặp nước sẽ loang.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -82,7 +90,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Son ta làm cho chàng ngâm nước không phai. Để ta nhỏ nước thử.",
+     "text": "Để ta nhỏ nước thử.",
      "x": 50,
      "y": 10
     },
@@ -150,27 +158,27 @@
   {
    "id": "ch06-p03b",
    "mood": "A",
-   "place": "pho",
-   "scene_tint": "fresh spring daylight",
-   "shot": "wide shot, high angle",
+   "place": "tay-vien",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
+   "shot": "close-up, night",
    "group_with": null,
    "cast": [
     {
      "id": "tien",
      "version": "default",
-     "position": "bg",
-     "expression": "numb"
+     "position": "fg",
+     "expression": "grim focus"
     }
    ],
-   "action_en": "TIEN walks back alone down the busy street, small among the crowd, pear petals blowing past her; the young soldier trails behind at a respectful distance",
-   "background_en": "a busy ancient Chinese street: tiled shop fronts with cloth banners (no readable writing), stone bridge, vendors, pear blossom petals drifting",
+   "action_en": "night: alone at her workbench, TIEN practises with the bamboo spatula on a torn scrap of old mounted paper, splitting the layers again and again, a pile of failed scraps beside the lamp",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
    "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "03b"
+   "image": "03c"
   },
   {
    "id": "ch06-p04",

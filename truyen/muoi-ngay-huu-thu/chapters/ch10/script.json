@@ -38,7 +38,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Góc này thiếu mảnh ta đã bóc. Đây là bức giả!",
+     "text": "Góc này thiếu mảnh ta đã bóc. Bức bị rạch là bức giả của Thôi Vân Hạc!",
      "x": 30,
      "y": 10
     }
@@ -71,16 +71,23 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Chiều qua ta đổi tranh, rồi để Phúc nghe chuyện bóc.",
+     "text": "Bức vua ban, ta cất từ chiều.",
      "x": 50,
      "y": 10
     },
     {
-     "who": "linh",
+     "who": "dien",
      "type": "say",
-     "text": "Bẩm, bắt được lúc hắn đang rạch. Từ đường đã khóa.",
+     "text": "Treo bức giả, để Phúc nghe chuyện bóc.",
      "x": 50,
      "y": 20
+    },
+    {
+     "who": "linh",
+     "type": "say",
+     "text": "Bẩm, bắt được Phúc lúc đang rạch. Từ đường đã khóa.",
+     "x": 50,
+     "y": 84
     }
    ],
    "sfx": [],
@@ -170,14 +177,14 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Bẩm Thượng cung, bức trong phủ là giả. Bức thật đã bị đem cầm.",
+     "text": "Bẩm Thượng cung, bức trong phủ là giả. Ba giám họa đã ký.",
      "x": 50,
      "y": 10
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Tờ cầm đồ đóng ấn riêng của Bùi Diễn.",
+     "text": "Bức vua ban đã bị đem cầm. Tờ cầm đồ đóng ấn riêng của Bùi Diễn.",
      "x": 50,
      "y": 20
     }
@@ -210,7 +217,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Nghe nói đêm qua bức giả ấy còn bị rạch ba đường. Phi tang thì phải.",
+     "text": "Nghe nói đêm qua bức trong phủ còn bị rạch ba đường. Phi tang thì phải.",
      "x": 50,
      "y": 10
     }
@@ -460,7 +467,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Xin Thượng cung cho phép ta bóc lớp trong cùng.",
+     "text": "Xin Thượng cung cho phép ta bóc lớp trong cùng của bức vua ban.",
      "x": 50,
      "y": 10
     },
@@ -474,7 +481,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Bức giả của Thôi Vân Hạc. Tranh nhà vua, ta chưa chạm.",
+     "text": "Bức giả của Thôi Vân Hạc.",
      "x": 50,
      "y": 84
     }
@@ -505,11 +512,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "thuongcung",
+     "type": "say",
+     "text": "Bức ấy không phải ngự vật, ta không tính. Cho phép.",
+     "x": 50,
+     "y": 10
+    },
+    {
      "who": "",
      "type": "narr",
-     "text": "Thượng cung gật đầu. Lớp trong cùng: mảnh giấy Khúc Mặc giấu mười lăm năm trước.",
+     "text": "Lớp trong cùng: mảnh giấy Khúc Mặc giấu mười lăm năm trước.",
      "x": 50,
-     "y": 2
+     "y": 98
     }
    ],
    "sfx": [],
@@ -540,7 +554,7 @@
     {
      "who": "thuongcung",
      "type": "say",
-     "text": "Mảnh giấy nằm trong hồ cũ, không ai thêm vào sau.",
+     "text": "Giấy nằm dưới lớp hồ đã khô mười lăm năm. Không ai nhét vào sau được.",
      "x": 40,
      "y": 86
     },
@@ -645,21 +659,21 @@
      "expression": "watching"
     }
    ],
-   "action_en": "two constables in red-and-black drag in PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin, hands bound, and force him to kneel; he points a shaking finger at THOI",
+   "action_en": "two constables in red-and-black force PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin, hands bound, to kneel; DIEN holds up the river-mud-stained hem of PHUC's grey tunic before his face; PHUC shakes and glances at THOI",
    "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
    "technique": null,
    "dialogue": [
     {
      "who": "phuc",
      "type": "say",
-     "text": "Thôi đại nhân dặn rạch ba đường, xẻ nát góc có mảnh giấy!",
+     "text": "Thôi đại nhân bảo... chỉ dọa lão bán giấy thôi...",
      "x": 50,
      "y": 10
     },
     {
-     "who": "phuc",
+     "who": "kinhtrieu",
      "type": "say",
-     "text": "Lão bán giấy cũng là tiểu nhân giết, theo lệnh ngài ấy.",
+     "text": "Chủ hiệu Vạn Bảo cũng khai rồi: Thôi Vân Hạc trả bạc cho hắn.",
      "x": 50,
      "y": 20
     }
@@ -676,7 +690,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "15"
+   "image": "15b"
   },
   {
    "id": "ch10-p18",
@@ -706,7 +720,7 @@
     {
      "who": "kinhtrieu",
      "type": "say",
-     "text": "Giải đi. Bắt cả chủ hiệu Vạn Bảo.",
+     "text": "Giải đi.",
      "x": 50,
      "y": 10
     },

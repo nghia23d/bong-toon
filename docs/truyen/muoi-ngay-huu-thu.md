@@ -45,19 +45,19 @@ Chi tiết chuỗi nhân quả, bảng giả thuyết từng chương, bảng ma
 | Số | Tên | Khung | Ảnh mới cần vẽ | Reuse | Khung không chữ | Khung chỉ lời dẫn | Ảnh đã vẽ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Hưu thư trong tiệc | 25 | 21 | 4 | 5 | 5 | 0 |
-| 2 | Mùi lê | 24 | 20 | 4 | 9 | 4 | 0 |
+| 2 | Mùi lê | 24 | 20 | 4 | 8 | 4 | 0 |
 | 3 | Hiệu cầm đồ Vạn Bảo | 25 | 21 | 4 | 7 | 5 | 0 |
 | 4 | Ngăn kéo thứ ba | 25 | 21 | 4 | 10 | 3 | 0 |
-| 5 | Lớp giấy thứ hai | 24 | 21 | 3 | 10 | 3 | 0 |
-| 6 | Con dấu | 25 | 22 | 3 | 7 | 2 | 0 |
+| 5 | Lớp giấy thứ hai | 24 | 21 | 3 | 11 | 3 | 0 |
+| 6 | Con dấu | 25 | 22 | 3 | 6 | 3 | 0 |
 | 7 | Tờ tự thú | 24 | 19 | 5 | 8 | 1 | 0 |
-| 8 | Bến Tây | 25 | 21 | 4 | 10 | 2 | 0 |
+| 8 | Bến Tây | 25 | 21 | 4 | 11 | 2 | 0 |
 | 9 | Người viết thư | 25 | 22 | 3 | 7 | 1 | 0 |
-| 10 | Ngày thứ mười | 25 | 20 | 5 | 4 | 4 | 0 |
+| 10 | Ngày thứ mười | 25 | 20 | 5 | 4 | 3 | 0 |
 
 Tổng: 247 khung, 208 ảnh mới, 39 khung `reuse` (16%; mỗi ảnh nguồn dùng lại 1 lần, không 2 reuse liền nhau, chỉ 1 reuse chéo chương là hồi tưởng ch8 ← `ch04-p07a`). Khung không chữ (không bong bóng nào): 77 (31%); thêm 30 khung chỉ có lời dẫn → 107 khung không thoại (43%). (Số "82/33%" ghi trước đây là đếm cả khung chỉ lời dẫn, đã sửa.)
 
-Sửa vòng 5 so với commit trước (chưa ảnh nào được vẽ): thêm `ch09-p23c` (ảnh `23c`, mắt Phúc rình), `ch09-p14a`, `ch10-p01a` (reuse); bỏ `ch02-p11a`, `ch10-p09`, `ch09-p10`, `ch09-p16` (2 cái sau là reuse); đổi tên ảnh `ch02 06b`, `ch03 21b 22b`, `ch05 02b`, `ch06 16b`, `ch07 11b`, `ch08 19c 20b`, `ch09 14b 23b`; `ch09-p09`, `ch09-p12` trở lại ảnh gốc `09`, `12`. Tổng ảnh mới 209 → 208.
+Sửa vòng 5 so với commit trước (chưa ảnh nào được vẽ): thêm `ch09-p23c` (ảnh `23c`, mắt Phúc rình), `ch09-p14a`, `ch10-p01a` (reuse); bỏ `ch02-p11a`, `ch10-p09`, `ch09-p10`, `ch09-p16` (2 cái sau là reuse); đổi tên ảnh `ch02 06b`, `ch03 21b 22b`, `ch05 02b`, `ch06 16b`, `ch07 11b`, `ch08 19c 20b`, `ch09 14b 23b`; `ch09-p09`, `ch09-p12` trở lại ảnh gốc `09`, `12`. Tổng ảnh mới 209 → 208. Vòng 6 đổi tên ảnh `ch03 11b`, `ch06 03c` (thay 03b: Tiên tập bóc giấy), `ch08 20c` (thay 20b), `ch09 01b`, `ch10 15b`; không thêm, không bớt khung.
 
 ## Chấm điểm (vòng 0–3 Codex CLI; từ vòng 4 agent Claude mới chấm, Codex chỉ vẽ; Claude tự chấm trước từ vòng 2)
 
@@ -68,7 +68,8 @@ Sửa vòng 5 so với commit trước (chưa ảnh nào được vẽ): thêm `
 | 2 | 8 | 7,4 | 8,2 | 8 | 8,5 | 8 / 8 / 8 / 7,5 / 8 |
 | 3 | hết credit | hết credit | hết credit | hết credit | 8 | 8,5 / 8,3 / 8,3 / 8 / 8,7 |
 | 4 (agent Claude mới chấm, `v4/kq-claude.txt`) | 8,0 | 7,8 | 8,3 | 7,6 | 8,2 | |
-| 5 (chưa chấm) | | | | | | 8,7 / 8,8 / 8,6 / 8,6 / 8,8 |
+| 5 (agent Claude mới chấm, `v5/kq-claude.txt`) | 8,5 | 8,1 | 8,5 | 7,9 | 8,5 | 8,7 / 8,8 / 8,6 / 8,6 / 8,8 |
+| 6 (chưa chấm) | | | | | | 8,9 / 8,9 / 8,7 / 8,6 / 9,0 |
 
 Log: `logs/cham-muoi-ngay-huu-thu/v1..v4/`.
 

@@ -24,7 +24,7 @@
      "expression": "standing rigid by the door"
     }
    ],
-   "action_en": "THOI sits down in DIEN's chair as if he were the host, setting the lantern on the desk, the rolled forged scroll across his knees; TIEN stands rigid by the door",
+   "action_en": "THOI sits in DIEN's chair as if he were the host, the lantern and an unsealed pale green letter on the desk before him, the rolled forged scroll across his knees; TIEN stands rigid by the door",
    "background_en": "dark study, case files",
    "technique": null,
    "dialogue": [
@@ -47,7 +47,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "01"
+   "image": "01b"
   },
   {
    "id": "ch09-p02",
@@ -112,14 +112,14 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Phải, ta là Nhạn.",
+     "text": "“Đừng tin chồng nàng. Ta mới là người tin nàng.”",
      "x": 50,
      "y": 86
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Thư ta ướp hoa lê, để nàng nhớ tới cây lê bên viện hắn.",
+     "text": "Lá này chưa kịp gửi. Vẫn ướp hoa lê, như mọi lá.",
      "x": 50,
      "y": 10
     }
@@ -165,9 +165,16 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Hai năm trước, Bùi Diễn xử chém em trai ta. Nó tên Thôi Nhạn.",
+     "text": "Em trai ta tên Thôi Nhạn. Ta mượn tên nó viết thư.",
      "x": 30,
      "y": 86
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Hai năm trước, Bùi Diễn xử chém nó.",
+     "x": 70,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -238,7 +245,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Thư thì ta viết thật lòng. Tranh thì không.",
+     "text": "Tranh giả nhìn mãi cũng ra. Người thì không.",
      "x": 50,
      "y": 86
     }
@@ -321,21 +328,21 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Ngày thứ mười, lời giám họa của ta và tờ cầm đồ. Bùi Diễn chết.",
+     "text": "Ba giám họa đã ký: bức trong phủ là giả. Giờ Ngọ, ta có tờ cầm đồ.",
      "x": 45,
      "y": 10
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Đêm tiệc, nàng mà vào ngục Kinh Triệu, người của ta đã ép nàng khai tên hắn.",
+     "text": "Mùa này, cái gì cũng dễ vỡ. Kể cả họ Bùi.",
      "x": 50,
      "y": 86
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Tờ hưu thư phá kế ấy. Hắn tính giỏi thật.",
+     "text": "Còn nàng... hắn đã viết hưu thư. Hắn tính giỏi thật.",
      "x": 50,
      "y": 10
     }
@@ -368,9 +375,16 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Hưu thư... là để cứu ta?",
+     "text": "Đêm tiệc, không có tờ này, ta đã vào ngục Kinh Triệu...",
      "x": 50,
      "y": 86
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Hưu thư... là để giữ ta?",
+     "x": 50,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -471,7 +485,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Giữ đi, Diễn đệ. Lời vợ chồng ngươi, ai tin?",
+     "text": "Giữ đi, Diễn đệ. Giờ Ngọ, tờ cầm đồ của ta vẫn đủ.",
      "x": 50,
      "y": 10
     }
@@ -776,7 +790,7 @@
      "expression": "stern"
     }
    ],
-   "action_en": "daytime: case files with tiny goose marks, a box of pale green letters and a bowl of water on the desk; DIEN and TIEN work side by side; BUI OLD MADAM stands in the doorway with her cane; in the foreground PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin pours tea",
+   "action_en": "daytime: case files with tiny goose marks, a box of pale green letters and a bowl of water on the desk; DIEN and TIEN work side by side; BUI OLD MADAM stands in the doorway with her cane; in the foreground a servant in a grey tunic, face cut off by the frame edge, pours tea",
    "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
    "technique": null,
    "dialogue": [
@@ -823,7 +837,7 @@
    "shot": "extreme close-up",
    "group_with": null,
    "cast": [],
-   "action_en": "PHUC's hand on a teapot (grey servant sleeve): the spout trembles and tea spills over the rim of the cup onto the desk",
+   "action_en": "a hand in a grey servant sleeve on a teapot: the spout trembles and tea spills over the rim of the cup onto the desk",
    "background_en": "dark wood desk",
    "technique": null,
    "dialogue": [],
@@ -871,13 +885,6 @@
      "text": "Thiếp biết. Cả bát lê chưng nữa.",
      "x": 70,
      "y": 86
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Nàng viết, nàng thích mùi lê trên thư.",
-     "x": 30,
-     "y": 10
     }
    ],
    "sfx": [],
@@ -919,7 +926,7 @@
    "shot": "close-up through a door crack, night",
    "group_with": null,
    "cast": [],
-   "action_en": "night: through the crack of the ancestral hall door, one eye of PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin peers in; inside, a spring river scroll hangs in the niche in the dim incense glow; a small knife glints in his grey sleeve",
+   "action_en": "night: through the crack of the ancestral hall door, a single eye peers in; inside, a spring river scroll hangs in the niche in the dim incense glow; a small knife glints in a grey sleeve",
    "background_en": "dark wooden door, thin strip of incense light",
    "technique": null,
    "dialogue": [],
