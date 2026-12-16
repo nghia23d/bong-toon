@@ -16,8 +16,8 @@ Mọi lượt chấm ảnh đều làm y như sau, không tự chế lệnh khá
 1. `[TRUYEN=<slug>] node tools/ve-anh/cham-anh.mjs <chương> [tên khung ...]` → tạo `tools/ve-anh/out/cham/<slug>-chXX/`: lưới ảnh, tờ bản mẫu, `lenh.txt` (hồ sơ nhân vật + đề bài từng khung + danh sách khung BẮT BUỘC soi ảnh gốc + mẫu trả lời).
 2. Giao **agent Sonnet mới** đúng một câu: `Đọc <đường dẫn lenh.txt> và làm đúng từng bước.` Không tóm tắt lại, không thêm bớt.
 3. Bài chấm phải có dòng `ĐÃ LÀM: bản mẫu ✓ | lưới n/n ✓ | ảnh gốc đã mở: ...`. Thiếu dòng này, hoặc không mở đủ ảnh gốc bắt buộc → **bài không tính**, giao lại agent mới.
-4. Tiêu chí số 1 là **nhất quán nhân vật** (so bản mẫu và so giữa các khung), sau đó mới tới đúng đề bài, giải phẫu, không chữ, nét đồng đều.
-5. Khung < 8 → vẽ lại bằng câu sửa trong bài chấm → chấm lại **chỉ các khung đó** bằng `cham-anh.mjs <chương> <tên khung>`; tối đa 3 vòng.
+4. Mỗi khung có **điểm nhất quán (NQ) riêng, bắt buộc ≥ 9** (Nghĩa chốt 17/12): nhân vật, đồ vật xuyên suốt (`props/`), bối cảnh lặp lại (`places/`) phải giống bản mẫu và giống nhau giữa các khung. NQ < 9 là vẽ lại dù điểm chung cao. Điểm chung (đúng đề bài, giải phẫu, không chữ, nét đồng đều) đạt ≥ 8.
+5. Khung NQ < 9 hoặc chung < 8 → vẽ lại bằng câu sửa trong bài chấm → chấm lại **chỉ các khung đó** bằng `cham-anh.mjs <chương> <tên khung>`; tối đa 3 vòng.
 
 ## Lệnh chạy Codex chấm
 
