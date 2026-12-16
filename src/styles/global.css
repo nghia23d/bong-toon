@@ -225,7 +225,7 @@ html.vt-theme::view-transition-old(root),html.vt-theme::view-transition-new(root
 .note a{color:var(--main);font-weight:700}
 
 /* Danh sách chương: thẻ dọc như một khung truyện */
-.chaps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px 16px}
+.chaps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px 16px;max-width:960px}
 .chaps a{display:grid;gap:10px;text-decoration:none;border-radius:var(--r)}
 .chap-thumb{position:relative;display:grid;place-items:center;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background-color:var(--sky);border:2px solid var(--line);transition:transform var(--t) var(--spring),box-shadow var(--t) var(--ease),border-color var(--t)}
 .chaps li:nth-child(4n+2) .chap-thumb{background-color:var(--sun)}.chaps li:nth-child(4n+3) .chap-thumb{background-color:var(--leaf)}.chaps li:nth-child(4n+4) .chap-thumb{background-color:var(--grape)}
