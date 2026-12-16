@@ -6,7 +6,7 @@ dem() { ls $R/props/*.png $R/places/*.png 2>/dev/null | wc -l | tr -d ' '; }
 TRUOC=-1; KHONG=0
 for TRY in $(seq 1 20); do
   [ "$(node tools/ve-anh/ve-vat.mjs | grep -c '^- ')" -eq 0 ] && break
-  N=$(dem); [ "$N" -le "$TRUOC" ] && KHONG=$((KHONG + 1)) || KHONG=0; [ "$KHONG" -ge 2 ] && { echo "2 phiên liền không thêm, dừng"; break; }; TRUOC=$N
+  N=$(dem); [ "$N" -le "$TRUOC" ] && KHONG=$((KHONG + 1)) || KHONG=0; [ "$KHONG" -ge 1 ] && { echo "phiên trước không thêm tấm nào: DỪNG, xem log"; break; }; TRUOC=$N
   node tools/ve-anh/ve-vat.mjs | "$CODEX" exec -s workspace-write --skip-git-repo-check -C . "${FLAGS[@]}" - > "logs/ve-$TRUYEN-vat-$TRY.txt" 2>&1
   grep -qE "^ERROR:.*(out of credits|usage limit)" "logs/ve-$TRUYEN-vat-$TRY.txt" && { echo "hết credit"; break; }
 done

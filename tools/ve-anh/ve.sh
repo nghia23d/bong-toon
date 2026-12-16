@@ -2,7 +2,7 @@
 # Vẽ các khung còn thiếu của một chương bằng Codex CLI. Chạy từ gốc repo: bash tools/ve-anh/ve.sh <số chương>
 # Truyện khác truyện ở gốc: TRUYEN=<slug> bash tools/ve-anh/ve.sh <số chương>  (dữ liệu ở truyen/<slug>/)
 # Vẽ đôi (tốn credit bằng nửa, khung thấp hơn ~11%): DOI=1 bash tools/ve-anh/ve.sh <số chương>
-# Ảnh PNG vào chapters/chXX/out/; sau đó chạy node tools/ve-anh/nen-anh.mjs. Mỗi phiên Codex 1 lô 3 ảnh, lặp phiên tới khi đủ (2 phiên liền không thêm khung thì dừng); khung đã có thì bỏ qua.
+# Ảnh PNG vào chapters/chXX/out/; sau đó chạy node tools/ve-anh/nen-anh.mjs. Mỗi phiên Codex 1 lô 3 ảnh, lặp phiên tới khi đủ (1 phiên không thêm khung là dừng hẳn); khung đã có thì bỏ qua.
 set -uo pipefail
 N=$1; CH=$(printf '%02d' "$N"); R=${TRUYEN:+truyen/$TRUYEN}; R=${R:-.}; OUT=$R/chapters/ch$CH/out; TAG=${TRUYEN:+$TRUYEN-}; CODEX=${CODEX:-/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex}
 mkdir -p "$OUT" logs
@@ -18,7 +18,7 @@ TRUOC=-1; KHONG=0
 for TRY in $(seq 1 $((NEED / 2 + 6))); do
   HAVE=$(have)
   [ "$HAVE" -ge "$NEED" ] && break
-  [ "$HAVE" -le "$TRUOC" ] && KHONG=$((KHONG + 1)) || KHONG=0; [ "$KHONG" -ge 2 ] && { echo "2 phiên liền không thêm khung, dừng"; break; }; TRUOC=$HAVE
+  [ "$HAVE" -le "$TRUOC" ] && KHONG=$((KHONG + 1)) || KHONG=0; [ "$KHONG" -ge 1 ] && { echo "phiên trước không thêm khung nào: DỪNG, xem log, không đốt credit thử lại"; break; }; TRUOC=$HAVE
   node tools/ve-anh/tao-prompt.mjs "$N" | "$CODEX" exec -s workspace-write --skip-git-repo-check -C . "${FLAGS[@]}" - > "logs/ve-${TAG}ch$CH-$TRY.txt" 2>&1
   [ "${DOI:-}" = 1 ] && node tools/ve-anh/tach-doi.mjs "$OUT" # vẽ đôi: cắt ảnh 2 khung thành 2 file
   grep -qE "^ERROR:.*(out of credits|usage limit)" "logs/ve-${TAG}ch$CH-$TRY.txt" && { echo "Codex hết credit"; break; }
