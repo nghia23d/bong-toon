@@ -9,6 +9,7 @@ mkdir -p "$OUT" logs
 # Không đính kèm ảnh vào hội thoại (-i): ảnh đính kèm bị gửi lại ở MỌI lượt. Prompt ghi sẵn đường dẫn "Refs:" cho từng khung, công cụ vẽ tự đọc.
 # Tắt công cụ không dùng cho gọn ngữ cảnh mỗi lượt (đo: 90K → 71K ký tự).
 FLAGS=(--disable multi_agent --disable plugins --disable apps --disable browser_use --disable computer_use --disable goals --disable skill_search --disable tool_suggest --disable in_app_browser)
+node tools/ve-anh/kiem-ve.mjs "$N" || { echo "kiem-ve báo lỗi, không vẽ chương $N"; exit 1; } # bắt lỗi trước khi tốn credit
 # số khung (không reuse) đã có ảnh; tên ảnh = trường image, chưa có thì số thứ tự
 have() { node -e "const fs=require('fs'),s=require('./$R/chapters/ch$CH/script.json');console.log(s.panels.filter((p,i)=>!p.reuse&&fs.existsSync('$OUT/'+(p.image||String(i+1).padStart(2,'0'))+'.png')).length)"; }
 NEED=$(node -e "const s=require('./$R/chapters/ch$CH/script.json');console.log(s.panels.filter(p=>!p.reuse).length)")

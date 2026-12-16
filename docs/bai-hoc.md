@@ -61,3 +61,4 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
   - Mỗi lần reset được ~85–95 lệnh vẽ, tức **~140–170 khung đạt** (ảnh đôi, trừ ~15% vẽ lại).
   - Truyện 3 + 4 (~420 khung) cần ~3 lần reset.
   - Nếu số đo thật lệch nhiều, sửa lại mục này.
+- **Phí credit là do LỖI, không do song song** (17/12: truyện 4 phí ~8 phiên): credit tính theo token, song song chỉ làm hết nhanh hơn. Chặn lỗi trước khi vẽ: `ve.sh` tự chạy `tools/ve-anh/kiem-ve.mjs` (miễn phí). Script này bắt nhân vật thiếu hồ sơ hoặc bản mẫu, phiên bản trang phục không có, mô tả ghi lẫn chương ("from ch2"), đường dẫn tham chiếu hỏng, prompt lỗi, và nhắc ảnh mẫu đồ vật/bối cảnh chưa vẽ. Lượt thử nhỏ phải có **≥ 2 lô** và **mỗi truyện mới chạy thử riêng**: lỗi "Codex dừng sau lô đầu" lọt vì lượt thử chỉ có 1 lô.
