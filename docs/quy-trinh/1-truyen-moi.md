@@ -16,11 +16,11 @@
 | 1 | Thế giới, từ điển thuật ngữ, nhân vật (ngoại hình + giọng), dàn ý | `world.json`, `glossary.json`, `characters/<id>/bible.json` + `voice.json`, `story/outline.md` | Rà logic dàn ý (file 5, prompt "Logic"). Luật mới ghi vào `world.json → rules`. |
 | 2 | Thẻ truyện | `docs/truyen/<slug>.md` (chép mẫu ở cuối file này) | Đủ mục, không mâu thuẫn với bước 1. |
 | 3 | Bản mẫu nhân vật | `characters/<id>/default.png` | Từng tấm: đúng giới tính, loài, `identity_keys`. Xem `3-ve-anh.md`. |
-| 4 | Kịch bản từng chương | `chapters/chXX/script.json` | Ba lượt rà chữ (`2-kich-ban.md`), chấm ≥ 8,5. **Rà chữ trước khi vẽ**: sửa thoại miễn phí, sửa cảnh tốn ảnh. |
+| 4 | Kịch bản từng chương | `chapters/chXX/script.json` | Ba lượt rà chữ (`2-kich-ban.md`), chấm > 9 (Nghĩa chốt 16/12). **Rà chữ trước khi vẽ**: sửa thoại miễn phí, sửa cảnh tốn ảnh. |
 | 5 | Vẽ chương 1, chọn ảnh chuẩn nét | `chapters/ch01/out/`, `style/anchor-A…E.png` | Chủ dự án xem chương 1 trước khi vẽ tiếp. |
 | 6 | Vẽ các chương còn lại | `CHI=<slug> DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` | Xem tờ tổng hợp mọi khung sau mỗi chương; khung lệch thì xóa và vẽ lại. |
 | 7 | Đưa lên web | `src/data/<slug>.json`, `npm run build`, `npm run deploy` | Xem `4-web.md`: chụp 390 và 1440, không tràn, không đè chữ. |
-| 8 | Chấm cuối + báo cáo | | Chữ, tranh, giao diện đều ≥ 8. Cập nhật `docs/truyen/<slug>.md` và `bai-hoc.md`. |
+| 8 | Chấm cuối + báo cáo | | Chữ, tranh, giao diện đều > 9; nhân vật và bối cảnh phải ổn mới duyệt vẽ. Cập nhật `docs/truyen/<slug>.md` và `bai-hoc.md`. |
 
 Điểm DỪNG xin duyệt: sau bước 1, sau bước 3, sau chương 1 (bước 5). **Chủ dự án giao việc buổi tối / nói "làm full" / "tự quyết" thì không dừng: làm trọn gói chữ + ảnh + soát + deploy, sáng gửi báo cáo** (ghi rõ các quyết định đã tự chọn). Truyện phải mạch lạc, logic; mỗi chương có móc cuối (`2-kich-ban.md`).
 
@@ -33,7 +33,7 @@ Chủ dự án chê Gió Ngược "làng nhàng": một chuyến giao thư qua t
 - **Một "chữ ký" chỉ truyện này có** (một hình ảnh, một luật lệ, một cách kể lặp lại và leo thang).
 - **Đồng hồ đếm ngược** cho cả truyện; mỗi chương leo thang, không có chương "đi đường".
 - **Móc cuối mỗi chương** (`2-kich-ban.md`).
-- Chấm dàn ý bằng Codex thêm 2 tiêu chí "ấn tượng / đặc biệt" và "twist" (≥ 8,5) **trước khi viết kịch bản**. Truyện đã làm xong thì không sửa cốt truyện nữa.
+- Chấm dàn ý bằng Codex thêm 2 tiêu chí "ấn tượng / đặc biệt" và "twist" (> 9) **trước khi viết kịch bản**. Truyện đã làm xong thì không sửa cốt truyện nữa.
 
 ## Thiết kế nhân vật (làm kỹ ở bước 1)
 
