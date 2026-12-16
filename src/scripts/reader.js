@@ -3,8 +3,7 @@
 import { reads, saveRead } from './store.js';
 const strip = document.getElementById('strip');
 if (strip) {
-  // Ảnh khung: giải đường dẫn (xem k() ở [chap].astro); chặn menu chuột phải / kéo thả ảnh để khó lưu tranh
-  strip.querySelectorAll('img[data-k]').forEach((im) => { im.src = [...atob(im.dataset.k)].reverse().join(''); im.removeAttribute('data-k'); });
+  // Ảnh khung đã được giải đường dẫn bằng script nội tuyến ngay sau #strip ([chap].astro). Chặn menu chuột phải / kéo thả ảnh để khó lưu tranh
   strip.addEventListener('contextmenu', (e) => { if (e.target.closest('.panel')) e.preventDefault(); });
   strip.addEventListener('dragstart', (e) => e.preventDefault());
   const { slug } = strip.dataset, ch = +strip.dataset.ch, prog = document.getElementById('prog'), fab = document.getElementById('fab'), end = document.getElementById('end');

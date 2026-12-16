@@ -495,7 +495,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .panel-ph span{display:grid;justify-items:center;gap:4px;font-family:var(--head);font-weight:700;font-size:20px;opacity:.85}
 .panel-ph small{font-family:var(--f);font-weight:600;font-size:14px;opacity:.8}
 .panel-ph svg{width:46px;height:46px;padding:12px;margin-bottom:8px;border-radius:50%;background:var(--strip);fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.js .panel>img,.js .panel-ph{opacity:0;transform:translateY(18px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.js .panel>img,.js .panel-ph{opacity:0;transform:translateY(10px);transition:opacity .35s var(--ease),transform .35s var(--ease)} /* hiện nhanh, cuộn nhanh không phải chờ */
 .js .panel.in>img,.js .panel.in .panel-ph{opacity:1;transform:none}
 /* thẻ cuối chương: các phần hiện lần lượt khi cuộn tới */
 .strip-end{padding:80px 20px 110px;text-align:center;display:grid;gap:16px;justify-items:center;line-height:1.5}

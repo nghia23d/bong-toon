@@ -7,7 +7,7 @@ import sharp from 'sharp';
 import { R, SLUG } from './khoi.mjs';
 const P = R === '.' ? '' : R + '/', REF = R === '.' ? 'tools/ve-anh/ref' : `${R}/ref`, MAN = 'src/data/anh.json', W = 800, LAI = process.argv.includes('--lai');
 const man = JSON.parse(readFileSync(MAN, 'utf8')), pad = (n) => String(n).padStart(2, '0');
-const save = async (img, dst, q = 85) => { mkdirSync(`public${dst}`.replace(/\/[^/]+$/, ''), { recursive: true }); const i = await img.webp({ quality: q }).toFile(`public${dst}`), d = (await sharp(`public${dst}`).stats()).dominant; man[dst] = [i.width, i.height, '#' + [d.r, d.g, d.b].map((v) => v.toString(16).padStart(2, '0')).join('')]; };
+const save = async (img, dst, q = 85) => { mkdirSync(`public${dst}`.replace(/\/[^/]+$/, ''), { recursive: true }); const i = await img.webp({ quality: q, effort: 6 }).toFile(`public${dst}`), d = (await sharp(`public${dst}`).stats()).dominant; man[dst] = [i.width, i.height, '#' + [d.r, d.g, d.b].map((v) => v.toString(16).padStart(2, '0')).join('')]; };
 const grain = async (w, h, sigma) => sharp({ create: { width: w, height: h, channels: 3, background: '#808080', noise: { type: 'gaussian', mean: 128, sigma } } }).greyscale().png().toBuffer();
 async function hauKy(src, mood) {
   let img = sharp(src).resize({ width: W });
@@ -38,10 +38,10 @@ for (const d of existsSync(`${P}chapters`) ? readdirSync(`${P}chapters`).filter(
       const g = NGUON.get(p.reuse.from), cd = `/truyen/${SLUG}/${d.slice(2)}/${p.id}.webp`, key = p.reuse.crop.join();
       if (!g || !existsSync(g) || (man[cd]?.[3] === key && existsSync(`public${cd}`) && statSync(g).mtimeMs < statSync(`public${cd}`).mtimeMs && !LAI)) continue;
       const m = await sharp(g).metadata(), [x, y, w, h] = p.reuse.crop.map((v, j) => Math.round((v / 100) * (j % 2 ? m.height : m.width)));
-      await save(await dau(await hauKy(await sharp(g).extract({ left: x, top: y, width: Math.min(w, m.width - x), height: Math.min(h, m.height - y) }).png().toBuffer(), p.mood), cd), cd); man[cd].push(key); n++; continue;
+      await save(await dau(await hauKy(await sharp(g).extract({ left: x, top: y, width: Math.min(w, m.width - x), height: Math.min(h, m.height - y) }).png().toBuffer(), p.mood), cd), cd, 78); man[cd].push(key); n++; continue;
     }
     if (p.reuse || !existsSync(src) || (man[dst] && existsSync(`public${dst}`) && !LAI)) continue;
-    await save(await dau(await hauKy(src, p.mood), dst), dst); n++;
+    await save(await dau(await hauKy(src, p.mood), dst), dst, 78); n++; // 78: nhẹ hơn 85 ~38%, ở 800px nhìn không khác
   }
 }
 if (existsSync(`${REF}/bia.png`) && (LAI || !man[`/truyen/${SLUG}/bia.webp`] || statSync(`${REF}/bia.png`).mtimeMs > statSync(`public/truyen/${SLUG}/bia.webp`).mtimeMs)) {
