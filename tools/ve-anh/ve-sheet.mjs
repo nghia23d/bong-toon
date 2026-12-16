@@ -4,7 +4,7 @@ import { existsSync } from 'node:fs';
 import { STYLE, AVOID, BIBLE, R, ROLE } from './khoi.mjs';
 const P = R === '.' ? '' : R + '/';
 const todo = Object.values(BIBLE).filter((b) => !existsSync(`${P}characters/${b.id}/default.png`));
-console.log(`You are the lead character designer of ${ROLE}. Draw ${todo.length} character sheets. Use your image generation tool, high quality, landscape 3:2 at 1536x1024 or larger. For each sheet copy the result to ${P}characters/<id>/default.png, then append "<id> ok" to ${P}characters/done.txt. Retry once on failure, never skip, do not write other files.
+console.log(`You are the lead character designer of ${ROLE}. Draw ${todo.length} character sheets. Before saving each sheet, COUNT arms and hands in every view (exactly two per figure, five fingers, no extra or floating limbs, no stray marks on faces) and regenerate once if wrong. Use your image generation tool, high quality, landscape 3:2 at 1536x1024 or larger. For each sheet copy the result to ${P}characters/<id>/default.png, then append "<id> ok" to ${P}characters/done.txt. Retry once on failure, never skip, do not write other files.
 
 ATTACHED IMAGES (if any): screenshots of published comics are the RENDERING TARGET only: match their line, shading and face style; never copy their characters, costumes or compositions; ignore their website UI and lettering. The text below always wins over any attached image.
 

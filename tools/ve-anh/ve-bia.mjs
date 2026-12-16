@@ -10,7 +10,7 @@ const people = Object.values(BIBLE).filter((b) => b.id !== 'hound' && !existsSyn
 const mainIds = (process.argv.find((a) => a.startsWith('--main='))?.slice(7) || (meta.main || []).join(',')).split(',').filter(Boolean);
 const main = (mainIds.length ? mainIds.map((id) => BIBLE[id]) : Object.values(BIBLE).slice(0, 4)).map((b) => b.appearance_en).join(' | ');
 const animal = (b) => { const f = b.appearance_en.split('.')[0]; return /\b(fox|wolf|wolves|creature|cat|dog|bird)\b/i.test(f) && !/\b(man|woman|girl|boy)\b/i.test(f); };
-console.log(`You are the lead artist of ${ROLE} titled "${meta.title}". Use your image generation tool, high quality. Work inside the current directory; copy each result to the given path; retry a failed image once; do not write other files; do not ask questions.
+console.log(`You are the lead artist of ${ROLE} titled "${meta.title}". Use your image generation tool, high quality. Work inside the current directory; copy each result to the given path; retry a failed image once; before saving, COUNT every person's arms and hands (exactly two each, attached to their own shoulders, five fingers, no extra/floating limbs, no stray marks on faces) and regenerate once if wrong; do not write other files; do not ask questions.
 ATTACHED IMAGES: the character sheets (${P}characters/<id>/default.png) are the identity reference — faces, hair, scars, costumes and props must match exactly. Any style/anchor-*.png are approved finished panels of THIS comic: match their line, shading, colour and detail level so these images look like the same artist drew them.
 Every image prompt = STYLE + MOOD + the image's own lines + AVOID, copied word for word.
 STYLE: ${STYLE}
