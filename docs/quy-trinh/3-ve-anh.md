@@ -17,7 +17,7 @@
 | `tao-prompt.mjs` | Ghép prompt một chương từ `script.json` (bỏ qua khung đã có ảnh hoặc là `reuse`) | `node tools/ve-anh/tao-prompt.mjs 3` |
 | `ve.sh` | Gửi prompt + ảnh kèm cho Codex, lặp tối đa 4 lượt tới khi đủ khung, ghi `logs/cost.csv` | `bash tools/ve-anh/ve.sh 3` |
 | `ve-het.sh` | Vẽ nhiều chương liền, nén sau mỗi chương | `bash tools/ve-anh/ve-het.sh 1 10` |
-| `ve-con-thieu.sh` | Vẽ nốt mọi ảnh còn thiếu của mọi truyện rồi nén; gặp "out of credits" thì dừng. Dùng sau khi lượt vẽ bị ngắt. | `bash tools/ve-anh/ve-con-thieu.sh` |
+| `ve-con-thieu.sh` | Vẽ mọi ảnh còn thiếu của mọi truyện, **song song nhiều luồng** (khoá theo chương), rồi nén; hết credit/hạn mức thì dừng. Cách vẽ nhanh nhất. | `bash tools/ve-anh/ve-con-thieu.sh 5` |
 | `nen-anh.mjs` | Hậu kỳ + WebP 800px vào `public/truyen/<slug>/XX/NN.webp`, ghi `src/data/anh.json` | `node tools/ve-anh/nen-anh.mjs [--lai]` |
 
 Vẽ lại một khung: xóa `chapters/chXX/out/NN.png`, chạy `ve.sh XX` rồi `nen-anh.mjs --lai`.

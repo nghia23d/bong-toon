@@ -41,7 +41,7 @@ Codex đã: <việc đã làm, file đã đổi>. Cần Claude: <việc>. Xong c
 ## Song song
 
 - Được chạy cùng lúc: một lượt vẽ (Codex) + viết chữ truyện khác (Claude) + sửa giao diện (agent khác). Mỗi bên một vùng file, ghi rõ trong lời giao việc.
-- Không chạy hai lượt vẽ cùng lúc (tranh hạn mức, lẫn ảnh mẫu giữa hai truyện).
+- Vẽ song song: chỉ qua `bash tools/ve-anh/ve-con-thieu.sh <số luồng>` (mặc định 3): mỗi chương bị khoá (`out/.dang-ve`), không bao giờ hai luồng vẽ trùng một chương; ảnh không lẫn vì mỗi phiên Codex có thư mục `generated_images/<mã phiên>` riêng. Hết credit/hạn mức thì mọi luồng dừng. Không gọi `ve.sh` tay cho chương đang bị khoá.
 - Không sửa tại chỗ file `.sh` đang chạy: ghi file mới rồi `mv` đè lên.
 - Cần deploy khi agent khác đang sửa dở `src/`: commit phần của mình, rồi deploy từ bản sạch: `git worktree add /tmp/wt HEAD && ln -s $PWD/node_modules /tmp/wt/ && (cd /tmp/wt && npm run deploy) && git worktree remove --force /tmp/wt`.
 
