@@ -1,0 +1,66 @@
+// Chuẩn bị đồ chấm ảnh CỐ ĐỊNH cho agent chấm (docs/quy-trinh/5-cham-diem.md): lưới ảnh, tờ bản mẫu, đề bài từng khung, lệnh chấm.
+// Chạy: [TRUYEN=<slug>] node tools/ve-anh/cham-anh.mjs <số chương> [tên khung ...]   (không ghi tên khung = mọi khung đã vẽ)
+// Ra: tools/ve-anh/out/cham/<slug>-chXX/{luoi-1.jpg..., ban-mau.jpg, lenh.txt}. Giao agent: "Đọc <lenh.txt> và làm đúng từng bước."
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import sharp from 'sharp';
+import { BIBLE, R } from './khoi.mjs';
+const n = +process.argv[2], chi = process.argv.slice(3), pad = (x) => String(x).padStart(2, '0');
+const RR = R === '.' ? '' : R + '/', dir = `${RR}chapters/ch${pad(n)}`, slug = R === '.' ? 'gio-nguoc' : R.split('/').pop();
+const S = JSON.parse(readFileSync(`${dir}/script.json`, 'utf8'));
+const ten = (p) => p.image || pad(S.panels.indexOf(p) + 1);
+const ps = S.panels.filter((p) => !p.reuse && existsSync(`${dir}/out/${ten(p)}.png`) && (!chi.length || chi.includes(ten(p))));
+if (!ps.length) { console.error('Không có khung nào để chấm'); process.exit(1); }
+const OUT = `tools/ve-anh/out/cham/${slug}-ch${pad(n)}`; mkdirSync(OUT, { recursive: true });
+
+// lưới 4 cột × 2 hàng, ô 320×480, nhãn tên khung phía trên (không đè lên ảnh)
+const W = 320, H = 480, T = 24, C = 4, MOI = 8, luoi = [];
+for (let k = 0; k < ps.length; k += MOI) {
+  const nhom = ps.slice(k, k + MOI), rows = Math.ceil(nhom.length / C), c = [];
+  for (const [i, p] of nhom.entries()) {
+    const x = (i % C) * (W + 8), y = Math.floor(i / C) * (H + T + 8);
+    c.push({ input: Buffer.from(`<svg width="${W}" height="${T}"><text x="4" y="18" font-size="18" font-family="Arial" font-weight="bold">${ten(p)}</text></svg>`), left: x, top: y });
+    c.push({ input: await sharp(`${dir}/out/${ten(p)}.png`).resize(W, H, { fit: 'contain', background: '#fff' }).toBuffer(), left: x, top: y + T });
+  }
+  const f = `${OUT}/luoi-${luoi.length + 1}.jpg`;
+  await sharp({ create: { width: C * (W + 8), height: rows * (H + T + 8), channels: 3, background: '#fff' } }).composite(c).jpeg({ quality: 80 }).toFile(f);
+  luoi.push(f);
+}
+// tờ bản mẫu: mọi nhân vật có mặt, mỗi tấm cao 420
+const cast = [...new Set(ps.flatMap((p) => p.cast.map((c) => c.id)))].filter((id) => existsSync(`${RR}characters/${id}/default.png`));
+if (cast.length) {
+  const tam = await Promise.all(cast.map((id) => sharp(`${RR}characters/${id}/default.png`).resize({ height: 420 }).toBuffer({ resolveWithObject: true })));
+  let x = 0; const c = tam.map((t) => { const o = { input: t.data, left: x, top: T }; x += t.info.width + 8; return o; });
+  x = 0; tam.forEach((t, i) => { c.push({ input: Buffer.from(`<svg width="${t.info.width}" height="${T}"><text x="4" y="18" font-size="18" font-family="Arial" font-weight="bold">${cast[i]}</text></svg>`), left: x, top: 0 }); x += t.info.width + 8; });
+  await sharp({ create: { width: x, height: 420 + T, channels: 3, background: '#fff' } }).composite(c).jpeg({ quality: 80 }).toFile(`${OUT}/ban-mau.jpg`);
+}
+// khung có tay/đồ vật quan trọng: bắt buộc soi ảnh gốc
+const TAY = /\b(hand|hands|finger|fingers|palm|holds?|holding|grip|grips|clasp|wrist|arm|arms|hug|hugs|touch|touches)\b/i;
+const soi = ps.filter((p) => TAY.test(p.action_en)).map(ten);
+const ver = (c) => { const v = BIBLE[c.id]?.versions?.[c.version]; return v ? ` [${c.version}: ${v.replace(/^[^:]*:\s*/, '')}]` : ''; };
+const CWD = process.cwd(); // agent chấm có thể đứng ở thư mục khác: mọi đường dẫn tuyệt đối
+const lenh = `Bạn là giám khảo ảnh webtoon KHẮT KHE, chưa từng tham gia vẽ. Chỉ chấm, không sửa file nào. Làm ĐỦ và ĐÚNG THỨ TỰ các bước; bỏ bước nào thì bài chấm không được tính.
+
+BƯỚC 1. Đọc hồ sơ nhân vật dưới đây và XEM tờ bản mẫu ${CWD}/${OUT}/ban-mau.jpg. Ghi nhớ mặt, tóc, dáng, trang phục, identity_keys của từng người.
+BƯỚC 2. Xem lần lượt các lưới: ${luoi.map((f) => `${CWD}/${f}`).join(', ')} (nhãn trên mỗi ô = tên khung). Đối chiếu từng khung với ĐỀ BÀI của nó bên dưới.
+BƯỚC 3. BẮT BUỘC mở ảnh gốc của các khung có tay/đồ vật để đếm tay và soi chi tiết: ${soi.map((t) => `${CWD}/${dir}/out/${t}.png`).join(', ') || '(không có)'}. Khung khác thấy nghi thì cũng mở ảnh gốc.
+BƯỚC 4. Chấm từng khung thang 10 (đạt ≥ 8) theo 5 tiêu chí, lỗi nào cũng phải ghi:
+  (A) NHẤT QUÁN NHÂN VẬT (quan trọng nhất): mặt, tóc, dáng, màu, trang phục đúng phiên bản ghi trong đề bài, đủ identity_keys; cùng một người phải trông như nhau ở MỌI khung và giống bản mẫu. Lệch là trừ nặng.
+  (B) ĐÚNG ĐỀ BÀI: đúng người có mặt, đúng hành động, đúng đồ vật, đúng bối cảnh.
+  (C) GIẢI PHẪU: mỗi người đúng 2 tay nối đúng vai, 5 ngón; không tay thừa, lơ lửng, dính nhau; không vết lạ trên mặt.
+  (D) KHÔNG CHỮ ĐỌC ĐƯỢC (nét nguệch ngoạc, bong bóng mờ thì được).
+  (E) NÉT VẼ ĐỒNG ĐỀU với các khung còn lại.
+
+HỒ SƠ NHÂN VẬT
+${cast.map((id) => `- ${id}: ${BIBLE[id]?.appearance_en || '(không có hồ sơ)'}\n  identity_keys: ${(BIBLE[id]?.identity_keys || []).join('; ')}`).join('\n')}
+
+ĐỀ BÀI TỪNG KHUNG (truyện ${slug}, chương ${n})
+${ps.map((p) => `[${ten(p)}] Nhân vật: ${p.cast.map((c) => c.id + ver(c)).join(', ') || 'không'}\n  Hành động: ${p.action_en}\n  Bối cảnh: ${p.background_en}`).join('\n')}
+
+TRẢ LỜI ĐÚNG MẪU, NGẮN (≤ 300 chữ):
+ĐÃ LÀM: bản mẫu ✓ | lưới ${luoi.length}/${luoi.length} ✓ | ảnh gốc đã mở: <liệt kê>
+<khung>: <điểm> — <tiêu chí A–E bị lỗi + lỗi cụ thể>   (chỉ ghi khung < 9; khung ≥ 9 gộp 1 dòng "9+: ...")
+NHẤT QUÁN: <nhân vật nào lệch ở khung nào, hoặc "không lệch">
+TRUNG BÌNH: x.x | VẼ LẠI (< 8): <danh sách + cách sửa 1 dòng mỗi khung, viết được thẳng vào prompt vẽ>
+`;
+writeFileSync(`${OUT}/lenh.txt`, lenh);
+console.log(`${OUT}/lenh.txt · ${ps.length} khung · ${luoi.length} lưới · soi gốc ${soi.length} khung`);
