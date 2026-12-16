@@ -31,16 +31,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ mười. Còn ba canh giờ tới giờ Ngọ.",
+     "text": "Ngày thứ mười, rạng sáng.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bức bị rạch là bức giả mang về từ Bến Tây. Bức vua ban, Diễn đã cất riêng.",
+     "x": 50,
+     "y": 9
     },
     {
      "who": "tien",
      "type": "say",
      "text": "Góc này thiếu mảnh ta đã bóc!",
      "x": 30,
-     "y": 10
+     "y": 20
     }
    ],
    "sfx": [],
@@ -69,25 +76,25 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Bức bị rạch là bức giả của Thôi. Bức vua ban, Diễn đã cất riêng từ chiều qua.",
-     "x": 50,
-     "y": 2
-    },
-    {
      "who": "dien",
      "type": "say",
      "text": "Treo bức giả để bắt kẻ phản.",
      "x": 50,
-     "y": 14
+     "y": 8
     },
     {
      "who": "linh",
      "type": "say",
-     "text": "Bẩm, bắt được Phúc lúc đang rạch. Từ đường đã khóa.",
+     "text": "Bẩm, canh năm bắt được Phúc lúc đang rạch.",
      "x": 50,
-     "y": 84
+     "y": 74
+    },
+    {
+     "who": "linh",
+     "type": "say",
+     "text": "Từ đó cửa khóa. Chỉ đại nhân và phu nhân được vào.",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -184,7 +191,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Bức vua ban đã bị đem cầm. Tờ cầm đồ đóng ấn riêng của Bùi Diễn.",
+     "text": "Bức vua ban đã bị đem cầm. Tờ cầm đồ này đóng ấn thật của Bùi Diễn.",
      "x": 50,
      "y": 20
     }
@@ -397,9 +404,16 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Son ta làm cho Bùi Diễn ngâm nước không phai. Son tờ cầm đồ loang rồi.",
+     "text": "Ấn có thể thật. Son thì không.",
      "x": 50,
-     "y": 10
+     "y": 8
+    },
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Son của chàng do thiếp làm riêng. Ngâm nước không phai.",
+     "x": 50,
+     "y": 20
     },
     {
      "who": "tien",
@@ -442,32 +456,7 @@
      "expression": "frozen"
     }
    ],
-   "action_en": "DIEN and TIEN unroll the intact BEN XUAN on a long table before the head of the hall: misty spring ferry, white pear trees, pale mountains, pale blue wave-pattern border, not a single cut; in the background THOI freezes",
-   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": null,
-   "image": "16b"
-  },
-  {
-   "id": "ch10-p16a",
-   "mood": "A",
-   "place": "sanh-tiec",
-   "scene_tint": "warm red-gold lantern light",
-   "shot": "medium shot, low angle",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "tien",
-     "version": "tho",
-     "position": "fg",
-     "expression": "resolute"
-    }
-   ],
-   "action_en": "TIEN kneels on one knee before the head of the hall with the bamboo spatula in her hand; above her, SENIOR PALACE MATRON HA, an elderly court lady about 65, small and very straight-backed, silver hair in a formal bun with plain jade pins, dark green palace robe embroidered with pale clouds, calm sharp eyes looks down, measuring her",
+   "action_en": "DIEN and TIEN unroll the intact BEN XUAN on a long table before the head of the hall: misty spring ferry, white pear trees, pale mountains, pale blue wave-pattern border, not a single cut; TIEN, bamboo spatula in hand, looks up toward the elderly COURT LADY at the head of the hall; in the background THOI freezes",
    "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
    "technique": null,
    "dialogue": [
@@ -495,9 +484,52 @@
    ],
    "sfx": [],
    "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "16e"
+  },
+  {
+   "id": "ch10-p16a",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "wide shot from high above the hall, noon",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "tho",
+     "position": "mid",
+     "expression": "absolute focus"
+    },
+    {
+     "id": "dien",
+     "version": "quan",
+     "position": "mid",
+     "expression": "still, watching her hands"
+    },
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "bg",
+     "expression": "rigid"
+    },
+    {
+     "id": "lao",
+     "version": "default",
+     "position": "bg",
+     "expression": "beads stopped"
+    }
+   ],
+   "action_en": "the whole hall holds its breath: SENIOR PALACE MATRON HA, an elderly court lady about 65 in a dark green palace robe embroidered with pale clouds, has nodded and leans forward at the head; TIEN bends over the long table, the bamboo spatula slipped under a corner of the painting; DIEN stands at her side; BUI OLD MADAM, LUC and the guests crane in silence; THOI rigid at the edge; one shaft of noon sunlight falls across the table",
+   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "16c"
+   "image": "16d"
   },
   {
    "id": "ch10-p03",
@@ -514,23 +546,15 @@
      "expression": "hidden"
     }
    ],
-   "action_en": "at a corner of the painting the bamboo spatula lifts a tiny folded slip of old yellowed paper from the innermost layer; the old paste around it is brittle and amber; a small faded red seal on the slip",
+   "action_en": "in a shaft of noon sunlight TIEN's indigo-stained fingertips lift a tiny folded slip of old yellowed paper from the innermost layer at a corner of the painting; the old paste around it is brittle and amber; a small faded red seal on the slip; dust motes glitter",
    "background_en": "silk and paper layers, soft light",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Thượng cung gật đầu. Lớp trong cùng: mảnh giấy Khúc Mặc giấu mười lăm năm trước.",
-     "x": 50,
-     "y": 2
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "03b"
+   "image": "03c"
   },
   {
    "id": "ch10-p17",
@@ -547,9 +571,16 @@
     {
      "who": "thuongcung",
      "type": "say",
-     "text": "Giấy nằm dưới lớp hồ đã khô mười lăm năm. Không ai nhét vào sau được.",
-     "x": 40,
-     "y": 10
+     "text": "Mười lăm năm trước, Khúc Mặc giấu nó trước mặt ta.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "thuongcung",
+     "type": "say",
+     "text": "Hồ đã khô liền lõi. Không ai nhét vào sau được.",
+     "x": 50,
+     "y": 20
     },
     {
      "who": "thuongcung",
@@ -627,15 +658,23 @@
      "expression": "-"
     }
    ],
-   "action_en": "TIEN lifts the bottom corner of the slashed forged scroll, showing a tiny empty notch, and fits into it a sliver of paper with a red goose seal taken from her hair; it matches perfectly; THOI watches, his smile gone",
+   "action_en": "TIEN draws a sliver of paper with a tiny red goose seal from the knot of her bun and lays it on the table beside an old forged land deed from DIEN's case file: the two tiny goose seals are identical; the slashed forged scroll with its empty corner notch lies beside them; THOI watches, his smile gone",
    "background_en": "paper corner",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Mảnh này bóc từ bức giả. Dấu nhạn, y như trên văn tự vụ Thôi Nhạn.",
+     "x": 50,
+     "y": 10
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "08"
+   "image": "08b"
   },
   {
    "id": "ch10-p15",
@@ -659,23 +698,23 @@
     {
      "who": "phuc",
      "type": "say",
-     "text": "Thôi đại nhân bảo chỉ dọa... Tiểu nhân đẩy một cái, lão trượt xuống sông...",
+     "text": "Ấn trên tờ cầm đồ, tiểu nhân lén đóng trong thư phòng đại nhân.",
      "x": 50,
-     "y": 10
+     "y": 8
+    },
+    {
+     "who": "phuc",
+     "type": "say",
+     "text": "Thôi đại nhân bảo dọa lão đừng tới am... Tiểu nhân đẩy một cái, lão trượt xuống sông...",
+     "x": 50,
+     "y": 22
     },
     {
      "who": "kinhtrieu",
      "type": "say",
      "text": "Kẻ sai khiến chịu thêm tội mưu sát.",
      "x": 50,
-     "y": 20
-    },
-    {
-     "who": "kinhtrieu",
-     "type": "say",
-     "text": "Chủ hiệu Vạn Bảo cũng khai rồi: Thôi Vân Hạc trả bạc cho hắn.",
-     "x": 50,
-     "y": 84
+     "y": 86
     }
    ],
    "sfx": [
@@ -720,7 +759,7 @@
     {
      "who": "kinhtrieu",
      "type": "say",
-     "text": "Giải đi.",
+     "text": "Chủ hiệu Vạn Bảo cũng đã khai. Giải đi.",
      "x": 50,
      "y": 10
     },
@@ -981,23 +1020,23 @@
    "mood": "C",
    "place": "le-vien",
    "scene_tint": "warm sunset gold with drifting pear petals",
-   "shot": "poster shot, the kiss",
+   "shot": "close two-shot at sunset under the pear tree",
    "group_with": null,
    "cast": [
     {
      "id": "dien",
      "version": "default",
      "position": "mid",
-     "expression": "bending down"
+     "expression": "ears red, looking straight at her"
     },
     {
      "id": "tien",
      "version": "default",
      "position": "mid",
-     "expression": "on tiptoe"
+     "expression": "eyes brimming, hand at her collar"
     }
    ],
-   "action_en": "under the white pear tree at sunset DIEN bends down and kisses TIEN, who stands on tiptoe one hand at her collar where the mended inner sheet is tucked; petals swirl around them",
+   "action_en": "under the white pear tree at sunset TIEN looks up at DIEN with brimming eyes, one hand at her collar where the mended inner sheet is tucked; DIEN stands one step away, ears red, for once not looking away",
    "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
    "technique": null,
    "dialogue": [
@@ -1014,8 +1053,46 @@
      "text": "Từ đó, ta nhớ nàng. A Tiên.",
      "x": 30,
      "y": 10
+    },
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Vậy sao suốt một năm ngồi cách thiếp ba thước?",
+     "x": 70,
+     "y": 22
     }
    ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "23b"
+  },
+  {
+   "id": "ch10-p23a",
+   "mood": "C",
+   "place": "le-vien",
+   "scene_tint": "warm sunset gold with drifting pear petals",
+   "shot": "poster shot, the kiss",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "mid",
+     "expression": "bending down"
+    },
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "mid",
+     "expression": "on tiptoe"
+    }
+   ],
+   "action_en": "DIEN closes the last step between them, bends down and kisses TIEN, who stands on tiptoe, one hand at her collar where the mended inner sheet is tucked; no gap left between them; petals swirl around them",
+   "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
+   "technique": null,
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -1056,9 +1133,16 @@
     {
      "who": "dongqua",
      "type": "shout",
-     "text": "Thư trong cung! Đệ không nhìn thấy gì hết!",
+     "text": "Thư trong cung!",
      "x": 40,
-     "y": 10
+     "y": 8
+    },
+    {
+     "who": "dongqua",
+     "type": "shout",
+     "text": "Không còn tấc nào... Đệ không thấy gì hết!",
+     "x": 60,
+     "y": 22
     }
    ],
    "sfx": [],
@@ -1082,7 +1166,7 @@
     {
      "who": "thuongcung",
      "type": "narr",
-     "text": "“Cha con dặn ta: trong cung còn một bức ông bồi. Chỉ con gái ông được bóc.”",
+     "text": "“Trong cung còn một bức cha con bồi. Chỉ con được bóc.”",
      "x": 50,
      "y": 98
     }

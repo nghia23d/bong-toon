@@ -38,9 +38,16 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Cửa sau có người mở cho ta. Ngồi đi, nàng.",
-     "x": 30,
-     "y": 86
+     "text": "Cửa sau có người mở cho ta.",
+     "x": 60,
+     "y": 12
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Ngồi đi. Ta muốn nàng biết ai thắng.",
+     "x": 60,
+     "y": 24
     }
    ],
    "sfx": [],
@@ -165,7 +172,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Em trai ta tên Thôi Nhạn. Ta mượn tên nó viết thư.",
+     "text": "“Nhạn” là tên em trai ta. Ta mượn tên nó ký thư.",
      "x": 30,
      "y": 86
     },
@@ -205,9 +212,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Thôi Nhạn nhận tội làm giả văn tự. Trước ngày chém, nó xin so lại nét chữ. Bùi Diễn bác.",
+     "text": "Thôi Nhạn, em trai Thôi Vân Hạc, nhận tội làm giả văn tự.",
      "x": 50,
-     "y": 98
+     "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Trước ngày chém, nó xin so lại nét chữ. Bùi Diễn bác.",
+     "x": 50,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -215,6 +229,31 @@
    "gap_after": "long",
    "reuse": null,
    "image": "05"
+  },
+  {
+   "id": "ch09-p06a",
+   "mood": "A",
+   "place": "thu-phong",
+   "scene_tint": "dim amber candlelight in dark wood",
+   "shot": "extreme close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": "hidden"
+    }
+   ],
+   "action_en": "THOI's long pale vermilion-stained fingers turn a small worn seal stone carved with a flying goose, lantern light on it",
+   "background_en": "dark desk, lantern glow",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "06a"
   },
   {
    "id": "ch09-p06",
@@ -255,31 +294,6 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "06"
-  },
-  {
-   "id": "ch09-p06a",
-   "mood": "A",
-   "place": "thu-phong",
-   "scene_tint": "dim amber candlelight in dark wood",
-   "shot": "extreme close-up",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "hac",
-     "version": "default",
-     "position": "fg",
-     "expression": "hidden"
-    }
-   ],
-   "action_en": "THOI's long pale vermilion-stained fingers turn a small worn seal stone carved with a flying goose, lantern light on it",
-   "background_en": "dark desk, lantern glow",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "06a"
   },
   {
    "id": "ch09-p08",
@@ -328,23 +342,16 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Nàng bóc rồi, nó hết là mồi. Ta mang về.",
-     "x": 45,
+     "text": "Mùa này, cái gì cũng dễ vỡ. Kể cả họ Bùi.",
+     "x": 50,
      "y": 10
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Mùa này, cái gì cũng dễ vỡ. Kể cả họ Bùi.",
+     "text": "Mai, chẳng ai tin lời nàng nữa.",
      "x": 50,
      "y": 86
-    },
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Còn tờ hưu thư kia... hắn tính giỏi thật.",
-     "x": 50,
-     "y": 20
     }
    ],
    "sfx": [],
@@ -373,6 +380,13 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "hac",
+     "type": "say",
+     "text": "Còn tờ hưu thư kia... hắn tính giỏi thật.",
+     "x": 70,
+     "y": 4
+    },
+    {
      "who": "tien",
      "type": "inner",
      "text": "Đêm tiệc, không có tờ này, ta đã vào ngục Kinh Triệu...",
@@ -384,7 +398,7 @@
      "type": "inner",
      "text": "Hưu thư... là để giữ ta?",
      "x": 50,
-     "y": 10
+     "y": 22
     }
    ],
    "sfx": [],
@@ -543,6 +557,13 @@
      "text": "Chỉ vợ chồng ta nghe. Hắn sẽ chối.",
      "x": 50,
      "y": 10
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Ta cần hắn ra mặt giờ Ngọ.",
+     "x": 50,
+     "y": 22
     }
    ],
    "sfx": [],
@@ -647,13 +668,6 @@
      "text": "Lão chết vì ta.",
      "x": 50,
      "y": 10
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Lão biết ai nhận thư Nhạn. Nên bị bịt miệng.",
-     "x": 50,
-     "y": 20
     },
     {
      "who": "dien",
@@ -855,24 +869,6 @@
    "image": "22b"
   },
   {
-   "id": "ch09-p22a",
-   "mood": "A",
-   "place": "thu-phong",
-   "scene_tint": "dim amber candlelight in dark wood",
-   "shot": "extreme close-up",
-   "group_with": null,
-   "cast": [],
-   "action_en": "a hand in a grey servant sleeve on a teapot: the spout trembles and tea spills over the rim of the cup onto the desk",
-   "background_en": "dark wood desk",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": null,
-   "image": "22c"
-  },
-  {
    "id": "ch09-p23",
    "mood": "C",
    "place": "le-vien",
@@ -948,10 +944,10 @@
    "mood": "A",
    "place": "tu-duong",
    "scene_tint": "smoky dim gold",
-   "shot": "close-up through a door crack, night",
+   "shot": "close-up on a door crack from outside, before dawn",
    "group_with": null,
    "cast": [],
-   "action_en": "night: through the crack of the ancestral hall door, a single eye peers in; inside, a spring river scroll hangs in the niche in the dim incense glow; a small knife glints in a grey sleeve",
+   "action_en": "before dawn: the closed door of the ancestral hall seen from outside; a thin line of moving lamplight leaks through the crack between the two door leaves; nothing and no one else visible",
    "background_en": "dark wooden door, thin strip of incense light",
    "technique": null,
    "dialogue": [],
@@ -959,14 +955,14 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "23c"
+   "image": "23e"
   },
   {
    "id": "ch09-p24",
    "mood": "A",
    "place": "tu-duong",
    "scene_tint": "cold grey dawn through incense smoke",
-   "shot": "medium shot, dawn, horror",
+   "shot": "medium shot from outside, dawn, horror",
    "group_with": null,
    "cast": [
     {
@@ -976,7 +972,7 @@
      "expression": "screaming, pointing"
     }
    ],
-   "action_en": "dawn in the ancestral hall: the BEN XUAN scroll hangs in its niche slashed by three long diagonal cuts, strips of silk hanging loose; DONG QUA stands below screaming and pointing",
+   "action_en": "dawn outside the ancestral hall: DONG QUA presses his face to the wooden lattice window and screams back toward the courtyard; through the lattice the BEN XUAN scroll hangs in its niche slashed by three long diagonal cuts, strips of silk hanging loose",
    "background_en": "a quiet ancestral hall: black ancestor tablets on a tiered altar, incense smoke, and on the side wall the hanging scroll painting of a spring river ferry inside a glass-less wooden display niche",
    "technique": null,
    "dialogue": [
@@ -990,7 +986,7 @@
     {
      "who": "dongqua",
      "type": "shout",
-     "text": "Sư tỷ! Đại nhân! Bức tranh...!",
+     "text": "Sư tỷ! Bức tranh trong từ đường... bị rạch rồi!",
      "x": 40,
      "y": 86
     }
@@ -1007,7 +1003,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "24"
+   "image": "24b"
   }
  ]
 }
