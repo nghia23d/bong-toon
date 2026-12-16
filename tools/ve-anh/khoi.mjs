@@ -8,3 +8,6 @@ export const SLUG = META.slug;
 export const { ROLE, STYLE, MOOD, AVOID, MAU } = await import(`./goi/${META.goi}.mjs`);
 export const WORLD = JSON.parse(readFileSync(`${R}/world.json`, 'utf8'));
 export const BIBLE = Object.fromEntries(readdirSync(`${R}/characters`).filter((id) => existsSync(`${R}/characters/${id}/bible.json`)).map((id) => [id, JSON.parse(readFileSync(`${R}/characters/${id}/bible.json`, 'utf8'))]));
+// Đồ vật xuyên suốt (docs/quy-trinh/3-ve-anh.md): <R>/props/<id>.json (+ <id>.png = bản mẫu). Khung có cụm từ trong "match" → chèn mô tả + gửi kèm bản mẫu.
+export const PROPS = existsSync(`${R}/props`) ? readdirSync(`${R}/props`).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(`${R}/props/${f}`, 'utf8'))) : [];
+export const propsOf = (p) => { const t = `${p.action_en} ${p.background_en}`.toLowerCase(); return PROPS.filter((v) => (v.match || []).some((m) => t.includes(m.toLowerCase()))); };

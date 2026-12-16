@@ -2,7 +2,7 @@
 // từ chapters/chXX/script.json, characters/<id>/bible.json, world.json. In ra stdout cho Codex CLI. Khung đã có ảnh hoặc là khung "reuse" thì bỏ qua.
 // Chạy: node tools/ve-anh/tao-prompt.mjs <số chương>
 import { existsSync, readFileSync } from 'node:fs';
-import { STYLE, MOOD, AVOID, WORLD, BIBLE, R, ROLE } from './khoi.mjs';
+import { STYLE, MOOD, AVOID, WORLD, BIBLE, R, ROLE, propsOf } from './khoi.mjs';
 const n = +process.argv[2], pad = (x) => String(x).padStart(2, '0'), dir = `${R === '.' ? '' : R + '/'}chapters/ch${pad(n)}`;
 const S = JSON.parse(readFileSync(`${dir}/script.json`, 'utf8'));
 const stem = (p) => p.image || pad(S.panels.indexOf(p) + 1); // tên file ảnh: trường image, chưa có thì số thứ tự
@@ -20,14 +20,14 @@ const muc = (g) => g.length === 1 ? panel(g[0]) : `### TWO PANELS → ${dir}/out
 const ANCHORS = ['A', 'B', 'C', 'D', 'E'].map((m) => `${R === '.' ? '' : R + '/'}style/anchor-${m}.png`).filter(existsSync); // ảnh chuẩn nét đã chọn của truyện
 // Ảnh tham chiếu gửi cho công cụ vẽ (mỗi ảnh tham chiếu tốn credit như một phần ảnh): chỉ bản mẫu nhân vật có trong khung + 1 ảnh chuẩn nét đúng mood
 const RR = R === '.' ? '' : R + '/', anchorOf = (m) => ANCHORS.find((a) => a.endsWith(`-${m}.png`)) || ANCHORS[0];
-const refs = (p) => [...new Set([...p.cast.map((c) => `${RR}characters/${c.id}/default.png`).filter(existsSync), anchorOf(p.mood)].filter(Boolean))].map((f) => `${process.cwd()}/${f}`); // công cụ vẽ đòi đường dẫn tuyệt đối
+const refs = (p) => [...new Set([...p.cast.map((c) => `${RR}characters/${c.id}/default.png`).filter(existsSync), ...propsOf(p).map((v) => `${RR}props/${v.id}.png`).filter(existsSync), anchorOf(p.mood)].filter(Boolean))].map((f) => `${process.cwd()}/${f}`); // công cụ vẽ đòi đường dẫn tuyệt đối
 const panel = (p) => { const i = S.panels.indexOf(p) + 1, tech = p.technique && WORLD.techniques[p.technique];
   return `### Panel ${pad(i)} → ${dir}/out/${stem(p)}.png · MOOD ${p.mood}
 Shot: ${p.shot}.
 Characters: ${p.cast.length ? p.cast.map(who).join(' | ') : 'none (scenery or object shot)'}.
 Expression and action: ${p.action_en}.
 Lighting: follow the mood. Scene tint over everything: ${p.scene_tint}.
-Background: ${p.background_en}.${tech ? `\nTechnique effect: ${tech.visual_en}.` : ''}
+Background: ${p.background_en}.${tech ? `\nTechnique effect: ${tech.visual_en}.` : ''}${propsOf(p).length ? `\nProps (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): ${propsOf(p).map((v) => `${v.appearance_en} Must show: ${v.keys.join('; ')}.`).join(' ')}` : ''}
 Refs: ${refs(p).join(', ') || 'none'}`; };
 console.log(`You are the lead artist of ${ROLE}. Draw ${nhom.flat().length} panels of chapter ${n} ("${S.title}"). Work inside the current directory.
 For each entry below generate ONE high-quality portrait 2:3 image (1024x1536) with your image generation tool from that entry's full prompt and save it to the given path.
@@ -43,7 +43,7 @@ CREDIT RULES (every extra turn re-sends this whole conversation and costs credit
 - Do NOT open AGENTS.md, docs/, skills or any other file, do not list directories except once at the end, do not ask questions. Everything you need is in this prompt.
 SELF-CHECK each generated image when you view it, against that panel's text: (1) exactly the listed characters, each with only their OWN face, hair, outfit and personal items (never move one character's accessory such as a bracelet, ring, scar or bandage onto someone else); (2) the location in Background, not a different room; (3) the exact action and key object of the panel (a phone or letter whose content matters faces the viewer, screen blank); (4) COUNT the arms and hands of every person: exactly two each, attached to the right shoulders, five fingers per hand, no extra/floating/duplicated limbs, no stray marks on faces; (5) no readable text.
 
-REFERENCE IMAGES: the character sheets (${RR}characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly. ${ANCHORS.length ? 'The style/anchor-<mood>.png files are APPROVED finished panels of THIS comic: match their line weight, shading, colour handling and level of detail so every chapter looks like the same artist drew it.' : 'Follow the STYLE text exactly so every panel looks like the same artist drew it.'}
+REFERENCE IMAGES: the character sheets (${RR}characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly. The prop sheets (${RR}props/<id>.png) are the reference for recurring objects: draw the object exactly like its sheet. ${ANCHORS.length ? 'The style/anchor-<mood>.png files are APPROVED finished panels of THIS comic: match their line weight, shading, colour handling and level of detail so every chapter looks like the same artist drew it.' : 'Follow the STYLE text exactly so every panel looks like the same artist drew it.'}
 ${DOI ? DOI_LUAT + '\n' : ''}Leave the top 12% and bottom 12% of each frame free of faces: speech bubbles are added there later by code.
 
 HOW TO BUILD EACH IMAGE PROMPT: send the image tool, in this order: the STYLE block, the MOOD text for that panel's mood, the panel's lines (Shot, Characters, Expression and action, Lighting, Background, Technique effect), the CLEAN line, then the AVOID block. Copy these blocks word for word every time.

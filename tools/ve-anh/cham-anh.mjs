@@ -3,7 +3,7 @@
 // Ra: tools/ve-anh/out/cham/<slug>-chXX/{luoi-1.jpg..., ban-mau.jpg, lenh.txt}. Giao agent: "Đọc <lenh.txt> và làm đúng từng bước."
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import sharp from 'sharp';
-import { BIBLE, R } from './khoi.mjs';
+import { BIBLE, R, propsOf } from './khoi.mjs';
 const n = +process.argv[2], chi = process.argv.slice(3), pad = (x) => String(x).padStart(2, '0');
 const RR = R === '.' ? '' : R + '/', dir = `${RR}chapters/ch${pad(n)}`, slug = R === '.' ? 'gio-nguoc' : R.split('/').pop();
 const S = JSON.parse(readFileSync(`${dir}/script.json`, 'utf8'));
@@ -27,10 +27,12 @@ for (let k = 0; k < ps.length; k += MOI) {
 }
 // tờ bản mẫu: mọi nhân vật có mặt, mỗi tấm cao 420
 const cast = [...new Set(ps.flatMap((p) => p.cast.map((c) => c.id)))].filter((id) => existsSync(`${RR}characters/${id}/default.png`));
-if (cast.length) {
-  const tam = await Promise.all(cast.map((id) => sharp(`${RR}characters/${id}/default.png`).resize({ height: 420 }).toBuffer({ resolveWithObject: true })));
+const vat = [...new Map(ps.flatMap(propsOf).map((v) => [v.id, v])).values()]; // đồ vật xuyên suốt có trong các khung
+const anhMau = [...cast.map((id) => [id, `${RR}characters/${id}/default.png`]), ...vat.filter((v) => existsSync(`${RR}props/${v.id}.png`)).map((v) => [v.id, `${RR}props/${v.id}.png`])];
+if (anhMau.length) {
+  const tam = await Promise.all(anhMau.map(([, f]) => sharp(f).resize({ height: 420 }).toBuffer({ resolveWithObject: true })));
   let x = 0; const c = tam.map((t) => { const o = { input: t.data, left: x, top: T }; x += t.info.width + 8; return o; });
-  x = 0; tam.forEach((t, i) => { c.push({ input: Buffer.from(`<svg width="${t.info.width}" height="${T}"><text x="4" y="18" font-size="18" font-family="Arial" font-weight="bold">${cast[i]}</text></svg>`), left: x, top: 0 }); x += t.info.width + 8; });
+  x = 0; tam.forEach((t, i) => { c.push({ input: Buffer.from(`<svg width="${t.info.width}" height="${T}"><text x="4" y="18" font-size="18" font-family="Arial" font-weight="bold">${anhMau[i][0]}</text></svg>`), left: x, top: 0 }); x += t.info.width + 8; });
   await sharp({ create: { width: x, height: 420 + T, channels: 3, background: '#fff' } }).composite(c).jpeg({ quality: 80 }).toFile(`${OUT}/ban-mau.jpg`);
 }
 // khung có tay/đồ vật quan trọng: bắt buộc soi ảnh gốc
@@ -44,7 +46,7 @@ BƯỚC 1. Đọc hồ sơ nhân vật dưới đây và XEM tờ bản mẫu ${
 BƯỚC 2. Xem lần lượt các lưới: ${luoi.map((f) => `${CWD}/${f}`).join(', ')} (nhãn trên mỗi ô = tên khung). Đối chiếu từng khung với ĐỀ BÀI của nó bên dưới.
 BƯỚC 3. BẮT BUỘC mở ảnh gốc của các khung có tay/đồ vật để đếm tay và soi chi tiết: ${soi.map((t) => `${CWD}/${dir}/out/${t}.png`).join(', ') || '(không có)'}. Khung khác thấy nghi thì cũng mở ảnh gốc.
 BƯỚC 4. Chấm từng khung thang 10 (đạt ≥ 8) theo 5 tiêu chí, lỗi nào cũng phải ghi:
-  (A) NHẤT QUÁN NHÂN VẬT (quan trọng nhất): mặt, tóc, dáng, màu, trang phục đúng phiên bản ghi trong đề bài, đủ identity_keys; cùng một người phải trông như nhau ở MỌI khung và giống bản mẫu. Lệch là trừ nặng.
+  (A) NHẤT QUÁN NHÂN VẬT VÀ ĐỒ VẬT (quan trọng nhất): đồ vật xuyên suốt đúng hình, màu, chi tiết như bản mẫu đồ vật; mặt, tóc, dáng, màu, trang phục đúng phiên bản ghi trong đề bài, đủ identity_keys; cùng một người phải trông như nhau ở MỌI khung và giống bản mẫu. Lệch là trừ nặng.
   (B) ĐÚNG ĐỀ BÀI: đúng người có mặt, đúng hành động, đúng đồ vật, đúng bối cảnh.
   (C) GIẢI PHẪU: mỗi người đúng 2 tay nối đúng vai, 5 ngón; không tay thừa, lơ lửng, dính nhau; không vết lạ trên mặt.
   (D) KHÔNG CHỮ ĐỌC ĐƯỢC (nét nguệch ngoạc, bong bóng mờ thì được).
@@ -53,8 +55,8 @@ BƯỚC 4. Chấm từng khung thang 10 (đạt ≥ 8) theo 5 tiêu chí, lỗi 
 HỒ SƠ NHÂN VẬT
 ${cast.map((id) => `- ${id}: ${BIBLE[id]?.appearance_en || '(không có hồ sơ)'}\n  identity_keys: ${(BIBLE[id]?.identity_keys || []).join('; ')}`).join('\n')}
 
-ĐỀ BÀI TỪNG KHUNG (truyện ${slug}, chương ${n})
-${ps.map((p) => `[${ten(p)}] Nhân vật: ${p.cast.map((c) => c.id + ver(c)).join(', ') || 'không'}\n  Hành động: ${p.action_en}\n  Bối cảnh: ${p.background_en}`).join('\n')}
+${vat.length ? `ĐỒ VẬT XUYÊN SUỐT (phải giống bản mẫu đồ vật và giống nhau ở mọi khung)\n${vat.map((v) => `- ${v.id}: ${v.appearance_en}\n  keys: ${v.keys.join('; ')}`).join('\n')}\n\n` : ''}ĐỀ BÀI TỪNG KHUNG (truyện ${slug}, chương ${n})
+${ps.map((p) => `[${ten(p)}] Nhân vật: ${p.cast.map((c) => c.id + ver(c)).join(', ') || 'không'}\n  Hành động: ${p.action_en}\n  Bối cảnh: ${p.background_en}${propsOf(p).length ? `\n  Đồ vật: ${propsOf(p).map((v) => v.id).join(', ')}` : ''}`).join('\n')}
 
 TRẢ LỜI ĐÚNG MẪU, NGẮN (≤ 300 chữ):
 ĐÃ LÀM: bản mẫu ✓ | lưới ${luoi.length}/${luoi.length} ✓ | ảnh gốc đã mở: <liệt kê>
