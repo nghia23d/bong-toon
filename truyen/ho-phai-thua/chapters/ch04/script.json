@@ -219,39 +219,20 @@
     {
       "id": "ch04-p07",
       "mood": "A",
-      "place": "tuong-vien-dem",
-      "scene_tint": "deep indigo night with one lantern",
-      "shot": "wide shot",
+      "place": "ho-vien-dem",
+      "scene_tint": "lacquer black and warm lamp gold",
+      "shot": "extreme close-up at ground level, night",
       "group_with": null,
-      "cast": [
-        {
-          "id": "cam",
-          "version": "default",
-          "position": "fg",
-          "expression": "walking away, fist closed"
-        },
-        {
-          "id": "thua",
-          "version": "default",
-          "position": "bg",
-          "expression": "hugging the trunk"
-        },
-        {
-          "id": "bach",
-          "version": "default",
-          "position": "bg",
-          "expression": "kneeling"
-        }
-      ],
-      "action_en": "CAM walks out of the lantern light with her fist closed on the seeds; behind her THUA hugs BACH's trunk",
-      "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
+      "cast": [],
+      "action_en": "meanwhile on the tiger-yard side of the wall: at the foot of MUN's cage door a hand slipping out of a dark hooded sleeve lets a few small flat dark-brown kidney-shaped seeds fall onto the threshold; only the hand and the sleeve edge, no face, no wrist showing; over the high wall behind, the glow of a lantern from the elephant yard",
+      "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",
       "reuse": null,
-      "image": "07"
+      "image": "07b"
     },
     {
       "id": "ch04-p08",
@@ -308,7 +289,7 @@
           "expression": "surprised"
         }
       ],
-      "action_en": "LOC, the plump beardless eunuch in a dark blue tunic with wide sleeves hiding his wrists, black turban appears at the gate with his hands in his sleeves; the guards freeze and MANH, the stocky guard captain with a thick black moustache, red-brown soldier tunic, black turban lets go",
+      "action_en": "LOC, the plump beardless eunuch in a dark blue tunic with long sleeves, black turban appears at the gate; the guards freeze and MANH, the stocky guard captain with a thick black moustache, red-brown soldier tunic, black turban lets go",
       "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
       "technique": null,
       "dialogue": [
@@ -341,7 +322,7 @@
           "expression": "wary"
         }
       ],
-      "action_en": "LOC, the plump beardless eunuch in a dark blue tunic with wide sleeves hiding his wrists, black turban leans close to CAM and speaks low",
+      "action_en": "LOC, the plump beardless eunuch in a dark blue tunic with long sleeves, black turban leans close to CAM and speaks low",
       "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
       "technique": null,
       "dialogue": [
@@ -374,7 +355,7 @@
           "expression": "smiling"
         }
       ],
-      "action_en": "night: behind LOC, the plump beardless eunuch in a dark blue tunic with wide sleeves hiding his wrists, black turban's lantern a tall thin young man in a plain dark grey-indigo tunic with a thin yellow inner collar walks into the tiger yard, a thin bamboo riding crop with a yellow silk tassel in his hand, agarwood beads in the other",
+      "action_en": "night: behind LOC, the plump beardless eunuch in a dark blue tunic with long sleeves, black turban's lantern a tall thin young man in a plain dark grey-indigo tunic with a thin yellow inner collar walks into the tiger yard, a thin bamboo riding crop with a yellow silk tassel tucked in his sash, agarwood beads in his right hand",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [],
@@ -382,7 +363,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "11"
+      "image": "11b"
     },
     {
       "id": "ch04-p12",
@@ -438,7 +419,7 @@
           "expression": "kneeling, alarmed"
         }
       ],
-      "action_en": "the young man does not step back; he smiles at the raging tiger; CAM kneels between",
+      "action_en": "the young man does not step back; he smiles at the raging tiger; his LEFT hand has shot out of the long sleeve by reflex and clamped onto a cage bar; CAM kneels between",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [
@@ -461,7 +442,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "13"
+      "image": "13b"
     },
     {
       "id": "ch04-p14",
@@ -519,12 +500,24 @@
       "cast": [
         {
           "id": "vua",
-          "version": "an",
+          "version": "default",
           "position": "fg",
           "expression": "light laugh"
+        },
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "mid",
+          "expression": "kneeling, watchful"
+        },
+        {
+          "id": "mun",
+          "version": "default",
+          "position": "bg",
+          "expression": "sinking down, quiet"
         }
       ],
-      "action_en": "the KING laughs softly and tucks the agarwood beads into his sleeve",
+      "action_en": "the KING laughs softly and tucks the agarwood beads into his right sleeve; behind kneeling CAM, MUN sinks down onto the straw and goes quiet (her left palm is turned open low at her side, easy to miss)",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [
@@ -540,30 +533,24 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "15"
+      "image": "15b"
     },
     {
       "id": "ch04-p16",
       "mood": "A",
       "place": "ho-vien-dem",
       "scene_tint": "lacquer black and warm lamp gold",
-      "shot": "extreme close-up on a hand",
+      "shot": "full-frame extreme close-up on a hand",
       "group_with": null,
       "cast": [
         {
           "id": "vua",
-          "version": "an",
+          "version": "default",
           "position": "fg",
           "expression": "-"
-        },
-        {
-          "id": "mun",
-          "version": "default",
-          "position": "bg",
-          "expression": "glaring"
         }
       ],
-      "action_en": "the KING's LEFT hand rests casually on a cinnabar cage bar: across the back of the hand a curved row of small pale crescent tooth-mark scars; beyond the bars MUN's milky left eye glares",
+      "action_en": "the KING's LEFT hand fills the whole frame, still clamped on the cinnabar cage bar where it shot out when MUN lunged, now slowly letting go and slipping back toward the long sleeve; across the back of the hand a curved row of five or six bold white crescent tooth-mark scars, sharply lit by the lantern",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [],
@@ -571,7 +558,7 @@
       "inset_portrait": null,
       "gap_after": "short",
       "reuse": null,
-      "image": "16"
+      "image": "16b"
     },
     {
       "id": "ch04-p17",
@@ -608,7 +595,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Nô tì biết là ai.",
+          "text": "Nô tì biết ai ký án.",
           "x": 35,
           "y": 88
         }
@@ -677,13 +664,6 @@
           "text": "Ông ta giữ ấn không trả. Trời nói thì ai cãi được.",
           "x": 50,
           "y": 12
-        },
-        {
-          "who": "vua",
-          "type": "say",
-          "text": "Trẫm chỉ cần trời nói một lần.",
-          "x": 55,
-          "y": 86
         }
       ],
       "sfx": [],
@@ -786,9 +766,16 @@
         {
           "who": "vua",
           "type": "say",
-          "text": "Voi yếu thì hổ dễ thắng. Ngươi thương nhầm phe rồi.",
+          "text": "Trẫm không cứu được voi.",
           "x": 50,
-          "y": 12
+          "y": 10
+        },
+        {
+          "who": "vua",
+          "type": "say",
+          "text": "Thầy thuốc của Phụ chính cũng chẳng thấy tới.",
+          "x": 50,
+          "y": 22
         }
       ],
       "sfx": [],
@@ -818,7 +805,7 @@
           "expression": "kneeling, alone"
         }
       ],
-      "action_en": "the lantern of LOC, the plump beardless eunuch in a dark blue tunic with wide sleeves hiding his wrists, black turban recedes toward the gate with the thin silhouette of the KING swinging his bamboo crop; CAM still kneels",
+      "action_en": "the lantern of LOC, the plump beardless eunuch in a dark blue tunic with long sleeves, black turban recedes toward the gate with the thin silhouette of the KING; CAM still kneels",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [],
@@ -826,7 +813,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "23"
+      "image": "23b"
     },
     {
       "id": "ch04-p24",

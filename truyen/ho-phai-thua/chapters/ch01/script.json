@@ -161,7 +161,7 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Mun chỉ ăn từ tay ta. Nên người ta mới để ta ở lại.",
+          "text": "Mun chỉ ăn từ tay ta. Nên họ giữ ta lại.",
           "x": 62,
           "y": 88
         }
@@ -393,7 +393,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Lệ tổ: mỗi mùa xuân, voi đấu hổ. Voi thắng, trời thuận: Phụ chính giữ ấn thêm một năm.",
+          "text": "Lệ tổ: mỗi xuân voi đấu hổ. Khâm Thiên giám đọc điềm trước triều.",
+          "x": 50,
+          "y": 2
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Voi thắng, trời thuận: Phụ chính giữ ấn thêm một năm.",
           "x": 50,
           "y": 2
         },
@@ -506,7 +513,7 @@
       "mood": "A",
       "place": "ho-vien-dem",
       "scene_tint": "lacquer black and warm lamp gold",
-      "shot": "extreme close-up on the neck",
+      "shot": "extreme close-up on the neck, slanting lamplight",
       "group_with": null,
       "cast": [
         {
@@ -522,23 +529,30 @@
           "expression": "-"
         }
       ],
-      "action_en": "CAM's fingers (leather guard on her left forearm) part the dark fur on the RIGHT side of MUN's neck: a pale hairless diagonal scar line clearly visible in the lamplight; the open iron collar lies beside",
+      "action_en": "CAM's fingers (leather guard on her left forearm) part the dark fur on the RIGHT side of MUN's neck: ONE single clean straight diagonal scar, pale and hairless with neat sharp edges like one stroke of a blade, clearly not a ragged rope burn; a slanting beam of oil-lamp light rakes across it so the parted fur throws thin shadows along both edges; the open iron collar lies beside",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [
         {
           "who": "cam",
           "type": "inner",
-          "text": "Ai hỏi thì nói: dây cũi cứa. Cha dặn vậy.",
+          "text": "Cha dặn: ai hỏi thì nói dây cũi cứa.",
           "x": 50,
-          "y": 88
+          "y": 80
+        },
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Nhận vết dao là nhận mất dao. Mất dao, cha có tội.",
+          "x": 50,
+          "y": 92
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
       "reuse": null,
-      "image": "15"
+      "image": "15b"
     },
     {
       "id": "ch01-p16",
@@ -637,7 +651,7 @@
           "expression": "alert, holding the collar"
         }
       ],
-      "action_en": "LOC, a plump beardless middle-aged palace eunuch in a dark blue tunic with wide sleeves that hide his wrists, black turban, soft round face steps into the lantern light at the cage; CAM stands with the iron collar still in her hand",
+      "action_en": "LOC, a plump beardless middle-aged palace eunuch in a dark blue tunic with long sleeves, black turban, soft round face steps into the lantern light at the cage; CAM stands with the iron collar still in her hand",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [
@@ -677,7 +691,7 @@
           "expression": "kneeling, head bowed"
         }
       ],
-      "action_en": "CAM kneels on the earth; LOC, a plump beardless middle-aged palace eunuch in a dark blue tunic with wide sleeves that hide his wrists, black turban, soft round face holds up a small folded yellow paper with a red seal, no readable marks",
+      "action_en": "CAM kneels on the earth; LOC, a plump beardless middle-aged palace eunuch in a dark blue tunic with long sleeves, black turban, soft round face holds up a small folded yellow paper with a red seal, no readable marks",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [
@@ -687,6 +701,13 @@
           "text": "Hoàng thượng phán: năm nay, hổ phải thắng.",
           "x": 62,
           "y": 12
+        },
+        {
+          "who": "loc",
+          "type": "say",
+          "text": "Voi phải chạy khỏi vòng.",
+          "x": 62,
+          "y": 24
         }
       ],
       "sfx": [],
@@ -736,7 +757,7 @@
       "shot": "crop of ch01-p20",
       "group_with": null,
       "cast": [],
-      "action_en": "reuse crop: LOC, a plump beardless middle-aged palace eunuch in a dark blue tunic with wide sleeves that hide his wrists, black turban, soft round face, his soft smiling face",
+      "action_en": "reuse crop: LOC, a plump beardless middle-aged palace eunuch in a dark blue tunic with long sleeves, black turban, soft round face, his soft smiling face",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [
@@ -777,7 +798,7 @@
           "expression": "tense"
         }
       ],
-      "action_en": "LOC, a plump beardless middle-aged palace eunuch in a dark blue tunic with wide sleeves that hide his wrists, black turban, soft round face sets a small bundle wrapped in dark cloth on the straw in front of the kneeling CAM",
+      "action_en": "LOC, a plump beardless middle-aged palace eunuch in a dark blue tunic with long sleeves, black turban, soft round face sets a small bundle wrapped in dark cloth on the straw in front of the kneeling CAM",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [
@@ -787,6 +808,13 @@
           "text": "Kèm vật này. Lính của ngài tìm thấy trong nhà Phụ chính.",
           "x": 62,
           "y": 12
+        },
+        {
+          "who": "loc",
+          "type": "say",
+          "text": "Năm ấy ông ta coi Bộ Hình. Dao nằm ở nhà ông ta bốn năm.",
+          "x": 62,
+          "y": 86
         }
       ],
       "sfx": [],

@@ -107,6 +107,13 @@
           "text": "Lời khai năm ấy do thái tử đưa tới. Lão phu đã tin.",
           "x": 55,
           "y": 86
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Thái tử năm ấy, nay là vua.",
+          "x": 50,
+          "y": 98
         }
       ],
       "sfx": [],
@@ -287,7 +294,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Năm ấy hổ thắng. Người dâng danh sách ba trăm cái tên là thái tử.",
+          "text": "Năm ấy hổ thắng. Người dâng danh sách ba trăm tên cũng là thái tử.",
           "x": 50,
           "y": 12
         }
@@ -316,7 +323,22 @@
       "action_en": "reuse crop: CAM's face, the knife tip wavering",
       "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "phuchinh",
+          "type": "say",
+          "text": "Mạnh chạy báo Lộc, không báo lão phu.",
+          "x": 80,
+          "y": 10
+        },
+        {
+          "who": "phuchinh",
+          "type": "say",
+          "text": "Năm ấy, Lộc là thái giám Nha Lễ.",
+          "x": 80,
+          "y": 22
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -422,7 +444,7 @@
       "mood": "A",
       "place": "phu-phu-chinh",
       "scene_tint": "warm lamp gold and deep Hue-purple shadows",
-      "shot": "close-up",
+      "shot": "close-up on the table and her face",
       "group_with": null,
       "cast": [
         {
@@ -432,23 +454,23 @@
           "expression": "bitter"
         }
       ],
-      "action_en": "CAM's eyes narrow",
+      "action_en": "CAM slaps the small square packet of brown cloth onto the low table; it falls open on shredded dark green leaves; her eyes narrow at PHU CHINH",
       "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
       "technique": null,
       "dialogue": [
         {
           "who": "cam",
           "type": "say",
-          "text": "Còn ngài? Ngài cho Mun ngủ gục dưới chân voi.",
-          "x": 45,
-          "y": 88
+          "text": "Còn lá vông? Ngài muốn Mun ngủ gục dưới chân voi.",
+          "x": 40,
+          "y": 10
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "12"
+      "image": "12b"
     },
     {
       "id": "ch08-p13",
@@ -726,7 +748,7 @@
           "expression": "-"
         }
       ],
-      "action_en": "reuse crop, memory: the KING walking in at night swinging the thin bamboo crop with the yellow tassel",
+      "action_en": "reuse crop, memory: the KING walking in at night, the thin bamboo crop with the yellow tassel at his sash",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [],

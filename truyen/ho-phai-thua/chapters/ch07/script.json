@@ -284,7 +284,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Bốn năm trước, ông khai cha tôi không cắt vuốt. Ai bảo ông khai?",
+          "text": "Bốn năm trước ông khai cha tôi. Ai bảo ông?",
           "x": 50,
           "y": 88
         }
@@ -317,7 +317,7 @@
         {
           "who": "caidoi",
           "type": "say",
-          "text": "Người ở trên!",
+          "text": "Người ở trên! Lệnh qua Nha Lễ!",
           "x": 40,
           "y": 12
         },
@@ -630,15 +630,30 @@
           "expression": "-"
         }
       ],
-      "action_en": "CAM's hand lowers the firecracker pouch and tucks it into her sash beside the knife",
+      "action_en": "CAM's hand lowers the firecracker pouch and tucks it into her sash beside the knife and the small square packet of brown cloth with the leaves",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Ông ta che mình để dùng mình.",
+          "x": 50,
+          "y": 12
+        },
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Kẻ giết cha cũng biết làm người tốt.",
+          "x": 50,
+          "y": 88
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",
       "reuse": null,
-      "image": "20"
+      "image": "20b"
     },
     {
       "id": "ch07-p21",

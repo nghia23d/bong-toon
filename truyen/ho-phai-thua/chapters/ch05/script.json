@@ -31,16 +31,23 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Hạt cà độc dược. Tôi không có thứ này.",
+          "text": "Tôi nhặt trong cỏ Bạch.",
           "x": 35,
-          "y": 88
+          "y": 10
+        },
+        {
+          "who": "cam",
+          "type": "say",
+          "text": "Ai rải độc lại để hạt trước cửa mình?",
+          "x": 35,
+          "y": 22
         },
         {
           "who": "thua",
           "type": "say",
-          "text": "Rứa ai rải?",
-          "x": 62,
-          "y": 12
+          "text": "Rứa là có người gài cô.",
+          "x": 70,
+          "y": 86
         }
       ],
       "sfx": [],
@@ -70,9 +77,16 @@
       "dialogue": [
         {
           "who": "cam",
+          "type": "inner",
+          "text": "Có người muốn Thừa ghét ta.",
+          "x": 50,
+          "y": 10
+        },
+        {
+          "who": "cam",
           "type": "say",
-          "text": "Không biết. Nhưng Bạch còn thở thì tôi cứu được.",
-          "x": 45,
+          "text": "Bạch còn thở thì tôi cứu được.",
+          "x": 50,
           "y": 88
         }
       ],
@@ -525,7 +539,7 @@
       "shot": "wide shot, far",
       "group_with": null,
       "cast": [],
-      "action_en": "beyond the open elephant yard gate a shadowy figure in wide sleeves stands watching in the dark, face unseen",
+      "action_en": "beyond the open elephant yard gate a shadowy hooded figure stands watching in the dark, face unseen",
       "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
       "technique": null,
       "dialogue": [],
@@ -861,7 +875,7 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Mun sống thì Thừa chết.",
+          "text": "Mun, hay Thừa.",
           "x": 50,
           "y": 88
         }
