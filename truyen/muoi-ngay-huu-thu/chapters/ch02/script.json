@@ -189,7 +189,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Lớp ngoài ta bồi, đúng là mới. Còn lõi tranh, ông đã nhìn kỹ chưa?",
+     "text": "Lớp giấy ngoài ta bồi, đúng là mới. Còn tấm lụa vẽ bên trong, ông nhìn kỹ chưa?",
      "x": 50,
      "y": 86
     }
@@ -242,7 +242,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Lê chưng đường phèn. Thuốc ho của tại hạ.",
+     "text": "Thuốc ho thôi, tiểu huynh đệ. Mùa này, cái gì cũng dễ vỡ.",
      "x": 40,
      "y": 92
     }
@@ -282,7 +282,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Chẳng ai nói khác tại hạ đâu.",
+     "text": "Giám họa đã định, chẳng ai dám sửa.",
      "x": 55,
      "y": 20
     }
@@ -450,7 +450,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Tranh thật mà mất, chỉ một chỗ dám nhận: hiệu cầm đồ Vạn Bảo.",
+     "text": "Nếu có kẻ đem tranh thật đi cầm, chỉ hiệu Vạn Bảo dám nhận.",
      "x": 50,
      "y": 86
     }
@@ -460,6 +460,62 @@
    "gap_after": "long",
    "reuse": null,
    "image": "11"
+  },
+  {
+   "id": "ch02-p11a",
+   "mood": "C",
+   "place": "hoa-vien",
+   "scene_tint": "cool celadon morning light",
+   "shot": "close-up on hands",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "hidden"
+    }
+   ],
+   "action_en": "TIEN's indigo-stained fingers fold THOI's clean white handkerchief and tuck it into her indigo sleeve; behind her, out of focus, a celadon bowl on the desk",
+   "background_en": "soft celadon blur",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "11a"
+  },
+  {
+   "id": "ch02-p11b",
+   "mood": "D",
+   "place": "pho",
+   "scene_tint": "fresh spring daylight",
+   "shot": "wide shot, high angle",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "bg",
+     "expression": "thoughtful"
+    },
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "bg",
+     "expression": "munching"
+    }
+   ],
+   "action_en": "TIEN and DONG QUA walk home across a stone bridge in the afternoon, small in the frame, pear petals drifting over the busy street; DONG QUA eats a steamed bun",
+   "background_en": "a busy ancient Chinese street: tiled shop fronts with cloth banners (no readable writing), stone bridge, vendors, pear blossom petals drifting",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "11b"
   },
   {
    "id": "ch02-p12",
@@ -483,7 +539,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chiều.",
+     "text": "Chiều, Tây viện.",
      "x": 50,
      "y": 2
     }
@@ -703,7 +759,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hai tháng trước, đêm bồi Bến Xuân.",
+     "text": "Hai tháng trước, đêm bồi Bến Xuân. Bùi Diễn cầm đèn suốt đêm, không nói một câu.",
      "x": 50,
      "y": 2
     }
@@ -738,15 +794,7 @@
    "action_en": "TIEN's indigo-stained hand smooths a backing sheet; above it DIEN's large hand with a crimson cuff holds the lamp steady",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "inner",
-     "text": "Chàng cầm đèn cho ta suốt đêm. Không nói một câu.",
-     "x": 50,
-     "y": 88
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -820,7 +868,7 @@
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Tóc sư tỷ đúng là cái hộp.",
+     "text": "Tóc sư tỷ giấu được cả giấy!",
      "x": 72,
      "y": 10
     },
@@ -853,7 +901,7 @@
     {
      "who": "nhan",
      "type": "narr",
-     "text": "“Hỏi Đông Qua xem đêm trước tiệc, ai vào từ đường.”",
+     "text": "“Đêm trước tiệc, có người vào từ đường. Hỏi Đông Qua.”",
      "x": 50,
      "y": 98
     }
@@ -882,15 +930,7 @@
    "action_en": "reuse crop of ch02-p20: TIEN turning to look at DONG QUA",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Đông Qua. Đêm trước tiệc, đệ thấy gì?",
-     "x": 35,
-     "y": 86
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",

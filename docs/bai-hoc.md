@@ -9,6 +9,7 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - Hồ sơ nhân vật trên web lệch tranh (nón lá, áo thêu chớp không có trong tranh) → viết `cast[].look` từ `bible.json`, không viết từ trí nhớ.
 - Thuật ngữ Hán Việt hiếm làm người đọc khựng → trong thoại dùng từ thuần, từ Hán Việt để ở tên riêng.
 - **Bong bóng đặt sai người nói**: kịch bản viết trước khi vẽ hay đặt mặc định x=34 / x=66 → vẽ xong, soát bằng mắt từng khung có thoại (tờ lưới ảnh chụp), sửa `x`/`y` theo tranh thật. Đừng chỉ tin AI chấm: Codex cũng đặt nhầm (đảo dải trên/dưới).
+- Codex chấm logic theo **trang truyện**, không theo `world.json`: luật hay động cơ chỉ ghi trong dàn ý bị coi là lỗ hổng → mọi luật dùng để phá án phải được một nhân vật nói ra trên trang trước khi dùng; tự rà danh sách lỗi vòng trước trước khi gửi chấm lại.
 - Truyện bí ẩn: twist dễ lộ sớm nếu nhân vật "đánh lạc hướng" bị lật quá nhanh → cho nghi phạm giả một "bằng chứng" đứng vững 2–3 chương rồi mới giải thích.
 
 ## Hình

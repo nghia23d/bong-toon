@@ -7,25 +7,31 @@
    "id": "ch06-p01",
    "mood": "A",
    "place": "tay-vien",
-   "scene_tint": "cold morning light",
-   "shot": "medium shot, morning light on the workbench",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
+   "shot": "medium shot across the workbench",
    "group_with": null,
    "cast": [
     {
      "id": "tien",
      "version": "default",
      "position": "mid",
-     "expression": "grim, comparing"
+     "expression": "tense"
+    },
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "mid",
+     "expression": "gentle"
     }
    ],
-   "action_en": "TIEN sits at her workbench with the yellow pawn ticket and the cream divorce letter laid side by side, a magnifying water drop in a glass bead in her hand",
+   "action_en": "morning: THOI holds the narrow yellow pawn ticket flat on TIEN's workbench with two vermilion-stained fingers, never letting go of it, beside the cream divorce letter; TIEN leans over both with a glass bead magnifier",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ sáu.",
+     "text": "Ngày thứ sáu. Thôi Vân Hạc mang tờ cầm đồ tới so ấn.",
      "x": 50,
      "y": 2
     }
@@ -34,7 +40,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "01"
+   "image": "01b"
   },
   {
    "id": "ch06-p02",
@@ -55,84 +61,163 @@
    "image": "02"
   },
   {
-   "id": "ch06-p03",
+   "id": "ch06-p02a",
    "mood": "A",
    "place": "tay-vien",
-   "scene_tint": "cold morning light",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
    "shot": "close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": "apologetic"
+    }
+   ],
+   "action_en": "THOI folds the yellow pawn ticket and slides it into his celadon sleeve, coughing lightly into his handkerchief, eyes lowered politely",
+   "background_en": "workbench and lattice window, soft blur",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Để ta nhỏ nước thử son.",
+     "x": 50,
+     "y": 10
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Vật chứng phải nguyên vẹn trình Thượng cung. Tại hạ giữ nó.",
+     "x": 50,
+     "y": 20
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "02a"
+  },
+  {
+   "id": "ch06-p03",
+   "mood": "A",
+   "place": "van-bao",
+   "scene_tint": "murky brown-yellow",
+   "shot": "low angle from the counter",
    "group_with": null,
    "cast": [
     {
      "id": "tien",
      "version": "default",
-     "position": "fg",
-     "expression": "hollow, bitter"
+     "position": "mid",
+     "expression": "pale"
     }
    ],
-   "action_en": "TIEN stares at the thin inner layer lying beside the seals",
-   "background_en": "workbench",
+   "action_en": "TIEN alone before the very tall pawnshop counter, the young soldier in a grey tunic waiting at the door behind her; the PAWNSHOP OWNER, a fat middle-aged man in a brown silk cap with one gold front tooth leans down through the bars and taps his own left eyebrow",
+   "background_en": "a dim pawnshop: a very tall dark counter with wooden bars, the shopkeeper's high window, shelves of pawned boxes and scroll cases behind, a hanging oil lamp",
    "technique": null,
    "dialogue": [
     {
-     "who": "tien",
-     "type": "inner",
-     "text": "“Ta tin nàng.” Viết để ta ngoan ngoãn chờ tới ngày thứ mười?",
+     "who": "",
+     "type": "narr",
+     "text": "Vạn Bảo, lần thứ hai.",
      "x": 50,
-     "y": 86
+     "y": 2
+    },
+    {
+     "who": "chuhieu",
+     "type": "say",
+     "text": "Hôm trước tiểu nhân sợ liên lụy. Người cầm tranh là một vị quan rất cao.",
+     "x": 50,
+     "y": 10
+    },
+    {
+     "who": "chuhieu",
+     "type": "say",
+     "text": "Lông mày trái có vết sẹo.",
+     "x": 50,
+     "y": 20
     }
    ],
    "sfx": [],
    "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "03a"
+  },
+  {
+   "id": "ch06-p03b",
+   "mood": "A",
+   "place": "pho",
+   "scene_tint": "fresh spring daylight",
+   "shot": "wide shot, high angle",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "bg",
+     "expression": "numb"
+    }
+   ],
+   "action_en": "TIEN walks back alone down the busy street, small among the crowd, pear petals blowing past her; the young soldier trails behind at a respectful distance",
+   "background_en": "a busy ancient Chinese street: tiled shop fronts with cloth banners (no readable writing), stone bridge, vendors, pear blossom petals drifting",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "03"
+   "image": "03b"
   },
   {
    "id": "ch06-p04",
    "mood": "A",
    "place": "thu-phong",
    "scene_tint": "dim amber candlelight in dark wood",
-   "shot": "medium shot",
+   "shot": "medium shot, slightly high angle",
    "group_with": null,
    "cast": [
     {
      "id": "tien",
      "version": "default",
-     "position": "mid",
+     "position": "fg",
      "expression": "furious"
     },
     {
      "id": "dien",
      "version": "default",
      "position": "mid",
-     "expression": "looking up from files"
+     "expression": "still"
     }
    ],
-   "action_en": "TIEN slaps the yellow pawn ticket down on DIEN's desk among the case files",
+   "action_en": "TIEN slams her palm down on DIEN's desk among the case files tied in red string; DIEN looks up from his brush",
    "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
    "technique": null,
    "dialogue": [
     {
      "who": "tien",
      "type": "say",
-     "text": "Chàng giải thích đi.",
-     "x": 35,
-     "y": 86
+     "text": "Chủ hiệu Vạn Bảo tả đúng vết sẹo của chàng.",
+     "x": 30,
+     "y": 10
     }
    ],
    "sfx": [
     {
      "text": "bộp",
-     "size": "M",
-     "x": 60,
-     "y": 40,
+     "size": "L",
+     "x": 30,
+     "y": 70,
      "rotate": -8
     }
    ],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "04"
+   "image": "04b"
   },
   {
    "id": "ch06-p05",
@@ -149,7 +234,7 @@
      "expression": "hard, steady"
     }
    ],
-   "action_en": "DIEN looks at the pawn ticket, then up at her",
+   "action_en": "DIEN looks at her palm flat on his desk, then slowly up at her face",
    "background_en": "dim study",
    "technique": null,
    "dialogue": [
@@ -165,7 +250,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "05"
+   "image": "05b"
   },
   {
    "id": "ch06-p06",
@@ -202,7 +287,7 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Ấn giả được.",
+     "text": "Ấn làm giả được.",
      "x": 28,
      "y": 20
     },
@@ -225,7 +310,7 @@
    "mood": "A",
    "place": "thu-phong",
    "scene_tint": "dim amber candlelight in dark wood",
-   "shot": "crop of ch06-p05",
+   "shot": "reuse crop",
    "group_with": null,
    "cast": [
     {
@@ -236,15 +321,15 @@
     }
    ],
    "action_en": "reuse crop of ch06-p05: DIEN, low voice",
-   "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
+   "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "dien",
      "type": "say",
-     "text": "Đợi ta bốn ngày.",
+     "text": "Ta chỉ đóng ấn bằng hộp son nàng làm.",
      "x": 50,
-     "y": 86
+     "y": 10
     }
    ],
    "sfx": [],
@@ -253,9 +338,9 @@
    "reuse": {
     "from": "ch06-p05",
     "crop": [
-     10,
-     10,
-     80,
+     15,
+     5,
+     60,
      60
     ]
    },
@@ -289,9 +374,16 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Còn câu này? Chàng viết để thiếp ngồi yên chờ tới ngày giao quan?",
+     "text": "Còn câu này? Chàng thật sự tin thiếp sao?",
      "x": 40,
      "y": 86
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Đợi ta bốn ngày.",
+     "x": 70,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -332,6 +424,32 @@
     ]
    },
    "image": null
+  },
+  {
+   "id": "ch06-p09a",
+   "mood": "A",
+   "place": "cua-sau",
+   "scene_tint": "grey early morning",
+   "shot": "medium shot",
+   "group_with": null,
+   "cast": [],
+   "action_en": "two guards in grey tunics slide a heavy wooden bar across the small back gate and hang a big iron lock on it; dusk",
+   "background_en": "a small wooden back gate in a high white wall with grey tiles, a narrow lane outside, a stool for the gatekeeper",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Chiều hôm ấy, cửa sau bị khóa. Tiên không được ra khỏi phủ nữa.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "09a"
   },
   {
    "id": "ch06-p10",
@@ -412,165 +530,6 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "11"
-  },
-  {
-   "id": "ch06-p12",
-   "mood": "A",
-   "place": "le-vien",
-   "scene_tint": "cold morning light",
-   "shot": "crop of ch06-p10",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "tien",
-     "version": "default",
-     "position": "fg",
-     "expression": "shaken"
-    }
-   ],
-   "action_en": "reuse crop of ch06-p10: TIEN, shaken",
-   "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "inner",
-     "text": "Bà ghét ta. Nhưng bà chưa từng nói dối ta.",
-     "x": 40,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": {
-    "from": "ch06-p10",
-    "crop": [
-     0,
-     10,
-     55,
-     75
-    ]
-   },
-   "image": null
-  },
-  {
-   "id": "ch06-p13",
-   "mood": "B",
-   "place": "pho",
-   "scene_tint": "fresh spring daylight",
-   "shot": "medium comic shot on the street",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "dongqua",
-     "version": "default",
-     "position": "mid",
-     "expression": "sneaking with a basket over his head"
-    },
-    {
-     "id": "dien",
-     "version": "default",
-     "position": "bg",
-     "expression": "walking ahead"
-    }
-   ],
-   "action_en": "DONG QUA tails DIEN down the street wearing an upside-down bamboo basket over his head with two eye holes, tiptoeing",
-   "background_en": "simple pastel street",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "dongqua",
-     "type": "say",
-     "text": "Đệ là cái giỏ. Đệ là cái giỏ...",
-     "x": 40,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "13"
-  },
-  {
-   "id": "ch06-p14",
-   "mood": "B",
-   "place": "pho",
-   "scene_tint": "fresh spring daylight",
-   "shot": "medium shot",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "dien",
-     "version": "default",
-     "position": "mid",
-     "expression": "not turning around"
-    },
-    {
-     "id": "dongqua",
-     "version": "default",
-     "position": "mid",
-     "expression": "frozen in place"
-    }
-   ],
-   "action_en": "DIEN stops without turning and holds a small brown paper packet of sugared hawthorns back over his shoulder toward the basket",
-   "background_en": "simple pastel street",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Về đi. Cầm lấy.",
-     "x": 30,
-     "y": 10
-    },
-    {
-     "who": "dongqua",
-     "type": "say",
-     "text": "...Dạ.",
-     "x": 75,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "14"
-  },
-  {
-   "id": "ch06-p15",
-   "mood": "B",
-   "place": "pho",
-   "scene_tint": "fresh spring daylight",
-   "shot": "crop of ch06-p14",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "dongqua",
-     "version": "default",
-     "position": "fg",
-     "expression": "chewing, baffled"
-    }
-   ],
-   "action_en": "reuse crop of ch06-p14: DONG QUA under the basket, cheeks full of candy",
-   "background_en": "simple pastel street",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": {
-    "from": "ch06-p14",
-    "crop": [
-     45,
-     20,
-     55,
-     70
-    ]
-   },
-   "image": null
   },
   {
    "id": "ch06-p16",
@@ -656,33 +615,152 @@
    "mood": "A",
    "place": "tay-vien",
    "scene_tint": "soft lavender dusk with a warm oil lamp",
-   "shot": "crop of ch06-p16",
+   "shot": "reuse crop",
    "group_with": null,
    "cast": [
     {
      "id": "tien",
      "version": "default",
      "position": "fg",
-     "expression": "determined"
+     "expression": "decided"
     }
    ],
-   "action_en": "reuse crop of ch06-p16: TIEN, decided, giving a small firm nod",
-   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "action_en": "reuse crop of ch06-p16: TIEN, decided",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Đông Qua, đi theo chàng. Xem chàng gặp ai.",
+     "x": 50,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch06-p16",
+    "crop": [
+     5,
+     10,
+     50,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch06-p13",
+   "mood": "B",
+   "place": "pho",
+   "scene_tint": "fresh spring daylight",
+   "shot": "medium comic shot on the street",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "mid",
+     "expression": "sneaking with a basket over his head"
+    },
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "bg",
+     "expression": "walking ahead"
+    }
+   ],
+   "action_en": "DONG QUA tails DIEN down the street wearing an upside-down bamboo basket over his head with two eye holes, tiptoeing",
+   "background_en": "simple pastel street",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Đệ là cái giỏ. Đệ là cái giỏ...",
+     "x": 40,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "13"
+  },
+  {
+   "id": "ch06-p14",
+   "mood": "B",
+   "place": "pho",
+   "scene_tint": "fresh spring daylight",
+   "shot": "medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "mid",
+     "expression": "not turning around"
+    },
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "mid",
+     "expression": "frozen in place"
+    }
+   ],
+   "action_en": "DIEN stops without turning and holds a small brown paper packet of sugared hawthorns back over his shoulder toward the basket",
+   "background_en": "simple pastel street",
    "technique": null,
    "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "14"
+  },
+  {
+   "id": "ch06-p15",
+   "mood": "B",
+   "place": "pho",
+   "scene_tint": "fresh spring daylight",
+   "shot": "medium close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "fg",
+     "expression": "panicked, cheeks full of candy"
+    }
+   ],
+   "action_en": "DONG QUA has lifted the bamboo basket off his head, cheeks stuffed with sugared hawthorns, babbling with both hands up; the hem of DIEN's black robe at the edge of the frame",
+   "background_en": "spring street, bright flat background with speed lines",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Đại nhân đừng giận! Thôi đại nhân chỉ định đưa sư tỷ ra Bến Tây thôi!",
+     "x": 50,
+     "y": 10
+    }
+   ],
+   "sfx": [
+    {
+     "text": "ực",
+     "size": "M",
+     "x": 75,
+     "y": 80,
+     "rotate": 8
+    }
+   ],
+   "inset_portrait": null,
    "gap_after": "long",
-   "reuse": {
-    "from": "ch06-p16",
-    "crop": [
-     45,
-     10,
-     55,
-     75
-    ]
-   },
-   "image": null
+   "reuse": null,
+   "image": "15b"
   },
   {
    "id": "ch06-p19",
@@ -712,14 +790,14 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Thôi huynh tới đây làm gì?",
+     "text": "Đêm thứ tám, đừng tới Bến Tây.",
      "x": 30,
      "y": 10
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Giúp thiếp. Việc chàng không làm.",
+     "text": "Đông Qua nói rồi sao?",
      "x": 70,
      "y": 86
     }
@@ -752,14 +830,14 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Đêm thứ tám, đừng tới Bến Tây.",
+     "text": "Bến Tây là bẫy. Đừng đi với Thôi huynh.",
      "x": 45,
      "y": 10
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Chàng nghe trộm nữa?",
+     "text": "Chàng bán tranh, giờ lại nghi người giúp thiếp?",
      "x": 85,
      "y": 86
     }
@@ -849,7 +927,7 @@
      "expression": "torn"
     }
    ],
-   "action_en": "TIEN at her lamp holds the thin inner layer in her left hand and the yellow pawn ticket in her right, looking from one to the other",
+   "action_en": "TIEN at her lamp holds the thin inner layer of the divorce letter in her left hand and THOI's hand-drawn map of the river docks in her right, looking from one to the other",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
    "dialogue": [
@@ -865,7 +943,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "23"
+   "image": "23b"
   }
  ]
 }

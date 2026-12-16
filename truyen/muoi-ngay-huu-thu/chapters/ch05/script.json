@@ -25,7 +25,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ năm. Bờ sông dưới cầu đá.",
+     "text": "Ngày thứ năm, sáng sớm. Bờ sông dưới cầu đá.",
      "x": 50,
      "y": 2
     }
@@ -58,16 +58,23 @@
     {
      "who": "linh",
      "type": "say",
-     "text": "Bẩm đại nhân, lão chết từ nửa đêm.",
+     "text": "Bẩm đại nhân, lão chết khoảng giờ Hợi đêm qua.",
      "x": 70,
      "y": 10
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Ghi lại. Ai thấy lão lần cuối?",
+     "text": "Giỏ thư của lão đâu?",
      "x": 35,
      "y": 86
+    },
+    {
+     "who": "linh",
+     "type": "say",
+     "text": "Không thấy, bẩm.",
+     "x": 50,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -75,6 +82,46 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "02"
+  },
+  {
+   "id": "ch05-p02a",
+   "mood": "A",
+   "place": "bo-song",
+   "scene_tint": "cold grey-green mist",
+   "shot": "medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "quan",
+     "position": "mid",
+     "expression": "cold"
+    }
+   ],
+   "action_en": "PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin bows low beside DIEN (crimson official robe, black winged hat) on the misty riverbank, hands folded in his grey sleeves, not meeting his eyes",
+   "background_en": "a muddy riverbank under an arched stone bridge in morning mist, reeds, a few onlookers held back by constables",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "phuc",
+     "type": "say",
+     "text": "Tối qua lão định tới am Tịnh Thủy, rồi kêu đau chân.",
+     "x": 50,
+     "y": 10
+    },
+    {
+     "who": "phuc",
+     "type": "say",
+     "text": "Tiểu nhân tận mắt thấy lão về nhà yên ổn.",
+     "x": 50,
+     "y": 20
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "02a"
   },
   {
    "id": "ch05-p03",
@@ -111,7 +158,7 @@
     {
      "who": "khach",
      "type": "say",
-     "text": "Thế mà chính Bùi đại nhân xử án.",
+     "text": "Thế mà Bùi đại nhân lại tự xử án này.",
      "x": 75,
      "y": 20
     }
@@ -144,9 +191,16 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Chàng biết lão đưa thư. Đêm qua lão chết.",
+     "text": "Thư ta niêm sáp. Chỉ hai người mở nó ra.",
      "x": 50,
      "y": 86
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Chàng mở để chép. Nhạn mở để đọc.",
+     "x": 50,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -249,7 +303,7 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Đúng lúc nhà này còn nợ ba nghìn lượng, cô làm mất ngự vật!",
+     "text": "Nhà này còn nợ ba nghìn lượng. Đúng lúc ấy ngự vật lại mất!",
      "x": 40,
      "y": 10
     }
@@ -390,7 +444,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Tại hạ tới Vạn Bảo dò giúp ngay.",
+     "text": "Tại hạ sẽ tới Vạn Bảo hỏi lại.",
      "x": 32,
      "y": 20
     },
@@ -430,7 +484,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Muốn lên phủ Kinh Triệu kêu oan, phải mang tờ hưu thư gốc.",
+     "text": "Đêm nào cũng vuốt, nó vẫn nhàu. Làm ẩm mới phẳng được.",
      "x": 50,
      "y": 86
     }
@@ -580,7 +634,7 @@
     {
      "who": "dien",
      "type": "narr",
-     "text": "“Ta tin nàng. Ngày thứ mười, ta sẽ tự tay xé tờ này.”",
+     "text": "“Ta tin nàng.”",
      "x": 50,
      "y": 98
     }
@@ -646,8 +700,15 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Chàng là... Nhạn?",
+     "text": "Thư Nhạn, chàng chép tay từng lá. Giờ lại cùng một câu.",
      "x": 40,
+     "y": 10
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Chàng là... Nhạn?",
+     "x": 50,
      "y": 10
     }
    ],
@@ -749,7 +810,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Chủ hiệu chịu khai rồi. Người mang Bến Xuân tới cầm để lại cái này.",
+     "text": "Chủ hiệu chịu khai rồi. Người mang Bến Xuân tới cầm để lại tờ này.",
      "x": 35,
      "y": 10
     }

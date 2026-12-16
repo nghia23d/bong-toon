@@ -1,7 +1,7 @@
 {
  "n": 4,
  "title": "Ngăn kéo thứ ba",
- "hook": "Lão bán giấy, người duy nhất mang thư giữa Tiên và Nhạn, được vớt lên từ dưới sông.",
+ "hook": "Lão bán giấy, người cầm lá thư Tiên vừa gửi cho Nhạn, được vớt lên từ dưới sông.",
  "panels": [
   {
    "id": "ch04-p01",
@@ -219,7 +219,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Cả thư của Nhạn. Toàn nét chữ của chàng. Từ một tháng trước.",
+     "text": "Cả thư của Nhạn, nét chữ của chàng. Chép lại... hay chính chàng viết?",
      "x": 50,
      "y": 88
     }
@@ -229,6 +229,39 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "07"
+  },
+  {
+   "id": "ch04-p07a",
+   "mood": "A",
+   "place": "thu-phong",
+   "scene_tint": "dim amber candlelight in dark wood",
+   "shot": "extreme close-up from above",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "hidden"
+    }
+   ],
+   "action_en": "under the letters lies an open case file tied with red string: old land deeds covered in illegible brush strokes, each with a tiny red seal of a flying wild goose in the corner; TIEN's indigo-stained fingertip rests on one goose",
+   "background_en": "dark wood desk in striped light",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Dấu con nhạn... trên văn tự của một vụ án?",
+     "x": 50,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "07a"
   },
   {
    "id": "ch04-p08",
@@ -286,7 +319,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Niêm phong, gửi Đại Lý Tự Khanh. Thư của quan, mở ra là có tội.",
+     "text": "Niêm phong, gửi Đại Lý Tự Khanh. Thư gửi quan trên, tự ý mở là có tội.",
      "x": 50,
      "y": 88
     }
@@ -444,7 +477,7 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Chưa thể nói.",
+     "text": "Thư nàng mang dấu nhạn. Dấu ấy có trên văn tự giả.",
      "x": 45,
      "y": 86
     }
@@ -460,26 +493,26 @@
    "mood": "A",
    "place": "thu-phong",
    "scene_tint": "dim amber candlelight in dark wood",
-   "shot": "crop of ch04-p12",
+   "shot": "reuse crop",
    "group_with": null,
    "cast": [
     {
      "id": "tien",
      "version": "default",
      "position": "fg",
-     "expression": "shaking, angry"
+     "expression": "shaking with anger"
     }
    ],
    "action_en": "reuse crop of ch04-p12: TIEN, voice shaking",
-   "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
+   "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "tien",
      "type": "say",
-     "text": "Đêm trước tiệc, chàng ôm Bến Xuân ra khỏi từ đường.",
-     "x": 40,
-     "y": 86
+     "text": "Chàng muốn thiếp nghi người duy nhất tử tế với thiếp?",
+     "x": 50,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -488,10 +521,10 @@
    "reuse": {
     "from": "ch04-p12",
     "crop": [
-     0,
      5,
-     60,
-     75
+     10,
+     55,
+     70
     ]
    },
    "image": null
@@ -524,16 +557,23 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Phải. Ta mang về xem.",
+     "text": "Đừng kể chuyện này cho Nhạn.",
      "x": 30,
      "y": 10
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Chàng định đuổi thiếp từ trước tiệc?",
+     "text": "Đêm trước tiệc, chàng ôm Bến Xuân ra khỏi từ đường.",
      "x": 70,
      "y": 86
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Phải. Ta mang về xem.",
+     "x": 30,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -562,11 +602,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "tien",
+     "type": "say",
+     "text": "Chàng định đuổi thiếp từ trước tiệc?",
+     "x": 50,
+     "y": 10
+    },
+    {
      "who": "dien",
      "type": "say",
-     "text": "Ta đã viết sẵn hưu thư từ trước.",
+     "text": "Ta đã viết sẵn hưu thư.",
      "x": 50,
-     "y": 86
+     "y": 20
     }
    ],
    "sfx": [],
@@ -677,14 +724,14 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Đừng gặp người viết thư.",
+     "text": "Đừng viết cho hắn.",
      "x": 45,
      "y": 10
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Thiếp sẽ gặp.",
+     "text": "Thiếp viết cho ai, chàng cũng đọc cả mà.",
      "x": 88,
      "y": 86
     }
@@ -750,9 +797,16 @@
     {
      "who": "tien",
      "type": "narr",
-     "text": "“Nhạn huynh, ta muốn gặp huynh. Ta không còn ai để tin.”",
+     "text": "“Nhạn huynh, chàng nói dấu nhạn của huynh có trên văn tự giả.”",
      "x": 50,
      "y": 98
+    },
+    {
+     "who": "tien",
+     "type": "narr",
+     "text": "“Ta không tin. Ta muốn gặp huynh.”",
+     "x": 50,
+     "y": 2
     }
    ],
    "sfx": [],
@@ -760,6 +814,31 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "21"
+  },
+  {
+   "id": "ch04-p21a",
+   "mood": "A",
+   "place": "cua-sau",
+   "scene_tint": "grey early morning",
+   "shot": "medium-long shot at dusk",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "mid",
+     "expression": "determined"
+    }
+   ],
+   "action_en": "at the back gate at dusk TIEN presses a folded letter into the hands of the OLD PAPER SELLER (bent old man, grey goatee, bamboo basket of paper rolls on his back); behind them PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin holds a lantern, his eyes fixed on the letter",
+   "background_en": "a small wooden back gate in a high white wall with grey tiles, a narrow lane outside, a stool for the gatekeeper",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "21a"
   },
   {
    "id": "ch04-p22",
@@ -787,10 +866,17 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Canh năm.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "dongqua",
      "type": "shout",
      "text": "Sư tỷ! Sư tỷ!",
-     "x": 40,
+     "x": 30,
      "y": 10
     }
    ],

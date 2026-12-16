@@ -1,7 +1,7 @@
 {
  "n": 8,
  "title": "Bến Tây",
- "hook": "Trong \"bức thật\" có dấu nhạn. Nhạn là Thôi Vân Hạc, và hắn đang đứng ngay sau lưng nàng.",
+ "hook": "Trong \"bức thật\" có dấu nhạn. Và Thôi Vân Hạc đang đứng ngay sau lưng nàng.",
  "panels": [
   {
    "id": "ch08-p01",
@@ -82,6 +82,45 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "02"
+  },
+  {
+   "id": "ch08-p02a",
+   "mood": "B",
+   "place": "cua-sau",
+   "scene_tint": "deep night blue",
+   "shot": "medium shot, night",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "mid",
+     "expression": "determined"
+    },
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "fg",
+     "expression": "squashed"
+    }
+   ],
+   "action_en": "night at the low north wall of the mansion: DONG QUA crouches as a step, his cheek squashed under TIEN's foot as she climbs over the grey-tiled wall in her dark hooded cloak",
+   "background_en": "a low white wall with grey tiles, a narrow dark lane, moonlight",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "hự",
+     "size": "L",
+     "x": 30,
+     "y": 75,
+     "rotate": -10
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "02a"
   },
   {
    "id": "ch08-p03",
@@ -378,7 +417,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Tại hạ tiễn phu nhân về. Ngày thứ mười, trình nó lên Thượng cung.",
+     "text": "Phu nhân giữ nó. Ngày thứ mười, phu nhân tự trình, người ta mới tin.",
      "x": 50,
      "y": 10
     }
@@ -444,9 +483,16 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Tranh nào qua tay, thợ họ Khúc cũng bóc một góc xem.",
+     "text": "Bóc ngự vật là tội chết.",
      "x": 50,
      "y": 86
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Nhưng lớp bồi ngoài do ta bồi. Ta phải xem tay nghề của mình.",
+     "x": 50,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -528,7 +574,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Dấu nhạn.",
+     "text": "Không phải lớp ta bồi. Và... dấu nhạn.",
      "x": 50,
      "y": 86
     }
@@ -581,49 +627,35 @@
    "image": "17"
   },
   {
-   "id": "ch08-p18",
-   "mood": "A",
-   "place": "tay-vien",
-   "scene_tint": "indigo night with a warm oil lamp",
-   "shot": "crop of ch08-p12",
+   "id": "ch08-p17a",
+   "mood": "E",
+   "place": "thu-phong",
+   "scene_tint": "dim amber candlelight in dark wood",
+   "shot": "reuse crop",
    "group_with": null,
-   "cast": [
-    {
-     "id": "tien",
-     "version": "dem",
-     "position": "fg",
-     "expression": "mind racing"
-    }
-   ],
-   "action_en": "reuse crop of ch08-p12: TIEN at the bench, hand at her mouth",
-   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "cast": [],
+   "action_en": "reuse crop of ch04-p07a: faded flashback of the forged land deeds with the tiny red goose seal in DIEN's drawer",
+   "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "tien",
      "type": "inner",
-     "text": "Nhạn vẽ bức này. Nó là giả.",
-     "x": 40,
+     "text": "Dấu này từng nằm trên văn tự giả. Lẽ nào bức này cũng giả?",
+     "x": 50,
      "y": 10
-    },
-    {
-     "who": "tien",
-     "type": "inner",
-     "text": "Vậy bức trong từ đường... là thật.",
-     "x": 55,
-     "y": 86
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": {
-    "from": "ch08-p12",
+    "from": "ch04-p07a",
     "crop": [
      20,
-     15,
-     65,
-     75
+     20,
+     60,
+     60
     ]
    },
    "image": null
@@ -632,34 +664,34 @@
    "id": "ch08-p19",
    "mood": "A",
    "place": "tay-vien",
-   "scene_tint": "indigo night with a warm oil lamp",
-   "shot": "close-up profile",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
+   "shot": "close-up",
    "group_with": null,
    "cast": [
     {
      "id": "tien",
      "version": "dem",
      "position": "fg",
-     "expression": "sniffing, eyes narrowing"
+     "expression": "horrified realisation"
     }
    ],
-   "action_en": "TIEN leans in and smells the corner paste of the scroll",
-   "background_en": "lamp glow",
+   "action_en": "TIEN holds THOI's folded white handkerchief in one hand and a pale green goose-sealed letter in the other, close under her nose, eyes shut",
+   "background_en": "lamp-lit workbench before dawn",
    "technique": null,
    "dialogue": [
     {
      "who": "tien",
      "type": "inner",
-     "text": "Mùi lê. Không phải hoa lê. Là lê chưng đường phèn.",
+     "text": "Khăn của Thôi đại nhân. Thư của Nhạn. Cùng một mùi thuốc ho.",
      "x": 50,
-     "y": 86
+     "y": 10
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "19"
+   "image": "19b"
   },
   {
    "id": "ch08-p20",
@@ -683,16 +715,23 @@
     {
      "who": "hac",
      "type": "narr",
-     "text": "“Hồ trộn phèn chua.” “Thuốc ho của tại hạ.” “Phu nhân không chịu được giấy nhàu.”",
+     "text": "“Hồ trộn phèn chua.” “Thuốc ho thôi.” “Giấy nhàu thế này...”",
      "x": 50,
      "y": 2
     },
     {
      "who": "tien",
      "type": "inner",
-     "text": "Thư Nhạn dừng đúng hôm Thôi Vân Hạc bắt đầu tới giúp.",
+     "text": "Phèn nằm trong hồ đã khô, không ai ngửi ra. Ta chỉ kể trong thư.",
      "x": 50,
      "y": 88
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Thư Nhạn dừng khi lão đưa thư chết. Ngay hôm sau, ông ta tới giúp.",
+     "x": 50,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -700,6 +739,47 @@
    "gap_after": "long",
    "reuse": null,
    "image": "20"
+  },
+  {
+   "id": "ch08-p18",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
+   "shot": "reuse crop",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "hand at her mouth"
+    }
+   ],
+   "action_en": "reuse crop of ch08-p12: TIEN at the bench, hand at her mouth",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Ông ta biết mọi điều chỉ Nhạn biết. Thôi Vân Hạc... là Nhạn.",
+     "x": 50,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch08-p12",
+    "crop": [
+     20,
+     15,
+     55,
+     60
+    ]
+   },
+   "image": null
   },
   {
    "id": "ch08-p21",
@@ -719,7 +799,15 @@
    "action_en": "TIEN tucks a tiny sliver of paper bearing the red goose seal deep into the knot of her low bun, beside the bamboo spatula",
    "background_en": "dark",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Còn bức trong từ đường... phải bóc lớp trong cùng mới biết thật giả.",
+     "x": 50,
+     "y": 10
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -787,8 +875,15 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Thợ họ Khúc không tin tranh nào khi chưa bóc nó. Tại hạ quên mất.",
+     "text": "Thợ họ Khúc không tin tranh nào khi chưa bóc nó.",
      "x": 55,
+     "y": 10
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Tại hạ cứ tưởng phu nhân không dám bóc ngự vật.",
+     "x": 70,
      "y": 10
     }
    ],

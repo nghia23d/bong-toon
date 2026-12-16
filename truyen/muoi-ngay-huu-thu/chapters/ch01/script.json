@@ -71,14 +71,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khúc Tiên — thợ bồi tranh, vợ Bùi Diễn",
+     "text": "Khúc Tiên — thợ bồi tranh (dán, sửa tranh cổ), vợ Bùi Diễn",
      "x": 50,
      "y": 2
     },
     {
      "who": "tien",
      "type": "inner",
-     "text": "Một năm. Chàng chưa từng ngồi gần ta quá ba thước.",
+     "text": "Một năm thành thân. Chàng chưa từng ngồi gần ta hơn ba thước.",
      "x": 60,
      "y": 86
     }
@@ -111,7 +111,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bùi Diễn — Thiếu khanh Đại Lý Tự",
+     "text": "Bùi Diễn — Thiếu khanh Đại Lý Tự, quan xét án",
      "x": 50,
      "y": 2
     }
@@ -199,14 +199,14 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Mười ngày nữa, Thượng cung Hạ tới rước Bến Xuân vào cung mừng thọ Thái hậu.",
+     "text": "Chín ngày nữa, Thượng cung Hạ tới rước Bến Xuân vào cung mừng thọ Thái hậu.",
      "x": 45,
      "y": 82
     },
     {
      "who": "lao",
      "type": "say",
-     "text": "Trước đó, mời Thôi đại nhân xem giúp.",
+     "text": "Theo lệ, tranh vua ban phải để giám họa Họa viện xem trước. Mời Thôi đại nhân.",
      "x": 55,
      "y": 92
     }
@@ -262,11 +262,18 @@
    "mood": "D",
    "place": "sanh-tiec",
    "scene_tint": "warm red-gold lantern light",
-   "shot": "poster shot, front view of the scroll stand, figures small at the bottom",
+   "shot": "wide shot from behind the guests toward the scroll stand",
    "group_with": null,
-   "cast": [],
-   "action_en": "two servants unroll the tall scroll painting BEN XUAN on the stand: a small wooden ferry crossing a misty spring river, white pear trees on the banks, pale distant mountains, pale blue wave-pattern silk border; guests lean in",
-   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "bg",
+     "expression": "attentive"
+    }
+   ],
+   "action_en": "PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin and a second servant unroll the tall scroll painting BEN XUAN on the stand: a small wooden ferry crossing a misty spring river, white pear trees on the banks, pale distant mountains, pale blue wave-pattern silk border; guests lean in; THOI small beside the stand",
+   "background_en": "red lanterns, dark lacquered pillars, guests at low tables",
    "technique": null,
    "dialogue": [
     {
@@ -274,14 +281,14 @@
      "type": "narr",
      "text": "Bến Xuân. Tranh tiên đế ban cho nhà họ Bùi.",
      "x": 50,
-     "y": 98
+     "y": 2
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "07"
+   "image": "07b"
   },
   {
    "id": "ch01-p08",
@@ -393,26 +400,26 @@
    "mood": "A",
    "place": "sanh-tiec",
    "scene_tint": "warm red-gold lantern light",
-   "shot": "crop of ch01-p05",
+   "shot": "reuse crop",
    "group_with": null,
    "cast": [
     {
      "id": "lao",
      "version": "default",
      "position": "fg",
-     "expression": "sharp, accusing"
+     "expression": "sharp"
     }
    ],
    "action_en": "reuse crop of ch01-p05: BUI OLD MADAM's sharp face, beads stopped",
-   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "lao",
      "type": "say",
-     "text": "Tháng trước, ai bồi lại bức tranh này?",
-     "x": 55,
-     "y": 12
+     "text": "Hai tháng trước, ai bồi lại bức tranh này?",
+     "x": 50,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -421,9 +428,9 @@
    "reuse": {
     "from": "ch01-p05",
     "crop": [
-     10,
-     10,
-     70,
+     20,
+     5,
+     60,
      55
     ]
    },
@@ -484,7 +491,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Lụa viền hoa văn sóng nước còn mới tinh. Hồ trộn phèn chua.",
+     "text": "Lụa viền sóng nước còn mới tinh. Hồ trộn phèn chua.",
      "x": 35,
      "y": 10
     },
@@ -544,29 +551,51 @@
    "image": null
   },
   {
-   "id": "ch01-p15",
+   "id": "ch01-p14a",
    "mood": "A",
    "place": "sanh-tiec",
    "scene_tint": "warm red-gold lantern light",
-   "shot": "low angle, full figure, very tall against the lanterns",
+   "shot": "medium shot, slightly low angle",
    "group_with": null,
    "cast": [
     {
-     "id": "dien",
+     "id": "kinhtrieu",
      "version": "default",
      "position": "fg",
-     "expression": "cold, decided"
+     "expression": "stern"
     }
    ],
-   "action_en": "DIEN rises to his full height at the head table, the hall goes silent around him, his shadow long on the floor",
-   "background_en": "red lanterns above, dark pillars",
+   "action_en": "LUC, a stern capital-prefecture official in his forties with a thin moustache, dark blue official robe and black winged hat rises from a guest table and raises one hand toward two attendants by the door",
+   "background_en": "red lanterns, guests blurred",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Lục Thiếu doãn — quan phủ Kinh Triệu",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "kinhtrieu",
+     "type": "say",
+     "text": "Giám họa nói lõi tranh bị tráo. Người bồi cuối cùng phải về phủ Kinh Triệu tra hỏi.",
+     "x": 50,
+     "y": 10
+    },
+    {
+     "who": "kinhtrieu",
+     "type": "say",
+     "text": "Người đâu, đưa Khúc thị đi.",
+     "x": 50,
+     "y": 20
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
-   "gap_after": "short",
+   "gap_after": "mid",
    "reuse": null,
-   "image": "15"
+   "image": "14a"
   },
   {
    "id": "ch01-p16",
@@ -670,16 +699,23 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Khúc thị trộm ngự vật. Ta viết hưu thư.",
+     "text": "Khúc thị, ta hưu nàng. Giờ Dậu ngày thứ mười, thư thành.",
      "x": 40,
      "y": 10
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Theo luật, mười ngày sau thư mới thành.",
+     "text": "Theo luật, vợ chờ hưu do chồng giữ.",
      "x": 45,
      "y": 20
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Không ai được đưa nàng đi.",
+     "x": 30,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -687,6 +723,59 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "18"
+  },
+  {
+   "id": "ch01-p18a",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "medium shot over the shoulder of the official",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "kinhtrieu",
+     "version": "default",
+     "position": "fg",
+     "expression": "displeased"
+    },
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "bg",
+     "expression": "iron-faced"
+    }
+   ],
+   "action_en": "LUC, a stern capital-prefecture official in his forties with a thin moustache, dark blue official robe and black winged hat stops his attendants with a raised sleeve and gives a small stiff bow toward DIEN, who stands tall in the background holding the sealed sheet",
+   "background_en": "red lanterns, guests blurred",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "kinhtrieu",
+     "type": "say",
+     "text": "...Đúng luật.",
+     "x": 30,
+     "y": 10
+    },
+    {
+     "who": "kinhtrieu",
+     "type": "say",
+     "text": "Muốn bắt riêng vợ chờ hưu, phải có chứng cứ nàng phạm tội.",
+     "x": 30,
+     "y": 20
+    },
+    {
+     "who": "kinhtrieu",
+     "type": "say",
+     "text": "Giờ Dậu ngày thứ mười, bản quan quay lại.",
+     "x": 30,
+     "y": 84
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "18a"
   },
   {
    "id": "ch01-p19",
@@ -721,11 +810,11 @@
      "y": 10
     },
     {
-     "who": "dien",
+     "who": "tien",
      "type": "say",
-     "text": "Ngày thứ mười, ta tự giao nàng cho quan.",
-     "x": 30,
-     "y": 20
+     "text": "Một năm. Chàng không hỏi thiếp lấy một câu?",
+     "x": 70,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -733,47 +822,6 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "19"
-  },
-  {
-   "id": "ch01-p20",
-   "mood": "A",
-   "place": "sanh-tiec",
-   "scene_tint": "warm red-gold lantern light",
-   "shot": "crop of ch01-p19",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "tien",
-     "version": "tiec",
-     "position": "fg",
-     "expression": "hurt, trembling lip"
-    }
-   ],
-   "action_en": "reuse crop of ch01-p19: TIEN looking up, eyes glistening",
-   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Một năm. Chàng không hỏi thiếp lấy một câu?",
-     "x": 70,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": {
-    "from": "ch01-p19",
-    "crop": [
-     45,
-     15,
-     55,
-     70
-    ]
-   },
-   "image": null
   },
   {
    "id": "ch01-p21",
@@ -836,14 +884,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm.",
+     "text": "Đêm, Tây viện.",
      "x": 50,
      "y": 2
     },
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Sư tỷ, có thư! Lại là người mùi lê!",
+     "text": "Sư tỷ, có thư! Lại thơm mùi lê!",
      "x": 78,
      "y": 80
     },
@@ -929,7 +977,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Một năm nay, người duy nhất chịu nói chuyện với ta là một lá thư.",
+     "text": "Một năm viết thư, chưa từng gặp mặt. Vậy mà chỉ Nhạn chịu nghe ta kể.",
      "x": 40,
      "y": 86
     }

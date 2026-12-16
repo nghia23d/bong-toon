@@ -34,13 +34,6 @@
      "text": "Ngày thứ ba.",
      "x": 50,
      "y": 2
-    },
-    {
-     "who": "tien",
-     "type": "inner",
-     "text": "Đi cửa chính. Kèm thêm một cái đuôi.",
-     "x": 35,
-     "y": 86
     }
    ],
    "sfx": [],
@@ -129,7 +122,7 @@
     {
      "who": "chuhieu",
      "type": "say",
-     "text": "Ngự vật? Phu nhân muốn tiểu điếm bị chém cả nhà à?",
+     "text": "Tranh vua ban là ngự vật! Phu nhân muốn cả nhà tiểu nhân mất đầu à?",
      "x": 50,
      "y": 86
     }
@@ -162,7 +155,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Ta chỉ hỏi, gần đây có ai mang tranh tới cầm.",
+     "text": "Ta chỉ hỏi gần đây có ai mang tranh tới cầm không.",
      "x": 35,
      "y": 86
     },
@@ -220,7 +213,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Lụa viền sóng nước. Chính tay ta cắt loại lụa này.",
+     "text": "Lụa viền sóng nước. Đúng loại lụa ta cắt cho Bến Xuân.",
      "x": 50,
      "y": 88
     }
@@ -399,7 +392,7 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Bạn? Đàn bà nhà họ Bùi không có bạn ngoài phủ.",
+     "text": "Bạn? Nhà họ Bùi không cho đàn bà kết bạn ngoài phủ.",
      "x": 65,
      "y": 12
     }
@@ -494,14 +487,14 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Cha thiếp bồi nó mười lăm năm trước. Cha luôn giấu một mảnh giấy ở lớp trong cùng.",
+     "text": "Cha thiếp bồi nó mười lăm năm trước, giấu một mảnh giấy ở lớp trong cùng.",
      "x": 50,
      "y": 10
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Thấy mảnh giấy ấy là biết thật giả.",
+     "text": "Cha dặn: ai bảo tranh giả, cứ bóc ra.",
      "x": 50,
      "y": 86
     }
@@ -511,6 +504,32 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "14"
+  },
+  {
+   "id": "ch03-p14a",
+   "mood": "E",
+   "place": "tiem-khuc",
+   "scene_tint": "faded warm sepia",
+   "shot": "medium shot through a doorway",
+   "group_with": null,
+   "cast": [],
+   "action_en": "faded memory fifteen years ago in a palace workroom: KHUC MAC, a lean middle-aged mounting craftsman with a short grey beard and sleeves tied back with indigo cords, tucks a tiny folded slip of paper under the innermost layer of the spring river ferry painting on a long table; a straight-backed court lady about 50 in a dark green palace robe embroidered with pale clouds, plain jade pins in her bun, watches closely",
+   "background_en": "a palace workroom with paper-covered drying walls and a big worktable, faded sepia light",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Mười lăm năm trước, trong cung. Có một nữ quan đứng xem. Cha nàng chưa từng nói tên bà.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "14a"
   },
   {
    "id": "ch03-p15",
@@ -534,9 +553,23 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Bóc ngự vật là tội chết. Ta không cho.",
+     "text": "Chưa xét xong, nó vẫn là ngự vật. Bóc là tội chết.",
      "x": 50,
      "y": 86
+    },
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Vậy xin Thượng cung cho phép.",
+     "x": 50,
+     "y": 10
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Bà đi hộ giá. Ngày thứ mười mới về.",
+     "x": 50,
+     "y": 20
     }
    ],
    "sfx": [],
@@ -665,6 +698,31 @@
    "image": "18"
   },
   {
+   "id": "ch03-p18a",
+   "mood": "C",
+   "place": "tay-vien",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
+   "shot": "medium close-up, night",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "tired, stubborn"
+    }
+   ],
+   "action_en": "night: TIEN kneels at her workbench under the oil lamp, smoothing the crumpled cream divorce letter flat with both palms again, the red seal in its corner",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "18a"
+  },
+  {
    "id": "ch03-p19",
    "mood": "C",
    "place": "tay-vien",
@@ -686,7 +744,7 @@
     {
      "who": "tien",
      "type": "narr",
-     "text": "“Nhạn huynh, đêm qua ta còn ngồi vuốt phẳng tờ hưu thư. Ta vốn không chịu được giấy nhàu.”",
+     "text": "“Nhạn huynh, đêm nào ta cũng vuốt lại tờ hưu thư. Thấy giấy nhàu là ta phải vuốt.”",
      "x": 50,
      "y": 98
     }
@@ -701,26 +759,33 @@
    "id": "ch03-p20",
    "mood": "A",
    "place": "cua-sau",
-   "scene_tint": "night blue with a yellow lantern",
-   "shot": "medium shot at night",
+   "scene_tint": "grey early morning",
+   "shot": "medium shot by lantern light",
    "group_with": null,
    "cast": [
     {
      "id": "tien",
      "version": "default",
      "position": "mid",
-     "expression": "handing over a letter"
+     "expression": "eager"
     }
    ],
-   "action_en": "at the back gate by lantern light TIEN hands a folded letter to the OLD PAPER SELLER, a bent old man with a grey goatee and a bamboo basket of paper rolls on his back; he gives her a pale green letter in return",
+   "action_en": "at the back gate at night by lantern light TIEN hands a folded letter to the OLD PAPER SELLER, a bent old man with a grey goatee and a bamboo basket of paper rolls on his back; he gives her a pale green letter in return; PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin stands behind them holding the lantern",
    "background_en": "a small wooden back gate in a high white wall with grey tiles, a narrow lane outside, a stool for the gatekeeper",
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Cửa sau. Lão bán giấy đưa thư, gia nhân Phúc cầm đèn.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "laogiay",
      "type": "say",
-     "text": "Thư của phu nhân đây. Người ấy cũng vừa gửi.",
-     "x": 30,
+     "text": "Người ấy vừa gửi thư cho phu nhân đây.",
+     "x": 50,
      "y": 10
     }
    ],
@@ -728,7 +793,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "20"
+   "image": "20b"
   },
   {
    "id": "ch03-p21",
