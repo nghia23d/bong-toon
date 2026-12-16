@@ -1,0 +1,876 @@
+{
+  "n": 5,
+  "title": "Voi sợ lửa",
+  "hook": "Để Mun sống, Cẩm phải làm Bạch chạy, và Thừa sẽ chết.",
+  "panels": [
+    {
+      "id": "ch05-p01",
+      "mood": "A",
+      "place": "lieu-cam",
+      "scene_tint": "warm amber lamp light on lacquer black",
+      "shot": "two-shot in the dark hut",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "fg",
+          "expression": "steady"
+        },
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "mid",
+          "expression": "hostile, sitting"
+        }
+      ],
+      "action_en": "CAM shows THUA the seeds in her own fist next to the ones in his palm: the same flat dark seeds",
+      "background_en": "a tiny keeper's hut of bamboo and thatch beside the tiger cages: a woven mat bed, a small black lacquered box with a gold-leaf tiger on the lid, a clay oil lamp, leather straps and ropes hanging on bamboo pegs",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "say",
+          "text": "Hạt cà độc dược. Tôi không có thứ này.",
+          "x": 35,
+          "y": 88
+        },
+        {
+          "who": "thua",
+          "type": "say",
+          "text": "Rứa ai rải?",
+          "x": 62,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "01"
+    },
+    {
+      "id": "ch05-p02",
+      "mood": "A",
+      "place": "lieu-cam",
+      "scene_tint": "warm amber lamp light on lacquer black",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "fg",
+          "expression": "determined"
+        }
+      ],
+      "action_en": "CAM tightens the turban on her head, already moving",
+      "background_en": "a tiny keeper's hut of bamboo and thatch beside the tiger cages: a woven mat bed, a small black lacquered box with a gold-leaf tiger on the lid, a clay oil lamp, leather straps and ropes hanging on bamboo pegs",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "say",
+          "text": "Không biết. Nhưng Bạch còn thở thì tôi cứu được.",
+          "x": 45,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "02"
+    },
+    {
+      "id": "ch05-p03",
+      "mood": "A",
+      "place": "pho-dem",
+      "scene_tint": "indigo night turning to pale dawn",
+      "shot": "medium shot",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "fg",
+          "expression": "urgent"
+        }
+      ],
+      "action_en": "night street: CAM holds up the bronze tiger tag on its yellow cord at the half-open door of a herb shop; a sleepy shopkeeper in a nightshirt bows low, jars and dried herbs behind him",
+      "background_en": "a quiet street of the capital along the citadel moat: rows of low houses with curved Hue clay-tile roofs, areca and frangipani trees, a few paper lanterns, the thick brick citadel wall",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "03"
+    },
+    {
+      "id": "ch05-p04",
+      "mood": "A",
+      "place": "tuong-vien-dem",
+      "scene_tint": "deep indigo night with one lantern",
+      "shot": "medium shot",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "mid",
+          "expression": "working hard"
+        },
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "fg",
+          "expression": "straining"
+        },
+        {
+          "id": "bach",
+          "version": "default",
+          "position": "fg",
+          "expression": "lying, weak"
+        }
+      ],
+      "action_en": "CAM and THUA tip a big clay pot of green bean and licorice brew into the mouth of BACH, who lies on his side in the straw",
+      "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Ba đêm liền.",
+          "x": 50,
+          "y": 2
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "04"
+    },
+    {
+      "id": "ch05-p05",
+      "mood": "B",
+      "place": "tuong-vien",
+      "scene_tint": "warm afternoon ochre",
+      "shot": "medium shot, comic",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "bach",
+          "version": "default",
+          "position": "fg",
+          "expression": "happy, standing"
+        },
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "mid",
+          "expression": "drenched, stunned"
+        },
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "mid",
+          "expression": "laughing"
+        }
+      ],
+      "action_en": "daylight: BACH is back on his feet and sprays a trunkful of water all over CAM; THUA bursts out laughing",
+      "background_en": "the royal elephant yard: a huge open shed on thick dark ironwood posts under a sweeping clay-tiled Hue roof with gently curved ridge ends, piles of green sugarcane and banana trunks, a muddy bathing pool, a brass bell on a post; a high brick wall shared with the tiger yard",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Còn 22 ngày.",
+          "x": 50,
+          "y": 2
+        },
+        {
+          "who": "thua",
+          "type": "say",
+          "text": "Nó khỏe rồi! Nó cảm ơn cô đó!",
+          "x": 62,
+          "y": 86
+        }
+      ],
+      "sfx": [
+        {
+          "text": "PHỤT",
+          "size": "L",
+          "x": 40,
+          "y": 30,
+          "rotate": -12
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "05"
+    },
+    {
+      "id": "ch05-p06",
+      "mood": "C",
+      "place": "tuong-vien",
+      "scene_tint": "warm afternoon ochre",
+      "shot": "crop of ch05-p05",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "fg",
+          "expression": "eyes closed, relieved"
+        },
+        {
+          "id": "bach",
+          "version": "default",
+          "position": "fg",
+          "expression": "content"
+        }
+      ],
+      "action_en": "reuse crop: THUA laughing beside the elephant's head",
+      "background_en": "the royal elephant yard: a huge open shed on thick dark ironwood posts under a sweeping clay-tiled Hue roof with gently curved ridge ends, piles of green sugarcane and banana trunks, a muddy bathing pool, a brass bell on a post; a high brick wall shared with the tiger yard",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": {
+        "from": "ch05-p05",
+        "crop": [
+          45,
+          30,
+          55,
+          55
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch05-p07",
+      "mood": "C",
+      "place": "tuong-vien",
+      "scene_tint": "warm dusk ochre",
+      "shot": "two-shot at dusk",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "fg",
+          "expression": "gentle"
+        },
+        {
+          "id": "bach",
+          "version": "default",
+          "position": "fg",
+          "expression": "calm"
+        },
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "mid",
+          "expression": "listening"
+        }
+      ],
+      "action_en": "dusk: THUA strokes the torn, burned notch on the edge of BACH's LEFT ear",
+      "background_en": "the royal elephant yard: a huge open shed on thick dark ironwood posts under a sweeping clay-tiled Hue roof with gently curved ridge ends, piles of green sugarcane and banana trunks, a muddy bathing pool, a brass bell on a post; a high brick wall shared with the tiger yard",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "thua",
+          "type": "say",
+          "text": "Hồi nhỏ Bạch kẹt trong cháy rừng. Tai còn sẹo đây.",
+          "x": 55,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "07"
+    },
+    {
+      "id": "ch05-p08",
+      "mood": "E",
+      "place": "rung",
+      "scene_tint": "fresh green and soft gold",
+      "shot": "wide shot, memory",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "bach",
+          "version": "con",
+          "position": "fg",
+          "expression": "terrified calf"
+        }
+      ],
+      "action_en": "memory: a small pale elephant calf trumpets in terror among burning trees, orange flames and smoke all around",
+      "background_en": "the edge of a deep tropical forest on a mountainside: tall trees, ferns, morning mist, one shaft of sunlight",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "08"
+    },
+    {
+      "id": "ch05-p09",
+      "mood": "C",
+      "place": "tuong-vien",
+      "scene_tint": "warm dusk ochre",
+      "shot": "two-shot",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "fg",
+          "expression": "serious"
+        },
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "mid",
+          "expression": "very still"
+        }
+      ],
+      "action_en": "THUA and CAM sit on a sugarcane pile under the shed; BACH's trunk rests on THUA's shoulder",
+      "background_en": "the royal elephant yard: a huge open shed on thick dark ironwood posts under a sweeping clay-tiled Hue roof with gently curved ridge ends, piles of green sugarcane and banana trunks, a muddy bathing pool, a brass bell on a post; a high brick wall shared with the tiger yard",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "thua",
+          "type": "say",
+          "text": "Thấy lửa là nó chạy. Không ai giữ nổi.",
+          "x": 60,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "09"
+    },
+    {
+      "id": "ch05-p10",
+      "mood": "C",
+      "place": "tuong-vien",
+      "scene_tint": "warm dusk ochre",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "fg",
+          "expression": "half joking, half afraid"
+        }
+      ],
+      "action_en": "THUA rubs the back of his neck with a crooked grin",
+      "background_en": "the royal elephant yard: a huge open shed on thick dark ironwood posts under a sweeping clay-tiled Hue roof with gently curved ridge ends, piles of green sugarcane and banana trunks, a muddy bathing pool, a brass bell on a post; a high brick wall shared with the tiger yard",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "thua",
+          "type": "say",
+          "text": "Voi chạy khỏi vòng là hổ thắng. Nên tui sợ lửa hơn nó.",
+          "x": 55,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "10"
+    },
+    {
+      "id": "ch05-p11",
+      "mood": "C",
+      "place": "tuong-vien",
+      "scene_tint": "warm afternoon ochre",
+      "shot": "crop of ch05-p09",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "fg",
+          "expression": "calculating, eyes lowered"
+        }
+      ],
+      "action_en": "reuse crop: CAM's face, eyes lowered and thinking",
+      "background_en": "the royal elephant yard: a huge open shed on thick dark ironwood posts under a sweeping clay-tiled Hue roof with gently curved ridge ends, piles of green sugarcane and banana trunks, a muddy bathing pool, a brass bell on a post; a high brick wall shared with the tiger yard",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": {
+        "from": "ch05-p09",
+        "crop": [
+          0,
+          35,
+          55,
+          55
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch05-p12",
+      "mood": "A",
+      "place": "ho-vien-dem",
+      "scene_tint": "lacquer black and warm lamp gold",
+      "shot": "medium shot",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "fg",
+          "expression": "torn"
+        }
+      ],
+      "action_en": "night: CAM stands alone by the tiger cage looking at a burning torch in its wall bracket, then up at the dividing wall",
+      "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Mun muốn sống thì Bạch phải chạy. Phải biết chắc.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "12"
+    },
+    {
+      "id": "ch05-p13",
+      "mood": "A",
+      "place": "tuong-vien-dem",
+      "scene_tint": "deep indigo night with one lantern",
+      "shot": "medium shot, low angle",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "mid",
+          "expression": "hard face"
+        }
+      ],
+      "action_en": "on top of the high wall CAM holds a burning torch out over the elephant yard toward BACH's shed",
+      "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "13"
+    },
+    {
+      "id": "ch05-p14",
+      "mood": "A",
+      "place": "tuong-vien-dem",
+      "scene_tint": "deep indigo night with one lantern",
+      "shot": "wide shot, chaos",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "bach",
+          "version": "default",
+          "position": "fg",
+          "expression": "panicking, rearing"
+        }
+      ],
+      "action_en": "BACH rears up trumpeting in terror, smashes a wooden post; the chain snaps",
+      "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [
+        {
+          "text": "RẮC",
+          "size": "L",
+          "x": 60,
+          "y": 60,
+          "rotate": 10
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "14"
+    },
+    {
+      "id": "ch05-p15",
+      "mood": "A",
+      "place": "tuong-vien-dem",
+      "scene_tint": "deep indigo night with one lantern",
+      "shot": "wide shot, far",
+      "group_with": null,
+      "cast": [],
+      "action_en": "beyond the open elephant yard gate a shadowy figure in wide sleeves stands watching in the dark, face unseen",
+      "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "15"
+    },
+    {
+      "id": "ch05-p16",
+      "mood": "A",
+      "place": "tuong-vien-dem",
+      "scene_tint": "deep indigo night with one lantern",
+      "shot": "medium shot, action",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "fg",
+          "expression": "desperate"
+        },
+        {
+          "id": "bach",
+          "version": "default",
+          "position": "fg",
+          "expression": "rearing"
+        }
+      ],
+      "action_en": "THUA runs in, scrambles up onto BACH's neck, whips off his long indigo head turban and throws it over the elephant's eyes",
+      "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "16"
+    },
+    {
+      "id": "ch05-p17",
+      "mood": "A",
+      "place": "tuong-vien-dem",
+      "scene_tint": "deep indigo night with one lantern",
+      "shot": "medium close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "fg",
+          "expression": "whispering"
+        },
+        {
+          "id": "bach",
+          "version": "default",
+          "position": "fg",
+          "expression": "trembling, still, eyes covered"
+        }
+      ],
+      "action_en": "BACH stands still and trembling with the indigo cloth over his eyes; THUA strokes his head, cheek pressed to his ear",
+      "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "thua",
+          "type": "say",
+          "text": "Không thấy lửa thì em đứng yên. Ngoan.",
+          "x": 60,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "17"
+    },
+    {
+      "id": "ch05-p18",
+      "mood": "A",
+      "place": "tuong-vien-dem",
+      "scene_tint": "deep indigo night with one lantern",
+      "shot": "over-the-shoulder shot from the elephant",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "fg",
+          "expression": "turning"
+        },
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "bg",
+          "expression": "holding the torch"
+        }
+      ],
+      "action_en": "THUA turns his head and sees CAM on the wall with the torch in her hand",
+      "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "18"
+    },
+    {
+      "id": "ch05-p19",
+      "mood": "A",
+      "place": "tuong-vien-dem",
+      "scene_tint": "deep indigo night with one lantern",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "fg",
+          "expression": "betrayed"
+        }
+      ],
+      "action_en": "THUA's face, hair loose without his turban, eyes hurt",
+      "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "thua",
+          "type": "say",
+          "text": "Cô thử voi tui.",
+          "x": 50,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "19"
+    },
+    {
+      "id": "ch05-p20",
+      "mood": "A",
+      "place": "tuong-vien-dem",
+      "scene_tint": "deep indigo night with one lantern",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "fg",
+          "expression": "stubborn, voice tight"
+        }
+      ],
+      "action_en": "CAM on the wall, torch light on her face",
+      "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "say",
+          "text": "Mun phải thắng. Không thì nó chết.",
+          "x": 45,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "20"
+    },
+    {
+      "id": "ch05-p21",
+      "mood": "A",
+      "place": "tuong-vien-dem",
+      "scene_tint": "deep indigo night with one lantern",
+      "shot": "medium shot",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "fg",
+          "expression": "slow, heavy"
+        },
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "bg",
+          "expression": "on the wall"
+        }
+      ],
+      "action_en": "THUA slides down from BACH and walks toward the wall, the indigo cloth in his fist",
+      "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "thua",
+          "type": "say",
+          "text": "Voi chạy khỏi vòng thì quản tượng bị chém.",
+          "x": 55,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "21"
+    },
+    {
+      "id": "ch05-p22",
+      "mood": "E",
+      "place": "phap-truong",
+      "scene_tint": "faded sepia gold",
+      "shot": "medium shot, memory",
+      "group_with": null,
+      "cast": [],
+      "action_en": "memory: two men kneel side by side with bound hands between spearmen: the lean keeper in rust red with a leather forearm guard, and a huge mahout in an indigo head turban",
+      "background_en": "an execution ground by the river: a flat dirt field, a low wooden platform, soldiers with spears in a line, grey sky",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Bốn năm trước, cha Thừa quỳ cạnh cha Cẩm.",
+          "x": 50,
+          "y": 98
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "22"
+    },
+    {
+      "id": "ch05-p23",
+      "mood": "A",
+      "place": "tuong-vien-dem",
+      "scene_tint": "deep indigo night with one lantern",
+      "shot": "two-shot, wall between them",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "thua",
+          "version": "default",
+          "position": "fg",
+          "expression": "quiet, wet eyes"
+        },
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "mid",
+          "expression": "frozen"
+        }
+      ],
+      "action_en": "THUA looks up at CAM on the wall",
+      "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "thua",
+          "type": "say",
+          "text": "Bạch chạy thì tui chết. Cô còn muốn thử nữa không?",
+          "x": 55,
+          "y": 12
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "23"
+    },
+    {
+      "id": "ch05-p24",
+      "mood": "A",
+      "place": "ho-vien-dem",
+      "scene_tint": "lacquer black and warm lamp gold",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "fg",
+          "expression": "-"
+        }
+      ],
+      "action_en": "CAM's hand drops the torch into the stone water trough",
+      "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [
+        {
+          "text": "XÈO",
+          "size": "M",
+          "x": 50,
+          "y": 60,
+          "rotate": -8
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "24"
+    },
+    {
+      "id": "ch05-p25",
+      "mood": "A",
+      "place": "ho-vien-dem",
+      "scene_tint": "lacquer black and warm lamp gold",
+      "shot": "close-up, dark",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "fg",
+          "expression": "shaking, eyes wide"
+        }
+      ],
+      "action_en": "CAM crouched alone on the dark wall top, smoke curling past her face",
+      "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Mun sống thì Thừa chết.",
+          "x": 50,
+          "y": 88
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "25"
+    }
+  ]
+}
