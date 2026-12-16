@@ -61,7 +61,9 @@ const NOTICE = `<!--
       if (t === 'toi' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) d.dataset.theme = 'toi';
       var m = document.getElementById('themeColor'); if (m && d.dataset.theme) m.content = '#1A1C27';
       // có lịch sử đọc: giữ sẵn chỗ cho hàng "Đọc tiếp" ở trang chủ để trang không bị đẩy khi JS điền vào
-      try { if (Object.keys(JSON.parse(localStorage.getItem('bt:doc')) || {}).length) d.dataset.reads = '1'; } catch (e) {} })(document.documentElement);
+      try { if (Object.keys(JSON.parse(localStorage.getItem('bt:doc')) || {}).length) d.dataset.reads = '1'; } catch (e) {}
+      // trang này là HTML cũ (đã có tab khác thấy bản mới hơn, xem app.js): tải lại ngay trước khi vẽ, mỗi bản một lần
+      try { var nb = localStorage.getItem('bt:ban'); if (nb && parseInt(nb, 36) > parseInt(d.dataset.build, 36) && sessionStorage.getItem('bt:rl') !== nb) { sessionStorage.setItem('bt:rl', nb); location.reload(); } } catch (e) {} })(document.documentElement);
     // chuyển trang mờ dần (CSS @view-transition): hủy giữa chừng thì trình duyệt ném lỗi vô hại, nuốt đi cho sạch console
     ['pageswap', 'pagereveal'].forEach(function (t) { addEventListener(t, function (e) { if (e.viewTransition) { e.viewTransition.ready.catch(function () {}); e.viewTransition.finished.catch(function () {}); if (e.viewTransition.updateCallbackDone) e.viewTransition.updateCallbackDone.catch(function () {}); } }); });
   </script>

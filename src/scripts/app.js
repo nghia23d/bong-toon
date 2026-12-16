@@ -104,7 +104,11 @@ if (box) {
 // Trang đọc không bao giờ tự tải lại (mất chỗ đang đọc); trang khác tự tải lại nếu tab đang ẩn hoặc người đọc để yên hơn 2 phút.
 const build = d.dataset.build;
 if (build) {
-  let idle = Date.now(), toast = null;
+  // Nhớ bản mới nhất đã thấy (bt:ban): trang khác còn giữ HTML cũ trong bộ nhớ đệm (GitHub Pages giữ 10 phút) sẽ tự tải lại ngay từ <head> (Base.astro).
+  const ban = (v) => { try { const o = localStorage.getItem('bt:ban'); if (!o || parseInt(v, 36) > parseInt(o, 36)) localStorage.setItem('bt:ban', v); } catch (e) {} };
+  const reloadOnce = (v) => { try { if (sessionStorage.getItem('bt:rl') === v) return false; sessionStorage.setItem('bt:rl', v); } catch (e) { return false; } location.reload(); return true; };
+  ban(build);
+  let idle = Date.now(), toast = null, first = true;
   ['pointerdown', 'keydown', 'scroll'].forEach((ev) => addEventListener(ev, () => { idle = Date.now(); }, { passive: true }));
   const show = () => {
     toast = document.createElement('div'); toast.className = 'toast'; toast.setAttribute('role', 'status');
@@ -115,9 +119,12 @@ if (build) {
   };
   const check = async () => {
     if (toast) return;
+    const f = first; first = false;
     try {
       const r = await fetch(`${B}/version.json`, { cache: 'no-store' }); if (!r.ok) return;
-      const { v } = await r.json(); if (!v || v === build) return;
+      const { v } = await r.json(); if (!v || parseInt(v, 36) <= parseInt(build, 36)) return;
+      ban(v);
+      if (f && reloadOnce(v)) return; // vừa mở trang mà đã có bản mới: tải lại luôn, chưa mất gì
       if (!document.body.classList.contains('is-reader') && (document.hidden || Date.now() - idle > 120000)) return location.reload();
       show();
     } catch (e) {}
