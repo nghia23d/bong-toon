@@ -14,7 +14,7 @@ for TRY in 1 2 3 4; do
   HAVE=$(have)
   [ "$HAVE" -ge "$NEED" ] && break
   node tools/ve-anh/tao-prompt.mjs "$N" | "$CODEX" exec -s workspace-write --skip-git-repo-check -C . "${REFS[@]}" - > "logs/ve-${TAG}ch$CH-$TRY.txt" 2>&1
-  grep -q "out of credits" "logs/ve-${TAG}ch$CH-$TRY.txt" && { echo "Codex hết credit"; break; }
+  grep -q "^ERROR:.*out of credits" "logs/ve-${TAG}ch$CH-$TRY.txt" && { echo "Codex hết credit"; break; }
 done
 HAVE=$(have)
 echo "$(date '+%Y-%m-%d %H:%M'),${TAG}ch$CH,$HAVE/$NEED khung,$TRY lượt" >> logs/cost.csv

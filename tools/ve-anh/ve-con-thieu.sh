@@ -12,7 +12,7 @@ for R in . truyen/*; do
     [ "$(thieu "$D")" -gt 0 ] || continue
     echo "== ${SLUG:-gio-nguoc} chương $N: thiếu $(thieu "$D") ảnh"
     TRUYEN=$SLUG bash tools/ve-anh/ve.sh "$N"
-    if grep -qs "out of credits" logs/ve-${SLUG:+$SLUG-}ch$(printf '%02d' "$N")-*.txt; then echo "Codex hết credit, dừng."; exit 1; fi
+    if grep -qs "^ERROR:.*out of credits" logs/ve-${SLUG:+$SLUG-}ch$(printf '%02d' "$N")-*.txt; then echo "Codex hết credit, dừng."; exit 1; fi
   done
   TRUYEN=$SLUG node tools/ve-anh/nen-anh.mjs
 done
