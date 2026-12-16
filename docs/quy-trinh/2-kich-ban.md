@@ -15,7 +15,7 @@ Làm đủ các bảng dưới trong `story/outline.md` **trước khi** viết 
 7. **Nhịp:** khoảng 32–40% khung không chữ. Cao trào dồn chứng cứ thì tách khung, cho hình nói. Nhân vật ít lời giữ ít lời (≤ 12 chữ một bong bóng), kể cả lúc giải thích. Một khung tối đa 2 người nói.
 8. **Câu chữ ký** gieo 2–3 lần trước lúc trả. Móc cuối truyện không được mâu thuẫn với lời giải vừa xong.
 9. **Cú lật bằng hình:** chi tiết lật (đường vá, nét chữ) phải được vẽ rõ ở khung gieo, đừng nói thêm inner làm lộ.
-10. **Quy trình rẻ:** tự soát theo 9 mục trên rồi mới đưa chấm. Người chấm là agent Claude mới, khắt khe (người viết tự chấm cao hơn khoảng 0,4). Mỗi vòng sửa dùng agent viết MỚI chỉ đọc danh sách sửa và chương cần sửa (rẻ hơn gọi lại agent cũ ôm ~500k token). Sửa một sự kiện thì dò mọi chỗ nhắc tới nó trong bản in thoại. Mỗi vòng chỉ lên ~0,2 thì dừng ở gần 9 rồi vẽ.
+10. **Quy trình rẻ:** tự soát theo 9 mục trên rồi mới đưa chấm. Người chấm là agent Claude mới, khắt khe (người viết tự chấm cao hơn khoảng 0,4). Mỗi vòng sửa dùng agent viết MỚI chỉ đọc danh sách sửa và chương cần sửa (rẻ hơn gọi lại agent cũ ôm ~500k token). Sửa một sự kiện thì dò mọi chỗ nhắc tới nó trong bản in thoại. **Tối đa 3 vòng chấm** (Nghĩa chốt 16/12: 8–9 vòng là không ổn); hết 3 vòng thì chốt bản tốt nhất rồi vẽ, ghi điểm còn thiếu vào thẻ truyện.
 
 ## Cấu trúc truyện
 
