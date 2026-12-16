@@ -13,7 +13,7 @@
 
 | # | Làm gì | Ra file | Kiểm tra trước khi qua bước sau |
 | --- | --- | --- | --- |
-| 1 | Thế giới, từ điển thuật ngữ, nhân vật (ngoại hình + giọng), dàn ý | `world.json`, `glossary.json`, `characters/<id>/bible.json` + `voice.json`, `story/outline.md` | Rà logic dàn ý (file 5, prompt "Logic"). Luật mới ghi vào `world.json → rules`. |
+| 1 | Thế giới, từ điển thuật ngữ, nhân vật (ngoại hình + giọng), dàn ý | `world.json`, `glossary.json`, `characters/<id>/bible.json` + `voice.json`, `story/outline.md` | Làm đủ các bảng ở mục **"Viết một lần đạt"** của `2-kich-ban.md` (luật, giờ, ai biết gì, vật chứng, phản diện ẩn) rồi mới viết khung. Luật mới ghi vào `world.json → rules`. |
 | 2 | Thẻ truyện | `docs/truyen/<slug>.md` (chép mẫu ở cuối file này) | Đủ mục, không mâu thuẫn với bước 1. |
 | 3 | Bản mẫu nhân vật | `characters/<id>/default.png` | Từng tấm: đúng giới tính, loài, `identity_keys`. Xem `3-ve-anh.md`. |
 | 4 | Kịch bản từng chương | `chapters/chXX/script.json` | Ba lượt rà chữ (`2-kich-ban.md`), chấm > 9 (Nghĩa chốt 16/12). **Rà chữ trước khi vẽ**: sửa thoại miễn phí, sửa cảnh tốn ảnh. |
@@ -33,7 +33,7 @@ Chủ dự án chê Gió Ngược "làng nhàng": một chuyến giao thư qua t
 - **Một "chữ ký" chỉ truyện này có** (một hình ảnh, một luật lệ, một cách kể lặp lại và leo thang).
 - **Đồng hồ đếm ngược** cho cả truyện; mỗi chương leo thang, không có chương "đi đường".
 - **Móc cuối mỗi chương** (`2-kich-ban.md`).
-- Chấm dàn ý bằng Codex thêm 2 tiêu chí "ấn tượng / đặc biệt" và "twist" (> 9) **trước khi viết kịch bản**. Truyện đã làm xong thì không sửa cốt truyện nữa.
+- Chấm dàn ý bằng agent Claude mới (khắt khe) thêm 2 tiêu chí "ấn tượng / đặc biệt" và "twist" (> 9) **trước khi viết kịch bản**. Truyện đã làm xong thì không sửa cốt truyện nữa.
 
 ## Thiết kế nhân vật (làm kỹ ở bước 1)
 
