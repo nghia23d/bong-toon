@@ -17,29 +17,26 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - Model vẽ nữ tóc dài thành nam, linh thú thành người (cả ở chân dung) → câu đầu bible nói rõ giới tính/loài; script tự thêm "ANIMAL PORTRAIT" cho con vật.
 - Script tự chọn nhân vật lên bìa theo tên thư mục → bìa thiếu nhân vật chính. Luôn chỉ định `--main=` / `truyen.json → main`.
 - Khung chỉ thấy tay / một phần người dễ bị vẽ sai trang phục → trong `action_en` tả lại màu áo, món đồ của người đó và thêm họ vào `cast`.
-- Một ảnh điện thoại vẽ ở bệnh viện bị `reuse` cho mọi cảnh nhắn tin về sau → nhân vật vẫn mặc đồ bệnh viện khi đã về nhà. Ảnh nguồn của reuse phải cùng bối cảnh / trang phục với khung dùng lại; cần thì vẽ thêm một ảnh nguồn mới.
-- Khung `reuse` viết trước khi có ảnh hay cắt trượt sang người khác (Hương Cuối 3.11: định cắt Mạn mà trúng Vãn) → vẽ xong, soát mọi khung reuse trên lưới ảnh chụp, sửa `crop` theo tranh thật.
-- Ảnh khung từng đặt tên theo số thứ tự → chèn khung là lệch ảnh. Nay mỗi khung có trường `image` cố định (16/12/2026); khung mới dùng id + chữ cái.
-
-- **Dùng lại ảnh quá tay làm truyện chán** (Hương Cuối 44% khung reuse, chương 9 có 8 khung cùng một ảnh điện thoại; chủ dự án: "ảnh bị crop crop, chất lượng không bằng bộ cũ"). Luật: reuse ≤ 25% số khung, mỗi ảnh nguồn dùng lại tối đa 1 lần, không reuse chéo chương (trừ hồi tưởng có chủ ý), không 2 khung reuse liền nhau. Cảnh nhắn tin dài: mỗi 2–3 tin đổi góc máy / biểu cảm / đồ vật, đừng lặp một khung màn hình. Thiếu credit thì vẽ đôi (`DOI=1`), không lấy reuse bù.
+- **Dùng lại ảnh quá tay làm truyện chán** (Hương Cuối 44% reuse, chương 9 có 8 khung cùng một ảnh điện thoại; chủ dự án: "ảnh bị crop crop, không bằng bộ cũ") → luật cứng ở `quy-trinh/2-kich-ban.md` (≤25%, mỗi nguồn 1 lần). Thiếu credit thì vẽ đôi `DOI=1`, không lấy reuse bù.
+- Reuse sai bối cảnh / cắt trượt người (ảnh điện thoại bệnh viện dùng cho cảnh ở nhà; 3.11 cắt trúng Vãn thay vì Mạn; 3.18 vẽ mặt lưng điện thoại nên tin nhắn đè lên mặt) → vẽ xong soát mọi khung reuse và khung tin nhắn trên lưới ảnh chụp; khung sms phải thấy rõ màn hình.
 
 ## Web
 
 - Bong bóng: đè nhau, đuôi chỉ lệch, đo sai lúc đang hiệu ứng thu nhỏ, font tải muộn làm bong bóng rộng ra → đã xử lý trong `src/scripts/bubbles.js` (đo ở cỡ thật, theo dõi đổi cỡ, đuôi `--tx`, lời dẫn đứng yên). Vẫn quét bằng Playwright trước khi deploy; trình quét cũng phải đo ở cỡ thật (`.bb-do`).
 - Bong bóng hét không đuôi thì không biết ai hét → mọi loại bong bóng nói đều có đuôi.
-- Sau `npm run deploy`, `dist/` mang đường dẫn `/bong-toon/` → chạy lại `npm run build` trước khi chụp / kiểm tra ở máy (không thì mất CSS, AI chấm sẽ chấm nhầm).
+- Sau `npm run deploy`, `dist/` mang đường dẫn `/bong-toon/` → chạy lại `npm run build` trước khi chụp ở máy. Ngược lại, lỗi chỉ có ở web thật (đường dẫn ngoài `src`/`href` như `data-k` không được prefix-base gắn `/bong-toon`) → soát cả bản build thật chạy dưới `/bong-toon/` (http.server + symlink dist).
 - Pages CMS ghi lại **cả mảng** khi lưu → mọi khóa của khung trong `script.json` phải khai trong `.pages.yml` (khóa có thể null thêm `default: null`); `npm run check` bắt file hỏng.
 - `<input type=search>` nuốt phím Esc đầu tiên → bắt Esc ở `keydown`.
 - Thứ hiện sau khi JS chạy (Đọc tiếp, lượt xem) làm trang bị đẩy → giữ chỗ trước hoặc ẩn hẳn tới khi có số thật.
 
 ## Chủ dự án (Nghĩa) thích / không thích
 
-- Thích: nhất quán hơn hết; mobile first rồi PC kỹ như nhau; menu hamburger; thanh tiến độ thẳng mảnh; chuyển cảnh mềm; nội dung hấp dẫn nhưng trang chủ gọn (đề cử, đọc thử; bỏ mục "Mới cập nhật", không cần sâu vậy); chương 20–25 khung; nhân vật có ngoại hình và tính cách riêng, nhìn là biết; làm tới đâu deploy tới đó; 8–9/10 là đạt.
-- Không thích: cốt truyện làng nhàng (Gió Ngược bị chê "middle"), điều hướng dưới đáy, số % tiến độ, họa tiết riêng của một truyện làm chữ ký cho cả web, slogan sáo, mục liệt kê tính năng cơ bản, ảnh rối nhiều chi tiết, nhân vật "AI" chung chung, bong bóng to.
+- Thích: nhất quán hơn hết; mobile first rồi PC kỹ như nhau; menu hamburger; thanh tiến độ thẳng mảnh; chuyển cảnh mềm; nội dung hấp dẫn nhưng trang chủ gọn (đề cử, đọc thử; bỏ mục "Mới cập nhật", không cần sâu vậy); chương 20–25 khung; nhân vật có ngoại hình và tính cách riêng, nhìn là biết; làm tới đâu deploy tới đó (thiếu vài khung/bìa vẫn ra, bổ sung sau); nền chấm bi, sáng dịu, tối không đen; chống copy nhưng không hại SEO; 8–9/10 là đạt.
+- Không thích: cốt truyện làng nhàng (Gió Ngược bị chê "middle"), điều hướng dưới đáy, số % tiến độ, họa tiết riêng của một truyện làm chữ ký cho cả web, slogan sáo, mục liệt kê tính năng cơ bản, ảnh rối nhiều chi tiết, nhân vật "AI" chung chung, bong bóng to, ảnh lặp / crop nhiều lần.
 
 ## Quy trình
 
 - Mỗi chương vẽ xong: (1) tờ tổng hợp so `identity_keys`, (2) lưới ảnh chụp khung có thoại, (3) quét đè / tràn ở 390 và 1440 → rồi mới deploy chương đó.
 - Sửa script đang được lượt vẽ dùng (`tao-prompt.mjs`, `khoi.mjs`): sửa xong chạy thử ngay (`node tools/ve-anh/tao-prompt.mjs <n> | head`) — một lỗi cú pháp sẽ làm hỏng cả lượt vẽ.
-- Dò lỗi trong log Codex phải khớp dòng lỗi thật (`^ERROR:`), vì log có cả docs Codex đọc → grep "out of credits" trơn từng dừng nhầm cả lượt vẽ.
-- Đường dẫn ảnh đặt ngoài `src`/`href` (data-k, JSON) phải tự gắn base `/bong-toon`: prefix-base chỉ sửa src/href. Soát trên bản build thật chạy dưới `/bong-toon/` (python http.server + symlink dist), không chỉ dev ở gốc.
+- Dò lỗi trong log Codex phải khớp dòng lỗi thật (`^ERROR:`): log chứa cả docs Codex đọc, grep trơn từng dừng nhầm cả lượt vẽ.
+- Ổ đầy làm tê liệt mọi công cụ (không xóa nổi file): `git worktree` đầy đủ kéo ~1 GB PNG, phiên Codex ~30 MB/lượt vẽ → dùng `scripts/deploy-sach.sh`; `ve-con-thieu.sh` tự dọn đồ Codex cuối lượt; trước việc nặng xem `df -h /` (cần > 3 GB).

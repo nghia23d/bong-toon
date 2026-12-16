@@ -50,7 +50,7 @@ Từ cấm và từ thay: `glossary.json → _cam` (`npm run check` tự bắt).
 | 9 | Giao tận tay | 10 → 20 | 9 | 4: 03a, 04a, 05a, 07a |
 | 10 | Gió về | 10 → 20 | 10 | 4: 02a, 03a, 07a, 08b |
 
-Đã vẽ đủ 116/116 ảnh cũ, bìa và 6 chân dung theo nét mới (16/12/2026). Kéo dài 16/12/2026: chèn 79 khung (41 reuse, 38 ảnh mới **chưa vẽ**, tên ảnh ở cột cuối). Vẽ: `bash tools/ve-anh/ve-het.sh 1 10` (chỉ vẽ khung chưa có ảnh); vẽ xong soát lại `x`/`y` bong bóng của khung mới. Số lượt vẽ từng chương: `logs/cost.csv`.
+Đã vẽ đủ 116/116 ảnh cũ, bìa và 6 chân dung theo nét mới (16/12/2026). Kéo dài 16/12/2026: chèn 79 khung (41 reuse, 38 ảnh mới), đã vẽ đủ, soát bong bóng (0 lỗi đè ở 390/1440), khung crop cắt riêng từ PNG gốc, đã lên web. Tỉ lệ reuse 23%, không ảnh nào dùng ≥3 lần. Số lượt vẽ từng chương: `logs/cost.csv`.
 
 ## Điểm đã chấm (Codex)
 

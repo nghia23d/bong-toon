@@ -16,12 +16,12 @@
 | `ve-sheet.mjs` | In prompt vẽ bản mẫu cho nhân vật chưa có `default.png` | `node tools/ve-anh/ve-sheet.mjs \| codex exec ... -` |
 | `tao-prompt.mjs` | Ghép prompt một chương từ `script.json` (bỏ qua khung đã có ảnh hoặc là `reuse`) | `node tools/ve-anh/tao-prompt.mjs 3` |
 | `ve.sh` | Gửi prompt + ảnh kèm cho Codex, lặp tối đa 4 lượt tới khi đủ khung, ghi `logs/cost.csv` | `bash tools/ve-anh/ve.sh 3` |
-| `ve-het.sh` | Vẽ nhiều chương liền, nén sau mỗi chương | `bash tools/ve-anh/ve-het.sh 1 10` |
-| `ve-con-thieu.sh` | Vẽ mọi ảnh còn thiếu của mọi truyện, **song song nhiều luồng** (khoá theo chương), rồi nén; hết credit/hạn mức thì dừng. Cách vẽ nhanh nhất. | `bash tools/ve-anh/ve-con-thieu.sh 5` |
+| `ve-het.sh` | (cũ, tuần tự) Vẽ nhiều chương liền, nén sau mỗi chương. Nên dùng `ve-con-thieu.sh` | `bash tools/ve-anh/ve-het.sh 1 10` |
+| `ve-con-thieu.sh` | Vẽ mọi ảnh còn thiếu của mọi truyện, **song song nhiều luồng** (khoá theo chương), rồi nén, cuối lượt tự dọn đồ Codex; hết credit/hạn mức thì dừng. `CHI="a b"` chỉ vẽ các truyện đó (truyện chưa có bản mẫu nhân vật thì loại ra). Cách vẽ nhanh nhất. | `CHI=huong-cuoi bash tools/ve-anh/ve-con-thieu.sh 5` |
 | `tach-doi.mjs` | Chế độ **vẽ đôi** `DOI=1`: mỗi lần gọi vẽ 2 khung cạnh nhau (1536×1024), tốn credit bằng nửa; ve.sh tự cắt thành 2 file (khổ ~3:4, thấp hơn khung thường ~11%, đủ chi tiết và bối cảnh). Dùng khi credit eo hẹp. | `DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` |
 | `nen-anh.mjs` | Hậu kỳ + khung reuse có crop được cắt riêng từ PNG gốc thành `<id>.webp` (nét hơn, dấu chìm đúng cỡ) + **dấu chìm** (logo + "Nghĩa Toon" rộng ~24% khung, độ đục 30%, vị trí ngẫu nhiên cố định theo tên ảnh) + WebP 800px vào `public/truyen/<slug>/XX/NN.webp`, ghi `src/data/anh.json`. Ảnh PNG gốc không có dấu. | `node tools/ve-anh/nen-anh.mjs [--lai]` |
 
-Vẽ lại một khung: xóa `chapters/chXX/out/NN.png`, chạy `ve.sh XX` rồi `nen-anh.mjs --lai`.
+Vẽ lại một khung: đổi trường `image` sang tên mới (vd `18` → `18b`, ảnh cũ để nguyên), sửa mô tả, rồi chạy `CHI=<slug> bash tools/ve-anh/ve-con-thieu.sh` (tự vẽ và nén).
 
 ## Giữ nhân vật nhất quán
 

@@ -11,8 +11,8 @@ Nghĩa Toon là web đọc truyện tranh cuộn dọc tiếng Việt, chứa **
 | **Phối hợp Claude + Codex**, chia việc song song | `quy-trinh/0-phan-vai.md` | | |
 | Làm **truyện mới** từ đầu | `quy-trinh/1-truyen-moi.md` → file thể loại trong `the-loai/` → `quy-trinh/2-kich-ban.md` | `docs/truyen/<slug>.md` + bộ dữ liệu truyện | xem file 1 |
 | Viết / sửa **lời thoại, kịch bản** | `truyen/<slug>.md` → `quy-trinh/2-kich-ban.md` | `chapters/chXX/script.json` | `npm run build` |
-| **Vẽ** chương / bản mẫu nhân vật | `quy-trinh/3-ve-anh.md` | `characters/`, `style/`, `tools/ve-anh/` | `bash tools/ve-anh/ve-het.sh 1 10` |
-| Sửa **giao diện web**, thêm truyện vào web | `quy-trinh/4-web.md` | `src/` | `npm run build`, `npm run deploy` |
+| **Vẽ** chương / bản mẫu nhân vật | `quy-trinh/3-ve-anh.md` | `characters/`, `style/`, `tools/ve-anh/` | `CHI=<slug> bash tools/ve-anh/ve-con-thieu.sh 5` (song song; thêm `DOI=1` để tiết kiệm credit) |
+| Sửa **giao diện web**, thêm truyện vào web, chống copy | `quy-trinh/4-web.md` | `src/` | `npm run build`, `npm run deploy` (agent khác đang sửa dở: `bash scripts/deploy-sach.sh`) |
 | **Chấm điểm** chữ / tranh / giao diện | `quy-trinh/5-cham-diem.md` | (chỉ đọc) | prompt mẫu có sẵn |
 | Thêm **thể loại / văn phong mới** | `the-loai/README.md` | `the-loai/<ten>.md`, `tools/ve-anh/khoi.mjs` | |
 | Tránh lỗi cũ | `bai-hoc.md` | thêm dòng mới khi gặp lỗi mới | |
@@ -35,6 +35,7 @@ tools/kiem-tra.mjs       Kiểm tra nhất quán mọi truyện (npm run check).
 src/                     Mã web. public/truyen/<slug>/ là ảnh đã nén. Thông tin truyện trên web: src/data/<slug>.json.
 worker/, .pages.yml      Lượt xem + đánh giá (Cloudflare Worker, tùy chọn) và cấu hình Pages CMS. Xem quy-trinh/4-web.md.
 logs/                    Log vẽ, chi phí (cost.csv).
+scripts/                 deploy.sh (npm run deploy), deploy-sach.sh (deploy từ bản sạch khi có agent đang sửa).
 ```
 
 ## Luật cứng (mọi việc)
@@ -46,7 +47,10 @@ logs/                    Log vẽ, chi phí (cost.csv).
 5. Không bịa lượt đọc, đánh giá, xếp hạng. Không đưa ảnh chụp truyện của người khác lên git (`tools/ve-anh/mau-net/`, `mau-ui/` chỉ để ở máy).
 6. Việc lớn xong phải **chấm điểm** (file 5). 8–9/10 là đạt.
 7. Giao diện web là của **nền tảng**, không gắn vào một truyện. Màu, họa tiết riêng của truyện chỉ nằm trong trang của truyện đó.
-8. Sau mỗi bài học mới: thêm 1 dòng vào `bai-hoc.md`. Quy trình sai thì sửa thẳng file quy trình.
+8. Ảnh dùng lại (`reuse`) ≤ 25% số khung, mỗi ảnh nguồn dùng lại tối đa 1 lần (chi tiết `quy-trinh/2-kich-ban.md`).
+9. Ảnh lên web luôn có dấu chìm (tự động ở `nen-anh.mjs`); chống copy không được làm hỏng SEO (`quy-trinh/4-web.md`).
+10. Trước việc nặng (vẽ, build, sao chép) xem `df -h /`, cần > 3 GB; không tạo bản sao repo đầy đủ.
+11. Sau mỗi bài học mới: thêm 1 dòng vào `bai-hoc.md`. Quy trình sai thì sửa thẳng file quy trình.
 
 ## Giao việc cho AI khác (prompt mẫu)
 
@@ -54,7 +58,7 @@ Dán nguyên khối, thay phần trong `<>`:
 
 ```
 Dự án ở ~/bong-toon. Đọc docs/README.md rồi chỉ đọc các file nó chỉ cho việc này.
-Việc: <ví dụ: viết kịch bản chương 11 của truyện gio-nguoc, 25–30 khung>.
+Việc: <ví dụ: viết kịch bản chương 11 của truyện gio-nguoc, 20–25 khung>.
 Ràng buộc: giữ nhất quán với docs/truyen/<slug>.md; làm xong tự chấm theo docs/quy-trinh/5-cham-diem.md;
 chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Không commit/deploy nếu tôi chưa nói.
 ```

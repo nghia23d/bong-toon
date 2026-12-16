@@ -18,7 +18,7 @@
 | 3 | Bản mẫu nhân vật | `characters/<id>/default.png` | Từng tấm: đúng giới tính, loài, `identity_keys`. Xem `3-ve-anh.md`. |
 | 4 | Kịch bản từng chương | `chapters/chXX/script.json` | Ba lượt rà chữ (`2-kich-ban.md`), chấm ≥ 8,5. **Rà chữ trước khi vẽ**: sửa thoại miễn phí, sửa cảnh tốn ảnh. |
 | 5 | Vẽ chương 1, chọn ảnh chuẩn nét | `chapters/ch01/out/`, `style/anchor-A…E.png` | Chủ dự án xem chương 1 trước khi vẽ tiếp. |
-| 6 | Vẽ các chương còn lại | `bash tools/ve-anh/ve-het.sh 2 10` | Xem tờ tổng hợp mọi khung sau mỗi chương; khung lệch thì xóa và vẽ lại. |
+| 6 | Vẽ các chương còn lại | `CHI=<slug> DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` | Xem tờ tổng hợp mọi khung sau mỗi chương; khung lệch thì xóa và vẽ lại. |
 | 7 | Đưa lên web | `src/data/<slug>.json`, `npm run build`, `npm run deploy` | Xem `4-web.md`: chụp 390 và 1440, không tràn, không đè chữ. |
 | 8 | Chấm cuối + báo cáo | | Chữ, tranh, giao diện đều ≥ 8. Cập nhật `docs/truyen/<slug>.md` và `bai-hoc.md`. |
 
