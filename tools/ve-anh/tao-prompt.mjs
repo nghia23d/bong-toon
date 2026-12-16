@@ -18,7 +18,7 @@ const muc = (g) => g.length === 1 ? panel(g[0]) : `### TWO PANELS → ${dir}/out
 const ANCHORS = ['A', 'B', 'C', 'D', 'E'].map((m) => `${R === '.' ? '' : R + '/'}style/anchor-${m}.png`).filter(existsSync); // ảnh chuẩn nét đã chọn của truyện
 // Ảnh tham chiếu gửi cho công cụ vẽ (mỗi ảnh tham chiếu tốn credit như một phần ảnh): chỉ bản mẫu nhân vật có trong khung + 1 ảnh chuẩn nét đúng mood
 const RR = R === '.' ? '' : R + '/', anchorOf = (m) => ANCHORS.find((a) => a.endsWith(`-${m}.png`)) || ANCHORS[0];
-const refs = (p) => [...new Set([...p.cast.map((c) => `${RR}characters/${c.id}/default.png`).filter(existsSync), anchorOf(p.mood)].filter(Boolean))];
+const refs = (p) => [...new Set([...p.cast.map((c) => `${RR}characters/${c.id}/default.png`).filter(existsSync), anchorOf(p.mood)].filter(Boolean))].map((f) => `${process.cwd()}/${f}`); // công cụ vẽ đòi đường dẫn tuyệt đối
 const panel = (p) => { const i = S.panels.indexOf(p) + 1, tech = p.technique && WORLD.techniques[p.technique];
   return `### Panel ${pad(i)} → ${dir}/out/${stem(p)}.png · MOOD ${p.mood}
 Shot: ${p.shot}.
@@ -30,7 +30,7 @@ Refs: ${refs(p).join(', ') || 'none'}`; };
 console.log(`You are the lead artist of ${ROLE}. Draw ${todo.length} panels of chapter ${n} ("${S.title}"). Work inside the current directory.
 For each entry below generate ONE high-quality portrait 2:3 image (1024x1536) with your image generation tool from that entry's full prompt and save it to the given path.
 CREDIT RULES (every extra turn re-sends this whole conversation and costs credit, so work in few turns):
-- Work in BATCHES of up to 3 entries. Turn 1 of a batch = ONE exec cell that starts the image tool for all entries of the batch together (Promise.all; if parallel calls are refused, call them one after another inside the same cell) and then views each result once. Turn 2 = ONE exec cell that copies every passing image to its path, appends "<panel number> ok" to ${dir}/out/done.txt for each, and regenerates (once, with the fix written into the prompt) any image that failed the self-check; copy the regenerated one without viewing it again. Then start the next batch.
+- Work in BATCHES of up to 3 entries. Turn 1 of a batch = ONE exec cell that starts the image tool for all entries of the batch together (Promise.all; if parallel calls are refused, call them one after another inside the same cell) and then views each result once. Turn 2 = ONE exec cell that copies every passing image to its path, appends "<panel number> ok" to ${dir}/out/done.txt for each, and regenerates (once, with the fix written into the prompt) any image that failed the self-check; copy the regenerated one without viewing it again. Then start the next batch. NEVER stop early: a panel that still looks wrong after its one regeneration is copied anyway (it will be reviewed later); always finish every entry.
 - Image tool references: pass exactly the paths in that panel's "Refs:" line as referenced_image_paths (for a TWO PANELS entry, the union of both halves' Refs). Never use num_last_images_to_include, never add other images.
 - Do not read the imagegen SKILL.md; this is all you need. Turn 1 of a batch looks like this (fill P with the batch's full prompts, Refs and paths):
   // @exec: {"yield_time_ms": 120000}
