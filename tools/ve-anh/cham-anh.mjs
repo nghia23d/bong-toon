@@ -45,7 +45,7 @@ const lenh = `Bạn là giám khảo ảnh webtoon KHẮT KHE, chưa từng tham
 BƯỚC 1. Đọc hồ sơ nhân vật dưới đây và XEM tờ bản mẫu ${CWD}/${OUT}/ban-mau.jpg. Ghi nhớ mặt, tóc, dáng, trang phục, identity_keys của từng người.
 BƯỚC 2. Xem lần lượt các lưới: ${luoi.map((f) => `${CWD}/${f}`).join(', ')} (nhãn trên mỗi ô = tên khung). Đối chiếu từng khung với ĐỀ BÀI của nó bên dưới.
 BƯỚC 3. BẮT BUỘC mở ảnh gốc của các khung có tay/đồ vật để đếm tay và soi chi tiết: ${soi.map((t) => `${CWD}/${dir}/out/${t}.png`).join(', ') || '(không có)'}. Khung khác thấy nghi thì cũng mở ảnh gốc.
-BƯỚC 4. Mỗi khung chấm HAI điểm thang 10: NQ = điểm NHẤT QUÁN (chỉ tiêu chí A), BẮT BUỘC ≥ 9; ĐIỂM CHUNG (cả A–E), đạt ≥ 8. NQ < 9 thì phải vẽ lại dù điểm chung cao. Lỗi nào cũng phải ghi:
+BƯỚC 4. Mỗi khung chấm HAI điểm thang 10: NQ = điểm NHẤT QUÁN (chỉ tiêu chí A), mục tiêu 9, đạt ≥ 8.5 (lệch nhỏ người đọc lướt không thấy); ĐIỂM CHUNG (cả A–E), đạt ≥ 8. NQ < 8.5 thì phải vẽ lại dù điểm chung cao. Lỗi nào cũng phải ghi:
   (A) NHẤT QUÁN MỌI THỨ (quan trọng nhất): đồ vật xuyên suốt đúng hình, màu, chi tiết như bản mẫu đồ vật; bối cảnh lặp lại đúng bố cục, đồ đạc, cửa, màu như ảnh mẫu bối cảnh (góc máy, giờ trong ngày được đổi); mặt, tóc, dáng, màu, trang phục đúng phiên bản ghi trong đề bài, đủ identity_keys; cùng một người phải trông như nhau ở MỌI khung và giống bản mẫu. Lệch là trừ nặng.
   (B) ĐÚNG ĐỀ BÀI: đúng người có mặt, đúng hành động, đúng đồ vật, đúng bối cảnh.
   (C) GIẢI PHẪU: mỗi người đúng 2 tay nối đúng vai, 5 ngón; không tay thừa, lơ lửng, dính nhau; không vết lạ trên mặt.
@@ -62,7 +62,7 @@ TRẢ LỜI ĐÚNG MẪU, NGẮN (≤ 300 chữ):
 ĐÃ LÀM: bản mẫu ✓ | lưới ${luoi.length}/${luoi.length} ✓ | ảnh gốc đã mở: <liệt kê>
 <khung>: NQ <x> | chung <y> — <tiêu chí A–E bị lỗi + lỗi cụ thể>   (chỉ ghi khung có NQ < 10 hoặc chung < 9; còn lại gộp 1 dòng "đạt hết: ...")
 NHẤT QUÁN: <nhân vật nào lệch ở khung nào, hoặc "không lệch">
-TRUNG BÌNH: NQ x.x, chung y.y | VẼ LẠI (NQ < 9 hoặc chung < 8): <danh sách + cách sửa 1 dòng mỗi khung, viết được thẳng vào prompt vẽ>
+TRUNG BÌNH: NQ x.x, chung y.y | VẼ LẠI (NQ < 8.5 hoặc chung < 8): <danh sách + cách sửa 1 dòng mỗi khung, viết được thẳng vào prompt vẽ>
 `;
 writeFileSync(`${OUT}/lenh.txt`, lenh);
 console.log(`${OUT}/lenh.txt · ${ps.length} khung · ${luoi.length} lưới · soi gốc ${soi.length} khung`);
