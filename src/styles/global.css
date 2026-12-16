@@ -742,3 +742,8 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
   .js .bb,.js .sfx{opacity:1;scale:1} /* không đụng transform: bong bóng cần translate(-50%,-50%) để nằm đúng chỗ */
 }
 @media print{.rbar,.rprog,.fab,.top{display:none}}
+/* Mời chấm sao ở cuối chương (chỉ hiện khi chưa chấm) */
+.end-rate{margin:22px auto 4px;text-align:center}
+.end-rate legend{margin:0 auto}
+.end-rate .rate-pick{justify-content:center;margin-top:10px}
+.end-rate .rate-msg{margin-top:6px}

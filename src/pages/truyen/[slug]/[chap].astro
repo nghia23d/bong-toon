@@ -60,10 +60,19 @@ const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter
         </a>
       </> : <>
         <p class="end-hook">Bạn đã đọc hết phần một của {s.title}. Cảm ơn bạn đã cuộn tới đây.</p>
-        <a class="btn btn-main btn-xl" href={`/truyen/${s.slug}/`}>Về trang truyện</a>
+        <a class="btn btn-main btn-xl" href="/#truyen">Tìm truyện khác</a>
       </>}
+      <!-- Mời chấm sao truyện: stats.js chỉ mở khi bật SITE.api và máy này chưa chấm truyện này -->
+      <div class="end-rate" data-rate={s.slug} data-ask hidden>
+        <fieldset class="rate-in">
+          <legend>Bạn chấm {s.title} mấy sao?</legend>
+          <div class="rate-pick">{[1, 2, 3, 4, 5].map((v) => <label><input class="sr" type="radio" name="sao" value={v}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><span class="sr">{v} sao</span></label>)}</div>
+          <p class="rate-msg" aria-live="polite"></p>
+        </fieldset>
+      </div>
       <div class="end-row">
         {prev && <a class="btn btn-line" href={chapUrl(s.slug, prev.n)} rel="prev">Chương {prev.n}</a>}
+        {!next && <a class="btn btn-line" href={`/truyen/${s.slug}/`}>Về trang truyện</a>}
         <a class="btn btn-line" href={`/truyen/${s.slug}/#chuong`}>Danh sách chương</a>
         <button class="btn btn-line" type="button" data-save={s.slug} aria-pressed="false">Lưu vào tủ truyện</button>
       </div>

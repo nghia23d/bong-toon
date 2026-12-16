@@ -66,7 +66,9 @@ if (api) {
 // Ô đánh giá ở trang truyện: điểm trung bình (sao lẻ nửa), số lượt chấm, lượt xem; chấm 1–5 sao bằng nhóm radio (bàn phím: ← →).
 function rate(box, s) {
   const slug = box.dataset.rate, form = $('.rate-in', box), msg = $('.rate-msg', box);
+  if ('ask' in box.dataset && mine()[slug]) return; // ô mời chấm cuối chương: đã chấm rồi thì thôi
   const show = (s) => {
+    if (!$('.rate-num', box)) return; // ô cuối chương chỉ có phần chấm, không có số trung bình
     $('.rate-num', box).textContent = s.rating_count ? num(s.rating_avg) : '–';
     $('.rate-stars', box).style.setProperty('--v', s.rating_count ? Math.round(s.rating_avg * 2) / 2 : 0);
     $('.rate-stars', box).setAttribute('aria-label', s.rating_count ? `Trung bình ${num(s.rating_avg)} trên 5 sao` : 'Chưa có đánh giá');
