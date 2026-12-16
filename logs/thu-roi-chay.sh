@@ -13,7 +13,7 @@ MOI=$(echo "$D" | sed -n 's/.*~\([0-9.]*\)\/lệnh vẽ.*/\1/p')
 if [ "$CO" -ge 6 ] && awk "BEGIN{exit !($MOI <= 2.5)}"; then
   echo "$(date '+%H:%M') ĐẠT ($CO/6 khung, $MOI credit chữ/lệnh) → chạy song song" >> $L
   ( CHI=huong-cuoi DOI=1 bash tools/ve-anh/ve-con-thieu.sh 2 >> $L 2>&1 ) &
-  for S in muoi-ngay-huu-thu ho-phai-thua; do ( M2=$(mktemp); TRUYEN=$S DOI=1 bash tools/ve-anh/ve.sh 1 >> $L 2>&1; TRUYEN=$S node tools/ve-anh/nen-anh.mjs >/dev/null 2>&1; echo "ĐO ch1 $S: $(python3 tools/ve-anh/do-token.py $M2)" >> $L; rm -f $M2 ) & sleep 20; done
+  for S in muoi-ngay-huu-thu ho-phai-thua; do ( M2=$(mktemp); [ $S = muoi-ngay-huu-thu ] && [ ! -f truyen/$S/characters/kinhtrieu/default.png ] && TRUYEN=$S node tools/ve-anh/ve-sheet.mjs | $CODEX exec -s workspace-write --skip-git-repo-check -C . - >> logs/ve-$S-sheet.txt 2>&1; TRUYEN=$S DOI=1 bash tools/ve-anh/ve.sh 1 >> $L 2>&1; TRUYEN=$S node tools/ve-anh/nen-anh.mjs >/dev/null 2>&1; echo "ĐO ch1 $S: $(python3 tools/ve-anh/do-token.py $M2)" >> $L; rm -f $M2 ) & sleep 20; done
   wait; find ~/.codex/generated_images -type f -mmin +5 -delete 2>/dev/null
   echo "$(date '+%H:%M') XONG, chờ Claude soát ch1 truyện 3+4" >> $L
 else
