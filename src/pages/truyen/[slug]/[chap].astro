@@ -13,7 +13,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicIssue', name: `${s
 // Chữ thoại không lặp lại cho trình đọc màn hình ở alt: alt mô tả cảnh bằng tiếng Việt ngắn gọn theo nhân vật có mặt
 const drawn = c.panels.filter((p) => (p.reuse ? panelImg(s.slug, p.reuse.ch || c.n, p.reuse.im) : panelImg(s.slug, c.n, p.im))).length, nextImg = next && panelImg(s.slug, next.n, next.panels.find((p) => p.im)?.im);
 // Đường dẫn ảnh khung không ghi thẳng vào HTML (bot không chạy JS không lấy được): đảo chuỗi + base64, reader.js giải ra lúc đọc
-const k = (u) => Buffer.from([...u].reverse().join('')).toString('base64');
+const k = (u) => Buffer.from([...(B + u)].reverse().join('')).toString('base64'); // tự gắn base: prefix-base trong astro.config không sửa data-k
 const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter(Boolean);
 ---
 <Base page="doc" reader type="article" title={`${s.title} – Chương ${c.n}: ${c.title}`} description={desc} image={first?.src} ld={[ld]} crumbs={[{ name: 'Khám phá', url: '/truyen/' }, { name: s.title, url: `/truyen/${s.slug}/` }, { name: `Chương ${c.n}`, url: chapUrl(s.slug, c.n) }]} style={storyStyle(s)}>

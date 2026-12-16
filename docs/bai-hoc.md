@@ -40,3 +40,4 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - Mỗi chương vẽ xong: (1) tờ tổng hợp so `identity_keys`, (2) lưới ảnh chụp khung có thoại, (3) quét đè / tràn ở 390 và 1440 → rồi mới deploy chương đó.
 - Sửa script đang được lượt vẽ dùng (`tao-prompt.mjs`, `khoi.mjs`): sửa xong chạy thử ngay (`node tools/ve-anh/tao-prompt.mjs <n> | head`) — một lỗi cú pháp sẽ làm hỏng cả lượt vẽ.
 - Dò lỗi trong log Codex phải khớp dòng lỗi thật (`^ERROR:`), vì log có cả docs Codex đọc → grep "out of credits" trơn từng dừng nhầm cả lượt vẽ.
+- Đường dẫn ảnh đặt ngoài `src`/`href` (data-k, JSON) phải tự gắn base `/bong-toon`: prefix-base chỉ sửa src/href. Soát trên bản build thật chạy dưới `/bong-toon/` (python http.server + symlink dist), không chỉ dev ở gốc.
