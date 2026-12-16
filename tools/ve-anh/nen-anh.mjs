@@ -17,13 +17,21 @@ async function hauKy(src, mood) {
   const buf = await img.toBuffer(), m = await sharp(buf).metadata();
   return sharp(buf).composite([{ input: await grain(m.width, m.height, mood === 'E' ? 30 : 12), blend: 'soft-light' }]);
 }
+// Dấu chìm mỗi khung tranh: logo + chữ "Nghĩa Toon", mờ 28%, vị trí ngẫu nhiên theo tên ảnh (cắt góc nào cũng còn dấu ở đâu đó; nén lại vẫn đúng chỗ cũ), có viền tối để nổi trên cả nền sáng lẫn tối. Logo ở tools/ve-anh/ref/logo.png (dùng chung mọi truyện).
+const LG = (await sharp('tools/ve-anh/ref/logo.png').trim().resize({ width: 40 }).png().toBuffer()).toString('base64');
+const LOGO = await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="168" height="40"><image href="data:image/png;base64,${LG}" width="40" height="40"/>
+  <text x="46" y="28" font-family="Arial Rounded MT Bold, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#fff" stroke="#17203D" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Nghĩa Toon</text></svg>`))
+  .ensureAlpha().composite([{ input: Buffer.from([255, 255, 255, Math.round(255 * 0.28)]), raw: { width: 1, height: 1, channels: 4 }, tile: true, blend: 'dest-in' }]).png().toBuffer();
+const dau = async (img, ten) => { const buf = await img.png().toBuffer(), m = await sharp(buf).metadata(), l = await sharp(LOGO).metadata(), g = 16;
+  let h = 2166136261; for (const ch of ten) h = Math.imul(h ^ ch.charCodeAt(0), 16777619) >>> 0; // FNV-1a: số giả ngẫu nhiên cố định theo tên ảnh
+  return sharp(buf).composite([{ input: LOGO, left: g + (h % (m.width - l.width - 2 * g)), top: g + ((h >>> 12) % (m.height - l.height - 2 * g)) }]); };
 let n = 0;
 for (const d of existsSync(`${P}chapters`) ? readdirSync(`${P}chapters`).filter((x) => /^ch\d\d$/.test(x)).sort() : []) {
   const S = JSON.parse(readFileSync(`${P}chapters/${d}/script.json`, 'utf8'));
   for (const [i, p] of S.panels.entries()) {
     const im = p.image || pad(i + 1), src = `${P}chapters/${d}/out/${im}.png`, dst = `/truyen/${SLUG}/${d.slice(2)}/${im}.webp`; // tên ảnh: trường image, chưa có thì số thứ tự
     if (p.reuse || !existsSync(src) || (man[dst] && existsSync(`public${dst}`) && !LAI)) continue;
-    await save(await hauKy(src, p.mood), dst); n++;
+    await save(await dau(await hauKy(src, p.mood), dst), dst); n++;
   }
 }
 if (existsSync(`${REF}/bia.png`) && (LAI || !man[`/truyen/${SLUG}/bia.webp`] || statSync(`${REF}/bia.png`).mtimeMs > statSync(`public/truyen/${SLUG}/bia.webp`).mtimeMs)) {

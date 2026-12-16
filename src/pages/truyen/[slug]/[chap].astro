@@ -12,6 +12,8 @@ const desc = `${s.title} chương ${c.n}: ${c.title}. ${c.panels.find((p) => p.b
 const ld = { '@context': 'https://schema.org', '@type': 'ComicIssue', name: `${s.title} – Chương ${c.n}: ${c.title}`, issueNumber: c.n, inLanguage: 'vi', url: abs(chapUrl(s.slug, c.n)), ...(first ? { image: abs(first.src) } : {}), isPartOf: { '@type': 'ComicSeries', name: s.title, url: abs(`/truyen/${s.slug}/`) } };
 // Chữ thoại không lặp lại cho trình đọc màn hình ở alt: alt mô tả cảnh bằng tiếng Việt ngắn gọn theo nhân vật có mặt
 const drawn = c.panels.filter((p) => (p.reuse ? panelImg(s.slug, p.reuse.ch || c.n, p.reuse.im) : panelImg(s.slug, c.n, p.im))).length, nextImg = next && panelImg(s.slug, next.n, next.panels.find((p) => p.im)?.im);
+// Đường dẫn ảnh khung không ghi thẳng vào HTML (bot không chạy JS không lấy được): đảo chuỗi + base64, reader.js giải ra lúc đọc
+const k = (u) => Buffer.from([...u].reverse().join('')).toString('base64');
 const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter(Boolean);
 ---
 <Base page="doc" reader type="article" title={`${s.title} – Chương ${c.n}: ${c.title}`} description={desc} image={first?.src} ld={[ld]} crumbs={[{ name: 'Khám phá', url: '/truyen/' }, { name: s.title, url: `/truyen/${s.slug}/` }, { name: `Chương ${c.n}`, url: chapUrl(s.slug, c.n) }]} style={storyStyle(s)}>
@@ -39,8 +41,8 @@ const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter
       const alt = `Khung ${i + 1}${names.length ? ': ' + names.join(', ') : ''}`, lazy = i < 3 ? 'eager' : 'lazy';
       return (
       <figure id={`k${i + 1}`} class={`panel${cr ? ' panel-crop' : ''}`} style={`--gap:${p.gap ?? 40};--ar:${ar};--bg:${src?.bg || 'var(--soft)'}`} data-i={i + 1}>
-        {src ? (cr ? <img src={src.src} width={src.w} height={src.h} alt={alt} loading={lazy} decoding="async" style={`width:${(10000 / cr[2]).toFixed(2)}%;left:-${(cr[0] * 100 / cr[2]).toFixed(2)}%;top:-${(cr[1] * 100 / cr[3]).toFixed(2)}%`}>
-                  : <img src={src.src} width={src.w} height={src.h} alt={alt} loading={lazy} decoding="async" fetchpriority={i === 0 ? 'high' : undefined}>)
+        {src ? (cr ? <img data-k={k(src.src)} width={src.w} height={src.h} alt={alt} loading={lazy} decoding="async" style={`width:${(10000 / cr[2]).toFixed(2)}%;left:-${(cr[0] * 100 / cr[2]).toFixed(2)}%;top:-${(cr[1] * 100 / cr[3]).toFixed(2)}%`}>
+                  : <img data-k={k(src.src)} width={src.w} height={src.h} alt={alt} loading={lazy} decoding="async" fetchpriority={i === 0 ? 'high' : undefined}>)
              : <div class="panel-ph"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16zM14 7l3 3"/></svg>Khung {i + 1}<small>Tranh đang được vẽ</small></span></div>}
         {p.sfx && <span class={`sfx sfx-${p.sfx[4] || 'M'}`} style={`left:${p.sfx[1]}%;top:${p.sfx[2]}%;--r:${p.sfx[3]}deg`} aria-hidden="true">{p.sfx[0]}</span>}
         {p.b.length > 0 && <figcaption>{p.b.map((b) => { const tag = b[0] === 'narr' && b[3].includes(' — ') ? b[3].split(' — ') : null; // lời dẫn giới thiệu nhân vật "Tên — mô tả": hiện như thẻ tên
