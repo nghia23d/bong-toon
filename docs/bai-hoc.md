@@ -47,3 +47,17 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - Dò lỗi trong log Codex phải khớp dòng lỗi thật (`^ERROR:`): log chứa cả docs Codex đọc, grep trơn từng dừng nhầm cả lượt vẽ.
 - Ổ đầy làm tê liệt mọi công cụ (không xóa nổi file): `git worktree` đầy đủ kéo ~1 GB PNG, phiên Codex ~30 MB/lượt vẽ → dùng `scripts/deploy-sach.sh`; `ve-con-thieu.sh` tự dọn đồ Codex cuối lượt; trước việc nặng xem `df -h /` (cần > 3 GB). Script nào `mktemp` phải có `trap 'rm -rf' EXIT` (deploy.sh từng để lại 72 bản sao web ~6 GB); `logs/tu-dong.sh` dọn định kỳ.
 - **Tiết kiệm credit Codex** (đo log 16/12, đợt 18h: 57 lệnh vẽ, chỉ phần chữ đã ~289 credit ≈ 5 credit/lệnh vẽ, ngang tiền vẽ ảnh): (1) mỗi lượt hội thoại gửi lại toàn bộ ngữ cảnh, mà mỗi ảnh tốn 3 lượt (vẽ → xem → chép) → giờ gộp 3 ảnh/lô, 2 lượt/lô; (2) `-i` đính kèm 8–10 ảnh to vào hội thoại → bỏ, dùng dòng `Refs:`; (3) mỗi lệnh vẽ gửi 6–7 ảnh tham chiếu (bản mẫu + 5 anchor), ảnh tham chiếu cũng tính token ảnh → còn bản mẫu của khung + 1 anchor đúng mood; (4) 10/17 phiên tự đọc SKILL.md imagegen → prompt ghi sẵn mẫu lệnh; (5) xem ảnh 1024×1536 nằm lại trong ngữ cảnh → xem bản thu 768px; (6) `--disable` công cụ không dùng (90K → 71K ký tự mỗi lượt). Mỗi đợt `ve-con-thieu.sh` ghi `logs/token.csv` (do `do-token.py`) để so trước/sau. Đừng giết luồng giữa chừng: đợt 18h 57 lệnh vẽ chỉ giữ 31 ảnh.
+- **Quy trình mỗi lần có credit Codex** (chốt 16/12, script mẫu `logs/thu-roi-chay.sh`):
+  1. Có đổi prompt, cờ hay cách gộp → **thử nhỏ trước**: 1 chương, 1 lô (3 ảnh đôi = 6 khung). Chưa đổi gì thì bỏ qua bước này.
+  2. **Đo** bằng `python3 tools/ve-anh/do-token.py <file mốc>` (ghi vào `logs/token.csv`).
+     - Đạt khi đủ khung và phần chữ ≤ 2,5 credit/lệnh vẽ (trước khi sửa: 5,1). Không đạt thì dừng, sửa rồi thử lại.
+  3. Đạt mới **chạy song song**: `CHI=<slug> DOI=1 ve-con-thieu.sh <số luồng>`. Không giết luồng giữa chừng (đợt 18h phí 26/57 lệnh vẽ vì thế).
+  4. Chương 1 của truyện mới: vẽ xong thì **dừng**, soát (bối cảnh, nét, giải phẫu, đồng nhất). Đạt mới vẽ chương 2–10.
+  5. **Chấm**: tự soát từng khung trước, rồi giao agent Sonnet mới tinh chấm (ảnh 8–9, tối đa 3 vòng). Codex chỉ vẽ, không chấm.
+  6. Claude không ngồi canh: script tự chạy và ghi log, khi được gọi mới đọc log. Việc máy móc giao Haiku/Sonnet.
+- **Ước tính sản lượng** (16/12, chưa đo thật, cập nhật sau lượt thử):
+  - Một lần reset ≈ 600–700 credit; credit hết sau 23–43 phút chứ không chờ đủ 5 giờ.
+  - Mỗi lệnh vẽ: trước ~12 credit (chữ 5 + tham chiếu 2 + vẽ 5), sau khi sửa ~7.
+  - Mỗi lần reset được ~85–95 lệnh vẽ, tức **~140–170 khung đạt** (ảnh đôi, trừ ~15% vẽ lại).
+  - Truyện 3 + 4 (~420 khung) cần ~3 lần reset.
+  - Nếu số đo thật lệch nhiều, sửa lại mục này.
