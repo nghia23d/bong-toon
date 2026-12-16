@@ -27,7 +27,7 @@ Vẽ lại một khung: đổi trường `image` sang tên mới (vd `18` → `1
 
 1. Ngoại hình viết **một lần** trong `characters/<id>/bible.json`: `appearance_en` (câu đầu nói giới tính/loài), `identity_keys` (3–5 điểm bắt buộc), `versions` (`{"default": "ch1-10", "<tên>": "chX-Y: mô tả trang phục tiếng Anh"}`: phần trước dấu `:` là chương áp dụng, script chỉ đưa phần mô tả vào prompt), thêm `want`, `fear`, `flaw`, `color` cho nhân vật chính. Script chèn nguyên văn.
 2. **Câu đầu mô tả nói rõ giới tính và loài**: "VY is a WOMAN", "LOC is a small white FOX, not a person". Thiếu câu này model vẽ nữ tóc dài thành nam, linh thú thành người.
-3. Mỗi lượt vẽ gửi kèm: bản mẫu nhân vật + ảnh chuẩn nét `style/anchor-*.png` + ảnh mẫu nét `tools/ve-anh/mau-net/` (chỉ ở máy).
+3. Mỗi khung có dòng `Refs:` (do `tao-prompt.mjs` tạo): chỉ bản mẫu của nhân vật có trong khung + 1 ảnh chuẩn nét `style/anchor-<mood>.png`. Codex đưa đúng các đường dẫn đó cho công cụ vẽ. **Không** đính kèm ảnh bằng `-i`: ảnh đính kèm bị gửi lại ở mọi lượt hội thoại.
 4. Vẽ bản mẫu **từng tấm một**, lưu ngay. Vẽ cả loạt dễ kẹt và lẫn tấm.
 5. Sau chương 1, chọn 1 khung đẹp nhất cho mỗi mood làm `style/anchor-<mood>.png`, gửi kèm mọi chương sau.
 6. Prompt ghi STYLE/MOOD/AVOID **một lần ở đầu** và dặn Codex chép nguyên văn vào từng ảnh (đỡ token). Thêm dòng CLEAN: "large simple shapes, only the details that matter, simple uncluttered background". Chủ dự án không thích ảnh rối.

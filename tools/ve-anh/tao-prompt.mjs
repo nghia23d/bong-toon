@@ -2,7 +2,7 @@
 // từ chapters/chXX/script.json, characters/<id>/bible.json, world.json. In ra stdout cho Codex CLI. Khung đã có ảnh hoặc là khung "reuse" thì bỏ qua.
 // Chạy: node tools/ve-anh/tao-prompt.mjs <số chương>
 import { existsSync, readFileSync } from 'node:fs';
-import { STYLE, MOOD, AVOID, WORLD, BIBLE, R, ROLE, MAU } from './khoi.mjs';
+import { STYLE, MOOD, AVOID, WORLD, BIBLE, R, ROLE } from './khoi.mjs';
 const n = +process.argv[2], pad = (x) => String(x).padStart(2, '0'), dir = `${R === '.' ? '' : R + '/'}chapters/ch${pad(n)}`;
 const S = JSON.parse(readFileSync(`${dir}/script.json`, 'utf8'));
 const stem = (p) => p.image || pad(S.panels.indexOf(p) + 1); // tên file ảnh: trường image, chưa có thì số thứ tự
@@ -16,18 +16,32 @@ const DOI = process.env.DOI === '1', nhom = []; for (let j = 0; j < todo.length;
 const DOI_LUAT = `TWO-PANEL IMAGES (entries marked "TWO PANELS"): generate ONE landscape 3:2 image (1536x1024). LEFT half = the first panel, RIGHT half = the second panel, separated by one straight vertical pure-white gutter about 3% of the width exactly in the middle; nothing crosses the gutter, no outer border, no text. Each half is a complete portrait panel with its own framing, and must be drawn at the SAME level of detail as a single full-size panel: full character detail (faces, hair, costume, props) AND the full background/setting from that panel's Background line, with its own lighting and scene tint. Never simplify, blur or share the background between the two halves. Save it to the given _doi path. Single-panel entries: one portrait 2:3 image as usual.`;
 const muc = (g) => g.length === 1 ? panel(g[0]) : `### TWO PANELS → ${dir}/out/_doi-${stem(g[0])}-${stem(g[1])}.png\n${g.map((p, k) => (k ? 'RIGHT half = ' : 'LEFT half = ') + panel(p).replace(/^### /, '').replace(/ → [^·]*·/, ' ·')).join('\n\n')}`;
 const ANCHORS = ['A', 'B', 'C', 'D', 'E'].map((m) => `${R === '.' ? '' : R + '/'}style/anchor-${m}.png`).filter(existsSync); // ảnh chuẩn nét đã chọn của truyện
+// Ảnh tham chiếu gửi cho công cụ vẽ (mỗi ảnh tham chiếu tốn credit như một phần ảnh): chỉ bản mẫu nhân vật có trong khung + 1 ảnh chuẩn nét đúng mood
+const RR = R === '.' ? '' : R + '/', anchorOf = (m) => ANCHORS.find((a) => a.endsWith(`-${m}.png`)) || ANCHORS[0];
+const refs = (p) => [...new Set([...p.cast.map((c) => `${RR}characters/${c.id}/default.png`).filter(existsSync), anchorOf(p.mood)].filter(Boolean))];
 const panel = (p) => { const i = S.panels.indexOf(p) + 1, tech = p.technique && WORLD.techniques[p.technique];
   return `### Panel ${pad(i)} → ${dir}/out/${stem(p)}.png · MOOD ${p.mood}
 Shot: ${p.shot}.
 Characters: ${p.cast.length ? p.cast.map(who).join(' | ') : 'none (scenery or object shot)'}.
 Expression and action: ${p.action_en}.
 Lighting: follow the mood. Scene tint over everything: ${p.scene_tint}.
-Background: ${p.background_en}.${tech ? `\nTechnique effect: ${tech.visual_en}.` : ''}`; };
+Background: ${p.background_en}.${tech ? `\nTechnique effect: ${tech.visual_en}.` : ''}
+Refs: ${refs(p).join(', ') || 'none'}`; };
 console.log(`You are the lead artist of ${ROLE}. Draw ${todo.length} panels of chapter ${n} ("${S.title}"). Work inside the current directory.
-For EACH panel below, in order: generate ONE high-quality portrait 2:3 image (1024x1536 or larger) with your image generation tool using that panel's full prompt, copy the result to the given path, then append "<panel number> ok" to ${dir}/out/done.txt. Retry a failed panel once, then move on.
-SELF-CHECK each generated image BEFORE copying it: look at it and compare with that panel's text: (1) exactly the listed characters, each with only their OWN face, hair, outfit and personal items (never move one character's accessory such as a bracelet, ring, scar or bandage onto someone else); (2) the location in Background, not a different room; (3) the exact action and key object of the panel (a phone or letter whose content matters faces the viewer, screen blank); (4) COUNT the arms and hands of every person: exactly two each, attached to the right shoulders, five fingers per hand, no extra/floating/duplicated limbs, no stray marks on faces; (5) no readable text. If a check fails, regenerate that panel once with the fix stated explicitly in the prompt. Do not skip panels, do not write other files, do not ask questions. Everything you need is in this prompt and the attached images: do NOT open AGENTS.md, docs/ or any other file (saves credit).
+For each entry below generate ONE high-quality portrait 2:3 image (1024x1536) with your image generation tool from that entry's full prompt and save it to the given path.
+CREDIT RULES (every extra turn re-sends this whole conversation and costs credit, so work in few turns):
+- Work in BATCHES of up to 3 entries. Turn 1 of a batch = ONE exec cell that starts the image tool for all entries of the batch together (Promise.all; if parallel calls are refused, call them one after another inside the same cell) and then views each result once. Turn 2 = ONE exec cell that copies every passing image to its path, appends "<panel number> ok" to ${dir}/out/done.txt for each, and regenerates (once, with the fix written into the prompt) any image that failed the self-check; copy the regenerated one without viewing it again. Then start the next batch.
+- Image tool references: pass exactly the paths in that panel's "Refs:" line as referenced_image_paths (for a TWO PANELS entry, the union of both halves' Refs). Never use num_last_images_to_include, never add other images.
+- Do not read the imagegen SKILL.md; this is all you need. Turn 1 of a batch looks like this (fill P with the batch's full prompts, Refs and paths):
+  // @exec: {"yield_time_ms": 120000}
+  const P = [[prompt1, [refs1...], "out path 1"], ...];
+  const rs = await Promise.all(P.map(([prompt, refs]) => tools.image_gen__imagegen({ prompt, referenced_image_paths: refs, transparent_background: false })));
+  for (const [k, r] of rs.entries()) { const f = r.output_hint.match(/ as (\\S+\\.png)/)[1]; text(P[k][2] + " <= " + f); await tools.exec_command({ cmd: \`sips -s format jpeg -Z 768 "\${f}" --out /tmp/xem-\${k}.jpg >/dev/null\` }); image((await tools.view_image({ path: \`/tmp/xem-\${k}.jpg\` })).image_url); }
+  The 768px preview is enough for the self-check; never view the full-size file. Turn 2 copies with cp "<generated png>" "<out path>".
+- Do NOT open AGENTS.md, docs/, skills or any other file, do not list directories except once at the end, do not ask questions. Everything you need is in this prompt.
+SELF-CHECK each generated image when you view it, against that panel's text: (1) exactly the listed characters, each with only their OWN face, hair, outfit and personal items (never move one character's accessory such as a bracelet, ring, scar or bandage onto someone else); (2) the location in Background, not a different room; (3) the exact action and key object of the panel (a phone or letter whose content matters faces the viewer, screen blank); (4) COUNT the arms and hands of every person: exactly two each, attached to the right shoulders, five fingers per hand, no extra/floating/duplicated limbs, no stray marks on faces; (5) no readable text.
 
-ATTACHED IMAGES: the character sheets (${R === '.' ? '' : R + '/'}characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly in every panel. ${ANCHORS.length ? `${ANCHORS.join(', ')} are APPROVED finished panels of THIS comic for moods ${ANCHORS.map((a) => a.slice(-5, -4)).join(', ')}: match their line weight, shading, colour handling and level of detail exactly so every chapter looks like the same artist drew it.` : 'Follow the STYLE text exactly so every panel looks like the same artist drew it.'}${MAU ? ' The remaining screenshots of published comics are the RENDERING TARGET only: copy their line, cel shading and face construction, never their characters, costumes or compositions; ignore their site UI and lettering.' : ''}
+REFERENCE IMAGES: the character sheets (${RR}characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly. ${ANCHORS.length ? 'The style/anchor-<mood>.png files are APPROVED finished panels of THIS comic: match their line weight, shading, colour handling and level of detail so every chapter looks like the same artist drew it.' : 'Follow the STYLE text exactly so every panel looks like the same artist drew it.'}
 ${DOI ? DOI_LUAT + '\n' : ''}Leave the top 12% and bottom 12% of each frame free of faces: speech bubbles are added there later by code.
 
 HOW TO BUILD EACH IMAGE PROMPT: send the image tool, in this order: the STYLE block, the MOOD text for that panel's mood, the panel's lines (Shot, Characters, Expression and action, Lighting, Background, Technique effect), the CLEAN line, then the AVOID block. Copy these blocks word for word every time.

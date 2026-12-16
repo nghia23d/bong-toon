@@ -28,6 +28,7 @@ rm -f logs/.dung; MOC=$(mktemp); export MOC; trap 'rm -f "$MOC"' EXIT # mốc th
 for i in $(seq 1 "${1:-3}"); do luong "$i" & sleep 20; done
 wait
 for R in . truyen/*; do [ -d "$R/chapters" ] && TRUYEN=$([ "$R" != . ] && basename "$R") node tools/ve-anh/nen-anh.mjs; done
+python3 tools/ve-anh/do-token.py "$MOC" # ghi token đợt này vào logs/token.csv trước khi xóa log
 # dọn đồ Codex của lượt này (ảnh đã copy vào out/; mỗi phiên vẽ ~30 MB vì chứa ảnh base64) để không đầy ổ
 find ~/.codex/generated_images -type f -newer "$MOC" -delete 2>/dev/null; find ~/.codex/sessions -name '*.jsonl' -newer "$MOC" -print0 2>/dev/null | xargs -0 grep -l -m1 '"cwd":"[^"]*bong-toon' 2>/dev/null | tr '\n' '\0' | xargs -0 rm -f
 [ -e logs/.dung ] && echo "DỪNG vì hết credit" || echo XONG
