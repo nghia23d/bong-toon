@@ -19,11 +19,12 @@ luong() { # một luồng: đi qua mọi chương, chương nào thiếu ảnh v
       echo "== [luồng $1] ${SLUG:-gio-nguoc} chương $N: thiếu $(thieu "$D") ảnh"
       TRUYEN=$SLUG bash tools/ve-anh/ve.sh "$N"
       rm -rf "$D/out/.dang-ve"
-      if grep -qsE "^ERROR:.*(out of credits|usage limit)" logs/ve-${SLUG:+$SLUG-}ch$(printf '%02d' "$N")-*.txt; then echo "Codex hết credit/hạn mức, dừng."; touch logs/.dung; return; fi
+      # chỉ xét log của lượt này (mới hơn mốc MOC): log cũ còn dòng hết credit từng làm dừng nhầm cả lượt
+      if find logs -name "ve-${SLUG:+$SLUG-}ch$(printf '%02d' "$N")-*.txt" -newer "$MOC" -exec grep -qsE "^ERROR:.*(out of credits|usage limit)" {} \; -print 2>/dev/null | grep -q .; then echo "Codex hết credit/hạn mức, dừng."; touch logs/.dung; return; fi
     done
   done
 }
-rm -f logs/.dung; MOC=$(mktemp); trap 'rm -f "$MOC"' EXIT # mốc thời gian để cuối lượt dọn đồ Codex sinh ra
+rm -f logs/.dung; MOC=$(mktemp); export MOC; trap 'rm -f "$MOC"' EXIT # mốc thời gian để cuối lượt dọn đồ Codex sinh ra
 for i in $(seq 1 "${1:-3}"); do luong "$i" & sleep 20; done
 wait
 for R in . truyen/*; do [ -d "$R/chapters" ] && TRUYEN=$([ "$R" != . ] && basename "$R") node tools/ve-anh/nen-anh.mjs; done

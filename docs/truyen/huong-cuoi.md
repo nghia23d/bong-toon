@@ -1,5 +1,5 @@
 # Hương Cuối (`huong-cuoi`)
-Thể loại: ngôn tình hiện đại, bí ẩn nhẹ, có cú lật · Gói văn phong: `docs/the-loai/ngon-tinh-hien-dai.md` · Độ tuổi: 16+ · Trạng thái: đã lên web 10 chương, vẽ đủ mọi khung; 16/12/2026 chấm tranh + sửa 1 vòng (xem "Chấm tranh từng chương"), chờ Codex chấm lại khi có credit.
+Thể loại: ngôn tình hiện đại, bí ẩn nhẹ, có cú lật · Gói văn phong: `docs/the-loai/ngon-tinh-hien-dai.md` · Độ tuổi: 16+ · Trạng thái: đã lên web 10 chương, vẽ đủ mọi khung; 16/12/2026 chấm tranh + sửa 1 vòng; agent Claude chấm lại (khắt khe) 8,0/10 tổng, ch2–10 7,8–8,5, đã dời 6 bong bóng che mặt; ảnh nhỏ chương chọn tay (`thumb`) cho ch1, ch6, ch10. **Còn nợ (cần credit Codex):** ảnh bìa riêng (đang tạm dùng khung đầu ch1: `TRUYEN=huong-cuoi node tools/ve-anh/ve-bia.mjs --bia --main=van,luc,giang,man`), vẽ lại ch7 khung 10 (áo khoác Lục nâu, phải xám than), tuỳ chọn vẽ lại ch10 khung 8 và 19 (đang dùng crop).
 
 ## Một câu
 Mất trí nhớ bốn tháng sau cú ngã, điều hương sư Tô Vãn được một số lạ nhắn tin dẫn đường mỗi đêm lúc 23:11; cô tin đó là vị chủ tịch lạnh lùng Lục Cảnh Thâm, nhưng người nhắn là chính cô của trước cú ngã.

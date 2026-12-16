@@ -164,6 +164,7 @@ content:
       - { name: n, label: Số chương, type: number, readonly: true }
       - { name: title, label: Tên chương, type: string, required: true }
       - { name: hook, label: Câu móc cuối chương, type: text }
+      - { name: thumb, label: "Ảnh nhỏ của chương (tên ảnh, vd 14 hoặc 16b; trống = tự lấy khung thứ 2)", type: string }
       - { name: panels, label: Các khung, component: khung }
 
   # Truyện khác: duyệt thư mục truyen/<slug>/chapters/chXX/script.json (bỏ qua hồ sơ nhân vật, dàn ý…)

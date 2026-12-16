@@ -100,3 +100,4 @@ Vào https://app.pagescms.org, đăng nhập GitHub, chọn repo. Sửa được
 3. Không bong bóng nào đè nhau / tràn khung. Playwright có sẵn ở `/Users/nghialt1/pt-coach/node_modules/playwright-core`, Chrome ở `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`. Cách đo: với mỗi `.panel`, lấy tâm `getBoundingClientRect()` + `offsetWidth/Height` của từng `.bb`, kiểm tra giao nhau.
 4. Thử bật số liệu mà không cần Worker thật: trong Playwright chèn `data-api="http://api.test"` vào `<html>` và trả JSON giả cho `/stats`, `/rate`, `/view`.
 5. Chấm giao diện bằng ảnh chụp (`5-cham-diem.md`).
+- Ảnh nhỏ của chương (danh sách chương): mặc định khung có ảnh thứ 2; muốn chọn tay thì thêm `"thumb": "<tên ảnh>"` vào script.json (Pages CMS có trường này). Chọn khung có nhân vật, khớp tên chương.

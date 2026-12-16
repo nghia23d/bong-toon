@@ -31,7 +31,8 @@ export const story = (slug) => STORIES.find((s) => s.slug === slug);
 // Đường dẫn ảnh của một khung; null nếu ảnh chưa vẽ (web hiện khung tạm). anh.json do tools/ve-anh/nen-anh.mjs ghi: { "<đường dẫn>": [rộng, cao, màu] }.
 export const panelImg = (slug, ch, im) => { if (!im) return null; const src = `/truyen/${slug}/${pad(ch)}/${im}.webp`; return ANH[src] ? { src, w: ANH[src][0], h: ANH[src][1], bg: ANH[src][2] } : null; };
 // Ảnh đại diện của một chương: khung có ảnh thứ 2 (thường là cận cảnh), không có thì khung đầu
-export const chapThumb = (slug, c) => { const ims = c.panels.filter((p) => p.im).map((p) => p.im); return panelImg(slug, c.n, ims[1]) || panelImg(slug, c.n, ims[0]); };
+// ảnh nhỏ của chương: trường thumb (tên ảnh) trong script.json nếu có, không thì khung có ảnh thứ 2
+export const chapThumb = (slug, c) => { const ims = c.panels.filter((p) => p.im).map((p) => p.im); return panelImg(slug, c.n, c.thumb) || panelImg(slug, c.n, ims[1]) || panelImg(slug, c.n, ims[0]); };
 export const chapUrl = (slug, n) => `/truyen/${slug}/chuong-${n}/`;
 export const storyUrl = (slug) => `/truyen/${slug}/`;
 // Màu và kiểu chữ riêng của truyện, chỉ dùng trong trang của truyện đó (Base.astro gắn vào <body>)
