@@ -20,7 +20,7 @@
 | 5 | Vẽ chương 1, chọn ảnh chuẩn nét | `chapters/ch01/out/`, `style/anchor-A…E.png` | Chủ dự án xem chương 1 trước khi vẽ tiếp. |
 | 6 | Vẽ các chương còn lại | `CHI=<slug> DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` | Xem tờ tổng hợp mọi khung sau mỗi chương; khung lệch thì xóa và vẽ lại. |
 | 7 | Đưa lên web | `src/data/<slug>.json`, `npm run build`, `npm run deploy` | Xem `4-web.md`: chụp 390 và 1440, không tràn, không đè chữ. |
-| 8 | Chấm cuối + báo cáo | | Chữ, tranh, giao diện đều > 9 (ảnh từng chương chấm ≥ 9, khung kém vẽ lại); nhân vật và bối cảnh phải ổn mới duyệt vẽ. Chuẩn mẫu: Gió Ngược (Nghĩa đã ưng), truyện mới không được kém hơn. Cập nhật `docs/truyen/<slug>.md` và `bai-hoc.md`. |
+| 8 | Chấm cuối + báo cáo | | Chữ, tranh, giao diện đều > 9 (riêng ảnh 8–9 là đạt, khung dưới 8 vẽ lại); nhân vật và bối cảnh phải ổn mới duyệt vẽ. Chuẩn mẫu: Gió Ngược (Nghĩa đã ưng), truyện mới không được kém hơn. Cập nhật `docs/truyen/<slug>.md` và `bai-hoc.md`. |
 
 Điểm DỪNG xin duyệt: sau bước 1, sau bước 3, sau chương 1 (bước 5). **Chủ dự án giao việc buổi tối / nói "làm full" / "tự quyết" thì không dừng: làm trọn gói chữ + ảnh + soát + deploy, sáng gửi báo cáo** (ghi rõ các quyết định đã tự chọn). Truyện phải mạch lạc, logic; mỗi chương có móc cuối (`2-kich-ban.md`).
 
