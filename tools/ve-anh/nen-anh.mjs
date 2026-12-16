@@ -15,11 +15,11 @@ async function hauKy(src, mood) {
   if (mood === 'E') img = img.modulate({ saturation: 0.6 });
   return img;
 }
-// Dấu chìm mỗi khung tranh: logo + chữ "Nghĩa Toon", to hơn 15%, độ đục 30%, vị trí ngẫu nhiên theo tên ảnh (cắt góc nào cũng còn dấu ở đâu đó; nén lại vẫn đúng chỗ cũ), có viền tối để nổi trên cả nền sáng lẫn tối. Logo ở tools/ve-anh/ref/logo.png (dùng chung mọi truyện).
-const LG = (await sharp('tools/ve-anh/ref/logo.png').trim().resize({ width: 46 }).png().toBuffer()).toString('base64');
-const LOGO = await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="193" height="46" viewBox="0 0 168 40"><image href="data:image/png;base64,${LG}" width="40" height="40"/>
+// Dấu chìm mỗi khung tranh: logo + chữ "Nghĩa Toon", rộng ~28% khung, độ đục 33%, vị trí ngẫu nhiên theo tên ảnh (cắt góc nào cũng còn dấu ở đâu đó; nén lại vẫn đúng chỗ cũ), có viền tối để nổi trên cả nền sáng lẫn tối. Logo ở tools/ve-anh/ref/logo.png (dùng chung mọi truyện).
+const LG = (await sharp('tools/ve-anh/ref/logo.png').trim().resize({ width: 53 }).png().toBuffer()).toString('base64');
+const LOGO = await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="222" height="53" viewBox="0 0 168 40"><image href="data:image/png;base64,${LG}" width="40" height="40"/>
   <text x="46" y="28" font-family="Arial Rounded MT Bold, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#fff" stroke="#17203D" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Nghĩa Toon</text></svg>`))
-  .ensureAlpha().composite([{ input: Buffer.from([255, 255, 255, Math.round(255 * 0.3)]), raw: { width: 1, height: 1, channels: 4 }, tile: true, blend: 'dest-in' }]).png().toBuffer();
+  .ensureAlpha().composite([{ input: Buffer.from([255, 255, 255, Math.round(255 * 0.33)]), raw: { width: 1, height: 1, channels: 4 }, tile: true, blend: 'dest-in' }]).png().toBuffer();
 const dau = async (img, ten) => { const buf = await img.png().toBuffer(), m = await sharp(buf).metadata(), l = await sharp(LOGO).metadata(), g = 16;
   let h = 2166136261; for (const ch of ten) h = Math.imul(h ^ ch.charCodeAt(0), 16777619) >>> 0; // FNV-1a: số giả ngẫu nhiên cố định theo tên ảnh
   return sharp(buf).composite([{ input: LOGO, left: g + (h % (m.width - l.width - 2 * g)), top: g + ((h >>> 12) % (m.height - l.height - 2 * g)) }]); };
