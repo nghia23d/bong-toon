@@ -380,7 +380,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Rách thì vá...",
+     "text": "Đường vá khéo quá. Nét hồ... quen quá.",
      "x": 50,
      "y": 10
     }
@@ -768,8 +768,8 @@
   {
    "id": "ch07-p20",
    "mood": "A",
-   "place": "cua-sau",
-   "scene_tint": "night blue with a yellow lantern",
+   "place": "thu-phong",
+   "scene_tint": "dim amber candlelight in dark wood",
    "shot": "medium shot, late night",
    "group_with": null,
    "cast": [
@@ -777,33 +777,24 @@
      "id": "dongqua",
      "version": "default",
      "position": "fg",
-     "expression": "hiding behind a water jar, listening"
-    }
-   ],
-   "action_en": "two guards in grey tunics chat by a lantern at the back gate; DONG QUA hides behind a big water jar in the foreground, ears perked",
-   "background_en": "a small wooden back gate in a high white wall with grey tiles, a narrow lane outside, a stool for the gatekeeper",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "linh",
-     "type": "say",
-     "text": "Đại nhân vừa nộp phong thư niêm cho Đại Lý Tự Khanh. Đề ngoài: tờ tự thú.",
-     "x": 30,
-     "y": 10
+     "expression": "peeking, eyes huge"
     },
     {
-     "who": "linh",
-     "type": "say",
-     "text": "Dặn tới giờ Dậu ngày thứ mười mới được mở.",
-     "x": 68,
-     "y": 20
+     "id": "dien",
+     "version": "default",
+     "position": "bg",
+     "expression": "grave"
     }
    ],
+   "action_en": "through the half-open door of DIEN's study, DONG QUA hiding behind a pillar of the walkway watches DIEN hand a thick folded document sealed across the fold with a red seal strip to a senior clerk of the Court of Judicial Review in dark robes; two large bold brush characters are written on its face",
+   "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
+   "technique": null,
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "20"
+   "image": "20b"
   },
   {
    "id": "ch07-p21",
@@ -829,7 +820,15 @@
    "action_en": "DONG QUA tumbles into the room; TIEN turns from her lamp",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Sư tỷ! Đại nhân gửi phong thư niêm đi. Đệ thấy chữ 'tự thú'!",
+     "x": 50,
+     "y": 10
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",

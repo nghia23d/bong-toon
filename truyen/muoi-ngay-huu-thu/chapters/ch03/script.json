@@ -638,7 +638,14 @@
      "who": "tien",
      "type": "say",
      "text": "Chàng ngồi cách thiếp ba thước suốt một năm. Thiếp tin chàng bằng cách nào?",
-     "x": 60,
+     "x": 50,
+     "y": 10
+    },
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Tranh còn bóc ra xem được. Chàng thì không.",
+     "x": 50,
      "y": 86
     }
    ],
@@ -797,7 +804,7 @@
      "id": "hac",
      "version": "default",
      "position": "mid",
-     "expression": "courteous"
+     "expression": "coughing into his handkerchief"
     },
     {
      "id": "dien",
@@ -806,26 +813,27 @@
      "expression": "still"
     }
    ],
-   "action_en": "TIEN walks back through the lantern-lit walkway with the pale green letter in her hand; in the open hall beyond, THOI sits drinking tea with DIEN and rises to bow to her",
+   "action_en": "TIEN walks back through the lantern-lit walkway with the pale green letter in her hand; in the open hall beyond, THOI sits drinking tea with DIEN and only coughs into his handkerchief; DIEN looks from the letter to THOI",
    "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
    "technique": null,
    "dialogue": [
     {
-     "who": "hac",
-     "type": "say",
-     "text": "Phu nhân. Tại hạ ngồi với Diễn đệ từ chập tối.",
-     "x": 70,
-     "y": 10
-    },
-    {
      "who": "dien",
      "type": "say",
-     "text": "Thôi huynh ở lại dùng cơm.",
+     "text": "Thôi huynh ngồi với ta từ chập tối.",
      "x": 50,
-     "y": 20
+     "y": 10
     }
    ],
-   "sfx": [],
+   "sfx": [
+    {
+     "text": "khụ khụ",
+     "size": "S",
+     "x": 72,
+     "y": 30,
+     "rotate": 0
+    }
+   ],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,

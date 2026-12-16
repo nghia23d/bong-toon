@@ -328,7 +328,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Ba giám họa đã ký: bức trong phủ là giả. Giờ Ngọ, ta có tờ cầm đồ.",
+     "text": "Nàng bóc rồi, nó hết là mồi. Ta mang về.",
      "x": 45,
      "y": 10
     },
@@ -342,9 +342,9 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Còn nàng... hắn đã viết hưu thư. Hắn tính giỏi thật.",
+     "text": "Còn tờ hưu thư kia... hắn tính giỏi thật.",
      "x": 50,
-     "y": 10
+     "y": 20
     }
    ],
    "sfx": [],
@@ -455,6 +455,13 @@
      "text": "Để bức tranh lại.",
      "x": 30,
      "y": 10
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Cửa sau, ta cho mở.",
+     "x": 30,
+     "y": 84
     }
    ],
    "sfx": [],
@@ -637,14 +644,21 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Lão thì ta không theo kịp. Lão chết vì ta.",
+     "text": "Lão chết vì ta.",
      "x": 50,
      "y": 10
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Phúc nói lão về nhà. Gấu áo hắn dính bùn sông.",
+     "text": "Lão biết ai nhận thư Nhạn. Nên bị bịt miệng.",
+     "x": 50,
+     "y": 20
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Sáng ra, Phúc bảo lão về nhà.",
      "x": 50,
      "y": 86
     }
@@ -654,6 +668,24 @@
    "gap_after": "long",
    "reuse": null,
    "image": "19"
+  },
+  {
+   "id": "ch09-p19a",
+   "mood": "A",
+   "place": "bo-song",
+   "scene_tint": "faded memory, cold grey-green mist",
+   "shot": "faded memory, extreme close-up, no face",
+   "group_with": null,
+   "cast": [],
+   "action_en": "faded memory of the riverbank on the fifth morning: the hem of a grey servant tunic caked with fresh wet river mud, a hand in a grey sleeve hanging beside it; no face visible",
+   "background_en": "muddy riverbank, reeds, mist",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "19b"
   },
   {
    "id": "ch09-p20",
@@ -745,16 +777,9 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Chưa. Mai tranh chưa rõ thật giả, ta chịu tội.",
+     "text": "Chưa. Mai ta thua, nó giữ nàng ngoài vụ này.",
      "x": 30,
-     "y": 20
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Hưu thư giữ nàng ngoài vụ này.",
-     "x": 30,
-     "y": 86
+     "y": 84
     }
    ],
    "sfx": [],
@@ -898,17 +923,17 @@
    "mood": "A",
    "place": "tu-duong",
    "scene_tint": "smoky dim gold",
-   "shot": "medium shot, late afternoon light",
+   "shot": "close-up on hands, late afternoon light",
    "group_with": null,
    "cast": [
     {
      "id": "dien",
      "version": "default",
-     "position": "mid",
-     "expression": "unreadable"
+     "position": "fg",
+     "expression": "-"
     }
    ],
-   "action_en": "late afternoon in the ancestral hall: DIEN alone rolls the BEN XUAN scroll from the niche into the long dark box with the pear-blossom crest; on the altar table beside him lies a second, identical scroll",
+   "action_en": "late afternoon in the ancestral hall: only DIEN's large hands and crimson-lined black sleeves, closing the lid of a long dark wooden box with a carved pear-blossom crest; what is inside cannot be seen; the niche is out of frame",
    "background_en": "a quiet ancestral hall: black ancestor tablets on a tiered altar, incense smoke, and on the side wall the hanging scroll painting of a spring river ferry inside a glass-less wooden display niche",
    "technique": null,
    "dialogue": [],
@@ -916,7 +941,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "23b"
+   "image": "23d"
   },
   {
    "id": "ch09-p23c",

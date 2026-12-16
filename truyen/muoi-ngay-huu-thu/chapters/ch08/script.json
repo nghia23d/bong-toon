@@ -231,6 +231,39 @@
    "image": "05"
   },
   {
+   "id": "ch08-p05a",
+   "mood": "A",
+   "place": "ben-tay",
+   "scene_tint": "deep night blue with one orange lantern",
+   "shot": "crop of ch08-p05",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "searching"
+    }
+   ],
+   "action_en": "reuse crop of ch08-p05: TIEN's lantern-lit face between the sacks, eyes scanning",
+   "background_en": "stacked rice sacks and crates",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": {
+    "from": "ch08-p05",
+    "crop": [
+     20,
+     10,
+     55,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
    "id": "ch08-p06",
    "mood": "B",
    "place": "ben-tay",
@@ -423,7 +456,15 @@
    "action_en": "TIEN alone at her workbench before dawn, the recovered scroll spread out under the oil lamp",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Ngày thứ mười, chính ta trình nó. Nếu nó cũng giả... kẻ trình tranh giả là ta.",
+     "x": 50,
+     "y": 10
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -667,24 +708,24 @@
    "mood": "E",
    "place": "tay-vien",
    "scene_tint": "soft lavender dusk with a warm oil lamp",
-   "shot": "memory montage in one panel",
+   "shot": "crop of ch07-p12",
    "group_with": null,
    "cast": [
     {
      "id": "hac",
      "version": "default",
-     "position": "mid",
-     "expression": "three overlapping moments"
+     "position": "fg",
+     "expression": "-"
     }
    ],
-   "action_en": "three faded overlapping memories of THOI: smoothing a crumpled paper with his palm at her bench, sitting with DIEN in the hall the night a letter came, arriving at her door the morning after the paper seller died",
-   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "action_en": "reuse crop of ch07-p12, faded as a memory: THOI's hand smoothing a crumpled scrap of paper on her bench",
+   "background_en": "workbench",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Nhớ lại lời Thôi: “Giấy nhàu thế này, hẳn phu nhân khó chịu.”",
+     "text": "Nhớ lại: “Giấy nhàu thế này, hẳn phu nhân khó chịu.”",
      "x": 50,
      "y": 2
     },
@@ -694,20 +735,61 @@
      "text": "Chuyện giấy nhàu, ta chỉ kể trong thư.",
      "x": 50,
      "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch07-p12",
+    "crop": [
+     0,
+     5,
+     100,
+     85
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch08-p20a",
+   "mood": "E",
+   "place": "le-vien",
+   "scene_tint": "faded memory, pale moonlight blue",
+   "shot": "faded memory, medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "mid",
+     "expression": "concerned, coughing"
+    }
+   ],
+   "action_en": "faded memory: THOI hurries in through the courtyard gate with a lantern, coughing into his handkerchief, the morning after the paper seller died",
+   "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nhớ lại:",
+     "x": 50,
+     "y": 2
     },
     {
      "who": "tien",
      "type": "inner",
      "text": "Thư Nhạn dừng khi lão đưa thư chết. Ngay hôm sau, ông ta tới giúp.",
      "x": 50,
-     "y": 10
+     "y": 88
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "20c"
+   "image": "20d"
   },
   {
    "id": "ch08-p18",

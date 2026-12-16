@@ -31,16 +31,9 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ nhất.",
+     "text": "Ngày thứ nhất. Phủ họ Bùi, tiệc mừng một năm thành thân.",
      "x": 50,
      "y": 2
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Phủ họ Bùi, kinh thành. Tiệc mừng một năm thành thân.",
-     "x": 50,
-     "y": 98
     }
    ],
    "sfx": [],
@@ -71,7 +64,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khúc Tiên — thợ bồi tranh (dán, sửa tranh cổ), vợ Bùi Diễn",
+     "text": "Khúc Tiên, thợ bồi tranh. Chồng nàng: Bùi Diễn, Thiếu khanh Đại Lý Tự.",
      "x": 50,
      "y": 2
     },
@@ -107,15 +100,7 @@
    "action_en": "DIEN sits bolt upright at the end of the head table, untouched dishes in front of him, two fingers resting on the table edge, iron tally plaque at his belt",
    "background_en": "red lantern glow, dark lacquered pillar behind him",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Bùi Diễn — Thiếu khanh Đại Lý Tự, quan xét án",
-     "x": 50,
-     "y": 2
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -144,7 +129,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đông Qua — học trò của cha Tiên",
+     "text": "Đông Qua, học trò của cha Tiên",
      "x": 50,
      "y": 2
     },
@@ -192,7 +177,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bùi lão phu nhân — mẹ Bùi Diễn",
+     "text": "Bùi lão phu nhân, mẹ Bùi Diễn",
      "x": 50,
      "y": 2
     },
@@ -244,16 +229,9 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Thôi Vân Hạc — giám họa Họa viện, bạn cũ của Diễn",
-     "x": 50,
-     "y": 2
-    },
-    {
      "who": "hac",
      "type": "say",
-     "text": "Tại hạ xin nhìn một lát. Mùa này, cái gì cũng dễ vỡ.",
+     "text": "Diễn đệ, tại hạ xin nhìn một lát. Mùa này, cái gì cũng dễ vỡ.",
      "x": 50,
      "y": 86
     }
@@ -571,7 +549,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lục Thiếu doãn — quan phủ Kinh Triệu",
+     "text": "Lục Thiếu doãn, quan phủ Kinh Triệu",
      "x": 50,
      "y": 2
     },
@@ -681,9 +659,15 @@
      "version": "default",
      "position": "bg",
      "expression": "watching"
+    },
+    {
+     "id": "lao",
+     "version": "default",
+     "position": "bg",
+     "expression": "calm, unsurprised"
     }
    ],
-   "action_en": "DIEN holds up the sealed sheet to the hall at arm's length, face like iron; THOI small in the background watching",
+   "action_en": "DIEN holds up the sealed sheet to the hall at arm's length, face like iron; THOI small in the background watching; behind them BUI OLD MADAM's prayer beads keep moving steadily, her face calm and unsurprised while every other guest gapes",
    "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
    "technique": null,
    "dialogue": [
@@ -697,7 +681,7 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Tội ngự vật, chủ nhà chịu. Vợ chờ hưu, chồng giữ.",
+     "text": "Tội ngự vật, chủ nhà chịu.",
      "x": 45,
      "y": 20
     },
@@ -706,7 +690,7 @@
      "type": "say",
      "text": "Giờ Dậu ngày thứ mười, nàng không còn là người họ Bùi.",
      "x": 30,
-     "y": 10
+     "y": 84
     }
    ],
    "sfx": [],
@@ -750,14 +734,7 @@
     {
      "who": "kinhtrieu",
      "type": "say",
-     "text": "Chưa có chứng cứ, không ai bắt riêng nàng được.",
-     "x": 30,
-     "y": 20
-    },
-    {
-     "who": "kinhtrieu",
-     "type": "say",
-     "text": "Thư thành, nàng ra ngoài họ Bùi. Vụ này tính lên nhà Bùi.",
+     "text": "Vợ chờ hưu: chồng giữ. Quan không được bắt.",
      "x": 30,
      "y": 84
     }

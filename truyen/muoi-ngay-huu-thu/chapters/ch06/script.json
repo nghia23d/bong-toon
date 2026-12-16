@@ -81,16 +81,22 @@
      "version": "default",
      "position": "fg",
      "expression": "apologetic"
+    },
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "bg",
+     "expression": "biting her lower lip, hand half raised"
     }
    ],
-   "action_en": "THOI folds the yellow pawn ticket and slides it into his celadon sleeve, coughing lightly into his handkerchief, eyes lowered politely",
+   "action_en": "THOI folds the yellow pawn ticket and slides it into his celadon sleeve, coughing lightly into his handkerchief, eyes lowered politely; TIEN beside him, one hand half raised toward the ticket, biting her lower lip",
    "background_en": "workbench and lattice window, soft blur",
    "technique": null,
    "dialogue": [
     {
      "who": "tien",
      "type": "say",
-     "text": "Để ta nhỏ nước thử.",
+     "text": "Để ta nhỏ nước thử. Một giọt thôi.",
      "x": 50,
      "y": 10
     },
@@ -107,6 +113,39 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "02a"
+  },
+  {
+   "id": "ch06-p02b",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
+   "shot": "crop of ch06-p02a",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "biting her lower lip"
+    }
+   ],
+   "action_en": "reuse crop of ch06-p02a: TIEN biting her lower lip, her half-raised hand slowly closing",
+   "background_en": "workbench and lattice window, soft blur",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch06-p02a",
+    "crop": [
+     50,
+     10,
+     50,
+     80
+    ]
+   },
+   "image": null
   },
   {
    "id": "ch06-p03",
@@ -438,106 +477,61 @@
    "mood": "A",
    "place": "cua-sau",
    "scene_tint": "grey early morning",
-   "shot": "medium shot",
-   "group_with": null,
-   "cast": [],
-   "action_en": "two guards in grey tunics slide a heavy wooden bar across the small back gate and hang a big iron lock on it; dusk",
-   "background_en": "a small wooden back gate in a high white wall with grey tiles, a narrow lane outside, a stool for the gatekeeper",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Chiều hôm ấy, cửa sau bị khóa. Tiên không được ra khỏi phủ nữa.",
-     "x": 50,
-     "y": 2
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "09a"
-  },
-  {
-   "id": "ch06-p10",
-   "mood": "A",
-   "place": "le-vien",
-   "scene_tint": "cold morning light",
-   "shot": "medium shot in the covered walkway",
+   "shot": "medium shot at the back gate, dusk",
    "group_with": null,
    "cast": [
     {
      "id": "tien",
      "version": "default",
      "position": "mid",
-     "expression": "storming out"
+     "expression": "angry, out of breath"
     },
     {
      "id": "lao",
      "version": "default",
      "position": "mid",
-     "expression": "blocking the way"
+     "expression": "cold fury"
     }
    ],
-   "action_en": "TIEN storming down the walkway nearly collides with BUI OLD MADAM, who strikes her dragon-head cane on the floor",
-   "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
+   "action_en": "dusk at the back gate: two guards in grey tunics slide a heavy wooden bar across it and hang a big iron lock; TIEN, rushing up, is stopped by BUI OLD MADAM, who strikes her dragon-head cane on the stones between them, beads wrapped tight around her fist",
+   "background_en": "a small wooden back gate in a high white wall with grey tiles, a narrow lane outside, a stool for the gatekeeper",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Chiều, cửa sau bị khóa.",
+     "x": 50,
+     "y": 2
+    },
     {
      "who": "tien",
      "type": "say",
      "text": "Mẫu thân, chàng bán Bến Xuân trả nợ.",
      "x": 30,
-     "y": 86
+     "y": 14
+    },
+    {
+     "who": "lao",
+     "type": "shout",
+     "text": "Câm miệng. Con ta không bán tổ tiên.",
+     "x": 70,
+     "y": 84
     }
    ],
    "sfx": [
     {
      "text": "cộp",
-     "size": "L",
-     "x": 70,
-     "y": 85,
+     "size": "M",
+     "x": 55,
+     "y": 70,
      "rotate": 0
     }
    ],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "10"
-  },
-  {
-   "id": "ch06-p11",
-   "mood": "A",
-   "place": "le-vien",
-   "scene_tint": "cold morning light",
-   "shot": "close-up, low angle",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "lao",
-     "version": "default",
-     "position": "fg",
-     "expression": "fierce"
-    }
-   ],
-   "action_en": "BUI OLD MADAM glares down, beads wrapped tight around her fist",
-   "background_en": "walkway roof beams",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "lao",
-     "type": "shout",
-     "text": "Câm miệng. Con ta không bán tổ tiên.",
-     "x": 50,
-     "y": 12
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "11"
+   "image": "09b"
   },
   {
    "id": "ch06-p16",

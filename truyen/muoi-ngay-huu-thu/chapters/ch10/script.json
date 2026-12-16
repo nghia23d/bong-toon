@@ -38,7 +38,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Góc này thiếu mảnh ta đã bóc. Bức bị rạch là bức giả của Thôi Vân Hạc!",
+     "text": "Góc này thiếu mảnh ta đã bóc!",
      "x": 30,
      "y": 10
     }
@@ -64,23 +64,23 @@
      "expression": "calm"
     }
    ],
-   "action_en": "reuse crop of ch10-p01: DIEN with the bound PHUC kneeling between the constables",
+   "action_en": "reuse crop of ch10-p01: DIEN with the bound PHUC kneeling between the constables; PHUC's face seen for the first time, the small mole on his chin",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
-     "who": "dien",
-     "type": "say",
-     "text": "Bức vua ban, ta cất từ chiều.",
+     "who": "",
+     "type": "narr",
+     "text": "Bức bị rạch là bức giả của Thôi. Bức vua ban, Diễn đã cất riêng từ chiều qua.",
      "x": 50,
-     "y": 10
+     "y": 2
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Treo bức giả, để Phúc nghe chuyện bóc.",
+     "text": "Treo bức giả để bắt kẻ phản.",
      "x": 50,
-     "y": 20
+     "y": 14
     },
     {
      "who": "linh",
@@ -326,6 +326,13 @@
      "text": "Xin Thượng cung cho ta nhỏ nước thử son.",
      "x": 50,
      "y": 10
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Son đã khô từ lâu, phu nhân. Nước làm gì được nó.",
+     "x": 50,
+     "y": 84
     }
    ],
    "sfx": [
@@ -474,7 +481,7 @@
     {
      "who": "thuongcung",
      "type": "say",
-     "text": "Đêm trước cô đã bóc một bức. Bức nào?",
+     "text": "Cô đã bóc một bức rồi. Bức nào?",
      "x": 50,
      "y": 20
     },
@@ -512,18 +519,11 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "thuongcung",
-     "type": "say",
-     "text": "Bức ấy không phải ngự vật, ta không tính. Cho phép.",
-     "x": 50,
-     "y": 10
-    },
-    {
      "who": "",
      "type": "narr",
-     "text": "Lớp trong cùng: mảnh giấy Khúc Mặc giấu mười lăm năm trước.",
+     "text": "Thượng cung gật đầu. Lớp trong cùng: mảnh giấy Khúc Mặc giấu mười lăm năm trước.",
      "x": 50,
-     "y": 98
+     "y": 2
     }
    ],
    "sfx": [],
@@ -547,23 +547,16 @@
     {
      "who": "thuongcung",
      "type": "say",
-     "text": "Năm Vĩnh Hòa thứ ba, Khúc Mặc đặt nó trước mặt ta.",
-     "x": 40,
-     "y": 10
-    },
-    {
-     "who": "thuongcung",
-     "type": "say",
      "text": "Giấy nằm dưới lớp hồ đã khô mười lăm năm. Không ai nhét vào sau được.",
      "x": 40,
-     "y": 86
+     "y": 10
     },
     {
      "who": "thuongcung",
      "type": "say",
      "text": "Bức này là thật.",
      "x": 50,
-     "y": 10
+     "y": 86
     }
    ],
    "sfx": [],
@@ -666,16 +659,23 @@
     {
      "who": "phuc",
      "type": "say",
-     "text": "Thôi đại nhân bảo... chỉ dọa lão bán giấy thôi...",
+     "text": "Thôi đại nhân bảo chỉ dọa... Tiểu nhân đẩy một cái, lão trượt xuống sông...",
      "x": 50,
      "y": 10
     },
     {
      "who": "kinhtrieu",
      "type": "say",
-     "text": "Chủ hiệu Vạn Bảo cũng khai rồi: Thôi Vân Hạc trả bạc cho hắn.",
+     "text": "Kẻ sai khiến chịu thêm tội mưu sát.",
      "x": 50,
      "y": 20
+    },
+    {
+     "who": "kinhtrieu",
+     "type": "say",
+     "text": "Chủ hiệu Vạn Bảo cũng khai rồi: Thôi Vân Hạc trả bạc cho hắn.",
+     "x": 50,
+     "y": 84
     }
    ],
    "sfx": [
@@ -764,9 +764,15 @@
      "version": "quan",
      "position": "mid",
      "expression": "stiff, chastened"
+    },
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "bg",
+     "expression": "stunned, mouth open"
     }
    ],
-   "action_en": "BUI OLD MADAM taps her dragon-head cane on DIEN's boot; the tall judge stands stiff as a scolded boy",
+   "action_en": "BUI OLD MADAM taps her dragon-head cane on DIEN's boot; the tall judge stands stiff as a scolded boy; TIEN in the background stares at the madam, realising she knew all along",
    "background_en": "simple pastel background",
    "technique": null,
    "dialogue": [
@@ -782,6 +788,13 @@
      "type": "say",
      "text": "...Vâng.",
      "x": 72,
+     "y": 50
+    },
+    {
+     "who": "lao",
+     "type": "say",
+     "text": "Ta biết từ trước tiệc. Nó chỉ báo, không hỏi.",
+     "x": 30,
      "y": 86
     }
    ],
@@ -899,49 +912,61 @@
    "image": "21"
   },
   {
-   "id": "ch10-p22",
+   "id": "ch10-p21a",
    "mood": "C",
    "place": "le-vien",
    "scene_tint": "warm sunset gold with drifting pear petals",
-   "shot": "close two-shot, faces near",
+   "shot": "extreme close-up on hands",
    "group_with": null,
    "cast": [
-    {
-     "id": "dien",
-     "version": "default",
-     "position": "fg",
-     "expression": "finally speaking, soft"
-    },
     {
      "id": "tien",
      "version": "default",
      "position": "fg",
-     "expression": "surprised, eyes shining"
+     "expression": "-"
     }
    ],
-   "action_en": "DIEN looks down at TIEN, close, his stern face softened in the sunset",
-   "background_en": "bokeh of pear blossoms",
+   "action_en": "TIEN's indigo-stained fingertip dabs a little paste along the torn edge of the thin translucent inner layer and presses it smooth on her palm, then tucks the mended sheet into the collar of her robe",
+   "background_en": "petals",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "21b"
+  },
+  {
+   "id": "ch10-p22",
+   "mood": "E",
+   "place": "tiem-khuc",
+   "scene_tint": "faded warm sepia",
+   "shot": "faded memory, medium close-up over the worktable",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "mid",
+     "expression": "focused, younger"
+    }
+   ],
+   "action_en": "faded memory three years ago in the small Khuc mounting shop: a younger TIEN presses a neat diagonal paste seam across a long tear in the portrait of a stern bearded man (the same portrait now on Lady Bui's wall); across the worktable only the crimson-lined black sleeves and large hands of a tall young man holding the roller",
+   "background_en": "a small old mounting shop: paper-covered drying walls, hanging scrolls in progress, a big worktable, sunlight through a paper window",
    "technique": null,
    "dialogue": [
     {
      "who": "dien",
      "type": "say",
-     "text": "Ba năm trước, ta mang chân dung cha tới tiệm họ Khúc.",
+     "text": "Ba năm trước. Tiệm họ Khúc. Bức chân dung rách.",
      "x": 35,
      "y": 10
     },
     {
-     "who": "dien",
-     "type": "say",
-     "text": "Tranh rách. Nàng vá, rồi bảo: rách thì vá.",
-     "x": 35,
-     "y": 20
-    },
-    {
      "who": "tien",
      "type": "say",
-     "text": "...Là chàng?",
-     "x": 70,
+     "text": "Rách thì vá.",
+     "x": 65,
      "y": 86
     }
    ],
@@ -949,7 +974,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "22"
+   "image": "22b"
   },
   {
    "id": "ch10-p23",
@@ -972,10 +997,17 @@
      "expression": "on tiptoe"
     }
    ],
-   "action_en": "under the white pear tree at sunset DIEN bends down and kisses TIEN, who stands on tiptoe holding the thin inner layer of paper; petals swirl around them",
+   "action_en": "under the white pear tree at sunset DIEN bends down and kisses TIEN, who stands on tiptoe one hand at her collar where the mended inner sheet is tucked; petals swirl around them",
    "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
    "technique": null,
    "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "...Là chàng?",
+     "x": 70,
+     "y": 84
+    },
     {
      "who": "dien",
      "type": "say",
