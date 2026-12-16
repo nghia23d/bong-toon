@@ -7,7 +7,10 @@ set -uo pipefail
 N=$1; CH=$(printf '%02d' "$N"); R=${TRUYEN:+truyen/$TRUYEN}; R=${R:-.}; OUT=$R/chapters/ch$CH/out; TAG=${TRUYEN:+$TRUYEN-}; CODEX=${CODEX:-/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex}
 mkdir -p "$OUT" logs
 MAU=$(node --input-type=module -e "const m=await import('./tools/ve-anh/khoi.mjs');console.log(m.MAU||'/khong-co')")
-REFS=(); for f in "$R"/characters/*/default.png "$R"/style/anchor-*.png "$MAU"/*; do [ -f "$f" ] && REFS+=(-i "$f"); done
+# chỉ đính kèm bản mẫu nhân vật có mặt trong các khung còn thiếu (đỡ credit)
+CAST=$(node -e "const fs=require('fs'),s=require('./$R/chapters/ch$CH/script.json');console.log([...new Set(s.panels.filter((p,i)=>!p.reuse&&!fs.existsSync('$OUT/'+(p.image||String(i+1).padStart(2,'0'))+'.png')).flatMap(p=>p.cast.map(c=>c.id)))].join(' '))")
+REFS=(); for c in $CAST; do f=$R/characters/$c/default.png; [ -f "$f" ] && REFS+=(-i "$f"); done
+for f in "$R"/style/anchor-*.png "$MAU"/*; do [ -f "$f" ] && REFS+=(-i "$f"); done
 # số khung (không reuse) đã có ảnh; tên ảnh = trường image, chưa có thì số thứ tự
 have() { node -e "const fs=require('fs'),s=require('./$R/chapters/ch$CH/script.json');console.log(s.panels.filter((p,i)=>!p.reuse&&fs.existsSync('$OUT/'+(p.image||String(i+1).padStart(2,'0'))+'.png')).length)"; }
 NEED=$(node -e "const s=require('./$R/chapters/ch$CH/script.json');console.log(s.panels.filter(p=>!p.reuse).length)")
