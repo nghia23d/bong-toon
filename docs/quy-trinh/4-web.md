@@ -72,6 +72,13 @@ Lựa chọn của `status`, `origin`, `age` nằm trong `FILTERS` (`src/config.
 
 Vào https://app.pagescms.org, đăng nhập GitHub, chọn repo. Sửa được: thông tin + nhân vật (`src/data/*.json`), lời thoại / loại / vị trí bong bóng / SFX / khoảng nghỉ từng khung (`script.json`), thuật ngữ (`glossary.json`, sửa thẳng JSON). Mỗi lần lưu là một commit; kéo về máy rồi `npm run build` (tự kiểm cả khuôn kịch bản, phòng khi CMS ghi hỏng) và `npm run deploy`. Chương mới vẫn tạo bằng `tools/ve-anh/tao-script.mjs`.
 
+## Chống copy / crawl (không hại SEO)
+
+- Ảnh khung không ghi `src` trong HTML: `data-k` = đường dẫn đảo chuỗi + base64 (`k()` ở `[chap].astro`), `reader.js` giải ra. Chặn chuột phải, kéo, giữ lâu để lưu trên tranh (`.panel>img` `pointer-events:none`).
+- `Base.astro`: thông báo bản quyền tiếng Anh cho AI agent (cho phép trích dẫn, tóm tắt kèm link; cấm tải, crawl, huấn luyện), meta `noai, noimageai, max-image-preview:large`, `tdm-reservation`.
+- `robots.txt.js`: chặn bot huấn luyện AI, giữ bot tìm kiếm AI (OAI-SearchBot, PerplexityBot, Claude-SearchBot…); Google Hình chỉ bị chặn tranh trong chương, bìa và ảnh nhân vật vẫn lên. robots.txt chỉ có hiệu lực ở gốc tên miền (cần tên miền riêng).
+- Đừng chặn Googlebot, đừng bỏ chữ thoại HTML: đó là phần Google và AI đọc được.
+
 ## Lượt xem và đánh giá
 
 `SITE.api` trong `src/config.mjs`: **`'abacus'` (đang dùng)** = bộ đếm miễn phí abacus.jasoncameron.dev, không cần tài khoản, số thật, giới hạn 30 yêu cầu / 10 giây mỗi máy (stats.js nhớ tạm 2 phút), mỗi máy chấm sao một lần, chạy ở localhost thì đếm vào `nghiatoon-dev` để không cộng vào số thật. Địa chỉ `https://…` = Cloudflare Worker riêng (`worker/README.md`, chặn trùng theo ngày, đổi được số sao). `''` = tắt, không hiện số nào. Khi bật: thẻ truyện và trang truyện hiện "1,2K lượt xem" và sao trung bình; trang truyện có ô chấm 1–5 sao; danh sách chương và đầu trang đọc có lượt xem từng chương; Khám phá có thêm sắp xếp "Xem nhiều", "Đánh giá cao"; trang Chính sách tự thêm đoạn nói về việc đếm. Worker lỗi thì web im lặng, không hiện gì.
