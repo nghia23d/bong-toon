@@ -373,8 +373,15 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Hỏi vì sao, nó không nói. Nó giống cha nó, có chuyện gì cũng không chịu nói.",
+     "text": "Hỏi vì sao, nó không nói. Nó giống cha nó.",
      "x": 40,
+     "y": 10
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Đường vá trên bức chân dung... nét hồ quen quá.",
+     "x": 50,
      "y": 10
     }
    ],
@@ -405,7 +412,7 @@
      "expression": "distracted"
     }
    ],
-   "action_en": "THOI sits at TIEN's workbench with his own small celadon bowl of steamed pear, rain outside the lattice",
+   "action_en": "THOI sits at TIEN's workbench with a small celadon cup of dark herbal cough medicine, rain outside the lattice",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
    "dialogue": [
@@ -421,7 +428,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "11"
+   "image": "11b"
   },
   {
    "id": "ch07-p12",
@@ -474,15 +481,7 @@
    "action_en": "reuse crop of ch07-p11: TIEN smiling faintly",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Thôi đại nhân tinh ý thật.",
-     "x": 70,
-     "y": 86
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -552,15 +551,7 @@
    "action_en": "the rain has stopped; DIEN stands under the dripping pear tree, robe darkened with water; TIEN opens her lattice window",
    "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Đêm. Mưa tạnh.",
-     "x": 50,
-     "y": 2
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -838,15 +829,7 @@
    "action_en": "DONG QUA tumbles into the room; TIEN turns from her lamp",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "dongqua",
-     "type": "say",
-     "text": "Sư tỷ... tờ tự thú là gì vậy?",
-     "x": 35,
-     "y": 10
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -875,7 +858,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Giấy tự nhận tội. Chàng nhận tội gì?",
+     "text": "Tờ tự thú... giấy tự nhận tội. Chàng nhận tội gì?",
      "x": 50,
      "y": 86
     }

@@ -82,7 +82,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Để ta nhỏ nước thử son.",
+     "text": "Son ta làm cho chàng ngâm nước không phai. Để ta nhỏ nước thử.",
      "x": 50,
      "y": 10
     },
@@ -552,7 +552,7 @@
      "expression": "listening"
     }
    ],
-   "action_en": "THOI spreads a rough hand-drawn map of the river docks on TIEN's workbench, pointing with a vermilion-stained finger",
+   "action_en": "THOI spreads a rough hand-drawn map of the river docks on TIEN's workbench, a few illegible brush notes on it in a hand that slants hard to the right; he points with a vermilion-stained finger",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
    "dialogue": [
@@ -566,16 +566,23 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Đêm thứ tám, thuyền chở nó đi phương nam.",
+     "text": "Đêm thứ tám, thuyền chở nó đi phương nam. Chỉ có đêm ấy.",
      "x": 32,
      "y": 20
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Tại hạ sẽ đi cùng phu nhân.",
+     "x": 30,
+     "y": 10
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "16"
+   "image": "16b"
   },
   {
    "id": "ch06-p17",
@@ -595,15 +602,7 @@
    "action_en": "THOI looks at her earnestly, handkerchief at his lips",
    "background_en": "warm lamp, blurred room",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Muốn lấy lại, chỉ có đêm ấy. Tại hạ sẽ đi cùng phu nhân.",
-     "x": 50,
-     "y": 86
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -628,15 +627,7 @@
    "action_en": "reuse crop of ch06-p16: TIEN, decided",
    "background_en": "",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Đông Qua, đi theo chàng. Xem chàng gặp ai.",
-     "x": 50,
-     "y": 10
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -743,9 +734,16 @@
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Đại nhân đừng giận! Thôi đại nhân chỉ định đưa sư tỷ ra Bến Tây thôi!",
+     "text": "Sư tỷ chỉ sai đệ xem đại nhân gặp ai thôi!",
      "x": 50,
      "y": 10
+    },
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Còn Thôi đại nhân định đưa sư tỷ ra Bến Tây... ơ.",
+     "x": 50,
+     "y": 20
     }
    ],
    "sfx": [
@@ -837,9 +835,16 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Chàng bán tranh, giờ lại nghi người giúp thiếp?",
+     "text": "Chứng cứ đâu?",
      "x": 85,
      "y": 86
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "...Chưa có.",
+     "x": 50,
+     "y": 10
     }
    ],
    "sfx": [],

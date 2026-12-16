@@ -151,22 +151,7 @@
    "action_en": "TIEN looks straight up at the PAWNSHOP OWNER (fat man in a brown silk cap) behind the bars",
    "background_en": "a dim pawnshop: a very tall dark counter with wooden bars, the shopkeeper's high window, shelves of pawned boxes and scroll cases behind, a hanging oil lamp",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Ta chỉ hỏi gần đây có ai mang tranh tới cầm không.",
-     "x": 35,
-     "y": 86
-    },
-    {
-     "who": "chuhieu",
-     "type": "say",
-     "text": "Không có. Mời về.",
-     "x": 65,
-     "y": 12
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -392,7 +377,7 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Bạn? Nhà họ Bùi không cho đàn bà kết bạn ngoài phủ.",
+     "text": "Bạn? ...Chép cho xong. Ta chưa nghe thấy gì.",
      "x": 65,
      "y": 12
     }
@@ -443,22 +428,7 @@
    "action_en": "TIEN stands in front of DIEN's desk piled with case files tied in red string; he looks up from a file",
    "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Cho thiếp bóc lớp trong của Bến Xuân.",
-     "x": 70,
-     "y": 10
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Lý do.",
-     "x": 30,
-     "y": 86
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -487,16 +457,23 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Cha thiếp bồi nó mười lăm năm trước, giấu một mảnh giấy ở lớp trong cùng.",
+     "text": "Cho thiếp bóc lớp trong của Bến Xuân.",
      "x": 50,
      "y": 10
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Cha dặn: ai bảo tranh giả, cứ bóc ra.",
+     "text": "Cha thiếp bồi nó mười lăm năm trước, giấu một mảnh giấy ở lớp trong cùng.",
      "x": 50,
      "y": 86
+    },
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Cha dặn: ai bảo tranh giả, cứ bóc ra.",
+     "x": 50,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -653,7 +630,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Thiếp cũng chưa từng hiểu chàng, mà vẫn lấy chàng.",
+     "text": "Một năm chàng ngồi cách thiếp ba thước. Thiếp nên tin ai?",
      "x": 60,
      "y": 86
     }
@@ -784,7 +761,7 @@
     {
      "who": "laogiay",
      "type": "say",
-     "text": "Người ấy vừa gửi thư cho phu nhân đây.",
+     "text": "Thư của Nhạn đây, phu nhân.",
      "x": 50,
      "y": 10
     }
@@ -798,79 +775,72 @@
   {
    "id": "ch03-p21",
    "mood": "A",
-   "place": "cua-sau",
-   "scene_tint": "night blue with a yellow lantern",
-   "shot": "medium two-shot",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "hac",
-     "version": "default",
-     "position": "mid",
-     "expression": "friendly smile"
-    },
-    {
-     "id": "tien",
-     "version": "default",
-     "position": "mid",
-     "expression": "surprised, letter in hand"
-    }
-   ],
-   "action_en": "THOI appears in the lane holding a small lantern, fur stole around his neck; TIEN turns with the pale green letter still in her hand",
-   "background_en": "a small wooden back gate in a high white wall with grey tiles, a narrow lane outside, a stool for the gatekeeper",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Phu nhân. Tại hạ tới thăm Diễn đệ, đi lạc ra cửa sau.",
-     "x": 30,
-     "y": 10
-    },
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Thôi đại nhân.",
-     "x": 70,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "21"
-  },
-  {
-   "id": "ch03-p22",
-   "mood": "A",
-   "place": "cua-sau",
-   "scene_tint": "night blue with a yellow lantern",
-   "shot": "over-the-shoulder close shot",
+   "place": "le-vien",
+   "scene_tint": "pale moonlight blue with white pear blossoms",
+   "shot": "medium shot through the covered walkway",
    "group_with": null,
    "cast": [
     {
      "id": "tien",
      "version": "default",
      "position": "fg",
-     "expression": "-"
+     "expression": "surprised"
     },
     {
      "id": "hac",
      "version": "default",
+     "position": "mid",
+     "expression": "courteous"
+    },
+    {
+     "id": "dien",
+     "version": "default",
      "position": "bg",
-     "expression": "walking away"
+     "expression": "still"
     }
    ],
-   "action_en": "TIEN opens the letter with the red goose seal; in the background THOI walks away down the lane, his lantern growing small",
-   "background_en": "a small wooden back gate in a high white wall with grey tiles, a narrow lane outside, a stool for the gatekeeper",
+   "action_en": "TIEN walks back through the lantern-lit walkway with the pale green letter in her hand; in the open hall beyond, THOI sits drinking tea with DIEN and rises to bow to her",
+   "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Phu nhân. Tại hạ tới thăm Diễn đệ từ chập tối.",
+     "x": 70,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "21b"
+  },
+  {
+   "id": "ch03-p22",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
+   "shot": "medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "focused"
+    }
+   ],
+   "action_en": "TIEN at her lattice window opens the letter with the red goose seal; across the courtyard, through the lit hall doors, THOI and DIEN are still seated over tea",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
    "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "22"
+   "image": "22b"
   },
   {
    "id": "ch03-p23",

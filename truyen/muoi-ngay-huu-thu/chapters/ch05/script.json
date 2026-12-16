@@ -98,30 +98,23 @@
      "expression": "cold"
     }
    ],
-   "action_en": "PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin bows low beside DIEN (crimson official robe, black winged hat) on the misty riverbank, hands folded in his grey sleeves, not meeting his eyes",
+   "action_en": "PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin bows low beside DIEN (crimson official robe, black winged hat) on the misty riverbank, not meeting his eyes; DIEN's gaze has dropped to the hem of PHUC's grey tunic, soaked dark with fresh river mud",
    "background_en": "a muddy riverbank under an arched stone bridge in morning mist, reeds, a few onlookers held back by constables",
    "technique": null,
    "dialogue": [
     {
      "who": "phuc",
      "type": "say",
-     "text": "Tối qua lão định tới am Tịnh Thủy, rồi kêu đau chân.",
+     "text": "Tối qua lão kêu đau chân, không tới am. Tiểu nhân thấy lão về nhà.",
      "x": 50,
      "y": 10
-    },
-    {
-     "who": "phuc",
-     "type": "say",
-     "text": "Tiểu nhân tận mắt thấy lão về nhà yên ổn.",
-     "x": 50,
-     "y": 20
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "02a"
+   "image": "02b"
   },
   {
    "id": "ch05-p03",
@@ -386,15 +379,7 @@
    "action_en": "reuse crop of ch05-p08: TIEN's face, doubt",
    "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "inner",
-     "text": "Ba nghìn lượng... Một bức ngự vật đáng bao nhiêu?",
-     "x": 50,
-     "y": 86
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -437,23 +422,16 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Tại hạ nghe chuyện lão bán giấy. Phu nhân đừng ở một mình.",
+     "text": "Đêm qua tại hạ chấm tranh ở Họa viện tới canh ba, sáng nay mới hay tin.",
      "x": 30,
      "y": 10
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Tại hạ sẽ tới Vạn Bảo hỏi lại.",
+     "text": "Phu nhân đừng ở một mình. Tại hạ sẽ tới Vạn Bảo hỏi lại.",
      "x": 32,
      "y": 20
-    },
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Đa tạ Thôi đại nhân.",
-     "x": 72,
-     "y": 86
     }
    ],
    "sfx": [],
@@ -480,15 +458,7 @@
    "action_en": "alone at night, TIEN unfolds the crumpled cream divorce letter on her workbench next to a bowl of water and a wide brush",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "inner",
-     "text": "Đêm nào cũng vuốt, nó vẫn nhàu. Làm ẩm mới phẳng được.",
-     "x": 50,
-     "y": 86
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -539,15 +509,7 @@
    "action_en": "the damp corner of the cream sheet lifts and splits into two distinct thin layers",
    "background_en": "workbench",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "inner",
-     "text": "Hai lớp?",
-     "x": 50,
-     "y": 12
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -767,15 +729,7 @@
    "action_en": "THOI hurries in through the courtyard gate with a lantern and a folded paper, coughing into his handkerchief; TIEN stops short",
    "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Phu nhân! Tại hạ vừa từ Vạn Bảo về.",
-     "x": 65,
-     "y": 10
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -810,7 +764,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Chủ hiệu chịu khai rồi. Người mang Bến Xuân tới cầm để lại tờ này.",
+     "text": "Chủ hiệu Vạn Bảo khai rồi. Người cầm Bến Xuân để lại tờ này.",
      "x": 35,
      "y": 10
     }

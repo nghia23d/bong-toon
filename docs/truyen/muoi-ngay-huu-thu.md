@@ -36,30 +36,30 @@ Chi tiết chuỗi nhân quả, bảng giả thuyết từng chương, bảng ma
 - Ngự vật vào cung phải qua giám họa xem; lời giám họa định thật giả, chỉ Thượng cung đè được. Mất/hư ngự vật: chủ nhà chịu tội; người trong nhà dính tới vật bị giải về phủ Kinh Triệu tra hỏi (chưa phải buộc tội).
 - Hưu thư thành vào giờ Dậu ngày thứ mười; vợ chờ hưu do chồng giữ trong phủ, không ai được giải đi; thư thành thì vợ không còn là người nhà, không bị liên lụy. Chồng tự tay xé trước hạn thì hủy. Diễn không buộc tội vợ, chỉ nói "ta hưu nàng".
 - Tự ý bóc ngự vật là tội chết, trừ khi người của cung cho phép.
-- Thư Nhạn đóng dấu con nhạn, thơm mùi thuốc ho lê chưng của Thôi (khăn tay Thôi đưa ở ch2 cùng mùi). Tiên không bao giờ viết cho Nhạn về mảnh giấy của cha, hộp son, đêm Diễn cầm đèn.
+- Thư Nhạn đóng dấu con nhạn, thơm hoa lê (Thôi cố ý ướp để Tiên nghĩ tới viện của Diễn); Thôi uống thuốc ho thảo dược đen, nét bút nghiêng phải (bản đồ ch6 = thư Nhạn, ch8). Tiên không bao giờ viết cho Nhạn về mảnh giấy của cha, hộp son, đêm Diễn cầm đèn.
 - Son ấn Tiên làm cho Diễn không phai trong nước; Diễn chỉ dùng hộp này; ấn trên tờ cầm đồ giả thì loang. Thôi giữ tờ cầm đồ tới ch10.
 - Mỗi chương một ngày, đêm tính vào ngày trước nó. Thượng cung tới giờ Ngọ ngày thứ mười.
 
 ## Chương
 
-| Số | Tên | Khung | Ảnh mới cần vẽ | Reuse | Khung không thoại | Ảnh đã vẽ |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | Hưu thư trong tiệc | 25 | 21 | 4 | 8 | 0 |
-| 2 | Mùi lê | 25 | 21 | 4 | 10 | 0 |
-| 3 | Hiệu cầm đồ Vạn Bảo | 25 | 21 | 4 | 10 | 0 |
-| 4 | Ngăn kéo thứ ba | 25 | 21 | 4 | 10 | 0 |
-| 5 | Lớp giấy thứ hai | 24 | 21 | 3 | 9 | 0 |
-| 6 | Con dấu | 25 | 22 | 3 | 7 | 0 |
-| 7 | Tờ tự thú | 24 | 19 | 5 | 7 | 0 |
-| 8 | Bến Tây | 25 | 21 | 4 | 9 | 0 |
-| 9 | Người viết thư | 25 | 21 | 4 | 6 | 0 |
-| 10 | Ngày thứ mười | 25 | 21 | 4 | 6 | 0 |
+| Số | Tên | Khung | Ảnh mới cần vẽ | Reuse | Khung không chữ | Khung chỉ lời dẫn | Ảnh đã vẽ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Hưu thư trong tiệc | 25 | 21 | 4 | 5 | 5 | 0 |
+| 2 | Mùi lê | 24 | 20 | 4 | 9 | 4 | 0 |
+| 3 | Hiệu cầm đồ Vạn Bảo | 25 | 21 | 4 | 7 | 5 | 0 |
+| 4 | Ngăn kéo thứ ba | 25 | 21 | 4 | 10 | 3 | 0 |
+| 5 | Lớp giấy thứ hai | 24 | 21 | 3 | 10 | 3 | 0 |
+| 6 | Con dấu | 25 | 22 | 3 | 7 | 2 | 0 |
+| 7 | Tờ tự thú | 24 | 19 | 5 | 8 | 1 | 0 |
+| 8 | Bến Tây | 25 | 21 | 4 | 10 | 2 | 0 |
+| 9 | Người viết thư | 25 | 22 | 3 | 7 | 1 | 0 |
+| 10 | Ngày thứ mười | 25 | 20 | 5 | 4 | 4 | 0 |
 
-Tổng: 248 khung, 209 ảnh mới, 39 khung `reuse` (16%; mỗi ảnh nguồn dùng lại 1 lần, không 2 reuse liền nhau, chỉ 1 reuse chéo chương là hồi tưởng ch8 ← `ch04-p07a`), 82 khung không thoại (33%; ch9, ch10 còn 24% vì là chương đối chất).
+Tổng: 247 khung, 208 ảnh mới, 39 khung `reuse` (16%; mỗi ảnh nguồn dùng lại 1 lần, không 2 reuse liền nhau, chỉ 1 reuse chéo chương là hồi tưởng ch8 ← `ch04-p07a`). Khung không chữ (không bong bóng nào): 77 (31%); thêm 30 khung chỉ có lời dẫn → 107 khung không thoại (43%). (Số "82/33%" ghi trước đây là đếm cả khung chỉ lời dẫn, đã sửa.)
 
-Sửa 16/12 (đổi cảnh thì đổi tên ảnh, chưa ảnh nào được vẽ): thêm 23 khung (`ch01-p14a, p18a`, `ch02-p11a, p11b`, `ch03-p14a, p18a`, `ch04-p07a, p21a`, `ch05-p02a`, `ch06-p02a, p03b, p09a`, `ch07-p06a, p06b, p18a`, `ch08-p02a, p17a`, `ch09-p06a, p22a, p23a`, `ch10-p05a, p16a, p17a`); bỏ 9 khung (`ch01-p15, p20`, `ch06-p12`, `ch07-p03`, `ch09-p07, p13`, `ch10-p02, p10, p14`); đổi tên ảnh 18 khung (`ch01 07b`, `ch03 20b`, `ch06 01b 03a 04b 05b 23b`, `ch08 19b`, `ch09 09b 12b 22b`, `ch10 01b 03b 04b 05b 07b 09b 16b`); `ch06-p15` từ reuse thành ảnh mới `15b`.
+Sửa vòng 5 so với commit trước (chưa ảnh nào được vẽ): thêm `ch09-p23c` (ảnh `23c`, mắt Phúc rình), `ch09-p14a`, `ch10-p01a` (reuse); bỏ `ch02-p11a`, `ch10-p09`, `ch09-p10`, `ch09-p16` (2 cái sau là reuse); đổi tên ảnh `ch02 06b`, `ch03 21b 22b`, `ch05 02b`, `ch06 16b`, `ch07 11b`, `ch08 19c 20b`, `ch09 14b 23b`; `ch09-p09`, `ch09-p12` trở lại ảnh gốc `09`, `12`. Tổng ảnh mới 209 → 208.
 
-## Chấm điểm (Codex CLI, chỉ đọc; Claude tự chấm trước từ vòng 2)
+## Chấm điểm (vòng 0–3 Codex CLI; từ vòng 4 agent Claude mới chấm, Codex chỉ vẽ; Claude tự chấm trước từ vòng 2)
 
 | Vòng | Thoại | Logic | Ấn tượng | Twist | Dễ hiểu | Claude tự chấm (thoại/logic/ấn tượng/twist/dễ hiểu) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -67,14 +67,14 @@ Sửa 16/12 (đổi cảnh thì đổi tên ảnh, chưa ảnh nào được v�
 | 1 | 7,5 | 6 | 7,5 | 7 | 7 | (chưa tự chấm) |
 | 2 | 8 | 7,4 | 8,2 | 8 | 8,5 | 8 / 8 / 8 / 7,5 / 8 |
 | 3 | hết credit | hết credit | hết credit | hết credit | 8 | 8,5 / 8,3 / 8,3 / 8 / 8,7 |
+| 4 (agent Claude mới chấm, `v4/kq-claude.txt`) | 8,0 | 7,8 | 8,3 | 7,6 | 8,2 | |
+| 5 (chưa chấm) | | | | | | 8,7 / 8,8 / 8,6 / 8,6 / 8,8 |
 
-Log: `logs/cham-muoi-ngay-huu-thu/v1..v3/kq-*.txt`. Sau vòng 3 đã sửa theo 7 góp ý "đọc như người mới" nhưng chưa chấm lại.
+Log: `logs/cham-muoi-ngay-huu-thu/v1..v4/`.
 
-Còn thiếu để vượt 9 (theo góp ý vòng 2–3):
-- Logic: Codex muốn mọi luật dùng để phá án nói ra trên trang (đã thêm phần lớn ở vòng 3, chưa được chấm lại); còn treo: Diễn để Phúc theo lão bán giấy mà không kiểm chứng; ch8 Tiên tự bóc thứ tưởng là ngự vật chưa ai xử; cảnh xử án ch10 dồn nhiều chứng cứ một lượt.
-- Twist: người đọc tinh nghi Thôi từ ch2–4 (động cơ em trai, thư chỉ đúng ngăn kéo); có thể thêm một chứng cứ ngoại phạm giả cho Thôi đêm lão bán giấy chết.
-- Ấn tượng: ch3–7 vẫn là nhịp "thêm một vật chứng chống chồng"; nên cho mỗi lần đối chất đổi hẳn quan hệ hoặc chiến lược.
-- Nhịp hình: 33% khung không thoại (mục tiêu ~40%); ch9, ch10 nhiều lời vì phải giải thích luật trên trang.
+Vòng 5 đã sửa theo `v4/kq-claude.txt`: mùi lê tách khỏi Thôi (hắn cố ý ướp thư hoa lê; thuốc ho của hắn là thuốc đen), ngoại phạm giả cho Thôi (ch3 ngồi với Diễn lúc thư tới, ch5 chấm tranh tới canh ba), bỏ dòng nghi phèn chua ở ch1, manh mối mới là nét bút (bản đồ ch6 = thư Nhạn); Thượng cung coi giữ bức tranh nói từ ch1; Diễn nghi Phúc vì gấu áo dính bùn (thấy ở ch5, nói ở ch9), áy náy "Lão chết vì ta"; Diễn chặn Thôi mang bức giả đi; cảnh đổi tranh và Phúc rình có khung hình ở ch9; Thượng cung hỏi Tiên đã bóc bức nào; mẹ chồng bao che ở ch3; chứng cứ ch10 tách ra, nhiều khung không lời.
+
+Còn có thể chưa đạt 9: tỷ lệ khung không chữ 31% (mục tiêu ~40%); ch9–10 vẫn nhiều lời nhất; ch3–7 mới đổi được quan hệ ở ch3 (mẹ chồng), ch6 ("Chứng cứ đâu?" – "...Chưa có."), ch7 (cửa sổ).
 
 ## File dữ liệu
 - `truyen/muoi-ngay-huu-thu/truyen.json` (slug, gói, `main: tien`, vai phụ), `world.json` (nơi chốn, đồ vật, luật), `glossary.json`.

@@ -112,9 +112,16 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Phải, ta là Nhạn. Bốn mươi bảy lá thư, nàng đã kể ta nghe biết bao chuyện.",
+     "text": "Phải, ta là Nhạn.",
      "x": 50,
      "y": 86
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Thư ta ướp hoa lê, để nàng nhớ tới cây lê bên viện hắn.",
+     "x": 50,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -231,7 +238,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Từ đó, bức giả nào ta làm cũng đóng dấu của nó.",
+     "text": "Thư thì ta viết thật lòng. Tranh thì không.",
      "x": 50,
      "y": 86
     }
@@ -285,22 +292,7 @@
    "action_en": "THOI looks down at the rolled scroll in his hands",
    "background_en": "soft dark",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Có những lá thư ta viết thật lòng.",
-     "x": 50,
-     "y": 10
-    },
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Còn tranh thì không.",
-     "x": 50,
-     "y": 86
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -311,102 +303,48 @@
    "id": "ch09-p09",
    "mood": "A",
    "place": "thu-phong",
-   "scene_tint": "dim amber candlelight in dark wood",
+   "scene_tint": "deep night blue with one orange lantern",
    "shot": "medium shot",
    "group_with": null,
    "cast": [
     {
      "id": "hac",
      "version": "default",
-     "position": "fg",
-     "expression": "calm"
-    },
-    {
-     "id": "tien",
-     "version": "dem",
-     "position": "bg",
-     "expression": "rigid"
+     "position": "mid",
+     "expression": "rising, rolling the scroll"
     }
    ],
-   "action_en": "THOI stands and pushes the rolled forged scroll across DIEN's desk toward TIEN, calm, hand warmer in his other hand",
+   "action_en": "THOI stands and tucks the forged scroll under his arm, calm",
    "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
    "technique": null,
    "dialogue": [
     {
      "who": "hac",
      "type": "say",
-     "text": "Ngày thứ mười nàng trình bức này, nói Bùi Diễn bán tranh. Nàng sạch tội.",
-     "x": 30,
+     "text": "Ngày thứ mười, lời giám họa của ta và tờ cầm đồ. Bùi Diễn chết.",
+     "x": 45,
      "y": 10
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Không trình, ta vẫn nói bức trong phủ là giả, trình tờ cầm đồ. Hắn vẫn chết.",
-     "x": 30,
-     "y": 20
+     "text": "Đêm tiệc, nàng mà vào ngục Kinh Triệu, người của ta đã ép nàng khai tên hắn.",
+     "x": 50,
+     "y": 86
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Tờ hưu thư phá kế ấy. Hắn tính giỏi thật.",
+     "x": 50,
+     "y": 10
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "09b"
-  },
-  {
-   "id": "ch09-p10",
-   "mood": "A",
-   "place": "thu-phong",
-   "scene_tint": "dim amber candlelight in dark wood",
-   "shot": "reuse crop",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "hac",
-     "version": "default",
-     "position": "fg",
-     "expression": "smiling kindly"
-    }
-   ],
-   "action_en": "reuse crop of ch09-p09: THOI smiling kindly",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Đêm tiệc, nàng mà vào ngục Kinh Triệu, người của ta đã ép nàng khai tên hắn.",
-     "x": 50,
-     "y": 10
-    },
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Tờ hưu thư phá kế của ta. Hắn tính giỏi thật.",
-     "x": 50,
-     "y": 20
-    },
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Còn tố ta? Nàng vừa tự ý bóc thứ nàng tưởng là ngự vật. Ai tin nàng?",
-     "x": 50,
-     "y": 84
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": {
-    "from": "ch09-p09",
-    "crop": [
-     10,
-     5,
-     55,
-     65
-    ]
-   },
-   "image": null
+   "image": "09"
   },
   {
    "id": "ch09-p11",
@@ -445,63 +383,63 @@
    "id": "ch09-p12",
    "mood": "A",
    "place": "thu-phong",
-   "scene_tint": "dim amber candlelight in dark wood",
-   "shot": "medium shot",
+   "scene_tint": "deep night blue with one orange lantern",
+   "shot": "medium shot, he walks past her",
    "group_with": null,
    "cast": [
     {
      "id": "hac",
      "version": "default",
      "position": "mid",
-     "expression": "serene"
+     "expression": "walking out"
     },
     {
      "id": "tien",
      "version": "dem",
-     "position": "fg",
-     "expression": "still"
+     "position": "mid",
+     "expression": "frozen"
     }
    ],
-   "action_en": "THOI walks past TIEN toward the door with only his lantern, leaving the forged scroll on the desk; his fur stole brushes her shoulder; she does not move",
+   "action_en": "THOI walks past TIEN toward the door with the scroll, his fur stole brushing her shoulder; she does not move",
    "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
    "technique": null,
    "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
-   "gap_after": "long",
+   "gap_after": "short",
    "reuse": null,
-   "image": "12b"
+   "image": "12"
   },
   {
    "id": "ch09-p14",
    "mood": "A",
    "place": "thu-phong",
-   "scene_tint": "deep night blue, cold",
-   "shot": "medium shot, a rear door slides open",
+   "scene_tint": "dim amber candlelight in dark wood",
+   "shot": "medium shot from behind THOI",
    "group_with": null,
    "cast": [
     {
      "id": "dien",
      "version": "default",
      "position": "mid",
-     "expression": "steady, damp with river mist"
+     "expression": "cold"
     },
     {
-     "id": "tien",
-     "version": "dem",
+     "id": "hac",
+     "version": "default",
      "position": "fg",
-     "expression": "turning"
+     "expression": "halted"
     }
    ],
-   "action_en": "a rear door of the study slides open: DIEN stands there, his black robe damp with river mist, dock mud on his boots",
+   "action_en": "the study door slides open in front of THOI: DIEN stands in the doorway blocking it, black robe damp with river mist, dock mud on his boots; THOI stops with the forged scroll under his arm",
    "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
    "technique": null,
    "dialogue": [
     {
      "who": "dien",
      "type": "say",
-     "text": "Ta nghe hết rồi.",
-     "x": 35,
+     "text": "Để bức tranh lại.",
+     "x": 30,
      "y": 10
     }
    ],
@@ -509,7 +447,48 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "14"
+   "image": "14b"
+  },
+  {
+   "id": "ch09-p14a",
+   "mood": "A",
+   "place": "thu-phong",
+   "scene_tint": "dim amber candlelight in dark wood",
+   "shot": "reuse crop",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": "amused"
+    }
+   ],
+   "action_en": "reuse crop of ch09-p14: THOI setting the scroll down on the desk with a thin smile",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Giữ đi, Diễn đệ. Lời vợ chồng ngươi, ai tin?",
+     "x": 50,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch09-p14",
+    "crop": [
+     45,
+     10,
+     50,
+     70
+    ]
+   },
+   "image": null
   },
   {
    "id": "ch09-p15",
@@ -540,16 +519,9 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Chỉ vợ chồng ta nghe. Hắn sẽ bảo ta vu cho hắn.",
+     "text": "Chỉ vợ chồng ta nghe. Hắn sẽ chối.",
      "x": 50,
      "y": 10
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Người của ta đang theo hắn.",
-     "x": 50,
-     "y": 20
     }
    ],
    "sfx": [],
@@ -557,54 +529,6 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "15"
-  },
-  {
-   "id": "ch09-p16",
-   "mood": "A",
-   "place": "thu-phong",
-   "scene_tint": "deep night blue, cold",
-   "shot": "crop of ch09-p14",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "dien",
-     "version": "default",
-     "position": "fg",
-     "expression": "quiet, precise"
-    }
-   ],
-   "action_en": "reuse crop of ch09-p14: DIEN in the doorway",
-   "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Chàng biết từ bao giờ?",
-     "x": 50,
-     "y": 10
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Dấu nhạn, hai năm. Thư của nàng, một tháng.",
-     "x": 50,
-     "y": 20
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": {
-    "from": "ch09-p14",
-    "crop": [
-     10,
-     0,
-     60,
-     65
-    ]
-   },
-   "image": null
   },
   {
    "id": "ch09-p17",
@@ -624,29 +548,7 @@
    "action_en": "DIEN lowers his eyes",
    "background_en": "dark",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Đêm ấy lão hẹn chỉ mặt người nhận thư.",
-     "x": 50,
-     "y": 10
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Ta sai Phúc theo. Lão không tới am.",
-     "x": 50,
-     "y": 86
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Phúc báo lão về nhà bình yên.",
-     "x": 50,
-     "y": 10
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -677,7 +579,22 @@
    "action_en": "TIEN looks up at DIEN, tears falling",
    "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Chàng để thiếp làm mồi. Cả lão bán giấy nữa.",
+     "x": 30,
+     "y": 86
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Ta đi sau nàng từng bước.",
+     "x": 70,
+     "y": 10
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -704,25 +621,18 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "tien",
+     "who": "dien",
      "type": "say",
-     "text": "Sao chàng không nói với thiếp?",
+     "text": "Lão thì ta không theo kịp. Lão chết vì ta.",
      "x": 50,
      "y": 10
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Nàng không biết nói dối.",
+     "text": "Phúc nói lão về nhà. Gấu áo hắn dính bùn sông.",
      "x": 50,
      "y": 86
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Hôm qua nàng bảo không đi Bến Tây. Tai đỏ cả lên.",
-     "x": 50,
-     "y": 20
     }
    ],
    "sfx": [],
@@ -753,21 +663,21 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Chàng để thiếp làm mồi.",
+     "text": "Sao chàng không nói với thiếp?",
      "x": 45,
      "y": 10
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Người của ta canh tường, canh kho.",
+     "text": "Nàng không biết nói dối.",
      "x": 85,
      "y": 86
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Ta đi sau nàng từng bước.",
+     "text": "Hôm qua nàng bảo không đi. Tai đỏ cả lên.",
      "x": 50,
      "y": 10
     }
@@ -821,14 +731,14 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Chưa. Mai chưa chứng minh được tranh thật, ta chịu tội.",
+     "text": "Chưa. Mai tranh chưa rõ thật giả, ta chịu tội.",
      "x": 30,
      "y": 20
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Hưu thư giữ nàng ngoài vụ này. Tội, ta nhận một mình.",
+     "text": "Hưu thư giữ nàng ngoài vụ này.",
      "x": 30,
      "y": 86
     }
@@ -981,7 +891,7 @@
    "mood": "A",
    "place": "tu-duong",
    "scene_tint": "smoky dim gold",
-   "shot": "wide shot, very dark",
+   "shot": "medium shot, late afternoon light",
    "group_with": null,
    "cast": [
     {
@@ -991,23 +901,33 @@
      "expression": "unreadable"
     }
    ],
-   "action_en": "deep night in the ancestral hall: DIEN stands alone before the empty display niche, a long dark scroll box under his arm, a single incense stick glowing",
+   "action_en": "late afternoon in the ancestral hall: DIEN alone rolls the BEN XUAN scroll from the niche into the long dark box with the pear-blossom crest; on the altar table beside him lies a second, identical scroll",
    "background_en": "a quiet ancestral hall: black ancestor tablets on a tiered altar, incense smoke, and on the side wall the hanging scroll painting of a spring river ferry inside a glass-less wooden display niche",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Canh hai.",
-     "x": 50,
-     "y": 2
-    }
-   ],
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "23b"
+  },
+  {
+   "id": "ch09-p23c",
+   "mood": "A",
+   "place": "tu-duong",
+   "scene_tint": "smoky dim gold",
+   "shot": "close-up through a door crack, night",
+   "group_with": null,
+   "cast": [],
+   "action_en": "night: through the crack of the ancestral hall door, one eye of PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin peers in; inside, a spring river scroll hangs in the niche in the dim incense glow; a small knife glints in his grey sleeve",
+   "background_en": "dark wooden door, thin strip of incense light",
+   "technique": null,
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "23a"
+   "image": "23c"
   },
   {
    "id": "ch09-p24",

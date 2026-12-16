@@ -38,23 +38,9 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Góc này thiếu mảnh ta bóc. Đây là bức của Thôi Vân Hạc!",
+     "text": "Góc này thiếu mảnh ta đã bóc. Đây là bức giả!",
      "x": 30,
      "y": 10
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Chiều qua ta đổi tranh, rồi để Phúc nghe chuyện bóc.",
-     "x": 70,
-     "y": 20
-    },
-    {
-     "who": "linh",
-     "type": "say",
-     "text": "Bẩm, Phúc bị bắt ngay lúc rạch. Từ đường đã khóa, không ai ra khỏi phủ.",
-     "x": 50,
-     "y": 84
     }
    ],
    "sfx": [],
@@ -62,6 +48,54 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "01b"
+  },
+  {
+   "id": "ch10-p01a",
+   "mood": "A",
+   "place": "tu-duong",
+   "scene_tint": "smoky dim gold",
+   "shot": "reuse crop",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "fg",
+     "expression": "calm"
+    }
+   ],
+   "action_en": "reuse crop of ch10-p01: DIEN with the bound PHUC kneeling between the constables",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Chiều qua ta đổi tranh, rồi để Phúc nghe chuyện bóc.",
+     "x": 50,
+     "y": 10
+    },
+    {
+     "who": "linh",
+     "type": "say",
+     "text": "Bẩm, bắt được lúc hắn đang rạch. Từ đường đã khóa.",
+     "x": 50,
+     "y": 20
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch10-p01",
+    "crop": [
+     40,
+     15,
+     60,
+     80
+    ]
+   },
+   "image": null
   },
   {
    "id": "ch10-p04",
@@ -419,7 +453,7 @@
      "expression": "resolute"
     }
    ],
-   "action_en": "TIEN kneels on one knee before the head of the hall with the bamboo spatula in her hand; above her, SENIOR PALACE MATRON HA, an elderly court lady about 65, small and very straight-backed, silver hair in a formal bun with plain jade pins, dark green palace robe embroidered with pale clouds, calm sharp eyes gives a slow nod",
+   "action_en": "TIEN kneels on one knee before the head of the hall with the bamboo spatula in her hand; above her, SENIOR PALACE MATRON HA, an elderly court lady about 65, small and very straight-backed, silver hair in a formal bun with plain jade pins, dark green palace robe embroidered with pale clouds, calm sharp eyes looks down, measuring her",
    "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
    "technique": null,
    "dialogue": [
@@ -433,9 +467,16 @@
     {
      "who": "thuongcung",
      "type": "say",
-     "text": "Cho phép.",
+     "text": "Đêm trước cô đã bóc một bức. Bức nào?",
      "x": 50,
      "y": 20
+    },
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Bức giả của Thôi Vân Hạc. Tranh nhà vua, ta chưa chạm.",
+     "x": 50,
+     "y": 84
     }
    ],
    "sfx": [],
@@ -466,16 +507,9 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lớp trong cùng: mảnh giấy Khúc Mặc giấu mười lăm năm trước.",
+     "text": "Thượng cung gật đầu. Lớp trong cùng: mảnh giấy Khúc Mặc giấu mười lăm năm trước.",
      "x": 50,
      "y": 2
-    },
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Hồ cũ phủ kín mảnh giấy, liền với lõi tranh. Hồ khô rồi, không ai nhét vào được.",
-     "x": 50,
-     "y": 10
     }
    ],
    "sfx": [],
@@ -506,7 +540,7 @@
     {
      "who": "thuongcung",
      "type": "say",
-     "text": "Năm ấy ta coi giữ bức tranh này. Hồ phủ liền từ đó.",
+     "text": "Mảnh giấy nằm trong hồ cũ, không ai thêm vào sau.",
      "x": 40,
      "y": 86
     },
@@ -560,23 +594,9 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Phúc bị bắt tại chỗ. Từ đường khóa kín.",
+     "text": "Ba đường. Sao huynh biết?",
      "x": 30,
      "y": 10
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Ba đường, sao huynh biết?",
-     "x": 30,
-     "y": 20
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Bức bị rạch là bức giả của huynh.",
-     "x": 30,
-     "y": 84
     }
    ],
    "sfx": [],
@@ -600,76 +620,15 @@
      "expression": "-"
     }
    ],
-   "action_en": "TIEN lifts the bottom corner of the slashed forged scroll, showing a tiny empty notch, and fits into it a sliver of paper with a red goose seal taken from her hair; it matches perfectly",
+   "action_en": "TIEN lifts the bottom corner of the slashed forged scroll, showing a tiny empty notch, and fits into it a sliver of paper with a red goose seal taken from her hair; it matches perfectly; THOI watches, his smile gone",
    "background_en": "paper corner",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Mảnh dấu nhạn này, ta bóc từ bức ấy. Khớp từng sợi giấy.",
-     "x": 50,
-     "y": 10
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
    "image": "08"
-  },
-  {
-   "id": "ch10-p09",
-   "mood": "A",
-   "place": "sanh-tiec",
-   "scene_tint": "bright white noon light through lattice doors",
-   "shot": "medium two-shot",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "dien",
-     "version": "quan",
-     "position": "mid",
-     "expression": "laying out a case file"
-    },
-    {
-     "id": "tien",
-     "version": "tho",
-     "position": "mid",
-     "expression": "laying out letters"
-    }
-   ],
-   "action_en": "DIEN lays an old case file showing tiny goose marks on forged deeds and a small worn goose seal stone on the table; beside them TIEN fans out a stack of pale green letters with red goose wax seals",
-   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Văn tự giả vụ Thôi Nhạn. Cùng dấu nhạn.",
-     "x": 30,
-     "y": 10
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Phúc khai đêm qua. Khám phòng huynh, được con dấu này.",
-     "x": 30,
-     "y": 10
-    },
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Thư Nhạn gửi ta suốt một năm. Cùng dấu nhạn.",
-     "x": 70,
-     "y": 20
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "09b"
   },
   {
    "id": "ch10-p15",
@@ -700,16 +659,9 @@
     {
      "who": "phuc",
      "type": "say",
-     "text": "Lão bán giấy... cũng là tiểu nhân giết, theo lệnh ngài ấy.",
+     "text": "Lão bán giấy cũng là tiểu nhân giết, theo lệnh ngài ấy.",
      "x": 50,
      "y": 20
-    },
-    {
-     "who": "phuc",
-     "type": "say",
-     "text": "Chuyện đại nhân chép thư, tiểu nhân cũng báo ngài ấy.",
-     "x": 50,
-     "y": 84
     }
    ],
    "sfx": [
