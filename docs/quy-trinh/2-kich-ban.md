@@ -2,6 +2,21 @@
 
 Đọc khi: viết hoặc sửa dàn ý, kịch bản, lời thoại. Quy tắc riêng của thể loại (xưng hô, từ ngữ, SFX) nằm trong file `docs/the-loai/<gói>.md` của truyện. Đọc file đó cùng file này.
 
+## Viết một lần đạt (rút từ 8 vòng chấm truyện 3, 16/12/2026: điểm từ 6,8 lên 8,8)
+
+Làm đủ các bảng dưới trong `story/outline.md` **trước khi** viết khung. Mỗi mục là một lỗi đã tốn một vòng sửa.
+
+1. **Luật thế giới:** viết một câu luật trên trang (ai được gì, che khỏi cái gì, ai thi hành), dùng y một cách ở mọi chương. Truyện 3: hưu thư mâu thuẫn ở 6 chỗ.
+2. **Bảng giờ:** đơn vị giờ (giờ Ngọ/Dậu, canh), cách đếm ngày, đêm tính vào ngày nào, hạn chót. Câu nào nói giờ thì dò lại bảng.
+3. **Bảng "ai biết gì, lúc nào"** cho từng nhân vật chính, từng chương. Mọi câu thoại lộ thông tin phải khớp bảng. Câu chốt kiểu "Sao huynh biết?" chỉ đứng được khi chi tiết đó chỉ người trong cuộc biết.
+4. **Bảng vật chứng:** ai cầm vật gì ở từng khung (tờ thư bóc mấy lớp, cuộn tranh nằm đâu). Hai vật giống nhau thì ghi dấu nhận biết bằng hình (màu viền, hộp) vào `action_en` mọi khung có nó.
+5. **Phản diện ẩn:** không là người giúp duy nhất (thêm người giúp thứ hai), không tự khai ngoại phạm hay động cơ, không độc thoại kế hoạch. Lộ bằng một câu lỡ lời chỉ kẻ thủ ác mới biết. Có ít nhất một hướng nghi giả sống tới gần cuối. Đồng phạm giấu mặt (tay áo, ánh đèn) tới lúc lật.
+6. **Nhân vật chính tự chứng minh:** mỗi chương một vòng đoán → thử → trả giá. Không giải bằng may mắn hay người khác trao đáp án.
+7. **Nhịp:** khoảng 32–40% khung không chữ. Cao trào dồn chứng cứ thì tách khung, cho hình nói. Nhân vật ít lời giữ ít lời (≤ 12 chữ một bong bóng), kể cả lúc giải thích. Một khung tối đa 2 người nói.
+8. **Câu chữ ký** gieo 2–3 lần trước lúc trả. Móc cuối truyện không được mâu thuẫn với lời giải vừa xong.
+9. **Cú lật bằng hình:** chi tiết lật (đường vá, nét chữ) phải được vẽ rõ ở khung gieo, đừng nói thêm inner làm lộ.
+10. **Quy trình rẻ:** tự soát theo 9 mục trên rồi mới đưa chấm. Người chấm là agent Claude mới, khắt khe (người viết tự chấm cao hơn khoảng 0,4). Mỗi vòng sửa dùng agent viết MỚI chỉ đọc danh sách sửa và chương cần sửa (rẻ hơn gọi lại agent cũ ôm ~500k token). Sửa một sự kiện thì dò mọi chỗ nhắc tới nó trong bản in thoại. Mỗi vòng chỉ lên ~0,2 thì dừng ở gần 9 rồi vẽ.
+
 ## Cấu trúc truyện
 
 1. Dàn ý cả bộ → arc → beat sheet từng chương → kịch bản từng khung (`story/outline.md` giữ ba tầng đầu).
