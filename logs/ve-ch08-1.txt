@@ -8,109 +8,71 @@ approval: never
 sandbox: workspace-write [workdir, /tmp, $TMPDIR]
 reasoning effort: none
 reasoning summaries: none
-session id: 01a27ad4-d450-7d53-91a6-2a48ceabbbb4
+session id: 01a27c6f-3cee-7073-a1fa-ae160a1f3dcf
 --------
 user
-You are the lead artist of an original murim webtoon. Draw 11 panels of chapter 8 ("Diều Tín"). Work inside the current directory.
+You are the lead artist of an original murim webtoon. Draw 6 panels of chapter 8 ("Diều Tín"). Work inside the current directory.
 For EACH panel below, in order: generate ONE high-quality portrait 2:3 image (1024x1536 or larger) with your image generation tool using that panel's full prompt, copy the result to the given path, then append "<panel number> ok" to chapters/ch08/out/done.txt. Retry a failed panel once, then move on. Do not skip panels, do not write other files, do not ask questions.
 
-ATTACHED IMAGES: the character sheets (characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly in every panel. style/anchor-A.png, anchor-B.png, anchor-C.png, anchor-D.png are APPROVED finished panels of THIS comic for moods A, B, C and D: match their line weight, shading, colour handling and level of detail exactly so every chapter looks like the same artist drew it. The remaining screenshots of published manhwa are the RENDERING TARGET only: copy their line, cel shading and face construction, never their characters, costumes or compositions; ignore their site UI and lettering.
+ATTACHED IMAGES: the character sheets (characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly in every panel. style/anchor-A.png, style/anchor-B.png, style/anchor-C.png, style/anchor-D.png are APPROVED finished panels of THIS comic for moods A, B, C, D: match their line weight, shading, colour handling and level of detail exactly so every chapter looks like the same artist drew it. The remaining screenshots of published comics are the RENDERING TARGET only: copy their line, cel shading and face construction, never their characters, costumes or compositions; ignore their site UI and lettering.
 Leave the top 12% and bottom 12% of each frame free of faces: speech bubbles are added there later by code.
 
 HOW TO BUILD EACH IMAGE PROMPT: send the image tool, in this order: the STYLE block, the MOOD text for that panel's mood, the panel's lines (Shot, Characters, Expression and action, Lighting, Background, Technique effect), the CLEAN line, then the AVOID block. Copy these blocks word for word every time.
 STYLE: Korean murim webtoon panel, modern digital manhwa style. Clean bold black digital lineart with tapered strokes and thicker outer contours. Cel coloring: flat base tones with hard-edged shadow shapes and solid black spot shadows in hair, eye sockets, under the chin and in deep cloth folds; soft gradients only for colored light overlays and hair sheen. Sharp angular faces, narrow eyes with a heavy upper lash line and small irises, minimal nose drawn with one line and a shadow shape, glossy lips with one sharp highlight. Hair in large clumps with sharp pointed tips, dark roots and crisp highlight bands. Fabric patterns such as brocade and florals applied as flat printed textures, not embossed embroidery. Rugged or older male faces get hatching lines and skin texture. Subtle film grain over the whole image. Dramatic crop designed for vertical scrolling.
-MOOD D: Wide shot or top-down high-angle view of the location. Clean perspective background with a simplified cel-shaded 3D-model look: carved wooden lattice windows with repeating geometric patterns, heavy curtains, wooden floors, lanterns. Warm practical lighting from lanterns or candles. Characters smaller and simply rendered.
-MOOD C: Soft bright pastel palette, warm backlight, sparkles and small light dots, gentle blush. Lighter shadows but linework stays crisp. Wink, soft smile or confident gaze.
 MOOD B: Bright saturated flat colors with minimal shading. Exaggerated simplified expressions: huge open mouth, side-eye, smug half-lidded eyes, sweat drops, anger marks. Background: radial speed lines or focus lines in one bright color such as pink, red or purple.
+MOOD C: Soft bright pastel palette, warm backlight, sparkles and small light dots, gentle blush. Lighter shadows but linework stays crisp. Wink, soft smile or confident gaze.
 MOOD A: High-contrast cinematic lighting from one colored key light, cold blue or warm orange, with a thin rim light. Deep black shadows, limited palette of 2-3 hues. Background: vertical light streaks, hand-drawn lightning, swirling silk ribbons or a dark gradient.
 CLEAN: Keep the image clean and readable: large simple shapes, only the details that matter, a simple uncluttered background; one clear focal point.
 AVOID: Avoid: painterly or semi-realistic rendering, soft airbrushed shading on skin, glossy plastic skin, glow haze over everything, gold trim and ornaments on every garment, embossed embroidery, evenly distributed detail, generic fantasy concept-art look, 3D render look on characters, stiff symmetrical standing pose, gray studio background, any text, letters, sound-effect lettering, speech bubbles, watermark or signature, gore, nudity.
 
-### Panel 01 → chapters/ch08/out/01.png · MOOD D
-Shot: wide, high angle.
-Characters: mid-ground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: on a stone lion plinth. | mid-ground: SAM: 25-year-old Vietnamese man, tall athletic build. Long dark-navy hair loose to the shoulders with one white streak falling over the RIGHT side of his face, sharp narrow arrogant eyes, thin smirk. Long plain navy outer robe over a black fitted inner tunic, with a flat-printed yellow zigzag lightning pattern only along the collar, black sash, black gloves, dark boots. Signature item: twin short sabres with yellow hilts crossed on his back. VERSION bang-tay: ch3-10: same, plus a white bandage wrapped around his LEFT forearm where the sleeve is torn. | mid-ground: KHOA: 24-year-old Vietnamese man, lean muscular build, light stubble. Messy black hair in a rough low topknot with a black cloth headband, calm half-lidded dark eyes. Sleeveless charcoal tunic, plain brown leather work apron with a flat-printed gear outline, dark trousers, worn boots. Ink tattoos of mechanism diagrams cover his whole LEFT arm. Signature item: an articulated bronze mechanical RIGHT forearm and hand with visible gears at the wrist..
-Expression and action: dawn in the great square on the peak facing the pagoda across a deep gap: VY addressing a crowd of grounded couriers and townsfolk clutching undelivered letters.
+### Panel 03 → chapters/ch08/out/01b.png · MOOD B
+Shot: medium, slight low angle.
+Characters: mid-ground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: deadpan..
+Expression and action: the portly old courier from the launch terrace (grey topknot, headband, drooping moustache, brown robe) shoulders out of the crowd and slaps a fat bundle of letters into VY's hands, scowling; VY deadpan.
 Lighting: follow the mood. Scene tint over everything: clear morning gold.
-Background: stone square on a cliff edge, the black pagoda across the gap, its ninth storey above a ring of storm cloud.
+Background: crowd in the square, stone lions, the pagoda far behind.
 
-### Panel 02 → chapters/ch08/out/02.png · MOOD C
-Shot: wide.
-Characters: mid-ground: BA TU: 68-year-old Vietnamese woman, straight proud posture. Silver hair in one long thick braid over her shoulder, deep-set piercing eyes, lined face drawn with a few hatching lines, a pale old scar across her LEFT cheek. Plain dark indigo cross-collar robe with rolled sleeves and a black sash. Signature items: a long thin bronze tobacco pipe, and a plain bronze mechanical LEFT leg below the knee. Expression: directing with her pipe..
-Expression and action: hundreds of hands pasting letters and envelopes over the giant kite frame laid across the square, couriers and old women side by side.
+### Panel 10 → chapters/ch08/out/05a.png · MOOD C
+Shot: close-up two-shot.
+Characters: foreground: BA TU: 68-year-old Vietnamese woman, straight proud posture. Silver hair in one long thick braid over her shoulder, deep-set piercing eyes, lined face drawn with a few hatching lines, a pale old scar across her LEFT cheek. Plain dark indigo cross-collar robe with rolled sleeves and a black sash. Signature items: a long thin bronze tobacco pipe, and a plain bronze mechanical LEFT leg below the knee. Expression: stern. | mid-ground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: steady..
+Expression and action: BA TU (silver braid, scar on the left cheek, bronze pipe in her teeth) cinches the strap of VY's kite harness tight with one hard tug; VY under the letter-covered wing.
 Lighting: follow the mood. Scene tint over everything: clear morning gold.
-Background: morning sparkles.
+Background: pale letter mosaic of the kite overhead, morning sun.
 
-### Panel 03 → chapters/ch08/out/03.png · MOOD B
-Shot: medium.
-Characters: foreground: SAM: 25-year-old Vietnamese man, tall athletic build. Long dark-navy hair loose to the shoulders with one white streak falling over the RIGHT side of his face, sharp narrow arrogant eyes, thin smirk. Long plain navy outer robe over a black fitted inner tunic, with a flat-printed yellow zigzag lightning pattern only along the collar, black sash, black gloves, dark boots. Signature item: twin short sabres with yellow hilts crossed on his back. VERSION bang-tay: ch3-10: same, plus a white bandage wrapped around his LEFT forearm where the sleeve is torn. Expression: blushing furiously..
-Expression and action: a tiny grandmother makes SAM paste her pink love letter onto the kite, patting his cheek.
+### Panel 13 → chapters/ch08/out/07a.png · MOOD A
+Shot: close-up, over the shoulder.
+Characters: foreground: TRAN: 58-year-old tall gaunt Vietnamese man. Pale severe face with hollow cheeks and hatching lines, deep eye shadows, cold narrow grey eyes, long thin drooping black-grey moustache and a narrow goatee drawn as solid black shapes, iron-grey hair pulled tight under a tall black gauze official hat. Layered plain black and ash-grey robes with very wide sleeves. Signature items: a tall black staff topped with a small bronze weather vane, and a ring of heavy bronze keys at his sash. Expression: cold. | mid-ground: LOC: a small sleek white fox the size of a cat, weightless, with a very long tail that dissolves into translucent white mist, narrow glowing cyan eyes and thin cyan swirl markings on its forehead and flanks; elegant and eerie, not cute. Expression: in a glass cylinder, lifting its head..
+Expression and action: TRAN (tall black gauze hat, long drooping moustache) standing by the central altar of the ninth storey beside LOC's glass cylinder, looking out through the round wind-door at the huge letter-kite climbing toward the tower; LOC lifts its head.
+Lighting: follow the mood. Scene tint over everything: white daylight through the round wind-door, indigo shadows.
+Background: round wind-door in the far wall, bright sky and the kite outside, dark bronze chamber inside.
+
+### Panel 15 → chapters/ch08/out/08a.png · MOOD A
+Shot: close-up, low angle.
+Characters: foreground: KHOA: 24-year-old Vietnamese man, lean muscular build, light stubble. Messy black hair in a rough low topknot with a black cloth headband, calm half-lidded dark eyes. Sleeveless charcoal tunic, plain brown leather work apron with a flat-printed gear outline, dark trousers, worn boots. Ink tattoos of mechanism diagrams cover his whole LEFT arm. Signature item: an articulated bronze mechanical RIGHT forearm and hand with visible gears at the wrist. Expression: straining, eyes on the rope..
+Expression and action: KHOA (black headband, leather apron) throwing his whole weight on the timber winch brake with his bronze mechanical right arm, eyes on the rope as it goes slack and jerks.
 Lighting: follow the mood. Scene tint over everything: clear morning gold.
-Background: pink radial lines, small hearts.
+Background: couriers hauling behind, the rope rising into the sky.
 
-### Panel 04 → chapters/ch08/out/04.png · MOOD C
-Shot: poster, wide, low angle.
-Characters: none (scenery or object shot).
-Expression and action: the finished Diều Tín: an enormous swept-wing kite skinned in a mosaic of pale letters, glowing in sunrise, people tiny beneath it.
+### Panel 18 → chapters/ch08/out/10a.png · MOOD A
+Shot: medium, low angle, speed lines.
+Characters: foreground: SAM: 25-year-old Vietnamese man, tall athletic build. Long dark-navy hair loose to the shoulders with one white streak falling over the RIGHT side of his face, sharp narrow arrogant eyes, thin smirk. Long plain navy outer robe over a black fitted inner tunic, with a flat-printed yellow zigzag lightning pattern only along the collar, black sash, black gloves, dark boots. Signature item: twin short sabres with yellow hilts crossed on his back. OUTFIT (bang-tay): same, plus a white bandage wrapped around his LEFT forearm where the sleeve is torn. Expression: teeth bared, grinning..
+Expression and action: SAM sprinting up the taut kite rope over the deep gap, one coreless sabre dark in his hand, navy robe flaring, bandaged LEFT forearm; storm wolves gnawing at the rope far above.
 Lighting: follow the mood. Scene tint over everything: clear morning gold.
-Background: sparkles, silk ribbons.
+Background: deep gap, cloud sea below, the pagoda ahead.
 
-### Panel 05 → chapters/ch08/out/05.png · MOOD A
-Shot: medium.
-Characters: foreground: KHOA: 24-year-old Vietnamese man, lean muscular build, light stubble. Messy black hair in a rough low topknot with a black cloth headband, calm half-lidded dark eyes. Sleeveless charcoal tunic, plain brown leather work apron with a flat-printed gear outline, dark trousers, worn boots. Ink tattoos of mechanism diagrams cover his whole LEFT arm. Signature item: an articulated bronze mechanical RIGHT forearm and hand with visible gears at the wrist. Expression: bronze arm on the brake. | mid-ground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: strapped under the kite..
-Expression and action: KHOA at a massive timber winch; a long line of couriers gripping the rope; VY strapped under the kite tying her hat cord.
-Lighting: follow the mood. Scene tint over everything: clear morning gold.
-Background: morning gold.
-
-### Panel 06 → chapters/ch08/out/06.png · MOOD A
-Shot: wide, dutch tilt.
-Characters: mid-ground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: rising..
-Expression and action: thousands of people running down the avenue hauling the rope, the kite climbing steeply with VY beneath it.
-Lighting: follow the mood. Scene tint over everything: clear morning gold.
-Background: speed lines.
-
-### Panel 07 → chapters/ch08/out/07.png · MOOD C
-Shot: medium.
-Characters: foreground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: awed, wind in her face..
-Expression and action: VY high above the clouds under the letter kite, the pagoda's ninth storey and its round wind-door close.
+### Panel 19 → chapters/ch08/out/10b.png · MOOD A
+Shot: extreme close-up.
+Characters: foreground: STORM WOLVES: wolf-sized spirits made of dark swirling storm cloud with hand-drawn pale-blue lightning crackling inside, narrow glowing white eyes, no solid body, trailing mist. Expression: biting..
+Expression and action: the kite rope fraying strand by strand between a storm wolf's crackling pale-blue jaws, sparks spitting.
 Lighting: follow the mood. Scene tint over everything: bright morning sky blue with warm sun.
 Background: open sky.
-
-### Panel 08 → chapters/ch08/out/08.png · MOOD A
-Shot: medium, from above.
-Characters: mid-ground: STORM WOLVES: wolf-sized spirits made of dark swirling storm cloud with hand-drawn pale-blue lightning crackling inside, narrow glowing white eyes, no solid body, trailing mist. Expression: leaping..
-Expression and action: storm wolves pour down the outside of the pagoda and leap onto the rope far below her, biting it with lightning jaws.
-Lighting: follow the mood. Scene tint over everything: cold indigo rain.
-Background: lightning.
-Technique effect: a wolf-shaped mass of storm cloud lunging with pale-blue crackling jaws.
-
-### Panel 09 → chapters/ch08/out/09.png · MOOD A
-Shot: poster, low angle.
-Characters: foreground: BA TU: 68-year-old Vietnamese woman, straight proud posture. Silver hair in one long thick braid over her shoulder, deep-set piercing eyes, lined face drawn with a few hatching lines, a pale old scar across her LEFT cheek. Plain dark indigo cross-collar robe with rolled sleeves and a black sash. Signature items: a long thin bronze tobacco pipe, and a plain bronze mechanical LEFT leg below the knee. Expression: mid-kick..
-Expression and action: BA TU leaps from the crowd for the first time in ten years and kicks down with her bronze leg, splitting a pack of storm wolves on the rope and a cloud bank in two; she lands on one knee, blood at the corner of her mouth.
-Lighting: follow the mood. Scene tint over everything: clear morning gold.
-Background: white shockwave ring.
-Technique effect: a single downward kick that splits a cloud bank in two with a white shockwave ring.
-
-### Panel 10 → chapters/ch08/out/10.png · MOOD A
-Shot: medium.
-Characters: foreground: SAM: 25-year-old Vietnamese man, tall athletic build. Long dark-navy hair loose to the shoulders with one white streak falling over the RIGHT side of his face, sharp narrow arrogant eyes, thin smirk. Long plain navy outer robe over a black fitted inner tunic, with a flat-printed yellow zigzag lightning pattern only along the collar, black sash, black gloves, dark boots. Signature item: twin short sabres with yellow hilts crossed on his back. VERSION bang-tay: ch3-10: same, plus a white bandage wrapped around his LEFT forearm where the sleeve is torn. Expression: leaping. | background, small: KHOA: 24-year-old Vietnamese man, lean muscular build, light stubble. Messy black hair in a rough low topknot with a black cloth headband, calm half-lidded dark eyes. Sleeveless charcoal tunic, plain brown leather work apron with a flat-printed gear outline, dark trousers, worn boots. Ink tattoos of mechanism diagrams cover his whole LEFT arm. Signature item: an articulated bronze mechanical RIGHT forearm and hand with visible gears at the wrist. Expression: shouting..
-Expression and action: SAM leaps onto the taut kite rope where it leaves the winch and starts running up it across the gap, robe flaring.
-Lighting: follow the mood. Scene tint over everything: clear morning gold.
-Background: speed lines, deep gap below.
-
-### Panel 11 → chapters/ch08/out/11.png · MOOD A
-Shot: close-up.
-Characters: foreground: VY: 22-year-old Vietnamese woman, lean athletic build. Long straight black hair in a high ponytail tied with a red cord, loose strands across her face, sharp narrow amber eyes with a heavy upper lash line, a thin scar cutting through her LEFT eyebrow. Plain fitted crimson cross-collar tunic with a black inner collar and a small flat-printed black wing emblem on the left chest, wide black sash, dark trousers tucked into black wrapped boots, black leather bracers. Signature items: a dark leather courier tube on her right hip and a slim silver single-edged sabre with a red tassel. Expression: reaching..
-Expression and action: the rope snaps in a burst of sparks; the kite lurches; the wind-door an arm's length away, her fingers closing on air.
-Lighting: follow the mood. Scene tint over everything: bright morning sky blue with warm sun.
-Background: sky.
 
 When all panels are saved, list chapters/ch08/out/ and stop.
 
 codex
-Tôi sẽ dùng skill imagegen để tạo lần lượt 11 khung, giữ tham chiếu nhân vật và nét vẽ theo các ảnh đã cung cấp.
+Tôi sẽ vẽ lần lượt sáu panel theo đúng thứ tự, dùng ảnh nhân vật và các khung đã duyệt làm tham chiếu, rồi ghi trạng thái sau từng panel.
 exec
-/bin/zsh -lc 'cat docs/README.md && cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -146,7 +108,8 @@ truyen/<slug>/           Dữ liệu các truyện sau, cùng bộ file + truyen
 tools/ve-anh/            Script ghép prompt, gọi Codex vẽ, hậu kỳ ảnh. Truyện khác truyện gốc: thêm TRUYEN=<slug> trước lệnh.
 tools/ve-anh/goi/        Gói thể loại bản máy đọc (STYLE/MOOD/AVOID/ROLE/MAU).
 tools/kiem-tra.mjs       Kiểm tra nhất quán mọi truyện (npm run check).
-src/                     Mã web. public/truyen/<slug>/ là ảnh đã nén.
+src/                     Mã web. public/truyen/<slug>/ là ảnh đã nén. Thông tin truyện trên web: src/data/<slug>.json.
+worker/, .pages.yml      Lượt xem + đánh giá (Cloudflare Worker, tùy chọn) và cấu hình Pages CMS. Xem quy-trinh/4-web.md.
 logs/                    Log vẽ, chi phí (cost.csv).
 ```
 
@@ -171,6 +134,12 @@ Việc: <ví dụ: viết kịch bản chương 11 của truyện gio-nguoc, 25�
 Ràng buộc: giữ nhất quán với docs/truyen/<slug>.md; làm xong tự chấm theo docs/quy-trinh/5-cham-diem.md;
 chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Không commit/deploy nếu tôi chưa nói.
 ```
+
+codex
+Tôi dùng quy trình imagegen cho các khung vẽ và sẽ giữ nguyên các tệp ngoài những đường dẫn được yêu cầu.
+exec
+/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md && cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
 ---
 name: "imagegen"
 description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
@@ -486,10 +455,6 @@ If installation is not possible in this environment, tell the user which depende
 - `references/image-api.md`: fallback-only API/CLI parameter reference.
 - `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
-
-exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
- succeeded in 0ms:
 # 3. Vẽ ảnh
 
 Đọc khi: vẽ bản mẫu nhân vật, vẽ khung, sửa nét vẽ. STYLE / MOOD / AVOID của thể loại nằm ở `docs/the-loai/<gói>.md` (bản máy đọc: `tools/ve-anh/khoi.mjs`).
@@ -504,18 +469,19 @@ exec
 
 | File | Việc | Chạy |
 | --- | --- | --- |
-| `khoi.mjs` | STYLE, MOOD A–E, AVOID của gói thể loại + đọc `world.json`, `characters/*/bible.json`. **Nguồn duy nhất của khối prompt.** | (được import) |
+| `khoi.mjs` | Chọn truyện (`TRUYEN=<slug>`), nạp gói thể loại `goi/<goi>.mjs` (STYLE, MOOD, AVOID, ROLE, MAU), đọc `world.json`, `characters/*/bible.json`. | (được import) |
 | `ve-sheet.mjs` | In prompt vẽ bản mẫu cho nhân vật chưa có `default.png` | `node tools/ve-anh/ve-sheet.mjs \| codex exec ... -` |
 | `tao-prompt.mjs` | Ghép prompt một chương từ `script.json` (bỏ qua khung đã có ảnh hoặc là `reuse`) | `node tools/ve-anh/tao-prompt.mjs 3` |
 | `ve.sh` | Gửi prompt + ảnh kèm cho Codex, lặp tối đa 4 lượt tới khi đủ khung, ghi `logs/cost.csv` | `bash tools/ve-anh/ve.sh 3` |
 | `ve-het.sh` | Vẽ nhiều chương liền, nén sau mỗi chương | `bash tools/ve-anh/ve-het.sh 1 10` |
+| `ve-con-thieu.sh` | Vẽ mọi ảnh còn thiếu của mọi truyện, **song song nhiều luồng** (khoá theo chương), rồi nén; hết credit/hạn mức thì dừng. Cách vẽ nhanh nhất. | `bash tools/ve-anh/ve-con-thieu.sh 5` |
 | `nen-anh.mjs` | Hậu kỳ + WebP 800px vào `public/truyen/<slug>/XX/NN.webp`, ghi `src/data/anh.json` | `node tools/ve-anh/nen-anh.mjs [--lai]` |
 
 Vẽ lại một khung: xóa `chapters/chXX/out/NN.png`, chạy `ve.sh XX` rồi `nen-anh.mjs --lai`.
 
 ## Giữ nhân vật nhất quán
 
-1. Ngoại hình viết **một lần** trong `characters/<id>/bible.json` (`appearance_en`, `identity_keys` 3–5 điểm bắt buộc, `versions` trang phục theo chương). Script chèn nguyên văn.
+1. Ngoại hình viết **một lần** trong `characters/<id>/bible.json`: `appearance_en` (câu đầu nói giới tính/loài), `identity_keys` (3–5 điểm bắt buộc), `versions` (`{"default": "ch1-10", "<tên>": "chX-Y: mô tả trang phục tiếng Anh"}`: phần trước dấu `:` là chương áp dụng, script chỉ đưa phần mô tả vào prompt), thêm `want`, `fear`, `flaw`, `color` cho nhân vật chính. Script chèn nguyên văn.
 2. **Câu đầu mô tả nói rõ giới tính và loài**: "VY is a WOMAN", "LOC is a small white FOX, not a person". Thiếu câu này model vẽ nữ tóc dài thành nam, linh thú thành người.
 3. Mỗi lượt vẽ gửi kèm: bản mẫu nhân vật + ảnh chuẩn nét `style/anchor-*.png` + ảnh mẫu nét `tools/ve-anh/mau-net/` (chỉ ở máy).
 4. Vẽ bản mẫu **từng tấm một**, lưu ngay. Vẽ cả loạt dễ kẹt và lẫn tấm.
@@ -546,94 +512,72 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 
 `logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
 
-codex
-Khung đầu tiên đang được tạo; tôi sẽ lưu kết quả trước khi chuyển sang khung tiếp theo.
 exec
-/bin/zsh -lc "mkdir -p chapters/ch08/out && cp /Users/nghialt1/.codex/generated_images/01a27ad4-d450-7d53-91a6-2a48ceabbbb4/exec-5e18f211-eeb0-49e5-9e75-c10c1c1849fe.png chapters/ch08/out/01.png && printf '01 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27ad4-d450-7d53-91a6-2a48ceabbbb4/exec-00f7dffc-2846-4e3f-b49e-2ca8c1d1f92f.png chapters/ch08/out/02.png && printf '02 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27ad4-d450-7d53-91a6-2a48ceabbbb4/exec-f73756fa-339e-4d17-a736-87c80722e65c.png chapters/ch08/out/03.png && printf '03 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6f-3cee-7073-a1fa-ae160a1f3dcf/exec-9a4ddeea-8c41-447a-a270-8f1c18c4270c.png chapters/ch08/out/01b.png && printf '03 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
  succeeded in 0ms:
 codex
-Ba khung đầu đã được lưu. Tôi tiếp tục với cảnh diều hoàn thành và các khung hành động.
+Panel 03 đã được lưu. Tôi tiếp tục với cảnh Bà Tư siết dây đai cho Vy.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27ad4-d450-7d53-91a6-2a48ceabbbb4/exec-164c303a-5c13-4473-8816-53858f63988e.png chapters/ch08/out/04.png && printf '04 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27ad4-d450-7d53-91a6-2a48ceabbbb4/exec-1fff2925-7892-4fb4-b9a5-b16336f1aa8a.png chapters/ch08/out/05.png && printf '05 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-codex
-Đã lưu đến khung 05; phần tiếp theo là lúc diều cất cánh và gặp bầy sói bão.
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27ad4-d450-7d53-91a6-2a48ceabbbb4/exec-07479760-0b05-4892-b6f6-85f20d5e4ab8.png chapters/ch08/out/06.png && printf '06 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27ad4-d450-7d53-91a6-2a48ceabbbb4/exec-81e44c69-a7d5-4644-982c-d3ba7ca9f077.png chapters/ch08/out/07.png && printf '07 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-codex
-Khung 07 đã được lưu sau khi chỉnh lại vị trí của Vy dưới diều.
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27ad4-d450-7d53-91a6-2a48ceabbbb4/exec-45b5a38e-a5f5-4fdc-8e06-a2d49ceaf2cd.png chapters/ch08/out/08.png && printf '08 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27ad4-d450-7d53-91a6-2a48ceabbbb4/exec-eb891c59-8b8b-4cb6-8e6a-a97863a9b92d.png chapters/ch08/out/09.png && printf '09 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-codex
-Đã lưu đến khung 09. Tôi đang tạo hai khung cuối.
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27ad4-d450-7d53-91a6-2a48ceabbbb4/exec-ca627489-2344-4ad9-9fdb-25e77f3bca18.png chapters/ch08/out/10.png && printf '10 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27ad4-d450-7d53-91a6-2a48ceabbbb4/exec-37eda964-3d7c-4167-972c-4905cf0e8014.png chapters/ch08/out/11.png && printf '11 ok\\n' >> chapters/ch08/out/done.txt && ls -1 chapters/ch08/out/" in /Users/nghialt1/bong-toon
- succeeded in 0ms:
-01.png
-02.png
-03.png
-04.png
-05.png
-06.png
-07.png
-08.png
-09.png
-10.png
-11.png
-done.txt
+/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6f-3cee-7073-a1fa-ae160a1f3dcf/exec-f2639fea-f712-4217-8a8c-242c905b31ba.png chapters/ch08/out/05a.png && printf '10 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
+ exited 1 in 0ms:
+cp: chapters/ch08/out/05a.png: fcopyfile failed: No space left on device
 
 codex
-`chapters/ch08/out/`:
+Ảnh panel 10 đã tạo xong, nhưng ổ đĩa báo hết dung lượng khi sao chép vào thư mục chương. Tôi sẽ thử sao chép lại một lần và kiểm tra phần dung lượng còn trống.
+exec
+/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6f-3cee-7073-a1fa-ae160a1f3dcf/exec-f2639fea-f712-4217-8a8c-242c905b31ba.png chapters/ch08/out/05a.png && printf '10 ok\\n' >> chapters/ch08/out/done.txt; df -h .; ls -lh chapters/ch08/out/" in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+cp: chapters/ch08/out/05a.png: fcopyfile failed: No space left on device
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   228Gi   200Gi    72Mi   100%    2.2M  738k   75%   /System/Volumes/Data
+total 59032
+-rw-r--r--@ 1 nghialt1  staff   2.5M Dec 16 00:55 01.png
+-rw-r--r--@ 1 nghialt1  staff   2.3M Dec 16 08:21 01b.png
+-rw-r--r--@ 1 nghialt1  staff   2.3M Dec 16 00:56 02.png
+-rw-r--r--@ 1 nghialt1  staff   2.5M Dec 16 00:57 03.png
+-rw-r--r--@ 1 nghialt1  staff   2.0M Dec 16 00:58 04.png
+-rw-r--r--@ 1 nghialt1  staff   2.6M Dec 16 01:00 05.png
+-rw-r--r--@ 1 nghialt1  staff     0B Dec 16 08:22 05a.png
+-rw-r--r--@ 1 nghialt1  staff   2.8M Dec 16 01:03 06.png
+-rw-r--r--@ 1 nghialt1  staff   2.5M Dec 16 01:05 07.png
+-rw-r--r--@ 1 nghialt1  staff   2.1M Dec 16 01:07 08.png
+-rw-r--r--@ 1 nghialt1  staff   2.6M Dec 16 01:08 09.png
+-rw-r--r--@ 1 nghialt1  staff   2.4M Dec 16 01:09 10.png
+-rw-r--r--@ 1 nghialt1  staff   2.3M Dec 16 01:11 11.png
+-rw-r--r--@ 1 nghialt1  staff    72B Dec 16 08:21 done.txt
 
-```text
-01.png
-02.png
-03.png
-04.png
-05.png
-06.png
-07.png
-08.png
-09.png
-10.png
-11.png
-done.txt
-```
+exec
+/bin/zsh -lc 'rm chapters/ch08/out/05a.png && ls -lh chapters/ch08/out/' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+total 59032
+-rw-r--r--@ 1 nghialt1  staff   2.5M Dec 16 00:55 01.png
+-rw-r--r--@ 1 nghialt1  staff   2.3M Dec 16 08:21 01b.png
+-rw-r--r--@ 1 nghialt1  staff   2.3M Dec 16 00:56 02.png
+-rw-r--r--@ 1 nghialt1  staff   2.5M Dec 16 00:57 03.png
+-rw-r--r--@ 1 nghialt1  staff   2.0M Dec 16 00:58 04.png
+-rw-r--r--@ 1 nghialt1  staff   2.6M Dec 16 01:00 05.png
+-rw-r--r--@ 1 nghialt1  staff   2.8M Dec 16 01:03 06.png
+-rw-r--r--@ 1 nghialt1  staff   2.5M Dec 16 01:05 07.png
+-rw-r--r--@ 1 nghialt1  staff   2.1M Dec 16 01:07 08.png
+-rw-r--r--@ 1 nghialt1  staff   2.6M Dec 16 01:08 09.png
+-rw-r--r--@ 1 nghialt1  staff   2.4M Dec 16 01:09 10.png
+-rw-r--r--@ 1 nghialt1  staff   2.3M Dec 16 01:11 11.png
+-rw-r--r--@ 1 nghialt1  staff    72B Dec 16 08:21 done.txt
+
+codex
+Chưa hoàn thành sáu panel: ổ đĩa báo hết dung lượng khi lưu panel 10, kể cả sau lần thử lại.
+
+- Panel 03 đã lưu tại [01b.png](/Users/nghialt1/bong-toon/chapters/ch08/out/01b.png) và đã ghi `03 ok`.
+- Panel 10 đã được tạo nhưng chưa sao chép được vào thư mục chương.
+- Panel 13, 15, 18 và 19 chưa được tạo.
+
+Thư mục `chapters/ch08/out/` hiện có: `01.png`, `01b.png`, `02.png`, `03.png`, `04.png`, `05.png`, `06.png`, `07.png`, `08.png`, `09.png`, `10.png`, `11.png` và `done.txt`.
 tokens used
-97,616
-`chapters/ch08/out/`:
+41,461
+Chưa hoàn thành sáu panel: ổ đĩa báo hết dung lượng khi lưu panel 10, kể cả sau lần thử lại.
 
-```text
-01.png
-02.png
-03.png
-04.png
-05.png
-06.png
-07.png
-08.png
-09.png
-10.png
-11.png
-done.txt
-```
+- Panel 03 đã lưu tại [01b.png](/Users/nghialt1/bong-toon/chapters/ch08/out/01b.png) và đã ghi `03 ok`.
+- Panel 10 đã được tạo nhưng chưa sao chép được vào thư mục chương.
+- Panel 13, 15, 18 và 19 chưa được tạo.
+
+Thư mục `chapters/ch08/out/` hiện có: `01.png`, `01b.png`, `02.png`, `03.png`, `04.png`, `05.png`, `06.png`, `07.png`, `08.png`, `09.png`, `10.png`, `11.png` và `done.txt`.

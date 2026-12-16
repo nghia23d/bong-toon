@@ -559,7 +559,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .panel-crop{overflow:hidden}.panel-crop>img{position:absolute;max-width:none;height:auto}
 /* loại bong bóng (docs/quy-trinh/2-kich-ban.md): yell = chữ nhật méo viền run; inner = nội tâm, viền gai đen dày lan ra ngoài */
 .bb-yell{border-radius:6px 14px 5px 12px;border-width:3px;transform:translate(-50%,-50%) rotate(1.5deg);font-family:var(--sfx);letter-spacing:.04em;-webkit-text-stroke:0;font-size:clamp(15.3px,2.88cqw,23.4px)}
-.bb-inner{isolation:isolate;background:#fff;border:0;padding:1.15em 1.6em}
+.bb-inner{isolation:isolate;background:#fff;border:0;padding:1.15em 1.6em;max-width:38%} /* hẹp để chữ xuống dòng, bong bóng tròn: viền răng cưa (theo %) không đè chữ ở hai đầu */
 .bb-inner::before{content:"";position:absolute;inset:-.7em;z-index:-1;border-radius:50%;background:repeating-conic-gradient(#0B0C10 0 1.4deg,transparent 1.4deg 4deg);-webkit-mask:radial-gradient(closest-side,transparent 72%,#000 74%,#000 86%,transparent 100%);mask:radial-gradient(closest-side,transparent 72%,#000 74%,#000 86%,transparent 100%)}
 .bb-shout{isolation:isolate}
 .bb-shout::before{content:"";position:absolute;inset:-.55em;z-index:-1;background:#fff;clip-path:polygon(50% 0,58% 14%,72% 4%,74% 20%,92% 12%,86% 30%,100% 36%,88% 50%,100% 64%,86% 70%,92% 88%,74% 80%,72% 96%,58% 86%,50% 100%,42% 86%,28% 96%,26% 80%,8% 88%,14% 70%,0 64%,12% 50%,0 36%,14% 30%,8% 12%,26% 20%,28% 4%,42% 14%)}
@@ -734,6 +734,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
   .bb{left:clamp(36%,var(--x),64%)}
   .bb{max-width:66%}
   .bb.bb-narr{max-width:86%}
+  .bb.bb-inner{max-width:50%}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}

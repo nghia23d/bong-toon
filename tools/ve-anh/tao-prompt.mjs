@@ -11,6 +11,10 @@ const CLEAN = 'Keep the image clean and readable: large simple shapes, only the 
 // versions trong bible = "chX-Y: mô tả trang phục": bỏ phần chương, chỉ đưa mô tả vào prompt
 const who = (c) => { const b = BIBLE[c.id]; if (!b) return c.id; const vt = (b.versions?.[c.version] || '').replace(/^[^:]*\bch[\d\s,\-–]*[^:]*:\s*|^(ch[\d\s,\-–]+|flashback[^:]*)$/i, '').trim(); const v = vt ? ` OUTFIT (${c.version}): ${vt.replace(/\.$/, '')}.` : ''; return `${c.position === 'fg' ? 'foreground' : c.position === 'bg' ? 'background, small' : 'mid-ground'}: ${b.appearance_en}${v}${c.expression && c.expression !== '-' ? ` Expression: ${c.expression.replace(/\.$/, '')}.` : ''}`; };
 const used = [...new Set(todo.map((p) => p.mood))];
+// DOI=1: vẽ đôi, 2 khung liền nhau trong một ảnh ngang (tốn credit bằng nửa), tools/ve-anh/tach-doi.mjs cắt ra sau
+const DOI = process.env.DOI === '1', nhom = []; for (let j = 0; j < todo.length; j += DOI ? 2 : 1) nhom.push(todo.slice(j, j + (DOI ? 2 : 1)));
+const DOI_LUAT = `TWO-PANEL IMAGES (entries marked "TWO PANELS"): generate ONE landscape 3:2 image (1536x1024). LEFT half = the first panel, RIGHT half = the second panel, separated by one straight vertical pure-white gutter about 3% of the width exactly in the middle; nothing crosses the gutter, no outer border, no text. Each half is a complete portrait panel with its own framing, and must be drawn at the SAME level of detail as a single full-size panel: full character detail (faces, hair, costume, props) AND the full background/setting from that panel's Background line, with its own lighting and scene tint. Never simplify, blur or share the background between the two halves. Save it to the given _doi path. Single-panel entries: one portrait 2:3 image as usual.`;
+const muc = (g) => g.length === 1 ? panel(g[0]) : `### TWO PANELS → ${dir}/out/_doi-${stem(g[0])}-${stem(g[1])}.png\n${g.map((p, k) => (k ? 'RIGHT half = ' : 'LEFT half = ') + panel(p).replace(/^### /, '').replace(/ → [^·]*·/, ' ·')).join('\n\n')}`;
 const ANCHORS = ['A', 'B', 'C', 'D', 'E'].map((m) => `${R === '.' ? '' : R + '/'}style/anchor-${m}.png`).filter(existsSync); // ảnh chuẩn nét đã chọn của truyện
 const panel = (p) => { const i = S.panels.indexOf(p) + 1, tech = p.technique && WORLD.techniques[p.technique];
   return `### Panel ${pad(i)} → ${dir}/out/${stem(p)}.png · MOOD ${p.mood}
@@ -23,7 +27,7 @@ console.log(`You are the lead artist of ${ROLE}. Draw ${todo.length} panels of c
 For EACH panel below, in order: generate ONE high-quality portrait 2:3 image (1024x1536 or larger) with your image generation tool using that panel's full prompt, copy the result to the given path, then append "<panel number> ok" to ${dir}/out/done.txt. Retry a failed panel once, then move on. Do not skip panels, do not write other files, do not ask questions.
 
 ATTACHED IMAGES: the character sheets (${R === '.' ? '' : R + '/'}characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly in every panel. ${ANCHORS.length ? `${ANCHORS.join(', ')} are APPROVED finished panels of THIS comic for moods ${ANCHORS.map((a) => a.slice(-5, -4)).join(', ')}: match their line weight, shading, colour handling and level of detail exactly so every chapter looks like the same artist drew it.` : 'Follow the STYLE text exactly so every panel looks like the same artist drew it.'}${MAU ? ' The remaining screenshots of published comics are the RENDERING TARGET only: copy their line, cel shading and face construction, never their characters, costumes or compositions; ignore their site UI and lettering.' : ''}
-Leave the top 12% and bottom 12% of each frame free of faces: speech bubbles are added there later by code.
+${DOI ? DOI_LUAT + '\n' : ''}Leave the top 12% and bottom 12% of each frame free of faces: speech bubbles are added there later by code.
 
 HOW TO BUILD EACH IMAGE PROMPT: send the image tool, in this order: the STYLE block, the MOOD text for that panel's mood, the panel's lines (Shot, Characters, Expression and action, Lighting, Background, Technique effect), the CLEAN line, then the AVOID block. Copy these blocks word for word every time.
 STYLE: ${STYLE}
@@ -31,6 +35,6 @@ ${used.map((m) => `MOOD ${m}: ${MOOD[m]}`).join('\n')}
 CLEAN: ${CLEAN}
 AVOID: ${AVOID}
 
-${todo.map(panel).join('\n\n')}
+${nhom.map(muc).join('\n\n')}
 
 When all panels are saved, list ${dir}/out/ and stop.`);

@@ -26,10 +26,20 @@ const dau = async (img, ten) => { const buf = await img.png().toBuffer(), m = aw
   let h = 2166136261; for (const ch of ten) h = Math.imul(h ^ ch.charCodeAt(0), 16777619) >>> 0; // FNV-1a: số giả ngẫu nhiên cố định theo tên ảnh
   return sharp(buf).composite([{ input: LOGO, left: g + (h % (m.width - l.width - 2 * g)), top: g + ((h >>> 12) % (m.height - l.height - 2 * g)) }]); };
 let n = 0;
+// Khung reuse có crop: cắt thẳng từ PNG gốc thành ảnh riêng <id>.webp (nét hơn phóng CSS, dấu chìm đúng cỡ). Web tự dùng ảnh này nếu có (src/data/index.js).
+const NGUON = new Map(); // id khung → PNG gốc
+for (const d of existsSync(`${P}chapters`) ? readdirSync(`${P}chapters`).filter((x) => /^ch\d\d$/.test(x)) : []) JSON.parse(readFileSync(`${P}chapters/${d}/script.json`, 'utf8')).panels.forEach((p, i) => NGUON.set(p.id, `${P}chapters/${d}/out/${p.image || pad(i + 1)}.png`));
+const catRieng = (cr) => cr && cr.join() !== '0,0,100,100';
 for (const d of existsSync(`${P}chapters`) ? readdirSync(`${P}chapters`).filter((x) => /^ch\d\d$/.test(x)).sort() : []) {
   const S = JSON.parse(readFileSync(`${P}chapters/${d}/script.json`, 'utf8'));
   for (const [i, p] of S.panels.entries()) {
     const im = p.image || pad(i + 1), src = `${P}chapters/${d}/out/${im}.png`, dst = `/truyen/${SLUG}/${d.slice(2)}/${im}.webp`; // tên ảnh: trường image, chưa có thì số thứ tự
+    if (p.reuse && catRieng(p.reuse.crop)) { // crop riêng; làm lại khi đổi vùng cắt hoặc PNG gốc mới hơn
+      const g = NGUON.get(p.reuse.from), cd = `/truyen/${SLUG}/${d.slice(2)}/${p.id}.webp`, key = p.reuse.crop.join();
+      if (!g || !existsSync(g) || (man[cd]?.[3] === key && existsSync(`public${cd}`) && statSync(g).mtimeMs < statSync(`public${cd}`).mtimeMs && !LAI)) continue;
+      const m = await sharp(g).metadata(), [x, y, w, h] = p.reuse.crop.map((v, j) => Math.round((v / 100) * (j % 2 ? m.height : m.width)));
+      await save(await dau(await hauKy(await sharp(g).extract({ left: x, top: y, width: Math.min(w, m.width - x), height: Math.min(h, m.height - y) }).png().toBuffer(), p.mood), cd), cd); man[cd].push(key); n++; continue;
+    }
     if (p.reuse || !existsSync(src) || (man[dst] && existsSync(`public${dst}`) && !LAI)) continue;
     await save(await dau(await hauKy(src, p.mood), dst), dst); n++;
   }
