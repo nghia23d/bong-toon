@@ -19,7 +19,7 @@ const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter
 <Base page="doc" reader type="article" title={`${s.title} – Chương ${c.n}: ${c.title}`} description={desc} image={first?.src} ld={[ld]} crumbs={[{ name: 'Khám phá', url: '/truyen/' }, { name: s.title, url: `/truyen/${s.slug}/` }, { name: `Chương ${c.n}`, url: chapUrl(s.slug, c.n) }]} style={storyStyle(s)}>
   {next && <link slot="head" rel="next" href={chapUrl(s.slug, next.n)}>}
   {prev && <link slot="head" rel="prev" href={chapUrl(s.slug, prev.n)}>}
-  <svg class="rprog" id="prog" viewBox="0 0 1000 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M0 5H1000"/></svg>
+  <div class="rprog" id="prog" aria-hidden="true"></div>
   <header class="rbar" id="rbar">
     <a class="ic-btn rbar-back" href={`/truyen/${s.slug}/`} aria-label={`Về trang truyện ${s.title}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></a>
     <p class="rbar-title"><span>{s.title}</span><b>Chương {c.n}<em>: {c.title}</em></b></p>
