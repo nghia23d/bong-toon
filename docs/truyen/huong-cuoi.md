@@ -1,5 +1,5 @@
 # Hương Cuối (`huong-cuoi`)
-Thể loại: ngôn tình hiện đại, bí ẩn nhẹ, có cú lật · Gói văn phong: `docs/the-loai/ngon-tinh-hien-dai.md` · Độ tuổi: 16+ · Trạng thái: xong chữ 10 chương (đã qua vòng chấm Codex), chưa vẽ bản mẫu nhân vật, chưa vẽ thử 8 khung cho gói mới.
+Thể loại: ngôn tình hiện đại, bí ẩn nhẹ, có cú lật · Gói văn phong: `docs/the-loai/ngon-tinh-hien-dai.md` · Độ tuổi: 16+ · Trạng thái: đã lên web 10 chương; 16/12/2026 viết lại 59 khung reuse thành khung vẽ mới (64 ảnh đang vẽ bằng `DOI=1`), xong thì soát + chấm tranh lại.
 
 ## Một câu
 Mất trí nhớ bốn tháng sau cú ngã, điều hương sư Tô Vãn được một số lạ nhắn tin dẫn đường mỗi đêm lúc 23:11; cô tin đó là vị chủ tịch lạnh lùng Lục Cảnh Thâm, nhưng người nhắn là chính cô của trước cú ngã.
@@ -48,7 +48,7 @@ Mất trí nhớ bốn tháng sau cú ngã, điều hương sư Tô Vãn đượ
 | 9 | Ngăn thứ bảy | 25 | 13 | 0 | |
 | 10 | Hương cuối | 24 | 15 | 0 | |
 
-Tổng: 243 khung, 134 ảnh mới (55%), 109 khung `reuse`, 93 khung không thoại (38%). Điểm chữ chấm cho cả bộ, xem "Vòng chấm".
+Tổng: 243 khung, 194 ảnh mới (80%), 49 khung `reuse` (20%, mỗi ảnh nguồn dùng lại tối đa 1 lần; trước 16/12: 109 khung, 44%), 93 khung không thoại (38%). Điểm chữ chấm cho cả bộ, xem "Vòng chấm".
 
 ## Vòng chấm
 Codex CLI, chế độ chỉ đọc, đọc bản in thoại gọn. Logic gồm cả độ công bằng của cú lật.
