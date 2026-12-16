@@ -366,8 +366,8 @@
      "expression": "looking up at the portrait"
     }
    ],
-   "action_en": "BUI OLD MADAM looks up at an old portrait of a stern bearded man on the wall; a long tear across the portrait has been neatly mended",
-   "background_en": "shrine room wall with the mended portrait",
+   "action_en": "BUI OLD MADAM looks up at an old portrait of a stern bearded man on the wall; one long diagonal tear runs across the portrait from the top left shoulder down to the bottom right corner, neatly mended: the paste seam shows clearly as a fine, slightly lighter diagonal line across the whole picture",
+   "background_en": "shrine room wall with the portrait and its clearly visible diagonal mended seam",
    "technique": null,
    "dialogue": [
     {
@@ -376,13 +376,20 @@
      "text": "Hỏi vì sao, nó không nói. Nó giống cha nó.",
      "x": 40,
      "y": 10
+    },
+    {
+     "who": "lao",
+     "type": "say",
+     "text": "Hai năm trước, nó xử chém em trai Thôi đại nhân. Cũng chẳng nói một lời.",
+     "x": 40,
+     "y": 86
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "10"
+   "image": "10b"
   },
   {
    "id": "ch07-p11",
@@ -786,7 +793,7 @@
      "expression": "grave"
     }
    ],
-   "action_en": "through the half-open door of DIEN's study, DONG QUA hiding behind a pillar of the walkway watches DIEN hand a thick folded document sealed across the fold with a red seal strip to a senior clerk of the Court of Judicial Review in dark robes; two large bold brush characters are written on its face",
+   "action_en": "through the half-open door of DIEN's study, DONG QUA hiding behind a pillar of the walkway watches DIEN hand a thick folded document sealed across the fold with a red seal strip to a messenger of the capital prefecture (Kinh Trieu) in a dark blue tunic; two large bold brush characters are written on its face",
    "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
    "technique": null,
    "dialogue": [],
@@ -794,7 +801,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "20b"
+   "image": "20c"
   },
   {
    "id": "ch07-p21",
@@ -824,9 +831,16 @@
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Sư tỷ! Đại nhân gửi phong thư niêm đi. Đệ thấy chữ 'tự thú'!",
+     "text": "Sư tỷ! Đại nhân gửi phong thư niêm tới phủ Kinh Triệu!",
      "x": 50,
      "y": 10
+    },
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Đệ thấy chữ 'tự thú'!",
+     "x": 50,
+     "y": 22
     }
    ],
    "sfx": [],

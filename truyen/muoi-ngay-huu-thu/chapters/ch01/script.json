@@ -125,6 +125,13 @@
      "text": "Ba thước hai tấc! Đệ đo rồi!",
      "x": 40,
      "y": 86
+    },
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Thiếu khanh Đại Lý Tự xử án thì nhanh, ngồi gần vợ thì chậm rì!",
+     "x": 55,
+     "y": 10
     }
    ],
    "sfx": [
@@ -236,7 +243,7 @@
      "expression": "attentive"
     }
    ],
-   "action_en": "PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin and a second servant unroll the tall scroll painting BEN XUAN on the stand: a small wooden ferry crossing a misty spring river, white pear trees on the banks, pale distant mountains, pale blue wave-pattern silk border; guests lean in; THOI small beside the stand",
+   "action_en": "PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on his chin and a second servant unroll the tall scroll painting BEN XUAN on the stand: a small wooden ferry crossing a misty spring river, white pear trees on the banks, pale distant mountains, pale blue wave-pattern silk border; guests lean in; THOI small beside the stand (the imperial original: crisp, clean pale blue wave-pattern silk border, no stain)",
    "background_en": "red lanterns, dark lacquered pillars, guests at low tables",
    "technique": null,
    "dialogue": [],
@@ -244,7 +251,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "07b"
+   "image": "07c"
   },
   {
    "id": "ch01-p08",
@@ -454,7 +461,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Đúng tay nghề họ Khúc.",
+     "text": "Nét hồ này tại hạ nhận ra. Tay nghề họ Khúc, đẹp lắm.",
      "x": 45,
      "y": 20
     }
@@ -705,7 +712,7 @@
     {
      "who": "kinhtrieu",
      "type": "say",
-     "text": "Vợ chờ hưu: chồng giữ. Quan không được bắt.",
+     "text": "Vợ chờ hưu: chồng giữ.",
      "x": 30,
      "y": 84
     }
@@ -715,6 +722,47 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "18a"
+  },
+  {
+   "id": "ch01-p18b",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "reuse crop",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "kinhtrieu",
+     "version": "default",
+     "position": "fg",
+     "expression": "stiff"
+    }
+   ],
+   "action_en": "reuse crop of ch01-p18a: LUC's raised sleeve close; his two attendants step back from TIEN",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "kinhtrieu",
+     "type": "say",
+     "text": "Quan không được bắt.",
+     "x": 50,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch01-p18a",
+    "crop": [
+     0,
+     0,
+     60,
+     70
+    ]
+   },
+   "image": null
   },
   {
    "id": "ch01-p19",
@@ -781,13 +829,6 @@
    "background_en": "dark hall, one red lantern",
    "technique": null,
    "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Bùi Diễn, Thiếu khanh Đại Lý Tự. Chồng Khúc Tiên thêm mười ngày.",
-     "x": 50,
-     "y": 2
-    },
     {
      "who": "dien",
      "type": "say",

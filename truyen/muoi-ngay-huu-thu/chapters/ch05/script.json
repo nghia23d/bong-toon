@@ -163,6 +163,52 @@
    "image": "03"
   },
   {
+   "id": "ch05-p05",
+   "mood": "A",
+   "place": "bo-song",
+   "scene_tint": "cold grey-green mist",
+   "shot": "medium two-shot at the rope line",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "kinhtrieu",
+     "version": "default",
+     "position": "mid",
+     "expression": "grave, speaking low"
+    },
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "mid",
+     "expression": "pale, listening"
+    }
+   ],
+   "action_en": "LUC, a stern capital-prefecture official in his forties with a thin moustache, dark blue official robe and black winged hat, stops at the rope line beside TIEN and speaks low without looking at her; far behind them DIEN, crouching by the straw matting, lifts his eyes toward them",
+   "background_en": "a muddy riverbank under an arched stone bridge in morning mist, reeds, a few onlookers held back by constables",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "kinhtrieu",
+     "type": "say",
+     "text": "Phu nhân, lão không tự ngã. Vai áo có vết năm ngón tay.",
+     "x": 35,
+     "y": 10
+    },
+    {
+     "who": "kinhtrieu",
+     "type": "say",
+     "text": "Đừng đi đâu một mình.",
+     "x": 35,
+     "y": 22
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "05"
+  },
+  {
    "id": "ch05-p04",
    "mood": "A",
    "place": "bo-song",
@@ -184,16 +230,23 @@
     {
      "who": "tien",
      "type": "inner",
+     "text": "Thư ta viết. Người mang thư chết.",
+     "x": 50,
+     "y": 10
+    },
+    {
+     "who": "tien",
+     "type": "inner",
      "text": "Thư ta niêm sáp. Chỉ hai người mở nó ra.",
      "x": 50,
-     "y": 86
+     "y": 22
     },
     {
      "who": "tien",
      "type": "inner",
      "text": "Chàng mở để chép. Nhạn mở để đọc.",
      "x": 50,
-     "y": 10
+     "y": 86
     }
    ],
    "sfx": [],
@@ -201,39 +254,6 @@
    "gap_after": "long",
    "reuse": null,
    "image": "04"
-  },
-  {
-   "id": "ch05-p05",
-   "mood": "A",
-   "place": "bo-song",
-   "scene_tint": "cold grey-green mist",
-   "shot": "crop of ch05-p02",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "dien",
-     "version": "quan",
-     "position": "fg",
-     "expression": "looking up, unreadable"
-    }
-   ],
-   "action_en": "reuse crop of ch05-p02: DIEN lifting his eyes toward the crowd",
-   "background_en": "a muddy riverbank under an arched stone bridge in morning mist, reeds, a few onlookers held back by constables",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": {
-    "from": "ch05-p02",
-    "crop": [
-     0,
-     10,
-     65,
-     65
-    ]
-   },
-   "image": null
   },
   {
    "id": "ch05-p06",
