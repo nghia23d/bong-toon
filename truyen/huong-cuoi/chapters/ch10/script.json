@@ -198,17 +198,17 @@
       "mood": "A",
       "place": "phong-hop",
       "scene_tint": "crisp white daylight",
-      "shot": "crop of ch10-p02",
+      "shot": "medium, slightly low angle",
       "group_with": null,
       "cast": [
         {
           "id": "giang",
           "version": "default",
-          "position": "fg",
-          "expression": "confident smile"
+          "position": "bg",
+          "expression": "smile frozen"
         }
       ],
-      "action_en": "reuse crop of ch10-p02: the man from Hoa Thinh rising, red-faced",
+      "action_en": "the heavyset man from Hoa Thinh in a dark green suit shoving his chair back and rising, red-faced, palms on the glossy table, gold watch on his wrist; GIANG small behind him, smile frozen",
       "background_en": "white light, glossy table reflections",
       "technique": null,
       "dialogue": [
@@ -223,16 +223,8 @@
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch10-p02",
-        "crop": [
-          50,
-          0,
-          50,
-          70
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "06b"
     },
     {
       "id": "ch10-p07",
@@ -432,7 +424,7 @@
           "id": "luc",
           "version": "default",
           "position": "fg",
-          "expression": "cold"
+          "expression": "cold; no bandage, a thin pink healed scar across the back of his right hand"
         },
         {
           "id": "giang",
@@ -441,7 +433,7 @@
           "expression": "lunging"
         }
       ],
-      "action_en": "GIANG lunging across the table for the recorder; LUC's bandaged right hand clamping around his wrist, stopping him dead",
+      "action_en": "GIANG lunging across the table for the recorder; LUC's right hand (no bandage, a thin pink healed scar across the back of his right hand) clamping around his wrist, stopping him dead",
       "background_en": "white light, motion lines",
       "technique": null,
       "dialogue": [
@@ -457,7 +449,7 @@
       "inset_portrait": null,
       "gap_after": "short",
       "reuse": null,
-      "image": "12"
+      "image": "12b"
     },
     {
       "id": "ch10-p13",
@@ -607,10 +599,10 @@
           "id": "luc",
           "version": "default",
           "position": "mid",
-          "expression": "quiet"
+          "expression": "quiet; no bandage, a thin pink healed scar across the back of his right hand"
         }
       ],
-      "action_en": "night: VAN and LUC standing at the rooftop railing among potted kumquat trees and string lights, the city glittering below",
+      "action_en": "night: VAN and LUC standing at the rooftop railing among potted kumquat trees and string lights, the city glittering below; their hands resting side by side on the railing in the lower middle of the frame, almost touching (LUC: no bandage, a thin pink healed scar across the back of his right hand)",
       "background_en": "deep night blue, warm string lights",
       "technique": null,
       "dialogue": [
@@ -626,7 +618,7 @@
       "inset_portrait": null,
       "gap_after": "long",
       "reuse": null,
-      "image": "16"
+      "image": "16b"
     },
     {
       "id": "ch10-p17",
@@ -670,20 +662,26 @@
     {
       "id": "ch10-p18",
       "mood": "C",
-      "place": "benh-vien",
-      "scene_tint": "dark night blue with a cold phone glow",
-      "shot": "crop of ch01-p19",
+      "place": "san-thuong",
+      "scene_tint": "deep night blue with warm string lights",
+      "shot": "close-up of the phone in VAN's hand, screen toward the viewer",
       "group_with": null,
       "cast": [
         {
           "id": "van",
-          "version": "benhvien",
+          "version": "hop",
+          "position": "fg",
+          "expression": "calm, a small smile"
+        },
+        {
+          "id": "luc",
+          "version": "default",
           "position": "bg",
-          "expression": "squinting"
+          "expression": "waiting"
         }
       ],
-      "action_en": "reuse crop of ch01-p19: VAN's phone lighting up",
-      "background_en": "dark room",
+      "action_en": "on the rooftop at night: VAN holding her white phone (clear case, pressed olive leaf) up, screen facing the viewer and filling most of the frame, phone screen large and readable area left blank for chat bubbles; her olive-green suit sleeve and red string bracelet; behind, out of focus, string lights, kumquat leaves and LUC's charcoal coat",
+      "background_en": "deep night blue, warm string-light bokeh",
       "technique": null,
       "dialogue": [
         {
@@ -711,16 +709,8 @@
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch03-p18",
-        "crop": [
-          5,
-          10,
-          90,
-          80
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "18b"
     },
     {
       "id": "ch10-p19",
@@ -760,24 +750,18 @@
       "mood": "B",
       "place": "san-thuong",
       "scene_tint": "deep night blue with warm string lights",
-      "shot": "crop of ch10-p16",
+      "shot": "close-up",
       "group_with": null,
       "cast": [
         {
           "id": "van",
           "version": "hop",
-          "position": "mid",
-          "expression": "peaceful"
-        },
-        {
-          "id": "luc",
-          "version": "default",
-          "position": "mid",
-          "expression": "quiet"
+          "position": "fg",
+          "expression": "laughing softly, eyes shining"
         }
       ],
-      "action_en": "reuse crop of ch10-p16: VAN laughing",
-      "background_en": "deep night blue, warm string lights",
+      "action_en": "VAN laughing softly up at LUC off-panel, eyes wet and shining, hair neatly tucked, blotter strip behind her left ear",
+      "background_en": "warm string-light bokeh, night city",
       "technique": null,
       "dialogue": [
         {
@@ -791,16 +775,8 @@
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch10-p16",
-        "crop": [
-          0,
-          20,
-          55,
-          60
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "20b"
     },
     {
       "id": "ch10-p21",

@@ -8,41 +8,33 @@
       "mood": "A",
       "place": "xuong",
       "scene_tint": "lamplight in a dark night studio",
-      "shot": "crop of ch06-p10",
+      "shot": "medium, slightly low",
       "group_with": null,
       "cast": [
         {
           "id": "luc",
           "version": "default",
           "position": "fg",
-          "expression": "quiet, unguarded"
+          "expression": "quiet and grave"
         }
       ],
-      "action_en": "reuse crop of ch06-p10: LUC, quiet and grave",
-      "background_en": "soft lamplight, bokeh",
+      "action_en": "LUC standing by the workbench in his navy turtleneck, looking down at VAN's glowing white phone on the wood, his bandaged right hand resting beside it, face grave; his long charcoal coat over the back of a chair",
+      "background_en": "lamp light and blue shadows, dark beams",
       "technique": null,
       "dialogue": [
         {
           "who": "luc",
           "type": "say",
           "text": "Tôi đưa cái điện thoại đó cho một người.",
-          "x": 60,
+          "x": 50,
           "y": 86
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch06-p10",
-        "crop": [
-          0,
-          0,
-          100,
-          100
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "01b"
     },
     {
       "id": "ch07-p02",
@@ -298,39 +290,25 @@
       "mood": "B",
       "place": "xuong",
       "scene_tint": "warm lamplight amber",
-      "shot": "crop of ch07-p07",
+      "shot": "close-up, comic",
       "group_with": null,
       "cast": [
         {
           "id": "van",
           "version": "default",
-          "position": "mid",
-          "expression": "tired, chin in hand"
-        },
-        {
-          "id": "man",
-          "version": "default",
           "position": "fg",
-          "expression": "dramatic pose, finger raised"
+          "expression": "flat, blank stare"
         }
       ],
-      "action_en": "reuse crop of ch07-p07: VAN, flat, blank stare",
-      "background_en": "pastel background, sparkles",
+      "action_en": "VAN slumped at the workbench with her chin in her hand, staring flatly up at MAN off-panel, eyes half lidded, one comic sweat drop",
+      "background_en": "pastel background, sparkles, morning light",
       "technique": null,
       "dialogue": [],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch07-p07",
-        "crop": [
-          55,
-          20,
-          45,
-          60
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "08b"
     },
     {
       "id": "ch07-p09",
@@ -591,23 +569,17 @@
       "mood": "C",
       "place": "can-ho",
       "scene_tint": "warm evening beige",
-      "shot": "crop of ch07-p13",
+      "shot": "close-up",
       "group_with": null,
       "cast": [
         {
-          "id": "van",
-          "version": "default",
-          "position": "fg",
-          "expression": "stunned"
-        },
-        {
           "id": "giang",
           "version": "default",
-          "position": "mid",
-          "expression": "earnest, pained"
+          "position": "fg",
+          "expression": "sincere eyes, pained"
         }
       ],
-      "action_en": "reuse crop of ch07-p13: GIANG, sincere eyes",
+      "action_en": "GIANG at the balcony rail holding VAN's hands in both of his, looking at her with wide sincere eyes, brows drawn together, round gold glasses, cream cardigan",
       "background_en": "city lights bokeh",
       "technique": null,
       "dialogue": [
@@ -615,30 +587,22 @@
           "who": "giang",
           "type": "say",
           "text": "\"Đừng cho ai xem những tin này.\" Anh viết đó.",
-          "x": 45,
+          "x": 50,
           "y": 12
         },
         {
           "who": "giang",
           "type": "say",
           "text": "Anh sợ em tin Lục tổng hơn tin anh.",
-          "x": 45,
+          "x": 50,
           "y": 86
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch07-p13",
-        "crop": [
-          45,
-          0,
-          55,
-          60
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "15b"
     },
     {
       "id": "ch07-p16",
@@ -678,70 +642,56 @@
       "mood": "A",
       "place": "can-ho",
       "scene_tint": "warm evening beige",
-      "shot": "crop of ch05-p17",
+      "shot": "close-up, slightly low",
       "group_with": null,
       "cast": [
         {
-          "id": "van",
-          "version": "default",
-          "position": "fg",
-          "expression": "shaken"
-        },
-        {
           "id": "giang",
           "version": "default",
-          "position": "mid",
-          "expression": "grave, pushing his glasses up with one finger"
+          "position": "fg",
+          "expression": "smooth, too quick"
         }
       ],
-      "action_en": "reuse crop of ch05-p17: GIANG pushing his glasses up, smooth",
-      "background_en": "warm lamp, dark balcony glass",
+      "action_en": "GIANG at the balcony rail pushing his gold glasses up with one finger as he answers, a smooth gentle smile, cream cardigan, city lights behind him",
+      "background_en": "city lights bokeh, cool evening",
       "technique": null,
       "dialogue": [
         {
           "who": "giang",
           "type": "say",
           "text": "Anh bảo em đừng ký gì cả.",
-          "x": 45,
+          "x": 50,
           "y": 86
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch05-p17",
-        "crop": [
-          45,
-          0,
-          55,
-          60
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "17b"
     },
     {
       "id": "ch07-p18",
       "mood": "C",
       "place": "can-ho",
       "scene_tint": "warm evening beige",
-      "shot": "crop of ch07-p13",
+      "shot": "medium two-shot, over VAN's shoulder",
       "group_with": null,
       "cast": [
         {
           "id": "van",
           "version": "default",
           "position": "fg",
-          "expression": "stunned"
+          "expression": "stiff, listening"
         },
         {
           "id": "giang",
           "version": "default",
           "position": "mid",
-          "expression": "earnest, pained"
+          "expression": "leaning closer, low and sure"
         }
       ],
-      "action_en": "reuse crop of ch07-p13: GIANG leaning closer, voice low and sure",
+      "action_en": "GIANG on the right leaning closer to VAN at the balcony glass rail, voice low, one hand still over hers; VAN's shoulder and copper bob in the foreground on the left",
       "background_en": "city lights bokeh",
       "technique": null,
       "dialogue": [
@@ -749,30 +699,22 @@
           "who": "giang",
           "type": "say",
           "text": "Còn đêm thứ Năm: hương giữa của \"Vãn\" thiếu vỏ cam đắng.",
-          "x": 50,
+          "x": 62,
           "y": 12
         },
         {
           "who": "giang",
           "type": "say",
           "text": "Ngoài em ra, còn ai biết chuyện đó?",
-          "x": 50,
+          "x": 62,
           "y": 86
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch07-p13",
-        "crop": [
-          40,
-          0,
-          60,
-          70
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "18b"
     },
     {
       "id": "ch07-p19",
@@ -936,20 +878,20 @@
     {
       "id": "ch07-p23",
       "mood": "A",
-      "place": "benh-vien",
-      "scene_tint": "dark night blue with a cold phone glow",
-      "shot": "crop of ch01-p19",
+      "place": "can-ho",
+      "scene_tint": "warm lamp in a dark apartment with a cold phone glow",
+      "shot": "close-up of the phone held low against her chest",
       "group_with": null,
       "cast": [
         {
           "id": "van",
-          "version": "benhvien",
-          "position": "bg",
-          "expression": "squinting"
+          "version": "default",
+          "position": "fg",
+          "expression": "tense, hiding it"
         }
       ],
-      "action_en": "reuse crop of ch01-p19: the message",
-      "background_en": "dark room",
+      "action_en": "VAN holding her white phone low against her chest, angled away from the kitchen island, screen facing the viewer and filling most of the frame, phone screen large and readable area left blank for chat bubbles; her other hand half shielding it; at the edge of the frame, out of focus, the small cream tea cup steaming",
+      "background_en": "dark apartment, warm lamp, blue glow",
       "technique": null,
       "dialogue": [
         {
@@ -963,16 +905,8 @@
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch03-p18",
-        "crop": [
-          5,
-          10,
-          90,
-          75
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "23b"
     },
     {
       "id": "ch07-p24",

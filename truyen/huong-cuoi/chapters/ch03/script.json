@@ -401,86 +401,58 @@
       "mood": "B",
       "place": "xuong",
       "scene_tint": "warm lamplight amber",
-      "shot": "crop of ch03-p10",
+      "shot": "close-up, comic",
       "group_with": null,
       "cast": [
         {
-          "id": "van",
-          "version": "default",
-          "position": "fg",
-          "expression": "curious"
-        },
-        {
           "id": "man",
           "version": "default",
-          "position": "mid",
-          "expression": "gossipy, sipping milk tea"
+          "position": "fg",
+          "expression": "sparkling eyes, hands clasped"
         }
       ],
-      "action_en": "reuse crop of ch03-p10: MAN with sparkling eyes, hands clasped",
-      "background_en": "beakers and blotter strips",
+      "action_en": "MAN on her stool clutching her taro milk tea to her chest with both hands, eyes huge and sparkling, space buns bouncing, little hearts and sparkles around her head",
+      "background_en": "blurred beakers, pastel sparkles",
       "technique": null,
       "dialogue": [
         {
           "who": "man",
           "type": "say",
           "text": "Theo kinh nghiệm đọc truyện của em, đó là người tình bí mật!",
-          "x": 40,
+          "x": 50,
           "y": 12
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch03-p10",
-        "crop": [
-          0,
-          0,
-          58,
-          70
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "12b"
     },
     {
       "id": "ch03-p13",
       "mood": "B",
       "place": "xuong",
       "scene_tint": "warm lamplight amber",
-      "shot": "crop of ch03-p10",
+      "shot": "close-up",
       "group_with": null,
       "cast": [
         {
           "id": "van",
           "version": "default",
           "position": "fg",
-          "expression": "curious"
-        },
-        {
-          "id": "man",
-          "version": "default",
-          "position": "mid",
-          "expression": "gossipy, sipping milk tea"
+          "expression": "deadpan, unimpressed"
         }
       ],
-      "action_en": "reuse crop of ch03-p10: VAN deadpan, unimpressed",
-      "background_en": "beakers and blotter strips",
+      "action_en": "VAN looking flatly at MAN off-panel, a blotter strip tucked behind her left ear, a beaker frozen mid-air in her hand, completely unimpressed; olive linen apron over cream ribbed turtleneck",
+      "background_en": "warm studio light, beakers",
       "technique": null,
       "dialogue": [],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",
-      "reuse": {
-        "from": "ch03-p10",
-        "crop": [
-          0,
-          10,
-          55,
-          60
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "13b"
     },
     {
       "id": "ch03-p14",
@@ -573,39 +545,31 @@
       "mood": "A",
       "place": "xuong",
       "scene_tint": "warm lamplight amber",
-      "shot": "crop of ch03-p14",
+      "shot": "medium close-up",
       "group_with": null,
       "cast": [
         {
           "id": "van",
           "version": "default",
-          "position": "bg",
-          "expression": "surprised"
+          "position": "fg",
+          "expression": "puzzled, shaking her head"
         },
         {
           "id": "giang",
           "version": "default",
-          "position": "fg",
-          "expression": "smiling, eyes scanning the room"
+          "position": "bg",
+          "expression": "watching her face closely"
         }
       ],
-      "action_en": "reuse crop of ch03-p14: VAN, puzzled, shaking her head",
-      "background_en": "warm light, his face half shadowed",
+      "action_en": "VAN at the workbench shaking her head slightly, puzzled, a blotter strip between her fingers; behind her, small and out of focus at the top of the stairs, GIANG in his cream cardigan with the cream thermos, watching her face",
+      "background_en": "warm light, sloped beams",
       "technique": null,
       "dialogue": [],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch03-p14",
-        "crop": [
-          50,
-          20,
-          50,
-          60
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "16b"
     },
     {
       "id": "ch03-p17",
@@ -657,20 +621,20 @@
     {
       "id": "ch03-p18",
       "mood": "A",
-      "place": "nha-van",
-      "scene_tint": "dark night blue with a cold phone glow",
-      "shot": "close-up of a hand holding the phone up, screen facing the viewer and glowing",
+      "place": "xuong",
+      "scene_tint": "lamplight in a dark night studio with a cold phone glow",
+      "shot": "close-up of the phone in VAN's hand, screen facing the viewer and filling most of the frame",
       "group_with": null,
       "cast": [
         {
           "id": "van",
-          "version": "ngu",
+          "version": "default",
           "position": "bg",
-          "expression": "squinting, sleepy"
+          "expression": "tired, suddenly alert"
         }
       ],
-      "action_en": "same framing as the hospital phone shot: VAN's hand holding the white phone (clear case, pressed olive leaf) up on the RIGHT side of the frame, thumb on the fingerprint sensor, red string bracelet on her wrist; the screen shows only blurred chat bubbles; her sleepy face soft and dim behind it on the LEFT, lying in her own bed at home",
-      "background_en": "her small bedroom at night, cream pillow and duvet, a dim warm lamp off-frame, no hospital equipment",
+      "action_en": "night in the attic studio: VAN at the workbench holding her white phone (clear case, pressed olive leaf) up toward the viewer, the glowing screen filling most of the frame, phone screen large and readable area left blank for chat bubbles; thumb on the fingerprint sensor, red string bracelet on her wrist, cream ribbed turtleneck sleeve under the olive apron; behind the phone, out of focus, the desk lamp, a cup of blotter strips and the dark perfume organ against the wall",
+      "background_en": "dark sloped beams, one warm desk lamp",
       "technique": null,
       "dialogue": [
         {
@@ -692,7 +656,7 @@
       "inset_portrait": null,
       "gap_after": "short",
       "reuse": null,
-      "image": "18"
+      "image": "18b"
     },
     {
       "id": "ch03-p19",
@@ -764,24 +728,18 @@
       "mood": "B",
       "place": "xuong",
       "scene_tint": "lamplight in a dark night studio",
-      "shot": "crop of ch03-p17",
+      "shot": "close-up, slightly high angle",
       "group_with": null,
       "cast": [
         {
-          "id": "van",
-          "version": "default",
-          "position": "mid",
-          "expression": "tired, working"
-        },
-        {
           "id": "man",
           "version": "default",
-          "position": "bg",
-          "expression": "asleep curled up"
+          "position": "fg",
+          "expression": "asleep, mumbling"
         }
       ],
-      "action_en": "reuse crop of ch03-p17: MAN mumbling in her sleep",
-      "background_en": "dark beams, one warm lamp",
+      "action_en": "MAN curled up asleep on the small studio sofa under a blanket, cheek squashed on a cushion, headphones askew, mouth half open mumbling, one hand flopping out in a vague wave",
+      "background_en": "dark studio, a sliver of warm lamplight",
       "technique": null,
       "dialogue": [
         {
@@ -795,16 +753,8 @@
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch03-p17",
-        "crop": [
-          0,
-          34,
-          38,
-          36
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "21b"
     },
     {
       "id": "ch03-p22",

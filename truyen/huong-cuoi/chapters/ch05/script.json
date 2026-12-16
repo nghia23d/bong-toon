@@ -286,17 +286,17 @@
       "mood": "A",
       "place": "toa-luc-thi",
       "scene_tint": "cool steel blue daylight",
-      "shot": "crop of ch05-p06",
+      "shot": "close-up, side angle",
       "group_with": null,
       "cast": [
         {
           "id": "luc",
           "version": "default",
           "position": "fg",
-          "expression": "eyes widening a fraction"
+          "expression": "jaw tight, refusing"
         }
       ],
-      "action_en": "reuse crop of ch05-p06: LUC, jaw tight",
+      "action_en": "LUC turning his face a little toward the window, jaw tight, but his eyes stay on VAN off-panel; one hand closed into a fist on the dark wood desk",
       "background_en": "blurred glass and sky",
       "technique": null,
       "dialogue": [
@@ -311,16 +311,8 @@
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch05-p06",
-        "crop": [
-          20,
-          0,
-          60,
-          55
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "09b"
     },
     {
       "id": "ch05-p10",
@@ -368,41 +360,33 @@
       "mood": "A",
       "place": "toa-luc-thi",
       "scene_tint": "cool steel blue daylight",
-      "shot": "crop of ch05-p06",
+      "shot": "medium, eye level, across the desk",
       "group_with": null,
       "cast": [
         {
           "id": "luc",
           "version": "default",
           "position": "fg",
-          "expression": "eyes widening a fraction"
+          "expression": "steady, level gaze"
         }
       ],
-      "action_en": "reuse crop of ch05-p06: LUC, steady",
-      "background_en": "blurred glass and sky",
+      "action_en": "LUC standing behind the dark wood desk with both hands flat on it, leaning slightly forward, level gaze; the bonsai cedar at the corner of the desk, the city far below through the glass",
+      "background_en": "cool steel blue daylight, floor-to-ceiling glass",
       "technique": null,
       "dialogue": [
         {
           "who": "luc",
           "type": "say",
           "text": "Tôi mua khoản nợ để giữ Vãn Hương.",
-          "x": 55,
+          "x": 50,
           "y": 86
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch05-p06",
-        "crop": [
-          0,
-          0,
-          100,
-          100
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "11b"
     },
     {
       "id": "ch05-p12",
@@ -488,41 +472,33 @@
       "mood": "C",
       "place": "toa-luc-thi",
       "scene_tint": "cool steel blue daylight",
-      "shot": "crop of ch05-p08",
+      "shot": "medium close-up",
       "group_with": null,
       "cast": [
         {
           "id": "van",
           "version": "default",
           "position": "fg",
-          "expression": "angry, hurt"
+          "expression": "calmer, softened, a small exhale"
         }
       ],
-      "action_en": "reuse crop of ch05-p08: VAN, calmer",
-      "background_en": "sky behind her, cold light",
+      "action_en": "VAN straightening up from the desk, her shoulders relaxing with a small breath out, her eyes softening on LUC off-panel; her hand loosening around her white phone",
+      "background_en": "sky behind her, the cold light warming a little",
       "technique": null,
       "dialogue": [
         {
           "who": "van",
           "type": "say",
           "text": "Tôi tin anh.",
-          "x": 60,
+          "x": 50,
           "y": 86
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",
-      "reuse": {
-        "from": "ch05-p08",
-        "crop": [
-          0,
-          0,
-          80,
-          70
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "14b"
     },
     {
       "id": "ch05-p15",
@@ -560,23 +536,23 @@
       "mood": "B",
       "place": "toa-luc-thi",
       "scene_tint": "cool steel blue daylight",
-      "shot": "crop of ch05-p15",
+      "shot": "medium, from the window side, comic",
       "group_with": null,
       "cast": [
-        {
-          "id": "van",
-          "version": "default",
-          "position": "bg",
-          "expression": "surprised"
-        },
         {
           "id": "luc",
           "version": "default",
           "position": "fg",
-          "expression": "ears red, face turned away"
+          "expression": "stiff, ears red, not looking at her"
+        },
+        {
+          "id": "van",
+          "version": "default",
+          "position": "mid",
+          "expression": "amused, one eyebrow raised"
         }
       ],
-      "action_en": "reuse crop of ch05-p15: LUC, still not looking at her",
+      "action_en": "LUC on the right standing stiffly at the window, half turned away from the room, ears red, staring hard at the city; VAN on the left leaning on the desk behind him, one eyebrow raised, starting to smile",
       "background_en": "bright sky, small sparkles",
       "technique": null,
       "dialogue": [
@@ -605,16 +581,8 @@
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch05-p15",
-        "crop": [
-          0,
-          0,
-          100,
-          100
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "16b"
     },
     {
       "id": "ch05-p17",
@@ -678,62 +646,42 @@
       "mood": "A",
       "place": "can-ho",
       "scene_tint": "warm evening beige",
-      "shot": "crop of ch05-p17",
+      "shot": "close-up on hands",
       "group_with": null,
       "cast": [
         {
           "id": "van",
           "version": "default",
           "position": "fg",
-          "expression": "shaken"
-        },
-        {
-          "id": "giang",
-          "version": "default",
-          "position": "mid",
-          "expression": "grave, pushing his glasses up with one finger"
+          "expression": "trembling"
         }
       ],
-      "action_en": "reuse crop of ch05-p17: the tablet trembling slightly in VAN's hands",
-      "background_en": "warm lamp, dark balcony glass",
+      "action_en": "VAN's hands gripping the tablet, knuckles pale, the screen tilted away showing only a grey glow; the red string bracelet and glass vial charm trembling at her wrist, cream ribbed sleeve, olive apron",
+      "background_en": "warm lamp, grey sofa cushion",
       "technique": null,
       "dialogue": [],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",
-      "reuse": {
-        "from": "ch05-p17",
-        "crop": [
-          15,
-          45,
-          60,
-          45
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "19b"
     },
     {
       "id": "ch05-p20",
       "mood": "A",
       "place": "can-ho",
       "scene_tint": "warm evening beige",
-      "shot": "crop of ch05-p17",
+      "shot": "close-up",
       "group_with": null,
       "cast": [
         {
           "id": "van",
           "version": "default",
           "position": "fg",
-          "expression": "shaken"
-        },
-        {
-          "id": "giang",
-          "version": "default",
-          "position": "mid",
-          "expression": "grave, pushing his glasses up with one finger"
+          "expression": "suspicious, looking up"
         }
       ],
-      "action_en": "reuse crop of ch05-p17: VAN looking up from the tablet",
+      "action_en": "VAN slowly lifting her eyes from the tablet to GIANG off-panel on the right, her face half lit by the warm lamp and half by the cold screen glow",
       "background_en": "warm lamp, dark balcony glass",
       "technique": null,
       "dialogue": [
@@ -748,16 +696,8 @@
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch05-p17",
-        "crop": [
-          0,
-          20,
-          55,
-          60
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "20b"
     },
     {
       "id": "ch05-p21",

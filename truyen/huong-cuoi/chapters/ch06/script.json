@@ -406,39 +406,25 @@
       "mood": "C",
       "place": "xuong",
       "scene_tint": "lamplight in a dark night studio",
-      "shot": "crop of ch06-p08",
+      "shot": "close-up",
       "group_with": null,
       "cast": [
         {
           "id": "van",
           "version": "default",
           "position": "fg",
-          "expression": "reaching"
-        },
-        {
-          "id": "luc",
-          "version": "default",
-          "position": "mid",
-          "expression": "calm"
+          "expression": "sharp, eyes narrowing"
         }
       ],
-      "action_en": "reuse crop of ch06-p08: VAN, sharp, eyes narrowing at the word",
+      "action_en": "VAN holding the small amber bottle he handed her, eyes narrowing at LUC off-panel, a blotter strip behind her left ear",
       "background_en": "warm lamplight, beakers glowing",
       "technique": null,
       "dialogue": [],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch06-p08",
-        "crop": [
-          0,
-          10,
-          55,
-          60
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "11b"
     },
     {
       "id": "ch06-p12",
@@ -738,20 +724,26 @@
     {
       "id": "ch06-p20",
       "mood": "A",
-      "place": "benh-vien",
-      "scene_tint": "dark night blue with a cold phone glow",
-      "shot": "crop of ch01-p19",
+      "place": "xuong",
+      "scene_tint": "lamplight in a dark night studio with a cold phone glow",
+      "shot": "close-up over VAN's shoulder on the phone",
       "group_with": null,
       "cast": [
         {
           "id": "van",
-          "version": "benhvien",
+          "version": "default",
+          "position": "fg",
+          "expression": "tense"
+        },
+        {
+          "id": "luc",
+          "version": "default",
           "position": "bg",
-          "expression": "squinting"
+          "expression": "still"
         }
       ],
-      "action_en": "reuse crop of ch01-p19: the glowing message",
-      "background_en": "dark room",
+      "action_en": "VAN holding up her white phone from between the beakers, screen facing the viewer and filling most of the frame, phone screen large and readable area left blank for chat bubbles; behind it, out of focus on the workbench, LUC's bandaged right hand lies flat on the wood next to his own black phone, face-down and dark",
+      "background_en": "dark wood workbench, warm lamp cut by blue glow",
       "technique": null,
       "dialogue": [
         {
@@ -765,39 +757,25 @@
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch03-p18",
-        "crop": [
-          5,
-          10,
-          90,
-          75
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "20b"
     },
     {
       "id": "ch06-p21",
       "mood": "A",
       "place": "xuong",
       "scene_tint": "lamplight in a dark night studio",
-      "shot": "crop of ch06-p14",
+      "shot": "close-up, low angle",
       "group_with": null,
       "cast": [
         {
           "id": "van",
           "version": "default",
           "position": "fg",
-          "expression": "holding her breath"
-        },
-        {
-          "id": "luc",
-          "version": "default",
-          "position": "fg",
-          "expression": "eyes closed, breathing in"
+          "expression": "wary, searching"
         }
       ],
-      "action_en": "reuse crop of ch06-p14: VAN looking down at his hands, then up at him",
+      "action_en": "VAN lifting her eyes from the workbench to LUC off-panel, the phone glow lighting her face blue from below and the warm lamp on the other side, lips pressed tight",
       "background_en": "warm golden lamplight, floating particles",
       "technique": null,
       "dialogue": [
@@ -812,40 +790,32 @@
           "who": "van",
           "type": "say",
           "text": "Hay anh nhờ người khác gửi?",
-          "x": 88,
+          "x": 50,
           "y": 86
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch06-p14",
-        "crop": [
-          0,
-          0,
-          60,
-          70
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "21b"
     },
     {
       "id": "ch06-p22",
       "mood": "A",
       "place": "xuong",
       "scene_tint": "lamplight in a dark night studio",
-      "shot": "crop of ch06-p10",
+      "shot": "close-up, eye level",
       "group_with": null,
       "cast": [
         {
           "id": "luc",
           "version": "default",
           "position": "fg",
-          "expression": "quiet, unguarded"
+          "expression": "quiet, direct, honest"
         }
       ],
-      "action_en": "reuse crop of ch06-p10: LUC meeting her eyes",
+      "action_en": "LUC facing VAN squarely across the workbench, meeting her eyes without blinking, cold blue phone light on one side of his face and warm lamplight on the other; navy turtleneck",
       "background_en": "soft lamplight, bokeh",
       "technique": null,
       "dialogue": [
@@ -853,23 +823,15 @@
           "who": "luc",
           "type": "say",
           "text": "Không. Tôi chưa từng gửi tin nào cho cô từ số đó.",
-          "x": 60,
+          "x": 50,
           "y": 86
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch06-p10",
-        "crop": [
-          0,
-          0,
-          100,
-          100
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "22b"
     },
     {
       "id": "ch06-p23",
