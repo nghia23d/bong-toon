@@ -7,7 +7,7 @@ const keep = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 // Sáng / tối: chưa chọn thì theo máy (đặt sẵn trong Base.astro); bấm nút thì nhớ lựa chọn.
 // Đổi màu bằng một vòng tròn lan ra từ nút (View Transitions), máy không hỗ trợ hoặc giảm chuyển động thì đổi ngay.
 const meta = $('#themeColor');
-const apply = (toi) => { if (toi) d.dataset.theme = 'toi'; else delete d.dataset.theme; if (meta) meta.content = toi ? '#0E0F15' : '#FAFAFC'; };
+const apply = (toi) => { if (toi) d.dataset.theme = 'toi'; else delete d.dataset.theme; if (meta) meta.content = toi ? '#1A1C27' : '#F8F6F0'; };
 $$('[data-theme-btn]').forEach((b) => b.addEventListener('click', () => {
   const toi = d.dataset.theme !== 'toi'; keep('bt:theme', toi ? 'toi' : 'sang');
   if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return apply(toi);

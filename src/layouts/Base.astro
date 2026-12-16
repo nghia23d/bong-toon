@@ -40,7 +40,7 @@ const NOTICE = `<!--
   <meta name="tdm-reservation" content="1">
   <meta name="tdm-policy" content={abs('/chinh-sach/#ban-quyen').href}>
   <meta name="copyright" content={`© ${SITE.name}`}>
-  <meta name="theme-color" content="#FAFAFC" id="themeColor">
+  <meta name="theme-color" content="#F8F6F0" id="themeColor">
   <link rel="icon" href="/assets/logo.webp" type="image/webp">
   <link rel="apple-touch-icon" href="/assets/logo-180.png">
   <link rel="sitemap" href="/sitemap-index.xml">
@@ -59,7 +59,7 @@ const NOTICE = `<!--
     // Chọn sáng/tối trước khi vẽ trang để không nháy: theo lựa chọn đã lưu, chưa chọn thì theo máy.
     (function (d) { d.classList.add('js'); var t = null; try { t = localStorage.getItem('bt:theme'); } catch (e) {}
       if (t === 'toi' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) d.dataset.theme = 'toi';
-      var m = document.getElementById('themeColor'); if (m && d.dataset.theme) m.content = '#0E0F15';
+      var m = document.getElementById('themeColor'); if (m && d.dataset.theme) m.content = '#1A1C27';
       // có lịch sử đọc: giữ sẵn chỗ cho hàng "Đọc tiếp" ở trang chủ để trang không bị đẩy khi JS điền vào
       try { if (Object.keys(JSON.parse(localStorage.getItem('bt:doc')) || {}).length) d.dataset.reads = '1'; } catch (e) {} })(document.documentElement);
     // chuyển trang mờ dần (CSS @view-transition): hủy giữa chừng thì trình duyệt ném lỗi vô hại, nuốt đi cho sạch console
