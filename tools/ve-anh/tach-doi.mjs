@@ -12,8 +12,9 @@ export async function tach(file) {
   const nua = (l, r) => sharp(file).extract({ left: l, top: 0, width: r - l, height: h }).resize({ width: 1024, kernel: "lanczos3" }); // phóng về rộng 1024 như khung thường
   return [nua(0, g0), nua(g1, w), cot.length];
 }
+// tên có dấu '-' (ảnh mẫu bối cảnh) thì nối hai tên bằng '~': _doi-<a>~<b>.png
 if (dir) for (const f of readdirSync(dir).filter((x) => /^_doi-.+-.+\.png$/.test(x))) {
-  const [a, b] = f.slice(5, -4).split('-'), [L, R, ok] = await tach(`${dir}/${f}`);
+  const [a, b] = f.includes('~') ? f.slice(5, -4).split('~') : f.slice(5, -4).split('-'), [L, R, ok] = await tach(`${dir}/${f}`);
   if (!ok) { console.log(`${f}: không thấy rãnh giữa, bỏ (vẽ lại từng khung)`); unlinkSync(`${dir}/${f}`); continue; }
   await L.toFile(`${dir}/${a}.png`); await R.toFile(`${dir}/${b}.png`); unlinkSync(`${dir}/${f}`); console.log(`${f} → ${a}.png, ${b}.png`);
 }
