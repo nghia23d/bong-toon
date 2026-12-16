@@ -100,20 +100,6 @@
           "text": "Dao ấy lão phu chưa từng thấy.",
           "x": 50,
           "y": 12
-        },
-        {
-          "who": "phuchinh",
-          "type": "say",
-          "text": "Lời khai năm ấy do thái tử đưa tới. Lão phu đã tin.",
-          "x": 55,
-          "y": 86
-        },
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Thái tử năm ấy, nay là vua.",
-          "x": 50,
-          "y": 98
         }
       ],
       "sfx": [],
@@ -144,7 +130,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Lão phu ký án. Đó là lỗi của lão phu.",
+          "text": "Lời khai năm ấy do Nha Lễ đưa lên. Lão phu đã tin.",
           "x": 50,
           "y": 88
         }
@@ -170,15 +156,23 @@
           "expression": "reading"
         }
       ],
-      "action_en": "memory, four years ago: a younger PHU CHINH with a grey beard reads a document by a lamp; from the edge of the frame a young man's yellow sleeve sets another paper on the table, a thin bamboo riding crop with a yellow silk tassel lying beside it; the young man's face is cut off by the frame",
+      "action_en": "memory, four years ago: a younger PHU CHINH with a grey beard signs a document by a lamp; from the edge of the frame a wide dark-blue eunuch's sleeve, wrist hidden, sets another paper on the table; no face shown",
       "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "phuchinh",
+          "type": "say",
+          "text": "Lão phu ký án. Đó là lỗi của lão phu.",
+          "x": 55,
+          "y": 88
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "05"
+      "image": "05b"
     },
     {
       "id": "ch08-p06",
@@ -294,7 +288,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Năm ấy hổ thắng. Người dâng danh sách ba trăm tên cũng là thái tử.",
+          "text": "Danh sách ba trăm tên năm ấy cũng qua Nha Lễ.",
           "x": 50,
           "y": 12
         }
@@ -330,13 +324,6 @@
           "text": "Mạnh chạy báo Lộc, không báo lão phu.",
           "x": 80,
           "y": 10
-        },
-        {
-          "who": "phuchinh",
-          "type": "say",
-          "text": "Năm ấy, Lộc là thái giám Nha Lễ.",
-          "x": 80,
-          "y": 22
         }
       ],
       "sfx": [],
@@ -352,6 +339,24 @@
         ]
       },
       "image": null
+    },
+    {
+      "id": "ch08-p09a",
+      "mood": "E",
+      "place": "ho-vien-dem",
+      "scene_tint": "lacquer black and warm lamp gold",
+      "shot": "extreme close-up, memory flash, soft vignette",
+      "group_with": null,
+      "cast": [],
+      "action_en": "memory flash, close-up: the wide dark-blue sleeve of the eunuch LOC as he holds out a lantern at the tiger cage at night; at the edge of the sleeve the tip of a short yellow silk tassel and two small glossy black pea-sized beads just peek out; no face",
+      "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "09a"
     },
     {
       "id": "ch08-p10",
@@ -375,16 +380,9 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Hổ thắng thì vua phải tự tay chém hổ trước triều.",
+          "text": "Năm ấy, Lộc giữ Nha Lễ.",
           "x": 50,
           "y": 12
-        },
-        {
-          "who": "phuchinh",
-          "type": "say",
-          "text": "Không thì điềm không thành.",
-          "x": 55,
-          "y": 86
         }
       ],
       "sfx": [],
@@ -428,7 +426,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Vua không tha được. Lệ là thế.",
+          "text": "Hổ thắng thì vua phải tự tay chém hổ. Không thì điềm không thành.",
           "x": 62,
           "y": 12
         }
@@ -461,7 +459,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Còn lá vông? Ngài muốn Mun ngủ gục dưới chân voi.",
+          "text": "Lá vông này của ai? Ngài muốn Mun ngủ?",
           "x": 40,
           "y": 10
         }
@@ -549,6 +547,13 @@
       "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
       "technique": null,
       "dialogue": [
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Mun nằm theo tay ta. Bạch quỳ được không?",
+          "x": 50,
+          "y": 12
+        },
         {
           "who": "cam",
           "type": "say",
@@ -748,7 +753,7 @@
           "expression": "-"
         }
       ],
-      "action_en": "reuse crop, memory: the KING walking in at night, the thin bamboo crop with the yellow tassel at his sash",
+      "action_en": "reuse crop, memory: the KING walking in at night, the end of the thin bamboo crop with its yellow tassel at his hip",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [],

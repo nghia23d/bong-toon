@@ -109,9 +109,16 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Vua bảo tôi ném túi này vào Bạch. Tôi không ném.",
+          "text": "Vua bảo tôi ném túi này vào Bạch.",
           "x": 38,
           "y": 88
+        },
+        {
+          "who": "thua",
+          "type": "say",
+          "text": "Vua? Hại Bạch để chi?",
+          "x": 65,
+          "y": 12
         }
       ],
       "sfx": [],
@@ -142,8 +149,15 @@
         {
           "who": "cam",
           "type": "say",
+          "text": "Để voi chạy khỏi vòng. Tôi không ném.",
+          "x": 50,
+          "y": 12
+        },
+        {
+          "who": "cam",
+          "type": "say",
           "text": "Tôi thử Bạch bằng lửa. Là tôi sai.",
-          "x": 45,
+          "x": 50,
           "y": 88
         }
       ],
@@ -497,7 +511,7 @@
           "expression": "kneeling"
         }
       ],
-      "action_en": "CAM kneels; the KING stands at the bars, agarwood beads in his right hand",
+      "action_en": "CAM kneels; the KING stands at the bars, a string of big rough dark-brown agarwood beads, each the size of a thumb joint, no tassel in his right hand",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [
@@ -513,7 +527,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "13"
+      "image": "13b"
     },
     {
       "id": "ch09-p14",
@@ -573,14 +587,14 @@
           "expression": "leaning in"
         }
       ],
-      "action_en": "inside the cage CAM keeps her left palm on MUN's shoulder and puts her other hand on the buckle of the heavy iron collar, still closed; the KING leans close to the bars with a lamp",
+      "action_en": "inside the cage CAM keeps her left palm on MUN's shoulder and puts her other hand on the buckle of the heavy iron collar, still closed; the KING leans close to the bars with a lamp, his eyes resting on the collar at MUN's neck with a faraway, almost fond look",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [
         {
           "who": "vua",
           "type": "say",
-          "text": "Tháo xích cổ ra. Trẫm muốn xem nó.",
+          "text": "Tháo xích cổ ra. Trẫm muốn nhìn nó lần cuối.",
           "x": 60,
           "y": 12
         }
@@ -589,7 +603,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "15b"
+      "image": "15c"
     },
     {
       "id": "ch09-p16",
@@ -618,14 +632,14 @@
           "expression": "frozen hands"
         }
       ],
-      "action_en": "the heavy iron collar is still buckled tight around MUN's neck, covering the whole right side; beyond the bars the KING's lamp-lit face smiles fondly at the collar; in the foreground CAM's fingers have stopped dead on the closed buckle",
+      "action_en": "the heavy iron collar is still buckled tight around MUN's neck, covering the whole right side; beyond the bars the KING's lamp-lit face looks at the collar softly, wistful, almost tender; in the foreground CAM's fingers have stopped dead on the closed buckle",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
       "dialogue": [
         {
           "who": "vua",
           "type": "say",
-          "text": "Xích che mất vết dao của nó.",
+          "text": "Tội nghiệp. Xích che cả vết dao.",
           "x": 60,
           "y": 10
         }
@@ -634,7 +648,7 @@
       "inset_portrait": null,
       "gap_after": "short",
       "reuse": null,
-      "image": "16b"
+      "image": "16c"
     },
     {
       "id": "ch09-p17",
