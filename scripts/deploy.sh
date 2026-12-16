@@ -9,7 +9,7 @@ URL="https://github.com/$OWNER/$REPO.git"
 
 node tools/kiem-tra.mjs
 SITE_URL="https://$OWNER.github.io" BASE_PATH="/$REPO" npx astro build
-OUT=$(mktemp -d)
+OUT=$(mktemp -d); trap 'rm -rf "$OUT"' EXIT # mỗi lần deploy là một bản sao web ~150 MB: phải xoá, từng để lại 72 bản làm đầy ổ
 if git clone -q --depth 1 --branch gh-pages "$URL" "$OUT" 2>/dev/null; then :; else
   git -C "$OUT" init -q -b gh-pages
 fi
