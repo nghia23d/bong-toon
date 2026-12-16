@@ -74,17 +74,10 @@
       "mood": "B",
       "place": "toa-luc-thi",
       "scene_tint": "cool steel blue daylight",
-      "shot": "crop of ch05-p02",
+      "shot": "medium close-up",
       "group_with": null,
-      "cast": [
-        {
-          "id": "van",
-          "version": "default",
-          "position": "fg",
-          "expression": "determined, chin up"
-        }
-      ],
-      "action_en": "reuse crop of ch05-p02: the receptionist with the desk phone at her ear, a big comic sweat drop",
+      "cast": [],
+      "action_en": "the young receptionist (dark hair in a low bun, grey suit, name badge) behind the white marble desk pressing the desk phone receiver to her ear, eyes wide, polite frozen smile, a big comic sweat drop on her temple; nobody else in frame",
       "background_en": "minimalist lobby, cool light",
       "technique": null,
       "dialogue": [
@@ -99,16 +92,8 @@
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch05-p02",
-        "crop": [
-          50,
-          0,
-          50,
-          60
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "03b"
     },
     {
       "id": "ch05-p04",
@@ -164,7 +149,7 @@
           "expression": "hard"
         }
       ],
-      "action_en": "VAN's hand slapping her white phone face-up on the dark wood desk, the screen showing only a blurred number",
+      "action_en": "VAN's hand (cream ribbed turtleneck sleeve, red string bracelet) slapping her white phone FACE-UP on the dark wood desk: the bright lit screen faces up toward the viewer, showing only a blurred row of grey digits, no readable text",
       "background_en": "dark wood grain, one bonsai cedar at the edge",
       "technique": null,
       "dialogue": [
@@ -172,7 +157,7 @@
           "who": "van",
           "type": "say",
           "text": "Số này. Của anh?",
-          "x": 48,
+          "x": 28,
           "y": 86
         }
       ],
@@ -180,7 +165,7 @@
       "inset_portrait": null,
       "gap_after": "short",
       "reuse": null,
-      "image": "05"
+      "image": "05b"
     },
     {
       "id": "ch05-p06",
@@ -212,17 +197,17 @@
       "mood": "A",
       "place": "toa-luc-thi",
       "scene_tint": "cool steel blue daylight",
-      "shot": "crop of ch05-p06",
+      "shot": "close-up, eye level",
       "group_with": null,
       "cast": [
         {
           "id": "luc",
           "version": "default",
           "position": "fg",
-          "expression": "eyes widening a fraction"
+          "expression": "steady, admitting it"
         }
       ],
-      "action_en": "reuse crop of ch05-p06: LUC looking up at her",
+      "action_en": "LUC lifting his eyes from the phone to look straight up at VAN off-panel, calm and grave, the white phone still lit in his left hand, his right hand bandaged",
       "background_en": "blurred glass and sky",
       "technique": null,
       "dialogue": [
@@ -237,16 +222,8 @@
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": {
-        "from": "ch05-p06",
-        "crop": [
-          10,
-          10,
-          80,
-          70
-        ]
-      },
-      "image": null
+      "reuse": null,
+      "image": "07b"
     },
     {
       "id": "ch05-p08",
@@ -845,8 +822,15 @@
       "scene_tint": "dark night beige with a cold phone glow",
       "shot": "extreme close-up, top-down",
       "group_with": null,
-      "cast": [],
-      "action_en": "GIANG's fingers setting the white phone back on the kitchen island, nudging it until it lines up exactly with the counter edge, next to the tea cup whose handle is also perfectly aligned",
+      "cast": [
+        {
+          "id": "giang",
+          "version": "default",
+          "position": "fg",
+          "expression": "precise"
+        }
+      ],
+      "action_en": "GIANG's hand only (cream cable-knit cardigan sleeve, bare wrist, NO bracelet, NO jewellery) setting VAN's white phone back on the kitchen island, nudging it until it lines up exactly with the counter edge, next to the cream tea cup whose handle is also perfectly aligned",
       "background_en": "dark, cold glow",
       "technique": null,
       "dialogue": [],
@@ -854,7 +838,7 @@
       "inset_portrait": null,
       "gap_after": "long",
       "reuse": null,
-      "image": "25"
+      "image": "25b"
     }
   ]
 }

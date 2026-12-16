@@ -27,7 +27,7 @@
           "type": "say",
           "text": "Tôi đưa cái điện thoại đó cho một người.",
           "x": 50,
-          "y": 86
+          "y": 62
         }
       ],
       "sfx": [],
@@ -231,9 +231,9 @@
       "reuse": {
         "from": "ch07-p05",
         "crop": [
-          60,
-          30,
-          40,
+          5,
+          48,
+          50,
           50
         ]
       },
@@ -843,13 +843,19 @@
       "group_with": null,
       "cast": [
         {
+          "id": "van",
+          "version": "default",
+          "position": "fg",
+          "expression": "(only her hand)"
+        },
+        {
           "id": "giang",
           "version": "default",
           "position": "bg",
           "expression": "pouring"
         }
       ],
-      "action_en": "VAN's white phone glowing in her hand in the foreground; behind it, out of focus, GIANG's two hands still holding the thermos, pouring",
+      "action_en": "VAN's hand in the foreground (cream ribbed turtleneck sleeve, red string bracelet with glass vial) holding her white phone, the lit screen facing the viewer; behind it, out of focus, GIANG's two hands in cream cable-knit cardigan sleeves still holding the cream thermos, pouring tea",
       "background_en": "dark, blue glow",
       "technique": null,
       "dialogue": [
@@ -873,7 +879,7 @@
       "inset_portrait": null,
       "gap_after": "long",
       "reuse": null,
-      "image": "22"
+      "image": "22c"
     },
     {
       "id": "ch07-p23",
@@ -890,7 +896,7 @@
           "expression": "tense, hiding it"
         }
       ],
-      "action_en": "VAN holding her white phone low against her chest, angled away from the kitchen island, screen facing the viewer and filling most of the frame, phone screen large and readable area left blank for chat bubbles; her other hand half shielding it; at the edge of the frame, out of focus, the small cream tea cup steaming",
+      "action_en": "VAN (cream ribbed turtleneck, olive apron, red string bracelet) holding her white phone low against her chest; the phone's lit SCREEN faces the viewer (we see the glowing screen, not the back of the phone) and fills most of the frame, screen area left blank for chat bubbles; her other hand half shielding it from the kitchen; at the edge of the frame, out of focus, the small cream tea cup steaming",
       "background_en": "dark apartment, warm lamp, blue glow",
       "technique": null,
       "dialogue": [
@@ -899,14 +905,14 @@
           "type": "sms",
           "text": "Trà hoa cúc. Ngửi kỹ hương cuối.",
           "x": 20,
-          "y": 50
+          "y": 86
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
       "reuse": null,
-      "image": "23b"
+      "image": "23c"
     },
     {
       "id": "ch07-p24",

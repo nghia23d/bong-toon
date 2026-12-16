@@ -418,6 +418,31 @@
       "image": null
     },
     {
+      "id": "ch02-p13",
+      "mood": "A",
+      "place": "benh-vien",
+      "scene_tint": "pale blue-white",
+      "shot": "extreme close-up on the eyes",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "luc",
+          "version": "default",
+          "position": "fg",
+          "expression": "silent, a flicker of pain quickly hidden"
+        }
+      ],
+      "action_en": "LUC's dark eyes and the faint frown line between his brows, his gaze dropping for a second before meeting hers again; coat collar up",
+      "background_en": "blurred cool window light",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "long",
+      "reuse": null,
+      "image": "13b"
+    },
+    {
       "id": "ch02-p12",
       "mood": "A",
       "place": "benh-vien",
@@ -457,31 +482,6 @@
         ]
       },
       "image": null
-    },
-    {
-      "id": "ch02-p13",
-      "mood": "A",
-      "place": "benh-vien",
-      "scene_tint": "pale blue-white",
-      "shot": "extreme close-up on the eyes",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "luc",
-          "version": "default",
-          "position": "fg",
-          "expression": "silent, a flicker of pain quickly hidden"
-        }
-      ],
-      "action_en": "LUC's dark eyes and the faint frown line between his brows, his gaze dropping for a second before meeting hers again; coat collar up",
-      "background_en": "blurred cool window light",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "long",
-      "reuse": null,
-      "image": "13b"
     },
     {
       "id": "ch02-p14",
@@ -708,7 +708,7 @@
           "who": "giang",
           "type": "say",
           "text": "Đừng tin anh ta, nhé. Anh ta muốn Vãn Hương, không phải em.",
-          "x": 15,
+          "x": 35,
           "y": 86
         }
       ],
@@ -718,10 +718,10 @@
       "reuse": {
         "from": "ch02-p16",
         "crop": [
-          50,
-          0,
-          50,
-          60
+          28,
+          18,
+          70,
+          70
         ]
       },
       "image": null
@@ -841,7 +841,7 @@
           "expression": "hesitating"
         }
       ],
-      "action_en": "VAN's hand holding the pen above a signature line, the red string bracelet and glass vial charm hanging from her wrist; the paper shows only blurred lines",
+      "action_en": "VAN's hand (pale blue striped hospital-gown sleeve, red string bracelet with glass vial charm) holding a pen that HOVERS clearly above the signature line: a visible gap between the pen tip and the paper, NOT touching, NOT writing, the hand frozen mid-air in hesitation; the paper shows only blurred grey lines, no text",
       "background_en": "white paper, cold light",
       "technique": null,
       "dialogue": [],
@@ -849,7 +849,7 @@
       "inset_portrait": null,
       "gap_after": "long",
       "reuse": null,
-      "image": "22"
+      "image": "22b"
     },
     {
       "id": "ch02-p23",
@@ -921,10 +921,10 @@
       "reuse": {
         "from": "ch02-p23",
         "crop": [
-          0,
-          0,
-          60,
-          60
+          45,
+          5,
+          55,
+          55
         ]
       },
       "image": null

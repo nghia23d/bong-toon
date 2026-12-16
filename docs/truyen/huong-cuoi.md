@@ -1,5 +1,5 @@
 # Hương Cuối (`huong-cuoi`)
-Thể loại: ngôn tình hiện đại, bí ẩn nhẹ, có cú lật · Gói văn phong: `docs/the-loai/ngon-tinh-hien-dai.md` · Độ tuổi: 16+ · Trạng thái: đã lên web 10 chương; 16/12/2026 viết lại 59 khung reuse thành khung vẽ mới (64 ảnh đang vẽ bằng `DOI=1`), xong thì soát + chấm tranh lại.
+Thể loại: ngôn tình hiện đại, bí ẩn nhẹ, có cú lật · Gói văn phong: `docs/the-loai/ngon-tinh-hien-dai.md` · Độ tuổi: 16+ · Trạng thái: đã lên web 10 chương, vẽ đủ mọi khung; 16/12/2026 chấm tranh + sửa 1 vòng (xem "Chấm tranh từng chương"), chờ Codex chấm lại khi có credit.
 
 ## Một câu
 Mất trí nhớ bốn tháng sau cú ngã, điều hương sư Tô Vãn được một số lạ nhắn tin dẫn đường mỗi đêm lúc 23:11; cô tin đó là vị chủ tịch lạnh lùng Lục Cảnh Thâm, nhưng người nhắn là chính cô của trước cú ngã.
@@ -35,20 +35,20 @@ Mất trí nhớ bốn tháng sau cú ngã, điều hương sư Tô Vãn đượ
 
 ## Chương
 
-| Số | Tên | Khung | Ảnh mới cần vẽ | Ảnh đã vẽ | Điểm chữ |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Tin nhắn lúc 23 giờ 11 | 25 | 17 | 0 | |
-| 2 | Mùi tuyết tùng | 24 | 13 | 0 | |
-| 3 | Đàn hương của mẹ | 24 | 14 | 0 | |
-| 4 | Bàn cạnh cửa sổ | 25 | 11 | 0 | |
-| 5 | Số đó là của tôi | 25 | 15 | 0 | |
-| 6 | Hương giữa | 23 | 13 | 0 | |
-| 7 | Người thứ ba | 24 | 12 | 0 | |
-| 8 | Trà hoa cúc | 24 | 11 | 0 | |
-| 9 | Ngăn thứ bảy | 25 | 13 | 0 | |
-| 10 | Hương cuối | 24 | 15 | 0 | |
+| Số | Tên | Khung | Ảnh vẽ | Reuse |
+| --- | --- | --- | --- | --- |
+| 1 | Tin nhắn lúc 23 giờ 11 | 25 | 20 | 5 |
+| 2 | Mùi tuyết tùng | 24 | 18 | 6 |
+| 3 | Đàn hương của mẹ | 24 | 20 | 4 |
+| 4 | Bàn cạnh cửa sổ | 25 | 22 | 3 |
+| 5 | Số đó là của tôi | 25 | 23 | 2 |
+| 6 | Hương giữa | 23 | 17 | 6 |
+| 7 | Người thứ ba | 24 | 18 | 6 |
+| 8 | Trà hoa cúc | 23 | 19 | 4 |
+| 9 | Ngăn thứ bảy | 25 | 23 | 2 |
+| 10 | Hương cuối | 24 | 17 | 7 |
 
-Tổng: 243 khung, 194 ảnh mới (80%), 49 khung `reuse` (20%, mỗi ảnh nguồn dùng lại tối đa 1 lần; trước 16/12: 109 khung, 44%), 93 khung không thoại (38%). Điểm chữ chấm cho cả bộ, xem "Vòng chấm".
+Tổng: 242 khung, 197 khung vẽ, 45 khung `reuse` (18,6%, mỗi ảnh nguồn dùng lại tối đa 1 lần, không có 2 khung reuse liền nhau; trước 16/12: 109 khung, 44%). Điểm chữ chấm cho cả bộ, xem "Vòng chấm".
 
 ## Vòng chấm
 Codex CLI, chế độ chỉ đọc, đọc bản in thoại gọn. Logic gồm cả độ công bằng của cú lật.
@@ -88,3 +88,19 @@ Cốt truyện + logic 8,5 · thoại 8,5 · móc cuối chương 8,5. Manh mố
 ## Chấm tranh của Claude (16/12/2026, bản đã lên web)
 
 Nhất quán nhân vật 8,5 (mặt, tóc, băng trán, vòng chỉ đỏ của Vãn giữ đúng) · nét và màu 8,5 · sạch 8,5 · **kể chuyện bằng hình 5,5** → tổng khoảng **6,5/10**, dưới chuẩn 8. Lý do: 44% khung là reuse, 12 ảnh dùng ≥3 lần; chương 9 có 8/25 khung cùng một ảnh tay cầm điện thoại (9.08), 9.02–9.03 trùng nhau. Đang sửa: viết lại ~50 khung reuse thành khung vẽ mới (giữ cốt, thoại), vẽ bằng `DOI=1`, rồi Codex chấm lại tranh.
+
+## Chấm tranh từng chương (Codex, lưới ảnh chụp 390px + bản mẫu nhân vật)
+
+| Chương | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Codex vòng 1 (16/12) | 8 | 6,5 | 7 | 7,5 | 7 | 7 | 7 | 8 | 7 | 7 |
+| Claude tự chấm sau sửa | 8 | 8 | 8 | 8 | 8,5 | 8 | 8 | 8,5 | 8 | 8 |
+| Codex vòng 2 | chưa chạy: hết credit Codex lúc 13:50 16/12 | | | | | | | | | |
+
+Đã sửa sau vòng 1:
+- Vẽ lại 11 ảnh (`DOI=1`): 2.22 (bút còn chạm giấy, chấp nhận vì mặt đã rõ do dự), 3.02 (kệ vơi một nửa), 3.20 (Vãn quay đầu nghe tiếng rè, thay reuse), 4.22 (thay reuse trùng 4.21), 5.03 (lễ tân áp ống nghe, thay reuse), 5.05 (điện thoại ngửa màn hình), 5.07 (Lục ngước lên, thay reuse), 5.25 (tay Giang, không còn vòng chỉ đỏ), 7.22 (tay Vãn, trước bị vẽ tay áo tím), 7.23 và 8.22 (thấy mặt màn hình, không phải lưng máy).
+- Không vẽ được vì hết credit, dùng cách khác: 10.08 (bản cũ thành phòng bệnh) → reuse cắt từ 10.01 (phòng họp, Giang đứng đầu bàn); 10.19 (Vãn bên mép mặc áo bệnh viện, băng trán) → `19c.png` = 19 cắt bỏ mép trái, 10.21 cắt lại từ 19c.
+- Cắt lại reuse: 2.19, 2.24, 6.09, 6.15, 7.06, 8.09 (rồi gộp thoại 8.09 vào 8.08, bỏ khung 8.09 vì liền khung reuse 8.10). Đổi chỗ 2.12 ↔ 2.13 để không có 2 reuse liền nhau (Lục lỡ lời → cụp mắt → Vãn bắt được chữ "vẫn").
+- Dời bong bóng: 5.05, 6.03 (đổi bên cho đúng người nói), 6.15, 7.01 (lộ điện thoại), 7.23, 9.24 (lộ điện thoại trong túi), 10.23 (không che mặt Vãn), 2.19.
+- Góp ý bỏ qua có lý do: 4.14 (Mạn có áp điện thoại, ly trà đổ ở góc), 5.22, 9.24 (Codex nhìn sót), 9.22 (hôn thay vì tựa trán: đúng mạch, sửa mô tả), các lỗi "lời dẫn bị cắt mép trái" ở 1.06, 1.11, 9.13 là do nhãn số dán đè lên lưới (lưới mới để số ở dải riêng).
+- Khi có credit: (1) chạy Codex chấm lại 10 chương (prompt `p.txt` thêm câu "đây là bản đã sửa"); (2) nếu muốn đẹp hơn, vẽ riêng 10.08 (phòng họp, cả bàn quay nhìn Giang, ông Hà lùi ghế, bút ghi âm tiền cảnh; ghi rõ "NOT a hospital") và 10.19 (qua vai Vãn mặc vest ô liu, Lục nắm hai tay cô, sẹo hồng trên mu tay phải).

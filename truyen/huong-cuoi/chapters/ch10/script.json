@@ -272,40 +272,48 @@
       "mood": "D",
       "place": "phong-hop",
       "scene_tint": "crisp white daylight",
-      "shot": "wide, from behind the recorder",
+      "shot": "crop of ch10-p01",
       "group_with": null,
       "cast": [
         {
           "id": "giang",
           "version": "default",
           "position": "bg",
-          "expression": "frozen"
+          "expression": "frozen, pale"
         }
       ],
-      "action_en": "the whole room turning to stare at GIANG; the man from Hoa Thinh quietly sliding his chair away from him; the recorder in the foreground",
-      "background_en": "white light",
+      "action_en": "reuse crop of ch10-p01: GIANG standing frozen at the head of the boardroom table while the board members stare at him",
+      "background_en": "modern boardroom high above the city, floor-to-ceiling windows, crisp white daylight",
       "technique": null,
       "dialogue": [
         {
           "who": "giang",
           "type": "say",
           "text": "Trà của cô ấy, uống vào là quên.",
-          "x": 48,
+          "x": 40,
           "y": 12
         },
         {
           "who": "giang",
           "type": "say",
           "text": "Thứ Ba sau tiệc, cô ấy ký xong, chia tiền như đã hứa.",
-          "x": 48,
+          "x": 40,
           "y": 86
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
-      "reuse": null,
-      "image": "08"
+      "reuse": {
+        "from": "ch10-p01",
+        "crop": [
+          25,
+          15,
+          70,
+          70
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch10-p09",
@@ -641,7 +649,7 @@
           "expression": "quiet"
         }
       ],
-      "action_en": "reuse crop of ch10-p16: their hands resting side by side on the railing, almost touching",
+      "action_en": "reuse crop of ch10-p16: their hands side by side on the railing, finally touching",
       "background_en": "deep night blue, warm string lights",
       "technique": null,
       "dialogue": [],
@@ -723,11 +731,11 @@
         {
           "id": "luc",
           "version": "default",
-          "position": "fg",
+          "position": "mid",
           "expression": "nervous for the first time, sincere"
         }
       ],
-      "action_en": "LUC facing her, hands out of his pockets for once, the faint frown line gone",
+      "action_en": "LUC facing her, hands out of his pockets for once, holding her hands, the faint frown line gone (19c = 19 cropped to hide VAN's wrong outfit at the left edge)",
       "background_en": "night bokeh",
       "technique": null,
       "dialogue": [
@@ -743,7 +751,7 @@
       "inset_portrait": null,
       "gap_after": "short",
       "reuse": null,
-      "image": "19"
+      "image": "19c"
     },
     {
       "id": "ch10-p20",
@@ -818,10 +826,10 @@
       "reuse": {
         "from": "ch10-p19",
         "crop": [
-          10,
-          0,
-          80,
-          80
+          15,
+          5,
+          70,
+          70
         ]
       },
       "image": null
@@ -894,7 +902,7 @@
           "type": "sms",
           "text": "Nếu có ngày cô lại quên: cứ yêu anh ấy lại từ đầu.",
           "x": 78,
-          "y": 40
+          "y": 60
         },
         {
           "who": "",
