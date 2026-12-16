@@ -84,3 +84,7 @@ Góp ý bỏ qua có lý do: "Số đó là của tôi" (ch5) giữ nguyên vì 
 ## Chấm của Claude (16/12/2026, sau khi vẽ chương 1–8)
 
 Cốt truyện + logic 8,5 · thoại 8,5 · móc cuối chương 8,5. Manh mối công bằng, twist ch9 tự hiện bằng chính các tin đã gửi. Sửa: 9.4 bỏ câu lặp của Giang. Soát vẽ chương 1–8: sửa khoảng 20 bong bóng sai người nói, 3 vùng cắt reuse trượt sang Vãn (ch3), thay ảnh điện thoại bệnh viện bằng ảnh ở nhà (3.18) cho mọi cảnh nhắn tin từ ch4.
+
+## Chấm tranh của Claude (16/12/2026, bản đã lên web)
+
+Nhất quán nhân vật 8,5 (mặt, tóc, băng trán, vòng chỉ đỏ của Vãn giữ đúng) · nét và màu 8,5 · sạch 8,5 · **kể chuyện bằng hình 5,5** → tổng khoảng **6,5/10**, dưới chuẩn 8. Lý do: 44% khung là reuse, 12 ảnh dùng ≥3 lần; chương 9 có 8/25 khung cùng một ảnh tay cầm điện thoại (9.08), 9.02–9.03 trùng nhau. Đang sửa: viết lại ~50 khung reuse thành khung vẽ mới (giữ cốt, thoại), vẽ bằng `DOI=1`, rồi Codex chấm lại tranh.

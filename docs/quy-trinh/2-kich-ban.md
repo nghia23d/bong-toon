@@ -7,7 +7,7 @@
 1. Dàn ý cả bộ → arc → beat sheet từng chương → kịch bản từng khung (`story/outline.md` giữ ba tầng đầu).
 2. Chuỗi nhân quả phải liền: mỗi chương trả lời "vì sao nhân vật làm vậy" bằng động cơ đã gieo trước, không nhờ trùng hợp.
 3. Mở chương bằng một khung mạnh hoặc nối thẳng cliffhanger chương trước. Kết chương bằng một cái móc (xem mục "Móc cuối chương").
-4. Độ dài: **20–25 khung một chương** (chủ dự án chọn: 10–18 hơi ngắn, quá dài thì ngán). Khoảng 60–70% là ảnh mới, còn lại dùng `reuse` (phóng một vùng ảnh có sẵn) cho khung phản ứng, cận mắt, cận tay.
+4. Độ dài: **20–25 khung một chương** (chủ dự án chọn: 10–18 hơi ngắn, quá dài thì ngán). **Ít nhất 75% là ảnh mới**; `reuse` (phóng một vùng ảnh có sẵn) chỉ cho khung phản ứng, cận mắt, cận tay ngay sau khung gốc. Luật cứng: reuse ≤ 25%, mỗi ảnh nguồn dùng lại tối đa 1 lần, không reuse chéo chương (trừ hồi tưởng), không 2 khung reuse liền nhau; cảnh nhắn tin dài phải đổi góc máy mỗi 2–3 tin (xem `docs/bai-hoc.md`).
 
 ## Móc cuối chương (bắt buộc)
 

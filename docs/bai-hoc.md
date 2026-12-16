@@ -21,6 +21,8 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - Khung `reuse` viết trước khi có ảnh hay cắt trượt sang người khác (Hương Cuối 3.11: định cắt Mạn mà trúng Vãn) → vẽ xong, soát mọi khung reuse trên lưới ảnh chụp, sửa `crop` theo tranh thật.
 - Ảnh khung từng đặt tên theo số thứ tự → chèn khung là lệch ảnh. Nay mỗi khung có trường `image` cố định (16/12/2026); khung mới dùng id + chữ cái.
 
+- **Dùng lại ảnh quá tay làm truyện chán** (Hương Cuối 44% khung reuse, chương 9 có 8 khung cùng một ảnh điện thoại; chủ dự án: "ảnh bị crop crop, chất lượng không bằng bộ cũ"). Luật: reuse ≤ 25% số khung, mỗi ảnh nguồn dùng lại tối đa 1 lần, không reuse chéo chương (trừ hồi tưởng có chủ ý), không 2 khung reuse liền nhau. Cảnh nhắn tin dài: mỗi 2–3 tin đổi góc máy / biểu cảm / đồ vật, đừng lặp một khung màn hình. Thiếu credit thì vẽ đôi (`DOI=1`), không lấy reuse bù.
+
 ## Web
 
 - Bong bóng: đè nhau, đuôi chỉ lệch, đo sai lúc đang hiệu ứng thu nhỏ, font tải muộn làm bong bóng rộng ra → đã xử lý trong `src/scripts/bubbles.js` (đo ở cỡ thật, theo dõi đổi cỡ, đuôi `--tx`, lời dẫn đứng yên). Vẫn quét bằng Playwright trước khi deploy; trình quét cũng phải đo ở cỡ thật (`.bb-do`).
