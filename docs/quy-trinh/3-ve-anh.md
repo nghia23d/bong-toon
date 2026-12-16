@@ -39,7 +39,7 @@ Nền trắng phẳng, ánh sáng trung tính, khổ ngang 3:2: mặt trước, 
 
 ## Hậu kỳ (đã có trong `nen-anh.mjs`)
 
-Grain đơn sắc ~5% (mood E ~12%, giảm bão hòa). Mood A, D tăng tương phản; B, C tăng nhẹ bão hòa. Không làm mịn, không blur. Giữ bản gốc PNG.
+**Không thêm hạt nhiễu** (cả hậu kỳ lẫn prompt): ở 800px WebP hạt thành gai lợn cợn và làm ảnh nặng gấp ~4. Mood E giảm bão hòa; A, D tăng tương phản; B, C tăng nhẹ bão hòa. WebP chất lượng 82. Không làm mịn, không blur. Giữ bản gốc PNG.
 
 ## Kiểm tra ảnh (dính ≥ 2 lỗi thì vẽ lại)
 

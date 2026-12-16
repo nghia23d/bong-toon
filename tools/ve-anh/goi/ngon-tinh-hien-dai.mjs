@@ -6,7 +6,7 @@ export const MOOD = {
   B: 'Bright clean pastel colors and a flat simple background with soft sparkles. Light comedic deformation allowed: wide round eyes, flustered blush, puffed cheeks, sweat drops, small anger marks, but characters stay on-model and attractive, never chibi.',
   C: 'Warm golden or rose backlight, soft bokeh and floating light particles, gentle bloom on highlights, blushing cheeks, tender eye contact, close intimate framing with shallow depth of field. Linework stays crisp.',
   D: 'Wide establishing view of the location with clean accurate perspective: modern city architecture or a minimal elegant interior. Soft natural or practical lighting, calm airy composition, characters small in the frame.',
-  E: 'Faded memory look: desaturated sepia-lilac palette, soft light leaks, blurred dreamy edges and vignette, slight film grain, figures partly dissolving into light.',
+  E: 'Faded memory look: desaturated sepia-lilac palette, soft light leaks, blurred dreamy edges and vignette, figures partly dissolving into light.',
 };
 export const AVOID = 'Avoid: gritty or horror tone, heavy solid black spot shadows, historical or murim costumes, fantasy elements, Korean action-manhwa look, chibi or super-deformed bodies, childish proportions, same-face characters, thick sketchy outlines, painterly or watercolor rendering, photorealistic or 3D render look, plastic airbrushed skin, cluttered backgrounds, neon overload, stiff symmetrical standing pose, any text, letters, numbers, logos, readable phone screens, speech bubbles, watermark or signature, nudity, gore.';
 export const MAU = null;

@@ -13,6 +13,7 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 
 ## Hình
 
+- Hạt nhiễu (film grain) cho "chất giấy in" làm ảnh web gai lợn cợn, nặng gấp ~4 (chủ dự án: "ảnh gai gai ghê quá") → đã bỏ ở `nen-anh.mjs` và prompt; đừng thêm lại. Muốn ảnh nhẹ thì hạ cỡ ảnh, đừng hạ chất lượng dưới 80.
 - Tả chung chung ("đẹp", "ngầu") → model ra concept art bóng bẩy, nhiều chi tiết. Dùng STYLE BLOCK cố định + ảnh chuẩn nét + dòng CLEAN.
 - Model vẽ nữ tóc dài thành nam, linh thú thành người (cả ở chân dung) → câu đầu bible nói rõ giới tính/loài; script tự thêm "ANIMAL PORTRAIT" cho con vật.
 - Script tự chọn nhân vật lên bìa theo tên thư mục → bìa thiếu nhân vật chính. Luôn chỉ định `--main=` / `truyen.json → main`.
@@ -32,7 +33,7 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 ## Chủ dự án (Nghĩa) thích / không thích
 
 - Thích: nhất quán hơn hết; mobile first rồi PC kỹ như nhau; menu hamburger; thanh tiến độ thẳng mảnh; chuyển cảnh mềm; nội dung hấp dẫn nhưng trang chủ gọn (đề cử, đọc thử; bỏ mục "Mới cập nhật", không cần sâu vậy); chương 20–25 khung; nhân vật có ngoại hình và tính cách riêng, nhìn là biết; làm tới đâu deploy tới đó (thiếu vài khung/bìa vẫn ra, bổ sung sau); nền chấm bi, sáng dịu, tối không đen; chống copy nhưng không hại SEO; 8–9/10 là đạt.
-- Không thích: cốt truyện làng nhàng (Gió Ngược bị chê "middle"), điều hướng dưới đáy, số % tiến độ, họa tiết riêng của một truyện làm chữ ký cho cả web, slogan sáo, mục liệt kê tính năng cơ bản, ảnh rối nhiều chi tiết, nhân vật "AI" chung chung, bong bóng to, ảnh lặp / crop nhiều lần.
+- Không thích: cốt truyện làng nhàng (Gió Ngược bị chê "middle"), điều hướng dưới đáy, số % tiến độ, họa tiết riêng của một truyện làm chữ ký cho cả web, slogan sáo, mục liệt kê tính năng cơ bản, ảnh rối nhiều chi tiết, nhân vật "AI" chung chung, bong bóng to, ảnh lặp / crop nhiều lần, ảnh gai / hạt nhiễu.
 
 ## Quy trình
 

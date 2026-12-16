@@ -38,14 +38,14 @@ Bản máy đọc của mục 4–6: `tools/ve-anh/goi/murim-han.mjs` (sửa ở
 5. **Trang phục:** phom đơn giản.
    - Hoa văn (gấm, hoa) là họa tiết IN PHẲNG lên vải, không thêu nổi.
    - Bỏ viền vàng và trang sức thừa. Mỗi nhân vật tối đa 1–2 món phụ kiện đặc trưng.
-6. **Texture:** grain nhẹ toàn ảnh.
+6. **Texture:** sạch, không hạt nhiễu (hạt làm ảnh web gai và nặng).
 7. **Biểu cảm:** rõ, dám cường điệu. Cảnh hài được phép méo mặt, há miệng to, mắt liếc, giọt mồ hôi.
 8. **Hiệu ứng vẽ trong ảnh:** sét vẽ tay, vệt sáng dọc, dải lụa bay, khói trong mờ dạng dải, tia lấp lánh, speed lines gắn với chuyển động, giọt mồ hôi, dấu giận.
 
 ### 4. STYLE BLOCK (đầu mọi prompt)
 
 ```
-Korean murim webtoon panel, modern digital manhwa style. Clean bold black digital lineart with tapered strokes and thicker outer contours. Cel coloring: flat base tones with hard-edged shadow shapes and solid black spot shadows in hair, eye sockets, under the chin and in deep cloth folds; soft gradients only for colored light overlays and hair sheen. Sharp angular faces, narrow eyes with a heavy upper lash line and small irises, minimal nose drawn with one line and a shadow shape, glossy lips with one sharp highlight. Hair in large clumps with sharp pointed tips, dark roots and crisp highlight bands. Fabric patterns such as brocade and florals applied as flat printed textures, not embossed embroidery. Rugged or older male faces get hatching lines and skin texture. Subtle film grain over the whole image. Dramatic crop designed for vertical scrolling.
+Korean murim webtoon panel, modern digital manhwa style. Clean bold black digital lineart with tapered strokes and thicker outer contours. Cel coloring: flat base tones with hard-edged shadow shapes and solid black spot shadows in hair, eye sockets, under the chin and in deep cloth folds; soft gradients only for colored light overlays and hair sheen. Sharp angular faces, narrow eyes with a heavy upper lash line and small irises, minimal nose drawn with one line and a shadow shape, glossy lips with one sharp highlight. Hair in large clumps with sharp pointed tips, dark roots and crisp highlight bands. Fabric patterns such as brocade and florals applied as flat printed textures, not embossed embroidery. Rugged or older male faces get hatching lines and skin texture. Dramatic crop designed for vertical scrolling.
 ```
 
 ### 5. MOOD (mỗi khung chọn 1)
@@ -72,7 +72,7 @@ Wide shot or top-down high-angle view of the location. Clean perspective backgro
 
 **[E] HỒI TƯỞNG**
 ```
-Desaturated palette, heavy grain and noise texture, translucent ghostly figures layered behind the main character, starry or misty background.
+Desaturated palette, translucent ghostly figures layered behind the main character, starry or misty background.
 ```
 
 **Color script theo cảnh:** cùng một cảnh, mọi khung dùng chung **1 tông chủ đạo phủ lên cả nhân vật lẫn nền** (ví dụ: phòng đỏ → mọi thứ ngả đỏ; đêm trăng → xanh lạnh; hoàng hôn → cam tím). Ghi tông này trong kịch bản (trường `scene_tint`) và chèn vào dòng Lighting của prompt.

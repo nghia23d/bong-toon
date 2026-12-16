@@ -74,7 +74,7 @@ Wide establishing view of the location with clean accurate perspective: modern c
 
 **[E] HỒI ỨC**
 ```
-Faded memory look: desaturated sepia-lilac palette, soft light leaks, blurred dreamy edges and vignette, slight film grain, figures partly dissolving into light.
+Faded memory look: desaturated sepia-lilac palette, soft light leaks, blurred dreamy edges and vignette, figures partly dissolving into light.
 ```
 
 **Color script theo cảnh:** cùng một cảnh, mọi khung dùng chung 1 tông chủ đạo (trường `scene_tint`); mặc định lấy từ `world.json → places[].tint`.

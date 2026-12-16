@@ -75,7 +75,7 @@ Establishing view: wide shot of the location with clean accurate perspective, tr
 
 **[E] HỒI ỨC**
 ```
-Memory: faded flashback look, desaturated warm sepia palette with soft rice-paper grain, light leaks, blurred dreamy edges and vignette, figures partly dissolving into light.
+Memory: faded flashback look, desaturated warm sepia palette, light leaks, blurred dreamy edges and vignette, figures partly dissolving into light.
 ```
 
 **Color script theo cảnh:** cùng một cảnh, mọi khung dùng chung 1 tông (`scene_tint`); mặc định lấy từ `world.json → places[].tint`.

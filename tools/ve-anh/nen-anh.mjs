@@ -1,5 +1,5 @@
 // Hậu kỳ + nén ảnh (docs/quy-trinh/3-ve-anh.md): chapters/chXX/out/NN.png → public/truyen/gio-nguoc/XX/NN.webp, ghi kích thước và màu nền chờ vào src/data/anh.json.
-//   grain đơn sắc ~5% (mood E: ~12% và giảm bão hòa) · mood A, D: tăng tương phản, kéo vùng tối về gần đen · mood B, C: tăng nhẹ bão hòa · không làm mịn, không blur.
+//   không thêm hạt nhiễu (16/12: hạt làm ảnh gai, nặng gấp 4) · mood E: giảm bão hòa · mood A, D: tăng tương phản, kéo vùng tối về gần đen · mood B, C: tăng nhẹ bão hòa · không làm mịn, không blur.
 // Ảnh chung: bìa, ảnh chia sẻ, logo (tools/ve-anh/ref/), bản mẫu nhân vật (characters/<id>/default.png).
 // Chạy: node tools/ve-anh/nen-anh.mjs   (thêm --lai để làm lại ảnh đã có; truyện khác: TRUYEN=<slug> node ...)
 import { readdirSync, existsSync, mkdirSync, writeFileSync, readFileSync, statSync } from 'node:fs';
@@ -7,15 +7,13 @@ import sharp from 'sharp';
 import { R, SLUG } from './khoi.mjs';
 const P = R === '.' ? '' : R + '/', REF = R === '.' ? 'tools/ve-anh/ref' : `${R}/ref`, MAN = 'src/data/anh.json', W = 800, LAI = process.argv.includes('--lai');
 const man = JSON.parse(readFileSync(MAN, 'utf8')), pad = (n) => String(n).padStart(2, '0');
-const save = async (img, dst, q = 85) => { mkdirSync(`public${dst}`.replace(/\/[^/]+$/, ''), { recursive: true }); const i = await img.webp({ quality: q, effort: 6 }).toFile(`public${dst}`), d = (await sharp(`public${dst}`).stats()).dominant; man[dst] = [i.width, i.height, '#' + [d.r, d.g, d.b].map((v) => v.toString(16).padStart(2, '0')).join('')]; };
-const grain = async (w, h, sigma) => sharp({ create: { width: w, height: h, channels: 3, background: '#808080', noise: { type: 'gaussian', mean: 128, sigma } } }).greyscale().png().toBuffer();
+const save = async (img, dst, q = 82) => { mkdirSync(`public${dst}`.replace(/\/[^/]+$/, ''), { recursive: true }); const i = await img.webp({ quality: q, effort: 6 }).toFile(`public${dst}`), d = (await sharp(`public${dst}`).stats()).dominant; man[dst] = [i.width, i.height, '#' + [d.r, d.g, d.b].map((v) => v.toString(16).padStart(2, '0')).join('')]; };
 async function hauKy(src, mood) {
   let img = sharp(src).resize({ width: W });
   if (mood === 'A' || mood === 'D') img = img.linear(1.1, -14); // tăng tương phản, vùng tối về gần đen
   if (mood === 'B' || mood === 'C') img = img.modulate({ saturation: 1.08 });
   if (mood === 'E') img = img.modulate({ saturation: 0.6 });
-  const buf = await img.toBuffer(), m = await sharp(buf).metadata();
-  return sharp(buf).composite([{ input: await grain(m.width, m.height, mood === 'E' ? 30 : 12), blend: 'soft-light' }]);
+  return img;
 }
 // Dấu chìm mỗi khung tranh: logo + chữ "Nghĩa Toon", to hơn 15%, độ đục 30%, vị trí ngẫu nhiên theo tên ảnh (cắt góc nào cũng còn dấu ở đâu đó; nén lại vẫn đúng chỗ cũ), có viền tối để nổi trên cả nền sáng lẫn tối. Logo ở tools/ve-anh/ref/logo.png (dùng chung mọi truyện).
 const LG = (await sharp('tools/ve-anh/ref/logo.png').trim().resize({ width: 46 }).png().toBuffer()).toString('base64');
@@ -38,10 +36,10 @@ for (const d of existsSync(`${P}chapters`) ? readdirSync(`${P}chapters`).filter(
       const g = NGUON.get(p.reuse.from), cd = `/truyen/${SLUG}/${d.slice(2)}/${p.id}.webp`, key = p.reuse.crop.join();
       if (!g || !existsSync(g) || (man[cd]?.[3] === key && existsSync(`public${cd}`) && statSync(g).mtimeMs < statSync(`public${cd}`).mtimeMs && !LAI)) continue;
       const m = await sharp(g).metadata(), [x, y, w, h] = p.reuse.crop.map((v, j) => Math.round((v / 100) * (j % 2 ? m.height : m.width)));
-      await save(await dau(await hauKy(await sharp(g).extract({ left: x, top: y, width: Math.min(w, m.width - x), height: Math.min(h, m.height - y) }).png().toBuffer(), p.mood), cd), cd, 78); man[cd].push(key); n++; continue;
+      await save(await dau(await hauKy(await sharp(g).extract({ left: x, top: y, width: Math.min(w, m.width - x), height: Math.min(h, m.height - y) }).png().toBuffer(), p.mood), cd), cd); man[cd].push(key); n++; continue;
     }
     if (p.reuse || !existsSync(src) || (man[dst] && existsSync(`public${dst}`) && !LAI)) continue;
-    await save(await dau(await hauKy(src, p.mood), dst), dst, 78); n++; // 78: nhẹ hơn 85 ~38%, ở 800px nhìn không khác
+    await save(await dau(await hauKy(src, p.mood), dst), dst); n++;
   }
 }
 if (existsSync(`${REF}/bia.png`) && (LAI || !man[`/truyen/${SLUG}/bia.webp`] || statSync(`${REF}/bia.png`).mtimeMs > statSync(`public/truyen/${SLUG}/bia.webp`).mtimeMs)) {
