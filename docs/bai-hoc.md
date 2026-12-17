@@ -84,3 +84,9 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - Trước khi vẽ lại một lỗi lặp ≥3 khung: mở tờ mẫu xem chữ và ảnh có nói cùng một điều không.
 - Đặc điểm đổi theo diễn biến (Mun tháo vòng cổ từ ch10 khung 04b) phải ghi vào từng khung, chấm ra 5 khung lệch.
 - Runner bash đang chạy không đọc lại script khi sed sửa: sửa logs/lam-het.sh thì phải dừng và chạy lại.
+
+## 18/12 rạng sáng: chấm 13 gói sau lượt vẽ cuối
+- Lần trước chỉ sửa bible của Mun, còn câu FIX trong từng khung vẫn ghi "ALMOST BLACK / jet-black": người chấm vẫn trừ 6 khung. Sửa chữ thì sửa HẾT mọi chỗ (grep cả script.json), không chỉ bible.
+- Lỗi lặp nhiều nhất: sẹo lông mày TRÁI của Diễn (sai bên/mờ), ngón chàm chỉ tay PHẢI của Tiên (vẽ cả hai tay hoặc tay trái), Tiên vừa cầm que tre vừa cài que trên búi (thành 2 que), dao/túi của Cẩm cùng một bên hông. Ghi thẳng "viewer's LEFT/RIGHT" khi nhân vật quay lưng hoặc nhìn thẳng.
+- 13 gói Sonnet: 49–90K token/gói, 30–80 giây; 17 khung phải vẽ lại.
+- Codex: lệnh thử "Trả lời: OK" vẫn qua nhưng lệnh vẽ báo hết credit ngay sau đó, nên kiểm credit bằng lệnh thử không đủ chắc.
