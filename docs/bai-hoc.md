@@ -72,3 +72,9 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - Lỗi `referenced_image_paths must contain at most 5 paths`: ảnh ghép đôi gộp ảnh mẫu của 2 khung (6–8 ảnh) nên bị từ chối, ve.sh thấy phiên không thêm khung nào thì DỪNG chương đó, mất nửa lượt.
 - tao-prompt: refs() cắt còn 5, ưu tiên nhân vật > đồ vật > nơi chốn > mẫu nét; khung đôi dùng chung 1 dòng Refs.
 - Sau mỗi lượt reset nên grep "Script error" trong ~/.codex/sessions ngay 5 phút đầu.
+
+## 17/12 tối: tờ mẫu theo trang phục
+- Câu "OUTFIT replaces the sheet clothing" KHÔNG đủ: phụ chính bản "nha" (6 khung ch8), vua bản "an" vẫn ra áo của tờ default; Cam bản "dao" (137 khung) hay thiếu dao vì tờ default không có dao.
+- ve-sheet.mjs giờ tự vẽ characters/<id>/<version>.png cho bản dùng ≥10 khung (lấy default.png làm mẫu mặt); tao-prompt dùng tờ đó thay default nếu có.
+- Luật chung HPT thêm: vị trí dao/túi/bao tay của Cam, chuông cổ tay phải của Thừa, mắt trái đục và tai khuyết của Mun.
+- Chấm 10 gói song song bằng Sonnet: ~70K token/gói, ~1 phút; ra 45 khung vẽ lại (đa số lỗi lặp nói trên).
