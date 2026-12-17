@@ -1,7 +1,7 @@
 // Chuẩn bị đồ chấm ảnh CỐ ĐỊNH cho agent chấm (docs/quy-trinh/5-cham-diem.md): lưới ảnh, tờ bản mẫu, đề bài từng khung, lệnh chấm.
 // Chạy: [TRUYEN=<slug>] node tools/ve-anh/cham-anh.mjs <số chương> [tên khung ...]   (không ghi tên khung = mọi khung đã vẽ)
 // Ra: tools/ve-anh/out/cham/<slug>-chXX/{luoi-1.jpg..., ban-mau.jpg, lenh.txt}. Giao agent: "Đọc <lenh.txt> và làm đúng từng bước."
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import sharp from 'sharp';
 import { BIBLE, R, propsOf, placeOf, placeImg } from './khoi.mjs';
 const n = +process.argv[2], chi = process.argv.slice(3), pad = (x) => String(x).padStart(2, '0');
@@ -10,7 +10,7 @@ const S = JSON.parse(readFileSync(`${dir}/script.json`, 'utf8'));
 const ten = (p) => p.image || pad(S.panels.indexOf(p) + 1);
 const ps = S.panels.filter((p) => !p.reuse && existsSync(`${dir}/out/${ten(p)}.png`) && (!chi.length || chi.includes(ten(p))));
 if (!ps.length) { console.error('Không có khung nào để chấm'); process.exit(1); }
-const OUT = `tools/ve-anh/out/cham/${slug}-ch${pad(n)}`; mkdirSync(OUT, { recursive: true });
+const OUT = `tools/ve-anh/out/cham/${slug}-ch${pad(n)}`; rmSync(OUT, { recursive: true, force: true }); mkdirSync(OUT, { recursive: true }); // xóa lưới cũ để agent không chấm nhầm
 
 // lưới 4 cột × 2 hàng, ô 320×480, nhãn tên khung phía trên (không đè lên ảnh)
 const W = 320, H = 480, T = 24, C = 4, MOI = 8, luoi = [];
