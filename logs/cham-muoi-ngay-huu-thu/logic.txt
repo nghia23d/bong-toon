@@ -1,0 +1,951 @@
+OpenAI Codex v0.165.0-alpha.1.2
+--------
+workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+model: gpt-6.1-terra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27d78-10d8-7590-bdc0-05fcbb727f68
+--------
+user
+Đọc outline.md, world.json và thoai.txt của truyện "Mười Ngày Hưu Thư". Liệt kê mọi lỗ hổng: nhân quả, động cơ, thời gian, luật thế giới, chỗ nhân vật hành động tiện cho tác giả. Mỗi lỗi 1 dòng + cách vá bằng thoại. Chấm logic /10. [Ấn tượng] Ý tưởng có lạ không, có gì chỉ truyện này có, có đoạn nào "đi đường" nhạt không. Chấm ấn tượng /10. [Twist] Manh mối có công bằng không, người đọc mới đoán ra ở chương mấy, twist có bất ngờ không. Chấm twist /10.
+
+codex
+Tôi sẽ đọc mục lục tài liệu trước, rồi đối chiếu ba nguồn truyện theo từng chương để tìm lỗi và đề xuất câu thoại vá cụ thể.
+exec
+/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+ exited 1 in 0ms:
+cat: docs/README.md: No such file or directory
+
+exec
+/bin/zsh -lc "pwd && rg --files -g 'README.md' -g 'outline.md' -g 'world.json' -g 'thoai.txt' -g 'AGENTS.md' | head -100" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+ succeeded in 0ms:
+/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+world.json
+outline.md
+thoai.txt
+
+codex
+Thư mục truyện không có `docs/README.md` như chỉ dẫn; tôi đang kiểm tra mục lục ở thư mục dự án cha, đồng thời đọc trực tiếp ba tệp được yêu cầu.
+exec
+/bin/zsh -lc 'for f in ../docs/README.md ../../docs/README.md ../../../docs/README.md; do if test -f "$f"; then cat "$f"; break; fi; done' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+ succeeded in 0ms:
+# Mục lục tài liệu Nghĩa Toon
+
+> **AI mới vào dự án: đọc hết trang này (khoảng 2 phút), rồi CHỈ mở những file mà bảng "Việc cần làm" chỉ tới.** Không đọc cả thư mục `docs/` một lượt: tốn token và không cần.
+
+Nghĩa Toon là web đọc truyện tranh cuộn dọc tiếng Việt, chứa **nhiều truyện, nhiều thể loại** (manhwa Hàn, manhua Trung, manga Nhật, hiện đại, cổ trang…). Web tĩnh Astro 7, deploy GitHub Pages, không có backend. Chữ do AI viết theo quy trình ở đây, tranh do Codex CLI vẽ.
+
+## Việc cần làm → đọc gì
+
+| Việc | Đọc (theo thứ tự) | Sửa ở đâu | Lệnh |
+| --- | --- | --- | --- |
+| **Phối hợp Claude + Codex**, chia việc song song | `quy-trinh/0-phan-vai.md` | | |
+| Làm **truyện mới** từ đầu | `quy-trinh/1-truyen-moi.md` → file thể loại trong `the-loai/` → `quy-trinh/2-kich-ban.md` | `docs/truyen/<slug>.md` + bộ dữ liệu truyện | xem file 1 |
+| Viết / sửa **lời thoại, kịch bản** | `truyen/<slug>.md` → `quy-trinh/2-kich-ban.md` | `chapters/chXX/script.json` | `npm run build` |
+| **Vẽ** chương / bản mẫu nhân vật | `quy-trinh/3-ve-anh.md` | `characters/`, `style/`, `tools/ve-anh/` | `CHI=<slug> bash tools/ve-anh/ve-con-thieu.sh 5` (song song; thêm `DOI=1` để tiết kiệm credit) |
+| Sửa **giao diện web**, thêm truyện vào web, chống copy | `quy-trinh/4-web.md` | `src/` | `npm run build`, `npm run deploy` (agent khác đang sửa dở: `bash scripts/deploy-sach.sh`) |
+| **Chấm điểm** chữ / tranh / giao diện | `quy-trinh/5-cham-diem.md` | (chỉ đọc) | prompt mẫu có sẵn |
+| Thêm **thể loại / văn phong mới** | `the-loai/README.md` | `the-loai/<ten>.md`, `tools/ve-anh/khoi.mjs` | |
+| Tránh lỗi cũ | `bai-hoc.md` | thêm dòng mới khi gặp lỗi mới | |
+
+## Bản đồ thư mục
+
+```
+CLAUDE.md, AGENTS.md     Lối vào cho AI: luật cứng + trỏ về trang này.
+docs/
+  README.md              Trang này (mục lục).
+  quy-trinh/             Cách làm, chung cho MỌI truyện: 0 phân vai, 1 truyện mới, 2 kịch bản, 3 vẽ ảnh, 4 web, 5 chấm điểm.
+  the-loai/              Gói văn phong + nét vẽ theo thể loại (murim-han.md, …). Truyện chọn 1 gói.
+  truyen/<slug>.md       Thẻ truyện: tóm tắt, nhân vật, thuật ngữ, luật, tiến độ. Đọc file này thay vì đọc hết dữ liệu.
+  bai-hoc.md             Lỗi đã gặp và cách tránh.
+world.json, glossary.json, characters/, story/, chapters/, style/   Dữ liệu truyện đầu (Gió Ngược), để ở gốc repo.
+truyen/<slug>/           Dữ liệu các truyện sau, cùng bộ file + truyen.json (slug, goi, extra_speakers).
+tools/ve-anh/            Script ghép prompt, gọi Codex vẽ, hậu kỳ ảnh. Truyện khác truyện gốc: thêm TRUYEN=<slug> trước lệnh.
+tools/ve-anh/goi/        Gói thể loại bản máy đọc (STYLE/MOOD/AVOID/ROLE/MAU).
+tools/kiem-tra.mjs       Kiểm tra nhất quán mọi truyện (npm run check).
+src/                     Mã web. public/truyen/<slug>/ là ảnh đã nén. Thông tin truyện trên web: src/data/<slug>.json.
+worker/, .pages.yml      Lượt xem + đánh giá (Cloudflare Worker, tùy chọn) và cấu hình Pages CMS. Xem quy-trinh/4-web.md.
+logs/                    Log vẽ, chi phí (cost.csv).
+scripts/                 deploy.sh (npm run deploy), deploy-sach.sh (deploy từ bản sạch khi có agent đang sửa).
+```
+
+## Luật cứng (mọi việc)
+
+1. **Nhất quán là ưu tiên số 1**, từ chữ tới hình: nhân vật, thuật ngữ, xưng hô, giao diện giống nhau ở mọi nơi. Đổi một thứ thì đổi ở mọi file.
+2. **Dễ hiểu trước, hay sau.** Người đọc lướt trên điện thoại phải hiểu ngay.
+3. Mỗi thông tin chỉ có **một nguồn**: ngoại hình ở `bible.json`, giọng ở `voice.json`, thuật ngữ ở `glossary.json`, kịch bản ở `script.json`. Không chép tay sang nơi khác.
+4. AI vẽ **không bao giờ vẽ chữ vào ảnh**. Mọi chữ là HTML trên web.
+5. Không bịa lượt đọc, đánh giá, xếp hạng. Không đưa ảnh chụp truyện của người khác lên git (`tools/ve-anh/mau-net/`, `mau-ui/` chỉ để ở máy).
+6. Việc lớn xong phải **chấm điểm** (file 5). 8–9/10 là đạt.
+7. Giao diện web là của **nền tảng**, không gắn vào một truyện. Màu, họa tiết riêng của truyện chỉ nằm trong trang của truyện đó.
+8. Ảnh dùng lại (`reuse`) ≤ 25% số khung, mỗi ảnh nguồn dùng lại tối đa 1 lần (chi tiết `quy-trinh/2-kich-ban.md`).
+9. Ảnh lên web luôn có dấu chìm (tự động ở `nen-anh.mjs`); chống copy không được làm hỏng SEO (`quy-trinh/4-web.md`).
+10. Trước việc nặng (vẽ, build, sao chép) xem `df -h /`, cần > 3 GB; không tạo bản sao repo đầy đủ.
+11. Sau mỗi bài học mới: thêm 1 dòng vào `bai-hoc.md`. Quy trình sai thì sửa thẳng file quy trình.
+
+## Giao việc cho AI khác (prompt mẫu)
+
+Dán nguyên khối, thay phần trong `<>`:
+
+```
+Dự án ở ~/bong-toon. Đọc docs/README.md rồi chỉ đọc các file nó chỉ cho việc này.
+Việc: <ví dụ: viết kịch bản chương 11 của truyện gio-nguoc, 20–25 khung>.
+Ràng buộc: giữ nhất quán với docs/truyen/<slug>.md; làm xong tự chấm theo docs/quy-trinh/5-cham-diem.md;
+chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Không commit/deploy nếu tôi chưa nói.
+```
+
+exec
+/bin/zsh -lc 'wc -l outline.md world.json thoai.txt && cat outline.md && cat world.json && cat thoai.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+ succeeded in 0ms:
+     109 outline.md
+     154 world.json
+     147 thoai.txt
+     410 total
+# Mười Ngày Hưu Thư — dàn ý
+
+## Một câu
+Trong tiệc mừng một năm thành thân, thợ bồi tranh Khúc Tiên bị chồng là phán quan lạnh lùng Bùi Diễn trao hưu thư vì bức tranh vua ban hóa thành tranh giả; luật cho nàng mười ngày trước khi thư thành, và nàng dùng nó để đi tìm bức tranh thật theo chỉ dẫn của người bạn thư bí ẩn đã viết cho nàng suốt một năm.
+
+## Cú lật (đọc lại mới thấy)
+1. **Bức tranh trong phủ là thật.** Không ai trộm tranh. Chỉ có một người nói dối rằng nó giả: Thôi Vân Hạc, giám họa của Họa viện, bạn cũ của Diễn.
+2. **Người bạn thư "Nhạn" chính là Thôi Vân Hạc.** Một năm thư từ là để có tai mắt trong phủ họ Bùi. Mọi điều Tiên tâm sự với Nhạn đều tới tay kẻ dựng bẫy; chính Nhạn xui nàng bồi lại bức tranh để nàng là người cuối cùng chạm vào nó. "Bức thật" Nhạn dẫn nàng đi tìm là tranh giả do hắn vẽ.
+3. **Hưu thư là tấm khiên trông như lưỡi dao.** Diễn tin vợ ngay từ đầu. Hưu thư giữ nàng trong phủ mười ngày (không phải giao quan, nơi người của Thôi có thể ép cung), và nếu ngày thứ mười chàng thua, thư thành, nàng không còn là người nhà họ Bùi nên không bị liên lụy; chàng đã viết sẵn tờ tự thú để nhận hết tội. Chàng im lặng vì nàng kể mọi chuyện cho Nhạn.
+
+## Chủ đề
+Thật và giả. Tranh giả nhìn mãi cũng ra, người giả phải bóc từng lớp. Rách thì vá: thứ bị xé (hưu thư, bức tranh, một cuộc hôn nhân lạnh) vẫn vá lại được nếu ai đó chịu ngồi xuống bóc từng lớp mà xem.
+
+## Chữ ký của truyện
+- **Bóc lớp giấy.** Giấy bồi nhiều lớp, thợ giỏi tách được. Tờ hưu thư có lớp thứ hai (ch5), "bức thật" có dấu nhạn giữa các lớp (ch8), bức tranh trong phủ có mảnh giấy cha nàng giấu ở lớp trong cùng (ch10). Mỗi chương Tiên "bóc" được một lớp sự thật.
+- **Đồng hồ mười ngày.** Mỗi chương là một ngày, mở bằng "Ngày thứ X". Hạn chót: giờ Dậu ngày thứ mười, cũng là lúc Thượng cung Hạ tới rước tranh mừng thọ Thái hậu.
+- **Mùi lê.** Thư Nhạn luôn thơm mùi lê. Tiên tưởng là hoa lê trong viện của Diễn; thật ra là lê chưng đường phèn, thuốc ho của Thôi.
+
+## Bẻ sáo ngữ
+- Chồng lạnh lùng hưu vợ: không phải ruồng bỏ, cũng không phải "giả vờ ly hôn để bảo vệ" cho có. Luật trong truyện làm hưu thư thành cách duy nhất giữ vợ khỏi nha môn.
+- "Người bạn thư dịu dàng hóa ra là chồng" (kiểu quen): người đọc được dụ đoán vậy (bản chép thư trong thư phòng Diễn, mùi lê, cùng xưng "ta – nàng", cùng câu "Ta tin nàng"). Sự thật ngược lại: bạn thư là kẻ dựng bẫy.
+- Người giúp hiền lành ốm yếu: Thôi giúp thật nhiều, nhưng mỗi lần giúp đều đẩy nàng thêm một bước vào bẫy.
+- Mẹ chồng ác: khó tính, coi thường con dâu nhà thợ, nhưng không bao giờ nói dối và đứng về phía nàng khi cần.
+
+## Chuỗi nhân quả (trước truyện)
+1. Mười lăm năm trước, thợ bồi tranh Khúc Mặc (cha Tiên) bồi lại bức "Bến Xuân" trong cung; ông giấu một mảnh giấy ghi năm và ấn họ Khúc ở lớp trong cùng (thói quen của ông). Thượng cung Hạ đứng xem. Sau đó tiên đế ban tranh cho nhà họ Bùi.
+2. Ba năm trước, Bùi Diễn mang bức chân dung rách của cha tới tiệm họ Khúc; Tiên vá, nói "Rách thì vá". Chàng nhớ nàng từ đó.
+3. Hai năm trước, Diễn xử vụ làm giả văn tự đất. Thôi Nhạn (em trai Thôi Vân Hạc) nhận hết tội và bị xử chém. Thật ra người làm giả là Thôi Vân Hạc; em trai gánh thay. Trên các văn tự giả có một dấu nhạn nhỏ, Thôi Nhạn nói là dấu của mình. Thôi ngoài mặt "không trách, luật là luật", trong lòng hận Diễn.
+4. Một năm trước, Diễn quỳ ba ngày xin mẹ cho cưới con gái nhà thợ. Hôn nhân lạnh: chàng vụng, làm đêm ở Đại Lý Tự, ngủ ở thư phòng; nàng nghĩ chàng cưới mình vì tay nghề giữ tranh.
+5. Ngay sau đám cưới, "Nhạn" bắt đầu viết thư cho Tiên qua lão bán giấy ở cửa sau, đóng dấu con nhạn son, thơm mùi lê. Thư văn vẻ, hiểu tranh. Tiên cô đơn, kể hết chuyện trong phủ.
+6. Hai tháng trước, Nhạn xui Tiên bồi lại Bến Xuân "cho đẹp trước thọ yến". Tiên xin mẹ chồng; bà cho. Tiên kể trong thư cách bồi: hồ trộn phèn chua, lụa viền hoa văn sóng nước. Đêm bồi tranh Diễn ngồi cầm đèn cho nàng suốt đêm.
+7. Một tháng trước, người của Diễn (đang lùng kẻ làm giả mang dấu nhạn, vì sau khi Thôi Nhạn chết vẫn có văn tự giả mới mang dấu ấy) bắt được một lá thư dấu nhạn gửi... cho vợ chàng. Diễn mua chuộc lão bán giấy: mọi thư hai chiều được chép lại trước khi chuyển. Diễn không biết Nhạn là ai (lão bán giấy chỉ nhận thư ở am Tịnh Thủy).
+8. Thư Nhạn hỏi kỹ ngày tiệc, ai sẽ xem tranh. Diễn đoán sẽ có chuyện ở tiệc, viết sẵn hưu thư trên giấy hai lớp, lớp trong viết "Ta tin nàng", và viết sẵn tờ tự thú niêm phong. Đêm trước tiệc, chàng mang tranh từ từ đường về thư phòng soi kỹ một lần rồi trả lại (gia nhân Phúc, người Thôi mua chuộc, nhìn thấy).
+
+## Luật thế giới (chi tiết ở world.json → rules)
+- Hưu thư phải có ấn riêng của chồng, mười ngày sau mới thành (tới giờ Dậu ngày thứ mười). Trong mười ngày vợ vẫn là vợ, ở trong phủ chồng; vợ bị hưu vì tội thì chồng giữ trong phủ, hết mười ngày mới giao quan. Chồng tự tay xé thư thì thư hủy.
+- Làm mất hay làm hư ngự vật: chủ nhà chịu tội. Vợ đã bị hưu không bị liên lụy theo tội nhà chồng.
+- Tự ý bóc ngự vật là tội chết, trừ khi người của cung cho phép.
+- Son ấn Tiên làm cho Diễn (quà cưới) trộn dầu và ngải, không phai trong nước. Son thường gặp nước thì loang.
+
+## Danh sách manh mối
+| # | Manh mối | Gieo | Trả |
+| --- | --- | --- | --- |
+| 1 | Diễn rút tờ giấy dày đã gấp sẵn từ tay áo để viết hưu thư ("Ai đi tiệc lại mang sẵn giấy?") | ch1, ch2 | ch5 (giấy hai lớp), ch9 |
+| 2 | "Không cần hỏi." (Diễn không hỏi vì đã tin) | ch1 | ch9 |
+| 3 | Câu Thôi nói ở tiệc "hồ trộn phèn chua, lụa viền sóng nước" trùng câu Tiên viết cho Nhạn | ch1, ch4 (bản chép) | ch8 |
+| 4 | Thư Nhạn thơm mùi lê; Đông Qua: "như cây lê bên viện đại nhân" (mồi nhử) | ch1 | ch8 (lê chưng đường phèn) |
+| 5 | Thôi uống lê chưng đường phèn trị ho | ch2, ch7 | ch8 |
+| 6 | Em trai Thôi bị Diễn xử chém; "Luật là luật, tại hạ không trách" | ch2 | ch9 |
+| 7 | Cả Họa viện là học trò của Thôi (không ai dám cãi lời giám định) | ch2 | ch10 (chỉ Thượng cung đè được) |
+| 8 | Cửa sau không khóa, lính gác "ngủ"; kẹo táo gai để ở cửa sổ mỗi đêm | ch2, ch3 | ch7 |
+| 9 | Diễn: "Người viết thư, nàng đã gặp chưa? Vậy đừng tin." | ch3 | ch9 |
+| 10 | Cha Tiên giấu mảnh giấy ở lớp trong cùng; Diễn cấm bóc ("tội chết") | ch3 | ch10 |
+| 11 | Mẹ chồng: "Chính cô xin bồi tranh. Ai xui cô?" – "Một người bạn." | ch3 | ch8 |
+| 12 | Thư Nhạn tới cửa sau đúng lúc Thôi đứng cạnh Tiên (chứng cứ ngoại phạm giả: thư viết từ hôm trước) | ch3 | ch9 |
+| 13 | Tờ thư niêm phong gửi Đại Lý Tự Khanh trong ngăn kéo Diễn | ch4 | ch7, ch9 |
+| 14 | Diễn: "Ta đã viết sẵn hưu thư từ trước." (thật, nhưng vì lý do ngược) | ch4 | ch9 |
+| 15 | Thư Nhạn dừng hẳn sau khi lão bán giấy chết; Thôi bắt đầu giúp tận mặt | ch4–5 | ch8 |
+| 16 | Lớp trong hưu thư "Ta tin nàng", trùng câu Nhạn viết ở ch1 (mồi nhử Diễn = Nhạn) | ch5 | ch9 |
+| 17 | Son ấn quà cưới không phai; tờ cầm đồ đóng "ấn của Diễn" | ch1, ch2 (son), ch5–6 (tờ cầm đồ) | ch10 (thử nước) |
+| 18 | Mẹ chồng: "Con ta không bán tổ tiên." | ch6 | ch10 |
+| 19 | Thôi lỡ lời: biết Tiên không chịu được giấy nhàu (chỉ viết trong thư cho Nhạn) | ch3 (thư), ch7 | ch8 |
+| 20 | Bóng người cao theo sau ở Bến Tây | ch8 | ch9 |
+| 21 | Tiên giấu mẩu giấy nhỏ trong búi tóc ("tóc sư tỷ là cái hộp") | ch2 | ch10 |
+| 22 | Anh em Thôi tên chim: Vân Hạc (hạc), em trai chưa nêu tên | ch2 | ch9 (Thôi Nhạn) |
+
+Mồi nhử chính (đứng 3 chương): Diễn bán tranh. Bằng chứng: Đông Qua thấy Diễn ôm cuộn tranh đêm trước tiệc (ch2), bản chép thư trong thư phòng (ch4), "viết sẵn hưu thư" (ch4), lão bán giấy chết ngay sau khi Diễn biết (ch4), nhà họ Bùi nợ lớn (ch5), tờ cầm đồ đóng ấn Diễn (ch5–6), tờ tự thú (ch7). Giải ở ch8–10.
+
+## Beat sheet
+
+### Ch1 — Hưu thư trong tiệc (ngày thứ nhất)
+Tiệc mừng một năm thành thân. Diễn ngồi cách vợ ba thước (Đông Qua đếm). Mẹ chồng: mười ngày nữa Thượng cung Hạ tới rước Bến Xuân. Thôi Vân Hạc xem tranh: "Bức này là giả." Lớp bồi mới, hồ trộn phèn chua, đúng tay nghề họ Khúc. Mọi ánh mắt về phía Tiên. Diễn rút tờ giấy gấp sẵn trong tay áo, viết hưu thư, đóng ấn (hộp son quà cưới của nàng). "Mười ngày sau thư thành. Nàng ở Tây viện. Ngày thứ mười, ta tự giao nàng cho quan." "Chàng không hỏi thiếp một câu?" "Không cần hỏi." Đêm: Tiên vuốt phẳng tờ hưu thư nhàu. Thư Nhạn, mùi lê: "Ta tin nàng. Bức thật vẫn ở kinh thành." Diễn đứng dưới cây lê nhìn sang; nàng đóng cửa sổ. **Móc:** dòng cuối thư: "Đừng tin chồng nàng."
+
+### Ch2 — Mùi lê (ngày thứ hai)
+Cửa sau không khóa, lính gác ngáy (hài). Họa viện: Thôi ho, bát lê chưng đường phèn, cả viện là học trò hắn; em trai hắn bị Diễn xử chém, "luật là luật". Thôi gợi ý hiệu cầm đồ Vạn Bảo, đưa khăn khi nàng nghẹn. Về phủ: Diễn chờ ở Tây viện. "Từ nay ra ngoài, đi cửa chính." Gói kẹo táo gai rơi khỏi tay áo chàng. Hồi ức đêm bồi tranh: Diễn cầm đèn suốt đêm; hộp son quà cưới. Tiên giấu mẩu giấy vào búi tóc. Thư Nhạn: "Hỏi Đông Qua đêm trước tiệc ai vào từ đường." **Móc:** "Đệ thấy đại nhân ôm cuộn tranh ra khỏi từ đường."
+
+### Ch3 — Hiệu cầm đồ Vạn Bảo (ngày thứ ba)
+Đi cửa chính, lính theo. Chủ hiệu chối; Tiên thấy mẩu lụa viền sóng nước, đúng thứ nàng dùng. Mẹ chồng phạt chép kinh: "Chính cô xin bồi tranh. Ai xui?" – "Một người bạn." Tiên xin Diễn cho bóc lớp trong (cha giấu mảnh giấy): "Bóc ngự vật là tội chết. Ta không cho." "Người viết thư nàng đã gặp chưa? Vậy đừng tin." – "Thiếp cũng chưa từng hiểu chàng, mà vẫn lấy chàng." Tiên viết thư cho Nhạn (có câu "ta không chịu được giấy nhàu"). Thôi tới thăm Diễn; lão bán giấy đưa thư Nhạn ngay lúc Thôi đứng cạnh. **Móc:** "Muốn biết ai lấy tranh, mở ngăn kéo thứ ba trong thư phòng chồng nàng."
+
+### Ch4 — Ngăn kéo thứ ba (ngày thứ tư)
+Diễn lên Đại Lý Tự. Đông Qua canh cửa (hiệu tiếng mèo). Ngăn kéo: bản chép tay mọi thư hai chiều, nét chữ Diễn, từ một tháng trước; có câu nàng tả "hồ trộn phèn chua". Một tờ niêm phong gửi Đại Lý Tự Khanh (không dám mở). Diễn về. "Chàng đọc thư thiếp một tháng nay." "Phải." "Chàng định đuổi thiếp từ trước tiệc?" "Ta đã viết sẵn hưu thư từ trước." "Đừng gặp người viết thư." "Thiếp sẽ gặp." **Móc:** Đông Qua chạy vào: lão bán giấy chết dưới sông.
+
+### Ch5 — Lớp giấy thứ hai (ngày thứ năm)
+Bờ sông, Diễn lạnh lùng xử án; gia nhân xì xào. Thư Nhạn không tới nữa. Mẹ chồng lộ chuyện nợ: nhà họ Bùi nợ lớn từ đời cha, Diễn bán dần ruộng (động cơ bán tranh). Thôi tới an ủi, hứa dò Vạn Bảo. Tiên định lên phủ Kinh Triệu kêu oan, cần tờ hưu thư phẳng: làm ẩm để vuốt, giấy tách đôi. Lớp trong, nét Diễn: "Ta tin nàng. Ngày thứ mười, ta sẽ tự tay xé tờ này." Cùng câu Nhạn viết. Hy vọng. **Móc:** Thôi mang tới tờ cầm đồ của Vạn Bảo: người cầm Bến Xuân đóng ấn riêng của Bùi Diễn.
+
+### Ch6 — Con dấu (ngày thứ sáu)
+Tiên so ấn: giống hệt. Đối chất trong thư phòng: "Không phải ta." "Ấn của chàng." "Ấn giả được." "Chữ cũng giả được. Lòng người cũng vậy." Diễn xin nàng đợi bốn ngày. Mẹ chồng gõ gậy: "Con ta không bán tổ tiên." Đông Qua bám đuôi Diễn, bị bắt, được cho kẹo (hài). Thôi: chủ hiệu đã chuyển tranh ra kho Bến Tây, thuyền chở đi đêm thứ tám. Diễn: "Đêm thứ tám, đừng tới Bến Tây." **Móc:** lựa chọn: tin chồng hay tin bạn.
+
+### Ch7 — Tờ tự thú (ngày thứ bảy)
+Mưa. Đông Qua khai: kẹo ở cửa sổ mỗi đêm không phải của nó; lính gác "ngủ" là do đại nhân dặn. Mẹ chồng kể Diễn quỳ ba ngày xin cưới. Thôi tới bàn kế, uống lê chưng, vuốt phẳng tờ giấy cho nàng: "Phu nhân không chịu được giấy nhàu, phải không?" (lỡ lời, Tiên không để ý). Đêm, nói chuyện qua cửa sổ với Diễn dưới cây lê: "Chàng có bán tranh không?" "Không." "Chàng có từng..." "Ngày thứ mười ta trả lời." **Móc:** lính của Diễn nói với Đông Qua: "Đại nhân đã nộp tờ tự thú cho Đại Lý Tự Khanh, dặn ngày thứ mười mới mở."
+
+### Ch8 — Bến Tây (ngày thứ tám)
+Tiên mặc áo choàng tối, cùng Đông Qua và Thôi tới kho Bến Tây. Đông Qua lọt bao gạo (hài). Bóng người cao theo sau. Hộp tranh khắc gia huy họ Bùi; bức tranh giống hệt. Về Tây viện, thói quen thợ: bóc một góc. Giữa hai lớp: dấu con nhạn son, giống hệt dấu trên thư Nhạn. Nhạn vẽ bức này: đây là tranh giả, vậy bức trong phủ là thật. Ngửi hồ: không phải hoa lê, là lê chưng đường phèn. Câu ở tiệc, thư dừng khi Thôi bắt đầu tới. Tiên giấu dấu nhạn vào búi tóc. Chạy sang thư phòng: trống. **Móc:** sau lưng, giọng Thôi: "Thợ họ Khúc không tin tranh nào khi chưa bóc nó. Tại hạ quên mất."
+
+### Ch9 — Người viết thư (đêm thứ tám sang ngày thứ chín)
+Thôi bỏ "tại hạ", xưng "ta", gọi "nàng" như trong thư. Kể: em trai Thôi Nhạn chết thay hắn. "Có những lá thư ta viết thật lòng." Lời đe: mai trình bức này thì Diễn chết vì bán ngự vật, không trình thì chết vì làm mất. "Hưu thư sẽ cứu nàng. Hắn tính giỏi." Tiên hiểu ra ý hưu thư. Thôi mang tranh giả đi. Diễn bước vào (đã theo từ Bến Tây, nghe hết). Diễn kể hết: dấu nhạn hai năm, lão bán giấy, bản chép, giấy hai lớp, tờ tự thú. "Nàng kể mọi chuyện cho Nhạn. Ta không trách. Một năm qua ta chẳng cho nàng ai khác để kể." "Chàng để thiếp làm mồi." "Ta đi sau nàng từng bước." Xin xé hưu thư: "Chưa. Mai ta thua, tờ này giữ nàng sống." Ngày thứ chín: chuẩn bị (hồ sơ vụ Thôi Nhạn có dấu nhạn, thư gốc của Nhạn, ý thử son bằng nước, Diễn sẽ xin Thượng cung cho bóc). Mẹ chồng đứng về phía nàng. Đêm dưới cây lê, lần đầu ngồi cạnh nhau. **Móc:** rạng sáng ngày thứ mười, Đông Qua hét ở từ đường: Bến Xuân bị rạch ba đường.
+
+### Ch10 — Ngày thứ mười
+Còn tới giờ Ngọ. Tiên bồi gấp: "Rách thì vá." Vết rạch mở lớp trong: mảnh giấy cha giấu, ấn họ Khúc, năm Vĩnh Hòa thứ ba. Giờ Ngọ: Thượng cung Hạ tới. Thôi trình "bức thật" và tờ cầm đồ. Tiên: góc tranh dán lại bằng hồ mới, thiếu một mảnh; mảnh dấu nhạn từ búi tóc khớp. Diễn: hồ sơ vụ án hai năm trước cùng dấu nhạn; thư Nhạn cùng dấu. Thử nước: ấn trên hưu thư không phai, ấn trên tờ cầm đồ loang. Tiên: "Chứng cứ đâu, Thôi đại nhân?" Thượng cung nhận mảnh giấy của Khúc Mặc (bà đứng xem ông bồi năm ấy): bức trong phủ là thật. Thôi lỡ lời "nó đã bị rạch nát" (chỉ kẻ sai rạch mới biết); Phúc khai. Thôi bị giải đi: "Những lá thư ấy, có câu nào là thật không?" Mẹ chồng: "Lần sau muốn hưu vợ thì hỏi mẹ trước." Giờ Dậu, dưới cây lê: Diễn đưa tờ hưu thư: "Nàng quyết." Tiên tách hai lớp, xé lớp ngoài, giữ lớp "Ta tin nàng". Bức chân dung rách ba năm trước. Lần đầu Diễn nói ra. **Móc phần sau:** thư của Thượng cung: trong cung còn một bức tranh do Khúc Mặc bồi, ông dặn chỉ con gái ông được bóc.
+
+## Tự chấm dàn ý (Claude, 16/12/2026; AI khác chưa chấm vì không chạy Codex)
+
+Vòng 1 (bản nháp: Thôi giúp, Nhạn là bạn thư, hưu thư để bảo vệ): ấn tượng 7,5, twist 7. Lỗi: "ly hôn để bảo vệ" là sáo, đoán được từ ch2; Nhạn lộ quá sớm nếu lớp trong hưu thư nhắc tới Nhạn; chưa có bằng chứng tranh trong phủ là thật; vụ cầm đồ chưa có cách lật.
+Sửa: (1) luật mười ngày + giao quan làm hưu thư thành nước cờ pháp lý, không chỉ là cảm xúc; (2) lớp trong chỉ viết "Ta tin nàng", trùng câu Nhạn, thành mồi nhử Diễn = Nhạn; (3) cú lật thật–giả: tranh trong phủ thật, "bức thật" là giả; (4) mảnh giấy của cha ở lớp trong cùng, Diễn cấm bóc ở ch3, vết rạch ở ch10 mở ra; (5) son ấn quà cưới không phai trong nước; (6) Thôi có lý do riêng (em trai chết thay).
+
+Vòng 2:
+- [Ấn tượng] 8,5. Chữ ký bóc lớp giấy có ở ba mốc và leo thang; đồng hồ mười ngày, mỗi chương một ngày; mỗi chương có một phát hiện. Đoạn dễ nhạt: ch7 (chương cảm xúc) đã gắn thêm lời lỡ của Thôi và móc tờ tự thú.
+- [Twist] 8,5. Manh mối gieo từ ch1 (giấy gấp sẵn, "Không cần hỏi", câu ở tiệc trùng thư). Mồi nhử Diễn đứng vững ch2–ch7. Người đọc tinh đoán Thôi từ mùi lê + lời lỡ ở ch7, phần lớn đoán ra ở ch8 cùng lúc với Tiên. Ba lớp (tranh thật, Nhạn là Thôi, hưu thư là khiên) đều giải thích được mọi chương trước.
+- Logic 8,5: Thôi biết chuyện Diễn ôm tranh nhờ gia nhân Phúc; biết lỗ hổng lão bán giấy nên giết và chuyển sang giúp tận mặt; không biết mảnh giấy của Khúc Mặc vì Tiên chỉ nói với Diễn (ch3, nói trực tiếp, không viết thư). Diễn không bắt Thôi sớm vì chưa có chứng cứ và cả Họa viện là học trò Thôi; để Thôi tự tay trình tranh giả trước Thượng cung.
+{
+  "title": "Mười Ngày Hưu Thư",
+  "genre": "Ngôn tình cổ trang, bí ẩn, có cú lật, 13+",
+  "premise": "Kinh thành triều Đại Vĩnh, cuối xuân, mùa hoa lê. Khúc Tiên, con gái thợ bồi tranh, làm vợ Thiếu khanh Đại Lý Tự Bùi Diễn được một năm. Trong tiệc mừng, giám họa Thôi Vân Hạc tuyên bố bức Bến Xuân vua ban cho nhà họ Bùi là tranh giả; Tiên là người bồi lại nó tháng trước. Diễn viết hưu thư ngay giữa tiệc. Luật cho nàng mười ngày.",
+  "places": [
+    {
+      "id": "sanh-tiec",
+      "name": "Chính sảnh phủ họ Bùi",
+      "visual_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+      "tint": "warm red-gold lantern light"
+    },
+    {
+      "id": "tay-vien",
+      "name": "Tây viện, phòng của Khúc Tiên",
+      "visual_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+      "tint": "soft lavender dusk with a warm oil lamp"
+    },
+    {
+      "id": "le-vien",
+      "name": "Lê viện, sân trước thư phòng Bùi Diễn",
+      "visual_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
+      "tint": "pale moonlight blue with white pear blossoms"
+    },
+    {
+      "id": "thu-phong",
+      "name": "Thư phòng của Bùi Diễn",
+      "visual_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
+      "tint": "dim amber candlelight in dark wood"
+    },
+    {
+      "id": "tu-duong",
+      "name": "Từ đường họ Bùi",
+      "visual_en": "a quiet ancestral hall: black ancestor tablets on a tiered altar, incense smoke, and on the side wall the hanging scroll painting of a spring river ferry inside a glass-less wooden display niche",
+      "tint": "smoky dim gold"
+    },
+    {
+      "id": "hoa-vien",
+      "name": "Họa viện, phòng của giám họa Thôi Vân Hạc",
+      "visual_en": "an elegant court academy room: tall racks of rolled scrolls, a celadon vase with a single branch, a bronze brazier, a desk with seal stones and vermilion paste, a bowl of steamed pear soup, round moon window",
+      "tint": "cool celadon morning light"
+    },
+    {
+      "id": "van-bao",
+      "name": "Hiệu cầm đồ Vạn Bảo",
+      "visual_en": "a dim pawnshop: a very tall dark counter with wooden bars, the shopkeeper's high window, shelves of pawned boxes and scroll cases behind, a hanging oil lamp",
+      "tint": "murky brown-yellow"
+    },
+    {
+      "id": "ben-tay",
+      "name": "Kho hàng ở Bến Tây",
+      "visual_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
+      "tint": "deep night blue with one orange lantern"
+    },
+    {
+      "id": "pho",
+      "name": "Phố kinh thành",
+      "visual_en": "a busy ancient Chinese street: tiled shop fronts with cloth banners (no readable writing), stone bridge, vendors, pear blossom petals drifting",
+      "tint": "fresh spring daylight"
+    },
+    {
+      "id": "cua-sau",
+      "name": "Cửa sau phủ họ Bùi",
+      "visual_en": "a small wooden back gate in a high white wall with grey tiles, a narrow lane outside, a stool for the gatekeeper",
+      "tint": "grey early morning"
+    },
+    {
+      "id": "bo-song",
+      "name": "Bờ sông dưới cầu đá",
+      "visual_en": "a muddy riverbank under an arched stone bridge in morning mist, reeds, a few onlookers held back by constables",
+      "tint": "cold grey-green mist"
+    },
+    {
+      "id": "tiem-khuc",
+      "name": "Tiệm bồi tranh họ Khúc (hồi ức)",
+      "visual_en": "a small old mounting shop: paper-covered drying walls, hanging scrolls in progress, a big worktable, sunlight through a paper window",
+      "tint": "faded warm sepia"
+    }
+  ],
+  "techniques": {},
+  "items": {
+    "huu-thu": {
+      "name": "Tờ hưu thư",
+      "visual_en": "a single sheet of thick cream rice paper covered in illegible black brush strokes, with one square red seal impression at the bottom left; later crumpled and smoothed flat"
+    },
+    "lop-trong": {
+      "name": "Lớp trong của hưu thư",
+      "visual_en": "a thin translucent inner layer peeled from the cream sheet, carrying a few short lines of fine illegible brush strokes"
+    },
+    "ben-xuan": {
+      "name": "Bức tranh Bến Xuân",
+      "visual_en": "a tall hanging scroll painting in soft blue-green and ochre: a small wooden ferry boat crossing a misty spring river, white pear trees in bloom on the banks, distant pale mountains, mounted with a pale blue silk border woven with a wave pattern and dark wooden rollers"
+    },
+    "thu-nhan": {
+      "name": "Thư của Nhạn",
+      "visual_en": "a folded pale green letter sealed with a small round red wax seal showing a flying wild goose; inside only illegible brush strokes"
+    },
+    "dau-nhan": {
+      "name": "Dấu nhạn",
+      "visual_en": "a tiny red seal mark of a flying wild goose, the size of a fingernail, on a sliver of paper"
+    },
+    "que-boc": {
+      "name": "Que bóc giấy",
+      "visual_en": "a long thin flat bamboo spatula with a rounded tip, worn smooth, used to split paper layers, worn as a hairpin"
+    },
+    "hop-son": {
+      "name": "Hộp son ấn",
+      "visual_en": "a small round white porcelain box with an indigo lid, full of deep vermilion seal paste"
+    },
+    "an-dien": {
+      "name": "Ấn riêng của Bùi Diễn",
+      "visual_en": "a small square dark green stone seal with a plain cord"
+    },
+    "to-cam-do": {
+      "name": "Tờ cầm đồ Vạn Bảo",
+      "visual_en": "a narrow yellowish pawn ticket with illegible brush strokes and a square red seal impression"
+    },
+    "to-tu-thu": {
+      "name": "Tờ tự thú niêm phong",
+      "visual_en": "a thick folded document sealed across the fold with a red seal strip"
+    },
+    "keo-tao-gai": {
+      "name": "Kẹo táo gai",
+      "visual_en": "a small brown paper packet of sugar-coated red hawthorn berries"
+    },
+    "le-chung": {
+      "name": "Lê chưng đường phèn",
+      "visual_en": "a small celadon bowl with a lid holding a steamed pear in clear syrup"
+    },
+    "lo-suoi": {
+      "name": "Lò sưởi tay của Thôi",
+      "visual_en": "a small round bronze hand warmer with a pierced lid"
+    },
+    "lenh-bai": {
+      "name": "Lệnh bài Đại Lý Tự",
+      "visual_en": "a rectangular black iron plaque hanging from the belt on a crimson cord"
+    }
+  },
+  "rules": {
+    "huu_thu": "Hưu thư phải có ấn riêng của chồng; mười ngày sau mới thành (tới giờ Dậu ngày thứ mười). Trong mười ngày, vợ vẫn là vợ và ở trong phủ chồng. Vợ bị hưu vì tội thì chồng giữ trong phủ, hết mười ngày mới giao quan. Chồng tự tay xé thư thì thư hủy. Vợ có quyền lên phủ Kinh Triệu kêu oan trong mười ngày, phải mang theo tờ hưu thư gốc.",
+    "ngu_vat": "Làm mất hay làm hư ngự vật (vật vua ban) thì chủ nhà chịu tội. Vợ đã bị hưu không bị liên lụy theo tội nhà chồng. Tự ý bóc lớp bồi của ngự vật là tội chết, trừ khi người của cung cho phép.",
+    "ben_xuan": "Bức Bến Xuân do tiên đế ban cho nhà họ Bùi. Mười lăm năm trước (năm Vĩnh Hòa thứ ba) thợ Khúc Mặc bồi lại nó trong cung, Thượng cung Hạ đứng xem; ông giấu một mảnh giấy ghi năm và ấn họ Khúc ở lớp trong cùng. Hai tháng trước Tiên chỉ thay lớp bồi ngoài và lụa viền, không đụng lớp trong, nên chưa từng thấy mảnh giấy ấy. Tranh trong phủ là thật.",
+    "dong_ho": "Ngày thứ nhất là ngày tiệc. Thọ yến Thái hậu sau ngày thứ mười; Thượng cung Hạ tới rước tranh vào giờ Ngọ ngày thứ mười. Hưu thư thành vào giờ Dậu ngày thứ mười. Mỗi chương là một ngày.",
+    "nhan": "Nhạn là Thôi Vân Hạc. Thư gửi qua lão bán giấy ở cửa sau, đóng dấu con nhạn son (dấu của em trai Thôi Nhạn đã chết), giấy thơm mùi lê chưng đường phèn vì Thôi uống thuốc ho này hằng ngày. Thư xưng 'ta', gọi 'nàng', văn vẻ, hay ví von mùa và cảnh. Thư bắt đầu ngay sau đám cưới. Hai tháng trước Nhạn xui Tiên bồi lại Bến Xuân. Thôi biết thư bị đọc trộm (sáp niêm bị hơ lại) nên ch3 chỉ Tiên tới ngăn kéo của Diễn, ch4 cho người giết lão bán giấy, từ ch5 giúp nàng tận mặt.",
+    "thu_tien_viet": "Những điều Tiên viết cho Nhạn (Thôi biết): cách nàng bồi Bến Xuân (hồ trộn phèn chua, lụa viền hoa văn sóng nước), chuyện hôn nhân lạnh, chuyện nàng không chịu được giấy nhàu, mọi bước điều tra tới hết ch4. Những điều nàng KHÔNG viết: mảnh giấy cha giấu ở lớp trong cùng (chỉ nói với Diễn ở ch3), hộp son quà cưới, đêm Diễn cầm đèn.",
+    "dien_biet_gi": "Hai năm trước Diễn xử Thôi Nhạn vì làm giả văn tự; các văn tự có dấu nhạn. Sau đó vẫn có văn tự giả mới mang dấu nhạn, nên chàng biết kẻ làm giả thật còn sống. Một tháng trước người của chàng bắt được thư dấu nhạn gửi cho vợ chàng; chàng mua chuộc lão bán giấy, chép mọi thư hai chiều trước khi chuyển. Lão chỉ nhận thư ở am Tịnh Thủy, không biết mặt người gửi. Chàng nghi Thôi từ lúc Thôi nói tranh giả ở tiệc, nhưng chưa có chứng cứ; cả Họa viện là học trò của Thôi, chỉ Thượng cung đè được lời hắn.",
+    "vi_sao_dien_im": "Diễn không nói gì với Tiên vì nàng kể mọi chuyện cho Nhạn; nói ra thì Nhạn biết. Chàng thử can ('đừng tin người viết thư', 'đừng gặp hắn') nhưng nàng không nghe, vì một năm qua chàng chưa cho nàng lý do để tin.",
+    "huu_thu_hai_lop": "Diễn viết sẵn hưu thư trước tiệc trên giấy hai lớp: lớp ngoài là hưu thư (lý do: trộm ngự vật), lớp trong 'Ta tin nàng. Ngày thứ mười, ta sẽ tự tay xé tờ này.' Chàng chỉ viết điều an toàn nếu Nhạn biết. Ở tiệc chàng rút giấy từ tay áo, viết thêm tên và đóng ấn.",
+    "tu_thu": "Tờ tự thú niêm phong: Diễn nhận đã làm mất ngự vật, vợ đã bị hưu không liên can. Ngày thứ bảy chàng nộp lên Đại Lý Tự Khanh, dặn chỉ mở nếu tới giờ Dậu ngày thứ mười chàng chưa xé hưu thư.",
+    "son_an": "Hộp son ấn Tiên tự làm tặng Diễn làm quà cưới: son trộn dầu và ngải, không phai trong nước. Diễn chỉ dùng hộp này. Tờ cầm đồ do Thôi làm giả, đóng bằng son thường, gặp nước thì loang.",
+    "ke_cua_thoi": "Kế ban đầu: tuyên bố tranh giả ở tiệc, Tiên bị giao quan, ép cung khai Diễn sai nàng tráo tranh. Hưu thư làm hỏng kế đó. Kế thứ hai: qua thư và giúp tận mặt, dẫn Tiên tự tìm 'bức thật' (tranh giả của Thôi, có dấu nhạn giữa các lớp như mọi tranh giả của hắn) cùng tờ cầm đồ đóng ấn giả của Diễn, để ngày thứ mười chứng minh Diễn bán ngự vật. Kế dự phòng: gia nhân Phúc rạch bức thật trong từ đường đêm thứ chín để nhà họ Bùi mang tội làm hư ngự vật.",
+    "phuc": "Gia nhân Phúc bị Thôi mua chuộc: báo chuyện Diễn ôm tranh đêm trước tiệc, giết lão bán giấy (đêm thứ tư), rạch tranh (đêm thứ chín). Bị người của Diễn bắt ngày thứ mười và khai.",
+    "xung_ho_doi": "Tiên với Diễn: thiếp – chàng suốt truyện. Thôi với Tiên: tại hạ – phu nhân tới khi lộ mặt ở ch9, từ đó ta – nàng (giống hệt thư Nhạn). Diễn với Tiên: ta – nàng; gọi cả họ tên 'Khúc Tiên' khi nghiêm, gọi 'A Tiên' lần đầu ở ch10."
+  }
+}
+OpenAI Codex v0.165.0-alpha.1.2
+--------
+workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+model: gpt-6.1-terra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27d78-10da-7b81-b7da-addca6bf38d6
+--------
+user
+Bạn là biên tập viên webtoon tiếng Việt khó tính. Đọc thoai.txt: toàn bộ lời thoại truyện "Mười Ngày Hưu Thư" (ngôn tình cổ trang; trong ngoặc là mô tả tranh). Nhân vật, xưng hô, tật nói, thuật ngữ: xem muoi-ngay-huu-thu.md. narr = lời dẫn. Chấm LỜI THOẠI thang 10 theo: dễ hiểu khi đọc lướt, tự nhiên như người Việt nói, đúng giọng từng nhân vật, không thừa/lặp ý, có câu đáng nhớ, logic nối giữa các khung. Trả lời NGẮN: DIEM: x/10, rồi SUA: tối đa 15 dòng "[chương.khung] "câu cũ" -> "câu mới" | lý do ≤8 chữ". Giữ nguyên thuật ngữ đã chốt.
+
+codex
+Tôi sẽ đối chiếu lời thoại với hồ sơ nhân vật và thuật ngữ, rồi chọn tối đa 15 chỗ cần sửa nhất.
+exec
+/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+ exited 1 in 0ms:
+cat: docs/README.md: No such file or directory
+
+exec
+/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+ succeeded in 0ms:
+/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+muoi-ngay-huu-thu.md
+thoai.txt
+
+exec
+/bin/zsh -lc 'cat thoai.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+exec
+/bin/zsh -lc 'cat muoi-ngay-huu-thu.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+ succeeded in 0ms:
+OpenAI Codex v0.165.0-alpha.1.2
+--------
+workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+model: gpt-6.1-terra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27d78-10da-7b81-b7da-addca6bf38d6
+--------
+user
+Bạn là biên tập viên webtoon tiếng Việt khó tính. Đọc thoai.txt: toàn bộ lời thoại truyện "Mười Ngày Hưu Thư" (ngôn tình cổ trang; trong ngoặc là mô tả tranh). Nhân vật, xưng hô, tật nói, thuật ngữ: xem muoi-ngay-huu-thu.md. narr = lời dẫn. Chấm LỜI THOẠI thang 10 theo: dễ hiểu khi đọc lướt, tự nhiên như người Việt nói, đúng giọng từng nhân vật, không thừa/lặp ý, có câu đáng nhớ, logic nối giữa các khung. Trả lời NGẮN: DIEM: x/10, rồi SUA: tối đa 15 dòng "[chương.khung] "câu cũ" -> "câu mới" | lý do ≤8 chữ". Giữ nguyên thuật ngữ đã chốt.
+
+codex
+Tôi sẽ đối chiếu lời thoại với hồ sơ nhân vật và thuật ngữ, rồi chọn tối đa 15 chỗ cần sửa nhất.
+exec
+/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+ exited 1 in 0ms:
+cat: docs/README.md: No such file or directory
+
+exec
+/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+ succeeded in 0ms:
+/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+muoi-ngay-huu-thu.md
+thoai.txt
+
+
+ succeeded in 0ms:
+# Mười Ngày Hưu Thư (`muoi-ngay-huu-thu`)
+Thể loại: ngôn tình cổ trang, bí ẩn, có cú lật · Gói văn phong: `docs/the-loai/ngon-tinh-co-trang.md` · Độ tuổi: 13+ · Trạng thái: xong chữ 10 chương (Claude tự chấm, chưa qua vòng chấm Codex), chưa vẽ bản mẫu nhân vật, chưa vẽ thử 8 khung cho gói mới. Web: `src/data/muoi-ngay-huu-thu.json` đang `draft: true`.
+
+## Một câu
+Trong tiệc mừng một năm thành thân, thợ bồi tranh Khúc Tiên bị chồng là phán quan Bùi Diễn trao hưu thư vì bức tranh vua ban hóa thành tranh giả; luật cho nàng mười ngày, và nàng đi tìm bức thật theo chỉ dẫn của người bạn thư "Nhạn", người hóa ra chính là kẻ dựng bẫy.
+
+## Cú lật
+1. Bức Bến Xuân trong phủ là thật; giám họa Thôi Vân Hạc nói dối rằng nó giả. "Bức thật" Tiên tìm được ở Bến Tây là tranh giả của Thôi (có dấu nhạn giữa các lớp).
+2. Nhạn là Thôi Vân Hạc. Một năm thư từ để có tai mắt trong phủ họ Bùi; chính Nhạn xui Tiên bồi lại tranh.
+3. Hưu thư là tấm khiên: giữ Tiên trong phủ mười ngày khỏi bị giao quan, và nếu Diễn thua, nàng không bị liên lụy (chàng đã nộp tờ tự thú nhận hết tội).
+Chi tiết chuỗi nhân quả, bảng 22 manh mối, beat sheet: `truyen/muoi-ngay-huu-thu/story/outline.md`.
+
+## Chủ đề và giọng kể
+- Thật và giả; rách thì vá. Người giả phải bóc từng lớp mới thấy.
+- Giọng bản dịch ngôn tình cổ trang, câu ngắn dễ hiểu. Mỗi chương một nhịp hài (Đông Qua, kẹo táo gai của Diễn, gậy của lão phu nhân).
+- Chữ ký: bóc lớp giấy (hưu thư ch5, dấu nhạn ch8, mảnh giấy của cha ch10); mỗi chương là một ngày, mở bằng "Ngày thứ X"; mùi lê.
+
+## Nhân vật
+
+| id | Tên | Vai trò | Xưng / gọi | Tật nói | Nhìn là nhận ra |
+| --- | --- | --- | --- | --- | --- |
+| `tien` | Khúc Tiên | Thợ bồi tranh 22t, vợ Diễn | thiếp – chàng (Diễn); con – mẫu thân; ta – Thôi đại nhân; tỷ – đệ (Đông Qua); "Nhạn huynh" trong thư | Ví mọi thứ với giấy, hồ, tranh; vuốt phẳng giấy nhàu; "Rách thì vá." | Thấp nhất, mặt tròn, mày rất đậm; que tre bóc giấy cài búi thấp; ngón tay phải nhuộm chàm; tay áo buộc dây chàm; màu chàm |
+| `dien` | Bùi Diễn | Thiếu khanh Đại Lý Tự 28t | ta – nàng, "Khúc Tiên" khi nghiêm, "A Tiên" lần đầu ở ch10; "Thôi huynh" | Rất ngắn, như đọc luật, đếm ngày, không giải thích; "Chứng cứ đâu?"; giấu kẹo táo gai | Rất cao, đứng thẳng như kiếm; sẹo chẻ lông mày trái; búi cao mũ bạc; áo đen lót đỏ thẫm; lệnh bài sắt |
+| `hac` | Thôi Vân Hạc | Giám họa Họa viện 32t, phản diện, là Nhạn | tại hạ – phu nhân (tới ch8); ta – nàng (ch9, giống thư Nhạn); "Diễn đệ" | Mềm, văn vẻ, ví von mùa; ho; "Mùa này, cái gì cũng dễ vỡ." | Cao mảnh hơi khom; khăn lông cáo trắng; áo ngọc bích; tóc nửa buộc dải lụa ngọc bích; lò sưởi tay đồng; ngón tay vương son |
+| `dongqua` | Đông Qua | Học trò của cha Tiên, 15t | đệ – sư tỷ; tiểu nhân – đại nhân; sau lưng gọi Diễn "Diêm Vương" | Nhanh, ồn; "Đệ thề có bánh bao!" | Thấp tròn, hai búi tóc nhỏ, áo vàng nghệ vá, cọ hồ sau tai, bánh bao |
+| `lao` | Bùi lão phu nhân | Mẹ Diễn, 56t | ta – "Khúc thị" (ch1–8), "con dâu" (ch9–10); "Diễn nhi" | Ngắn, mệnh lệnh; "Nhà họ Bùi không..."; không bao giờ nói dối | Gầy thẳng lưng; tóc bạc búi cao, dải trán tím; gấm tím mận; chuỗi hạt đàn hương; gậy đầu rồng |
+| `nhan` | (thư của Nhạn) | Giọng trong thư, chính là Thôi | ta – nàng | Văn vẻ, an ủi rồi gợi ý | Không có bản vẽ: lời dẫn `narr` trong ngoặc kép |
+| vai phụ | `thuongcung` (Thượng cung Hạ, ch10), `chuhieu` (chủ hiệu Vạn Bảo), `laogiay` (lão bán giấy), `phuc` (gia nhân Phúc), `linh`, `khach`, `cha` | | | | Không có bible; tả trong `action_en`; ghi ở `truyen.json → extra_speakers` |
+
+## Thuật ngữ dùng trong thoại · Từ cấm
+- hưu thư, ngự vật, Bến Xuân, bồi tranh, bóc lớp, que bóc giấy, lụa viền, hồ (trộn phèn chua), son ấn, tờ tự thú, Đại Lý Tự, phủ Kinh Triệu, Họa viện, giám họa, Thượng cung, thọ yến, Tây viện, Lê viện, Vạn Bảo, Bến Tây, giờ Ngọ, giờ Dậu.
+- Từ cấm (`glossary.json → _cam`): "ly hôn", "ly dị", "hòa ly" → "hưu thư"; "cảnh sát" → "quan sai"; "đồng hồ" → "canh giờ".
+
+## Luật thế giới đã chốt (chi tiết ở `world.json → rules`)
+- Hưu thư mười ngày sau mới thành (giờ Dậu ngày thứ mười); trong mười ngày vợ ở phủ chồng, bị hưu vì tội thì hết mười ngày mới giao quan; chồng tự tay xé thì hủy.
+- Vợ đã bị hưu không bị liên lụy tội nhà chồng. Tự ý bóc ngự vật là tội chết trừ khi người của cung cho phép.
+- Thư Nhạn đóng dấu con nhạn, thơm lê chưng đường phèn. Tiên không bao giờ viết cho Nhạn về mảnh giấy của cha, hộp son, đêm Diễn cầm đèn.
+- Son ấn Tiên làm cho Diễn không phai trong nước; ấn trên tờ cầm đồ giả thì loang.
+- Mỗi chương một ngày. Thượng cung tới giờ Ngọ ngày thứ mười.
+
+## Chương
+
+| Số | Tên | Khung | Ảnh mới cần vẽ | Reuse | Khung không thoại | Ảnh đã vẽ |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Hưu thư trong tiệc | 25 | 20 | 5 | 9 | 0 |
+| 2 | Mùi lê | 23 | 19 | 4 | 6 | 0 |
+| 3 | Hiệu cầm đồ Vạn Bảo | 23 | 19 | 4 | 7 | 0 |
+| 4 | Ngăn kéo thứ ba | 23 | 19 | 4 | 9 | 0 |
+| 5 | Lớp giấy thứ hai | 23 | 20 | 3 | 9 | 0 |
+| 6 | Con dấu | 23 | 18 | 5 | 6 | 0 |
+| 7 | Tờ tự thú | 22 | 17 | 5 | 4 | 0 |
+| 8 | Bến Tây | 23 | 20 | 3 | 9 | 0 |
+| 9 | Người viết thư | 24 | 18 | 6 | 3 | 0 |
+| 10 | Ngày thứ mười | 25 | 21 | 4 | 5 | 0 |
+
+Tổng: 234 khung, 191 ảnh mới, 43 khung `reuse` (18%, mỗi chương ≤ 25%, mỗi ảnh nguồn dùng lại tối đa 1 lần, không reuse chéo chương, không 2 reuse liền nhau), 67 khung không thoại (29%).
+
+## Claude tự chấm (16/12/2026, chưa có AI khác chấm)
+Tự chấm thường cao hơn thật khoảng 1 điểm.
+
+| Mục | Điểm | Ghi chú |
+| --- | --- | --- |
+| Logic | 8,5 | Mỗi hành động có động cơ gieo trước: Diễn im vì Tiên kể hết cho Nhạn; Thôi biết chuyện ôm tranh nhờ Phúc; Thôi không biết mảnh giấy của cha vì Tiên chỉ nói miệng với Diễn; Diễn không bắt Thôi sớm vì cả Họa viện là học trò Thôi. Ch10 Thôi lỡ lời biết tranh bị rạch. |
+| Ấn tượng | 8,5 | Chữ ký bóc lớp giấy leo thang ba lần; đồng hồ mười ngày; mỗi chương một phát hiện và một móc khác kiểu. |
+| Twist | 8,5 | Mồi nhử Diễn (ôm tranh, bản chép thư, viết sẵn hưu thư, nợ, tờ cầm đồ, tờ tự thú) đứng từ ch2 tới ch7; mồi nhử Diễn = Nhạn (mùi lê, "Ta tin nàng", cùng "ta – nàng"). Người đọc tinh đoán Thôi ở ch7 (lời lỡ giấy nhàu), đa số ở ch8. |
+| Thoại | 8 | Năm giọng tách rõ. Ch7 và ch9 nhiều thoại (18% và 12% khung không thoại) vì là chương đối chất. |
+
+## File dữ liệu
+- `truyen/muoi-ngay-huu-thu/truyen.json` (slug, gói, `main: tien`, vai phụ), `world.json` (nơi chốn, đồ vật, luật), `glossary.json`.
+- `truyen/muoi-ngay-huu-thu/characters/{tien,dien,hac,dongqua,lao}/bible.json` + `voice.json`.
+- `truyen/muoi-ngay-huu-thu/story/outline.md` (cú lật, nhân quả, bảng manh mối, beat sheet, tự chấm dàn ý).
+- `truyen/muoi-ngay-huu-thu/chapters/ch01..ch10/script.json`.
+- Gói: `docs/the-loai/ngon-tinh-co-trang.md`, `tools/ve-anh/goi/ngon-tinh-co-trang.mjs`.
+- Web: `src/data/muoi-ngay-huu-thu.json` (`draft: true`, màu son `#9E2B25`, chữ serif).
+
+## Việc còn dở
+- Cho Codex chấm dàn ý (Ấn tượng, Twist) và cả bộ thoại (Lời thoại, Logic, Đọc như người mới) theo `quy-trinh/5-cham-diem.md`; sửa tới khi ≥ 8,5.
+- Vẽ bản mẫu 5 nhân vật (`default.png`); Tiên thêm `tiec`, `dem`, `tho`; Diễn thêm `quan`. Thượng cung Hạ, Phúc, chủ hiệu, lão bán giấy chỉ tả trong `action_en`.
+- Vẽ thử 8 khung cho gói `ngon-tinh-co-trang` rồi mới vẽ chương.
+- Vẽ xong: soát `x`/`y` bong bóng và vùng `crop` của 43 khung reuse theo tranh thật.
+- Thư từ hiện bằng `narr` trong ngoặc kép; nếu web có kiểu bong bóng "thư" riêng thì đổi sau.
+- Bìa: chọn `--main=tien` (đã ghi `truyen.json → main`).
+- Bỏ `draft` khi có tranh chương 1.
+
+
+exec
+/bin/zsh -lc "cat ../../docs/quy-trinh/5-cham-diem.md; cat outline.md | tail -45; rg -n '"'^###|''^##|ch0[1-9]|ch10|'"\\[([0-9]+\\.)' thoai.txt" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+ succeeded in 0ms:
+# 5. Chấm điểm và vòng sửa
+
+Đọc khi: xong một việc lớn (dàn ý, kịch bản, bản mẫu nhân vật, một chương tranh, giao diện).
+
+## Luật
+
+- Người chấm là **AI khác** với AI đã làm (đang dùng Codex CLI, chế độ chỉ đọc). Tự chấm thường cao hơn thật khoảng 1 điểm.
+- Mục tiêu 9/10, **8–9 là đạt**. Sửa theo danh sách rồi chấm lại; dừng khi đạt hoặc sau 3 vòng không lên (ghi rõ còn thiếu gì vào thẻ truyện).
+- Chỉ đưa cho người chấm đúng dữ liệu cần (bản in thoại gọn, ảnh chụp), không đưa cả repo: đỡ token.
+- Không nhận góp ý làm sai giọng nhân vật hoặc sai thuật ngữ đã chốt; ghi lý do bỏ.
+
+## Lệnh chạy Codex chấm
+
+```bash
+mkdir -p /tmp/cham && cd ~/bong-toon
+# in thoại gọn: [chương.khung] (mô tả cảnh 90 ký tự) rồi từng câu "người/loại: chữ"
+python3 -c "
+import json,glob
+o=[]
+for f in sorted(glob.glob('chapters/ch*/script.json')):   # truyện khác: 'truyen/<slug>/chapters/ch*/script.json'
+    d=json.load(open(f)); o.append(f\"=== CH {d['n']} {d['title']}\")
+    for i,p in enumerate(d['panels'],1):
+        o.append(f\"[{d['n']}.{i}] ({p['action_en'][:90]})\")
+        o+= [f\"  {x['who'] or '-'}/{x['type']}: {x['text']}\" for x in p['dialogue']]
+open('/tmp/cham/thoai.txt','w').write('\n'.join(o))"
+codex exec -s read-only --skip-git-repo-check -C /tmp/cham - < /tmp/cham/p.txt
+```
+
+## Prompt mẫu (ghi vào `p.txt`)
+
+**Lời thoại**
+```
+Bạn là biên tập viên webtoon tiếng Việt khó tính. Đọc thoai.txt: toàn bộ lời thoại truyện "<tên>" (trong ngoặc là mô tả tranh). Nhân vật: <id: vai, xưng hô, tật nói — chép từ docs/truyen/<slug>.md>. narr = lời dẫn.
+Chấm LỜI THOẠI thang 10 theo: dễ hiểu khi đọc lướt, tự nhiên như người Việt nói, đúng giọng từng nhân vật, không thừa/lặp ý, có câu đáng nhớ, logic nối giữa các khung.
+Trả lời NGẮN: DIEM: x/10, rồi SUA: tối đa 12 dòng "[chương.khung] "câu cũ" -> "câu mới" | lý do ≤8 chữ". Giữ nguyên thuật ngữ: <danh sách>.
+```
+Vòng sau thêm: "Đây là bản đã sửa sau lượt chấm trước (x). Chấm lại công tâm, không cố tìm lỗi vặt."
+
+**Logic cốt truyện** (truyện có bí ẩn / twist: thêm câu cuối)
+```
+Đọc outline.md, world.json và thoai.txt. Liệt kê mọi lỗ hổng: nhân quả, động cơ, thời gian, luật thế giới, chỗ nhân vật hành động tiện cho tác giả. Mỗi lỗi 1 dòng + cách vá bằng thoại. Chấm logic /10.
+[Ấn tượng] Ý tưởng có lạ không, có gì chỉ truyện này có, có đoạn nào "đi đường" nhạt không. Chấm ấn tượng /10.
+[Twist] Manh mối có công bằng không (gieo trước, đọc lại thấy hợp lý), người đọc mới đoán ra ở chương mấy, twist có bất ngờ không. Chấm twist /10.
+```
+
+**Đọc như người mới**
+```
+Bạn là người đọc lần đầu, không biết gì về truyện. Đọc thoai.txt theo thứ tự. Mỗi khi khựng lại (không biết ai nói, ai là ai, chuyện gì vừa xảy ra, từ lạ), ghi "[chương.khung] chỗ khựng → câu sửa". Tối đa 15 dòng.
+```
+
+**Tranh / giao diện**: gửi ảnh chụp bằng `-i`, yêu cầu tự đặt 6–8 tiêu chí, chấm /10, liệt kê lỗi cụ thể + cách sửa. Tranh: kèm bản mẫu nhân vật để so `identity_keys`. Giao diện: ảnh 390 và 1440, sáng và tối.
+
+## Kết quả đã có
+
+Ghi điểm từng vòng vào thẻ truyện `docs/truyen/<slug>.md`.
+| 22 | Anh em Thôi tên chim: Vân Hạc (hạc), em trai chưa nêu tên | ch2 | ch9 (Thôi Nhạn) |
+
+Mồi nhử chính (đứng 3 chương): Diễn bán tranh. Bằng chứng: Đông Qua thấy Diễn ôm cuộn tranh đêm trước tiệc (ch2), bản chép thư trong thư phòng (ch4), "viết sẵn hưu thư" (ch4), lão bán giấy chết ngay sau khi Diễn biết (ch4), nhà họ Bùi nợ lớn (ch5), tờ cầm đồ đóng ấn Diễn (ch5–6), tờ tự thú (ch7). Giải ở ch8–10.
+
+## Beat sheet
+
+### Ch1 — Hưu thư trong tiệc (ngày thứ nhất)
+Tiệc mừng một năm thành thân. Diễn ngồi cách vợ ba thước (Đông Qua đếm). Mẹ chồng: mười ngày nữa Thượng cung Hạ tới rước Bến Xuân. Thôi Vân Hạc xem tranh: "Bức này là giả." Lớp bồi mới, hồ trộn phèn chua, đúng tay nghề họ Khúc. Mọi ánh mắt về phía Tiên. Diễn rút tờ giấy gấp sẵn trong tay áo, viết hưu thư, đóng ấn (hộp son quà cưới của nàng). "Mười ngày sau thư thành. Nàng ở Tây viện. Ngày thứ mười, ta tự giao nàng cho quan." "Chàng không hỏi thiếp một câu?" "Không cần hỏi." Đêm: Tiên vuốt phẳng tờ hưu thư nhàu. Thư Nhạn, mùi lê: "Ta tin nàng. Bức thật vẫn ở kinh thành." Diễn đứng dưới cây lê nhìn sang; nàng đóng cửa sổ. **Móc:** dòng cuối thư: "Đừng tin chồng nàng."
+
+### Ch2 — Mùi lê (ngày thứ hai)
+Cửa sau không khóa, lính gác ngáy (hài). Họa viện: Thôi ho, bát lê chưng đường phèn, cả viện là học trò hắn; em trai hắn bị Diễn xử chém, "luật là luật". Thôi gợi ý hiệu cầm đồ Vạn Bảo, đưa khăn khi nàng nghẹn. Về phủ: Diễn chờ ở Tây viện. "Từ nay ra ngoài, đi cửa chính." Gói kẹo táo gai rơi khỏi tay áo chàng. Hồi ức đêm bồi tranh: Diễn cầm đèn suốt đêm; hộp son quà cưới. Tiên giấu mẩu giấy vào búi tóc. Thư Nhạn: "Hỏi Đông Qua đêm trước tiệc ai vào từ đường." **Móc:** "Đệ thấy đại nhân ôm cuộn tranh ra khỏi từ đường."
+
+### Ch3 — Hiệu cầm đồ Vạn Bảo (ngày thứ ba)
+Đi cửa chính, lính theo. Chủ hiệu chối; Tiên thấy mẩu lụa viền sóng nước, đúng thứ nàng dùng. Mẹ chồng phạt chép kinh: "Chính cô xin bồi tranh. Ai xui?" – "Một người bạn." Tiên xin Diễn cho bóc lớp trong (cha giấu mảnh giấy): "Bóc ngự vật là tội chết. Ta không cho." "Người viết thư nàng đã gặp chưa? Vậy đừng tin." – "Thiếp cũng chưa từng hiểu chàng, mà vẫn lấy chàng." Tiên viết thư cho Nhạn (có câu "ta không chịu được giấy nhàu"). Thôi tới thăm Diễn; lão bán giấy đưa thư Nhạn ngay lúc Thôi đứng cạnh. **Móc:** "Muốn biết ai lấy tranh, mở ngăn kéo thứ ba trong thư phòng chồng nàng."
+
+### Ch4 — Ngăn kéo thứ ba (ngày thứ tư)
+Diễn lên Đại Lý Tự. Đông Qua canh cửa (hiệu tiếng mèo). Ngăn kéo: bản chép tay mọi thư hai chiều, nét chữ Diễn, từ một tháng trước; có câu nàng tả "hồ trộn phèn chua". Một tờ niêm phong gửi Đại Lý Tự Khanh (không dám mở). Diễn về. "Chàng đọc thư thiếp một tháng nay." "Phải." "Chàng định đuổi thiếp từ trước tiệc?" "Ta đã viết sẵn hưu thư từ trước." "Đừng gặp người viết thư." "Thiếp sẽ gặp." **Móc:** Đông Qua chạy vào: lão bán giấy chết dưới sông.
+
+### Ch5 — Lớp giấy thứ hai (ngày thứ năm)
+Bờ sông, Diễn lạnh lùng xử án; gia nhân xì xào. Thư Nhạn không tới nữa. Mẹ chồng lộ chuyện nợ: nhà họ Bùi nợ lớn từ đời cha, Diễn bán dần ruộng (động cơ bán tranh). Thôi tới an ủi, hứa dò Vạn Bảo. Tiên định lên phủ Kinh Triệu kêu oan, cần tờ hưu thư phẳng: làm ẩm để vuốt, giấy tách đôi. Lớp trong, nét Diễn: "Ta tin nàng. Ngày thứ mười, ta sẽ tự tay xé tờ này." Cùng câu Nhạn viết. Hy vọng. **Móc:** Thôi mang tới tờ cầm đồ của Vạn Bảo: người cầm Bến Xuân đóng ấn riêng của Bùi Diễn.
+
+### Ch6 — Con dấu (ngày thứ sáu)
+Tiên so ấn: giống hệt. Đối chất trong thư phòng: "Không phải ta." "Ấn của chàng." "Ấn giả được." "Chữ cũng giả được. Lòng người cũng vậy." Diễn xin nàng đợi bốn ngày. Mẹ chồng gõ gậy: "Con ta không bán tổ tiên." Đông Qua bám đuôi Diễn, bị bắt, được cho kẹo (hài). Thôi: chủ hiệu đã chuyển tranh ra kho Bến Tây, thuyền chở đi đêm thứ tám. Diễn: "Đêm thứ tám, đừng tới Bến Tây." **Móc:** lựa chọn: tin chồng hay tin bạn.
+
+### Ch7 — Tờ tự thú (ngày thứ bảy)
+Mưa. Đông Qua khai: kẹo ở cửa sổ mỗi đêm không phải của nó; lính gác "ngủ" là do đại nhân dặn. Mẹ chồng kể Diễn quỳ ba ngày xin cưới. Thôi tới bàn kế, uống lê chưng, vuốt phẳng tờ giấy cho nàng: "Phu nhân không chịu được giấy nhàu, phải không?" (lỡ lời, Tiên không để ý). Đêm, nói chuyện qua cửa sổ với Diễn dưới cây lê: "Chàng có bán tranh không?" "Không." "Chàng có từng..." "Ngày thứ mười ta trả lời." **Móc:** lính của Diễn nói với Đông Qua: "Đại nhân đã nộp tờ tự thú cho Đại Lý Tự Khanh, dặn ngày thứ mười mới mở."
+
+### Ch8 — Bến Tây (ngày thứ tám)
+Tiên mặc áo choàng tối, cùng Đông Qua và Thôi tới kho Bến Tây. Đông Qua lọt bao gạo (hài). Bóng người cao theo sau. Hộp tranh khắc gia huy họ Bùi; bức tranh giống hệt. Về Tây viện, thói quen thợ: bóc một góc. Giữa hai lớp: dấu con nhạn son, giống hệt dấu trên thư Nhạn. Nhạn vẽ bức này: đây là tranh giả, vậy bức trong phủ là thật. Ngửi hồ: không phải hoa lê, là lê chưng đường phèn. Câu ở tiệc, thư dừng khi Thôi bắt đầu tới. Tiên giấu dấu nhạn vào búi tóc. Chạy sang thư phòng: trống. **Móc:** sau lưng, giọng Thôi: "Thợ họ Khúc không tin tranh nào khi chưa bóc nó. Tại hạ quên mất."
+
+### Ch9 — Người viết thư (đêm thứ tám sang ngày thứ chín)
+Thôi bỏ "tại hạ", xưng "ta", gọi "nàng" như trong thư. Kể: em trai Thôi Nhạn chết thay hắn. "Có những lá thư ta viết thật lòng." Lời đe: mai trình bức này thì Diễn chết vì bán ngự vật, không trình thì chết vì làm mất. "Hưu thư sẽ cứu nàng. Hắn tính giỏi." Tiên hiểu ra ý hưu thư. Thôi mang tranh giả đi. Diễn bước vào (đã theo từ Bến Tây, nghe hết). Diễn kể hết: dấu nhạn hai năm, lão bán giấy, bản chép, giấy hai lớp, tờ tự thú. "Nàng kể mọi chuyện cho Nhạn. Ta không trách. Một năm qua ta chẳng cho nàng ai khác để kể." "Chàng để thiếp làm mồi." "Ta đi sau nàng từng bước." Xin xé hưu thư: "Chưa. Mai ta thua, tờ này giữ nàng sống." Ngày thứ chín: chuẩn bị (hồ sơ vụ Thôi Nhạn có dấu nhạn, thư gốc của Nhạn, ý thử son bằng nước, Diễn sẽ xin Thượng cung cho bóc). Mẹ chồng đứng về phía nàng. Đêm dưới cây lê, lần đầu ngồi cạnh nhau. **Móc:** rạng sáng ngày thứ mười, Đông Qua hét ở từ đường: Bến Xuân bị rạch ba đường.
+
+### Ch10 — Ngày thứ mười
+Còn tới giờ Ngọ. Tiên bồi gấp: "Rách thì vá." Vết rạch mở lớp trong: mảnh giấy cha giấu, ấn họ Khúc, năm Vĩnh Hòa thứ ba. Giờ Ngọ: Thượng cung Hạ tới. Thôi trình "bức thật" và tờ cầm đồ. Tiên: góc tranh dán lại bằng hồ mới, thiếu một mảnh; mảnh dấu nhạn từ búi tóc khớp. Diễn: hồ sơ vụ án hai năm trước cùng dấu nhạn; thư Nhạn cùng dấu. Thử nước: ấn trên hưu thư không phai, ấn trên tờ cầm đồ loang. Tiên: "Chứng cứ đâu, Thôi đại nhân?" Thượng cung nhận mảnh giấy của Khúc Mặc (bà đứng xem ông bồi năm ấy): bức trong phủ là thật. Thôi lỡ lời "nó đã bị rạch nát" (chỉ kẻ sai rạch mới biết); Phúc khai. Thôi bị giải đi: "Những lá thư ấy, có câu nào là thật không?" Mẹ chồng: "Lần sau muốn hưu vợ thì hỏi mẹ trước." Giờ Dậu, dưới cây lê: Diễn đưa tờ hưu thư: "Nàng quyết." Tiên tách hai lớp, xé lớp ngoài, giữ lớp "Ta tin nàng". Bức chân dung rách ba năm trước. Lần đầu Diễn nói ra. **Móc phần sau:** thư của Thượng cung: trong cung còn một bức tranh do Khúc Mặc bồi, ông dặn chỉ con gái ông được bóc.
+
+## Tự chấm dàn ý (Claude, 16/12/2026; AI khác chưa chấm vì không chạy Codex)
+
+Vòng 1 (bản nháp: Thôi giúp, Nhạn là bạn thư, hưu thư để bảo vệ): ấn tượng 7,5, twist 7. Lỗi: "ly hôn để bảo vệ" là sáo, đoán được từ ch2; Nhạn lộ quá sớm nếu lớp trong hưu thư nhắc tới Nhạn; chưa có bằng chứng tranh trong phủ là thật; vụ cầm đồ chưa có cách lật.
+Sửa: (1) luật mười ngày + giao quan làm hưu thư thành nước cờ pháp lý, không chỉ là cảm xúc; (2) lớp trong chỉ viết "Ta tin nàng", trùng câu Nhạn, thành mồi nhử Diễn = Nhạn; (3) cú lật thật–giả: tranh trong phủ thật, "bức thật" là giả; (4) mảnh giấy của cha ở lớp trong cùng, Diễn cấm bóc ở ch3, vết rạch ở ch10 mở ra; (5) son ấn quà cưới không phai trong nước; (6) Thôi có lý do riêng (em trai chết thay).
+
+Vòng 2:
+- [Ấn tượng] 8,5. Chữ ký bóc lớp giấy có ở ba mốc và leo thang; đồng hồ mười ngày, mỗi chương một ngày; mỗi chương có một phát hiện. Đoạn dễ nhạt: ch7 (chương cảm xúc) đã gắn thêm lời lỡ của Thôi và móc tờ tự thú.
+- [Twist] 8,5. Manh mối gieo từ ch1 (giấy gấp sẵn, "Không cần hỏi", câu ở tiệc trùng thư). Mồi nhử Diễn đứng vững ch2–ch7. Người đọc tinh đoán Thôi từ mùi lê + lời lỡ ở ch7, phần lớn đoán ra ở ch8 cùng lúc với Tiên. Ba lớp (tranh thật, Nhạn là Thôi, hưu thư là khiên) đều giải thích được mọi chương trước.
+- Logic 8,5: Thôi biết chuyện Diễn ôm tranh nhờ gia nhân Phúc; biết lỗ hổng lão bán giấy nên giết và chuyển sang giúp tận mặt; không biết mảnh giấy của Khúc Mặc vì Tiên chỉ nói với Diễn (ch3, nói trực tiếp, không viết thư). Diễn không bắt Thôi sớm vì chưa có chứng cứ và cả Họa viện là học trò Thôi; để Thôi tự tay trình tranh giả trước Thượng cung.
+67:## Một câu
+70:## Cú lật
+76:## Chủ đề và giọng kể
+79:- Chữ ký: bóc lớp giấy (hưu thư ch5, dấu nhạn ch8, mảnh giấy của cha ch10); mỗi chương là một ngày, mở bằng "Ngày thứ X"; mùi lê.
+81:## Nhân vật
+86:| `dien` | Bùi Diễn | Thiếu khanh Đại Lý Tự 28t | ta – nàng, "Khúc Tiên" khi nghiêm, "A Tiên" lần đầu ở ch10; "Thôi huynh" | Rất ngắn, như đọc luật, đếm ngày, không giải thích; "Chứng cứ đâu?"; giấu kẹo táo gai | Rất cao, đứng thẳng như kiếm; sẹo chẻ lông mày trái; búi cao mũ bạc; áo đen lót đỏ thẫm; lệnh bài sắt |
+91:| vai phụ | `thuongcung` (Thượng cung Hạ, ch10), `chuhieu` (chủ hiệu Vạn Bảo), `laogiay` (lão bán giấy), `phuc` (gia nhân Phúc), `linh`, `khach`, `cha` | | | | Không có bible; tả trong `action_en`; ghi ở `truyen.json → extra_speakers` |
+93:## Thuật ngữ dùng trong thoại · Từ cấm
+97:## Luật thế giới đã chốt (chi tiết ở `world.json → rules`)
+104:## Chương
+121:## Claude tự chấm (16/12/2026, chưa có AI khác chấm)
+131:## File dữ liệu
+135:- `truyen/muoi-ngay-huu-thu/chapters/ch01..ch10/script.json`.
+139:## Việc còn dở
+
+exec
+/bin/zsh -lc "python3 -c 'import json,glob; fs=sorted(glob.glob(\"../../truyen/muoi-ngay-huu-thu/chapters/ch*/script.json\")); print(\"files\",len(fs)); [(print(\"\\nCH\",d[\"n\"]),[(print(\"[\"+str(d[\"n\"])+\".\"+str(i)+\"] \"+\" | \".join(str(x.get(\"who\"))+\": \"+x.get(\"text\",\"\") for x in p[\"dialogue\"]))) for i,p in enumerate(d[\"panels\"],1) if p[\"dialogue\"]]) for d in map(lambda f:json.load(open(f)),fs)]'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+ succeeded in 0ms:
+files 10
+
+CH 1
+[1.1] : Ngày thứ nhất. | : Phủ họ Bùi, kinh thành. Tiệc mừng một năm thành thân.
+[1.2] : Khúc Tiên — thợ bồi tranh, vợ Bùi Diễn | tien: Một năm. Chàng chưa từng ngồi gần ta quá ba thước.
+[1.3] : Bùi Diễn — Thiếu khanh Đại Lý Tự
+[1.4] : Đông Qua — học trò của cha Tiên | dongqua: Ba thước hai tấc! Đệ đo rồi!
+[1.5] : Bùi lão phu nhân — mẹ Bùi Diễn | lao: Mười ngày nữa, Thượng cung Hạ tới rước Bến Xuân vào cung mừng thọ Thái hậu. | lao: Trước đó, mời Thôi đại nhân xem giúp.
+[1.6] : Thôi Vân Hạc — giám họa Họa viện, bạn cũ của Diễn | hac: Tại hạ xin nhìn một lát. Mùa này, cái gì cũng dễ vỡ.
+[1.7] : Bến Xuân. Tranh tiên đế ban cho nhà họ Bùi.
+[1.9] hac: Bức này là giả.
+[1.11] lao: Tháng trước, ai bồi lại bức tranh này?
+[1.12] tien: Con bồi. Nhưng con bồi bức thật.
+[1.13] hac: Lụa viền hoa văn sóng nước còn mới tinh. Hồ trộn phèn chua. | hac: Đúng tay nghề họ Khúc.
+[1.14] tien: Phèn chua... Ông ta ngửi ra cả phèn chua?
+[1.17] tien: Hộp son ấy... là quà cưới ta tự tay làm cho chàng.
+[1.18] dien: Khúc thị trộm ngự vật. Ta viết hưu thư. | dien: Theo luật, mười ngày sau thư mới thành.
+[1.19] dien: Mười ngày này, nàng ở Tây viện. | dien: Ngày thứ mười, ta tự giao nàng cho quan.
+[1.20] tien: Một năm. Chàng không hỏi thiếp lấy một câu?
+[1.21] dien: Không cần hỏi.
+[1.22] : Đêm. | dongqua: Sư tỷ, có thư! Lại là người mùi lê! | dongqua: Thơm như cây lê bên viện đại nhân.
+[1.23] nhan: “Ta đã nghe chuyện trong tiệc. Ta tin nàng.” | nhan: “Bức thật vẫn ở kinh thành. Mười ngày đủ để tìm nó.”
+[1.24] tien: Một năm nay, người duy nhất chịu nói chuyện với ta là một lá thư.
+[1.25] nhan: Dòng cuối: “Đừng tin chồng nàng.”
+
+CH 2
+[2.1] : Ngày thứ hai.
+[2.3] : Họa viện, nơi triều đình giám định tranh.
+[2.4] hac: Phu nhân tới tìm tại hạ, không sợ người ta dị nghị sao? | tien: Ta chỉ sợ mang tiếng trộm.
+[2.5] tien: Lớp ngoài ta bồi, đúng là mới. Còn lõi tranh, ông đã nhìn kỹ chưa?
+[2.6] hac: Lõi lụa cũng mới. Lụa ba mươi năm không trắng thế. | dongqua: Thơm quá... | hac: Lê chưng đường phèn. Thuốc ho của tại hạ.
+[2.7] hac: Phu nhân đừng phí công. Cả Họa viện đều là học trò tại hạ. | hac: Chẳng ai nói khác tại hạ đâu.
+[2.8] tien: Lụa mới? Không thể. Ta chạm vào nó suốt một đêm.
+[2.9] hac: Tại hạ quen Diễn đệ mười năm. Hắn không nghe ai đâu. | hac: Hai năm trước, hắn xử chém em trai tại hạ.
+[2.10] tien: Vậy mà ông vẫn tới dự tiệc nhà chàng?
+[2.11] hac: Luật là luật. Tại hạ không trách. | hac: Tranh thật mà mất, chỉ một chỗ dám nhận: hiệu cầm đồ Vạn Bảo.
+[2.12] : Chiều.
+[2.13] dien: Nàng tới Họa viện. | tien: Chàng cho người theo thiếp?
+[2.14] dien: Từ nay ra ngoài, đi cửa chính. | tien: Chàng sợ thiếp trốn? | dien: Sợ.
+[2.15] dongqua: ...Kẹo táo gai?
+[2.16] dien: Của lính gác.
+[2.17] : Hai tháng trước, đêm bồi Bến Xuân.
+[2.18] tien: Chàng cầm đèn cho ta suốt đêm. Không nói một câu.
+[2.19] tien: Son ấn thiếp tự làm, trộn dầu với ngải. Ngâm nước cũng không phai.
+[2.20] dongqua: Tóc sư tỷ đúng là cái hộp. | tien: Giấy vụn cũng có lúc dùng.
+[2.21] nhan: “Hỏi Đông Qua xem đêm trước tiệc, ai vào từ đường.”
+[2.22] tien: Đông Qua. Đêm trước tiệc, đệ thấy gì?
+[2.23] dongqua: Đệ thấy... đại nhân ôm một cuộn tranh ra khỏi từ đường.
+
+CH 3
+[3.1] : Ngày thứ ba. | tien: Đi cửa chính. Kèm thêm một cái đuôi.
+[3.3] : Hiệu cầm đồ Vạn Bảo.
+[3.4] chuhieu: Ngự vật? Phu nhân muốn tiểu điếm bị chém cả nhà à?
+[3.5] tien: Ta chỉ hỏi, gần đây có ai mang tranh tới cầm. | chuhieu: Không có. Mời về.
+[3.7] tien: Lụa viền sóng nước. Chính tay ta cắt loại lụa này.
+[3.8] chuhieu: Cái... cái đó gió thổi vào!
+[3.9] : Chiều, chính sảnh. | lao: Ra khỏi phủ hai ngày liền. Chép kinh cho tĩnh tâm.
+[3.10] lao: Chính cô xin bồi bức tranh đó. Ai xui cô?
+[3.11] tien: Một người bạn.
+[3.12] lao: Bạn? Đàn bà nhà họ Bùi không có bạn ngoài phủ.
+[3.13] tien: Cho thiếp bóc lớp trong của Bến Xuân. | dien: Lý do.
+[3.14] tien: Cha thiếp bồi nó mười lăm năm trước. Cha luôn giấu một mảnh giấy ở lớp trong cùng. | tien: Thấy mảnh giấy ấy là biết thật giả.
+[3.15] dien: Bóc ngự vật là tội chết. Ta không cho.
+[3.16] dien: Người viết thư cho nàng, nàng đã gặp chưa? | tien: Chưa. | dien: Vậy đừng tin.
+[3.17] tien: Thiếp cũng chưa từng hiểu chàng, mà vẫn lấy chàng.
+[3.19] tien: “Nhạn huynh, đêm qua ta còn ngồi vuốt phẳng tờ hưu thư. Ta vốn không chịu được giấy nhàu.”
+[3.20] laogiay: Thư của phu nhân đây. Người ấy cũng vừa gửi.
+[3.21] hac: Phu nhân. Tại hạ tới thăm Diễn đệ, đi lạc ra cửa sau. | tien: Thôi đại nhân.
+[3.23] nhan: “Muốn biết ai lấy tranh, mở ngăn kéo thứ ba trong thư phòng chồng nàng.”
+
+CH 4
+[4.1] : Ngày thứ tư. Bùi Diễn lên Đại Lý Tự.
+[4.2] dongqua: Có người tới, đệ kêu "meo" nhé! | tien: Đệ kêu meo nghe như bò rống.
+[4.6] tien: Thư của ta... chép lại từng chữ.
+[4.7] tien: Cả thư của Nhạn. Toàn nét chữ của chàng. Từ một tháng trước.
+[4.8] tien: Thư nàng viết: “…hồ trộn phèn chua, lụa viền hoa văn sóng nước…”
+[4.9] tien: Niêm phong, gửi Đại Lý Tự Khanh. Thư của quan, mở ra là có tội.
+[4.10] dongqua: Meo! Meooo!
+[4.12] tien: Chàng đọc thư của thiếp một tháng nay. | dien: Phải.
+[4.13] tien: Vì sao? | dien: Chưa thể nói.
+[4.14] tien: Đêm trước tiệc, chàng ôm Bến Xuân ra khỏi từ đường.
+[4.15] dien: Phải. Ta mang về xem. | tien: Chàng định đuổi thiếp từ trước tiệc?
+[4.16] dien: Ta đã viết sẵn hưu thư từ trước.
+[4.18] dien: Khúc Tiên.
+[4.19] dien: Đừng gặp người viết thư. | tien: Thiếp sẽ gặp.
+[4.21] tien: “Nhạn huynh, ta muốn gặp huynh. Ta không còn ai để tin.”
+[4.22] dongqua: Sư tỷ! Sư tỷ!
+[4.23] dongqua: Lão bán giấy... người ta vớt được dưới sông. Chết rồi!
+
+CH 5
+[5.1] : Ngày thứ năm. Bờ sông dưới cầu đá.
+[5.2] linh: Bẩm đại nhân, lão chết từ nửa đêm. | dien: Ghi lại. Ai thấy lão lần cuối?
+[5.3] khach: Nghe nói lão đưa thư cho phu nhân nhà họ Bùi. | khach: Thế mà chính Bùi đại nhân xử án.
+[5.4] tien: Chàng biết lão đưa thư. Đêm qua lão chết.
+[5.6] : Không còn ai mang thư. Nhạn im lặng.
+[5.7] lao: Đúng lúc nhà này còn nợ ba nghìn lượng, cô làm mất ngự vật!
+[5.8] tien: Nợ? Con chưa từng nghe. | lao: Diễn bán gần hết ruộng rồi. Nó không nói với ai.
+[5.9] tien: Ba nghìn lượng... Một bức ngự vật đáng bao nhiêu?
+[5.10] hac: Tại hạ nghe chuyện lão bán giấy. Phu nhân đừng ở một mình. | hac: Tại hạ tới Vạn Bảo dò giúp ngay. | tien: Đa tạ Thôi đại nhân.
+[5.11] tien: Muốn lên phủ Kinh Triệu kêu oan, phải mang tờ hưu thư gốc.
+[5.13] tien: Hai lớp?
+[5.16] : Lớp trong, nét chữ Bùi Diễn: | dien: “Ta tin nàng. Ngày thứ mười, ta sẽ tự tay xé tờ này.”
+[5.17] tien: “Ta tin nàng.” Nhạn cũng viết đúng câu ấy.
+[5.18] tien: Chàng là... Nhạn?
+[5.20] hac: Phu nhân! Tại hạ vừa từ Vạn Bảo về.
+[5.21] hac: Chủ hiệu chịu khai rồi. Người mang Bến Xuân tới cầm để lại cái này.
+[5.23] hac: Ấn riêng của Bùi Diễn.
+
+CH 6
+[6.1] : Ngày thứ sáu.
+[6.3] tien: “Ta tin nàng.” Viết để ta ngoan ngoãn chờ tới ngày thứ mười?
+[6.4] tien: Chàng giải thích đi.
+[6.5] dien: Không phải ta.
+[6.6] tien: Ấn của chàng. | dien: Ấn giả được. | tien: Chữ cũng giả được. Lòng người cũng vậy.
+[6.7] dien: Đợi ta bốn ngày.
+[6.8] tien: Còn câu này? Chàng viết để thiếp ngồi yên chờ tới ngày giao quan?
+[6.10] tien: Mẫu thân, chàng bán Bến Xuân trả nợ.
+[6.11] lao: Câm miệng. Con ta không bán tổ tiên.
+[6.12] tien: Bà ghét ta. Nhưng bà chưa từng nói dối ta.
+[6.13] dongqua: Đệ là cái giỏ. Đệ là cái giỏ...
+[6.14] dien: Về đi. Cầm lấy. | dongqua: ...Dạ.
+[6.16] hac: Chủ hiệu đã chuyển tranh ra kho Bến Tây. | hac: Đêm thứ tám, thuyền chở nó đi phương nam.
+[6.17] hac: Muốn lấy lại, chỉ có đêm ấy. Tại hạ sẽ đi cùng phu nhân.
+[6.19] dien: Thôi huynh tới đây làm gì? | tien: Giúp thiếp. Việc chàng không làm.
+[6.20] dien: Đêm thứ tám, đừng tới Bến Tây. | tien: Chàng nghe trộm nữa?
+[6.21] tien: Cho thiếp một lý do để tin chàng. Một thôi.
+[6.23] tien: Tin chồng... hay tin người duy nhất đang giúp ta?
+
+CH 7
+[7.1] : Ngày thứ bảy. Mưa.
+[7.2] tien: Đông Qua, kẹo đệ để quên này.
+[7.3] dongqua: Không phải của đệ! Đêm nào cũng có, đệ tưởng sư tỷ mua.
+[7.5] dongqua: Còn lính gác ngủ ở cửa sau... là đại nhân dặn. Đệ nghe lén được.
+[7.6] tien: Chàng mở cửa cho ta đi điều tra?
+[7.7] : Phòng lão phu nhân. | lao: Ta không bênh cô. Ta chỉ không muốn cô hiểu sai con ta.
+[7.8] lao: Một năm trước, nó quỳ ba ngày ngoài cửa này xin cưới con gái nhà thợ.
+[7.9] tien: Chàng... quỳ?
+[7.10] lao: Hỏi vì sao, nó không nói. Nó giống cha nó, thà chịu tội chứ không giải thích.
+[7.11] hac: Tại hạ đã thuê một thuyền nhỏ. Đêm mai, giờ Tý.
+[7.12] hac: Phu nhân không chịu được giấy nhàu, phải không?
+[7.13] tien: Thôi đại nhân để ý thật.
+[7.15] : Đêm. Mưa tạnh.
+[7.16] tien: Nếu thiếp hỏi, chàng có nói thật không? | dien: Có.
+[7.17] tien: Chàng có bán tranh không? | dien: Không.
+[7.18] tien: Chàng có từng... | dien: Ngày thứ mười, ta trả lời.
+[7.19] tien: Đồ cục đá.
+[7.20] linh: Đại nhân vừa nộp tờ tự thú cho Đại Lý Tự Khanh. | linh: Dặn tới ngày thứ mười mới được mở.
+[7.21] dongqua: Sư tỷ... tờ tự thú là gì vậy?
+[7.22] tien: Giấy tự nhận tội. Chàng nhận tội trộm tranh?
+
+CH 8
+[8.1] : Ngày thứ tám. | tien: Chàng nhận tội hay gánh tội, ta cũng phải có bức thật trong tay.
+[8.2] dongqua: Đệ sợ bóng tối... nhưng đệ đi! | dongqua: Đệ thề có bánh bao!
+[8.3] : Giờ Tý, Bến Tây.
+[8.4] hac: Lính canh tại hạ đã lo. Chúng ta chỉ có một nén nhang.
+[8.6] dongqua: Cứu đệ!
+[8.8] tien: Gia huy họ Bùi.
+[8.10] tien: Bến Xuân... Tìm được rồi.
+[8.11] hac: Tại hạ tiễn phu nhân về. Ngày thứ mười, trình nó lên Thượng cung.
+[8.12] : Gần sáng, Tây viện.
+[8.13] tien: Tranh nào qua tay, thợ họ Khúc cũng bóc một góc xem.
+[8.16] tien: Dấu nhạn.
+[8.18] tien: Nhạn vẽ bức này. Nó là giả. | tien: Vậy bức trong từ đường... là thật.
+[8.19] tien: Mùi lê. Không phải hoa lê. Là lê chưng đường phèn.
+[8.20] hac: “Hồ trộn phèn chua.” “Thuốc ho của tại hạ.” “Phu nhân không chịu được giấy nhàu.” | tien: Thư Nhạn dừng đúng hôm Thôi Vân Hạc bắt đầu tới giúp.
+[8.22] tien: Chàng đâu rồi?
+[8.23] hac: Thợ họ Khúc không tin tranh nào khi chưa bóc nó. Tại hạ quên mất.
+
+CH 9
+[9.1] : Ngày thứ chín, trước canh năm. | hac: Ngồi đi, nàng.
+[9.2] tien: “Nàng.” Giống hệt trong thư.
+[9.3] hac: Phải, ta là Nhạn. Một năm, nàng viết cho ta bốn mươi bảy lá thư.
+[9.4] tien: Vì sao? | hac: Hai năm trước, Bùi Diễn xử chém em trai ta. Nó tên Thôi Nhạn.
+[9.5] : Thôi Nhạn nhận hết tội làm giả văn tự.
+[9.6] hac: Văn tự là ta làm. Nó nhận thay ta. | hac: Diễn đệ không chịu nghe nó lấy một lời.
+[9.7] tien: Nên ông trả thù bằng ta?
+[9.8] hac: Có những lá thư ta viết thật lòng. | hac: Còn tranh thì không.
+[9.9] hac: Mai nàng trình bức này: Bùi Diễn chết vì bán ngự vật. | hac: Không trình: hắn chết vì làm mất.
+[9.10] hac: Còn nàng sẽ sống. Hưu thư sẽ cứu nàng. Hắn tính giỏi thật.
+[9.11] tien: Hưu thư... là để cứu ta?
+[9.14] dien: Ta nghe hết rồi.
+[9.15] tien: Chàng biết từ bao giờ?
+[9.16] dien: Dấu nhạn, hai năm. Thư gửi nàng, một tháng. Thôi Vân Hạc, từ đêm tiệc.
+[9.17] dien: Lão bán giấy chép thư cho ta. Lão không biết người gửi. | dien: Ta không cứu được lão.
+[9.18] tien: Sao chàng không nói với thiếp?
+[9.19] dien: Nàng kể mọi chuyện cho Nhạn. Ta không trách. | dien: Một năm qua, ta chẳng cho nàng ai khác để kể.
+[9.20] tien: Chàng để thiếp làm mồi. | dien: Ta đi sau nàng từng bước.
+[9.21] tien: Vậy xé nó đi. | dien: Chưa. | dien: Mai ta thua, tờ này giữ nàng sống.
+[9.22] : Ngày thứ chín. | lao: Cần gì cứ nói. Nhà họ Bùi không để con dâu đứng một mình.
+[9.23] dien: Kẹo. Của ta. | tien: Thiếp biết.
+[9.24] : Rạng sáng ngày thứ mười. | dongqua: Sư tỷ! Đại nhân! Bức tranh...!
+
+CH 10
+[10.1] : Ngày thứ mười. Còn ba canh giờ tới giờ Ngọ. | tien: Rách thì vá.
+[10.3] : Lớp trong cùng: mảnh giấy cha nàng giấu mười lăm năm trước. | tien: Cha...
+[10.4] : Giờ Ngọ. Thượng cung Hạ tới rước tranh.
+[10.5] hac: Bẩm Thượng cung, tại hạ tìm lại được bức thật ở Bến Tây. | hac: Người đem cầm nó đóng ấn riêng của Bùi Diễn.
+[10.6] thuongcung: Bùi đại nhân, ngài nói sao? | dien: Để vợ ta nói.
+[10.7] tien: Thôi đại nhân, góc dưới bức này vừa dán lại bằng hồ mới.
+[10.8] tien: Mảnh dấu nhạn này, ta tự tay bóc ra. Khớp từng sợi giấy.
+[10.9] dien: Văn tự giả vụ Thôi Nhạn, hai năm trước. Cùng dấu nhạn. | tien: Thư Nhạn gửi ta suốt một năm. Cùng dấu nhạn.
+[10.10] hac: Một con dấu nhạn thì nói được gì? Ai chẳng khắc được.
+[10.11] tien: Vậy thử con dấu khác.
+[10.13] tien: Son của chàng do ta làm, trộn dầu với ngải, không phai. Son tờ cầm đồ thì loang. | tien: Chứng cứ đâu, Thôi đại nhân?
+[10.14] hac: Còn bức trong phủ? Nó vẫn là giả. Và nó đã bị rạch nát.
+[10.15] dien: Thôi huynh, sao huynh biết nó bị rạch? | linh: Bẩm, tên Phúc rạch tranh đêm qua. Hắn khai do Thôi đại nhân sai.
+[10.16] tien: Bức này cha ta bồi năm Vĩnh Hòa thứ ba. Mảnh giấy này ở lớp trong cùng.
+[10.17] thuongcung: Năm ấy ta đứng xem Khúc Mặc bồi nó. Ông ấy giấu đúng mảnh giấy này. | thuongcung: Bức này là thật.
+[10.18] hac: Những lá thư ấy, nàng tin được câu nào không? | tien: Câu nào cũng đẹp. Như tranh giả của ông.
+[10.19] lao: Lần sau muốn hưu vợ thì hỏi mẹ trước. | dien: ...Vâng.
+[10.20] : Giờ Dậu. | dien: Nàng quyết.
+[10.22] dien: Ba năm trước, ta mang bức chân dung rách của cha tới tiệm họ Khúc. | dien: Nàng vá nó, rồi nói: rách thì vá. | tien: ...Là chàng?
+[10.23] dien: Từ đó, ta nhớ nàng. A Tiên.
+[10.24] dongqua: Thư trong cung! Đệ không nhìn thấy gì hết!
+[10.25] thuongcung: “Trong cung còn một bức tranh Khúc Mặc bồi. Ông dặn: chỉ con gái ông được bóc.”
+
+codex
+Tôi chấm dựa trên [outline.md](/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/outline.md), [world.json](/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/world.json) và kịch bản 10 chương. Lưu ý: [thoai.txt](/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/thoai.txt) hiện là log một lượt chấm trước, không chứa toàn bộ thoại; tôi đọc trực tiếp `script.json` để kiểm tra bản thực tế.
+
+## Logic: 6/10
+
+Các lỗi dưới đây gồm mâu thuẫn thực sự và những chỗ thiếu cầu nối khiến người đọc phải tự đoán. Câu vá là gợi ý; vài chỗ cần đổi cả hành động hoặc luật để thoại có hiệu lực.
+
+- **[1.5; outline/world] Lệch hạn:** outline nói Thượng cung đến giờ Dậu, `world.json` và ch10 nói giờ Ngọ; thoại ch1 còn nói “mười ngày nữa” dù hôm đó đã là ngày thứ nhất. → “Tới giờ Ngọ ngày thứ mười, Thượng cung sẽ đến.” Đồng bộ outline.
+- **[1.11 / outline] Lệch thời gian bồi tranh:** mẹ chồng nói “tháng trước”, hồi ức và luật ghi hai tháng trước. → “Hai tháng trước, ai bồi lại bức tranh này?”
+- **[1.19 / luật hưu thư] Tấm khiên tự mâu thuẫn:** Diễn tuyên bố ngày thứ mười giao Tiên cho quan, nhưng kế của chàng là để thư thành và cứu nàng; luật cũng ghi hết mười ngày mới giao quan. → Diễn: “Hết hạn, ta sẽ làm theo luật.” Đồng thời quy định rõ người đã bị hưu có còn bị xét tội trộm do chính mình gây ra không.
+- **[Luật / toàn truyện] Hưu thư chưa xóa được tội cá nhân:** không liên lụy *tội nhà chồng* không đồng nghĩa miễn truy tố Tiên vì bị tố trực tiếp trộm ngự vật. → Cần sửa luật hoặc cáo buộc: “Nàng chỉ bị giữ vì là người nhà chủ vật; chưa ai có chứng cứ buộc tội nàng trộm.” Nếu vẫn tố nàng trộm, phải có cơ chế khác cứu nàng.
+- **[1.18] Hưu thư bảo vệ nhờ một lời buộc tội công khai:** Diễn tin Tiên nhưng tự ghi nàng trộm, tạo chứng cứ chống nàng. → “Ta phải ghi lý do để giữ nàng tại phủ; bản cáo trạng chưa được lập.” Cần cho thấy luật và giới hạn của việc này trước đó.
+- **[1.18–19] Vì sao quan khách chấp nhận Diễn tự xử người nhà?** Hưu thư bỗng ngăn được việc giao quan mà không có ai viện luật hay phản đối. → Một khách quan: “Theo lệ, chủ nhà giữ người bị cáo đến hết hạn hưu thư. Ta sẽ ghi lại.”
+- **[Trước truyện / 1] Biết có bẫy nhưng Diễn vẫn để tiệc diễn ra:** chàng đã chặn thư, đoán biến cố và nghi Thôi; không thấy lý do không đổi người giám định hay báo trước cho cung. → Diễn: “Ta đã xin đổi người, Họa viện trả lời chỉ giám họa có quyền xem ngự vật.” Cần gieo trước khi sự việc nổ ra.
+- **[2.7 / 9.16] Họa viện nghe Thôi không giải thích được vì sao Diễn không điều tra tội khác:** dấu giả mới, thư và nguy cơ với Tiên đủ để theo dõi Thôi, dù chưa đủ bắt. → Diễn: “Ta đã cho người theo Thôi, nhưng chưa bắt được hắn trao thư hay làm giả.”
+- **[3.16–4.19] Diễn im quá mức cần thiết:** chàng có thể nói lá thư mang dấu liên quan một vụ án, dặn Tiên đừng viết lại, mà chưa cần lộ toàn bộ kế hoạch. → “Dấu trên thư liên quan một vụ làm giả. Đừng viết điều ta vừa nói cho Nhạn; ta cần bắt người nhận thư.”
+- **[4–5] Lão bán giấy bị giết dù đã nằm trong đường dây Diễn theo dõi:** chàng biết người này nguy hiểm và là nhân chứng duy nhất, nhưng không thấy bảo vệ. → Diễn: “Ta cho người theo lão; đêm ấy hắn bị đánh lạc hướng. Lỗi tại ta.” Cần thêm cảnh hoặc chứng cứ tương ứng.
+- **[5.2 / 4.23] Thời điểm phát hiện xác chưa khớp:** cuối ch4 Đông Qua đã báo người ta vớt xác; ch5 mới bắt đầu ghi nhận và xác chết từ nửa đêm. Có thể hợp lý nếu ch4 xảy ra sau nửa đêm, nhưng truyện chưa nói. → Dẫn ch4: “Sau nửa đêm.” Dẫn ch5: “Sáng hôm sau, bờ sông.”
+- **[5.11–16] Bỏ dở đường kêu oan:** Tiên chuẩn bị lên Kinh Triệu rồi cả tuyến biến mất ngay khi tìm thấy lớp giấy. → “Kinh Triệu nói phải có chứng cứ phản bác giám họa; chỉ tờ thư này chưa đủ.” Nên cho thấy nàng đã đi hoặc chủ động đổi ý vì lý do cụ thể.
+- **[5–6] Phiếu cầm đồ không chứng minh Diễn dùng chính hộp son quà cưới:** dấu không phai trên hưu thư và dấu loang trên phiếu chỉ chứng minh hai loại son, không chứng minh ấn giả hay Diễn không cầm. → Diễn: “Ấn này chỉ mình ta giữ, và ta chỉ dùng hộp son nàng làm.” Vẫn cần thêm chứng cứ chủ hiệu nhận tiền làm giả hoặc lời khai, vì Diễn có thể nói dối.
+- **[6.16 / 8] Kế của Thôi phụ thuộc Tiên đem tranh về trình, nhưng hắn lại cho nàng giữ riêng cả đêm:** người chuyên bồi tranh dễ phát hiện dấu nhạn. → Thôi: “Ta sẽ giữ hộp niêm phong; sáng mười cùng phu nhân trình.” Nếu cần Tiên bóc, phải tạo lý do khiến nàng mở được hộp.
+- **[8.13 / 8.23] Thôi “quên” một thói quen sống còn đúng lúc cốt truyện cần:** hắn đã thư từ và nghiên cứu nàng cả năm. → Thôi: “Ta tưởng nàng sợ phạm tội, không dám bóc thứ nàng tin là ngự vật.” Cần gieo niềm tin sai này của hắn sớm hơn.
+- **[8.18] Dấu nhạn trong tranh giả không tự chứng minh tranh trong phủ là thật:** có thể cả hai đều giả hoặc tranh thật ở nơi khác. → “Bức ở đây là giả. Còn bức trong phủ, ta phải kiểm tra mới biết.” Giữ kết luận thật cho ch10.
+- **[8.19] Mùi lê chưng xuất hiện trong hồ thiếu cơ chế:** `world.json` giải thích mùi trên *thư* do thuốc ho, không nói vì sao hồ trong tranh có mùi đó. → “Mùi trên thư giống bát lê Thôi uống.” Nếu vẫn ngửi thấy ở tranh, gieo cảnh hắn đặt thuốc cạnh tranh khi làm giả.
+- **[9.9] Thôi khẳng định không trình tranh thì Diễn chết vì mất ngự vật, trong khi bức trong phủ vẫn nguyên:** lời giám định đang bị tranh cãi, chưa phải chứng cứ mất. → “Đến giờ rước, nếu không chứng minh bức trong phủ là thật, lời giám định của ta đủ để triều đình bắt hắn.” Cần xác lập thẩm quyền ấy trước.
+- **[9.14–20] Diễn nghe Thôi tự thú rồi vẫn để hắn mang tranh đi:** chàng có lời thú nhận, nghi án giả mạo và có thể gọi người làm chứng. → Diễn: “Ta chỉ nghe một mình; hắn có thể chối. Người của ta đang bám theo để giữ tranh và tìm kẻ tiếp tay.” Cần cho thấy thực sự có người bám.
+- **[9.6] Động cơ trả thù Diễn chưa thuyết phục:** Thôi biết em mình tự nhận tội thay hắn, nhưng lại trách Diễn “không chịu nghe”; chưa rõ em đã nói gì mà quan bỏ qua. → “Nó xin xét lại nét chữ; Diễn đệ bác, vì chính nó nhận tội.” Điều này tạo lỗi cụ thể của Diễn thay vì bắt người đọc tự bù.
+- **[9–10] Phúc bị bắt và khai đúng lúc như từ trên trời rơi xuống:** outline có dự định điều tra, thoại không gieo cách tìm ra hắn. → Trước ch10: “Lính thấy Phúc ở từ đường đêm qua; ta đã sai giữ hắn, chờ thẩm vấn.” Đến lúc khai cần cho biết căn cứ và tránh coi lời thú nhận đơn độc là đủ.
+- **[10.1–3] Rạch tranh vô tình mở đúng lớp trong cùng và lộ bằng chứng quyết định:** quá thuận tay, lại bỏ qua lệnh cấm bóc ngự vật. → Tiên: “Vết rạch xuyên tới lớp cha bồi. Xin Thượng cung cho phép mở phần đã rách.” Cần chuyển việc mở lớp và xác nhận sang sau khi Hạ đến hoặc cho bà cấp phép từ trước.
+- **[10.17] Hạ nhớ chính xác một mảnh giấy bị giấu mười lăm năm trước là tiện:** nếu bà đứng xem và thấy, chữ “giấu” cũng cần giải thích. → Hạ: “Khúc Mặc cho ta xem dấu và năm ấy, bảo đây là cách nhận bức tranh sau này.” Nên gieo từ trước, đồng thời nói rõ vì sao giấy không thể dễ làm giả.
+- **[10.14–15] Thôi biết tranh bị rạch không tự chứng minh hắn sai người rạch:** hắn có thể vừa nghe gia nhân nói. → Diễn: “Tin này ta đã phong tỏa; chỉ người vào từ đường biết.” Sau đó đối chiếu lời Phúc với chứng cứ độc lập.
+- **[10.20–21 / luật] Tiên xé lớp ngoài, nhưng luật yêu cầu chồng tự tay xé thư:** lựa chọn giàu cảm xúc hiện không chắc có hiệu lực; đúng giờ Dậu cũng có thể đã quá hạn. → Trước giờ Dậu, Diễn: “Nàng quyết; nếu muốn giữ cuộc hôn nhân này, ta phải tự xé.” Tiên trao lại lớp ngoài, Diễn xé.
+- **[10.24–25] Thư cung đến ngay sau giờ Dậu như móc nối tiện:** không rõ Hạ biết chuyện mảnh giấy từ lúc nào và viết thư khi nào. → Hạ lúc rời phủ: “Ta sẽ sai người mang lời nhắn về bức tranh còn lại.” Thư đến sau có nguyên nhân.
+- **[Cấu trúc ngày] “Đêm thứ tám” là giờ Tý, nhưng ch9 mở “ngày thứ chín, trước canh năm”:** không nhất thiết sai, song mốc đổi ngày khiến hạn chót khó theo. → “Đêm ngày thứ tám, sang rạng sáng ngày thứ chín.” Dùng cùng cách đếm xuyên suốt.
+
+## Ấn tượng: 7/10
+
+Ý tưởng **bóc giấy để bóc sự thật** có cá tính: nghề của Tiên tham gia trực tiếp vào bí ẩn, cuộc hôn nhân và cú kết. Hưu thư hai lớp, son tự chế, mùi lê và lời “Rách thì vá” tạo được một bộ hình ảnh thống nhất. Tuy vậy, mô-típ chồng lạnh lùng bảo vệ vợ và bạn thư phản diện không mới; nét riêng phụ thuộc vào việc nghề bồi tranh được dùng **chặt chẽ hơn**, thay vì chỉ xuất hiện đúng lúc cần lời giải.
+
+**Ch4–7 hơi đi đường:** chuỗi nghi chồng → thêm chứng cứ nghi chồng → đối chất nhưng chồng từ chối giải thích lặp nhịp. Ch7 có lời lỡ giấy nhàu, song phần cảm xúc chưa làm Tiên thay đổi cách điều tra. Nên để mỗi chương buộc nàng thử một giả thuyết và trả giá cụ thể, thay vì chủ yếu nhận thông tin từ Thôi.
+
+## Twist: 6,5/10
+
+- **Nhạn là Thôi: tương đối công bằng.** Lê chưng gieo từ ch2, chi tiết giấy nhàu gieo ch3 và trả ch7; độc giả tinh có thể nghi từ **ch2–3**, có cơ sở mạnh ở **ch7**, và truyện xác nhận ở ch8–9. Đây là ước lượng, không phải số liệu khảo sát. Mùi lê gắn quá sát một nhân vật nên cú lật dễ đoán với người quen truyện bí ẩn.
+- **Hưu thư là khiên: đoán được khá sớm.** Giấy chuẩn bị sẵn, cửa sau mở, kẹo và lời “Ta tin nàng” liên tục báo Diễn đang bảo vệ Tiên; lớp giấy ch5 gần như xác nhận tình cảm, dù chưa giải hết cơ chế. Sự bất ngờ nằm ở *cách* bảo vệ, nhưng luật hiện chưa đủ chặt để cú lật thuyết phục.
+- **Tranh trong phủ là thật: có tiềm năng bất ngờ, chứng minh chưa công bằng.** Ch8 suy từ tranh ở kho là giả sang tranh trong phủ là thật quá nhanh; ch10 lại dựa vào vết rạch tình cờ và ký ức của Hạ. Nên gieo một đặc điểm kiểm chứng được của bức thật từ đầu, rồi để Tiên chủ động tìm cách xác minh.
+
+Tổng thể, ba cú lật liên quan nhau và có thể mạnh hơn nhiều nếu vá luật hưu thư, cho Diễn một lý do im lặng khó phá hơn, và để Tiên **chứng minh** bức thật thay vì được sự cố trao đáp án.
+tokens used
+29,681
+Tôi chấm dựa trên [outline.md](/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/outline.md), [world.json](/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/world.json) và kịch bản 10 chương. Lưu ý: [thoai.txt](/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/thoai.txt) hiện là log một lượt chấm trước, không chứa toàn bộ thoại; tôi đọc trực tiếp `script.json` để kiểm tra bản thực tế.
+
+## Logic: 6/10
+
+Các lỗi dưới đây gồm mâu thuẫn thực sự và những chỗ thiếu cầu nối khiến người đọc phải tự đoán. Câu vá là gợi ý; vài chỗ cần đổi cả hành động hoặc luật để thoại có hiệu lực.
+
+- **[1.5; outline/world] Lệch hạn:** outline nói Thượng cung đến giờ Dậu, `world.json` và ch10 nói giờ Ngọ; thoại ch1 còn nói “mười ngày nữa” dù hôm đó đã là ngày thứ nhất. → “Tới giờ Ngọ ngày thứ mười, Thượng cung sẽ đến.” Đồng bộ outline.
+- **[1.11 / outline] Lệch thời gian bồi tranh:** mẹ chồng nói “tháng trước”, hồi ức và luật ghi hai tháng trước. → “Hai tháng trước, ai bồi lại bức tranh này?”
+- **[1.19 / luật hưu thư] Tấm khiên tự mâu thuẫn:** Diễn tuyên bố ngày thứ mười giao Tiên cho quan, nhưng kế của chàng là để thư thành và cứu nàng; luật cũng ghi hết mười ngày mới giao quan. → Diễn: “Hết hạn, ta sẽ làm theo luật.” Đồng thời quy định rõ người đã bị hưu có còn bị xét tội trộm do chính mình gây ra không.
+- **[Luật / toàn truyện] Hưu thư chưa xóa được tội cá nhân:** không liên lụy *tội nhà chồng* không đồng nghĩa miễn truy tố Tiên vì bị tố trực tiếp trộm ngự vật. → Cần sửa luật hoặc cáo buộc: “Nàng chỉ bị giữ vì là người nhà chủ vật; chưa ai có chứng cứ buộc tội nàng trộm.” Nếu vẫn tố nàng trộm, phải có cơ chế khác cứu nàng.
+- **[1.18] Hưu thư bảo vệ nhờ một lời buộc tội công khai:** Diễn tin Tiên nhưng tự ghi nàng trộm, tạo chứng cứ chống nàng. → “Ta phải ghi lý do để giữ nàng tại phủ; bản cáo trạng chưa được lập.” Cần cho thấy luật và giới hạn của việc này trước đó.
+- **[1.18–19] Vì sao quan khách chấp nhận Diễn tự xử người nhà?** Hưu thư bỗng ngăn được việc giao quan mà không có ai viện luật hay phản đối. → Một khách quan: “Theo lệ, chủ nhà giữ người bị cáo đến hết hạn hưu thư. Ta sẽ ghi lại.”
+- **[Trước truyện / 1] Biết có bẫy nhưng Diễn vẫn để tiệc diễn ra:** chàng đã chặn thư, đoán biến cố và nghi Thôi; không thấy lý do không đổi người giám định hay báo trước cho cung. → Diễn: “Ta đã xin đổi người, Họa viện trả lời chỉ giám họa có quyền xem ngự vật.” Cần gieo trước khi sự việc nổ ra.
+- **[2.7 / 9.16] Họa viện nghe Thôi không giải thích được vì sao Diễn không điều tra tội khác:** dấu giả mới, thư và nguy cơ với Tiên đủ để theo dõi Thôi, dù chưa đủ bắt. → Diễn: “Ta đã cho người theo Thôi, nhưng chưa bắt được hắn trao thư hay làm giả.”
+- **[3.16–4.19] Diễn im quá mức cần thiết:** chàng có thể nói lá thư mang dấu liên quan một vụ án, dặn Tiên đừng viết lại, mà chưa cần lộ toàn bộ kế hoạch. → “Dấu trên thư liên quan một vụ làm giả. Đừng viết điều ta vừa nói cho Nhạn; ta cần bắt người nhận thư.”
+- **[4–5] Lão bán giấy bị giết dù đã nằm trong đường dây Diễn theo dõi:** chàng biết người này nguy hiểm và là nhân chứng duy nhất, nhưng không thấy bảo vệ. → Diễn: “Ta cho người theo lão; đêm ấy hắn bị đánh lạc hướng. Lỗi tại ta.” Cần thêm cảnh hoặc chứng cứ tương ứng.
+- **[5.2 / 4.23] Thời điểm phát hiện xác chưa khớp:** cuối ch4 Đông Qua đã báo người ta vớt xác; ch5 mới bắt đầu ghi nhận và xác chết từ nửa đêm. Có thể hợp lý nếu ch4 xảy ra sau nửa đêm, nhưng truyện chưa nói. → Dẫn ch4: “Sau nửa đêm.” Dẫn ch5: “Sáng hôm sau, bờ sông.”
+- **[5.11–16] Bỏ dở đường kêu oan:** Tiên chuẩn bị lên Kinh Triệu rồi cả tuyến biến mất ngay khi tìm thấy lớp giấy. → “Kinh Triệu nói phải có chứng cứ phản bác giám họa; chỉ tờ thư này chưa đủ.” Nên cho thấy nàng đã đi hoặc chủ động đổi ý vì lý do cụ thể.
+- **[5–6] Phiếu cầm đồ không chứng minh Diễn dùng chính hộp son quà cưới:** dấu không phai trên hưu thư và dấu loang trên phiếu chỉ chứng minh hai loại son, không chứng minh ấn giả hay Diễn không cầm. → Diễn: “Ấn này chỉ mình ta giữ, và ta chỉ dùng hộp son nàng làm.” Vẫn cần thêm chứng cứ chủ hiệu nhận tiền làm giả hoặc lời khai, vì Diễn có thể nói dối.
+- **[6.16 / 8] Kế của Thôi phụ thuộc Tiên đem tranh về trình, nhưng hắn lại cho nàng giữ riêng cả đêm:** người chuyên bồi tranh dễ phát hiện dấu nhạn. → Thôi: “Ta sẽ giữ hộp niêm phong; sáng mười cùng phu nhân trình.” Nếu cần Tiên bóc, phải tạo lý do khiến nàng mở được hộp.
+- **[8.13 / 8.23] Thôi “quên” một thói quen sống còn đúng lúc cốt truyện cần:** hắn đã thư từ và nghiên cứu nàng cả năm. → Thôi: “Ta tưởng nàng sợ phạm tội, không dám bóc thứ nàng tin là ngự vật.” Cần gieo niềm tin sai này của hắn sớm hơn.
+- **[8.18] Dấu nhạn trong tranh giả không tự chứng minh tranh trong phủ là thật:** có thể cả hai đều giả hoặc tranh thật ở nơi khác. → “Bức ở đây là giả. Còn bức trong phủ, ta phải kiểm tra mới biết.” Giữ kết luận thật cho ch10.
+- **[8.19] Mùi lê chưng xuất hiện trong hồ thiếu cơ chế:** `world.json` giải thích mùi trên *thư* do thuốc ho, không nói vì sao hồ trong tranh có mùi đó. → “Mùi trên thư giống bát lê Thôi uống.” Nếu vẫn ngửi thấy ở tranh, gieo cảnh hắn đặt thuốc cạnh tranh khi làm giả.
+- **[9.9] Thôi khẳng định không trình tranh thì Diễn chết vì mất ngự vật, trong khi bức trong phủ vẫn nguyên:** lời giám định đang bị tranh cãi, chưa phải chứng cứ mất. → “Đến giờ rước, nếu không chứng minh bức trong phủ là thật, lời giám định của ta đủ để triều đình bắt hắn.” Cần xác lập thẩm quyền ấy trước.
+- **[9.14–20] Diễn nghe Thôi tự thú rồi vẫn để hắn mang tranh đi:** chàng có lời thú nhận, nghi án giả mạo và có thể gọi người làm chứng. → Diễn: “Ta chỉ nghe một mình; hắn có thể chối. Người của ta đang bám theo để giữ tranh và tìm kẻ tiếp tay.” Cần cho thấy thực sự có người bám.
+- **[9.6] Động cơ trả thù Diễn chưa thuyết phục:** Thôi biết em mình tự nhận tội thay hắn, nhưng lại trách Diễn “không chịu nghe”; chưa rõ em đã nói gì mà quan bỏ qua. → “Nó xin xét lại nét chữ; Diễn đệ bác, vì chính nó nhận tội.” Điều này tạo lỗi cụ thể của Diễn thay vì bắt người đọc tự bù.
+- **[9–10] Phúc bị bắt và khai đúng lúc như từ trên trời rơi xuống:** outline có dự định điều tra, thoại không gieo cách tìm ra hắn. → Trước ch10: “Lính thấy Phúc ở từ đường đêm qua; ta đã sai giữ hắn, chờ thẩm vấn.” Đến lúc khai cần cho biết căn cứ và tránh coi lời thú nhận đơn độc là đủ.
+- **[10.1–3] Rạch tranh vô tình mở đúng lớp trong cùng và lộ bằng chứng quyết định:** quá thuận tay, lại bỏ qua lệnh cấm bóc ngự vật. → Tiên: “Vết rạch xuyên tới lớp cha bồi. Xin Thượng cung cho phép mở phần đã rách.” Cần chuyển việc mở lớp và xác nhận sang sau khi Hạ đến hoặc cho bà cấp phép từ trước.
+- **[10.17] Hạ nhớ chính xác một mảnh giấy bị giấu mười lăm năm trước là tiện:** nếu bà đứng xem và thấy, chữ “giấu” cũng cần giải thích. → Hạ: “Khúc Mặc cho ta xem dấu và năm ấy, bảo đây là cách nhận bức tranh sau này.” Nên gieo từ trước, đồng thời nói rõ vì sao giấy không thể dễ làm giả.
+- **[10.14–15] Thôi biết tranh bị rạch không tự chứng minh hắn sai người rạch:** hắn có thể vừa nghe gia nhân nói. → Diễn: “Tin này ta đã phong tỏa; chỉ người vào từ đường biết.” Sau đó đối chiếu lời Phúc với chứng cứ độc lập.
+- **[10.20–21 / luật] Tiên xé lớp ngoài, nhưng luật yêu cầu chồng tự tay xé thư:** lựa chọn giàu cảm xúc hiện không chắc có hiệu lực; đúng giờ Dậu cũng có thể đã quá hạn. → Trước giờ Dậu, Diễn: “Nàng quyết; nếu muốn giữ cuộc hôn nhân này, ta phải tự xé.” Tiên trao lại lớp ngoài, Diễn xé.
+- **[10.24–25] Thư cung đến ngay sau giờ Dậu như móc nối tiện:** không rõ Hạ biết chuyện mảnh giấy từ lúc nào và viết thư khi nào. → Hạ lúc rời phủ: “Ta sẽ sai người mang lời nhắn về bức tranh còn lại.” Thư đến sau có nguyên nhân.
+- **[Cấu trúc ngày] “Đêm thứ tám” là giờ Tý, nhưng ch9 mở “ngày thứ chín, trước canh năm”:** không nhất thiết sai, song mốc đổi ngày khiến hạn chót khó theo. → “Đêm ngày thứ tám, sang rạng sáng ngày thứ chín.” Dùng cùng cách đếm xuyên suốt.
+
+## Ấn tượng: 7/10
+
+Ý tưởng **bóc giấy để bóc sự thật** có cá tính: nghề của Tiên tham gia trực tiếp vào bí ẩn, cuộc hôn nhân và cú kết. Hưu thư hai lớp, son tự chế, mùi lê và lời “Rách thì vá” tạo được một bộ hình ảnh thống nhất. Tuy vậy, mô-típ chồng lạnh lùng bảo vệ vợ và bạn thư phản diện không mới; nét riêng phụ thuộc vào việc nghề bồi tranh được dùng **chặt chẽ hơn**, thay vì chỉ xuất hiện đúng lúc cần lời giải.
+
+**Ch4–7 hơi đi đường:** chuỗi nghi chồng → thêm chứng cứ nghi chồng → đối chất nhưng chồng từ chối giải thích lặp nhịp. Ch7 có lời lỡ giấy nhàu, song phần cảm xúc chưa làm Tiên thay đổi cách điều tra. Nên để mỗi chương buộc nàng thử một giả thuyết và trả giá cụ thể, thay vì chủ yếu nhận thông tin từ Thôi.
+
+## Twist: 6,5/10
+
+- **Nhạn là Thôi: tương đối công bằng.** Lê chưng gieo từ ch2, chi tiết giấy nhàu gieo ch3 và trả ch7; độc giả tinh có thể nghi từ **ch2–3**, có cơ sở mạnh ở **ch7**, và truyện xác nhận ở ch8–9. Đây là ước lượng, không phải số liệu khảo sát. Mùi lê gắn quá sát một nhân vật nên cú lật dễ đoán với người quen truyện bí ẩn.
+- **Hưu thư là khiên: đoán được khá sớm.** Giấy chuẩn bị sẵn, cửa sau mở, kẹo và lời “Ta tin nàng” liên tục báo Diễn đang bảo vệ Tiên; lớp giấy ch5 gần như xác nhận tình cảm, dù chưa giải hết cơ chế. Sự bất ngờ nằm ở *cách* bảo vệ, nhưng luật hiện chưa đủ chặt để cú lật thuyết phục.
+- **Tranh trong phủ là thật: có tiềm năng bất ngờ, chứng minh chưa công bằng.** Ch8 suy từ tranh ở kho là giả sang tranh trong phủ là thật quá nhanh; ch10 lại dựa vào vết rạch tình cờ và ký ức của Hạ. Nên gieo một đặc điểm kiểm chứng được của bức thật từ đầu, rồi để Tiên chủ động tìm cách xác minh.
+
+Tổng thể, ba cú lật liên quan nhau và có thể mạnh hơn nhiều nếu vá luật hưu thư, cho Diễn một lý do im lặng khó phá hơn, và để Tiên **chứng minh** bức thật thay vì được sự cố trao đáp án.

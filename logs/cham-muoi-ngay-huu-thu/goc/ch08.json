@@ -1,0 +1,802 @@
+{
+ "n": 8,
+ "title": "Bến Tây",
+ "hook": "Trong \"bức thật\" có dấu nhạn. Nhạn là Thôi Vân Hạc, và hắn đang đứng ngay sau lưng nàng.",
+ "panels": [
+  {
+   "id": "ch08-p01",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
+   "shot": "medium shot at dusk",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "mid",
+     "expression": "resolute, tying the cloak"
+    }
+   ],
+   "action_en": "TIEN ties a dark charcoal hooded cloak over her indigo clothes in front of her workbench",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ngày thứ tám.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Chàng nhận tội hay gánh tội, ta cũng phải có bức thật trong tay.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "01"
+  },
+  {
+   "id": "ch08-p02",
+   "mood": "B",
+   "place": "tay-vien",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
+   "shot": "comic medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "mid",
+     "expression": "trembling, saluting with a bun"
+    }
+   ],
+   "action_en": "DONG QUA in a too-big dark scarf trembles from head to toe but salutes bravely with a steamed bun",
+   "background_en": "simple pastel background with wobble lines",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Đệ sợ bóng tối... nhưng đệ đi!",
+     "x": 40,
+     "y": 10
+    },
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Đệ thề có bánh bao!",
+     "x": 55,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "02"
+  },
+  {
+   "id": "ch08-p03",
+   "mood": "D",
+   "place": "ben-tay",
+   "scene_tint": "deep night blue with one orange lantern",
+   "shot": "wide establishing at night",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "bg",
+     "expression": "holding a lantern"
+    },
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "bg",
+     "expression": "hood up"
+    },
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "bg",
+     "expression": "clinging to her"
+    }
+   ],
+   "action_en": "a riverside wooden warehouse at night, boats moored on the dark river; THOI waits by the loading door with a lantern as TIEN and DONG QUA approach along the planks",
+   "background_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Giờ Tý, Bến Tây.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "03"
+  },
+  {
+   "id": "ch08-p04",
+   "mood": "A",
+   "place": "ben-tay",
+   "scene_tint": "deep night blue with one orange lantern",
+   "shot": "medium two-shot by the door",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "mid",
+     "expression": "calm, whispering"
+    },
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "mid",
+     "expression": "alert"
+    }
+   ],
+   "action_en": "THOI lifts his lantern beside the half-open warehouse door, breath misting, fur stole pulled tight",
+   "background_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Lính canh tại hạ đã lo. Chúng ta chỉ có một nén nhang.",
+     "x": 30,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "04"
+  },
+  {
+   "id": "ch08-p05",
+   "mood": "A",
+   "place": "ben-tay",
+   "scene_tint": "deep night blue with one orange lantern",
+   "shot": "medium shot inside the warehouse",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "mid",
+     "expression": "searching"
+    },
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "bg",
+     "expression": "keeping watch"
+    }
+   ],
+   "action_en": "TIEN searches between towering stacks of rice sacks and crates by lantern light, hood down; THOI keeps watch near the door",
+   "background_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "05"
+  },
+  {
+   "id": "ch08-p06",
+   "mood": "B",
+   "place": "ben-tay",
+   "scene_tint": "deep night blue with one orange lantern",
+   "shot": "comic shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "mid",
+     "expression": "stuck head-first in a rice sack, legs kicking"
+    }
+   ],
+   "action_en": "DONG QUA has fallen head-first into an open rice sack, only his legs kicking in the air, rice spilling",
+   "background_en": "simple background with comic burst",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dongqua",
+     "type": "shout",
+     "text": "Cứu đệ!",
+     "x": 50,
+     "y": 12
+    }
+   ],
+   "sfx": [
+    {
+     "text": "ụych",
+     "size": "L",
+     "x": 70,
+     "y": 75,
+     "rotate": 10
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "06"
+  },
+  {
+   "id": "ch08-p07",
+   "mood": "A",
+   "place": "ben-tay",
+   "scene_tint": "deep night blue with one orange lantern",
+   "shot": "close-up through a gap in the wall planks",
+   "group_with": null,
+   "cast": [],
+   "action_en": "through a gap between the warehouse planks, the shadow of a very tall man passes outside on the moonlit dock, unseen by anyone inside",
+   "background_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "07"
+  },
+  {
+   "id": "ch08-p08",
+   "mood": "A",
+   "place": "ben-tay",
+   "scene_tint": "deep night blue with one orange lantern",
+   "shot": "close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "breath catching"
+    }
+   ],
+   "action_en": "TIEN pulls a long dark wooden scroll box out from under sacks; a carved pear-blossom family crest on its lid",
+   "background_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Gia huy họ Bùi.",
+     "x": 50,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "08"
+  },
+  {
+   "id": "ch08-p09",
+   "mood": "D",
+   "place": "ben-tay",
+   "scene_tint": "deep night blue with one orange lantern",
+   "shot": "poster shot, the scroll unrolled by lantern",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "bg",
+     "expression": "kneeling, holding the scroll open"
+    }
+   ],
+   "action_en": "TIEN kneels and unrolls the scroll on a crate by lantern light: a misty spring river ferry with white pear trees and pale mountains, pale blue wave-pattern silk border, exactly like BEN XUAN",
+   "background_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "09"
+  },
+  {
+   "id": "ch08-p10",
+   "mood": "C",
+   "place": "ben-tay",
+   "scene_tint": "warm lantern glow",
+   "shot": "crop of ch08-p09",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "tears of relief"
+    }
+   ],
+   "action_en": "reuse crop of ch08-p09: TIEN's face lit gold by the lantern, eyes wet",
+   "background_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Bến Xuân... Tìm được rồi.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch08-p09",
+    "crop": [
+     0,
+     45,
+     60,
+     50
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch08-p11",
+   "mood": "A",
+   "place": "ben-tay",
+   "scene_tint": "deep night blue with one orange lantern",
+   "shot": "medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "mid",
+     "expression": "soft smile, lantern raised"
+    }
+   ],
+   "action_en": "THOI stands over her with the lantern, smiling softly",
+   "background_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Tại hạ tiễn phu nhân về. Ngày thứ mười, trình nó lên Thượng cung.",
+     "x": 50,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "11"
+  },
+  {
+   "id": "ch08-p12",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "indigo night with a warm oil lamp",
+   "shot": "medium shot, before dawn",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "mid",
+     "expression": "alone at the workbench, cloak loosened"
+    }
+   ],
+   "action_en": "TIEN alone at her workbench before dawn, the recovered scroll spread out under the oil lamp",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Gần sáng, Tây viện.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "12"
+  },
+  {
+   "id": "ch08-p13",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "indigo night with a warm oil lamp",
+   "shot": "close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "professional focus"
+    }
+   ],
+   "action_en": "TIEN pulls the bamboo spatula from her bun, eyes on the scroll's corner",
+   "background_en": "lamp glow",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Tranh nào qua tay, thợ họ Khúc cũng bóc một góc xem.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "13"
+  },
+  {
+   "id": "ch08-p14",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "indigo night with a warm oil lamp",
+   "shot": "extreme close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "-"
+    }
+   ],
+   "action_en": "the bamboo spatula lifts the backing paper at the bottom corner of the scroll, separating a layer",
+   "background_en": "scroll corner",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "xoẹt",
+     "size": "S",
+     "x": 70,
+     "y": 25,
+     "rotate": -8
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "14"
+  },
+  {
+   "id": "ch08-p15",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "warm lamp glow",
+   "shot": "macro extreme close-up",
+   "group_with": null,
+   "cast": [],
+   "action_en": "between two layers of paper, a tiny red seal of a flying wild goose, no bigger than a fingernail, is revealed",
+   "background_en": "paper fibres",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "15"
+  },
+  {
+   "id": "ch08-p16",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "indigo night with a warm oil lamp",
+   "shot": "crop of ch08-p13",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "frozen"
+    }
+   ],
+   "action_en": "reuse crop of ch08-p13: TIEN frozen, pupils shrinking",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Dấu nhạn.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [
+    {
+     "text": "thịch",
+     "size": "M",
+     "x": 80,
+     "y": 20,
+     "rotate": 10
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch08-p13",
+    "crop": [
+     10,
+     0,
+     80,
+     60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch08-p17",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "warm lamp glow",
+   "shot": "extreme close-up, top-down",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "-"
+    }
+   ],
+   "action_en": "TIEN holds an old pale green letter beside the scroll corner: the red goose wax seal on the letter and the tiny goose seal in the paper are the same",
+   "background_en": "workbench",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "17"
+  },
+  {
+   "id": "ch08-p18",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "indigo night with a warm oil lamp",
+   "shot": "crop of ch08-p12",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "mind racing"
+    }
+   ],
+   "action_en": "reuse crop of ch08-p12: TIEN at the bench, hand at her mouth",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Nhạn vẽ bức này. Nó là giả.",
+     "x": 40,
+     "y": 10
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Vậy bức trong từ đường... là thật.",
+     "x": 55,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch08-p12",
+    "crop": [
+     20,
+     15,
+     65,
+     75
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch08-p19",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "indigo night with a warm oil lamp",
+   "shot": "close-up profile",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "sniffing, eyes narrowing"
+    }
+   ],
+   "action_en": "TIEN leans in and smells the corner paste of the scroll",
+   "background_en": "lamp glow",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Mùi lê. Không phải hoa lê. Là lê chưng đường phèn.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "19"
+  },
+  {
+   "id": "ch08-p20",
+   "mood": "E",
+   "place": "tay-vien",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
+   "shot": "memory montage in one panel",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "mid",
+     "expression": "three overlapping moments"
+    }
+   ],
+   "action_en": "three faded overlapping memories of THOI: pointing at the silk border at the banquet, sipping steamed pear from a celadon bowl, smoothing a crumpled paper with his palm",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "narr",
+     "text": "“Hồ trộn phèn chua.” “Thuốc ho của tại hạ.” “Phu nhân không chịu được giấy nhàu.”",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Thư Nhạn dừng đúng hôm Thôi Vân Hạc bắt đầu tới giúp.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "20"
+  },
+  {
+   "id": "ch08-p21",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "indigo night with a warm oil lamp",
+   "shot": "close-up on her hands at the back of her head",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "-"
+    }
+   ],
+   "action_en": "TIEN tucks a tiny sliver of paper bearing the red goose seal deep into the knot of her low bun, beside the bamboo spatula",
+   "background_en": "dark",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "21"
+  },
+  {
+   "id": "ch08-p22",
+   "mood": "A",
+   "place": "thu-phong",
+   "scene_tint": "dim amber candlelight in dark wood",
+   "shot": "medium shot from the doorway",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "mid",
+     "expression": "breathless, lamp in hand"
+    }
+   ],
+   "action_en": "TIEN stands in the doorway of DIEN's study holding a small lamp; the study is empty, the candle cold, the chair pushed back",
+   "background_en": "empty dark study",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Chàng đâu rồi?",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "22"
+  },
+  {
+   "id": "ch08-p23",
+   "mood": "A",
+   "place": "le-vien",
+   "scene_tint": "deep night blue with one orange lantern",
+   "shot": "over-the-shoulder from behind her toward the dark walkway",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "turning, afraid"
+    },
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "mid",
+     "expression": "smiling in the dark"
+    }
+   ],
+   "action_en": "behind TIEN in the dark covered walkway, THOI stands holding a lantern low, his face half lit, smiling gently",
+   "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Thợ họ Khúc không tin tranh nào khi chưa bóc nó. Tại hạ quên mất.",
+     "x": 55,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "23"
+  }
+ ]
+}

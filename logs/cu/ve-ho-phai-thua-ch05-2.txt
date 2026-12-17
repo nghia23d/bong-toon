@@ -1,0 +1,157 @@
+OpenAI Codex v0.165.0-alpha.1.2
+--------
+workdir: /Users/nghialt1/bong-toon
+model: gpt-6.1-terra
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: none
+reasoning summaries: none
+session id: 01a28114-bde5-7050-b100-ab35ad1aba18
+--------
+user
+You are the lead artist of an original Vietnamese historical court drama webtoon (Nguyen-era-inspired, lacquer palette). Draw 6 panels of chapter 5 ("Voi sợ lửa"). Work inside the current directory.
+For each entry below generate ONE high-quality portrait 2:3 image (1024x1536) with your image generation tool from that entry's full prompt and save it to the given path.
+CREDIT RULES (every extra turn re-sends this whole conversation and costs credit, so work in few turns):
+- There are at most 3 entries: they are ONE batch. Turn 1 of a batch = ONE exec cell that starts the image tool for all entries of the batch together (Promise.all; if parallel calls are refused, call them one after another inside the same cell) and then views each result once. Turn 2 = ONE exec cell that copies every passing image to its path, appends "<panel number> ok" to truyen/ho-phai-thua/chapters/ch05/out/done.txt for each, and regenerates (once, with the fix written into the prompt) any image that failed the self-check; copy the regenerated one without viewing it again. NEVER stop early: a panel that still looks wrong after its one regeneration is copied anyway (it will be reviewed later); always finish every entry.
+- Image tool references: pass exactly the paths in that panel's "Refs:" line as referenced_image_paths (for a TWO PANELS entry, the union of both halves' Refs). Never use num_last_images_to_include, never add other images.
+- Do not read the imagegen SKILL.md; this is all you need. Turn 1 of a batch looks like this (fill P with the batch's full prompts, Refs and paths):
+  // @exec: {"yield_time_ms": 120000}
+  const P = [[prompt1, [refs1...], "out path 1"], ...];
+  const rs = await Promise.all(P.map(([prompt, refs]) => tools.image_gen__imagegen({ prompt, referenced_image_paths: refs, transparent_background: false })));
+  for (const [k, r] of rs.entries()) { const f = r.output_hint.match(/ as (\S+\.png)/)[1]; text(P[k][2] + " <= " + f); await tools.exec_command({ cmd: `sips -s format jpeg -Z 768 "${f}" --out /tmp/xem-${k}.jpg >/dev/null` }); image((await tools.view_image({ path: `/tmp/xem-${k}.jpg` })).image_url); }
+  The 768px preview is enough for the self-check; never view the full-size file. Turn 2 copies with cp "<generated png>" "<out path>".
+- Do NOT open AGENTS.md, docs/, skills or any other file, do not list directories except once at the end, do not ask questions. Everything you need is in this prompt.
+SELF-CHECK each generated image when you view it, against that panel's text: (1) exactly the listed characters, each with only their OWN face, hair, outfit and personal items (never move one character's accessory such as a bracelet, ring, scar or bandage onto someone else); (2) the location in Background, not a different room; (3) the exact action and key object of the panel (a phone or letter whose content matters faces the viewer, screen blank); (4) COUNT the arms and hands of every person: exactly two each, attached to the right shoulders, five fingers per hand, no extra/floating/duplicated limbs, no stray marks on faces; (5) no readable text.
+
+REFERENCE IMAGES: the character sheets (truyen/ho-phai-thua/characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly. The prop sheets (truyen/ho-phai-thua/props/<id>.png) are the reference for recurring objects: draw the object exactly like its sheet. The place references (truyen/ho-phai-thua/places/<id>.png) fix each recurring location: keep its layout, furniture, windows, doors and colours the same in every panel (camera angle and time of day may change as the panel says). Follow the STYLE text exactly so every panel looks like the same artist drew it.
+TWO-PANEL IMAGES (entries marked "TWO PANELS"): generate ONE landscape 3:2 image (1536x1024). LEFT half = the first panel, RIGHT half = the second panel, separated by one straight vertical pure-white gutter about 3% of the width exactly in the middle; nothing crosses the gutter, no outer border, no text. Each half is a complete portrait panel with its own framing, and must be drawn at the SAME level of detail as a single full-size panel: full character detail (faces, hair, costume, props) AND the full background/setting from that panel's Background line, with its own lighting and scene tint. Never simplify, blur or share the background between the two halves. Save it to the given _doi path. Single-panel entries: one portrait 2:3 image as usual.
+Leave the top 12% and bottom 12% of each frame free of faces: speech bubbles are added there later by code.
+
+HOW TO BUILD EACH IMAGE PROMPT: send the image tool, in this order: the STYLE block, the MOOD text for that panel's mood, the panel's lines (Shot, Characters, Expression and action, Lighting, Background, Technique effect), the CLEAN line, then the AVOID block. Copy these blocks word for word every time.
+STYLE: Vietnamese historical court drama webtoon panel (Nguyen-era-inspired, 19th century Hue), full color, made for vertical scrolling. Clean confident digital lineart in Korean webtoon style: smooth tapered strokes, slightly thicker outer contours, few interior lines. Flat cel shading with crisp two-tone shadows, no soft airbrush. Limited palette inspired by Vietnamese lacquer painting (son mai): deep lacquer black and cinnabar red as the base, warm gold-leaf highlights, eggshell ivory, earthy ochre, with royal Hue purple for court scenes. The lacquer feel comes from the colours and from large smooth flat areas with a soft glossy sheen; a fine eggshell-crackle mosaic texture may appear only in background walls, skies or flat decorative areas, never on faces, skin, animals or clothing. Characters are Vietnamese, with realistic proportions and individual faces, each with the body type, face, hairstyle and signature colour from their description. Accurate Vietnamese Nguyen-era clothing: ao ngu than (knee-length five-panel tunic with a small stand-up collar closing on the right side, narrow sleeves) over wide trousers, khan van wrapped turbans for men and women, officials in plain coloured tunics with a square embroidered badge on the chest. Hue architecture: low curved roofs of clay or glazed tiles (yellow glaze only on royal buildings), ridge ends with gently curving stylised cloud and dragon tips (never sharply upswept), red-lacquered wooden columns with gold patterns, nha ruong wooden houses, lotus ponds, areca palms, thick citadel brick walls, a wide calm river. Animals are drawn with realistic anatomy; the tiger and the elephant are always the strongest, most saturated colour masses in the panel. Simple uncluttered backgrounds with soft depth of field. Paper shows only abstract illegible marks. Polished, graphic and clean, not photorealistic.
+MOOD A: Tense court drama: lacquer-black night or deep shade with one warm lamp or gold accent, cinnabar red highlights, strong clean contrast, rim light on turbans and fur, still composed figures, dramatic low or high camera angle.
+MOOD E: Memory: faded flashback in muted gold-leaf and sepia tones over lacquer black, soft vignette with a fine eggshell-crackle border only at the frame edges, figures simplified and partly dissolving into gold.
+CLEAN: Keep the image clean and readable: large simple shapes, only the details that matter, a simple uncluttered background; one clear focal point. ANATOMY: every person has exactly two arms and two hands, each clearly attached to their own shoulder; simple readable poses, one hand per action, no crossed or overlapping arms near the face; no extra, floating or duplicated hands/forearms; no stray marks, scratches or X shapes on faces unless the panel says so. FULL-BLEED: the artwork fills the whole frame to every edge, no white or blank bands, borders or margins.
+AVOID: Avoid: Chinese hanfu cross-collar robes with huge wide sleeves, Chinese hair buns with hairpins or crowns, Chinese pagoda roofs with sharply upswept eaves, Korean hanbok, gat hats or Joseon palaces, Japanese kimono, samurai or torii gates, Thai or Khmer pointed crowns and temples, Western fantasy armour, modern clothing or objects, film grain, noise, gritty or dirty texture, crackle texture on faces, skin, animals or clothes, heavy solid black spot shadows, oil-painting, watercolor or 3D render look, photorealism, plastic airbrushed skin, same-face characters, chibi bodies, cartoon animals, neon colors, cluttered backgrounds, gore, visible wounds or blood on animals, animal cruelty shown in detail, nudity, any readable text, letters, Chinese characters, numbers, readable seals, logos, speech bubbles, watermark or signature.
+
+### TWO PANELS → truyen/ho-phai-thua/chapters/ch05/out/_doi-15b-16.png
+LEFT half = Panel 15 · MOOD A
+Shot: wide shot, far.
+Characters: none (scenery or object shot).
+Expression and action: beyond the open elephant yard gate a shadowy hooded figure stands watching in the dark, face unseen; in the near foreground, a close-up of the edge of a wide dark-blue sleeve hanging against the gatepost, the wrist hidden inside it.
+Lighting: follow the mood. Scene tint over everything: deep indigo night with one lantern.
+Background: the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern.
+Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/tuong-vien.png
+
+RIGHT half = Panel 16 · MOOD A
+Shot: medium shot, action.
+Characters: foreground: THUA is a MAN, 20, the royal elephant keeper (mahout). Very big, tall and broad, the largest person in the cast, dark sun-tanned skin, a round friendly face, wide nose, thick eyebrows, a big easy grin. A long indigo cloth wrapped as a head turban with its tail end hanging down the back of his neck. Signature colour indigo: a sleeveless short indigo tunic tied with a cloth sash, wide dark trousers rolled to the knee, bare feet, thick muscular arms. A short wooden elephant goad with a brass hook tucked in his sash and a small brass bell on a cord around his RIGHT wrist. Often chewing a stick of sugarcane. OUTFIT (default): indigo head turban, sleeveless indigo tunic, rolled trousers, goad in sash, wrist bell. Expression: desperate. | foreground: BACH is an ANIMAL, a creature: a young male Asian elephant, never a person, realistic anatomy. A pale 'white elephant': pinkish-grey skin with lighter cream freckled patches on the ears, forehead and trunk, small amber eyes with pale lashes. Short tusks capped with brass rings. A torn notch and an old wrinkled burn mark on the edge of his LEFT ear. A brass bell on a red cord around his neck. OUTFIT (default): bare back, brass neck bell. Expression: rearing..
+Expression and action: THUA runs in, scrambles up onto BACH's neck, whips off his long indigo head turban and throws it over the elephant's eyes.
+Lighting: follow the mood. Scene tint over everything: deep indigo night with one lantern.
+Background: the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern.
+Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THUA'S INDIGO TURBAN CLOTH is a long indigo-blue cloth normally wound round his head as a turban; when taken off it is thrown over the elephant's eyes to calm it. Must show: long indigo-blue cloth; thrown over elephant's eyes.
+Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/bach/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/khanchan.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/tuong-vien.png
+
+### TWO PANELS → truyen/ho-phai-thua/chapters/ch05/out/_doi-17-18.png
+LEFT half = Panel 17 · MOOD A
+Shot: medium close-up.
+Characters: foreground: THUA is a MAN, 20, the royal elephant keeper (mahout). Very big, tall and broad, the largest person in the cast, dark sun-tanned skin, a round friendly face, wide nose, thick eyebrows, a big easy grin. A long indigo cloth wrapped as a head turban with its tail end hanging down the back of his neck. Signature colour indigo: a sleeveless short indigo tunic tied with a cloth sash, wide dark trousers rolled to the knee, bare feet, thick muscular arms. A short wooden elephant goad with a brass hook tucked in his sash and a small brass bell on a cord around his RIGHT wrist. Often chewing a stick of sugarcane. OUTFIT (default): indigo head turban, sleeveless indigo tunic, rolled trousers, goad in sash, wrist bell. Expression: whispering. | foreground: BACH is an ANIMAL, a creature: a young male Asian elephant, never a person, realistic anatomy. A pale 'white elephant': pinkish-grey skin with lighter cream freckled patches on the ears, forehead and trunk, small amber eyes with pale lashes. Short tusks capped with brass rings. A torn notch and an old wrinkled burn mark on the edge of his LEFT ear. A brass bell on a red cord around his neck. OUTFIT (default): bare back, brass neck bell. Expression: trembling, still, eyes covered..
+Expression and action: BACH stands still and trembling with the indigo cloth over his eyes; THUA strokes his head, cheek pressed to his ear.
+Lighting: follow the mood. Scene tint over everything: deep indigo night with one lantern.
+Background: the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern.
+Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THUA'S INDIGO TURBAN CLOTH is a long indigo-blue cloth normally wound round his head as a turban; when taken off it is thrown over the elephant's eyes to calm it. Must show: long indigo-blue cloth; thrown over elephant's eyes.
+Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/bach/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/khanchan.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/tuong-vien.png
+
+RIGHT half = Panel 18 · MOOD A
+Shot: over-the-shoulder shot from the elephant.
+Characters: foreground: THUA is a MAN, 20, the royal elephant keeper (mahout). Very big, tall and broad, the largest person in the cast, dark sun-tanned skin, a round friendly face, wide nose, thick eyebrows, a big easy grin. A long indigo cloth wrapped as a head turban with its tail end hanging down the back of his neck. Signature colour indigo: a sleeveless short indigo tunic tied with a cloth sash, wide dark trousers rolled to the knee, bare feet, thick muscular arms. A short wooden elephant goad with a brass hook tucked in his sash and a small brass bell on a cord around his RIGHT wrist. Often chewing a stick of sugarcane. OUTFIT (default): indigo head turban, sleeveless indigo tunic, rolled trousers, goad in sash, wrist bell. Expression: turning. | background, small: CAM is a WOMAN, a 17-year-old girl, the tiger keeper's daughter. Small, wiry and quick, the shortest of the main cast, sun-browned skin, a sharp narrow face with high cheekbones, fierce narrow dark eyes under straight dark brows, lips usually pressed tight. Thick black hair wound tightly around her head inside a faded rust-red cloth turban (khan van) so no strand hangs loose. Signature colour rust red: a coarse rust-red ao ngu than tunic (knee length, small stand collar closing on the right) with sleeves rolled to the elbows, loose black trousers, bare feet. A thick brown leather guard laced on her LEFT forearm, scored with old claw scratches; a small leather meat pouch at her left hip. Posture: crouches low like an animal keeper, watches people sideways, rarely smiles. OUTFIT (dao): rust-red ao ngu than with rolled sleeves, black trousers, leather left forearm guard, rust-red turban, a short curved knife in an old brown leather sheath at her right hip. Expression: holding the torch..
+Expression and action: THUA turns his head and sees CAM on the wall with the torch in her hand.
+Lighting: follow the mood. Scene tint over everything: deep indigo night with one lantern.
+Background: the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern.
+Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/tuong-vien.png
+
+### TWO PANELS → truyen/ho-phai-thua/chapters/ch05/out/_doi-19-20.png
+LEFT half = Panel 19 · MOOD A
+Shot: close-up.
+Characters: foreground: THUA is a MAN, 20, the royal elephant keeper (mahout). Very big, tall and broad, the largest person in the cast, dark sun-tanned skin, a round friendly face, wide nose, thick eyebrows, a big easy grin. A long indigo cloth wrapped as a head turban with its tail end hanging down the back of his neck. Signature colour indigo: a sleeveless short indigo tunic tied with a cloth sash, wide dark trousers rolled to the knee, bare feet, thick muscular arms. A short wooden elephant goad with a brass hook tucked in his sash and a small brass bell on a cord around his RIGHT wrist. Often chewing a stick of sugarcane. OUTFIT (default): indigo head turban, sleeveless indigo tunic, rolled trousers, goad in sash, wrist bell. Expression: betrayed..
+Expression and action: THUA's face, hair loose without his turban, eyes hurt.
+Lighting: follow the mood. Scene tint over everything: deep indigo night with one lantern.
+Background: the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern.
+Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/tuong-vien.png
+
+RIGHT half = Panel 20 · MOOD A
+Shot: close-up.
+Characters: foreground: CAM is a WOMAN, a 17-year-old girl, the tiger keeper's daughter. Small, wiry and quick, the shortest of the main cast, sun-browned skin, a sharp narrow face with high cheekbones, fierce narrow dark eyes under straight dark brows, lips usually pressed tight. Thick black hair wound tightly around her head inside a faded rust-red cloth turban (khan van) so no strand hangs loose. Signature colour rust red: a coarse rust-red ao ngu than tunic (knee length, small stand collar closing on the right) with sleeves rolled to the elbows, loose black trousers, bare feet. A thick brown leather guard laced on her LEFT forearm, scored with old claw scratches; a small leather meat pouch at her left hip. Posture: crouches low like an animal keeper, watches people sideways, rarely smiles. OUTFIT (dao): rust-red ao ngu than with rolled sleeves, black trousers, leather left forearm guard, rust-red turban, a short curved knife in an old brown leather sheath at her right hip. Expression: stubborn, voice tight..
+Expression and action: CAM on the wall, torch light on her face.
+Lighting: follow the mood. Scene tint over everything: deep indigo night with one lantern.
+Background: the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern.
+Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/tuong-vien.png
+
+When all panels are saved, list truyen/ho-phai-thua/chapters/ch05/out/ and stop.
+
+codex
+Tôi sẽ tạo ba ảnh đôi theo đúng các ảnh tham chiếu, kiểm tra từng ảnh rồi lưu đủ sáu khung.
+codex
+Ba ảnh đang được tạo cùng lúc; tôi sẽ kiểm tra bố cục và nhân vật ngay khi nhận được bản xem trước.
+codex
+Công cụ tạo ảnh vẫn đang xử lý cả ba ảnh đôi.
+codex
+Tôi vẫn đang chờ công cụ trả ảnh; chưa có bản nào sẵn để kiểm tra.
+exec
+/bin/zsh -lc 'sips -s format jpeg -Z 768 "/Users/nghialt1/.codex/generated_images/01a28114-bde5-7050-b100-ab35ad1aba18/exec-6956afa8-c44d-411f-beb9-785a5c078b29.png" --out /tmp/xem-0.jpg >/dev/null' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+exec
+/bin/zsh -lc 'sips -s format jpeg -Z 768 "/Users/nghialt1/.codex/generated_images/01a28114-bde5-7050-b100-ab35ad1aba18/exec-fb319dcf-e325-47e9-95e9-05b40800662a.png" --out /tmp/xem-1.jpg >/dev/null' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+exec
+/bin/zsh -lc 'sips -s format jpeg -Z 768 "/Users/nghialt1/.codex/generated_images/01a28114-bde5-7050-b100-ab35ad1aba18/exec-d290f9b8-43ab-4b58-b36a-2ba09d6c1c3e.png" --out /tmp/xem-2.jpg >/dev/null' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+codex
+Ảnh 15–16 đạt kiểm tra. Tôi đang tạo lại hai ảnh còn lại để sửa khăn của Thừa và ngọn đuốc của Cầm.
+exec
+/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28114-bde5-7050-b100-ab35ad1aba18/exec-6956afa8-c44d-411f-beb9-785a5c078b29.png\" \"/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/_doi-15b-16.png\" && printf '15b ok\\n16 ok\\n' >> \"/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/done.txt\"" in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+exec
+/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28114-bde5-7050-b100-ab35ad1aba18/exec-84c94c6b-b4da-48fd-b2cd-c4023ec9b682.png\" \"/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/_doi-17-18.png\" && printf '17 ok\\n18 ok\\n' >> \"/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/done.txt\"" in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+exec
+/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28114-bde5-7050-b100-ab35ad1aba18/exec-65c5cd08-4d13-42e4-a511-ef8ae967ec42.png\" \"/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/_doi-19-20.png\" && printf '19 ok\\n20 ok\\n' >> \"/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/done.txt\"" in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+exec
+/bin/zsh -lc 'ls "/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/"' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+01.png
+02.png
+03.png
+04.png
+05.png
+07.png
+08.png
+09.png
+10.png
+12.png
+13.png
+14.png
+_doi-15b-16.png
+_doi-17-18.png
+_doi-19-20.png
+done.txt
+
+codex
+Đã lưu đủ sáu khung vào ba ảnh đôi:
+
+- [_doi-15b-16.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/_doi-15b-16.png)
+- [_doi-17-18.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/_doi-17-18.png)
+- [_doi-19-20.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/_doi-19-20.png)
+
+Hai ảnh cuối đã được tạo lại một lần theo kết quả tự kiểm tra và lưu theo yêu cầu.
+tokens used
+16,935
+Đã lưu đủ sáu khung vào ba ảnh đôi:
+
+- [_doi-15b-16.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/_doi-15b-16.png)
+- [_doi-17-18.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/_doi-17-18.png)
+- [_doi-19-20.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/_doi-19-20.png)
+
+Hai ảnh cuối đã được tạo lại một lần theo kết quả tự kiểm tra và lưu theo yêu cầu.

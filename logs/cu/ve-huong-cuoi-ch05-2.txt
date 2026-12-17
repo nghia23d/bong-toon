@@ -1,0 +1,217 @@
+Reading prompt from stdin...
+OpenAI Codex v0.165.0-alpha.1.2
+--------
+workdir: /Users/nghialt1/bong-toon
+model: gpt-6.1-terra
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27d79-724a-7a93-9811-56cb38a20bd1
+--------
+user
+You are the lead artist of an original modern urban romance manhua (Chinese-style ngon tinh) webtoon. Draw 6 panels of chapter 5 ("Số đó là của tôi"). Work inside the current directory.
+For EACH panel below, in order: generate ONE high-quality portrait 2:3 image (1024x1536 or larger) with your image generation tool using that panel's full prompt, copy the result to the given path, then append "<panel number> ok" to truyen/huong-cuoi/chapters/ch05/out/done.txt. Retry a failed panel once, then move on. Do not skip panels, do not write other files, do not ask questions.
+
+ATTACHED IMAGES: the character sheets (truyen/huong-cuoi/characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly in every panel. truyen/huong-cuoi/style/anchor-A.png, truyen/huong-cuoi/style/anchor-B.png, truyen/huong-cuoi/style/anchor-C.png, truyen/huong-cuoi/style/anchor-D.png, truyen/huong-cuoi/style/anchor-E.png are APPROVED finished panels of THIS comic for moods A, B, C, D, E: match their line weight, shading, colour handling and level of detail exactly so every chapter looks like the same artist drew it.
+TWO-PANEL IMAGES (entries marked "TWO PANELS"): generate ONE landscape 3:2 image (1536x1024). LEFT half = the first panel, RIGHT half = the second panel, separated by one straight vertical pure-white gutter about 3% of the width exactly in the middle; nothing crosses the gutter, no outer border, no text. Each half is a complete portrait panel with its own framing, and must be drawn at the SAME level of detail as a single full-size panel: full character detail (faces, hair, costume, props) AND the full background/setting from that panel's Background line, with its own lighting and scene tint. Never simplify, blur or share the background between the two halves. Save it to the given _doi path. Single-panel entries: one portrait 2:3 image as usual.
+Leave the top 12% and bottom 12% of each frame free of faces: speech bubbles are added there later by code.
+
+HOW TO BUILD EACH IMAGE PROMPT: send the image tool, in this order: the STYLE block, the MOOD text for that panel's mood, the panel's lines (Shot, Characters, Expression and action, Lighting, Background, Technique effect), the CLEAN line, then the AVOID block. Copy these blocks word for word every time.
+STYLE: Modern Chinese manhua urban romance webtoon panel, full color, made for vertical scrolling. Clean fine digital lineart with smooth tapered strokes and slightly thicker outer contours. Soft cel shading: clean flat base colors with gentle two-tone shadows, soft gradient light on skin and hair, subtle blush and glossy eye highlights. Tall elegant adult characters with long legs and realistic proportions, each with a distinct body type, face and hairstyle taken from their description; refined but individual faces, detailed irises, small delicate nose, natural lips. Hair drawn in soft flowing strand groups with glossy highlight bands. Fashionable contemporary clothing with realistic fabric folds and clean silhouettes. Clean simplified modern backgrounds with soft depth of field. Soft cinematic lighting, polished but not photorealistic.
+MOOD A: Cool cinematic lighting in blue-teal and steel grey with one warm accent light, clean strong contrast, rim light on hair and shoulders, glass reflections or blurred city lights behind. Characters composed and still, dramatic low or high camera angle.
+MOOD C: Warm golden or rose backlight, soft bokeh and floating light particles, gentle bloom on highlights, blushing cheeks, tender eye contact, close intimate framing with shallow depth of field. Linework stays crisp.
+MOOD B: Bright clean pastel colors and a flat simple background with soft sparkles. Light comedic deformation allowed: wide round eyes, flustered blush, puffed cheeks, sweat drops, small anger marks, but characters stay on-model and attractive, never chibi.
+CLEAN: Keep the image clean and readable: large simple shapes, only the details that matter, a simple uncluttered background; one clear focal point.
+AVOID: Avoid: gritty or horror tone, heavy solid black spot shadows, historical or murim costumes, fantasy elements, Korean action-manhwa look, chibi or super-deformed bodies, childish proportions, same-face characters, thick sketchy outlines, painterly or watercolor rendering, photorealistic or 3D render look, plastic airbrushed skin, cluttered backgrounds, neon overload, stiff symmetrical standing pose, any text, letters, numbers, logos, readable phone screens, speech bubbles, watermark or signature, nudity, gore.
+
+### TWO PANELS → truyen/huong-cuoi/chapters/ch05/out/_doi-09b-11b.png
+LEFT half = Panel 09 · MOOD A
+Shot: close-up, side angle.
+Characters: foreground: LUC CANH THAM is a MAN, 31, very tall (about 190 cm) with broad shoulders and a long stride. Black hair cut very short at the sides, the top slightly messy and falling forward, never slicked back. Narrow dark grey eyes under heavy straight brows, a permanent faint frown line between the brows, a strong square jaw, a small old scar on his chin. Signature items: a long charcoal wool overcoat worn open over a navy turtleneck and dark trousers (no tie, no suit jacket), a cheap black plastic digital wristwatch on his LEFT wrist that clashes with his clothes, and a fresh healing cut with a thin bandage across the back of his RIGHT hand. Posture: stands very still like a pillar, hands in coat pockets, chin down, deadpan face. OUTFIT (default): ch1-10 (bandage on the right hand until ch8, a thin pink scar from ch9). Expression: jaw tight, refusing..
+Expression and action: LUC turning his face a little toward the window, jaw tight, but his eyes stay on VAN off-panel; one hand closed into a fist on the dark wood desk.
+Lighting: follow the mood. Scene tint over everything: cool steel blue daylight.
+Background: blurred glass and sky.
+
+RIGHT half = Panel 11 · MOOD A
+Shot: medium, eye level, across the desk.
+Characters: foreground: LUC CANH THAM is a MAN, 31, very tall (about 190 cm) with broad shoulders and a long stride. Black hair cut very short at the sides, the top slightly messy and falling forward, never slicked back. Narrow dark grey eyes under heavy straight brows, a permanent faint frown line between the brows, a strong square jaw, a small old scar on his chin. Signature items: a long charcoal wool overcoat worn open over a navy turtleneck and dark trousers (no tie, no suit jacket), a cheap black plastic digital wristwatch on his LEFT wrist that clashes with his clothes, and a fresh healing cut with a thin bandage across the back of his RIGHT hand. Posture: stands very still like a pillar, hands in coat pockets, chin down, deadpan face. OUTFIT (default): ch1-10 (bandage on the right hand until ch8, a thin pink scar from ch9). Expression: steady, level gaze..
+Expression and action: LUC standing behind the dark wood desk with both hands flat on it, leaning slightly forward, level gaze; the bonsai cedar at the corner of the desk, the city far below through the glass.
+Lighting: follow the mood. Scene tint over everything: cool steel blue daylight.
+Background: cool steel blue daylight, floor-to-ceiling glass.
+
+### TWO PANELS → truyen/huong-cuoi/chapters/ch05/out/_doi-14b-16b.png
+LEFT half = Panel 14 · MOOD C
+Shot: medium close-up.
+Characters: foreground: TO VAN is a WOMAN, 26, Vietnamese-Chinese, medium height, slim with soft rounded shoulders. Short asymmetrical copper-chestnut bob, chin length, the left side always tucked behind her ear, a few strands falling over the right eye. Warm hazel eyes, straight thick brows, a light dusting of freckles across her nose. Signature items: a white paper perfume blotter strip tucked behind her LEFT ear, and a thin red string bracelet on her left wrist with a tiny glass vial charm. Signature color olive green: olive linen work apron over a cream ribbed turtleneck, dark brown slim trousers, white sneakers. Posture: leans forward with her head tilted, nose slightly lifted as if catching a scent; a habitual nose scrunch when she thinks. OUTFIT (default): olive linen apron over cream ribbed turtleneck, brown trousers, white sneakers. Expression: calmer, softened, a small exhale..
+Expression and action: VAN straightening up from the desk, her shoulders relaxing with a small breath out, her eyes softening on LUC off-panel; her hand loosening around her white phone.
+Lighting: follow the mood. Scene tint over everything: cool steel blue daylight.
+Background: sky behind her, the cold light warming a little.
+
+RIGHT half = Panel 16 · MOOD B
+Shot: medium, from the window side, comic.
+Characters: foreground: LUC CANH THAM is a MAN, 31, very tall (about 190 cm) with broad shoulders and a long stride. Black hair cut very short at the sides, the top slightly messy and falling forward, never slicked back. Narrow dark grey eyes under heavy straight brows, a permanent faint frown line between the brows, a strong square jaw, a small old scar on his chin. Signature items: a long charcoal wool overcoat worn open over a navy turtleneck and dark trousers (no tie, no suit jacket), a cheap black plastic digital wristwatch on his LEFT wrist that clashes with his clothes, and a fresh healing cut with a thin bandage across the back of his RIGHT hand. Posture: stands very still like a pillar, hands in coat pockets, chin down, deadpan face. OUTFIT (default): ch1-10 (bandage on the right hand until ch8, a thin pink scar from ch9). Expression: stiff, ears red, not looking at her. | mid-ground: TO VAN is a WOMAN, 26, Vietnamese-Chinese, medium height, slim with soft rounded shoulders. Short asymmetrical copper-chestnut bob, chin length, the left side always tucked behind her ear, a few strands falling over the right eye. Warm hazel eyes, straight thick brows, a light dusting of freckles across her nose. Signature items: a white paper perfume blotter strip tucked behind her LEFT ear, and a thin red string bracelet on her left wrist with a tiny glass vial charm. Signature color olive green: olive linen work apron over a cream ribbed turtleneck, dark brown slim trousers, white sneakers. Posture: leans forward with her head tilted, nose slightly lifted as if catching a scent; a habitual nose scrunch when she thinks. OUTFIT (default): olive linen apron over cream ribbed turtleneck, brown trousers, white sneakers. Expression: amused, one eyebrow raised..
+Expression and action: LUC on the right standing stiffly at the window, half turned away from the room, ears red, staring hard at the city; VAN on the left leaning on the desk behind him, one eyebrow raised, starting to smile.
+Lighting: follow the mood. Scene tint over everything: cool steel blue daylight.
+Background: bright sky, small sparkles.
+
+### TWO PANELS → truyen/huong-cuoi/chapters/ch05/out/_doi-19b-20b.png
+LEFT half = Panel 19 · MOOD A
+Shot: close-up on hands.
+Characters: foreground: TO VAN is a WOMAN, 26, Vietnamese-Chinese, medium height, slim with soft rounded shoulders. Short asymmetrical copper-chestnut bob, chin length, the left side always tucked behind her ear, a few strands falling over the right eye. Warm hazel eyes, straight thick brows, a light dusting of freckles across her nose. Signature items: a white paper perfume blotter strip tucked behind her LEFT ear, and a thin red string bracelet on her left wrist with a tiny glass vial charm. Signature color olive green: olive linen work apron over a cream ribbed turtleneck, dark brown slim trousers, white sneakers. Posture: leans forward with her head tilted, nose slightly lifted as if catching a scent; a habitual nose scrunch when she thinks. OUTFIT (default): olive linen apron over cream ribbed turtleneck, brown trousers, white sneakers. Expression: trembling..
+Expression and action: VAN's hands gripping the tablet, knuckles pale, the screen tilted away showing only a grey glow; the red string bracelet and glass vial charm trembling at her wrist, cream ribbed sleeve, olive apron.
+Lighting: follow the mood. Scene tint over everything: warm evening beige.
+Background: warm lamp, grey sofa cushion.
+
+RIGHT half = Panel 20 · MOOD A
+Shot: close-up.
+Characters: foreground: TO VAN is a WOMAN, 26, Vietnamese-Chinese, medium height, slim with soft rounded shoulders. Short asymmetrical copper-chestnut bob, chin length, the left side always tucked behind her ear, a few strands falling over the right eye. Warm hazel eyes, straight thick brows, a light dusting of freckles across her nose. Signature items: a white paper perfume blotter strip tucked behind her LEFT ear, and a thin red string bracelet on her left wrist with a tiny glass vial charm. Signature color olive green: olive linen work apron over a cream ribbed turtleneck, dark brown slim trousers, white sneakers. Posture: leans forward with her head tilted, nose slightly lifted as if catching a scent; a habitual nose scrunch when she thinks. OUTFIT (default): olive linen apron over cream ribbed turtleneck, brown trousers, white sneakers. Expression: suspicious, looking up..
+Expression and action: VAN slowly lifting her eyes from the tablet to GIANG off-panel on the right, her face half lit by the warm lamp and half by the cold screen glow.
+Lighting: follow the mood. Scene tint over everything: warm evening beige.
+Background: warm lamp, dark balcony glass.
+
+When all panels are saved, list truyen/huong-cuoi/chapters/ch05/out/ and stop.
+
+codex
+Tôi sẽ tạo lần lượt ba ảnh đôi theo đúng thứ tự, lưu kết quả và cập nhật tiến độ sau mỗi ảnh.
+exec
+/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+# Mục lục tài liệu Nghĩa Toon
+
+> **AI mới vào dự án: đọc hết trang này (khoảng 2 phút), rồi CHỈ mở những file mà bảng "Việc cần làm" chỉ tới.** Không đọc cả thư mục `docs/` một lượt: tốn token và không cần.
+
+Nghĩa Toon là web đọc truyện tranh cuộn dọc tiếng Việt, chứa **nhiều truyện, nhiều thể loại** (manhwa Hàn, manhua Trung, manga Nhật, hiện đại, cổ trang…). Web tĩnh Astro 7, deploy GitHub Pages, không có backend. Chữ do AI viết theo quy trình ở đây, tranh do Codex CLI vẽ.
+
+## Việc cần làm → đọc gì
+
+| Việc | Đọc (theo thứ tự) | Sửa ở đâu | Lệnh |
+| --- | --- | --- | --- |
+| **Phối hợp Claude + Codex**, chia việc song song | `quy-trinh/0-phan-vai.md` | | |
+| Làm **truyện mới** từ đầu | `quy-trinh/1-truyen-moi.md` → file thể loại trong `the-loai/` → `quy-trinh/2-kich-ban.md` | `docs/truyen/<slug>.md` + bộ dữ liệu truyện | xem file 1 |
+| Viết / sửa **lời thoại, kịch bản** | `truyen/<slug>.md` → `quy-trinh/2-kich-ban.md` | `chapters/chXX/script.json` | `npm run build` |
+| **Vẽ** chương / bản mẫu nhân vật | `quy-trinh/3-ve-anh.md` | `characters/`, `style/`, `tools/ve-anh/` | `CHI=<slug> bash tools/ve-anh/ve-con-thieu.sh 5` (song song; thêm `DOI=1` để tiết kiệm credit) |
+| Sửa **giao diện web**, thêm truyện vào web, chống copy | `quy-trinh/4-web.md` | `src/` | `npm run build`, `npm run deploy` (agent khác đang sửa dở: `bash scripts/deploy-sach.sh`) |
+| **Chấm điểm** chữ / tranh / giao diện | `quy-trinh/5-cham-diem.md` | (chỉ đọc) | prompt mẫu có sẵn |
+| Thêm **thể loại / văn phong mới** | `the-loai/README.md` | `the-loai/<ten>.md`, `tools/ve-anh/khoi.mjs` | |
+| Tránh lỗi cũ | `bai-hoc.md` | thêm dòng mới khi gặp lỗi mới | |
+
+## Bản đồ thư mục
+
+```
+CLAUDE.md, AGENTS.md     Lối vào cho AI: luật cứng + trỏ về trang này.
+docs/
+  README.md              Trang này (mục lục).
+  quy-trinh/             Cách làm, chung cho MỌI truyện: 0 phân vai, 1 truyện mới, 2 kịch bản, 3 vẽ ảnh, 4 web, 5 chấm điểm.
+  the-loai/              Gói văn phong + nét vẽ theo thể loại (murim-han.md, …). Truyện chọn 1 gói.
+  truyen/<slug>.md       Thẻ truyện: tóm tắt, nhân vật, thuật ngữ, luật, tiến độ. Đọc file này thay vì đọc hết dữ liệu.
+  bai-hoc.md             Lỗi đã gặp và cách tránh.
+world.json, glossary.json, characters/, story/, chapters/, style/   Dữ liệu truyện đầu (Gió Ngược), để ở gốc repo.
+truyen/<slug>/           Dữ liệu các truyện sau, cùng bộ file + truyen.json (slug, goi, extra_speakers).
+tools/ve-anh/            Script ghép prompt, gọi Codex vẽ, hậu kỳ ảnh. Truyện khác truyện gốc: thêm TRUYEN=<slug> trước lệnh.
+tools/ve-anh/goi/        Gói thể loại bản máy đọc (STYLE/MOOD/AVOID/ROLE/MAU).
+tools/kiem-tra.mjs       Kiểm tra nhất quán mọi truyện (npm run check).
+src/                     Mã web. public/truyen/<slug>/ là ảnh đã nén. Thông tin truyện trên web: src/data/<slug>.json.
+worker/, .pages.yml      Lượt xem + đánh giá (Cloudflare Worker, tùy chọn) và cấu hình Pages CMS. Xem quy-trinh/4-web.md.
+logs/                    Log vẽ, chi phí (cost.csv).
+scripts/                 deploy.sh (npm run deploy), deploy-sach.sh (deploy từ bản sạch khi có agent đang sửa).
+```
+
+## Luật cứng (mọi việc)
+
+1. **Nhất quán là ưu tiên số 1**, từ chữ tới hình: nhân vật, thuật ngữ, xưng hô, giao diện giống nhau ở mọi nơi. Đổi một thứ thì đổi ở mọi file.
+2. **Dễ hiểu trước, hay sau.** Người đọc lướt trên điện thoại phải hiểu ngay.
+3. Mỗi thông tin chỉ có **một nguồn**: ngoại hình ở `bible.json`, giọng ở `voice.json`, thuật ngữ ở `glossary.json`, kịch bản ở `script.json`. Không chép tay sang nơi khác.
+4. AI vẽ **không bao giờ vẽ chữ vào ảnh**. Mọi chữ là HTML trên web.
+5. Không bịa lượt đọc, đánh giá, xếp hạng. Không đưa ảnh chụp truyện của người khác lên git (`tools/ve-anh/mau-net/`, `mau-ui/` chỉ để ở máy).
+6. Việc lớn xong phải **chấm điểm** (file 5). 8–9/10 là đạt.
+7. Giao diện web là của **nền tảng**, không gắn vào một truyện. Màu, họa tiết riêng của truyện chỉ nằm trong trang của truyện đó.
+8. Ảnh dùng lại (`reuse`) ≤ 25% số khung, mỗi ảnh nguồn dùng lại tối đa 1 lần (chi tiết `quy-trinh/2-kich-ban.md`).
+9. Ảnh lên web luôn có dấu chìm (tự động ở `nen-anh.mjs`); chống copy không được làm hỏng SEO (`quy-trinh/4-web.md`).
+10. Trước việc nặng (vẽ, build, sao chép) xem `df -h /`, cần > 3 GB; không tạo bản sao repo đầy đủ.
+11. Sau mỗi bài học mới: thêm 1 dòng vào `bai-hoc.md`. Quy trình sai thì sửa thẳng file quy trình.
+
+## Giao việc cho AI khác (prompt mẫu)
+
+Dán nguyên khối, thay phần trong `<>`:
+
+```
+Dự án ở ~/bong-toon. Đọc docs/README.md rồi chỉ đọc các file nó chỉ cho việc này.
+Việc: <ví dụ: viết kịch bản chương 11 của truyện gio-nguoc, 20–25 khung>.
+Ràng buộc: giữ nhất quán với docs/truyen/<slug>.md; làm xong tự chấm theo docs/quy-trinh/5-cham-diem.md;
+chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Không commit/deploy nếu tôi chưa nói.
+```
+
+exec
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+# 3. Vẽ ảnh
+
+Đọc khi: vẽ bản mẫu nhân vật, vẽ khung, sửa nét vẽ. STYLE / MOOD / AVOID của thể loại nằm ở `docs/the-loai/<gói>.md` (bản máy đọc: `tools/ve-anh/khoi.mjs`).
+
+## Công cụ
+
+- **Codex CLI**: `/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex exec -s workspace-write --skip-git-repo-check -C <thư mục> -i <ảnh>... - < prompt`. Vẽ bằng công cụ `image_gen` có sẵn, trừ vào hạn mức gói ChatGPT, không cần API key. Mất 1,5–3 phút mỗi ảnh. Không chọn được model hay chất lượng bằng cờ, chỉ dặn được trong prompt.
+- Rẻ và nhanh hơn khi có khóa API trả phí: Gemini Batch (Nano Banana), khoảng 2 USD một chương, chạy qua đêm. Chưa dùng.
+- Sau mỗi đợt vẽ: xóa `~/.codex/sessions` và thư mục `generated_images` của Codex để đỡ đầy ổ.
+
+## Script (`tools/ve-anh/`)
+
+| File | Việc | Chạy |
+| --- | --- | --- |
+| `khoi.mjs` | Chọn truyện (`TRUYEN=<slug>`), nạp gói thể loại `goi/<goi>.mjs` (STYLE, MOOD, AVOID, ROLE, MAU), đọc `world.json`, `characters/*/bible.json`. | (được import) |
+| `ve-sheet.mjs` | In prompt vẽ bản mẫu cho nhân vật chưa có `default.png` | `node tools/ve-anh/ve-sheet.mjs \| codex exec ... -` |
+| `tao-prompt.mjs` | Ghép prompt một chương từ `script.json` (bỏ qua khung đã có ảnh hoặc là `reuse`) | `node tools/ve-anh/tao-prompt.mjs 3` |
+| `ve.sh` | Gửi prompt + ảnh kèm cho Codex, lặp tối đa 4 lượt tới khi đủ khung, ghi `logs/cost.csv` | `bash tools/ve-anh/ve.sh 3` |
+| `ve-het.sh` | (cũ, tuần tự) Vẽ nhiều chương liền, nén sau mỗi chương. Nên dùng `ve-con-thieu.sh` | `bash tools/ve-anh/ve-het.sh 1 10` |
+| `ve-con-thieu.sh` | Vẽ mọi ảnh còn thiếu của mọi truyện, **song song nhiều luồng** (khoá theo chương), rồi nén, cuối lượt tự dọn đồ Codex; hết credit/hạn mức thì dừng. `CHI="a b"` chỉ vẽ các truyện đó (truyện chưa có bản mẫu nhân vật thì loại ra). Cách vẽ nhanh nhất. | `CHI=huong-cuoi bash tools/ve-anh/ve-con-thieu.sh 5` |
+| `tach-doi.mjs` | Chế độ **vẽ đôi** `DOI=1`: mỗi lần gọi vẽ 2 khung cạnh nhau (1536×1024), tốn credit bằng nửa; ve.sh tự cắt thành 2 file (khổ ~3:4, thấp hơn khung thường ~11%, đủ chi tiết và bối cảnh). Dùng khi credit eo hẹp. | `DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` |
+| `nen-anh.mjs` | Hậu kỳ + khung reuse có crop được cắt riêng từ PNG gốc thành `<id>.webp` (nét hơn, dấu chìm đúng cỡ) + **dấu chìm** (logo + "Nghĩa Toon" rộng ~28% khung, độ đục 33%, vị trí ngẫu nhiên cố định theo tên ảnh) + WebP 800px vào `public/truyen/<slug>/XX/NN.webp`, ghi `src/data/anh.json`. Ảnh PNG gốc không có dấu. | `node tools/ve-anh/nen-anh.mjs [--lai]` |
+
+Vẽ lại một khung: đổi trường `image` sang tên mới (vd `18` → `18b`, ảnh cũ để nguyên), sửa mô tả, rồi chạy `CHI=<slug> bash tools/ve-anh/ve-con-thieu.sh` (tự vẽ và nén).
+
+## Giữ nhân vật nhất quán
+
+1. Ngoại hình viết **một lần** trong `characters/<id>/bible.json`: `appearance_en` (câu đầu nói giới tính/loài), `identity_keys` (3–5 điểm bắt buộc), `versions` (`{"default": "ch1-10", "<tên>": "chX-Y: mô tả trang phục tiếng Anh"}`: phần trước dấu `:` là chương áp dụng, script chỉ đưa phần mô tả vào prompt), thêm `want`, `fear`, `flaw`, `color` cho nhân vật chính. Script chèn nguyên văn.
+2. **Câu đầu mô tả nói rõ giới tính và loài**: "VY is a WOMAN", "LOC is a small white FOX, not a person". Thiếu câu này model vẽ nữ tóc dài thành nam, linh thú thành người.
+3. Mỗi lượt vẽ gửi kèm: bản mẫu nhân vật + ảnh chuẩn nét `style/anchor-*.png` + ảnh mẫu nét `tools/ve-anh/mau-net/` (chỉ ở máy).
+4. Vẽ bản mẫu **từng tấm một**, lưu ngay. Vẽ cả loạt dễ kẹt và lẫn tấm.
+5. Sau chương 1, chọn 1 khung đẹp nhất cho mỗi mood làm `style/anchor-<mood>.png`, gửi kèm mọi chương sau.
+6. Prompt ghi STYLE/MOOD/AVOID **một lần ở đầu** và dặn Codex chép nguyên văn vào từng ảnh (đỡ token). Thêm dòng CLEAN: "large simple shapes, only the details that matter, simple uncluttered background". Chủ dự án không thích ảnh rối.
+7. Chừa 12% trên và dưới khung không có mặt người, để đặt bong bóng.
+
+## Bản mẫu nhân vật
+
+Nền trắng phẳng, ánh sáng trung tính, khổ ngang 3:2: mặt trước, nghiêng, 3/4, 6 biểu cảm (thường, giận, cười, sốc, hài, đỏ mặt), 1 toàn thân. Thiết kế cũ để tham khảo ở `characters/_cu/`, không dùng làm mẫu nét.
+
+## Hậu kỳ (đã có trong `nen-anh.mjs`)
+
+**Không thêm hạt nhiễu** (cả hậu kỳ lẫn prompt): ở 800px WebP hạt thành gai lợn cợn và làm ảnh nặng gấp ~4. Mood E giảm bão hòa; A, D tăng tương phản; B, C tăng nhẹ bão hòa. WebP chất lượng 82. Không làm mịn, không blur. Giữ bản gốc PNG.
+
+## Kiểm tra ảnh (dính ≥ 2 lỗi thì vẽ lại)
+
+- [ ] Sai `identity_keys` (giới tính, tóc, sẹo, tay máy, món đồ đặc trưng)
+- [ ] Da bóng airbrush, bóng đổ mềm, kiểu concept art
+- [ ] Chi tiết đều khắp khung, nền rối
+- [ ] Sai mood hoặc sai `scene_tint`
+- [ ] Có chữ, watermark
+- [ ] Tay, ngón tay lỗi
+
+Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact sheet) rồi nhìn một lượt.
+
+## Chi phí thực tế
+
+`logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
+
+exec
+/bin/zsh -lc 'df -h /' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   228Gi    10Gi   255Mi    98%    410k  2.6M   14%   /
+
+codex
+Chưa tạo ảnh nào: ổ đĩa chỉ còn **255 MiB**, thấp hơn mức tối thiểu **3 GB** mà dự án yêu cầu trước khi vẽ. Tôi không xóa dữ liệu để giải phóng dung lượng vì bạn đã yêu cầu không ghi hoặc thay đổi các tệp khác.
+tokens used
+7,397
+Chưa tạo ảnh nào: ổ đĩa chỉ còn **255 MiB**, thấp hơn mức tối thiểu **3 GB** mà dự án yêu cầu trước khi vẽ. Tôi không xóa dữ liệu để giải phóng dung lượng vì bạn đã yêu cầu không ghi hoặc thay đổi các tệp khác.

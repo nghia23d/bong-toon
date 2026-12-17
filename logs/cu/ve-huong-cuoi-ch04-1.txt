@@ -1,0 +1,461 @@
+Reading prompt from stdin...
+OpenAI Codex v0.165.0-alpha.1.2
+--------
+workdir: /Users/nghialt1/bong-toon
+model: gpt-6.1-terra
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27e9b-b5ad-7b20-bad0-b9075d1cd1f2
+--------
+user
+You are the lead artist of an original modern urban romance manhua (Chinese-style ngon tinh) webtoon. Draw 2 panels of chapter 4 ("Bàn cạnh cửa sổ"). Work inside the current directory.
+For EACH panel below, in order: generate ONE high-quality portrait 2:3 image (1024x1536 or larger) with your image generation tool using that panel's full prompt, copy the result to the given path, then append "<panel number> ok" to truyen/huong-cuoi/chapters/ch04/out/done.txt. Retry a failed panel once, then move on.
+SELF-CHECK each generated image BEFORE copying it: look at it and compare with that panel's text: (1) exactly the listed characters, each with only their OWN face, hair, outfit and personal items (never move one character's accessory such as a bracelet, ring, scar or bandage onto someone else); (2) the location in Background, not a different room; (3) the exact action and key object of the panel (a phone or letter whose content matters faces the viewer, screen blank); (4) COUNT the arms and hands of every person: exactly two each, attached to the right shoulders, five fingers per hand, no extra/floating/duplicated limbs, no stray marks on faces; (5) no readable text. If a check fails, regenerate that panel once with the fix stated explicitly in the prompt. Do not skip panels, do not write other files, do not ask questions. Everything you need is in this prompt and the attached images: do NOT open AGENTS.md, docs/ or any other file (saves credit).
+
+ATTACHED IMAGES: the character sheets (truyen/huong-cuoi/characters/<id>/default.png) are the identity reference: faces, hair, scars, costumes and props must match them exactly in every panel. truyen/huong-cuoi/style/anchor-A.png, truyen/huong-cuoi/style/anchor-B.png, truyen/huong-cuoi/style/anchor-C.png, truyen/huong-cuoi/style/anchor-D.png, truyen/huong-cuoi/style/anchor-E.png are APPROVED finished panels of THIS comic for moods A, B, C, D, E: match their line weight, shading, colour handling and level of detail exactly so every chapter looks like the same artist drew it.
+TWO-PANEL IMAGES (entries marked "TWO PANELS"): generate ONE landscape 3:2 image (1536x1024). LEFT half = the first panel, RIGHT half = the second panel, separated by one straight vertical pure-white gutter about 3% of the width exactly in the middle; nothing crosses the gutter, no outer border, no text. Each half is a complete portrait panel with its own framing, and must be drawn at the SAME level of detail as a single full-size panel: full character detail (faces, hair, costume, props) AND the full background/setting from that panel's Background line, with its own lighting and scene tint. Never simplify, blur or share the background between the two halves. Save it to the given _doi path. Single-panel entries: one portrait 2:3 image as usual.
+Leave the top 12% and bottom 12% of each frame free of faces: speech bubbles are added there later by code.
+
+HOW TO BUILD EACH IMAGE PROMPT: send the image tool, in this order: the STYLE block, the MOOD text for that panel's mood, the panel's lines (Shot, Characters, Expression and action, Lighting, Background, Technique effect), the CLEAN line, then the AVOID block. Copy these blocks word for word every time.
+STYLE: Modern Chinese manhua urban romance webtoon panel, full color, made for vertical scrolling. Clean fine digital lineart with smooth tapered strokes and slightly thicker outer contours. Soft cel shading: clean flat base colors with gentle two-tone shadows, soft gradient light on skin and hair, subtle blush and glossy eye highlights. Tall elegant adult characters with long legs and realistic proportions, each with a distinct body type, face and hairstyle taken from their description; refined but individual faces, detailed irises, small delicate nose, natural lips. Hair drawn in soft flowing strand groups with glossy highlight bands. Fashionable contemporary clothing with realistic fabric folds and clean silhouettes. Clean simplified modern backgrounds with soft depth of field. Soft cinematic lighting, polished but not photorealistic.
+MOOD A: Cool cinematic lighting in blue-teal and steel grey with one warm accent light, clean strong contrast, rim light on hair and shoulders, glass reflections or blurred city lights behind. Characters composed and still, dramatic low or high camera angle.
+CLEAN: Keep the image clean and readable: large simple shapes, only the details that matter, a simple uncluttered background; one clear focal point. ANATOMY: every person has exactly two arms and two hands, each clearly attached to their own shoulder; simple readable poses, one hand per action, no crossed or overlapping arms near the face; no extra, floating or duplicated hands/forearms; no stray marks, scratches or X shapes on faces unless the panel says so.
+AVOID: Avoid: gritty or horror tone, heavy solid black spot shadows, historical or murim costumes, fantasy elements, Korean action-manhwa look, chibi or super-deformed bodies, childish proportions, same-face characters, thick sketchy outlines, painterly or watercolor rendering, photorealistic or 3D render look, plastic airbrushed skin, cluttered backgrounds, neon overload, stiff symmetrical standing pose, any text, letters, numbers, logos, readable phone screens, speech bubbles, watermark or signature, nudity, gore.
+
+### TWO PANELS → truyen/huong-cuoi/chapters/ch04/out/_doi-08b-23c.png
+LEFT half = Panel 08 · MOOD A
+Shot: close-up, under the table.
+Characters: foreground: TO VAN is a WOMAN, 26, Vietnamese-Chinese, medium height, slim with soft rounded shoulders. Short asymmetrical copper-chestnut bob, chin length, the left side always tucked behind her ear, a few strands falling over the right eye. Warm hazel eyes, straight thick brows, a light dusting of freckles across her nose. Signature items: a white paper perfume blotter strip tucked behind her LEFT ear, and a thin red string bracelet on her left wrist with a tiny glass vial charm. Signature color olive green: olive linen work apron over a cream ribbed turtleneck, dark brown slim trousers, white sneakers. Posture: leans forward with her head tilted, nose slightly lifted as if catching a scent; when she thinks she narrows her eyes and taps her lower lip. Her nose bridge is always clean: freckles only, never any line, crease, scratch or mark. OUTFIT (default): olive linen apron over cream ribbed turtleneck, brown trousers, white sneakers. Expression: thinking hard..
+Expression and action: VAN's hands under the table holding her white phone, thumb hovering over the chat with the unknown number; VAN's face clean: freckles only, no line, crease, scratch or X mark on her nose.
+Lighting: follow the mood. Scene tint over everything: fresh morning light.
+Background: shadow under the marble table.
+
+RIGHT half = Panel 23 · MOOD A
+Shot: close-up, high angle on the sofa.
+Characters: foreground: TO VAN is a WOMAN, 26, Vietnamese-Chinese, medium height, slim with soft rounded shoulders. Short asymmetrical copper-chestnut bob, chin length, the left side always tucked behind her ear, a few strands falling over the right eye. Warm hazel eyes, straight thick brows, a light dusting of freckles across her nose. Signature items: a white paper perfume blotter strip tucked behind her LEFT ear, and a thin red string bracelet on her left wrist with a tiny glass vial charm. Signature color olive green: olive linen work apron over a cream ribbed turtleneck, dark brown slim trousers, white sneakers. Posture: leans forward with her head tilted, nose slightly lifted as if catching a scent; when she thinks she narrows her eyes and taps her lower lip. Her nose bridge is always clean: freckles only, never any line, crease, scratch or mark. OUTFIT (default): olive linen apron over cream ribbed turtleneck, brown trousers, white sneakers. Expression: tired, startled..
+Expression and action: night in her apartment: the white phone (clear case, pressed olive leaf) lighting up on the low grey sofa cushion, screen facing up and filling most of the frame, phone screen large and readable area left blank for chat bubbles; VAN's hand with the red string bracelet reaching for it, cream ribbed turtleneck sleeve; VAN's face clean: freckles only, no line, crease, scratch or X mark on her nose.
+Lighting: follow the mood. Scene tint over everything: dark night beige with a cold phone glow.
+Background: dark apartment, city lights through the balcony glass.
+
+When all panels are saved, list truyen/huong-cuoi/chapters/ch04/out/ and stop.
+
+codex
+Tôi sẽ dùng skill imagegen để tạo ảnh đôi, kiểm tra từng nửa theo mô tả rồi lưu và ghi nhận các panel hoàn tất.
+exec
+/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for image generation, editing, and transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for or confirms the CLI/API/model path. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- For transparent images, ask built-in `image_gen` for a transparent background and preserve the generated alpha.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`; ask the user first unless they explicitly requested `gpt-image-1.5`.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including transparent-output requests; fallback CLI only if explicitly requested or confirmed.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, ask built-in `image_gen` for a transparent background and preserve the generated alpha channel.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Ask built-in `image_gen` for a genuinely transparent background and preserve its alpha.
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural — candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup — product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup — app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram — diagrams/infographics with structured layout and text.
+- scientific-educational — classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing — campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual — slide, chart, workflow, and data-heavy business visuals.
+- logo-brand — logo/mark exploration, vector-friendly.
+- illustration-story — comics, children’s book art, narrative scenes.
+- stylized-concept — style-driven concept art, 3D/stylized renders.
+- historical-scene — period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization — translate/replace in-image text, preserve layout.
+- identity-preserve — try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit — remove/replace a specific element (including interior swaps).
+- lighting-weather — time-of-day/season/atmosphere changes only.
+- background-extraction — transparent background / clean cutout. Ask built-in `image_gen` for actual transparency.
+- style-transfer — apply reference style while changing subject/scene.
+- compositing — multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render — drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, ask built-in `image_gen` for actual transparency and preserve its alpha.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+## Guidance by asset type
+Asset-type templates (website assets, game assets, wireframes, logo) are consolidated in `references/sample-prompts.md`.
+
+## gpt-image-2 guidance for CLI fallback
+
+The fallback CLI defaults to `gpt-image-2`.
+
+- Use `gpt-image-2` for new CLI/API workflows unless the user confirms a different model.
+- CLI `gpt-image-2` does not support `background=transparent`; ask before using `gpt-image-1.5` unless the user explicitly requested that model.
+- `gpt-image-2` always uses high fidelity for image inputs; do not set `input_fidelity` with this model.
+- `gpt-image-2` supports `quality` values `low`, `medium`, `high`, and `auto`.
+- Use `quality low` for fast drafts, thumbnails, and quick iterations. Use `medium`, `high`, or `auto` for final assets, dense text, diagrams, identity-sensitive edits, or high-resolution outputs.
+- Square images are typically fastest to generate. Use `1024x1024` for fast square drafts.
+- If the user asks for 4K-style output, use `3840x2160` for landscape or `2160x3840` for portrait.
+- `gpt-image-2` size may be `auto` or `WIDTHxHEIGHT` if all constraints hold: max edge `<= 3840px`, both edges multiples of `16px`, long-to-short ratio `<= 3:1`, total pixels between `655,360` and `8,294,400`.
+
+Popular `gpt-image-2` sizes:
+- `1024x1024` square
+- `1536x1024` landscape
+- `1024x1536` portrait
+- `2048x2048` 2K square
+- `2048x1152` 2K landscape
+- `3840x2160` 4K landscape
+- `2160x3840` 4K portrait
+- `auto`
+
+## Fallback CLI mode only
+
+### Temp and output conventions
+These conventions apply only to the CLI fallback. They do not describe built-in `image_gen` output behavior.
+- Use `tmp/imagegen/` for intermediate files (for example JSONL batches); delete them when done.
+- Write final artifacts under `output/imagegen/`.
+- Use `--out` or `--out-dir` to control output paths; keep filenames stable and descriptive.
+
+### Dependencies
+Prefer `uv` for dependency management in this repo.
+
+Required Python package:
+```bash
+uv pip install openai
+```
+
+Optional for image inspection and downscaling:
+```bash
+uv pip install pillow
+```
+
+Portability note:
+- If you are using the installed skill outside this repo, install dependencies into that environment with its package manager.
+- In uv-managed environments, `uv pip install ...` remains the preferred path.
+
+### Environment
+- `OPENAI_API_KEY` must be set for live API calls.
+- Do not ask the user for `OPENAI_API_KEY` when using the built-in `image_gen` tool.
+- Never ask the user to paste the full key in chat. Ask them to set it locally and confirm when ready.
+
+If the key is missing, give the user these steps:
+1. Create an API key in the OpenAI platform UI: https://platform.openai.com/api-keys
+2. Set `OPENAI_API_KEY` as an environment variable in their system.
+3. Offer to guide them through setting the environment variable for their OS/shell if needed.
+
+If installation is not possible in this environment, tell the user which dependency is missing and how to install it into their active environment.
+
+### Script-mode notes
+- CLI commands + examples: `references/cli.md`
+- API parameter quick reference: `references/image-api.md`
+- Network approvals / sandbox settings for CLI mode: `references/codex-network.md`
+
+## Reference map
+- `references/prompting.md`: shared prompting principles for both modes.
+- `references/sample-prompts.md`: shared copy/paste prompt recipes for both modes.
+- `references/cli.md`: fallback-only CLI usage via `scripts/image_gen.py`.
+- `references/image-api.md`: fallback-only API/CLI parameter reference.
+- `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
+- `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
+
+codex
+Ảnh đang được tạo; tôi sẽ kiểm tra màn hình điện thoại, bàn tay và bối cảnh của cả hai nửa trước khi lưu.
+exec
+/bin/zsh -lc 'find /Users/nghialt1/.codex/generated_images -type f -mmin -10' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+/Users/nghialt1/.codex/generated_images/01a27e9c-041c-7831-a43f-db60b88673f2/exec-ed520532-a91d-422e-b504-98dc7d7d6a78.png
+/Users/nghialt1/.codex/generated_images/01a27e91-f6ad-74d1-90d0-a65fe0d032e8/exec-7d475e2e-4da8-4a89-9cf0-a41332f2a7c8.png
+/Users/nghialt1/.codex/generated_images/01a27e93-91f8-7ad2-8405-61fc56953016/exec-49523419-429a-4be0-96a6-2aca8356e1cf.png
+/Users/nghialt1/.codex/generated_images/01a27e97-df03-7a73-9732-2dd4f7ecf3fd/exec-f88616c4-323c-40f9-a00e-bf4a61f6b046.png
+/Users/nghialt1/.codex/generated_images/01a27e97-df03-7a73-9732-2dd4f7ecf3fd/exec-c848864b-ed62-4442-9367-2e8f80ed1a51.png
+/Users/nghialt1/.codex/generated_images/01a27e91-86f0-7ec0-ade5-dde1cb85abd2/exec-9dbc8eac-4d78-4a95-b35e-1379f84835a7.png
+/Users/nghialt1/.codex/generated_images/01a27e91-86f0-7ec0-ade5-dde1cb85abd2/exec-42b28d3a-2835-406b-9bea-a871de5530c3.png
+/Users/nghialt1/.codex/generated_images/01a27e95-c02a-7e52-8b8c-292117f685f3/exec-cb22b7cf-8eda-4d5d-9fce-8b7d8c559442.png
+/Users/nghialt1/.codex/generated_images/01a27e96-298e-73a1-844d-786f1c1cb9d1/exec-405f39a5-3249-4dbb-9f37-e1de538aebda.png
+/Users/nghialt1/.codex/generated_images/01a27e99-029a-7223-8e9a-b3e34d1d8c41/exec-f2f49255-891d-4bef-be63-29dc16598e3a.png
+/Users/nghialt1/.codex/generated_images/01a27e99-029a-7223-8e9a-b3e34d1d8c41/exec-78220e77-e2e5-4cb4-bcb1-2baf8f52ff29.png
+/Users/nghialt1/.codex/generated_images/01a27e9b-1802-7d80-8acf-3ea891f47dea/exec-ae6c786b-8e80-4e81-b0f7-f024e5eec1d0.png
+/Users/nghialt1/.codex/generated_images/01a27e9b-1802-7d80-8acf-3ea891f47dea/exec-fb3d1a59-b0c1-4b4b-a985-8d5323388a7d.png
+/Users/nghialt1/.codex/generated_images/01a27e9b-676b-77b0-b559-6582c6a29ba0/exec-8cddc153-91b0-44e6-941c-bb9edcd90fe9.png
+/Users/nghialt1/.codex/generated_images/01a27e9b-676b-77b0-b559-6582c6a29ba0/exec-5ae28452-5ce2-434b-8f16-810799ca521b.png
+/Users/nghialt1/.codex/generated_images/01a27e8e-46ea-7263-8d2e-efb3ddf7b933/exec-1c7f078b-9ce5-405a-9a9f-82dc96ccfd9b.png
+/Users/nghialt1/.codex/generated_images/01a27e94-86ae-7c20-aee4-63390535fe48/exec-8a2b3212-7685-4340-acfe-4a7b533402e6.png
+/Users/nghialt1/.codex/generated_images/01a27e94-86ae-7c20-aee4-63390535fe48/exec-f85365bb-a299-4eff-9021-6fdde2c3d718.png
+/Users/nghialt1/.codex/generated_images/01a27e9b-1917-7b91-abec-1afee9850a38/exec-8ec6b5ca-4591-4a9c-be8c-4527496ad5e2.png
+/Users/nghialt1/.codex/generated_images/01a27e9b-1917-7b91-abec-1afee9850a38/exec-66b5910a-47bb-4ecd-8aca-d36daa097e65.png
+/Users/nghialt1/.codex/generated_images/01a27e9b-b5ad-7b20-bad0-b9075d1cd1f2/exec-5e949459-3d3d-45b9-b078-97f22d272222.png
+/Users/nghialt1/.codex/generated_images/01a27e98-b271-7ce0-9990-28ed1b57af24/exec-95235c9c-9e44-47da-b2bf-e88e4e07197c.png
+/Users/nghialt1/.codex/generated_images/01a27e9c-52bd-70d3-8660-21b0d0e89d47/exec-e6ce1ba3-a802-4a2d-bc1a-d501cce1d1e1.png
+/Users/nghialt1/.codex/generated_images/01a27e9c-21ae-7f62-99fc-eff83b095071/exec-9b5fb105-17cc-4f13-b0c9-14a61e4edfa5.png
+/Users/nghialt1/.codex/generated_images/01a27e94-46ec-7581-939e-bc7ad6f057a7/exec-26c16749-fa0a-4c6e-97ba-c180c05008df.png
+
+exec
+/bin/zsh -lc 'ls -t /Users/nghialt1/.codex/generated_images/*/*.png | head -1' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+/Users/nghialt1/.codex/generated_images/01a27e9b-b5ad-7b20-bad0-b9075d1cd1f2/exec-5e949459-3d3d-45b9-b078-97f22d272222.png
+
+codex
+Bản đầu chưa đạt: điện thoại ở nửa trái quay lưng về phía người xem, còn nửa phải lộ cụm camera trên mặt đang phát sáng. Tôi sẽ tạo lại một lần với hai màn hình hướng lên và để trống.
+exec
+/bin/zsh -lc 'cp /Users/nghialt1/.codex/generated_images/01a27e9b-b5ad-7b20-bad0-b9075d1cd1f2/exec-f2ff04eb-6989-4a3d-b029-363f58236a49.png truyen/huong-cuoi/chapters/ch04/out/_doi-08b-23c.png
+ls truyen/huong-cuoi/chapters/ch04/out/' in /Users/nghialt1/bong-toon
+ succeeded in 0ms:
+01.png
+02b.png
+03.png
+05b.png
+06b.png
+07.png
+08.png
+09b.png
+10.png
+11.png
+13b.png
+14.png
+15b.png
+16.png
+18b.png
+19.png
+20b.png
+21.png
+22b.png
+23b.png
+24.png
+25b.png
+_doi-08b-23c.png
+done.txt
+
+codex
+Đã lưu ảnh đôi [panel 08 và 23](/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch04/out/_doi-08b-23c.png) bằng công cụ tạo ảnh tích hợp.
+
+Bản tạo lại vẫn chưa đạt hoàn toàn: vòng đỏ ở nửa trái nằm trên cổ tay phải, và chiếc lá ô liu trên ốp điện thoại ở nửa phải không thấy rõ. Vì vậy tôi chưa ghi `ok` vào `done.txt`.
+
+Thư mục `out/` hiện có:
+
+```text
+01.png   02b.png  03.png   05b.png  06b.png  07.png
+08.png   09b.png  10.png   11.png   13b.png  14.png
+15b.png  16.png   18b.png  19.png   20b.png  21.png
+22b.png  23b.png  24.png   25b.png  _doi-08b-23c.png
+done.txt
+```
+tokens used
+56,925
+Đã lưu ảnh đôi [panel 08 và 23](/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch04/out/_doi-08b-23c.png) bằng công cụ tạo ảnh tích hợp.
+
+Bản tạo lại vẫn chưa đạt hoàn toàn: vòng đỏ ở nửa trái nằm trên cổ tay phải, và chiếc lá ô liu trên ốp điện thoại ở nửa phải không thấy rõ. Vì vậy tôi chưa ghi `ok` vào `done.txt`.
+
+Thư mục `out/` hiện có:
+
+```text
+01.png   02b.png  03.png   05b.png  06b.png  07.png
+08.png   09b.png  10.png   11.png   13b.png  14.png
+15b.png  16.png   18b.png  19.png   20b.png  21.png
+22b.png  23b.png  24.png   25b.png  _doi-08b-23c.png
+done.txt
+```

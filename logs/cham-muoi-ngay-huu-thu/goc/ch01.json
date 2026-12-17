@@ -1,0 +1,985 @@
+{
+ "n": 1,
+ "title": "Hưu thư trong tiệc",
+ "hook": "Dòng cuối lá thư của Nhạn: \"Đừng tin chồng nàng.\"",
+ "panels": [
+  {
+   "id": "ch01-p01",
+   "mood": "D",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "wide establishing, slightly high angle over the banquet hall",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "tiec",
+     "position": "bg",
+     "expression": "polite smile"
+    },
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "bg",
+     "expression": "expressionless"
+    }
+   ],
+   "action_en": "a festive banquet in a noble mansion hall at dusk, guests at low tables, at the head table KHUC TIEN in red and BUI DIEN in black sit at opposite ends with a wide empty gap between them",
+   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ngày thứ nhất.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Phủ họ Bùi, kinh thành. Tiệc mừng một năm thành thân.",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "01"
+  },
+  {
+   "id": "ch01-p02",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "medium close-up, slightly low angle",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "tiec",
+     "position": "fg",
+     "expression": "stiff polite smile, eyes sliding sideways"
+    }
+   ],
+   "action_en": "TIEN holds a small wine cup with both hands, smiling for the guests while glancing to her right at the empty space beside her; bamboo spatula and two gold pins in her bun",
+   "background_en": "blurred red lanterns and guests",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khúc Tiên — thợ bồi tranh, vợ Bùi Diễn",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Một năm. Chàng chưa từng ngồi gần ta quá ba thước.",
+     "x": 60,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "02"
+  },
+  {
+   "id": "ch01-p03",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "medium shot from the side, his figure isolated at the far end of the table",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "mid",
+     "expression": "eyes lowered, unreadable"
+    }
+   ],
+   "action_en": "DIEN sits bolt upright at the end of the head table, untouched dishes in front of him, two fingers resting on the table edge, iron tally plaque at his belt",
+   "background_en": "red lantern glow, dark lacquered pillar behind him",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bùi Diễn — Thiếu khanh Đại Lý Tự",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "03"
+  },
+  {
+   "id": "ch01-p04",
+   "mood": "B",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "medium shot, comic angle from behind a pillar",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "fg",
+     "expression": "squinting, measuring"
+    }
+   ],
+   "action_en": "DONG QUA peeks out from behind a red pillar with a steamed bun in his mouth, holding up his thumb and finger to measure the distance between the couple in the background",
+   "background_en": "simple pastel banquet background with small sparkles",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đông Qua — học trò của cha Tiên",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Ba thước hai tấc! Đệ đo rồi!",
+     "x": 40,
+     "y": 86
+    }
+   ],
+   "sfx": [
+    {
+     "text": "ực",
+     "size": "S",
+     "x": 75,
+     "y": 30,
+     "rotate": 10
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "04"
+  },
+  {
+   "id": "ch01-p05",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "medium shot, slightly low angle",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "lao",
+     "version": "default",
+     "position": "fg",
+     "expression": "cold, proud"
+    }
+   ],
+   "action_en": "BUI OLD MADAM stands at the head of the hall leaning on her dragon-head cane, prayer beads moving in her left hand, addressing the guests",
+   "background_en": "red lanterns, guests blurred",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bùi lão phu nhân — mẹ Bùi Diễn",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "lao",
+     "type": "say",
+     "text": "Mười ngày nữa, Thượng cung Hạ tới rước Bến Xuân vào cung mừng thọ Thái hậu.",
+     "x": 45,
+     "y": 82
+    },
+    {
+     "who": "lao",
+     "type": "say",
+     "text": "Trước đó, mời Thôi đại nhân xem giúp.",
+     "x": 55,
+     "y": 92
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "05"
+  },
+  {
+   "id": "ch01-p06",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": "gentle smile while coughing"
+    }
+   ],
+   "action_en": "THOI VAN HAC rises from a guest table, coughing lightly into a white handkerchief, white fox-fur stole around his neck, bronze hand warmer in the other hand",
+   "background_en": "warm lanterns, blurred guests",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Thôi Vân Hạc — giám họa Họa viện, bạn cũ của Diễn",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Tại hạ xin nhìn một lát. Mùa này, cái gì cũng dễ vỡ.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "06"
+  },
+  {
+   "id": "ch01-p07",
+   "mood": "D",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "poster shot, front view of the scroll stand, figures small at the bottom",
+   "group_with": null,
+   "cast": [],
+   "action_en": "two servants unroll the tall scroll painting BEN XUAN on the stand: a small wooden ferry crossing a misty spring river, white pear trees on the banks, pale distant mountains, pale blue wave-pattern silk border; guests lean in",
+   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bến Xuân. Tranh tiên đế ban cho nhà họ Bùi.",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "07"
+  },
+  {
+   "id": "ch01-p08",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "extreme close-up on hands and silk",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": "-"
+    }
+   ],
+   "action_en": "THOI's long pale fingers with faint vermilion stains brush the pale blue wave-pattern silk border, he leans in to smell the paste at the seam; the edge of his white fur stole and celadon sleeve in frame",
+   "background_en": "painted silk surface, soft lantern light",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "08"
+  },
+  {
+   "id": "ch01-p09",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "crop of ch01-p06",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": "calm, regretful"
+    }
+   ],
+   "action_en": "reuse crop of ch01-p06: THOI's face, quiet and sad",
+   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Bức này là giả.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch01-p06",
+    "crop": [
+     15,
+     8,
+     70,
+     58
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch01-p10",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "wide shot, frozen moment",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "tiec",
+     "position": "mid",
+     "expression": "shocked, half rising"
+    },
+    {
+     "id": "lao",
+     "version": "default",
+     "position": "bg",
+     "expression": "stern"
+    }
+   ],
+   "action_en": "the whole hall freezes, guests turn with wide eyes, cups halfway to their mouths, TIEN rising from her seat in her red robe",
+   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "xôn xao",
+     "size": "M",
+     "x": 70,
+     "y": 18,
+     "rotate": -6
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "10"
+  },
+  {
+   "id": "ch01-p11",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "crop of ch01-p05",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "lao",
+     "version": "default",
+     "position": "fg",
+     "expression": "sharp, accusing"
+    }
+   ],
+   "action_en": "reuse crop of ch01-p05: BUI OLD MADAM's sharp face, beads stopped",
+   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "lao",
+     "type": "say",
+     "text": "Tháng trước, ai bồi lại bức tranh này?",
+     "x": 55,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch01-p05",
+    "crop": [
+     10,
+     10,
+     70,
+     55
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch01-p12",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "close-up, slightly high angle, all eyes on her",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "tiec",
+     "position": "fg",
+     "expression": "pale but chin up"
+    }
+   ],
+   "action_en": "TIEN stands alone under the gazes of the hall, hands clenched in her wide red sleeves, chin lifted",
+   "background_en": "blurred guests staring",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Con bồi. Nhưng con bồi bức thật.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "12"
+  },
+  {
+   "id": "ch01-p13",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "medium shot beside the scroll",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "mid",
+     "expression": "apologetic, precise"
+    }
+   ],
+   "action_en": "THOI points with one finger at the silk border of the scroll while speaking softly to the hall, hand warmer tucked in his other arm",
+   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Lụa viền hoa văn sóng nước còn mới tinh. Hồ trộn phèn chua.",
+     "x": 35,
+     "y": 10
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Đúng tay nghề họ Khúc.",
+     "x": 45,
+     "y": 20
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "13"
+  },
+  {
+   "id": "ch01-p14",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "crop of ch01-p12",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "tiec",
+     "position": "fg",
+     "expression": "confused frown"
+    }
+   ],
+   "action_en": "reuse crop of ch01-p12: TIEN's eyes and heavy brows, frowning",
+   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Phèn chua... Ông ta ngửi ra cả phèn chua?",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch01-p12",
+    "crop": [
+     10,
+     5,
+     80,
+     55
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch01-p15",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "low angle, full figure, very tall against the lanterns",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "fg",
+     "expression": "cold, decided"
+    }
+   ],
+   "action_en": "DIEN rises to his full height at the head table, the hall goes silent around him, his shadow long on the floor",
+   "background_en": "red lanterns above, dark pillars",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "15"
+  },
+  {
+   "id": "ch01-p16",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "close-up on hands",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "fg",
+     "expression": "-"
+    }
+   ],
+   "action_en": "DIEN's hand draws a thick folded sheet of cream paper out of his black sleeve with crimson cuff; it is already folded neatly, as if prepared",
+   "background_en": "dark table, lantern glow",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "soạt",
+     "size": "S",
+     "x": 70,
+     "y": 30,
+     "rotate": -8
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "16"
+  },
+  {
+   "id": "ch01-p17",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "extreme close-up from above",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "fg",
+     "expression": "-"
+    }
+   ],
+   "action_en": "a dark green stone seal presses a square red impression at the bottom of a cream sheet covered in illegible brush strokes; next to it an open small round white porcelain box with an indigo lid full of vermilion paste",
+   "background_en": "dark wood table",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Hộp son ấy... là quà cưới ta tự tay làm cho chàng.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [
+    {
+     "text": "cộp",
+     "size": "M",
+     "x": 72,
+     "y": 22,
+     "rotate": 0
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "17"
+  },
+  {
+   "id": "ch01-p18",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "medium shot, low angle",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "fg",
+     "expression": "cold"
+    },
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "bg",
+     "expression": "watching"
+    }
+   ],
+   "action_en": "DIEN holds up the sealed sheet to the hall at arm's length, face like iron; THOI small in the background watching",
+   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Khúc thị trộm ngự vật. Ta viết hưu thư.",
+     "x": 40,
+     "y": 10
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Theo luật, mười ngày sau thư mới thành.",
+     "x": 45,
+     "y": 20
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "18"
+  },
+  {
+   "id": "ch01-p19",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "two-shot, Dien tall on the left, Tien small on the right, empty floor between them",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "mid",
+     "expression": "cold"
+    },
+    {
+     "id": "tien",
+     "version": "tiec",
+     "position": "mid",
+     "expression": "stunned"
+    }
+   ],
+   "action_en": "DIEN speaks down to TIEN across the gap; TIEN stares up at him, one hand at her chest",
+   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Mười ngày này, nàng ở Tây viện.",
+     "x": 28,
+     "y": 10
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Ngày thứ mười, ta tự giao nàng cho quan.",
+     "x": 30,
+     "y": 20
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "19"
+  },
+  {
+   "id": "ch01-p20",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "crop of ch01-p19",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "tiec",
+     "position": "fg",
+     "expression": "hurt, trembling lip"
+    }
+   ],
+   "action_en": "reuse crop of ch01-p19: TIEN looking up, eyes glistening",
+   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Một năm. Chàng không hỏi thiếp lấy một câu?",
+     "x": 70,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch01-p19",
+    "crop": [
+     45,
+     15,
+     55,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch01-p21",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "warm red-gold lantern light",
+   "shot": "close-up profile, he turns away",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "fg",
+     "expression": "eyes lowered, jaw tight"
+    }
+   ],
+   "action_en": "DIEN turns his face away from her, profile half in shadow, the scar on his left eyebrow catching the lantern light",
+   "background_en": "dark hall, one red lantern",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Không cần hỏi.",
+     "x": 40,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "21"
+  },
+  {
+   "id": "ch01-p22",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "indigo night with a warm oil lamp",
+   "shot": "medium shot inside the room at night",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "tiec",
+     "position": "mid",
+     "expression": "numb, smoothing paper"
+    },
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "bg",
+     "expression": "worried, holding a letter"
+    }
+   ],
+   "action_en": "night; TIEN in her red robe, gold hairpins removed and lying on the table, kneels at her workbench smoothing a crumpled cream sheet flat with both palms; DONG QUA at the door holding up a folded pale green letter",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Sư tỷ, có thư! Lại là người mùi lê!",
+     "x": 78,
+     "y": 80
+    },
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Thơm như cây lê bên viện đại nhân.",
+     "x": 72,
+     "y": 91
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "22"
+  },
+  {
+   "id": "ch01-p23",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "indigo night with a warm oil lamp",
+   "shot": "extreme close-up of the letter in her hands",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "tiec",
+     "position": "fg",
+     "expression": "-"
+    }
+   ],
+   "action_en": "TIEN's indigo-stained fingertips open a pale green letter with a small red wax seal of a flying wild goose; only illegible brush lines inside",
+   "background_en": "lamp glow on the workbench",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "nhan",
+     "type": "narr",
+     "text": "“Ta đã nghe chuyện trong tiệc. Ta tin nàng.”",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "nhan",
+     "type": "narr",
+     "text": "“Bức thật vẫn ở kinh thành. Mười ngày đủ để tìm nó.”",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "23"
+  },
+  {
+   "id": "ch01-p24",
+   "mood": "C",
+   "place": "tay-vien",
+   "scene_tint": "pale moonlight blue with white pear blossoms",
+   "shot": "over-the-shoulder from inside, through the open lattice window",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "tiec",
+     "position": "fg",
+     "expression": "sad, guarded"
+    },
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "bg",
+     "expression": "still, looking up at her window"
+    }
+   ],
+   "action_en": "TIEN at the window; across the moonlit courtyard DIEN stands alone under a white blossoming pear tree, looking toward her window; petals falling",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Một năm nay, người duy nhất chịu nói chuyện với ta là một lá thư.",
+     "x": 40,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "24"
+  },
+  {
+   "id": "ch01-p25",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "indigo night with a warm oil lamp",
+   "shot": "crop of ch01-p23",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "tiec",
+     "position": "fg",
+     "expression": "-"
+    }
+   ],
+   "action_en": "reuse crop of ch01-p23: the bottom lines of the letter and her fingers",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "nhan",
+     "type": "narr",
+     "text": "Dòng cuối: “Đừng tin chồng nàng.”",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch01-p23",
+    "crop": [
+     10,
+     40,
+     80,
+     55
+    ]
+   },
+   "image": null
+  }
+ ]
+}

@@ -1,0 +1,754 @@
+OpenAI Codex v0.165.0-alpha.1.2
+--------
+workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v1
+model: gpt-6.1-terra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a27d8e-657e-7650-805b-acbd69ac07a9
+--------
+user
+Bạn là người đọc lần đầu, không biết gì về truyện. Chỉ đọc kichban.txt theo thứ tự (trong ngoặc là mô tả tranh bạn nhìn thấy, narr = lời dẫn, nhan/narr = chữ trong thư).  Mỗi khi khựng lại (không biết ai nói, ai là ai, chuyện gì vừa xảy ra, từ lạ, luật khó hiểu), ghi "[chương.khung] chỗ khựng → câu sửa". Tối đa 15 dòng, rồi dòng cuối: DIEM de_hieu=x/10. Không sửa file nào.
+
+codex
+Tôi sẽ đọc hướng dẫn và kịch bản theo thứ tự, ghi lại những chỗ có thể làm người đọc lần đầu khựng lại.
+exec
+/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v1
+ exited 1 in 0ms:
+cat: docs/README.md: No such file or directory
+
+exec
+/bin/zsh -lc "rg --files -g 'kichban.txt' -g 'README.md' -g 'AGENTS.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v1
+ succeeded in 0ms:
+kichban.txt
+
+exec
+/bin/zsh -lc 'cat kichban.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v1
+ succeeded in 0ms:
+=== CH 1 Hưu thư trong tiệc
+[1.1] (a festive banquet in a noble mansion hall at dusk, guests at low tables, at the head table)
+  -/narr: Ngày thứ nhất.
+  -/narr: Phủ họ Bùi, kinh thành. Tiệc mừng một năm thành thân.
+[1.2] (TIEN holds a small wine cup with both hands, smiling for the guests while glancing to her )
+  -/narr: Khúc Tiên — thợ bồi tranh, vợ Bùi Diễn
+  tien/inner: Một năm thành thân. Chàng chưa từng ngồi gần ta hơn ba thước.
+[1.3] (DIEN sits bolt upright at the end of the head table, untouched dishes in front of him, two)
+  -/narr: Bùi Diễn — Thiếu khanh Đại Lý Tự
+[1.4] (DONG QUA peeks out from behind a red pillar with a steamed bun in his mouth, holding up hi)
+  -/narr: Đông Qua — học trò của cha Tiên
+  dongqua/say: Ba thước hai tấc! Đệ đo rồi!
+[1.5] (BUI OLD MADAM stands at the head of the hall leaning on her dragon-head cane, prayer beads)
+  -/narr: Bùi lão phu nhân — mẹ Bùi Diễn
+  lao/say: Chín ngày nữa, Thượng cung Hạ tới rước Bến Xuân vào cung mừng thọ Thái hậu.
+  lao/say: Theo lệ, ngự vật phải qua giám họa xem trước. Mời Thôi đại nhân.
+[1.6] (THOI VAN HAC rises from a guest table, coughing lightly into a white handkerchief, white f)
+  -/narr: Thôi Vân Hạc — giám họa Họa viện, bạn cũ của Diễn
+  hac/say: Tại hạ xin nhìn một lát. Mùa này, cái gì cũng dễ vỡ.
+[1.7] (PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on )
+  -/narr: Bến Xuân. Tranh tiên đế ban cho nhà họ Bùi.
+[1.8] (THOI's long pale fingers with faint vermilion stains brush the pale blue wave-pattern silk)
+[1.9] (reuse crop of ch01-p06: THOI's face, quiet and sad)
+  hac/say: Bức này là giả.
+[1.10] (the whole hall freezes, guests turn with wide eyes, cups halfway to their mouths, TIEN ris)
+[1.11] (reuse crop of ch01-p05: BUI OLD MADAM's sharp face, beads stopped)
+  lao/say: Hai tháng trước, ai bồi lại bức tranh này?
+[1.12] (TIEN stands alone under the gazes of the hall, hands clenched in her wide red sleeves, chi)
+  tien/say: Con bồi. Nhưng con bồi bức thật.
+[1.13] (THOI points with one finger at the silk border of the scroll while speaking softly to the )
+  hac/say: Lụa viền sóng nước còn mới tinh. Hồ trộn phèn chua.
+  hac/say: Đúng tay nghề họ Khúc.
+[1.14] (reuse crop of ch01-p12: TIEN's eyes and heavy brows, frowning)
+  tien/inner: Phèn chua... Ông ta ngửi ra cả phèn chua?
+[1.15] (LUC, a stern capital-prefecture official in his forties with a thin moustache, dark blue o)
+  -/narr: Lục Thiếu doãn — quan phủ Kinh Triệu
+  kinhtrieu/say: Chưa ai buộc tội nàng trộm. Nhưng người bồi tranh phải về phủ Kinh Triệu tra hỏi.
+  kinhtrieu/say: Người đâu, đưa Khúc thị đi.
+[1.16] (DIEN's hand draws a thick folded sheet of cream paper out of his black sleeve with crimson)
+[1.17] (a dark green stone seal presses a square red impression at the bottom of a cream sheet cov)
+  tien/inner: Hộp son ấy... là quà cưới ta tự tay làm cho chàng.
+[1.18] (DIEN holds up the sealed sheet to the hall at arm's length, face like iron; THOI small in )
+  dien/say: Khúc thị, ta hưu nàng.
+  dien/say: Theo luật, vợ chờ hưu do chồng giữ.
+  dien/say: Không ai được đưa nàng đi.
+[1.19] (LUC, a stern capital-prefecture official in his forties with a thin moustache, dark blue o)
+  kinhtrieu/say: ...Đúng luật.
+  kinhtrieu/say: Giờ Dậu ngày thứ mười, hưu thư thành. Bản quan sẽ quay lại.
+[1.20] (DIEN speaks down to TIEN across the gap; TIEN stares up at him, one hand at her chest)
+  dien/say: Mười ngày này, nàng ở Tây viện.
+  tien/say: Một năm. Chàng không hỏi thiếp lấy một câu?
+[1.21] (DIEN turns his face away from her, profile half in shadow, the scar on his left eyebrow ca)
+  dien/say: Không cần hỏi.
+[1.22] (night; TIEN in her red robe, gold hairpins removed and lying on the table, kneels at her w)
+  -/narr: Đêm, Tây viện.
+  dongqua/say: Sư tỷ, có thư! Lại là người mùi lê!
+  dongqua/say: Thơm như cây lê bên viện đại nhân.
+[1.23] (TIEN's indigo-stained fingertips open a pale green letter with a small red wax seal of a f)
+  nhan/narr: “Ta đã nghe chuyện trong tiệc. Ta tin nàng.”
+  nhan/narr: “Bức thật vẫn ở kinh thành. Mười ngày đủ để tìm nó.”
+[1.24] (TIEN at the window; across the moonlit courtyard DIEN stands alone under a white blossomin)
+  tien/inner: Một năm nay, chỉ có Nhạn chịu nghe ta nói.
+[1.25] (reuse crop of ch01-p23: the bottom lines of the letter and her fingers)
+  nhan/narr: Dòng cuối: “Đừng tin chồng nàng.”
+=== CH 2 Mùi lê
+[2.1] (TIEN and DONG QUA slip out through a small back gate that stands ajar; a guard in a plain )
+  -/narr: Ngày thứ hai.
+[2.2] (comic close-up: the guard, a young soldier in a plain grey tunic slumped on a stool with a)
+[2.3] (an elegant compound with a moon gate, long galleries and racks of scrolls glimpsed inside;)
+  -/narr: Họa viện, nơi triều đình giám định tranh.
+[2.4] (THOI sits behind his desk with seal stones and a celadon bowl; he half rises with a warm s)
+  hac/say: Phu nhân tới tìm tại hạ, không sợ người ta dị nghị sao?
+  tien/say: Ta chỉ sợ mang tiếng trộm.
+[2.5] (TIEN leans forward with both hands flat on the desk)
+  tien/say: Lớp ngoài ta bồi, đúng là mới. Còn lõi tranh, ông đã nhìn kỹ chưa?
+[2.6] (THOI lifts the lid of a small celadon bowl holding a steamed pear in syrup and sips; DONG )
+  hac/say: Lõi lụa cũng mới. Lụa ba mươi năm không trắng thế.
+  dongqua/say: Thơm quá...
+  hac/say: Thuốc ho thôi, tiểu huynh đệ.
+[2.7] (THOI stands by the moon window with his hand warmer, looking out at the galleries where yo)
+  hac/say: Phu nhân đừng phí công. Cả Họa viện đều là học trò tại hạ.
+  hac/say: Lời giám họa đã nói, không ai sửa.
+[2.8] (reuse crop of ch02-p05: TIEN's eyes, wet but stubborn)
+  tien/inner: Lụa mới? Không thể. Ta chạm vào nó suốt một đêm.
+[2.9] (THOI holds out a clean white handkerchief to TIEN; she does not take it yet)
+  hac/say: Tại hạ quen Diễn đệ mười năm. Hắn không nghe ai đâu.
+  hac/say: Hai năm trước, hắn xử chém em trai tại hạ.
+[2.10] (reuse crop of ch02-p04: TIEN standing, startled)
+  tien/say: Vậy mà ông vẫn tới dự tiệc nhà chàng?
+[2.11] (THOI smiles faintly, eyes lowered, his vermilion-stained fingertips resting on the bronze )
+  hac/say: Luật là luật. Tại hạ không trách.
+  hac/say: Nếu có kẻ đem tranh thật đi cầm, chỉ hiệu Vạn Bảo dám nhận.
+[2.12] (TIEN's indigo-stained fingers fold THOI's clean white handkerchief and tuck it into her in)
+[2.13] (DIEN sits on a low stool in TIEN's workshop room, far too tall for it, arms crossed, waiti)
+  -/narr: Chiều, Tây viện.
+[2.14] (TIEN stops in the doorway; DIEN stands up from the stool, towering over her)
+  dien/say: Nàng tới Họa viện.
+  tien/say: Chàng cho người theo thiếp?
+[2.15] (DIEN looks down at her, jaw set)
+  dien/say: Từ nay ra ngoài, đi cửa chính.
+  tien/say: Chàng sợ thiếp trốn?
+  dien/say: Sợ.
+[2.16] (as DIEN turns to leave, a small brown paper packet of sugared red hawthorn berries slips o)
+  dongqua/say: ...Kẹo táo gai?
+[2.17] (reuse crop of ch02-p15: DIEN's stiff face, ears faintly red)
+  dien/say: Của lính gác.
+[2.18] (two months earlier at night: TIEN bends over the long workbench mounting the BEN XUAN scro)
+  -/narr: Hai tháng trước, đêm bồi Bến Xuân. Bùi Diễn cầm đèn suốt đêm, không nói một câu.
+[2.19] (TIEN's indigo-stained hand smooths a backing sheet; above it DIEN's large hand with a crim)
+[2.20] (wedding night by red candles: TIEN in red holds out a small round white porcelain box with)
+  tien/say: Son ấn thiếp tự làm, trộn dầu với ngải. Ngâm nước cũng không phai.
+[2.21] (TIEN writes a few strokes on a tiny scrap of paper and tucks it into the knot of her low b)
+  dongqua/say: Tóc sư tỷ đúng là cái hộp.
+  tien/say: Giấy vụn cũng có lúc dùng.
+[2.22] (a pale green letter with a red flying-goose wax seal lies open on the workbench beside the)
+  nhan/narr: “Đêm trước tiệc, có người vào từ đường. Hỏi Đông Qua.”
+[2.23] (reuse crop of ch02-p20: TIEN turning to look at DONG QUA)
+  tien/say: Đông Qua. Đêm trước tiệc, đệ thấy gì?
+[2.24] (DONG QUA sweats, bun clutched to his chest, eyes darting)
+  dongqua/say: Đệ thấy... đại nhân ôm một cuộn tranh ra khỏi từ đường.
+=== CH 3 Hiệu cầm đồ Vạn Bảo
+[3.1] (TIEN walks briskly down a busy street with DONG QUA trotting beside her; some distance beh)
+  -/narr: Ngày thứ ba.
+  tien/inner: Đi cửa chính. Kèm thêm một cái đuôi.
+[3.2] (the young soldier in a grey tunic suddenly pretends to study a vendor's paper fans very se)
+[3.3] (TIEN and DONG QUA stand small before a very tall dark pawnshop counter with wooden bars; a)
+  -/narr: Hiệu cầm đồ Vạn Bảo.
+[3.4] (the PAWNSHOP OWNER, a fat middle-aged man in a brown silk cap with one gold front tooth an)
+  chuhieu/say: Ngự vật? Phu nhân muốn tiểu điếm bị chém cả nhà à?
+[3.5] (TIEN looks straight up at the PAWNSHOP OWNER (fat man in a brown silk cap) behind the bars)
+  tien/say: Ta chỉ hỏi gần đây có ai mang tranh tới cầm không.
+  chuhieu/say: Không có. Mời về.
+[3.6] (a tiny scrap of pale blue silk with a woven wave pattern is caught in a crack of the dark )
+[3.7] (TIEN's indigo-stained fingers pinch the pale blue wave-pattern silk scrap up to the light;)
+  tien/inner: Lụa viền sóng nước. Đúng loại lụa ta cắt cho Bến Xuân.
+[3.8] (reuse crop of ch03-p04: the PAWNSHOP OWNER sweating, smile frozen)
+  chuhieu/say: Cái... cái đó gió thổi vào!
+[3.9] (TIEN kneels at a low desk copying a sutra with a brush; BUI OLD MADAM stands over her lean)
+  -/narr: Chiều, chính sảnh.
+  lao/say: Ra khỏi phủ hai ngày liền. Chép kinh cho tĩnh tâm.
+[3.10] (BUI OLD MADAM looks down sharply)
+  lao/say: Chính cô xin bồi bức tranh đó. Ai xui cô?
+[3.11] (TIEN's brush stops mid-stroke over the sutra paper, a drop of ink about to fall)
+  tien/say: Một người bạn.
+[3.12] (reuse crop of ch03-p09: BUI OLD MADAM clicking her prayer beads fast)
+  lao/say: Bạn? Nhà họ Bùi không cho đàn bà kết bạn ngoài phủ.
+[3.13] (TIEN stands in front of DIEN's desk piled with case files tied in red string; he looks up )
+  tien/say: Cho thiếp bóc lớp trong của Bến Xuân.
+  dien/say: Lý do.
+[3.14] (TIEN speaks fast, eyes bright)
+  tien/say: Cha thiếp bồi nó mười lăm năm trước, giấu một mảnh giấy ở lớp trong cùng.
+  tien/say: Cha dặn: ai bảo tranh giả, cứ bóc ra.
+[3.15] (faded memory fifteen years ago in a palace workroom: KHUC MAC, a lean middle-aged mounting)
+  -/narr: Mười lăm năm trước, trong cung. Có một nữ quan đứng xem.
+[3.16] (DIEN sets down his brush)
+  dien/say: Bóc ngự vật là tội chết.
+  dien/say: Trừ khi người trong cung cho phép.
+[3.17] (DIEN stands; the desk between them)
+  dien/say: Người viết thư cho nàng, nàng đã gặp chưa?
+  tien/say: Chưa.
+  dien/say: Vậy đừng tin.
+[3.18] (reuse crop of ch03-p16: TIEN's face, bitter)
+  tien/say: Thiếp cũng chưa từng hiểu chàng, mà vẫn lấy chàng.
+[3.19] (DIEN alone at his desk after she leaves, two fingers tapping slowly on the wood, the door )
+[3.20] (TIEN writes a letter by lamplight at her workbench, her cheek resting on her other hand)
+  tien/narr: “Nhạn huynh, đêm nào ta cũng vuốt lại tờ hưu thư. Ta vốn không chịu được giấy nhàu.”
+[3.21] (at the back gate at dusk TIEN hands a folded letter to the OLD PAPER SELLER, a bent old ma)
+  -/narr: Cửa sau. Lão bán giấy đưa thư, gia nhân Phúc cầm đèn.
+  laogiay/say: Thư của phu nhân đây. Người ấy cũng vừa gửi.
+[3.22] (THOI appears in the lane holding a small lantern, fur stole around his neck; TIEN turns wi)
+  hac/say: Phu nhân. Tại hạ tới thăm Diễn đệ, đi lạc ra cửa sau.
+  tien/say: Thôi đại nhân.
+[3.23] (TIEN opens the letter with the red goose seal; in the background THOI walks away down the )
+[3.24] (reuse crop of ch03-p22: the opened letter in her hands)
+  nhan/narr: “Muốn biết ai lấy tranh, mở ngăn kéo thứ ba trong thư phòng chồng nàng.”
+=== CH 4 Ngăn kéo thứ ba
+[4.1] (DIEN in his crimson official robe and black winged official hat strides out of the pear-tr)
+  -/narr: Ngày thứ tư. Bùi Diễn lên Đại Lý Tự.
+[4.2] (DONG QUA crouches at the courtyard entrance as lookout, cupping his hands to his mouth; TI)
+  dongqua/say: Có người tới, đệ kêu "meo" nhé!
+  tien/say: Đệ kêu meo nghe như bò rống.
+[4.3] (TIEN slips into the dim study and slides the door shut behind her; light falls in thin str)
+[4.4] (TIEN's indigo-stained hand pulls open the third small brass-handled drawer of a dark wood )
+[4.5] (inside the drawer: neat stacks of letters tied with red string, each sheet covered in dens)
+[4.6] (TIEN holds up a sheet, her eyes racing over it, lips parted)
+  tien/inner: Thư của ta... chép lại từng chữ.
+[4.7] (TIEN holds two bundles side by side: copies of her own letters and copies of letters with )
+  tien/inner: Cả thư của Nhạn. Toàn nét chữ của chàng. Từ một tháng trước.
+[4.8] (under the letters lies an open case file tied with red string: old land deeds covered in i)
+  tien/inner: Dấu con nhạn... trên văn tự của một vụ án?
+[4.9] (reuse crop of ch04-p05: one copied letter, close)
+  tien/narr: Thư nàng viết: “…hồ trộn phèn chua, lụa viền hoa văn sóng nước…”
+[4.10] (at the bottom of the drawer lies a thick folded document sealed across the fold with a red)
+  tien/inner: Niêm phong, gửi Đại Lý Tự Khanh. Thư của quan, mở ra là có tội.
+[4.11] (DONG QUA outside, wide-eyed, makes a very loud, very bad cat noise toward the study)
+  dongqua/shout: Meo! Meooo!
+[4.12] (the door slides open: DIEN in his crimson official robe stands in the doorway, backlit; TI)
+[4.13] (TIEN holds the bundle of copied letters up toward DIEN)
+  tien/say: Chàng đọc thư của thiếp một tháng nay.
+  dien/say: Phải.
+[4.14] (DIEN takes off his official hat and sets it down without looking away)
+  tien/say: Vì sao?
+  dien/say: Dấu nhạn trên thư nàng, ta gặp trên văn tự giả.
+[4.15] (reuse crop of ch04-p12: TIEN, voice shaking)
+  tien/say: Chàng muốn thiếp nghi người duy nhất tử tế với thiếp?
+[4.16] (DIEN stands straight across the desk from TIEN)
+  dien/say: Đừng kể chuyện này cho Nhạn.
+  tien/say: Đêm trước tiệc, chàng ôm Bến Xuân ra khỏi từ đường.
+  dien/say: Phải. Ta mang về xem.
+[4.17] (reuse crop of ch04-p11: DIEN's face in the doorway light)
+  tien/say: Chàng định đuổi thiếp từ trước tiệc?
+  dien/say: Ta đã viết sẵn hưu thư từ trước.
+[4.18] (TIEN's fingers loosen and the copied letters slide out of her hand, sheets fanning down th)
+[4.19] (TIEN walks out past DIEN, her shoulder brushing his arm; he turns his head after her)
+  dien/say: Khúc Tiên.
+[4.20] (reuse crop of ch04-p18: DIEN looking after her)
+  dien/say: Đừng viết cho hắn.
+  tien/say: Thiếp viết cho ai, chàng cũng đọc cả mà.
+[4.21] (TIEN stands alone under the old white pear tree, shoulders shaking, petals falling around )
+[4.22] (TIEN writes a letter by lamplight, pressing the brush hard)
+  tien/narr: “Nhạn huynh, chàng nói dấu nhạn của huynh có trên văn tự giả.”
+  tien/narr: “Ta không tin. Ta muốn gặp huynh.”
+[4.23] (at the back gate at dusk TIEN presses a folded letter into the hands of the OLD PAPER SELL)
+[4.24] (DONG QUA bursts through the sliding door, out of breath, no bun in his hands for once)
+  -/narr: Canh năm.
+  dongqua/shout: Sư tỷ! Sư tỷ!
+[4.25] (DONG QUA grips the door frame)
+  dongqua/say: Lão bán giấy... người ta vớt được dưới sông. Chết rồi!
+=== CH 5 Lớp giấy thứ hai
+[5.1] (a riverbank under an arched stone bridge in mist; constables hold back onlookers; far off )
+  -/narr: Ngày thứ năm, sáng sớm. Bờ sông dưới cầu đá.
+[5.2] (DIEN crouches by the straw-covered shape, examining a muddy straw sandal; a CONSTABLE in a)
+  linh/say: Bẩm đại nhân, lão chết khoảng giờ Hợi đêm qua.
+  dien/say: Giỏ thư của lão đâu?
+  linh/say: Không thấy, bẩm.
+[5.3] (PHUC, a thin middle-aged house servant in a plain grey servant tunic with a small mole on )
+  phuc/say: Tối qua tiểu nhân theo lão tới am Tịnh Thủy. Lão về nhà yên ổn.
+[5.4] (TIEN and DONG QUA stand among onlookers; two townswomen whisper behind their hands next to)
+  khach/say: Nghe nói lão đưa thư cho phu nhân nhà họ Bùi.
+  khach/say: Thế mà Bùi đại nhân lại tự xử án này.
+[5.5] (TIEN stares toward the riverbank, cold mist on her face)
+  tien/inner: Thư ta viết chiều qua, chỉ hai người được đọc.
+  tien/inner: Chàng. Và Nhạn.
+[5.6] (reuse crop of ch05-p02: DIEN lifting his eyes toward the crowd)
+[5.7] (TIEN sits by the open lattice window looking at the empty windowsill where letters used to)
+  -/narr: Không còn ai mang thư. Nhạn im lặng.
+[5.8] (BUI OLD MADAM at a table with open account books and an abacus slaps a ledger down; TIEN k)
+  lao/say: Nhà này còn nợ ba nghìn lượng. Đúng lúc ấy cô làm mất ngự vật!
+[5.9] (TIEN looks up; the madam turns her face away, fingers on her beads)
+  tien/say: Nợ? Con chưa từng nghe.
+  lao/say: Diễn bán gần hết ruộng rồi. Nó không nói với ai.
+[5.10] (reuse crop of ch05-p08: TIEN's face, doubt)
+  tien/inner: Ba nghìn lượng... Một bức ngự vật đáng bao nhiêu?
+[5.11] (THOI sits across from TIEN at her workbench, hand warmer in his lap, speaking gently)
+  hac/say: Tại hạ nghe chuyện lão bán giấy. Phu nhân đừng ở một mình.
+  hac/say: Tại hạ sẽ tới Vạn Bảo hỏi lại.
+  tien/say: Đa tạ Thôi đại nhân.
+[5.12] (alone at night, TIEN unfolds the crumpled cream divorce letter on her workbench next to a )
+  tien/inner: Đêm nào cũng vuốt, nó vẫn nhàu. Làm ẩm mới phẳng được.
+[5.13] (TIEN brushes a fine film of water over the creased cream sheet to relax the paper, the red)
+[5.14] (the damp corner of the cream sheet lifts and splits into two distinct thin layers)
+  tien/inner: Hai lớp?
+[5.15] (TIEN pulls the long flat bamboo spatula out of her bun in one smooth motion, a strand of h)
+[5.16] (the bamboo spatula slides between the two layers of the cream sheet, peeling a thin transl)
+[5.17] (a thin translucent inner sheet held up against the lamp shows a few short lines of fine, c)
+  -/narr: Lớp trong, nét chữ Bùi Diễn:
+  dien/narr: “Ta tin nàng.”
+[5.18] (TIEN stares at the thin sheet, one tear sliding down)
+  tien/inner: “Ta tin nàng.” Nhạn cũng viết đúng câu ấy.
+[5.19] (TIEN presses the thin sheet to her chest and turns toward the window that faces the pear-t)
+  tien/inner: Thư Nhạn, chàng chép tay từng lá. Giờ lại cùng một câu.
+  tien/inner: Chàng là... Nhạn?
+[5.20] (TIEN runs along the covered walkway toward the study, skirt flying, the thin sheet in her )
+[5.21] (THOI hurries in through the courtyard gate with a lantern and a folded paper, coughing int)
+  hac/say: Phu nhân! Tại hạ vừa từ Vạn Bảo về.
+[5.22] (THOI holds out the folded paper to TIEN under the pear tree)
+  hac/say: Chủ hiệu chịu khai rồi. Người mang Bến Xuân tới cầm để lại tờ này.
+[5.23] (a narrow yellowish pawn ticket with illegible brush strokes unfolds in THOI's pale fingers)
+[5.24] (reuse crop of ch05-p22: the red seal on the pawn ticket, very close)
+  hac/say: Ấn riêng của Bùi Diễn.
+=== CH 6 Con dấu
+[6.1] (morning: THOI holds the narrow yellow pawn ticket flat on TIEN's workbench with two vermil)
+  -/narr: Ngày thứ sáu. Thôi Vân Hạc mang tờ cầm đồ tới so ấn.
+[6.2] (two square red seal impressions side by side, one on the cream divorce letter and one on t)
+[6.3] (THOI folds the yellow pawn ticket and slides it into his celadon sleeve, coughing lightly )
+  hac/say: Tại hạ phải giữ nó, để trình Thượng cung.
+[6.4] (TIEN alone before the very tall pawnshop counter, the young soldier in a grey tunic waitin)
+  -/narr: Vạn Bảo, lần thứ hai.
+  chuhieu/say: Người cầm tranh? Một vị quan rất cao.
+  chuhieu/say: Lông mày trái có vết sẹo.
+[6.5] (TIEN walks back alone down the busy street, small among the crowd, pear petals blowing pas)
+[6.6] (TIEN slams her palm down on DIEN's desk among the case files tied in red string; DIEN look)
+  tien/say: Chủ hiệu Vạn Bảo tả đúng vết sẹo của chàng.
+[6.7] (DIEN looks at the pawn ticket, then up at her)
+  dien/say: Không phải ta.
+[6.8] (TIEN and DIEN face each other across the desk)
+  tien/say: Ấn của chàng.
+  dien/say: Ấn giả được.
+  tien/say: Chữ cũng giả được. Lòng người cũng vậy.
+[6.9] (reuse crop of ch06-p05: DIEN, low voice)
+  dien/say: Ta chỉ đóng ấn bằng hộp son nàng làm.
+[6.10] (TIEN holds up the thin translucent inner layer between two fingers toward DIEN)
+  tien/say: Còn câu này? Chàng thật sự tin thiếp sao?
+  dien/say: Đợi ta bốn ngày.
+[6.11] (reuse crop of ch06-p06: DIEN, lips pressed, unable to answer)
+[6.12] (two guards in grey tunics slide a heavy wooden bar across the small back gate and hang a b)
+  -/narr: Chiều hôm ấy, cửa sau bị khóa. Tiên không được ra khỏi phủ nữa.
+[6.13] (TIEN storming down the walkway nearly collides with BUI OLD MADAM, who strikes her dragon-)
+  tien/say: Mẫu thân, chàng bán Bến Xuân trả nợ.
+[6.14] (BUI OLD MADAM glares down, beads wrapped tight around her fist)
+  lao/shout: Câm miệng. Con ta không bán tổ tiên.
+[6.15] (THOI spreads a rough hand-drawn map of the river docks on TIEN's workbench, pointing with )
+  hac/say: Chủ hiệu đã chuyển tranh ra kho Bến Tây.
+  hac/say: Đêm thứ tám, thuyền chở nó đi phương nam.
+[6.16] (THOI looks at her earnestly, handkerchief at his lips)
+  hac/say: Muốn lấy lại, chỉ có đêm ấy. Tại hạ sẽ đưa phu nhân ra.
+[6.17] (reuse crop of ch06-p16: TIEN, decided)
+  tien/say: Đông Qua, đi theo chàng. Xem chàng gặp ai.
+[6.18] (DONG QUA tails DIEN down the street wearing an upside-down bamboo basket over his head wit)
+  dongqua/say: Đệ là cái giỏ. Đệ là cái giỏ...
+[6.19] (DIEN stops without turning and holds a small brown paper packet of sugared hawthorns back )
+[6.20] (DONG QUA has lifted the bamboo basket off his head, cheeks stuffed with sugared hawthorns,)
+  dongqua/say: Đại nhân đừng giận! Thôi đại nhân chỉ định đưa sư tỷ ra Bến Tây thôi!
+[6.21] (DIEN stands under the pear tree in the dark, blocking the stone path as TIEN walks back fr)
+  dien/say: Đêm thứ tám, đừng tới Bến Tây.
+  tien/say: Đông Qua nói rồi sao?
+[6.22] (DIEN steps closer, moonlight on his scarred brow)
+  dien/say: Bến Tây không an toàn.
+  tien/say: Hay chàng sợ thiếp tìm ra bức thật?
+[6.23] (TIEN looks up at him, eyes shining)
+  tien/say: Cho thiếp một lý do để tin chàng. Một thôi.
+[6.24] (a long silent moment: the two stand apart under the blossoming pear tree, petals falling b)
+[6.25] (TIEN at her lamp holds the thin inner layer in her left hand and the yellow pawn ticket in)
+  tien/inner: Tin chồng... hay tin người duy nhất đang giúp ta?
+=== CH 7 Tờ tự thú
+[7.1] (the pear-tree courtyard in heavy spring rain, petals beaten onto wet stones, water streami)
+  -/narr: Ngày thứ bảy. Mưa.
+[7.2] (TIEN picks up a small packet of sugared hawthorns wrapped in oiled paper from the outer wi)
+  tien/say: Đông Qua, kẹo đệ để quên này.
+[7.3] (reuse crop of ch07-p02: TIEN looking down at the candy packet)
+[7.4] (DONG QUA leans in with a hand beside his mouth, whispering a secret)
+  dongqua/say: Kẹo đó không phải của đệ! Đêm nào cũng có!
+  dongqua/say: Lính gác giả ngủ ở cửa sau... cũng do đại nhân dặn.
+[7.5] (TIEN stands very still, the candy packet in her palm, rain sounds behind)
+  tien/inner: Chàng mở cửa cho ta đi. Lão bán giấy chết, chàng mới khóa.
+[7.6] (DONG QUA sets a small lidded celadon bowl on the workbench in front of TIEN with great cer)
+  dongqua/say: Diêm Vương sai mang lê chưng đường phèn cho sư tỷ!
+  dongqua/say: Đệ không ăn vụng. Đệ thử độc.
+[7.7] (TIEN lifts the lid of the celadon bowl; sweet steam from a steamed pear in clear syrup cur)
+  tien/inner: Mùi này... mùi thư Nhạn.
+[7.8] (BUI OLD MADAM kneels before a small Buddha shrine with incense, beads in her fingers; TIEN)
+  -/narr: Phòng lão phu nhân.
+  lao/say: Ta không bênh cô. Ta chỉ không muốn cô hiểu sai con ta.
+[7.9] (BUI OLD MADAM's profile in incense smoke, beads still)
+  lao/say: Một năm trước, nó quỳ ba ngày ngoài cửa này xin cưới con gái nhà thợ.
+[7.10] (reuse crop of ch07-p07: TIEN at the door, shocked)
+[7.11] (BUI OLD MADAM looks up at an old portrait of a stern bearded man on the wall; a long tear )
+  lao/say: Hỏi vì sao, nó không nói. Nó giống cha nó, thà chịu tội chứ không giải thích.
+[7.12] (THOI sits at TIEN's workbench with his own small celadon bowl of steamed pear, rain outsid)
+  hac/say: Đêm mai, giờ Tý. Tại hạ chờ dưới tường phía bắc, có thuyền sẵn.
+[7.13] (THOI's pale vermilion-tipped hand smooths a crumpled scrap of paper flat on the workbench )
+  hac/say: Giấy nhàu thế này, phu nhân nhìn hẳn khó chịu.
+[7.14] (reuse crop of ch07-p11: TIEN smiling faintly)
+  tien/say: Thôi đại nhân tinh ý thật.
+[7.15] (THOI pauses at the door with his umbrella and looks back at her over his white fur stole w)
+[7.16] (the rain has stopped; DIEN stands under the dripping pear tree, robe darkened with water; )
+  -/narr: Đêm. Mưa tạnh.
+[7.17] (DIEN has come to stand below her window; she leans on the sill, their faces closer than ev)
+  tien/say: Nếu thiếp hỏi, chàng có nói thật không?
+  dien/say: Có.
+[7.18] (reuse crop of ch07-p16: TIEN searching his face)
+  tien/say: Đêm lão bán giấy chết, chàng ở đâu?
+  dien/say: Am Tịnh Thủy. Chờ người tới nhận thư nàng.
+[7.19] (DIEN looks up at her, a drop of rain sliding from his hair)
+  tien/say: Chàng có bán tranh không?
+  dien/say: Không. Đêm mai, nàng ở yên trong phủ.
+  tien/say: ...Thiếp không đi đâu cả.
+[7.20] (TIEN at the window looks away to the side; the tip of her ear turns bright red under the l)
+[7.21] (reuse crop of ch07-p18: DIEN looking up at her, the corner of his mouth almost moving)
+  dien/say: ...Ừ.
+[7.22] (two guards in grey tunics chat by a lantern at the back gate; DONG QUA hides behind a big )
+  linh/say: Đại nhân vừa nộp tờ tự thú cho Đại Lý Tự Khanh.
+  linh/say: Dặn tới giờ Dậu ngày thứ mười mới được mở.
+[7.23] (DONG QUA tumbles into the room; TIEN turns from her lamp)
+  dongqua/say: Sư tỷ... tờ tự thú là gì vậy?
+[7.24] (TIEN's face drains of color, her eyes wide)
+  tien/inner: Giấy tự nhận tội. Chàng nhận tội gì?
+=== CH 8 Bến Tây
+[8.1] (TIEN ties a dark charcoal hooded cloak over her indigo clothes in front of her workbench)
+  -/narr: Ngày thứ tám.
+  tien/inner: Chàng nhận tội hay gánh tội, ta cũng phải có bức thật trong tay.
+[8.2] (DONG QUA in a too-big dark scarf trembles from head to toe but salutes bravely with a stea)
+  dongqua/say: Đệ sợ bóng tối... nhưng đệ đi!
+  dongqua/say: Đệ thề có bánh bao!
+[8.3] (night at the low north wall of the mansion: DONG QUA crouches as a step, his cheek squashe)
+[8.4] (a riverside wooden warehouse at night, boats moored on the dark river; THOI waits by the l)
+  -/narr: Giờ Tý, Bến Tây.
+[8.5] (THOI lifts his lantern beside the half-open warehouse door, breath misting, fur stole pull)
+  hac/say: Lính canh tại hạ đã lo. Chúng ta chỉ có một nén nhang.
+[8.6] (TIEN searches between towering stacks of rice sacks and crates by lantern light, hood down)
+[8.7] (DONG QUA has fallen head-first into an open rice sack, only his legs kicking in the air, r)
+  dongqua/shout: Cứu đệ!
+[8.8] (through a gap between the warehouse planks, the shadow of a very tall man passes outside o)
+[8.9] (TIEN pulls a long dark wooden scroll box out from under sacks; a carved pear-blossom famil)
+  tien/say: Gia huy họ Bùi.
+[8.10] (TIEN kneels and unrolls the scroll on a crate by lantern light: a misty spring river ferry)
+[8.11] (reuse crop of ch08-p09: TIEN's face lit gold by the lantern, eyes wet)
+  tien/inner: Bến Xuân... Tìm được rồi.
+[8.12] (THOI stands over her with the lantern, smiling softly)
+  hac/say: Phu nhân giữ nó. Ngày thứ mười, chính phu nhân trình, lời mới có sức nặng.
+[8.13] (TIEN alone at her workbench before dawn, the recovered scroll spread out under the oil lam)
+  -/narr: Gần sáng, Tây viện.
+[8.14] (TIEN pulls the bamboo spatula from her bun, eyes on the scroll's corner)
+  tien/inner: Bóc ngự vật là tội chết.
+  tien/inner: Nhưng lớp bồi ngoài do ta bồi. Ta phải xem tay nghề của mình.
+[8.15] (the bamboo spatula lifts the backing paper at the bottom corner of the scroll, separating )
+[8.16] (between two layers of paper, a tiny red seal of a flying wild goose, no bigger than a fing)
+[8.17] (reuse crop of ch08-p13: TIEN frozen, pupils shrinking)
+  tien/inner: Không phải lớp ta bồi. Và... dấu nhạn.
+[8.18] (TIEN holds an old pale green letter beside the scroll corner: the red goose wax seal on th)
+[8.19] (reuse crop of ch04-p07a: faded flashback of the forged land deeds with the tiny red goose )
+  tien/inner: Dấu này nằm trên văn tự giả. Bức này cũng giả.
+[8.20] (TIEN holds THOI's folded white handkerchief in one hand and a pale green goose-sealed lett)
+  tien/inner: Khăn của Thôi đại nhân. Thư của Nhạn. Cùng một mùi thuốc ho.
+[8.21] (three faded overlapping memories of THOI: pointing at the silk border at the banquet, sipp)
+  hac/narr: “Hồ trộn phèn chua.” “Thuốc ho thôi.” “Giấy nhàu thế này...”
+  tien/inner: Thư Nhạn dừng đúng hôm ông ta bắt đầu tới giúp.
+[8.22] (reuse crop of ch08-p12: TIEN at the bench, hand at her mouth)
+  tien/inner: Nhạn là Thôi Vân Hạc.
+[8.23] (TIEN tucks a tiny sliver of paper bearing the red goose seal deep into the knot of her low)
+  tien/inner: Còn bức trong từ đường... phải bóc lớp trong cùng mới biết thật giả.
+[8.24] (TIEN stands in the doorway of DIEN's study holding a small lamp; the study is empty, the c)
+  tien/inner: Chàng đâu rồi?
+[8.25] (behind TIEN in the dark covered walkway, THOI stands holding a lantern low, his face half )
+  hac/say: Thợ họ Khúc không tin tranh nào khi chưa bóc nó.
+  hac/say: Tại hạ cứ tưởng phu nhân không dám bóc ngự vật.
+=== CH 9 Người viết thư
+[9.1] (THOI sits down in DIEN's chair as if he were the host, setting the lantern on the desk, th)
+  -/narr: Canh tư, đêm thứ tám.
+  hac/say: Cửa sau có người mở cho ta. Ngồi đi, nàng.
+[9.2] (reuse crop of ch09-p01: TIEN by the door, chilled)
+  tien/inner: “Nàng.” Giống hệt trong thư.
+[9.3] (THOI smiles, hand warmer in his lap)
+  hac/say: Phải, ta là Nhạn. Bốn mươi bảy lá thư, nàng kể ta nghe mọi chuyện.
+[9.4] (TIEN takes a step forward; THOI coughs into his handkerchief)
+  tien/say: Vì sao?
+  hac/say: Hai năm trước, Bùi Diễn xử chém em trai ta. Nó tên Thôi Nhạn.
+[9.5] (a public execution square two years ago seen from behind the crowd: a young man in a white)
+  -/narr: Thôi Nhạn nhận tội làm giả văn tự. Trước ngày chém, nó xin so lại nét chữ. Bùi Diễn bác.
+[9.6] (THOI's smile cracks; his eyes shine in the lantern light)
+  hac/say: Văn tự là ta làm. Nó chết thay ta.
+  hac/say: Từ đó, bức giả nào ta làm cũng đóng dấu của nó.
+[9.7] (THOI's long pale vermilion-stained fingers turn a small worn seal stone carved with a flyi)
+[9.8] (THOI looks down at the rolled scroll in his hands)
+  hac/say: Có những lá thư ta viết thật lòng.
+  hac/say: Còn tranh thì không.
+[9.9] (THOI stands and pushes the rolled forged scroll across DIEN's desk toward TIEN, calm, hand)
+  hac/say: Mai nàng trình bức này, nói Bùi Diễn bán tranh. Nàng sạch tội.
+  hac/say: Không trình, lời giám họa của ta vẫn là luật. Hắn vẫn chết.
+[9.10] (reuse crop of ch09-p09: THOI smiling kindly)
+  hac/say: Đêm tiệc, nàng mà vào ngục Kinh Triệu, người của ta đã ép nàng khai tên hắn.
+  hac/say: Tờ hưu thư phá kế của ta. Hắn tính giỏi thật.
+[9.11] (TIEN's eyes widen, her hand going to the folded divorce letter at her chest)
+  tien/inner: Hưu thư... là để cứu ta?
+[9.12] (THOI walks past TIEN toward the door with only his lantern, leaving the forged scroll on t)
+[9.13] (a rear door of the study slides open: DIEN stands there, his black robe damp with river mi)
+  dien/say: Ta nghe hết rồi.
+[9.14] (TIEN rushes to DIEN and grips his sleeve with both hands)
+  tien/say: Sao chàng để hắn đi?
+  dien/say: Chỉ mình ta nghe, hắn sẽ chối.
+  dien/say: Ta cần hắn tự nói trước mặt Thượng cung.
+[9.15] (reuse crop of ch09-p14: DIEN in the doorway)
+  tien/say: Chàng biết từ bao giờ?
+  dien/say: Dấu nhạn, hai năm. Thư của nàng, một tháng.
+[9.16] (DIEN lowers his eyes)
+  dien/say: Thư nàng gửi Nhạn, ta để đi, sai Phúc theo lão.
+  dien/say: Lão chết. Phúc về báo lão bình yên.
+[9.17] (TIEN looks up at DIEN, tears falling)
+[9.18] (DIEN looks down at her, his guard dropping for the first time)
+  tien/say: Sao chàng không nói với thiếp?
+  dien/say: Nàng không biết nói dối.
+  dien/say: Hôm qua nàng bảo không đi Bến Tây. Tai đỏ cả lên.
+[9.19] (reuse crop of ch09-p15: TIEN gripping his sleeve, sobbing)
+  tien/say: Chàng để thiếp làm mồi.
+  dien/say: Ta đi sau nàng từng bước.
+[9.20] (TIEN holds out the cream divorce letter to DIEN with both hands; he does not take it)
+  tien/say: Vậy xé nó đi.
+  dien/say: Chưa.
+  dien/say: Mai ta thua, tờ này giữ nàng ngoài tội nhà ta.
+[9.21] (daytime: case files with tiny goose marks, a box of pale green letters and a bowl of water)
+  -/narr: Ngày thứ chín.
+  dien/say: Mai Thượng cung cho bóc lớp trong cùng.
+  tien/say: Mảnh giấy của cha sẽ nói thật giả.
+  lao/say: Nhà họ Bùi không để con dâu đứng một mình.
+[9.22] (PHUC's hand on a teapot (grey servant sleeve): the spout trembles and tea spills over the )
+[9.23] (for the first time they sit side by side on the stone bench under the pear tree; DIEN hold)
+  dien/say: Kẹo. Của ta.
+  tien/say: Thiếp biết. Cả bát lê chưng nữa.
+  dien/say: Nàng viết, nàng thích mùi lê trên thư.
+[9.24] (deep night in the ancestral hall: DIEN stands alone before the empty display niche, a long)
+  -/narr: Canh hai.
+[9.25] (dawn in the ancestral hall: the BEN XUAN scroll hangs in its niche slashed by three long d)
+  -/narr: Rạng sáng ngày thứ mười.
+  dongqua/shout: Sư tỷ! Đại nhân! Bức tranh...!
+=== CH 10 Ngày thứ mười
+[10.1] (dawn in the ancestral hall: TIEN in her work apron holds up the bottom corner of the slash)
+  -/narr: Ngày thứ mười. Còn ba canh giờ tới giờ Ngọ.
+  tien/say: Góc này thiếu mảnh ta bóc. Đây là bức của Thôi Vân Hạc!
+  dien/say: Ta đổi từ canh hai. Mặt nàng không giấu được gì.
+[10.2] (the main hall arranged like a hearing at noon: SENIOR PALACE MATRON HA, an elderly court l)
+  -/narr: Giờ Ngọ. Thượng cung Hạ tới rước tranh.
+[10.3] (THOI bows and presents a narrow yellow pawn ticket with both hands toward the head of the )
+  hac/say: Bẩm Thượng cung, bức trong phủ là giả. Bức thật đã bị đem cầm.
+  hac/say: Tờ cầm đồ đóng ấn riêng của Bùi Diễn.
+[10.4] (reuse crop of ch10-p05: THOI lifting his eyes, sorrowful)
+  hac/say: Nghe nói đêm qua bức giả ấy còn bị rạch ba đường. Phi tang thì phải.
+[10.5] (an elderly COURT LADY, Senior Palace Matron Ha, about 65, small and very straight-backed, )
+  thuongcung/say: Bùi đại nhân, ngài nói sao?
+  dien/say: Để vợ ta nói.
+[10.6] (TIEN walks to the center of the hall in her plain work apron, sleeves tied high, a small w)
+  tien/say: Xin Thượng cung cho ta thử tờ cầm đồ bằng nước.
+[10.7] (TIEN lets drops of water fall from a brush onto two red seal impressions side by side: one)
+  tien/say: Son ấn của Bùi Diễn do ta làm. Ngâm nước không phai.
+[10.8] (reuse crop of ch10-p11: the two seals close; the seal on the divorce letter stays crisp, t)
+[10.9] (TIEN looks up straight at THOI)
+  tien/say: Son trên tờ cầm đồ loang rồi. Ấn này giả.
+  tien/say: Chứng cứ đâu, Thôi đại nhân?
+[10.10] (DIEN and TIEN unroll the intact BEN XUAN on a long table before the head of the hall: mist)
+[10.11] (TIEN kneels on one knee before the head of the hall with the bamboo spatula in her hand; a)
+  tien/say: Xin Thượng cung cho phép ta bóc lớp trong cùng.
+  thuongcung/say: Cho phép.
+[10.12] (at a corner of the painting the bamboo spatula lifts a tiny folded slip of old yellowed pa)
+  -/narr: Lớp trong cùng: mảnh giấy Khúc Mặc giấu mười lăm năm trước.
+  tien/say: Hồ quanh nó vàng và giòn. Hồ mới thì trắng, thơm phèn.
+[10.13] (reuse crop of ch10-p06: the COURT LADY rising, eyes moist)
+  thuongcung/say: Năm Vĩnh Hòa thứ ba, Khúc Mặc giấu nó trước mặt ta.
+  thuongcung/say: Bức này là thật.
+  thuongcung/say: Con gái Khúc Mặc, qua thọ yến hãy vào cung gặp ta.
+[10.14] (DIEN steps toward THOI; behind them two constables carry in the slashed forged scroll, its)
+  dien/say: Từ đường khóa từ đêm. Sao huynh biết nó bị rạch?
+  dien/say: Bức bị rạch là bức huynh vẽ.
+[10.15] (TIEN lifts the bottom corner of the slashed forged scroll, showing a tiny empty notch, and)
+  tien/say: Mảnh dấu nhạn này, ta bóc từ bức ấy. Khớp từng sợi giấy.
+[10.16] (DIEN lays an old case file on the table showing tiny goose marks on forged deeds; beside i)
+  dien/say: Văn tự giả vụ Thôi Nhạn. Cùng dấu nhạn.
+  tien/say: Thư Nhạn gửi ta suốt một năm. Cùng dấu nhạn.
+[10.17] (two constables in red-and-black drag in PHUC, a thin middle-aged house servant in a plain )
+  phuc/say: Thôi đại nhân sai tiểu nhân rạch tranh!
+  phuc/say: Cả lão bán giấy... cũng do ngài ấy sai.
+[10.18] (constables lead THOI away, his hands bound in front of him, fur stole askew; at the door h)
+  kinhtrieu/say: Giải đi. Bắt cả chủ hiệu Vạn Bảo.
+  hac/say: Những lá thư ấy, nàng tin được câu nào không?
+  tien/say: Câu nào cũng đẹp. Như tranh giả của ông.
+[10.19] (BUI OLD MADAM taps her dragon-head cane on DIEN's boot; the tall judge stands stiff as a s)
+  lao/say: Lần sau muốn hưu vợ thì hỏi mẹ trước.
+  dien/say: ...Vâng.
+[10.20] (sunset gold under the white pear tree; DIEN holds out the creased cream divorce letter to )
+  -/narr: Giờ Thân. Còn một canh giờ nữa, hưu thư thành.
+  dien/say: Nàng quyết.
+[10.21] (TIEN peels the thin inner layer away and keeps it; she hands the thick outer sheet back an)
+[10.22] (DIEN looks down at TIEN, close, his stern face softened in the sunset)
+  dien/say: Ba năm trước, ta mang chân dung cha tới tiệm họ Khúc.
+  dien/say: Tranh rách. Nàng vá, rồi bảo: rách thì vá.
+  tien/say: ...Là chàng?
+[10.23] (under the white pear tree at sunset DIEN bends down and kisses TIEN, who stands on tiptoe )
+  dien/say: Từ đó, ta nhớ nàng. A Tiên.
+[10.24] (DONG QUA runs into the courtyard waving a letter sealed with yellow palace silk, a bun in )
+  dongqua/shout: Thư trong cung! Đệ không nhìn thấy gì hết!
+[10.25] (reuse crop of ch10-p24: the palace letter with its yellow silk seal, close)
+  thuongcung/narr: “Trong cung còn một bức tranh Khúc Mặc bồi. Ông dặn: chỉ con gái ông được bóc.”
+exec
+/bin/zsh -lc "sed -n '260,345p' kichban.txt" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v1
+ succeeded in 0ms:
+[5.13] (TIEN brushes a fine film of water over the creased cream sheet to relax the paper, the red)
+[5.14] (the damp corner of the cream sheet lifts and splits into two distinct thin layers)
+  tien/inner: Hai lớp?
+[5.15] (TIEN pulls the long flat bamboo spatula out of her bun in one smooth motion, a strand of h)
+[5.16] (the bamboo spatula slides between the two layers of the cream sheet, peeling a thin transl)
+[5.17] (a thin translucent inner sheet held up against the lamp shows a few short lines of fine, c)
+  -/narr: Lớp trong, nét chữ Bùi Diễn:
+  dien/narr: “Ta tin nàng.”
+[5.18] (TIEN stares at the thin sheet, one tear sliding down)
+  tien/inner: “Ta tin nàng.” Nhạn cũng viết đúng câu ấy.
+[5.19] (TIEN presses the thin sheet to her chest and turns toward the window that faces the pear-t)
+  tien/inner: Thư Nhạn, chàng chép tay từng lá. Giờ lại cùng một câu.
+  tien/inner: Chàng là... Nhạn?
+[5.20] (TIEN runs along the covered walkway toward the study, skirt flying, the thin sheet in her )
+[5.21] (THOI hurries in through the courtyard gate with a lantern and a folded paper, coughing int)
+  hac/say: Phu nhân! Tại hạ vừa từ Vạn Bảo về.
+[5.22] (THOI holds out the folded paper to TIEN under the pear tree)
+  hac/say: Chủ hiệu chịu khai rồi. Người mang Bến Xuân tới cầm để lại tờ này.
+[5.23] (a narrow yellowish pawn ticket with illegible brush strokes unfolds in THOI's pale fingers)
+[5.24] (reuse crop of ch05-p22: the red seal on the pawn ticket, very close)
+  hac/say: Ấn riêng của Bùi Diễn.
+=== CH 6 Con dấu
+[6.1] (morning: THOI holds the narrow yellow pawn ticket flat on TIEN's workbench with two vermil)
+  -/narr: Ngày thứ sáu. Thôi Vân Hạc mang tờ cầm đồ tới so ấn.
+[6.2] (two square red seal impressions side by side, one on the cream divorce letter and one on t)
+[6.3] (THOI folds the yellow pawn ticket and slides it into his celadon sleeve, coughing lightly )
+  hac/say: Tại hạ phải giữ nó, để trình Thượng cung.
+[6.4] (TIEN alone before the very tall pawnshop counter, the young soldier in a grey tunic waitin)
+  -/narr: Vạn Bảo, lần thứ hai.
+  chuhieu/say: Người cầm tranh? Một vị quan rất cao.
+  chuhieu/say: Lông mày trái có vết sẹo.
+[6.5] (TIEN walks back alone down the busy street, small among the crowd, pear petals blowing pas)
+[6.6] (TIEN slams her palm down on DIEN's desk among the case files tied in red string; DIEN look)
+  tien/say: Chủ hiệu Vạn Bảo tả đúng vết sẹo của chàng.
+[6.7] (DIEN looks at the pawn ticket, then up at her)
+  dien/say: Không phải ta.
+[6.8] (TIEN and DIEN face each other across the desk)
+  tien/say: Ấn của chàng.
+  dien/say: Ấn giả được.
+  tien/say: Chữ cũng giả được. Lòng người cũng vậy.
+[6.9] (reuse crop of ch06-p05: DIEN, low voice)
+  dien/say: Ta chỉ đóng ấn bằng hộp son nàng làm.
+[6.10] (TIEN holds up the thin translucent inner layer between two fingers toward DIEN)
+  tien/say: Còn câu này? Chàng thật sự tin thiếp sao?
+  dien/say: Đợi ta bốn ngày.
+[6.11] (reuse crop of ch06-p06: DIEN, lips pressed, unable to answer)
+[6.12] (two guards in grey tunics slide a heavy wooden bar across the small back gate and hang a b)
+  -/narr: Chiều hôm ấy, cửa sau bị khóa. Tiên không được ra khỏi phủ nữa.
+[6.13] (TIEN storming down the walkway nearly collides with BUI OLD MADAM, who strikes her dragon-)
+  tien/say: Mẫu thân, chàng bán Bến Xuân trả nợ.
+[6.14] (BUI OLD MADAM glares down, beads wrapped tight around her fist)
+  lao/shout: Câm miệng. Con ta không bán tổ tiên.
+[6.15] (THOI spreads a rough hand-drawn map of the river docks on TIEN's workbench, pointing with )
+  hac/say: Chủ hiệu đã chuyển tranh ra kho Bến Tây.
+  hac/say: Đêm thứ tám, thuyền chở nó đi phương nam.
+[6.16] (THOI looks at her earnestly, handkerchief at his lips)
+  hac/say: Muốn lấy lại, chỉ có đêm ấy. Tại hạ sẽ đưa phu nhân ra.
+[6.17] (reuse crop of ch06-p16: TIEN, decided)
+  tien/say: Đông Qua, đi theo chàng. Xem chàng gặp ai.
+[6.18] (DONG QUA tails DIEN down the street wearing an upside-down bamboo basket over his head wit)
+  dongqua/say: Đệ là cái giỏ. Đệ là cái giỏ...
+[6.19] (DIEN stops without turning and holds a small brown paper packet of sugared hawthorns back )
+[6.20] (DONG QUA has lifted the bamboo basket off his head, cheeks stuffed with sugared hawthorns,)
+  dongqua/say: Đại nhân đừng giận! Thôi đại nhân chỉ định đưa sư tỷ ra Bến Tây thôi!
+[6.21] (DIEN stands under the pear tree in the dark, blocking the stone path as TIEN walks back fr)
+  dien/say: Đêm thứ tám, đừng tới Bến Tây.
+  tien/say: Đông Qua nói rồi sao?
+[6.22] (DIEN steps closer, moonlight on his scarred brow)
+  dien/say: Bến Tây không an toàn.
+  tien/say: Hay chàng sợ thiếp tìm ra bức thật?
+[6.23] (TIEN looks up at him, eyes shining)
+  tien/say: Cho thiếp một lý do để tin chàng. Một thôi.
+[6.24] (a long silent moment: the two stand apart under the blossoming pear tree, petals falling b)
+[6.25] (TIEN at her lamp holds the thin inner layer in her left hand and the yellow pawn ticket in)
+  tien/inner: Tin chồng... hay tin người duy nhất đang giúp ta?
+=== CH 7 Tờ tự thú
+[7.1] (the pear-tree courtyard in heavy spring rain, petals beaten onto wet stones, water streami)
+  -/narr: Ngày thứ bảy. Mưa.
+[7.2] (TIEN picks up a small packet of sugared hawthorns wrapped in oiled paper from the outer wi)
+  tien/say: Đông Qua, kẹo đệ để quên này.
+[7.3] (reuse crop of ch07-p02: TIEN looking down at the candy packet)
+[7.4] (DONG QUA leans in with a hand beside his mouth, whispering a secret)
+  dongqua/say: Kẹo đó không phải của đệ! Đêm nào cũng có!
+  dongqua/say: Lính gác giả ngủ ở cửa sau... cũng do đại nhân dặn.
+[7.5] (TIEN stands very still, the candy packet in her palm, rain sounds behind)
+  tien/inner: Chàng mở cửa cho ta đi. Lão bán giấy chết, chàng mới khóa.
+
+codex
+[1.2] “Thợ bồi tranh” là nghề gì? → “Khúc Tiên — thợ tu sửa và bồi giấy cho tranh, vợ Bùi Diễn.”
+
+[1.3] Chức “Thiếu khanh Đại Lý Tự” làm việc gì? → “Bùi Diễn — Thiếu khanh Đại Lý Tự, quan xét án của triều đình.”
+
+[1.5] Chưa biết Bến Xuân là gì, “ngự vật” và “giám họa” cũng lạ → “Chín ngày nữa, Thượng cung Hạ tới rước bức Bến Xuân vào cung mừng thọ Thái hậu. Tranh vua ban phải được quan giám định xem trước.”
+
+[1.18] Luật “vợ chờ hưu do chồng giữ” xuất hiện quá đột ngột → “Theo luật, trong mười ngày chờ hưu thư có hiệu lực, vợ do chồng quản giữ. Không ai được đưa nàng đi.”
+
+[1.22] “Lại là người mùi lê” chưa rõ là người nào → “Sư tỷ, có thư! Vẫn là người mang thư có mùi lê lần trước!”
+
+[1.24] Nhạn là ai mà Tiên tin tưởng? → “Một năm viết thư qua lại, chưa gặp mặt, vậy mà chỉ có Nhạn chịu nghe ta nói.”
+
+[2.5] “Lõi tranh” và “lớp ngoài” khó phân biệt → “Lớp giấy lụa bên ngoài do ta bồi nên mới. Còn tấm lụa có hình vẽ bên trong, ông đã nhìn kỹ chưa?”
+
+[3.16] Bóc tranh bị tội chết nhưng chưa rõ Tiên định bóc bức nào → “Bóc bức Bến Xuân đang ở từ đường là tội chết, trừ khi người trong cung cho phép.”
+
+[5.5] Vì sao Tiên cho rằng chỉ Diễn và Nhạn đọc được thư, dù lão bán giấy đã cầm thư? → “Ngoài lão đưa thư, chỉ chàng và Nhạn có thể biết nội dung lá thư ta viết chiều qua.”
+
+[6.7] Hạc nói giữ tờ cầm đồ ở 6.3, sao Diễn lại nhìn tờ đó? → “Diễn nhìn bản Tiên chép lại tờ cầm đồ, rồi ngẩng lên: ‘Không phải ta.’”
+
+[8.19] Tiên chưa thấy trực tiếp dấu trên văn tự giả rõ đến mức này → “Dấu nhạn này giống dấu chàng nói có trên văn tự giả. Nếu đúng vậy, bức này cũng giả.”
+
+[9.9] “Mai nàng trình” là ngày thứ chín, nhưng Thượng cung tới ngày thứ mười → “Ngày thứ mười nàng trình bức này, nói Bùi Diễn bán tranh. Nàng sạch tội.”
+
+[9.9] Vì sao Hạc nói Diễn vẫn chết nếu Tiên không trình tranh? → “Không trình, ta vẫn sẽ nói bức trong phủ là giả và đưa tờ cầm đồ tố hắn bán ngự vật. Hắn vẫn phải chết.”
+
+[10.1] Diễn đã đổi bức giả lấy bức thật như thế nào, bức thật ở đâu? → “Canh hai ta lấy bức thật khỏi chỗ giấu, đưa bức giả vào từ đường để nhử kẻ phá tranh.”
+
+[10.21] Tiên đưa tờ hưu thư lại nhưng không rõ hai người quyết định ra sao → “Tiên giữ lớp giấy có lời ‘Ta tin nàng’, trao phần hưu thư cho Diễn. Chàng xé tờ hưu thư trước giờ Dậu.”
+
+DIEM de_hieu=7/10
+tokens used
+16,818
+[1.2] “Thợ bồi tranh” là nghề gì? → “Khúc Tiên — thợ tu sửa và bồi giấy cho tranh, vợ Bùi Diễn.”
+
+[1.3] Chức “Thiếu khanh Đại Lý Tự” làm việc gì? → “Bùi Diễn — Thiếu khanh Đại Lý Tự, quan xét án của triều đình.”
+
+[1.5] Chưa biết Bến Xuân là gì, “ngự vật” và “giám họa” cũng lạ → “Chín ngày nữa, Thượng cung Hạ tới rước bức Bến Xuân vào cung mừng thọ Thái hậu. Tranh vua ban phải được quan giám định xem trước.”
+
+[1.18] Luật “vợ chờ hưu do chồng giữ” xuất hiện quá đột ngột → “Theo luật, trong mười ngày chờ hưu thư có hiệu lực, vợ do chồng quản giữ. Không ai được đưa nàng đi.”
+
+[1.22] “Lại là người mùi lê” chưa rõ là người nào → “Sư tỷ, có thư! Vẫn là người mang thư có mùi lê lần trước!”
+
+[1.24] Nhạn là ai mà Tiên tin tưởng? → “Một năm viết thư qua lại, chưa gặp mặt, vậy mà chỉ có Nhạn chịu nghe ta nói.”
+
+[2.5] “Lõi tranh” và “lớp ngoài” khó phân biệt → “Lớp giấy lụa bên ngoài do ta bồi nên mới. Còn tấm lụa có hình vẽ bên trong, ông đã nhìn kỹ chưa?”
+
+[3.16] Bóc tranh bị tội chết nhưng chưa rõ Tiên định bóc bức nào → “Bóc bức Bến Xuân đang ở từ đường là tội chết, trừ khi người trong cung cho phép.”
+
+[5.5] Vì sao Tiên cho rằng chỉ Diễn và Nhạn đọc được thư, dù lão bán giấy đã cầm thư? → “Ngoài lão đưa thư, chỉ chàng và Nhạn có thể biết nội dung lá thư ta viết chiều qua.”
+
+[6.7] Hạc nói giữ tờ cầm đồ ở 6.3, sao Diễn lại nhìn tờ đó? → “Diễn nhìn bản Tiên chép lại tờ cầm đồ, rồi ngẩng lên: ‘Không phải ta.’”
+
+[8.19] Tiên chưa thấy trực tiếp dấu trên văn tự giả rõ đến mức này → “Dấu nhạn này giống dấu chàng nói có trên văn tự giả. Nếu đúng vậy, bức này cũng giả.”
+
+[9.9] “Mai nàng trình” là ngày thứ chín, nhưng Thượng cung tới ngày thứ mười → “Ngày thứ mười nàng trình bức này, nói Bùi Diễn bán tranh. Nàng sạch tội.”
+
+[9.9] Vì sao Hạc nói Diễn vẫn chết nếu Tiên không trình tranh? → “Không trình, ta vẫn sẽ nói bức trong phủ là giả và đưa tờ cầm đồ tố hắn bán ngự vật. Hắn vẫn phải chết.”
+
+[10.1] Diễn đã đổi bức giả lấy bức thật như thế nào, bức thật ở đâu? → “Canh hai ta lấy bức thật khỏi chỗ giấu, đưa bức giả vào từ đường để nhử kẻ phá tranh.”
+
+[10.21] Tiên đưa tờ hưu thư lại nhưng không rõ hai người quyết định ra sao → “Tiên giữ lớp giấy có lời ‘Ta tin nàng’, trao phần hưu thư cho Diễn. Chàng xé tờ hưu thư trước giờ Dậu.”
+
+DIEM de_hieu=7/10

@@ -1,0 +1,829 @@
+{
+ "n": 7,
+ "title": "Tờ tự thú",
+ "hook": "Bùi Diễn đã nộp một tờ tự thú niêm phong, dặn tới ngày thứ mười mới được mở.",
+ "panels": [
+  {
+   "id": "ch07-p01",
+   "mood": "D",
+   "place": "le-vien",
+   "scene_tint": "grey-blue rain",
+   "shot": "wide establishing in heavy rain",
+   "group_with": null,
+   "cast": [],
+   "action_en": "the pear-tree courtyard in heavy spring rain, petals beaten onto wet stones, water streaming off grey tiled roofs",
+   "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ngày thứ bảy. Mưa.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "01"
+  },
+  {
+   "id": "ch07-p02",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "grey-blue rain light",
+   "shot": "medium shot at the window",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "mid",
+     "expression": "puzzled"
+    }
+   ],
+   "action_en": "TIEN picks up a small packet of sugared hawthorns wrapped in oiled paper from the outer windowsill, rain dripping behind it",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Đông Qua, kẹo đệ để quên này.",
+     "x": 40,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "02"
+  },
+  {
+   "id": "ch07-p03",
+   "mood": "B",
+   "place": "tay-vien",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
+   "shot": "comic medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "mid",
+     "expression": "waving both hands, mouth full"
+    }
+   ],
+   "action_en": "DONG QUA waves both hands in denial with his cheeks stuffed with bun",
+   "background_en": "simple pastel background",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Không phải của đệ! Đêm nào cũng có, đệ tưởng sư tỷ mua.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "03"
+  },
+  {
+   "id": "ch07-p04",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "grey-blue rain light",
+   "shot": "crop of ch07-p02",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "slowly realizing"
+    }
+   ],
+   "action_en": "reuse crop of ch07-p02: TIEN looking down at the candy packet",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch07-p02",
+    "crop": [
+     15,
+     10,
+     70,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch07-p05",
+   "mood": "B",
+   "place": "tay-vien",
+   "scene_tint": "soft lavender dusk with a warm oil lamp",
+   "shot": "close-up, guilty face",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "fg",
+     "expression": "sheepish, whispering"
+    }
+   ],
+   "action_en": "DONG QUA leans in with a hand beside his mouth, whispering a secret",
+   "background_en": "simple pastel background",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Còn lính gác ngủ ở cửa sau... là đại nhân dặn. Đệ nghe lén được.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "05"
+  },
+  {
+   "id": "ch07-p06",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "grey-blue rain light",
+   "shot": "close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "stunned"
+    }
+   ],
+   "action_en": "TIEN stands very still, the candy packet in her palm, rain sounds behind",
+   "background_en": "rain-streaked window",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Chàng mở cửa cho ta đi điều tra?",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "06"
+  },
+  {
+   "id": "ch07-p07",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "dim smoky gold",
+   "shot": "medium two-shot in a small shrine room",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "lao",
+     "version": "default",
+     "position": "mid",
+     "expression": "praying, eyes closed"
+    },
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "mid",
+     "expression": "standing at the door"
+    }
+   ],
+   "action_en": "BUI OLD MADAM kneels before a small Buddha shrine with incense, beads in her fingers; TIEN stands at the door",
+   "background_en": "small shrine room, incense smoke, a framed portrait on the wall",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Phòng lão phu nhân.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "lao",
+     "type": "say",
+     "text": "Ta không bênh cô. Ta chỉ không muốn cô hiểu sai con ta.",
+     "x": 30,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "07"
+  },
+  {
+   "id": "ch07-p08",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "dim smoky gold",
+   "shot": "close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "lao",
+     "version": "default",
+     "position": "fg",
+     "expression": "eyes closed, voice low"
+    }
+   ],
+   "action_en": "BUI OLD MADAM's profile in incense smoke, beads still",
+   "background_en": "incense smoke",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "lao",
+     "type": "say",
+     "text": "Một năm trước, nó quỳ ba ngày ngoài cửa này xin cưới con gái nhà thợ.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "08"
+  },
+  {
+   "id": "ch07-p09",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "dim smoky gold",
+   "shot": "crop of ch07-p07",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "shocked"
+    }
+   ],
+   "action_en": "reuse crop of ch07-p07: TIEN at the door, shocked",
+   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Chàng... quỳ?",
+     "x": 60,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch07-p07",
+    "crop": [
+     45,
+     10,
+     55,
+     75
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch07-p10",
+   "mood": "A",
+   "place": "sanh-tiec",
+   "scene_tint": "dim smoky gold",
+   "shot": "medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "lao",
+     "version": "default",
+     "position": "mid",
+     "expression": "looking up at the portrait"
+    }
+   ],
+   "action_en": "BUI OLD MADAM looks up at an old portrait of a stern bearded man on the wall; a long tear across the portrait has been neatly mended",
+   "background_en": "shrine room wall with the mended portrait",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "lao",
+     "type": "say",
+     "text": "Hỏi vì sao, nó không nói. Nó giống cha nó, thà chịu tội chứ không giải thích.",
+     "x": 40,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "10"
+  },
+  {
+   "id": "ch07-p11",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "grey-blue rain light",
+   "shot": "medium two-shot, afternoon rain",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "mid",
+     "expression": "gentle, holding a celadon bowl"
+    },
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "mid",
+     "expression": "distracted"
+    }
+   ],
+   "action_en": "THOI sits at TIEN's workbench with his own small celadon bowl of steamed pear, rain outside the lattice",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Tại hạ đã thuê một thuyền nhỏ. Đêm mai, giờ Tý.",
+     "x": 30,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "11"
+  },
+  {
+   "id": "ch07-p12",
+   "mood": "C",
+   "place": "tay-vien",
+   "scene_tint": "grey-blue rain light",
+   "shot": "close-up on hands",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": "-"
+    }
+   ],
+   "action_en": "THOI's pale vermilion-tipped hand smooths a crumpled scrap of paper flat on the workbench before sliding it to her; edge of his celadon sleeve and white fur",
+   "background_en": "workbench",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Phu nhân không chịu được giấy nhàu, phải không?",
+     "x": 50,
+     "y": 12
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "12"
+  },
+  {
+   "id": "ch07-p13",
+   "mood": "C",
+   "place": "tay-vien",
+   "scene_tint": "grey-blue rain light",
+   "shot": "crop of ch07-p11",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "faint smile, unsuspecting"
+    }
+   ],
+   "action_en": "reuse crop of ch07-p11: TIEN smiling faintly",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Thôi đại nhân để ý thật.",
+     "x": 70,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch07-p11",
+    "crop": [
+     45,
+     10,
+     55,
+     75
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch07-p14",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "grey-blue rain light",
+   "shot": "medium shot from behind her",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "mid",
+     "expression": "pausing at the door, looking back"
+    },
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "back to camera"
+    }
+   ],
+   "action_en": "THOI pauses at the door with his umbrella and looks back at her over his white fur stole with a soft unreadable smile",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "14"
+  },
+  {
+   "id": "ch07-p15",
+   "mood": "C",
+   "place": "le-vien",
+   "scene_tint": "night blue after rain, wet glints",
+   "shot": "wide shot through her window",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "mid",
+     "expression": "soaked, standing under the tree"
+    },
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "opening the window"
+    }
+   ],
+   "action_en": "the rain has stopped; DIEN stands under the dripping pear tree, robe darkened with water; TIEN opens her lattice window",
+   "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm. Mưa tạnh.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "15"
+  },
+  {
+   "id": "ch07-p16",
+   "mood": "C",
+   "place": "le-vien",
+   "scene_tint": "night blue after rain, wet glints",
+   "shot": "two-shot across the windowsill",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "mid",
+     "expression": "serious"
+    },
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "mid",
+     "expression": "quiet"
+    }
+   ],
+   "action_en": "DIEN has come to stand below her window; she leans on the sill, their faces closer than ever before",
+   "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Nếu thiếp hỏi, chàng có nói thật không?",
+     "x": 70,
+     "y": 10
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Có.",
+     "x": 30,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "16"
+  },
+  {
+   "id": "ch07-p17",
+   "mood": "C",
+   "place": "le-vien",
+   "scene_tint": "night blue after rain, wet glints",
+   "shot": "crop of ch07-p16",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "searching his face"
+    }
+   ],
+   "action_en": "reuse crop of ch07-p16: TIEN searching his face",
+   "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Chàng có bán tranh không?",
+     "x": 60,
+     "y": 10
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Không.",
+     "x": 15,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": {
+    "from": "ch07-p16",
+    "crop": [
+     40,
+     5,
+     60,
+     70
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch07-p18",
+   "mood": "C",
+   "place": "le-vien",
+   "scene_tint": "night blue after rain, wet glints",
+   "shot": "close-up, looking up at her",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "fg",
+     "expression": "steady, a faint softness"
+    }
+   ],
+   "action_en": "DIEN looks up at her, a drop of rain sliding from his hair",
+   "background_en": "wet pear blossoms",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Chàng có từng...",
+     "x": 85,
+     "y": 10
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Ngày thứ mười, ta trả lời.",
+     "x": 45,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "18"
+  },
+  {
+   "id": "ch07-p19",
+   "mood": "B",
+   "place": "le-vien",
+   "scene_tint": "night blue after rain, wet glints",
+   "shot": "crop of ch07-p15",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "blushing, pouting"
+    }
+   ],
+   "action_en": "reuse crop of ch07-p15: TIEN at the window, cheeks red",
+   "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Đồ cục đá.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch07-p15",
+    "crop": [
+     50,
+     30,
+     50,
+     65
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch07-p20",
+   "mood": "A",
+   "place": "cua-sau",
+   "scene_tint": "night blue with a yellow lantern",
+   "shot": "medium shot, late night",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "fg",
+     "expression": "hiding behind a water jar, listening"
+    }
+   ],
+   "action_en": "two guards in grey tunics chat by a lantern at the back gate; DONG QUA hides behind a big water jar in the foreground, ears perked",
+   "background_en": "a small wooden back gate in a high white wall with grey tiles, a narrow lane outside, a stool for the gatekeeper",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "linh",
+     "type": "say",
+     "text": "Đại nhân vừa nộp tờ tự thú cho Đại Lý Tự Khanh.",
+     "x": 30,
+     "y": 10
+    },
+    {
+     "who": "linh",
+     "type": "say",
+     "text": "Dặn tới ngày thứ mười mới được mở.",
+     "x": 68,
+     "y": 20
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "20"
+  },
+  {
+   "id": "ch07-p21",
+   "mood": "B",
+   "place": "tay-vien",
+   "scene_tint": "indigo night with a warm oil lamp",
+   "shot": "medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dongqua",
+     "version": "default",
+     "position": "mid",
+     "expression": "breathless, confused"
+    },
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "mid",
+     "expression": "turning from the lamp"
+    }
+   ],
+   "action_en": "DONG QUA tumbles into the room; TIEN turns from her lamp",
+   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Sư tỷ... tờ tự thú là gì vậy?",
+     "x": 35,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "21"
+  },
+  {
+   "id": "ch07-p22",
+   "mood": "A",
+   "place": "tay-vien",
+   "scene_tint": "indigo night with a warm oil lamp",
+   "shot": "close-up, lamp from below",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "default",
+     "position": "fg",
+     "expression": "horror dawning"
+    }
+   ],
+   "action_en": "TIEN's face drains of color, her eyes wide",
+   "background_en": "dark room",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Giấy tự nhận tội. Chàng nhận tội trộm tranh?",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [
+    {
+     "text": "thịch",
+     "size": "M",
+     "x": 80,
+     "y": 20,
+     "rotate": 10
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "22"
+  }
+ ]
+}

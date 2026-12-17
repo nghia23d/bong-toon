@@ -67,3 +67,8 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - **A/B 17/12 (đo bằng % hạn mức 5h, do-token.py):** A tự xem + vẽ đôi 6 khung/7% (~1,2%/khung) · B KHÔNG tự xem + vẽ đôi 4 khung/3% (~0,75%/khung) · C không tự xem + vẽ đơn 3 khung/4% (~1,3%/khung). Chọn **XEM=0 DOI=1**: ~130 khung/lượt. Bước tự kiểm của Codex (13:39 ngày 16/12) là thứ làm sụt từ ~200 xuống ~60–80 khung/lượt; lỗi để Sonnet chấm bắt. Số % là số nguyên nên đo thô, đo lại sau mỗi lượt.
 - **17/12: bản mẫu nhân vật lấn át chữ.** Nhân vật đổi trang phục (vua vi hành) bị vẽ theo áo trong default.png → prompt giờ ghi "OUTFIT thay quần áo trong bản mẫu" cho mọi phiên bản khác default. **Con vật nền không có trong cast** (hổ trong chuồng) ra màu mặc định của loài → `world.json` có `draw_rules_en` (luật chung chèn vào MỌI prompt ảnh): truyện có con vật/đồ vật đặc trưng lặp lại thì viết luật ở đây từ đầu.
 - **Giới hạn 3 vòng:** HPT ch1 khung 05, 16 hết 3 vòng vẫn NQ 7,5 (Mun ra nâu): giữ nguyên, chương vẫn đạt trung bình.
+
+## 17/12: công cụ vẽ Codex nhận tối đa 5 ảnh mẫu mỗi lần
+- Lỗi `referenced_image_paths must contain at most 5 paths`: ảnh ghép đôi gộp ảnh mẫu của 2 khung (6–8 ảnh) nên bị từ chối, ve.sh thấy phiên không thêm khung nào thì DỪNG chương đó, mất nửa lượt.
+- tao-prompt: refs() cắt còn 5, ưu tiên nhân vật > đồ vật > nơi chốn > mẫu nét; khung đôi dùng chung 1 dòng Refs.
+- Sau mỗi lượt reset nên grep "Script error" trong ~/.codex/sessions ngay 5 phút đầu.
