@@ -3,7 +3,7 @@
 #  A = như cũ (Codex tự xem + vẽ lại, vẽ đôi) | B = không tự xem, vẽ đôi | C = không tự xem, vẽ đơn. Mỗi phiên do-token ghi % hạn mức 5h vào logs/token.csv. Xong thì DỪNG chờ chọn.
 cd ~/bong-toon; CODEX=/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex; L=logs/lam-het.txt; D=truyen/ho-phai-thua/chapters/ch09
 FLAGS=(--disable multi_agent --disable plugins --disable apps --disable browser_use --disable computer_use --disable goals --disable skill_search --disable tool_suggest --disable in_app_browser)
-while echo "Trả lời: OK" | $CODEX exec -s read-only --skip-git-repo-check -C /tmp - 2>&1 | grep -q "out of credits"; do sleep 600; done
+while echo "Trả lời: OK" | $CODEX exec -s read-only --skip-git-repo-check -C /tmp - 2>&1 | grep -q "out of credits"; do sleep 60; done
 echo "$(date '+%d/%m %H:%M') THỬ A/B bắt đầu" >> $L
 for K in "A 1 1" "B 0 1" "C 0 0"; do set -- $K
   M=$(mktemp); n0=$(ls $D/out/[!_]*.png 2>/dev/null | wc -l)
