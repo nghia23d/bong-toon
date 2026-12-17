@@ -78,3 +78,9 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - ve-sheet.mjs giờ tự vẽ characters/<id>/<version>.png cho bản dùng ≥10 khung (lấy default.png làm mẫu mặt); tao-prompt dùng tờ đó thay default nếu có.
 - Luật chung HPT thêm: vị trí dao/túi/bao tay của Cam, chuông cổ tay phải của Thừa, mắt trái đục và tai khuyết của Mun.
 - Chấm 10 gói song song bằng Sonnet: ~70K token/gói, ~1 phút; ra 45 khung vẽ lại (đa số lỗi lặp nói trên).
+
+## 17/12 đêm: chữ mô tả phải khớp tờ mẫu
+- Mun bị chấm "chưa gần đen" suốt 3 vòng, nhưng tờ mẫu của chính Mun là đen sọc nâu gỉ: Codex vẽ đúng tờ mẫu, người chấm chấm theo chữ. Sửa CHỮ cho khớp tờ mẫu (bible + draw_rules), không vẽ lại.
+- Trước khi vẽ lại một lỗi lặp ≥3 khung: mở tờ mẫu xem chữ và ảnh có nói cùng một điều không.
+- Đặc điểm đổi theo diễn biến (Mun tháo vòng cổ từ ch10 khung 04b) phải ghi vào từng khung, chấm ra 5 khung lệch.
+- Runner bash đang chạy không đọc lại script khi sed sửa: sửa logs/lam-het.sh thì phải dừng và chạy lại.
