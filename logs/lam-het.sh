@@ -16,7 +16,7 @@ while [ "$(thieu)" -gt 0 ]; do
   cho; ban_mau
   for S in $CHI; do TRUYEN=$S bash tools/ve-anh/ve-vat.sh >> $L 2>&1 & sleep 15; done; wait
   mkdir -p logs/cu; mv logs/ve-*-ch*-*.txt logs/cu/ 2>/dev/null
-  CHI="$CHI" DOI=1 bash tools/ve-anh/ve-con-thieu.sh 4 >> $L 2>&1
+  CHI="$CHI" DOI=${DOI:-1} bash tools/ve-anh/ve-con-thieu.sh 4 >> $L 2>&1
   git add truyen/*/chapters truyen/*/places truyen/*/props public/truyen src/data/anh.json >/dev/null 2>&1; git commit -qm "Vẽ tiếp truyện 3-4 (tự động, $(date '+%d/%m %H:%M'))" >/dev/null 2>&1
   echo "$(date '+%d/%m %H:%M') hết lượt, còn $(thieu) khung" >> $L
   [ -e logs/.dung ] || { echo "dừng không phải vì hết credit: xem log" >> $L; break; } # lỗi thật thì không vòng lại đốt credit
