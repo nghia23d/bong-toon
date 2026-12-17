@@ -42,7 +42,7 @@ for (const d of existsSync(`${P}chapters`) ? readdirSync(`${P}chapters`).filter(
       const m = await sharp(g).metadata(), [x, y, w, h] = p.reuse.crop.map((v, j) => Math.round((v / 100) * (j % 2 ? m.height : m.width)));
       await save(await dau(await hauKy(await sharp(g).extract({ left: x, top: y, width: Math.min(w, m.width - x), height: Math.min(h, m.height - y) }).png().toBuffer(), p.mood), cd), cd); man[cd].push(key); n++; continue;
     }
-    if (p.reuse || !existsSync(src) || (man[dst] && existsSync(`public${dst}`) && !LAI)) continue;
+    if (p.reuse || !existsSync(src) || (man[dst] && existsSync(`public${dst}`) && statSync(src).mtimeMs < statSync(`public${dst}`).mtimeMs && !LAI)) continue; // PNG vẽ lại (cùng tên) mới hơn webp thì làm lại
     await save(await dau(await hauKy(src, p.mood), dst), dst); n++;
   }
 }

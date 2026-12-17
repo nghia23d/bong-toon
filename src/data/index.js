@@ -21,10 +21,10 @@ const linkReuse = (chs) => { const byId = new Map(chs.flatMap((c) => c.panels.ma
 // khung reuse có crop mà nen-anh.mjs đã cắt riêng thành <id>.webp: dùng như khung vẽ thường (nét hơn, dấu chìm đúng cỡ)
 const cropRieng = (slug, chs) => { chs.forEach((c) => c.panels.forEach((p) => { if (p.reuse?.crop && ANH[`/truyen/${slug}/${pad(c.n)}/${p.id}.webp`]) { p.im = p.id; p.reuse = null; } })); return chs; };
 export const asset = (src) => (ANH[src] || existsSync('public' + src) ? src : null);
-// draft: true = chưa hiện lên web. Truyện cập nhật gần nhất đứng trước.
+// draft: true = chưa hiện lên web. ra: N = chỉ hiện chương 1..N (truyện đang vẽ dở). Truyện cập nhật gần nhất đứng trước.
 const FILES = import.meta.glob('./*.json', { eager: true, import: 'default' });
 export const STORIES = Object.entries(FILES).filter(([f]) => !f.endsWith('/anh.json')).map(([, d]) => d).filter((d) => d.slug && (!d.draft || process.env.DRAFT)) // DRAFT=1 npm run build: hiện cả truyện nháp để soát ở máy
-  .map(({ cast = [], ...s }) => ({ genres: [], long: [], ...s, cast, cover: asset(`/truyen/${s.slug}/bia.webp`), chapters: cropRieng(s.slug, linkReuse(chaptersOf(s.slug).map((c) => ({ ...c, panels: c.panels.map(toPanel) })))) }))
+  .map(({ cast = [], ...s }) => ({ genres: [], long: [], ...s, cast, cover: asset(`/truyen/${s.slug}/bia.webp`), chapters: cropRieng(s.slug, linkReuse(chaptersOf(s.slug).filter((c) => !s.ra || c.n <= s.ra).map((c) => ({ ...c, panels: c.panels.map(toPanel) })))) }))
   .map((s) => { if (!s.cover) { const im = s.chapters[0]?.panels.find((p) => p.im)?.im, src = im && `/truyen/${s.slug}/01/${im}.webp`; if (src && ANH[src]) s.cover = src; } return s; }) // chưa có bìa: tạm dùng khung đầu chương 1
   .sort((a, b) => (b.updated || '').localeCompare(a.updated || '') || a.title.localeCompare(b.title, 'vi'));
 export const story = (slug) => STORIES.find((s) => s.slug === slug);
