@@ -17,19 +17,18 @@ function fix(cap) {
     const lim = el.offsetWidth / 2 - 18;
     el.style.marginLeft = dx + 'px'; el.style.setProperty('--tx', Math.max(-lim, Math.min(lim, -dx)) + 'px');
   }
-  // lời dẫn, thẻ tên đứng yên ở mép khung; bong bóng thoại né quanh chúng
+  // lời dẫn, thẻ tên xếp trước ở mép khung (hai lời dẫn cùng chỗ thì xếp chồng); bong bóng thoại né quanh chúng
   const order = [...bs.filter((e) => e.classList.contains('bb-narr')), ...bs.filter((e) => !e.classList.contains('bb-narr'))];
   for (const el of order) {
-    if (el.classList.contains('bb-narr')) { placed.push(box(el)); continue; }
-    let b = box(el), dy = 0;
+    const b = box(el); let dy = Math.max(0, H.top + E - b.t); b.t += dy; b.b += dy; // tràn đỉnh khung thì hạ xuống
     for (let guard = 0; guard < 6; guard++) {
       const o = placed.find((p) => hit(p, b));
       if (!o) break;
-      const d = o.t > H.top + H.height / 2 && o.b > b.b ? o.t - GAP - b.b : o.b + GAP - b.t; // vướng vật ở đáy thì né lên, còn lại né xuống
+      const d = o.narr && o.t > H.top + H.height / 2 ? o.t - GAP - b.b : o.b + GAP - b.t; // vướng lời dẫn ở đáy thì né lên, vướng câu nói trước thì xuống dưới để không đảo thứ tự đọc
       dy += d; b.t += d; b.b += d;
     }
     el.style.marginTop = dy ? dy + 'px' : '';
-    placed.push(b);
+    b.narr = el.classList.contains('bb-narr'); placed.push(b);
   }
   // tràn đáy khung thì đẩy cả nhóm nửa dưới lên
   const over = Math.max(...placed.map((p) => p.b)) - (H.bottom - GAP);

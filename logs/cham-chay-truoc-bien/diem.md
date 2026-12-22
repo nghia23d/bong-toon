@@ -16,3 +16,7 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Ch2 lượt 1: 6.5 / 8 / 8. Vướng: rượt → hồi tưởng → rơi tàu không có câu nối; "hỏi chết vì cái gì" chỏi với chương 1. Đã sửa, chấm lại sau khi vẽ lại 6 khung.
 - Cả truyện (đọc chữ + mô tả tranh): dễ hiểu 7.5, thoại 8.5, cảm xúc 9, muốn đọc tiếp 9; yếu nhất ch9–11 (lý lẽ đồng hồ, bánh xe) → đã sửa chữ.
 - Tranh ch2 lượt 2: NQ 8.3, chung 7.2; vẽ lại 06, 12, 19, 22, 24, 26.
+- Tranh ch2 lượt 3: NQ 8.4, chung 7.7. Lượt 4: NQ 8.3, chung 7.3 (yếu nhất 19: bé Hến nhìn như con trai, sai màu da). Sau lượt 4 vẽ lại 19 (hai bím tóc, đúng màu da), 20 (Khơi trẻ hơn), 21 (đế giày có chữ X), vá 13 (dấu giày chữ X thay dấu chân trần), không chấm lại bằng máy.
+- Ch2 người đọc lạ, lượt 2 đến 4 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 7 / 8 / 7 / 8 · 6 / 6 / 5.5 / 7 (người chấm gắt, vẫn kể lại đúng cả chương) · 7.5 / 7.5 / 7.5 / 8 (kể lại đúng cả chương). Sau đó sửa thêm 4 câu và 3 khung bị nhắc → đăng.
+- Còn biết là yếu, không vẽ thêm: mấy đứa trẻ trong làng giống nhau, tù và không có miệng thổi, kiểu đồng hồ tháp đổi giữa hai khung.
+- Đổi chữ bong bóng cả web: Patrick Hand → Grandstander (người đọc nhầm MÀ thành HÀ). Đo 978 bong bóng ở 40 chương của bốn truyện kia: không cái nào tràn khung, đè nhau hay đảo thứ tự. Nhân đó sửa Hổ Phải Thua ch1: hai lời dẫn đè lên nhau.

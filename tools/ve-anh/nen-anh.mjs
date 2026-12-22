@@ -24,9 +24,12 @@ const dau = async (img, ten) => { const buf = await img.png().toBuffer(), m = aw
   let h = 2166136261; for (const ch of ten) h = Math.imul(h ^ ch.charCodeAt(0), 16777619) >>> 0; // FNV-1a: số giả ngẫu nhiên cố định theo tên ảnh
   const rnd = () => (h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0, h); // chuỗi số tiếp theo, vẫn cố định theo tên ảnh
   const pos = () => ({ left: g + (rnd() % (m.width - l.width - 2 * g)), top: g + (rnd() % (m.height - l.height - 2 * g)) });
-  const a = pos(), xa = (b) => Math.hypot(b.left - a.left, b.top - a.top), D = 0.55 * Math.min(m.width, m.height);
-  let b = pos(); for (let i = 0; i < 200 && xa(b) < D; i++) { const c = pos(); if (xa(c) > xa(b)) b = c; } // thử tới khi đủ xa; khung quá nhỏ thì lấy chỗ xa nhất đã thử
-  return sharp(buf).composite([{ input: LOGO, ...a }, { input: LOGO, ...b }]); };
+  // Né mặt nhân vật: trong 60 chỗ thử, lấy chỗ ít điểm màu da nhất; dấu thứ hai cách dấu đầu đủ xa (khung quá nhỏ thì lấy chỗ xa nhất)
+  const { data, info } = await sharp(buf).removeAlpha().resize({ width: 100 }).raw().toBuffer({ resolveWithObject: true }), k = 100 / m.width;
+  const da = (p) => { let c = 0; for (let y = p.top * k | 0; y < Math.min(info.height, (p.top + l.height) * k); y++) for (let x = p.left * k | 0; x < Math.min(100, (p.left + l.width) * k); x++) { const o = (y * 100 + x) * 3, r = data[o], g_ = data[o + 1], b_ = data[o + 2]; if (r > 60 && r > g_ * 1.12 && g_ > b_ * 1.04 && r < b_ * 3) c++; } return c; };
+  const L = Array.from({ length: 60 }, pos).map((p) => ({ ...p, da: da(p) })).sort((p, q) => p.da - q.da), a = L[0], xa = (p) => Math.hypot(p.left - a.left, p.top - a.top);
+  const b = L.find((p) => xa(p) >= 0.55 * Math.min(m.width, m.height)) || L.reduce((p, q) => (xa(q) > xa(p) ? q : p));
+  return sharp(buf).composite([a, b].map(({ left, top }) => ({ input: LOGO, left, top }))); };
 let n = 0;
 // Khung reuse có crop: cắt thẳng từ PNG gốc thành ảnh riêng <id>.webp (nét hơn phóng CSS, dấu chìm đúng cỡ). Web tự dùng ảnh này nếu có (src/data/index.js).
 const NGUON = new Map(); // id khung → PNG gốc

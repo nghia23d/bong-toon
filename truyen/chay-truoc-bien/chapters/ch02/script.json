@@ -18,7 +18,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 6 đêm tới Hội Cạn. Đêm nay nước sẽ lên lúc 4 giờ 45, sớm hơn đêm qua.",
+     "text": "Còn 6 đêm nữa là Hội Cạn. Trẻ con trên đảo bày trò tập chạy.",
      "x": 50,
      "y": 2
     },
@@ -153,7 +153,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Ngoài biển mà đứng ba giây là chết.",
+     "text": "Xuống biển thật, tù và kêu mà đứng ba giây là chết đó.",
      "x": 28,
      "y": 52
     }
@@ -202,6 +202,13 @@
      "text": "Đồng hồ của anh Khơi. Con không chỉnh đâu.",
      "x": 74,
      "y": 20
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Đèn giữ tháp, thổi tù và, nuôi Hến từ ngày Khơi mất tích.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -272,7 +279,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Đêm anh Khơi bị cuốn, tù và gọi về trễ thật mà ông.",
+     "text": "Đêm anh Khơi bị cuốn, tù và kêu trễ, đúng không ông?",
      "x": 30,
      "y": 10
     }
@@ -338,9 +345,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tù và làm bằng vỏ ốc. Thổi lên, cả đáy biển nghe. Áp tai vào, nghe được đáy biển.",
+     "text": "Tù và làm bằng vỏ ốc lớn. Áp tai vào, nghe được tiếng đập dưới đáy biển.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Tiếng đập này đêm nào cũng nghe. Cái gì dưới đó vậy?",
+     "x": 34,
+     "y": 90
     }
    ],
    "sfx": [
@@ -385,14 +399,14 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Thổi tù và mà không bịt tai bằng sáp thì vài hơi là điếc.",
+     "text": "Phải bịt sáp đã. Thổi tù và mà không bịt tai, vài hơi là điếc.",
      "x": 35,
      "y": 10
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Ông bịt mười hai năm rồi mà vẫn lãng tai đó.",
+     "text": "Bịt sáp mười hai năm mà ông vẫn lãng tai đó thôi.",
      "x": 72,
      "y": 56
     },
@@ -432,7 +446,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nửa đêm. Hến lén chui qua Vạch Đỏ.",
+     "text": "Nửa đêm, biển còn cạn. Hến lén chui qua Vạch Đỏ.",
      "x": 50,
      "y": 2
     },
@@ -472,7 +486,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Mà anh Khơi đi ngoài này vẫn còn sống đó.",
+     "text": "Vậy mà dấu giày anh Khơi lại đi ra tận đây.",
      "x": 50,
      "y": 10
     }
@@ -498,14 +512,14 @@
      "expression": "only her hand and lantern visible"
     }
    ],
-   "action_en": "a single row of shoe sole marks pressed into dark mud stops at the edge of bare black rock; the hand of HEN holds a lantern above the last mark",
+   "action_en": "a line of five boot prints pressed into dark wet mud leads away from the viewer and ends at the edge of a flat bare black rock; the rock itself is clean, no prints on it; in the foreground the hand of HEN holds a lit lantern low, the wristwatch with a round white dial on her wrist",
    "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "inner",
-     "text": "Tới đá thì hết bùn. Mất dấu giày của anh rồi.",
+     "text": "Dấu giày lên tới tảng đá thì hết. Anh đi đâu rồi?",
      "x": 50,
      "y": 88
     }
@@ -593,7 +607,15 @@
    "action_en": "HEN climbs fast up a tall leaning broken ship mast, high above the ground; far below two small lanterns look up",
    "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đội Vạch đuổi sát. Hến leo lên cột buồm trốn.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -622,9 +644,16 @@
     {
      "who": "kinh",
      "type": "say",
-     "text": "Chặt cột xuống!",
+     "text": "Chặt cột, bắt nó xuống!",
      "x": 28,
      "y": 15
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Kình — đội trưởng Đội Vạch",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -655,17 +684,24 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Ba tiếng… giống anh Khơi dậm chân.",
+     "text": "Ba tiếng… y như anh Khơi dậm chân ngoài cửa.",
      "x": 50,
      "y": 90
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cột đổ. Hến nhảy khỏi cột, chạy tiếp.",
+     "x": 50,
+     "y": 2
     }
    ],
    "sfx": [
     {
-     "text": "RẮC!",
+     "text": "RẮC! RẮC! RẮC!",
      "size": "L",
-     "x": 28,
-     "y": 22,
+     "x": 48,
+     "y": 16,
      "rotate": -14
     }
    ],
@@ -679,24 +715,24 @@
    "mood": "E",
    "place": "nha-hen",
    "scene_tint": "faded sepia memory",
-   "shot": "wide shot, one child only",
+   "shot": "full shot of one little girl sitting on the floor",
    "group_with": null,
    "cast": [
     {
      "id": "hen",
      "version": "be",
      "position": "fg",
-     "expression": "scared, hopeful"
+     "expression": "hopeful, lips parted, listening"
     }
    ],
-   "action_en": "memory: one small child, HEN aged seven, short black hair, pale yellow pyjamas, sits cross-legged on the wooden kitchen floor beside a low round table with one small oil lamp on it and looks up hopefully at a closed wooden door",
+   "action_en": "memory: one little GIRL, HEN aged seven, medium brown tan skin on her face, hands and feet, short black hair tied in two small pigtails with orange ribbons, pale yellow short-sleeved pyjamas, sits cross-legged on the wooden floor in front of a closed wooden door and turns her head toward the door, hopeful; no other person",
    "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, a fishing net on a hook, smooth blank plank walls",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Hồi nhỏ, nghe anh Khơi dậm chân ba cái trước thềm thì Hến mới mở cửa.",
+     "text": "Hồi Hến còn nhỏ, anh Khơi về là dậm chân ba cái. Nghe vậy Hến mới mở cửa.",
      "x": 50,
      "y": 2
     }
@@ -727,16 +763,16 @@
      "id": "khoi",
      "version": "xua",
      "position": "fg",
-     "expression": "grinning, rain on his face"
+     "expression": "calm and serious, mouth closed, kind eyes"
     },
     {
      "id": "hen",
      "version": "nho",
      "position": "mid",
-     "expression": "crying, shaking her head"
+     "expression": "frightened, crying"
     }
    ],
-   "action_en": "memory: KHOI, a cheerful young man of 21, and HEN, a frightened skinny girl of 15, sit inside a small wooden boat on a stormy sea at night; he puts a big orange cork life ring around her",
+   "action_en": "memory: inside a small wooden boat in heavy rain KHOI, a slim young man with a smooth young face, gently pulls an orange life ring down over the head of HEN, a skinny tan brown-skinned girl of 15; the ring already sits around her chest and shoulders; KHOI looks calm and serious, mouth closed; HEN cries and looks up at him",
    "background_en": "a tiny wooden boat on huge dark waves, heavy rain",
    "technique": null,
    "dialogue": [
@@ -751,8 +787,8 @@
      "who": "khoi",
      "type": "say",
      "text": "Chỉ còn một cái phao. Em nhẹ hơn, em đeo đi.",
-     "x": 35,
-     "y": 13
+     "x": 32,
+     "y": 60
     },
     {
      "who": "hen",
@@ -773,10 +809,10 @@
    "mood": "E",
    "place": "day-bien",
    "scene_tint": "faded blue-grey memory, rain",
-   "shot": "low angle, close on the boots",
+   "shot": "low angle close-up of one boot",
    "group_with": null,
    "cast": [],
-   "action_en": "memory: a young man seen only from the knees down, in dark trousers and big brown leather boots, stamps one boot hard on the wooden floor of a small boat; water splashes, a huge wave rises behind",
+   "action_en": "memory: a young man seen only from the knees down, in dark trousers and big brown leather work boots, stands on wet wooden boat planks and lifts one boot high; the flat rubber SOLE of the lifted boot faces the viewer and has dark tread bars and one big bright orange X stitched in the middle of it; small water splashes, a high dark wave behind him",
    "background_en": "a tiny wooden boat on huge dark waves, heavy rain",
    "technique": null,
    "dialogue": [
@@ -786,6 +822,13 @@
      "text": "Nghe dậm ba cái là anh về nghen!",
      "x": 50,
      "y": 10
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nói xong, sóng ập tới cuốn anh đi.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [
@@ -814,17 +857,17 @@
      "id": "hen",
      "version": "default",
      "position": "fg",
-     "expression": "arms over her face"
+     "expression": "shocked, mouth open, eyes wide, face fully visible"
     }
    ],
-   "action_en": "HEN falls down feet first through a jagged hole in a broken wooden ship deck, only her upper body is still above the deck, both arms thrown up, planks and splinters flying around her",
+   "action_en": "HEN falls down feet first through a jagged hole in a broken wooden ship deck, only her upper body is still above the deck; her two hands grab at the broken edge of the deck, one hand on the left side and one hand on the right side; planks and splinters fly around her",
    "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Cột gãy. Hến rơi thủng boong, lọt vào bụng một con tàu.",
+     "text": "Boong tàu mục vỡ toang. Hến rơi lọt vào bụng một con tàu.",
      "x": 50,
      "y": 2
     }
@@ -865,7 +908,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đội Vạch đi ngang qua, không ai thấy.",
+     "text": "Đội Vạch đi ngang qua, không thấy Hến.",
      "x": 50,
      "y": 2
     }
@@ -898,7 +941,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lát sau, Kình quay lại Vạch Đỏ một mình.",
+     "text": "Lát sau, gần chỗ Hến trốn, Kình quay lại một mình.",
      "x": 50,
      "y": 2
     }
@@ -942,10 +985,18 @@
    "shot": "close-up of a boot on the ground",
    "group_with": null,
    "cast": [],
-   "action_en": "close-up at ground level: a tall black rubber boot of a woman stands sideways on dark wet mud and smears a long flat streak through a row of tread marks, half of the marks already wiped away, the navy blue hem of a long coat above",
+   "action_en": "close-up at ground level: one tall black rubber boot of a woman, seen from the side, drags its sole across dark wet mud and leaves a smooth flat smear behind it; the mud around it is plain and bare; the navy blue hem of a long coat above the boot",
    "background_en": "smooth dark wet mud, lantern light from the side",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Kình lấy giày chà mất dấu chữ X.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "XOẸT",
@@ -982,7 +1033,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Kình nhận ra dấu giày của anh tôi. Sao lại xoá đi?",
+     "text": "Kình biết gì về anh Khơi mà phải giấu?",
      "x": 50,
      "y": 90
     }
