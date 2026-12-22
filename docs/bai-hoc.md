@@ -90,3 +90,11 @@ Mỗi dòng: lỗi đã gặp → cách tránh. Gặp lỗi mới thì cập nh�
 - Lỗi lặp nhiều nhất: sẹo lông mày TRÁI của Diễn (sai bên/mờ), ngón chàm chỉ tay PHẢI của Tiên (vẽ cả hai tay hoặc tay trái), Tiên vừa cầm que tre vừa cài que trên búi (thành 2 que), dao/túi của Cẩm cùng một bên hông. Ghi thẳng "viewer's LEFT/RIGHT" khi nhân vật quay lưng hoặc nhìn thẳng.
 - 13 gói Sonnet: 49–90K token/gói, 30–80 giây; 17 khung phải vẽ lại.
 - Codex: lệnh thử "Trả lời: OK" vẫn qua nhưng lệnh vẽ báo hết credit ngay sau đó, nên kiểm credit bằng lệnh thử không đủ chắc.
+
+## 22/12: làm lại giao diện web
+- Băng ảnh trôi ngang (width:max-content) trong lưới 1 cột làm cả cột giãn theo, đẩy chữ ra 1.461px: phần tử con của grid phải có `min-width:0`, cột `minmax(0,1fr)`.
+- Lề âm trên phần tử flex đầu tiên làm khung flex hẹp lại và ảnh bị co (bìa thành dải mỏng): chỉ đặt lề âm cho phần tử thứ hai trở đi, ảnh để `flex:none`.
+- Chữ rỗng bằng `-webkit-text-stroke` lộ nét chồng bên trong chữ (R, dấu Ồ): tô màu nền + `paint-order:stroke fill` để nửa trong của nét bị che.
+- Trang Khám phá từng gắn `data-chaps` (số chương) lên thẻ truyện, stats.js tưởng là danh sách chương: gửi thêm 24 yêu cầu đếm, bị abacus chặn 429. Đặt tên thuộc tính riêng cho từng việc.
+- Nội dung tự chuyển động phải có nút dừng thật (WCAG 2.2.2) và khi Tab vào phải kéo được phần tử đang focus vào vùng nhìn.
+

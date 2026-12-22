@@ -3,8 +3,10 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE, BUILD } from '../config.mjs';
-import '@fontsource/baloo-2/700.css';
-import '@fontsource/baloo-2/800.css';
+import '@fontsource/phudu/800.css'; // chữ tựa: tiêu đề, tên truyện (Phudu, nhà thiết kế Việt, có sẵn dấu tiếng Việt)
+// tải trước file chữ tựa (12 KB) để tiêu đề lớn không đổi font giữa chừng làm xê dịch trang; Vite cho cùng tên file với CSS ở trên.
+// Phần dấu tiếng Việt (3 KB) Vite đã nhúng thẳng vào CSS nên không cần tải trước.
+import phuduLatin from '@fontsource/phudu/files/phudu-latin-800-normal.woff2?url';
 import '@fontsource/be-vietnam-pro/400.css';
 import '@fontsource/be-vietnam-pro/600.css';
 import '@fontsource/be-vietnam-pro/700.css';
@@ -34,13 +36,14 @@ const NOTICE = `<!--
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" as="font" type="font/woff2" href={phuduLatin} crossorigin>
   <title>{full}</title>
   <meta name="description" content={description}>
   {noindex ? <meta name="robots" content="noindex, noai, noimageai"> : <><meta name="robots" content="index, follow, noai, noimageai, max-image-preview:large"><link rel="canonical" href={canonical}></>}
   <meta name="tdm-reservation" content="1">
   <meta name="tdm-policy" content={abs('/chinh-sach/#ban-quyen').href}>
   <meta name="copyright" content={`© ${SITE.name}`}>
-  <meta name="theme-color" content="#F8F6F0" id="themeColor">
+  <meta name="theme-color" content="#FFFFFF" id="themeColor">
   <link rel="icon" href="/assets/logo.webp" type="image/webp">
   <link rel="apple-touch-icon" href="/assets/logo-180.png">
   <link rel="sitemap" href="/sitemap-index.xml">
@@ -59,7 +62,7 @@ const NOTICE = `<!--
     // Chọn sáng/tối trước khi vẽ trang để không nháy: theo lựa chọn đã lưu, chưa chọn thì theo máy.
     (function (d) { d.classList.add('js'); var t = null; try { t = localStorage.getItem('bt:theme'); } catch (e) {}
       if (t === 'toi' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) d.dataset.theme = 'toi';
-      var m = document.getElementById('themeColor'); if (m && d.dataset.theme) m.content = '#1A1C27';
+      var m = document.getElementById('themeColor'); if (m && d.dataset.theme) m.content = '#0E1022';
       // có lịch sử đọc: giữ sẵn chỗ cho hàng "Đọc tiếp" ở trang chủ để trang không bị đẩy khi JS điền vào
       try { if (Object.keys(JSON.parse(localStorage.getItem('bt:doc')) || {}).length) d.dataset.reads = '1'; } catch (e) {}
       // trang này là HTML cũ (đã có tab khác thấy bản mới hơn, xem app.js): tải lại ngay trước khi vẽ, mỗi bản một lần

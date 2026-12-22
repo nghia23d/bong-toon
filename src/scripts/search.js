@@ -48,7 +48,7 @@ if (kp) {
   const SORT = {
     moi: (a, b) => (b.dataset.updated || '').localeCompare(a.dataset.updated || ''),
     ten: (a, b) => a.dataset.title.localeCompare(b.dataset.title, 'vi'),
-    chuong: (a, b) => b.dataset.chaps - a.dataset.chaps,
+    chuong: (a, b) => b.dataset.nchap - a.dataset.nchap,
     xem: (a, b) => (stats[b.dataset.slug]?.views || 0) - (stats[a.dataset.slug]?.views || 0),
     sao: (a, b) => (stats[b.dataset.slug]?.rating_avg || 0) - (stats[a.dataset.slug]?.rating_avg || 0) || (stats[b.dataset.slug]?.rating_count || 0) - (stats[a.dataset.slug]?.rating_count || 0),
   };

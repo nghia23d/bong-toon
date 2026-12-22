@@ -21,24 +21,28 @@ const linkReuse = (chs) => { const byId = new Map(chs.flatMap((c) => c.panels.ma
 // khung reuse có crop mà nen-anh.mjs đã cắt riêng thành <id>.webp: dùng như khung vẽ thường (nét hơn, dấu chìm đúng cỡ)
 const cropRieng = (slug, chs) => { chs.forEach((c) => c.panels.forEach((p) => { if (p.reuse?.crop && ANH[`/truyen/${slug}/${pad(c.n)}/${p.id}.webp`]) { p.im = p.id; p.reuse = null; } })); return chs; };
 export const asset = (src) => (ANH[src] || existsSync('public' + src) ? src : null);
+// Ảnh nhỏ do tools/web/anh-nho.mjs làm (chạy trước build): <thư mục>/nho/<ảnh>.webp rộng 360px, bìa bia-nho.webp rộng 400px. Chưa có thì dùng ảnh gốc.
+const nho = (img, w = 360) => { if (!img) return img; const src = img.src.replace(/\/([^/]+)\.webp$/, '/nho/$1.webp'); return existsSync('public' + src) ? { ...img, src, w, h: Math.round((w * img.h) / img.w) } : img; };
+const biaNho = (cover) => (cover && [cover.replace(/\/bia\.webp$/, '/bia-nho.webp'), cover.replace(/\/([^/]+)\.webp$/, '/nho/$1.webp')].find((x) => x !== cover && existsSync('public' + x))) || cover;
 // draft: true = chưa hiện lên web. ra: N = chỉ hiện chương 1..N (truyện đang vẽ dở). Truyện cập nhật gần nhất đứng trước.
 const FILES = import.meta.glob('./*.json', { eager: true, import: 'default' });
 export const STORIES = Object.entries(FILES).filter(([f]) => !f.endsWith('/anh.json')).map(([, d]) => d).filter((d) => d.slug && (!d.draft || process.env.DRAFT)) // DRAFT=1 npm run build: hiện cả truyện nháp để soát ở máy
   .map(({ cast = [], ...s }) => ({ genres: [], long: [], ...s, cast, cover: asset(`/truyen/${s.slug}/bia.webp`), chapters: cropRieng(s.slug, linkReuse(chaptersOf(s.slug).filter((c) => !s.ra || c.n <= s.ra).map((c) => ({ ...c, panels: c.panels.map(toPanel) })))) }))
-  .map((s) => { if (!s.cover) { const im = s.chapters[0]?.panels.find((p) => p.im)?.im, src = im && `/truyen/${s.slug}/01/${im}.webp`; if (src && ANH[src]) s.cover = src; } return s; }) // chưa có bìa: tạm dùng khung đầu chương 1
+  .map((s) => { if (!s.cover) { const im = s.chapters[0]?.panels.find((p) => p.im)?.im, src = im && `/truyen/${s.slug}/01/${im}.webp`; if (src && ANH[src]) s.cover = src; } s.coverSm = biaNho(s.cover); return s; }) // chưa có bìa: tạm dùng khung đầu chương 1. coverSm = bìa nhỏ cho thẻ truyện
   .sort((a, b) => (b.updated || '').localeCompare(a.updated || '') || a.title.localeCompare(b.title, 'vi'));
 export const story = (slug) => STORIES.find((s) => s.slug === slug);
 // Đường dẫn ảnh của một khung; null nếu ảnh chưa vẽ (web hiện khung tạm). anh.json do tools/ve-anh/nen-anh.mjs ghi: { "<đường dẫn>": [rộng, cao, màu] }.
 export const panelImg = (slug, ch, im) => { if (!im) return null; const src = `/truyen/${slug}/${pad(ch)}/${im}.webp`; return ANH[src] ? { src, w: ANH[src][0], h: ANH[src][1], bg: ANH[src][2] } : null; };
 // Ảnh đại diện của một chương: khung có ảnh thứ 2 (thường là cận cảnh), không có thì khung đầu
 // ảnh nhỏ của chương: trường thumb (tên ảnh) trong script.json nếu có, không thì khung có ảnh thứ 2
-export const chapThumb = (slug, c) => { const ims = c.panels.filter((p) => p.im).map((p) => p.im); return panelImg(slug, c.n, c.thumb) || panelImg(slug, c.n, ims[1]) || panelImg(slug, c.n, ims[0]); };
+// k = số thứ tự khung trong chương (link #k<số> mở trang đọc đúng khung đó)
+export const chapThumb = (slug, c) => { const ps = c.panels.map((p, i) => ({ im: p.im, k: i + 1 })).filter((p) => p.im); const p = [ps.find((x) => x.im === c.thumb), ps[1], ps[0]].find((x) => x && panelImg(slug, c.n, x.im)); return p ? { ...nho(panelImg(slug, c.n, p.im)), k: p.k } : null; };
 export const chapUrl = (slug, n) => `/truyen/${slug}/chuong-${n}/`;
 export const storyUrl = (slug) => `/truyen/${slug}/`;
 // Màu và kiểu chữ riêng của truyện, chỉ dùng trong trang của truyện đó (Base.astro gắn vào <body>)
 const FONT = { serif: '"Noto Serif","Source Serif 4",Georgia,"Times New Roman",serif' };
 export const storyStyle = (s) => [/^#[0-9a-f]{6}$/i.test(s.accent || '') ? `--story:${s.accent}` : '', FONT[s.font] ? `--story-font:${FONT[s.font]}` : ''].filter(Boolean).join(';') || undefined;
 // Dữ liệu gọn cho JS phía trình duyệt: tủ truyện, đọc tiếp, ô tìm kiếm (/tim.json)
-export const brief = (s) => ({ slug: s.slug, title: s.title, tagline: s.tagline, cover: s.cover, url: storyUrl(s.slug), total: s.chapters.length, chaps: s.chapters.map((c) => ({ n: c.n, title: c.title, url: chapUrl(s.slug, c.n) })) });
+export const brief = (s) => ({ slug: s.slug, title: s.title, tagline: s.tagline, cover: s.coverSm, url: storyUrl(s.slug), total: s.chapters.length, chaps: s.chapters.map((c) => ({ n: c.n, title: c.title, url: chapUrl(s.slug, c.n) })) });
 // Chữ để tìm: tên, tác giả, thể loại, xuất xứ, tên nhân vật (app gỡ dấu khi so)
 export const haystack = (s) => [s.title, s.tagline, s.author, s.origin, ...s.genres, ...s.cast.map((c) => c.name)].filter(Boolean).join(' ');

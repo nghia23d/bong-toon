@@ -41,7 +41,7 @@ const built = new Date(parseInt(BUILD, 36)).toLocaleString('vi-VN', { timeZone: 
       {rows.map(({ s, ch, panels, need, drawn, pics }) => (
         <article class="adm-story" data-stat-slug={s.slug}>
           <header class="adm-story-head">
-            {s.cover ? <img src={s.cover} alt="" width="80" height="120" loading="lazy"> : <span class="ph">Chưa có bìa</span>}
+            {s.cover ? <img src={s.coverSm} alt="" width="80" height="120" loading="lazy"> : <span class="ph">Chưa có bìa</span>}
             <div>
               <h2><a href={storyUrl(s.slug)}>{s.title}</a></h2>
               <p>{s.status}, {s.chapters.length} chương, {panels} khung. Cập nhật {s.updated || 'chưa ghi'}.</p>

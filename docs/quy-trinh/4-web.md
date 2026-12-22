@@ -33,7 +33,8 @@ src/scripts/stats.js           Lượt xem + đánh giá (chỉ chạy khi có S
 src/scripts/reader.js          Thanh tiến độ, nhớ vị trí, tải trước ảnh, nút lên đầu/xuống cuối, phím ← →.
 src/scripts/bubbles.js         Tự tách bong bóng thoại bị đè trong cùng khung (mọi cỡ màn hình).
 src/scripts/store.js           localStorage: bt:doc (đọc dở), bt:tu (tủ), bt:theme; stats.js thêm bt:sao (điểm mình đã chấm).
-src/styles/global.css          Toàn bộ CSS, chia mục bằng chú thích.
+src/styles/global.css          Toàn bộ CSS, chia mục bằng chú thích. Đầu file ghi ý tưởng thiết kế và mọi biến màu.
+tools/web/anh-nho.mjs          Ảnh nhỏ cho web (ảnh đại diện chương 360px, bìa 400px), tự chạy trước build và trong deploy.sh; chỉ làm ảnh còn thiếu.
 worker/                        Cloudflare Worker + D1 đếm lượt xem, lưu đánh giá. Cách dựng: worker/README.md.
 .pages.yml                     Cấu hình Pages CMS (sửa nội dung trên GitHub bằng biểu mẫu).
 astro.config.mjs               Gắn base path, sitemap (bỏ /404, /tu-truyen, /admin, *.json).
@@ -55,6 +56,12 @@ astro.config.mjs               Gắn base path, sitemap (bỏ /404, /tu-truyen, 
 
 Lựa chọn của `status`, `origin`, `age` nằm trong `FILTERS` (`src/config.mjs`) và `.pages.yml`; thêm giá trị mới thì sửa cả hai.
 
+## Trang chủ: bức tường tranh, bìa bay
+
+- Bức tường tranh: ảnh đại diện từng chương (`chapThumb`, ảnh nhỏ), xen kẽ các truyện, tối đa 18 khung chia 3 cột; mỗi cột in hai lần để trôi lặp liền mạch (bản sao `aria-hidden`, `tabindex=-1`). Bấm khung là mở chương ở `#k<số khung>`. Trôi dọc ở PC, thành hai băng ngang ở ≤ 900px. Dừng khi rê chuột, khi Tab vào, khi bấm nút "Dừng tranh trôi" (nhớ ở `bt:tuong`), khi cuộn khỏi màn hình; giảm chuyển động thì đứng yên và cuộn được.
+- Bìa bay (View Transitions giữa hai trang): link có `data-vt="<slug>"`, ảnh bìa trong thẻ có `data-vt-cover` (hoặc nằm trong khối `data-vt-box`). app.js chỉ gắn `view-transition-name: bia` cho đúng ảnh vừa bấm, vì tên phải là duy nhất trên trang; trang truyện có sẵn tên đó ở `.story-cover` và `<link rel="expect" href="#bia" blocking="render">`. Thêm thẻ truyện mới thì dùng `StoryCard.astro` là có sẵn.
+- Tránh: đặt thuộc tính `data-chaps` lên phần tử khác ngoài danh sách chương (stats.js coi đó là danh sách chương và gửi yêu cầu đếm thừa).
+
 ## Trang đọc
 
 - Mỗi khung giữ sẵn tỉ lệ (`--ar`) và màu nền (`--bg`) của ảnh: cuộn nhanh không giật, không nháy trắng. Ảnh tải trước ~3 màn hình; gần cuối chương tải trước chương sau.
@@ -66,7 +73,7 @@ Lựa chọn của `status`, `origin`, `age` nằm trong `FILTERS` (`src/config.
 
 1. Dữ liệu truyện theo `1-truyen-moi.md` (mục "nhiều truyện"); kịch bản ở `truyen/<slug>/chapters/`.
 2. Tạo `src/data/<slug>.json` cùng dạng `gio-nguoc.json` (để `"draft": true` tới khi có ảnh). Không cần sửa mã: trang chủ, Khám phá, tìm kiếm, admin tự nhận.
-3. Ảnh vào `public/truyen/<slug>/` (bìa `bia.webp`, nhân vật `nv/<id>.webp`).
+3. Ảnh vào `public/truyen/<slug>/` (bìa `bia.webp`, nhân vật `nv/<id>.webp`). Ảnh nhỏ (`bia-nho.webp`, `<chương>/nho/`) tự tạo khi build, nhớ commit cùng.
 
 ## Sửa nội dung bằng Pages CMS
 
@@ -88,6 +95,8 @@ Vào https://app.pagescms.org, đăng nhập GitHub, chọn repo. Sửa được
 - **Mobile first**: thiết kế và soát kỹ ở 360–390px trước (một màn hình phải đọc được nội dung chính, không phải cuộn để thấy thứ vừa bấm), rồi soát kỹ PC 1440px. Sửa lỗi chỉ có trên mobile thì không đụng bản PC.
 - Giao diện là của **nền tảng Nghĩa Toon**, hợp mọi thể loại. Màu / họa tiết riêng của truyện chỉ dùng trong trang của truyện đó, lấy từ `accent` / `font` trong dữ liệu truyện.
 - Vui, sáng, sạch; đẹp cả sáng lẫn tối, cả PC lẫn mobile. Menu hamburger, không thanh điều hướng dưới. Thanh tiến độ thẳng, mảnh, không hiện %.
+- Ngôn ngữ thiết kế "Mực in và đèn ngủ" (22/12/2026): tranh là màu, giao diện chỉ có mực (`--ink`), giấy (`--bg`), đỏ bong bóng của logo (`--main`) và vàng đèn ngủ (`--lamp`). Dùng chính ngữ pháp truyện tranh: khung viền mực góc nhỏ (`--frame`, `--r`), bóng đổ lệch khi rê chuột (`--pop`, hoặc màu riêng của truyện `--acc`/`--story`), bong bóng thoại, hộp lời dẫn, gạch mực dưới tiêu đề. Chữ tựa là font **Phudu** (in hoa sẵn, nhà thiết kế Việt), chữ đọc là Be Vietnam Pro. Không thêm màu pastel, nền chấm bi hay lớp hạt (Nghĩa đã chê).
+- Chuyển động: một nhịp mở màn ở trang chủ (bong bóng chào theo giờ, khẩu hiệu, ba chấm), bức tường tranh trôi chậm, bìa bay khi chuyển trang. Thêm hiệu ứng mới phải là phản hồi khi người đọc bấm / rê, đừng rải hiệu ứng trôi lên ở mọi mục.
 - Hàng vuốt ngang: thẻ sau phải ló ra một phần và có thanh vị trí bên dưới.
 - Hiệu ứng vừa phải, tôn trọng `prefers-reduced-motion`. Vùng chạm ≥ 44px. Ảnh luôn có width/height. Chữ phụ (`--ink2`) đạt tương phản ≥ 4.5:1 ở cả sáng và tối.
 - Không bao giờ hiện số liệu giả (lượt xem, sao, xếp hạng); không có số thật thì không hiện.

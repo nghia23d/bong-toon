@@ -1,27 +1,40 @@
 ---
-// Trang chủ của nền tảng: lời chào + ô tìm, một truyện đề cử (gọn, không chiếm nửa màn hình), rồi các hàng khám phá
-// tự dài ra theo số truyện: Đọc tiếp (lịch sử trên máy), Theo thể loại, Đọc thử, Tất cả truyện.
+// Trang chủ của nền tảng: lời chào theo giờ + khẩu hiệu + ô tìm, bên cạnh là bức tường tranh trôi chậm (khung thật của các truyện,
+// bấm là đọc từ đúng khung đó). Rồi Đọc tiếp (lịch sử trên máy), Đề cử, Theo thể loại, Đọc thử, Tất cả truyện. Tự dài ra theo số truyện.
 import Base from '../layouts/Base.astro';
 import StoryCard from '../components/StoryCard.astro';
 import Rail from '../components/Rail.astro';
 import { SITE } from '../config.mjs';
-import { STORIES, chapUrl, storyUrl, panelImg, brief } from '../data/index.js';
+import { STORIES, chapUrl, storyUrl, panelImg, chapThumb, brief } from '../data/index.js';
 const stories = STORIES;
 const feat = stories.find((s) => s.featured) || stories[0];
-const genres = [...new Set(stories.flatMap((s) => s.genres))].map((g) => ({ g, n: stories.filter((s) => s.genres.includes(g)).length })).sort((a, b) => b.n - a.n);
+const genres = [...new Set(stories.flatMap((s) => s.genres))].map((g) => { const ss = stories.filter((s) => s.genres.includes(g)); return { g, n: ss.length, covers: ss.map((s) => s.coverSm).filter(Boolean).slice(0, 3) }; }).sort((a, b) => b.n - a.n);
+// Bức tường tranh: ảnh đại diện từng chương, xen kẽ các truyện (chương 1 của mỗi truyện, rồi chương 2…), tối đa 18 khung chia 3 cột
+const per = stories.map((s) => s.chapters.map((c) => ({ s, c, t: chapThumb(s.slug, c) })).filter((x) => x.t));
+const wall = [];
+for (let i = 0; wall.length < 18 && per.some((l) => l[i]); i++) per.forEach((l) => { if (l[i] && wall.length < 18) wall.push(l[i]); });
+const cols = [0, 1, 2].map((j) => wall.filter((_, i) => i % 3 === j)).filter((c) => c.length);
+const [l1, l2] = SITE.slogan.includes('… ') ? SITE.slogan.split('… ') : [SITE.slogan, ''];
 // "Đọc thử": một khung có ảnh và một câu thoại đủ dài, gần giữa chương 1 của truyện đề cử
 const c1 = feat?.chapters[0], mid = (c1?.panels.length || 0) / 2;
 const tease = c1?.panels.map((p, i) => ({ i, im: panelImg(feat.slug, c1.n, p.im), line: p.b.find((b) => b[0] !== 'narr' && b[3].length >= 20)?.[3] }))
   .filter((x) => x.im && x.line).sort((a, b) => Math.abs(a.i - mid) - Math.abs(b.i - mid) || b.i - a.i)[0];
 const genreUrl = (g) => `/truyen/?the-loai=${encodeURIComponent(g)}`;
+const accent = (s) => (/^#[0-9a-f]{6}$/i.test(s.accent || '') ? `--acc:${s.accent}` : undefined); // màu riêng của truyện: bóng đổ khi rê chuột
 ---
 <Base page="home" title={`${SITE.name}: đọc truyện tranh cuộn dọc tiếng Việt`} description={SITE.description} image={feat?.cover || undefined}>
   <section class="home-top">
     <div class="wrap hero">
-      <div class="hero-intro">
-        <p class="bubble">{SITE.slogan}</p>
-        <h1>Truyện tranh cuộn dọc tiếng Việt</h1>
-        <p class="hero-lead">Truyện gốc nhiều thể loại, đọc miễn phí trên điện thoại và máy tính. Web tự nhớ chỗ bạn đọc dở.</p>
+      <div class="hero-txt">
+        <p class="bubble hero-hi" id="chao">Tối nay đọc gì?</p>
+        <!-- lời chào theo giờ trên máy người đọc, đặt ngay sau bong bóng để chữ đúng từ lần vẽ đầu -->
+        <script is:inline>(function () { var e = document.getElementById('chao'), d = new Date(), h = d.getHours(), t = ('0' + h).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
+          e.textContent = h >= 22 || h < 4 ? t + ' rồi đó.' : h < 11 ? 'Chào buổi sáng.' : h < 14 ? 'Nghỉ trưa, đọc một chương?' : h < 18 ? 'Chiều nay đọc gì?' : 'Tối nay đọc gì?'; })();</script>
+        <h1 class="hero-h">
+          <span class="hero-l1">{l1}{l2 && <><span class="dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span><span class="sr">…</span></>}</span>
+          {l2 && <span class="hero-l2">{l2}</span>}
+          <span class="hero-sub">Truyện tranh cuộn dọc tiếng Việt, truyện gốc nhiều thể loại, đọc miễn phí.</span>
+        </h1>
         <form class="find" action="/truyen/" method="get" role="search">
           <label class="sr" for="home-q">Tìm truyện</label>
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
@@ -31,19 +44,26 @@ const genreUrl = (g) => `/truyen/?the-loai=${encodeURIComponent(g)}`;
         {genres.length > 0 && <ul class="hero-genres" aria-label="Thể loại" data-fade>{genres.map(({ g }) => <li><a href={genreUrl(g)}>{g}</a></li>)}</ul>}
       </div>
 
-      {feat && <article class="feat" aria-labelledby="feat-h">
-        <a class="feat-cover" href={storyUrl(feat.slug)} tabindex="-1" aria-hidden="true">
-          {feat.cover ? <img src={feat.cover} alt="" width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}
-        </a>
-        <div class="feat-txt">
-          <span class="badge-bubble">Đề cử</span>
-          <h2 id="feat-h"><a href={storyUrl(feat.slug)}>{feat.title}</a></h2>
-          <p class="feat-tag">{feat.tagline}</p>
-          <p class="feat-short">{feat.short}</p>
-          <p class="feat-meta"><span>{feat.genres.join(', ')}</span><span>{feat.chapters.length} chương, {feat.status.toLowerCase()}</span><span class="stat" data-stat={feat.slug} hidden></span></p>
-          {feat.chapters.length > 0 && <a class="btn btn-main" href={chapUrl(feat.slug, feat.chapters[0].n)} data-continue={feat.slug}>Đọc từ chương 1</a>}
+      {cols.length > 0 && <div class="wall" data-wall>
+        <h2 class="sr" id="wall-h">Khung tranh từ các truyện, bấm để đọc từ khung đó</h2>
+        <div class="wall-in" role="group" aria-labelledby="wall-h">
+          {cols.map((col, j) => <ul class="wall-col">
+            {[...col, ...col].map((x, i) => { const dup = i >= col.length; return (
+              <li aria-hidden={dup ? 'true' : undefined} style={accent(x.s)}><a href={`${chapUrl(x.s.slug, x.c.n)}#k${x.t.k}`} tabindex={dup ? '-1' : undefined} aria-label={dup ? undefined : `Đọc ${x.s.title}, chương ${x.c.n}: ${x.c.title}, từ khung này`}>
+                <img src={x.t.src} alt="" width={x.t.w} height={x.t.h} loading={dup || j === 2 ? 'lazy' : undefined} decoding="async" fetchpriority={i < 2 && j < 2 ? undefined : 'low'}>
+                <span class="wall-cap" aria-hidden="true">{x.s.title}<small>Chương {x.c.n}: {x.c.title}</small></span>
+              </a></li>); })}
+          </ul>)}
         </div>
-      </article>}
+        <div class="wall-bar">
+          <p>Bấm vào một khung để đọc từ đúng khung đó.</p>
+          <button class="wall-btn" type="button" data-wall-btn>
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
+            <span>Dừng tranh trôi</span>
+          </button>
+        </div>
+      </div>}
     </div>
   </section>
 
@@ -54,11 +74,34 @@ const genreUrl = (g) => `/truyen/?the-loai=${encodeURIComponent(g)}`;
     </div>
   </section>
 
+  {feat && <section class="feat-sec" aria-labelledby="feat-h" data-vt-box>
+    {feat.coverSm && <img class="feat-bg" src={feat.coverSm} alt="" width="400" height="600" loading="lazy" decoding="async" aria-hidden="true">}
+    <div class="wrap feat">
+      <a class="feat-cover" href={storyUrl(feat.slug)} data-vt={feat.slug} tabindex="-1" aria-hidden="true">
+        {feat.cover ? <img src={feat.cover} alt="" width="800" height="1200" loading="lazy" decoding="async" data-vt-cover> : <span class="ph">Bìa đang vẽ</span>}
+      </a>
+      <div class="feat-txt">
+        <span class="badge-bubble">Đề cử</span>
+        <h2 id="feat-h"><a href={storyUrl(feat.slug)} data-vt={feat.slug}>{feat.title}</a></h2>
+        <p class="feat-tag">{feat.tagline}</p>
+        <p class="feat-short">{feat.short}</p>
+        <p class="feat-meta"><span>{feat.genres.join(', ')}</span><span>{feat.chapters.length} chương, {feat.status.toLowerCase()}</span><span class="stat" data-stat={feat.slug} hidden></span></p>
+        <div class="cta">
+          {feat.chapters.length > 0 && <a class="btn btn-main" href={chapUrl(feat.slug, feat.chapters[0].n)} data-continue={feat.slug}>Đọc từ chương 1</a>}
+          <a class="btn btn-ghost" href={storyUrl(feat.slug)} data-vt={feat.slug}>Xem truyện</a>
+        </div>
+      </div>
+    </div>
+  </section>}
+
   {genres.length > 0 && <section class="sec sec-row" id="the-loai" aria-labelledby="the-loai-h">
     <div class="wrap">
       <div class="row-head"><h2 id="the-loai-h">Theo thể loại</h2><a class="row-more" href="/truyen/">Mở trang Khám phá</a></div>
       <ul class="genre-tiles">
-        {genres.map(({ g, n }) => <li><a href={genreUrl(g)}><strong>{g}</strong><small>{n} truyện</small></a></li>)}
+        {genres.map(({ g, n, covers }) => <li><a href={genreUrl(g)}>
+          <span class="gt-fan" aria-hidden="true">{covers.map((c) => <img src={c} alt="" width="400" height="600" loading="lazy" decoding="async">)}</span>
+          <span class="gt-name">{g}</span><small>{n} truyện</small>
+        </a></li>)}
       </ul>
     </div>
   </section>}

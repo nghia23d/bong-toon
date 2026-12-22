@@ -42,7 +42,7 @@ const SEL = [['tinh-trang', 'status', 'Tình trạng'], ['xuat-xu', 'origin', 'X
       </div>
 
       <ul class="stories" id="kp-list">
-        {stories.map((s, i) => <li data-find={haystack(s)} data-genres={s.genres.join('|')} data-status={s.status} data-origin={s.origin} data-age={s.age} data-updated={s.updated} data-title={s.title} data-chaps={s.chapters.length} data-slug={s.slug}><StoryCard s={s} eager={i < 4} /></li>)}
+        {stories.map((s, i) => <li data-find={haystack(s)} data-genres={s.genres.join('|')} data-status={s.status} data-origin={s.origin} data-age={s.age} data-updated={s.updated} data-title={s.title} data-nchap={s.chapters.length} data-slug={s.slug}><StoryCard s={s} eager={i < 4} /></li>)}
       </ul>
       <div class="kp-empty" id="kp-empty" hidden>
         <img src="/assets/logo.webp" alt="" width="72" height="72">

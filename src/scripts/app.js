@@ -7,7 +7,7 @@ const keep = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 // Sáng / tối: chưa chọn thì theo máy (đặt sẵn trong Base.astro); bấm nút thì nhớ lựa chọn.
 // Đổi màu bằng một vòng tròn lan ra từ nút (View Transitions), máy không hỗ trợ hoặc giảm chuyển động thì đổi ngay.
 const meta = $('#themeColor');
-const apply = (toi) => { if (toi) d.dataset.theme = 'toi'; else delete d.dataset.theme; if (meta) meta.content = toi ? '#1A1C27' : '#F8F6F0'; };
+const apply = (toi) => { if (toi) d.dataset.theme = 'toi'; else delete d.dataset.theme; if (meta) meta.content = toi ? '#0E1022' : '#FFFFFF'; };
 $$('[data-theme-btn]').forEach((b) => b.addEventListener('click', () => {
   const toi = d.dataset.theme !== 'toi'; keep('bt:theme', toi ? 'toi' : 'sang');
   if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return apply(toi);
@@ -82,6 +82,47 @@ if (dt) {
   if (!list.length) d.removeAttribute('data-reads');
 }
 $$('[data-rail]').forEach(rail);
+
+// Bấm thẻ truyện / bìa Đề cử: bìa "bay" sang bìa ở trang truyện (chuyển cảnh giữa hai trang, tên "bia" trong global.css).
+// Tên chuyển cảnh phải là duy nhất trên trang, nên chỉ gắn cho đúng ảnh vừa bấm; quay lại bằng nút Back thì gỡ tên.
+const vtOff = () => $$('[data-vt-cover]').forEach((im) => { im.style.viewTransitionName = ''; });
+addEventListener('click', (e) => {
+  const a = e.target.closest('a[data-vt]');
+  if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const im = a.querySelector('[data-vt-cover]') || a.closest('[data-vt-box]')?.querySelector('[data-vt-cover]');
+  vtOff(); if (im) im.style.viewTransitionName = 'bia';
+});
+addEventListener('pageshow', vtOff);
+
+// Bức tường tranh (trang chủ): nút dừng / cho trôi, nhớ lựa chọn; tự dừng khi cuộn khỏi màn hình cho đỡ tốn pin
+const wall = $('[data-wall]');
+if (wall) {
+  const btn = $('[data-wall-btn]', wall), label = $('span', btn);
+  const set = (p) => { wall.classList.toggle('is-paused', p); label.textContent = p ? 'Cho tranh trôi tiếp' : 'Dừng tranh trôi'; };
+  let p = false; try { p = localStorage.getItem('bt:tuong') === 'dung'; } catch (e) {}
+  set(p);
+  btn.addEventListener('click', () => { p = !p; set(p); keep('bt:tuong', p ? 'dung' : 'troi'); });
+  new IntersectionObserver(([en]) => wall.classList.toggle('is-off', !en.isIntersecting)).observe(wall);
+  // Dùng phím Tab: khung đang chọn có thể nằm ngoài vùng nhìn, kéo cột tới cho thấy rõ; rời tường thì cột trôi lại như cũ
+  const cols = $$('.wall-col', wall), box = $('.wall-in', wall);
+  wall.addEventListener('focusin', (e) => {
+    const a = e.target.closest('.wall-col a'); if (!a || !a.matches(':focus-visible')) return; // chỉ khi dùng phím, bấm chuột thì để yên
+    if (calm()) return a.scrollIntoView({ block: 'nearest', inline: 'nearest' }); // giảm chuyển động: tường đứng yên và cuộn được, chỉ cần cuộn cho thấy trọn khung
+    const col = a.closest('.wall-col'), li = a.parentElement, ngang = getComputedStyle(col).display === 'flex'; // điện thoại: băng ngang
+    const off = ngang ? li.offsetLeft - (box.clientWidth - li.offsetWidth) / 2 : li.offsetTop - (box.clientHeight - li.offsetHeight) / 2;
+    col.style.animation = 'none'; col.style.transform = `translate${ngang ? 'X' : 'Y'}(${-Math.max(0, Math.round(off))}px)`;
+  });
+  // rời tường: cột trôi tiếp từ đúng chỗ đang đứng (animation-delay âm theo vị trí), không nhảy về đầu
+  wall.addEventListener('focusout', (e) => {
+    if (wall.contains(e.relatedTarget)) return;
+    cols.forEach((c, i) => {
+      if (!c.style.transform) return;
+      const ngang = getComputedStyle(c).display === 'flex', half = (ngang ? c.offsetWidth : c.offsetHeight) / 2, dur = parseFloat(getComputedStyle(c).getPropertyValue('--d')) || 60;
+      const f = Math.min(1, Math.abs(parseFloat(c.style.transform.replace(/^[^(]*\(/, ''))) / half), t = i === 1 ? 1 - f : f; // cột 2 trôi ngược chiều
+      c.style.transform = ''; c.style.animation = ''; c.style.animationDelay = `${(-t * dur).toFixed(2)}s`;
+    });
+  });
+}
 // Hàng chip cuộn ngang ([data-fade]): mờ mép phải chỉ khi còn chip phía sau
 $$('[data-fade]').forEach((el) => { const upd = () => el.classList.toggle('at-end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4); el.addEventListener('scroll', upd, { passive: true }); new ResizeObserver(upd).observe(el); upd(); });
 

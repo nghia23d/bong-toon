@@ -12,10 +12,11 @@ const B = import.meta.env.BASE_URL.replace(/\/$/, ''), abs = (p) => new URL(B + 
 const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.title, description: s.short, inLanguage: 'vi', genre: s.genres, url: abs(`/truyen/${s.slug}/`), ...(cover ? { image: abs(cover) } : {}), datePublished: s.published, author: { '@type': 'Organization', name: s.author }, publisher: { '@type': 'Organization', name: SITE.name }, numberOfEpisodes: n };
 ---
 <Base page="truyen" type="article" title={`${s.title}: đọc truyện tranh ${n ? `${s.status === 'Trọn bộ' ? 'trọn bộ ' : ''}${n} chương` : 'sắp ra mắt'}`} description={`${s.short} Đọc miễn phí trên ${SITE.name}.`.slice(0, 158)} image={cover || undefined} ld={[ld]} crumbs={[{ name: 'Khám phá', url: '/truyen/' }, { name: s.title, url: `/truyen/${s.slug}/` }]} style={storyStyle(s)}>
+  <link slot="head" rel="expect" href="#bia" blocking="render"><!-- chuyển cảnh bìa bay từ thẻ truyện: chờ bìa có trong trang rồi mới vẽ -->
   <section class="story-top stage">
-    {cover && <img class="stage-bg" src={cover} alt="" width="800" height="1200" aria-hidden="true">}
+    {cover && <img class="stage-bg" src={s.coverSm} alt="" width="400" height="600" aria-hidden="true">}
     <div class="wrap story-in">
-      <div class="story-cover">{cover ? <img src={cover} alt={`Bìa truyện ${s.title}`} width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}</div>
+      <div class="story-cover" id="bia">{cover ? <img src={cover} alt={`Bìa truyện ${s.title}`} width="800" height="1200" fetchpriority="high"> : <span class="ph">Bìa đang vẽ</span>}</div>
       <div class="story-txt">
         <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/truyen/">Khám phá</a> / <span>{s.title}</span></nav>
         <h1>{s.title}</h1>

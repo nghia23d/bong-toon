@@ -5,9 +5,9 @@ import { storyUrl } from '../data/index.js';
 const { s, eager = false } = Astro.props;
 const n = s.chapters.length;
 ---
-<a class="story-card" href={storyUrl(s.slug)}>
+<a class="story-card" href={storyUrl(s.slug)} data-vt={s.slug} style={/^#[0-9a-f]{6}$/i.test(s.accent || '') ? `--acc:${s.accent}` : undefined}>
   <span class="story-card-cover">
-    {s.cover ? <img src={s.cover} alt="" width="800" height="1200" loading={eager ? 'eager' : 'lazy'} decoding="async"> : <span class="ph">Bìa đang vẽ</span>}
+    {s.coverSm ? <img src={s.coverSm} alt="" width="400" height="600" loading={eager ? 'eager' : 'lazy'} decoding="async" data-vt-cover> : <span class="ph">Bìa đang vẽ</span>}
     {s.age && <i>{s.age}</i>}
     {s.status && <b>{s.status}</b>}
   </span>

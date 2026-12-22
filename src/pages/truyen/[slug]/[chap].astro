@@ -3,7 +3,7 @@
 import Base from '../../../layouts/Base.astro';
 import ThemeBtn from '../../../components/ThemeBtn.astro';
 import { SITE } from '../../../config.mjs';
-import { STORIES, panelImg, chapUrl, storyStyle } from '../../../data/index.js';
+import { STORIES, panelImg, chapUrl, chapThumb, storyStyle } from '../../../data/index.js';
 export const getStaticPaths = () => STORIES.flatMap((s) => s.chapters.map((c) => ({ params: { slug: s.slug, chap: `chuong-${c.n}` }, props: { s, c } })));
 const { s, c } = Astro.props, prev = s.chapters.find((x) => x.n === c.n - 1), next = s.chapters.find((x) => x.n === c.n + 1);
 const B = import.meta.env.BASE_URL.replace(/\/$/, ''), abs = (p) => new URL(B + p, Astro.site).href;
@@ -11,7 +11,7 @@ const first = panelImg(s.slug, c.n, c.panels.find((p) => p.im)?.im);
 const desc = `${s.title} chương ${c.n}: ${c.title}. ${c.panels.find((p) => p.b.some((b) => b[0] === 'narr'))?.b.find((b) => b[0] === 'narr')[3] || s.tagline}`.slice(0, 158);
 const ld = { '@context': 'https://schema.org', '@type': 'ComicIssue', name: `${s.title} – Chương ${c.n}: ${c.title}`, issueNumber: c.n, inLanguage: 'vi', url: abs(chapUrl(s.slug, c.n)), ...(first ? { image: abs(first.src) } : {}), isPartOf: { '@type': 'ComicSeries', name: s.title, url: abs(`/truyen/${s.slug}/`) } };
 // Chữ thoại không lặp lại cho trình đọc màn hình ở alt: alt mô tả cảnh bằng tiếng Việt ngắn gọn theo nhân vật có mặt
-const drawn = c.panels.filter((p) => (p.reuse ? panelImg(s.slug, p.reuse.ch || c.n, p.reuse.im) : panelImg(s.slug, c.n, p.im))).length, nextImg = next && panelImg(s.slug, next.n, next.panels.find((p) => p.im)?.im);
+const drawn = c.panels.filter((p) => (p.reuse ? panelImg(s.slug, p.reuse.ch || c.n, p.reuse.im) : panelImg(s.slug, c.n, p.im))).length, nextImg = next && chapThumb(s.slug, next); // ảnh nhỏ (360px) cho ô 64px
 // Đường dẫn ảnh khung không ghi thẳng vào HTML (bot không chạy JS không lấy được): đảo chuỗi + base64, reader.js giải ra lúc đọc
 const k = (u) => Buffer.from([...(B + u)].reverse().join('')).toString('base64'); // tự gắn base: prefix-base trong astro.config không sửa data-k
 const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter(Boolean);
