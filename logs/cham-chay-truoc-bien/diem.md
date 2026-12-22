@@ -20,3 +20,11 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Ch2 người đọc lạ, lượt 2 đến 4 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 7 / 8 / 7 / 8 · 6 / 6 / 5.5 / 7 (người chấm gắt, vẫn kể lại đúng cả chương) · 7.5 / 7.5 / 7.5 / 8 (kể lại đúng cả chương). Sau đó sửa thêm 4 câu và 3 khung bị nhắc → đăng.
 - Còn biết là yếu, không vẽ thêm: mấy đứa trẻ trong làng giống nhau, tù và không có miệng thổi, kiểu đồng hồ tháp đổi giữa hai khung.
 - Đổi chữ bong bóng cả web: Patrick Hand → Grandstander (người đọc nhầm MÀ thành HÀ). Đo 978 bong bóng ở 40 chương của bốn truyện kia: không cái nào tràn khung, đè nhau hay đảo thứ tự. Nhân đó sửa Hổ Phải Thua ch1: hai lời dẫn đè lên nhau.
+
+## Chương 3 · 23/12
+- Tranh lượt 1: NQ 7.8, chung 6.9 → vẽ lại 14 khung, thêm bản mẫu xe buồm của Tép (`props/xe`) và xe lớn của Kình (`props/xekinh`).
+- Tranh lượt 2: NQ 7.5, chung 6.6 (hỏng nặng: 10, 13, 16, 22, 24). Người đọc lạ: 6 / 8 / 6 / 7.5. Vướng: chuông rớt để làm gì, ai chở chú Bảy. → vẽ lại 11 khung với tư thế đơn giản hơn, thêm ba câu thoại ở 19, 21, 22.
+- Tranh lượt 3: NQ 8.8, chung 8.0 (đạt).
+- Người đọc lạ, lượt 2 đến 6 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 6.5 / 7.5 / 6.5 / 8 · 6.5 / 7.5 / 7 / 8 · 7 / 8 / 7 / 8.5 · 7 / 8 / 7 / 8.5 · 7.5 / 8.5 / 7.5 / 9. Lượt nào cũng kể lại đúng cả chương; vướng nhiều nhất là đoạn ngọn đèn đi vô bờ.
+- Sau lượt 6: khung 11 và 15 ghép bóng người xách đèn (trước chỉ thấy cây đèn đứng một mình), vẽ lại 04 (thấy hai người trên xe) và 20 (thấy rõ xe bị càng cua kẹp), Kình mặc thêm quần tối ở mọi khung cũ, đổi 7 câu thoại.
+- Người đọc lạ, lượt 7 (sau khi sửa tranh và thoại): **7.5 / 8.5 / 7.5 / 9**, kể lại đúng cả chương. Sửa thêm 5 câu bị nhắc → đăng. Còn yếu: đoạn tháp, chuông, cua thiếu khung nối không gian.
