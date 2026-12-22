@@ -73,7 +73,7 @@ Lựa chọn của `status`, `origin`, `age` nằm trong `FILTERS` (`src/config.
 
 ## Thêm truyện lên web
 
-1. Dữ liệu truyện theo `1-truyen-moi.md` (mục "nhiều truyện"); kịch bản ở `truyen/<slug>/chapters/`.
+1. Dữ liệu truyện theo `1-truyen-moi.md`; kịch bản ở `truyen/<slug>/chapters/`.
 2. Tạo `src/data/<slug>.json` cùng dạng `gio-nguoc.json` (để `"draft": true` tới khi có ảnh). Không cần sửa mã: trang chủ, Khám phá, tìm kiếm, admin tự nhận.
 3. Ảnh vào `public/truyen/<slug>/` (bìa `bia.webp`, nhân vật `nv/<id>.webp`). Ảnh nhỏ (`bia-nho.webp`, `<chương>/nho/`) tự tạo khi build, nhớ commit cùng.
 

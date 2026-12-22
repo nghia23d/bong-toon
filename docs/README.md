@@ -4,12 +4,14 @@
 
 ## Việc cần làm → đọc gì, sửa gì, chạy gì
 
-`<truyện>` = gốc repo với Gió Ngược, `truyen/<slug>/` với mọi truyện khác.
+`<truyện>` = gốc repo với Gió Ngược, `truyen/<slug>/` với mọi truyện khác. Thẻ truyện là file khác, ở `docs/truyen/<slug>.md`.
+
+Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev` để thấy cả truyện nháp). Đẩy `main` không làm web đổi, phải `npm run deploy`.
 
 | Việc | Đọc | Sửa ở | Lệnh |
 | --- | --- | --- | --- |
 | Làm **truyện mới** | `quy-trinh/1-truyen-moi.md` → một gói trong `the-loai/` → `quy-trinh/2-kich-ban.md` | `docs/truyen/<slug>.md`, `truyen/<slug>/` | theo file 1 |
-| Sửa **lời thoại, kịch bản** | `truyen/<slug>.md` → `quy-trinh/2-kich-ban.md` | `<truyện>/chapters/chXX/script.json` | `npm run check` |
+| Sửa **lời thoại, vị trí bong bóng, kịch bản** | `docs/truyen/<slug>.md` → `quy-trinh/2-kich-ban.md` | `<truyện>/chapters/chXX/script.json` (`text`, `x`, `y` tính theo % khung) | `npm run check`, xem bằng `npm run dev`, commit, `npm run deploy` |
 | **Vẽ, vẽ lại** khung bằng Codex | `quy-trinh/3-ve-anh.md` phần A | `<truyện>/chapters/`, `characters/` | `CHI=<slug> XEM=0 DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` |
 | **Vẽ, vẽ lại** khung bằng máy Mac (Chạy Trước Biển) | `quy-trinh/3-ve-anh.md` phần B | như trên | `TRUYEN=<slug> bash tools/ve-anh/ve-may.sh <chương>` rồi `TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs` |
 | **Chấm** ảnh, chữ, giao diện | `quy-trinh/5-cham-diem.md` | (chỉ đọc) | `TRUYEN=<slug> node tools/ve-anh/cham-anh.mjs <chương>` |
@@ -23,11 +25,11 @@
 
 | Truyện | Thẻ | Vẽ bằng | Trên web |
 | --- | --- | --- | --- |
-| Gió Ngược | `truyen/gio-nguoc.md` | Codex, đủ | trọn bộ 10 chương |
-| Hương Cuối | `truyen/huong-cuoi.md` | Codex, đủ | trọn bộ 10 chương |
-| Hổ Phải Thua | `truyen/ho-phai-thua.md` | Codex, đủ | chương 1–6 (`ra: 6`) |
-| Mười Ngày Hưu Thư | `truyen/muoi-ngay-huu-thu.md` | Codex, thiếu 4 khung chương 9 | chương 1–5 (`ra: 5`) |
-| Chạy Trước Biển | `truyen/chay-truoc-bien.md` | máy Mac, đang vẽ | xem thẻ |
+| Gió Ngược | `docs/truyen/gio-nguoc.md` | Codex, đủ | trọn bộ 10 chương |
+| Hương Cuối | `docs/truyen/huong-cuoi.md` | Codex, đủ | trọn bộ 10 chương |
+| Hổ Phải Thua | `docs/truyen/ho-phai-thua.md` | Codex, đủ | chương 1–6 (`ra: 6`) |
+| Mười Ngày Hưu Thư | `docs/truyen/muoi-ngay-huu-thu.md` | Codex, còn thiếu khung | chương 1–5 (`ra: 5`) |
+| Chạy Trước Biển | `docs/truyen/chay-truoc-bien.md` | máy Mac, đang vẽ | xem thẻ |
 
 Số khung còn thiếu của mọi truyện: `node tools/ve-anh/con-thieu.mjs`. Đừng chép số này vào tài liệu.
 

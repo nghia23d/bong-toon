@@ -7,7 +7,7 @@ const P = R === '.' ? '' : R + '/', BIA = R === '.' ? 'tools/ve-anh/ref/bia.png'
 const meta = existsSync(`${P}truyen.json`) ? JSON.parse(readFileSync(`${P}truyen.json`, 'utf8')) : { title: 'Gió Ngược' };
 const people = Object.values(BIBLE).filter((b) => b.id !== 'hound' && !existsSync(`${P}characters/${b.id}/portrait.png`));
 // nhân vật lên bìa: --main=vy,sam,... hoặc truyen.json → main; thiếu thì lấy 4 nhân vật đầu (theo tên thư mục, dễ sai)
-const mainIds = (process.argv.find((a) => a.startsWith('--main='))?.slice(7) || (meta.main || []).join(',')).split(',').filter(Boolean);
+const mainIds = (process.argv.find((a) => a.startsWith('--main='))?.slice(7) || [meta.main || []].flat().join(',')).split(',').filter(Boolean);
 const main = (mainIds.length ? mainIds.map((id) => BIBLE[id]) : Object.values(BIBLE).slice(0, 4)).map((b) => b.appearance_en).join(' | ');
 const animal = (b) => { const f = b.appearance_en.split('.')[0]; return /\b(fox|wolf|wolves|creature|cat|dog|bird)\b/i.test(f) && !/\b(man|woman|girl|boy)\b/i.test(f); };
 console.log(`You are the lead artist of ${ROLE} titled "${meta.title}". Use your image generation tool, high quality. Work inside the current directory; copy each result to the given path; retry a failed image once; before saving, COUNT every person's arms and hands (exactly two each, attached to their own shoulders, five fingers, no extra/floating limbs, no stray marks on faces) and regenerate once if wrong; do not write other files; do not ask questions.

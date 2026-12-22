@@ -37,7 +37,7 @@ TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs                        # nén lên w
 - **Vẽ lại một khung:** xóa PNG trong `chapters/chXX/out/`, chạy lại với `HAT=<số khác>`, rồi nén. `RA=<thư mục>` để vẽ thử ra chỗ khác.
 - **Dễ sập máy.** Ngày 22/12/2026 máy treo rồi tự khởi động lại ba lần, vì hết bộ nhớ và vì ổ đĩa đầy. Script tự chờ khi swap quá 5 GB hoặc ổ còn dưới 12 GB. Đừng chạy hai model hay nhiều trình duyệt cùng lúc. Bị ngắt thì chạy lại đúng lệnh cũ, khung đã có được bỏ qua.
 - Model chỉ đọc khoảng 512 token đầu nên prompt ngắn: hành động, `identity_keys`, hai câu đầu của STYLE. Mỗi khung **một hành động, tối đa hai nhân vật có bản mẫu**; người khác tả thẳng trong `action_en`.
-- PNG gốc của truyện vẽ bằng máy không lên git. Xong truyện thì xóa `out/` và `.may-ve/`.
+- PNG gốc của truyện vẽ bằng máy không lên git: truyện mới thì thêm một dòng `truyen/<slug>/chapters/*/out/` vào `.gitignore`. Xong truyện thì xóa `out/` và `.may-ve/`.
 
 ## Giữ nhân vật, đồ vật, nơi chốn giống nhau
 
@@ -52,6 +52,24 @@ TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs                        # nén lên w
 9. Chừa 12% trên và dưới khung không có mặt người để đặt bong bóng.
 
 **Bản mẫu nhân vật:** nền trắng, khổ ngang 3:2, gồm mặt trước, nghiêng, 3/4, sáu biểu cảm, một toàn thân. Vẽ từng tấm một.
+
+Vẽ bản mẫu và bìa bằng Codex (mỗi lệnh chỉ vẽ tấm còn thiếu):
+
+```bash
+CODEX=/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex
+VE="$CODEX exec -s workspace-write --skip-git-repo-check -C ."
+TRUYEN=<slug> node tools/ve-anh/ve-sheet.mjs | bash -c "$VE -"                                    # characters/<id>/default.png
+TRUYEN=<slug> bash tools/ve-anh/ve-vat.sh                                                         # props/, places/
+TRUYEN=<slug> node tools/ve-anh/ve-bia.mjs | bash -c "$VE -i truyen/<slug>/characters/<id>/default.png -"   # portrait.png, ref/bia.png
+```
+
+Hai lệnh `ve-sheet`, `ve-bia` chạy một lượt ngắn nên được kèm ảnh mẫu bằng `-i`. Vẽ khung thì không.
+
+Bằng máy Mac: không có lệnh sẵn, tự viết mỗi ảnh một dòng JSON `{"out": "<file.png>", "refs": ["<ảnh mẫu tuyệt đối>"], "prompt": "..."}` rồi:
+
+```bash
+RA=<thư mục thử> HF_HUB_OFFLINE=1 .may-ve/venv/bin/python tools/ve-anh/ve-may.py < viec.jsonl   # xem ưng mới chép vào đúng chỗ
+```
 
 ## Script trong `tools/ve-anh/`
 

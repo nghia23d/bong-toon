@@ -61,7 +61,7 @@ Chi tiết chuỗi nhân quả, bảng giả thuyết từng chương, bảng ma
 - `truyen/muoi-ngay-huu-thu/story/outline.md` (cú lật, nhân quả, bảng manh mối, beat sheet, tự chấm dàn ý).
 - `truyen/muoi-ngay-huu-thu/chapters/ch01..ch10/script.json`.
 - Gói: `docs/the-loai/ngon-tinh-co-trang.md`, `tools/ve-anh/goi/ngon-tinh-co-trang.mjs`.
-- Web: `src/data/muoi-ngay-huu-thu.json` (`draft: true`, màu son `#9E2B25`, chữ serif).
+- Web: `src/data/muoi-ngay-huu-thu.json` (`ra: 5`, màu son `#9E2B25`, chữ serif).
 
 ## Việc còn dở
 - Chương 9 thiếu khung `11b`, `12b`, `19`, `21b`: chờ credit Codex, chạy `CHI=muoi-ngay-huu-thu XEM=0 DOI=1 bash tools/ve-anh/ve-con-thieu.sh 1`.

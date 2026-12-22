@@ -5,7 +5,15 @@
 ## Luật
 
 - Người chấm là **agent Claude mới** (không phải agent đã viết/sửa), model `sonnet`, dặn chấm khắt khe. Tự chấm thường cao hơn thật khoảng 1 điểm. **Codex chỉ dùng để vẽ** (Nghĩa chốt 16/12: credit Codex dồn cho ảnh).
-- Mục tiêu 9/10, **8–9 là đạt**. Sửa theo danh sách rồi chấm lại; dừng khi đạt hoặc **hết 3 vòng** (tối đa 3 vòng, Nghĩa chốt 16/12) ; còn thiếu gì ghi vào thẻ truyện.
+- Sửa theo danh sách rồi chấm lại; dừng khi đạt hoặc **hết 3 vòng** (Nghĩa chốt 16/12); còn thiếu gì ghi vào thẻ truyện.
+
+| Chấm gì | Đạt khi |
+| --- | --- |
+| Dàn ý, kịch bản | > 9. Hết 3 vòng chưa tới thì tự quyết: hay là làm tiếp, ghi điểm thật vào thẻ truyện (Nghĩa chốt 22/12) |
+| Từng khung tranh | nhất quán ≥ 8,5 và điểm chung ≥ 8 |
+| Một chương | mọi khung đạt, không khung nào thiếu, chữ không đè mặt |
+| Giao diện web | > 9 |
+
 - Chỉ đưa cho người chấm đúng dữ liệu cần (bản in thoại gọn, ảnh chụp), không đưa cả repo: đỡ token.
 - Không nhận góp ý làm sai giọng nhân vật hoặc sai thuật ngữ đã chốt; ghi lý do bỏ.
 

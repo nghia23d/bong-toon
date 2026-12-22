@@ -2,7 +2,8 @@
 // Truyện chọn bằng biến môi trường TRUYEN=<slug> (dữ liệu ở truyen/<slug>/); không đặt thì là truyện ở gốc repo (Gió Ngược).
 // Gói thể loại (STYLE/MOOD/AVOID) ở tools/ve-anh/goi/<goi>.mjs, tên gói lấy từ <R>/truyen.json → goi.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-export const R = process.env.TRUYEN ? `truyen/${process.env.TRUYEN}` : '.';
+const T = process.env.TRUYEN;
+export const R = T && T !== 'gio-nguoc' ? `truyen/${T}` : '.';
 const META = existsSync(`${R}/truyen.json`) ? JSON.parse(readFileSync(`${R}/truyen.json`, 'utf8')) : { slug: 'gio-nguoc', goi: 'murim-han' };
 export const SLUG = META.slug;
 export const { ROLE, STYLE, MOOD, AVOID, MAU } = await import(`./goi/${META.goi}.mjs`);

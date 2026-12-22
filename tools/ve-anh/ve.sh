@@ -4,6 +4,7 @@
 # Vẽ đôi (tốn credit bằng nửa, khung thấp hơn ~11%): DOI=1 bash tools/ve-anh/ve.sh <số chương>
 # Ảnh PNG vào chapters/chXX/out/; sau đó chạy node tools/ve-anh/nen-anh.mjs. Mỗi phiên Codex 1 lô 3 ảnh, lặp phiên tới khi đủ (1 phiên không thêm khung là dừng hẳn); khung đã có thì bỏ qua.
 set -uo pipefail
+[ "${TRUYEN:-}" = gio-nguoc ] && TRUYEN= # Gió Ngược nằm ở gốc repo
 N=$1; CH=$(printf '%02d' "$N"); R=${TRUYEN:+truyen/$TRUYEN}; R=${R:-.}; OUT=$R/chapters/ch$CH/out; TAG=${TRUYEN:+$TRUYEN-}; CODEX=${CODEX:-/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex}
 mkdir -p "$OUT" logs
 # Không đính kèm ảnh vào hội thoại (-i): ảnh đính kèm bị gửi lại ở MỌI lượt. Prompt ghi sẵn đường dẫn "Refs:" cho từng khung, công cụ vẽ tự đọc.
