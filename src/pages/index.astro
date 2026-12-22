@@ -15,8 +15,8 @@ const wall = [];
 for (let i = 0; wall.length < 18 && per.some((l) => l[i]); i++) per.forEach((l) => { if (l[i] && wall.length < 18) wall.push(l[i]); });
 const cols = [0, 1, 2].map((j) => wall.filter((_, i) => i % 3 === j)).filter((c) => c.length);
 const [l1, l2] = SITE.slogan.includes('… ') ? SITE.slogan.split('… ') : [SITE.slogan, ''];
-// "Đọc thử": một khung có đúng một câu thoại ở nửa trên (bong bóng đặt đúng chỗ như trang đọc), gần giữa chương 1, của truyện mới nhất không phải truyện đề cử
-const pick = (st) => { const c = st.chapters[0], mid = (c?.panels.length || 0) / 2;
+// "Đọc thử": một khung có đúng một câu thoại ở nửa trên (bong bóng đặt đúng chỗ như trang đọc), gần giữa chương 1 (hoặc khung số `docThu` trong file truyện), của truyện mới nhất không phải truyện đề cử
+const pick = (st) => { const c = st.chapters[0], mid = st.docThu ? st.docThu - 1 : (c?.panels.length || 0) / 2;
   const t = c?.panels.map((p, i) => ({ i, im: panelImg(st.slug, c.n, p.im), b: p.b.length === 1 && p.b[0][0] !== 'narr' && p.b[0][2] < 50 && p.b[0][3].length >= 20 && p.b[0] }))
     .filter((x) => x.im && x.b).sort((a, b) => Math.abs(a.i - mid) - Math.abs(b.i - mid) || b.i - a.i)[0];
   return t && { ...t, s: st, c, url: `${chapUrl(st.slug, c.n)}#k${t.i + 1}` }; };

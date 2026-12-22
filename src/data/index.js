@@ -8,7 +8,7 @@ const pad = (n) => String(n).padStart(2, '0');
 const GAP = { short: 8, mid: 40, long: 150 }; // khoảng nghỉ trước khung, px ở bề rộng 800
 const BB = { say: 'say', shout: 'shout', yell: 'yell', inner: 'inner', narr: 'narr', sms: 'sms' };
 // Chuyển khung từ script.json sang dạng trang đọc dùng: c = id nhân vật, b = [loại, x, y, chữ], sfx, gap, reuse
-const toPanel = (p, i) => ({ id: p.id, c: p.cast.map((x) => x.id), b: p.dialogue.map((d) => [BB[d.type], d.x, d.y, d.text, d.off]), sfx: p.sfx[0] ? [p.sfx[0].text, p.sfx[0].x, p.sfx[0].y, p.sfx[0].rotate, p.sfx[0].size] : null, gap: GAP[p.gap_after] ?? 40, mood: p.mood, reuse: p.reuse?.from ? { ch: +(p.reuse.from.match(/ch(\d+)/)?.[1] || 0), id: p.reuse.from, crop: p.reuse.crop } : null,
+const toPanel = (p, i) => ({ id: p.id, c: p.cast.map((x) => x.id), b: p.dialogue.map((d) => [BB[d.type], d.x, d.y, d.text, d.off || (d.type === 'inner' && !p.cast.some((x) => x.id === d.who))]), sfx: p.sfx[0] ? [p.sfx[0].text, p.sfx[0].x, p.sfx[0].y, p.sfx[0].rotate, p.sfx[0].size] : null, gap: GAP[p.gap_after] ?? 40, mood: p.mood, reuse: p.reuse?.from ? { ch: +(p.reuse.from.match(/ch(\d+)/)?.[1] || 0), id: p.reuse.from, crop: p.reuse.crop } : null,
   im: p.reuse ? null : p.image || pad(i + 1) }); // im = tên file ảnh của khung (trường image; chưa có thì theo số thứ tự). reuse.from = id khung nguồn (chương này hoặc chương khác)
 const chaptersOf = (slug) => {
   const dir = slug === ROOT ? 'chapters' : `truyen/${slug}/chapters`;
@@ -41,7 +41,7 @@ export const chapUrl = (slug, n) => `/truyen/${slug}/chuong-${n}/`;
 export const storyUrl = (slug) => `/truyen/${slug}/`;
 // Màu và kiểu chữ riêng của truyện, chỉ dùng trong trang của truyện đó (Base.astro gắn vào <body>)
 const FONT = { serif: '"Noto Serif","Source Serif 4",Georgia,"Times New Roman",serif' };
-export const storyStyle = (s) => [/^#[0-9a-f]{6}$/i.test(s.accent || '') ? `--story:${s.accent}` : '', FONT[s.font] ? `--story-font:${FONT[s.font]}` : ''].filter(Boolean).join(';') || undefined;
+export const storyStyle = (s) => [/^#[0-9a-f]{6}$/i.test(s.accent || '') ? `--story:${s.accent}` : '', /^#[0-9a-f]{6}$/i.test(s.khe || '') ? `--khe:${s.khe}` : '', FONT[s.font] ? `--story-font:${FONT[s.font]}` : ''].filter(Boolean).join(';') || undefined;
 // Dữ liệu gọn cho JS phía trình duyệt: tủ truyện, đọc tiếp, ô tìm kiếm (/tim.json)
 export const brief = (s) => ({ slug: s.slug, title: s.title, tagline: s.tagline, cover: s.coverSm, url: storyUrl(s.slug), total: s.chapters.length, chaps: s.chapters.map((c) => ({ n: c.n, title: c.title, url: chapUrl(s.slug, c.n) })) });
 // Chữ để tìm: tên, tác giả, thể loại, xuất xứ, tên nhân vật (app gỡ dấu khi so)

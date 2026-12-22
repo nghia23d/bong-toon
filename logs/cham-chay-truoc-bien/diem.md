@@ -40,3 +40,9 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Người đọc lạ, lượt 1 đến 3 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 7.5 / 7.5 / 7 / 8.5 · 7.5 / 8 / 7 / 8.5 · **8 / 8 / 7.5 / 9**. Lượt nào cũng kể lại đúng cả chương.
 - Đã sửa theo người đọc: đồng hồ khớp giờ trong lời, phao có mặt ở hông từ trước lúc thả, vết bùn liền mạch giữa các khung, bong bóng người ngoài khung bỏ đuôi (`off`), khăn khung 22 về đúng màu cam, thêm mốc "nước lên 4 giờ 15" ngay lúc Hến tính giờ, lời dẫn "bám mép đá, ngó xuống" ở cái vực → đăng.
 - Còn yếu: khung 07 (đế giày nhìn qua khe ván) phải nhìn kỹ mới hiểu.
+
+## Chương 6 · 23/12
+- Tranh lượt 1: NQ 8.6, chung 7.8. Lượt 2: **NQ 8.9, chung 7.8** (bị trừ nhiều vì khác lời tả lúc vẽ).
+- Người đọc lạ, lượt 1 đến 3 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 7.5 / 8 / 7 / 8.5 · 7.5 / 8 / 7 / 8.5 · **7 / 8 / 7 / 8.5**. Lượt nào cũng kể lại đúng cả chương.
+- Đã sửa theo người đọc: cửa đá hé sáng lúc đang đẩy và dập lại lúc buông, mũi tên từ dấu giày về hải đăng, lời dẫn nói rõ cách bánh xe chạy và chỗ Hến kẹt lại, câu "Mà đêm nào cô cũng không có nhà", bong bóng người ngoài khung có đuôi quay ra mép, bỏ cánh tay thừa của chú Bảy, bỏ ngọn lửa trong ống khói đèn đã tháo → đăng.
+- Còn yếu: cảnh nước trở lại vẽ thành cột nước phụt từ hố, chưa thấy biển dâng; cái lò ở góc nhà đổi kiểu giữa khung 23 và 24.

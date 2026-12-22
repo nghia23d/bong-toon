@@ -1,5 +1,5 @@
 ---
-// Thẻ truyện dùng chung (trang chủ, Khám phá): bìa 2:3 có độ tuổi và tình trạng, tên, thể loại, số chương.
+// Thẻ truyện dùng chung (trang chủ, Khám phá): bìa 2:3 có độ tuổi và tình trạng, tên, thể loại, số chương; thẻ nằm ngang ở trang chủ điện thoại có thêm câu một dòng.
 // Lượt xem / đánh giá chỉ hiện khi bật SITE.api (stats.js điền vào [data-stat]); không bật thì không có số nào.
 import { storyUrl } from '../data/index.js';
 const { s, eager = false } = Astro.props;
@@ -13,6 +13,7 @@ const n = s.chapters.length;
   </span>
   <span class="story-card-txt">
     <strong>{s.title}</strong>
+    <em>{s.tagline}</em>
     <small>{s.genres.map((g) => g.replaceAll(' ', '\u00a0')).join(', ')}</small>
     <small>{n ? `${n} chương` : 'Chưa có chương'}{s.origin && `, ${s.origin}`}</small>
     <small class="stat" data-stat={s.slug} hidden></small>

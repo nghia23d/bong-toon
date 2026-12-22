@@ -37,6 +37,20 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.t
     </div>
   </section>
 
+  <section class="sec sec-plot" id="cot-truyen">
+    <div class="wrap">
+      <h2>Cốt truyện</h2>
+      <div>{s.long.map((p) => <p class="prose">{p}</p>)}</div>
+    </div>
+  </section>
+
+  <section class="sec sec-soft" id="chuong">
+    <div class="wrap">
+      <div class="sec-head"><h2>Danh sách chương</h2><p>{n ? `${n} chương, đọc theo thứ tự. Chương đã đọc có dấu tích.` : 'Chương đầu đang được viết và vẽ. Lưu truyện vào tủ để quay lại sau.'}</p></div>
+      {n > 0 && <ChapterList s={s} />}
+    </div>
+  </section>
+
   <!-- Đánh giá: luôn ẩn, chỉ stats.js mở ra khi bật SITE.api và lấy được số thật từ Worker -->
   <section class="rate-wrap" aria-labelledby="rate-h" data-rate={s.slug} hidden>
     <div class="wrap">
@@ -52,20 +66,6 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.t
           <p class="rate-msg" aria-live="polite"></p>
         </fieldset>
       </div>
-    </div>
-  </section>
-
-  <section class="sec sec-plot" id="cot-truyen">
-    <div class="wrap narrow">
-      <h2>Cốt truyện</h2>
-      {s.long.map((p) => <p class="prose">{p}</p>)}
-    </div>
-  </section>
-
-  <section class="sec sec-soft" id="chuong">
-    <div class="wrap">
-      <div class="sec-head"><h2>Danh sách chương</h2><p>{n ? `${n} chương, đọc theo thứ tự. Chương đã đọc có dấu tích.` : 'Chương đầu đang được viết và vẽ. Lưu truyện vào tủ để quay lại sau.'}</p></div>
-      {n > 0 && <ChapterList s={s} />}
     </div>
   </section>
 
