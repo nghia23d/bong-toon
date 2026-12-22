@@ -1,6 +1,6 @@
 # Vẽ mọi khung của một chương trong một lần nạp model. ve-may.sh gọi; đọc từng dòng JSON {out, refs, prompt} từ stdin.
 # Mã hoá hết chữ trước rồi bỏ bộ đọc chữ khỏi RAM, model vẽ nạp một lần dùng cho cả chương.
-import gc, json, os, re, subprocess, sys, time
+import gc, json, os, re, shutil, subprocess, sys, time
 from pathlib import Path
 import mlx.core as mx
 from PIL import Image
@@ -22,9 +22,9 @@ def nho(f):  # tờ mẫu thu còn 640px: vẫn giữ đúng mặt, áo mà nhan
     return str(g)
 
 
-def doi_may_ranh():  # 22/12/2026 máy 16 GB dùng 12 GB swap thì treo cứng rồi tự khởi động lại: swap quá 7 GB thì dừng chờ
-    while float(re.search(r"used = ([\d.]+)M", subprocess.check_output(["sysctl", "-n", "vm.swapusage"], text=True))[1]) > 7000:
-        print(time.strftime("%H:%M"), "máy căng bộ nhớ, chờ 60 giây", flush=True)
+def doi_may_ranh():  # 22/12/2026 máy 16 GB treo cứng rồi tự khởi động lại hai lần: swap lên 12 GB, và ổ đĩa đầy không ghi được swap
+    while float(re.search(r"used = ([\d.]+)M", subprocess.check_output(["sysctl", "-n", "vm.swapusage"], text=True))[1]) > 5000 or shutil.disk_usage("/System/Volumes/Data").free < 12e9:
+        print(time.strftime("%H:%M"), "máy căng bộ nhớ hoặc ổ đĩa sắp đầy, chờ 60 giây", flush=True)
         time.sleep(60)
 
 
