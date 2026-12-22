@@ -1,13 +1,14 @@
 ---
-// Trang truyện: bìa, mô tả, thể loại, nút đọc, đánh giá (khi bật SITE.api), cốt truyện, danh sách chương, hồ sơ nhân vật.
+// Trang truyện: bìa, mô tả, thể loại, nút đọc, đánh giá (khi bật SITE.api), cốt truyện, danh sách chương, hồ sơ nhân vật, truyện khác.
 // Màu / kiểu chữ riêng của truyện (accent, font trong src/data/<slug>.json) chỉ dùng trong trang này và trang đọc.
 import Base from '../../../layouts/Base.astro';
 import ChapterList from '../../../components/ChapterList.astro';
 import CharProfiles from '../../../components/CharProfiles.astro';
+import StoryCard from '../../../components/StoryCard.astro';
 import { SITE } from '../../../config.mjs';
 import { STORIES, chapUrl, asset, storyStyle } from '../../../data/index.js';
 export const getStaticPaths = () => STORIES.map((s) => ({ params: { slug: s.slug }, props: { s } }));
-const { s } = Astro.props, cover = s.cover, sheet = asset(`/truyen/${s.slug}/nv/sheet.webp`), n = s.chapters.length, first = s.chapters[0];
+const { s } = Astro.props, others = STORIES.filter((x) => x.slug !== s.slug).slice(0, 4), cover = s.cover, sheet = asset(`/truyen/${s.slug}/nv/sheet.webp`), n = s.chapters.length, first = s.chapters[0];
 const B = import.meta.env.BASE_URL.replace(/\/$/, ''), abs = (p) => new URL(B + p, Astro.site).href;
 const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.title, description: s.short, inLanguage: 'vi', genre: s.genres, url: abs(`/truyen/${s.slug}/`), ...(cover ? { image: abs(cover) } : {}), datePublished: s.published, author: { '@type': 'Organization', name: s.author }, publisher: { '@type': 'Organization', name: SITE.name }, numberOfEpisodes: n };
 ---
@@ -74,6 +75,13 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.t
       <div class="sec-head"><h2>Hồ sơ nhân vật</h2><p>Chọn một người để xem ngoại hình, con người, vai trong truyện và cách họ nói.</p></div>
       <CharProfiles s={s} />
       {sheet && <figure class="sheet"><img src={sheet} alt="Bản mẫu dàn nhân vật chính đứng cạnh nhau" width="1500" height="1000" loading="lazy"></figure>}
+    </div>
+  </section>}
+
+  {others.length > 0 && <section class="sec sec-soft" id="truyen-khac" aria-labelledby="khac-h">
+    <div class="wrap">
+      <div class="row-head"><h2 id="khac-h">Truyện khác</h2><a class="row-more" href="/truyen/">Tìm và lọc truyện</a></div>
+      <ul class="stories">{others.map((x) => <li><StoryCard s={x} /></li>)}</ul>
     </div>
   </section>}
 </Base>

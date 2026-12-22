@@ -85,12 +85,14 @@ $$('[data-rail]').forEach(rail);
 
 // Bấm thẻ truyện / bìa Đề cử: bìa "bay" sang bìa ở trang truyện (chuyển cảnh giữa hai trang, tên "bia" trong global.css).
 // Tên chuyển cảnh phải là duy nhất trên trang, nên chỉ gắn cho đúng ảnh vừa bấm; quay lại bằng nút Back thì gỡ tên.
-const vtOff = () => $$('[data-vt-cover]').forEach((im) => { im.style.viewTransitionName = ''; });
+const vtOff = () => $$('[data-vt-cover],#bia').forEach((im) => { im.style.viewTransitionName = ''; });
 addEventListener('click', (e) => {
   const a = e.target.closest('a[data-vt]');
   if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   const im = a.querySelector('[data-vt-cover]') || a.closest('[data-vt-box]')?.querySelector('[data-vt-cover]');
-  vtOff(); if (im) im.style.viewTransitionName = 'bia';
+  vtOff(); if (!im) return;
+  $$('#bia').forEach((b) => { b.style.viewTransitionName = 'none'; }); // đang ở trang truyện, bấm truyện khác: nhường tên cho thẻ vừa bấm
+  im.style.viewTransitionName = 'bia';
 });
 addEventListener('pageshow', vtOff);
 
