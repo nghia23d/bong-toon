@@ -16,8 +16,10 @@ const memo = (k, v) => { try { if (v === undefined) { const x = JSON.parse(sessi
 const abFetch = (url, opt, again = true) => fetch(url, opt).then((r) => (r.status === 429 && again ? new Promise((ok) => setTimeout(ok, 2500)).then(() => abFetch(url, opt, false)) : r));
 const abGet = (k) => { const c = memo(k); if (c !== undefined) return Promise.resolve(c); return abFetch(`${AB}/get/${NS}/${k}`, {}).then((r) => (r.ok ? r.json() : r.status === 404 ? { value: 0 } : Promise.reject(r.status))).then((j) => memo(k, j.value || 0)).catch(() => 0); };
 const abHit = (k) => abFetch(`${AB}/hit/${NS}/${k}`, { keepalive: true }).then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((j) => memo(k, j.value || 0));
-const abStory = async (slug, chs) => {
-  const [views, stars, chv] = await Promise.all([abGet(`v-${slug}`), Promise.all([1, 2, 3, 4, 5].map((n) => abGet(`r-${slug}-${n}`))), Promise.all(chs.map((n) => abGet(`v-${slug}-${n}`)))]);
+// Số sao tốn 5 yêu cầu mỗi truyện: chỉ lấy ở trang có ô đánh giá, trang Khám phá (sắp xếp theo sao) và /admin/; trang chủ chỉ lấy lượt xem
+const canSao = !!$('[data-rate]:not([data-ask]),[data-stat-slug],option[value=sao]');
+const abStory = async (slug, chs, sao = canSao) => {
+  const [views, stars, chv] = await Promise.all([abGet(`v-${slug}`), Promise.all(sao ? [1, 2, 3, 4, 5].map((n) => abGet(`r-${slug}-${n}`)) : []), Promise.all(chs.map((n) => abGet(`v-${slug}-${n}`)))]);
   const count = stars.reduce((a, b) => a + b, 0), sum = stars.reduce((a, b, i) => a + b * (i + 1), 0);
   return { views, rating_count: count, rating_avg: count ? sum / count : 0, chapters: Object.fromEntries(chs.map((n, i) => [n, chv[i]])) };
 };
@@ -35,7 +37,7 @@ const B = {
   view: (slug, ch) => (ab ? Promise.all([abHit(`v-${slug}-${ch}`), abHit(`v-${slug}`)]) : call('/view', { slug, ch })),
   stats: (m) => (ab ? Promise.all(Object.entries(m).map(([slug, chs]) => abStory(slug, [...chs]).then((x) => [slug, x]))).then(Object.fromEntries)
     : call(`/stats?slugs=${Object.keys(m).map(encodeURIComponent).join(',')}`)),
-  rate: (slug, stars) => (ab ? abHit(`r-${slug}-${stars}`).then(() => abStory(slug, [])).then((x) => ({ [slug]: x })) : call('/rate', { slug, stars })),
+  rate: (slug, stars) => (ab ? abHit(`r-${slug}-${stars}`).then(() => abStory(slug, [], true)).then((x) => ({ [slug]: x })) : call('/rate', { slug, stars })),
 };
 const mine = () => { try { return JSON.parse(localStorage.getItem('bt:sao')) || {}; } catch (e) { return {}; } };
 

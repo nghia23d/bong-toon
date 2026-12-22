@@ -265,23 +265,12 @@ html.vt-theme .story-cover{view-transition-name:none}
 .feat-short{color:var(--ink2);font-size:16.5px;line-height:1.6;max-width:36em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .feat-meta{display:grid;color:var(--ink2);font-size:15px;line-height:1.5}
 .feat-txt .cta{margin-top:6px}
-/* Theo thể loại: ô có xấp bìa xòe ở góc phải */
-.genre-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
-.genre-tiles a{position:relative;display:grid;align-content:end;gap:2px;min-height:212px;padding:16px 18px;border:2px solid var(--frame);border-radius:var(--r);background:var(--card);overflow:hidden;text-decoration:none;transition:transform var(--t) var(--spring),box-shadow var(--t)}
-.genre-tiles a:hover{transform:translate(-2px,-3px);box-shadow:6px 6px 0 var(--pop)}
-.genre-tiles a:active{transform:scale(.98);transition-duration:.08s}
-.gt-name{position:relative;z-index:1;font:800 30px/1 var(--head);letter-spacing:.005em}
-.genre-tiles small{position:relative;z-index:1;color:var(--ink2);font-size:14px;font-weight:600}
-.gt-fan{position:absolute;top:16px;right:18px;display:flex;flex-direction:row-reverse}
-.gt-fan img{flex:none;width:74px;height:111px;object-fit:cover;border:2px solid var(--frame);border-radius:6px;background:var(--soft);box-shadow:-3px 3px 0 rgba(22,24,46,.18);transform:rotate(var(--rot,0deg));transform-origin:50% 90%;transition:transform .45s var(--spring)}
-.gt-fan img+img{margin-right:-38px}
-.gt-fan img:nth-child(1){--rot:7deg;z-index:3}.gt-fan img:nth-child(2){--rot:-2deg;z-index:2}.gt-fan img:nth-child(3){--rot:-11deg;z-index:1}
 /* Đọc thử: một khung tranh thật kèm câu thoại trong bong bóng, bấm vào là đọc từ đúng khung đó */
 .teaser{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:center}
-.teaser-panel{position:relative;display:block;aspect-ratio:4/5;border:2px solid var(--frame);border-radius:var(--r);box-shadow:8px 8px 0 var(--pop);text-decoration:none;transition:transform var(--t) var(--spring),box-shadow var(--t)}
-.teaser-panel img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:calc(var(--r) - 2px)}
+.teaser-panel{position:relative;display:block;width:min(100%,400px);justify-self:center;border:2px solid var(--frame);border-radius:var(--r);box-shadow:8px 8px 0 var(--pop);text-decoration:none;transition:transform var(--t) var(--spring),box-shadow var(--t)}
+.teaser-panel img{display:block;width:100%;height:auto;border-radius:calc(var(--r) - 2px)}
 .teaser-panel:hover{transform:translate(-2px,-3px);box-shadow:11px 11px 0 var(--pop)}
-.teaser-line{position:absolute;left:-14px;top:22px;max-width:78%;width:auto;font-size:clamp(16px,1.7vw,20px);rotate:-2deg;background:#fff;color:#111318;border-color:#1A1D3A}
+.teaser-line{position:absolute;left:clamp(42%,var(--x),58%);translate:-50% -50%;margin:0;max-width:78%;width:max-content;font-size:clamp(16px,1.7vw,20px);rotate:-2deg;background:#fff;color:#111318;border-color:#1A1D3A}
 .teaser-line::after{border-top-color:#fff}.teaser-line::before{border-top-color:#1A1D3A}
 .teaser-txt{display:grid;justify-items:start;gap:12px}
 .teaser-txt h2{font-size:clamp(32px,3.8vw,48px)}
@@ -646,7 +635,6 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
   .kp-sel{grid-template-columns:repeat(2,minmax(0,1fr))}
   .adm-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   .teaser{grid-template-columns:1fr;gap:30px}
-  .teaser-panel{width:min(100%,420px)}
   .chaps{--n:4}
   .prof-card{grid-template-columns:1fr}
   .prof-art{min-height:300px;border-radius:calc(var(--r-l) - 2px) calc(var(--r-l) - 2px) 0 0;border-right:0;border-bottom:2px solid var(--frame)}
@@ -710,12 +698,6 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
   #doc-tiep .rail.is-flat .rail-track{--cw:100%} /* chỉ một truyện đang đọc: thẻ trải hết hàng, khỏi tưởng bị cắt */
   .rail:not(.at-end):not(.is-flat) .rail-track{-webkit-mask-image:none;mask-image:none}
   .rail-bar{flex-basis:120px;margin:0 auto}
-  .genre-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .genre-tiles a{min-height:170px;padding:12px 14px}
-  .gt-name{font-size:23px}
-  .gt-fan{top:10px;right:12px}
-  .gt-fan img{width:50px;height:75px}
-  .gt-fan img+img{margin-right:-26px}
   .story-in{--cv:112px;gap:0 16px}
   .story-cover{border-width:2.5px;border-radius:var(--r-s);box-shadow:7px 7px 0 color-mix(in srgb,var(--story,var(--main)) 70%,transparent);margin-bottom:16px}
   .hero-tag{font-size:16.5px;margin-top:8px}
@@ -731,7 +713,6 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
   .kp-sel{gap:8px}
   .kp-empty{padding:28px 16px;gap:8px}.kp-empty img{width:56px;height:56px}
   .kp-tools .filter{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:2px 16px 4px;scrollbar-width:none}
-  .teaser-line{left:-6px;max-width:86%}
   .stories{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
   .story-card-txt strong{font-size:22px}
   .filter::-webkit-scrollbar{display:none}

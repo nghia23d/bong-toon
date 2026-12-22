@@ -1,6 +1,6 @@
 ---
 // Trang chủ của nền tảng: lời chào theo giờ + khẩu hiệu + ô tìm, bên cạnh là bức tường tranh trôi chậm (khung thật của các truyện,
-// bấm là mở trang giới thiệu truyện đó). Rồi Đọc tiếp (lịch sử trên máy), Đề cử, Theo thể loại, Đọc thử, Tất cả truyện. Tự dài ra theo số truyện.
+// bấm là mở trang giới thiệu truyện đó). Rồi Đọc tiếp (lịch sử trên máy), Đề cử, Đọc thử (truyện khác với đề cử), Tất cả truyện. Tự dài ra theo số truyện.
 import Base from '../layouts/Base.astro';
 import StoryCard from '../components/StoryCard.astro';
 import Rail from '../components/Rail.astro';
@@ -8,17 +8,19 @@ import { SITE } from '../config.mjs';
 import { STORIES, chapUrl, storyUrl, panelImg, chapThumb, brief } from '../data/index.js';
 const stories = STORIES;
 const feat = stories.find((s) => s.featured) || stories[0];
-const genres = [...new Set(stories.flatMap((s) => s.genres))].map((g) => { const ss = stories.filter((s) => s.genres.includes(g)); return { g, n: ss.length, covers: ss.map((s) => s.coverSm).filter(Boolean).slice(0, 3) }; }).sort((a, b) => b.n - a.n);
+const genres = [...new Set(stories.flatMap((s) => s.genres))].map((g) => ({ g, n: stories.filter((s) => s.genres.includes(g)).length })).sort((a, b) => b.n - a.n);
 // Bức tường tranh: ảnh đại diện từng chương, xen kẽ các truyện (chương 1 của mỗi truyện, rồi chương 2…), tối đa 18 khung chia 3 cột
 const per = stories.map((s) => s.chapters.map((c) => ({ s, c, t: chapThumb(s.slug, c) })).filter((x) => x.t));
 const wall = [];
 for (let i = 0; wall.length < 18 && per.some((l) => l[i]); i++) per.forEach((l) => { if (l[i] && wall.length < 18) wall.push(l[i]); });
 const cols = [0, 1, 2].map((j) => wall.filter((_, i) => i % 3 === j)).filter((c) => c.length);
 const [l1, l2] = SITE.slogan.includes('… ') ? SITE.slogan.split('… ') : [SITE.slogan, ''];
-// "Đọc thử": một khung có ảnh và một câu thoại đủ dài, gần giữa chương 1 của truyện đề cử
-const c1 = feat?.chapters[0], mid = (c1?.panels.length || 0) / 2;
-const tease = c1?.panels.map((p, i) => ({ i, im: panelImg(feat.slug, c1.n, p.im), line: p.b.find((b) => b[0] !== 'narr' && b[3].length >= 20)?.[3] }))
-  .filter((x) => x.im && x.line).sort((a, b) => Math.abs(a.i - mid) - Math.abs(b.i - mid) || b.i - a.i)[0];
+// "Đọc thử": một khung có đúng một câu thoại ở nửa trên (bong bóng đặt đúng chỗ như trang đọc), gần giữa chương 1, của truyện mới nhất không phải truyện đề cử
+const pick = (st) => { const c = st.chapters[0], mid = (c?.panels.length || 0) / 2;
+  const t = c?.panels.map((p, i) => ({ i, im: panelImg(st.slug, c.n, p.im), b: p.b.length === 1 && p.b[0][0] !== 'narr' && p.b[0][2] < 50 && p.b[0][3].length >= 20 && p.b[0] }))
+    .filter((x) => x.im && x.b).sort((a, b) => Math.abs(a.i - mid) - Math.abs(b.i - mid) || b.i - a.i)[0];
+  return t && { ...t, s: st, c, url: `${chapUrl(st.slug, c.n)}#k${t.i + 1}` }; };
+const tease = [...stories.filter((s) => s !== feat), feat].filter(Boolean).map(pick).find(Boolean);
 const genreUrl = (g) => `/truyen/?the-loai=${encodeURIComponent(g)}`;
 const accent = (s) => (/^#[0-9a-f]{6}$/i.test(s.accent || '') ? `--acc:${s.accent}` : undefined); // màu riêng của truyện: bóng đổ khi rê chuột
 ---
@@ -87,29 +89,17 @@ const accent = (s) => (/^#[0-9a-f]{6}$/i.test(s.accent || '') ? `--acc:${s.accen
     </div>
   </section>}
 
-  {genres.length > 0 && <section class="sec sec-row" id="the-loai" aria-labelledby="the-loai-h">
-    <div class="wrap">
-      <div class="row-head"><h2 id="the-loai-h">Theo thể loại</h2><a class="row-more" href="/truyen/">Mở trang Khám phá</a></div>
-      <ul class="genre-tiles">
-        {genres.map(({ g, n, covers }) => <li><a href={genreUrl(g)}>
-          <span class="gt-fan" aria-hidden="true">{covers.map((c) => <img src={c} alt="" width="400" height="600" loading="lazy" decoding="async">)}</span>
-          <span class="gt-name">{g}</span><small>{n} truyện</small>
-        </a></li>)}
-      </ul>
-    </div>
-  </section>}
-
   {tease && <section class="sec" id="doc-thu">
     <div class="wrap teaser">
-      <a class="teaser-panel" href={`${chapUrl(feat.slug, c1.n)}#k${tease.i + 1}`} aria-label={`Đọc ${feat.title} chương ${c1.n} từ khung này`}>
+      <a class="teaser-panel" href={tease.url} aria-label={`Đọc ${tease.s.title} chương ${tease.c.n} từ khung này`}>
         <img src={tease.im.src} alt="" width={tease.im.w} height={tease.im.h} loading="lazy" decoding="async">
-        <span class="bubble teaser-line" aria-hidden="true">{tease.line}</span>
+        <span class="bubble teaser-line" aria-hidden="true" style={`--x:${tease.b[1]}%;top:${tease.b[2]}%`}>{tease.b[3]}</span>
       </a>
       <div class="teaser-txt">
         <span class="badge-bubble">Đọc thử</span>
-        <h2>{feat.title}, chương {c1.n}: {c1.title}</h2>
-        <p class="prose">{feat.short}</p>
-        <div class="cta"><a class="btn btn-main" href={`${chapUrl(feat.slug, c1.n)}#k${tease.i + 1}`}>Đọc từ khung này</a><a class="btn btn-line" href={chapUrl(feat.slug, c1.n)}>Đọc từ đầu chương</a></div>
+        <h2>{tease.s.title}</h2>
+        <p class="prose"><strong>Chương {tease.c.n}: {tease.c.title}.</strong> {tease.s.short}</p>
+        <div class="cta"><a class="btn btn-main" href={tease.url}>Đọc từ khung này</a><a class="btn btn-line" href={chapUrl(tease.s.slug, tease.c.n)}>Đọc từ đầu chương</a></div>
       </div>
     </div>
   </section>}
