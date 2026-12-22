@@ -61,6 +61,7 @@ Cách làm: khung kế cuối im lặng hoặc `gap_after: "long"`, khung cuối
 - `hook` (tùy chọn, ở cấp chương): câu móc, hiện ở cuối trang đọc của chương. `group_with`, `inset_portrait`: chưa dùng, để `null`.
 - `type`: `say` thoại · `shout` hét (viền gai) · `yell` gào (khung méo) · `inner` nội tâm / câu chốt · `narr` lời dẫn · `sms` tin nhắn điện thoại (`x` < 50 = tin đến, xám, bên trái; `x` ≥ 50 = tin mình gửi, xanh, bên phải; xếp chồng giữa khung màn hình điện thoại được).
 - `narr` dạng `"Tên — vai trò"` tự hiện thành **thẻ tên** góc trên trái: dùng cho lần đầu mỗi nhân vật xuất hiện.
+- `text: ""` = **bong bóng trống**: nhân vật đang theo dõi không nghe thấy lời này (Chạy Trước Biển chương 14).
 - `x`, `y`: theo % khung. **`x` = vị trí ngang của người nói trong tranh** (đuôi bong bóng chỉ vào đó; web tự dịch thân bong bóng cho vừa khung). Viết trước khi vẽ thì chỉ là ước lượng: vẽ xong phải đối chiếu tranh và sửa lại. Bong bóng đặt ở dải trên (y ≈ 8–20) hoặc dải dưới (y ≈ 80–92); `narr` đặt y = 2 hoặc 98. Câu cùng hàng bị đè thì web tự tách (`src/scripts/bubbles.js`), nhưng vẫn nên đặt so le.
 - `gap_after`: `short` cùng cảnh · `mid` đổi góc · `long` thời gian trôi / chuyển cảnh.
 - `image`: tên file ảnh của khung (`"05"` → `out/05.png`, web `05.webp`); khung reuse để `null`. Khung chèn thêm sau này lấy id + chữ cái (`ch01-p05a`, image `"05a"`), nên chèn khung không làm lệch ảnh cũ.

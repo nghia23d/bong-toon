@@ -1,848 +1,862 @@
 {
-  "n": 1,
-  "title": "Dấu giày",
-  "hook": "Người chết ba năm trước vừa đi ngang qua đây.",
-  "panels": [
+ "n": 1,
+ "title": "Dấu giày",
+ "hook": "Người chết ba năm trước vừa đi ngang qua đây.",
+ "panels": [
+  {
+   "id": "ch01-p01",
+   "mood": "D",
+   "place": "ben",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "wide establishing shot from the sea",
+   "group_with": null,
+   "cast": [],
+   "action_en": "the dark sea is draining away from a small rocky island at night, leaving shining wet mud; a slim white lighthouse glows on the cliff",
+   "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
+   "technique": null,
+   "dialogue": [
     {
-      "id": "ch01-p01",
-      "mood": "D",
-      "place": "ben",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "wide establishing shot from the sea",
-      "group_with": null,
-      "cast": [],
-      "action_en": "the dark sea is draining away from a small rocky island at night, leaving shining wet mud; a slim white lighthouse glows on the cliff",
-      "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Còn 7 đêm. Nước về 4:50.",
-          "x": 50,
-          "y": 2
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "01"
-    },
-    {
-      "id": "ch01-p02",
-      "mood": "D",
-      "place": "ben",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "high angle wide shot",
-      "group_with": null,
-      "cast": [],
-      "action_en": "hundreds of tiny villagers carrying orange lanterns stream down the long wooden ramp onto the bare seabed",
-      "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Mười hai năm nay, mỗi đêm biển quanh Hòn Neo rút cạn sáu tiếng.",
-          "x": 27,
-          "y": 16
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "02"
-    },
-    {
-      "id": "ch01-p03",
-      "mood": "A",
-      "place": "ben",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "low angle, full body in mid-air",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "fg",
-          "expression": "focused, fearless"
-        }
-      ],
-      "action_en": "HEN leaps off the end of the wooden ramp down to the seabed, scarf flying, a lit lantern in her right hand",
-      "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Hến — dân chạy cạn, 18 tuổi",
-          "x": 50,
-          "y": 2
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "03"
-    },
-    {
-      "id": "ch01-p04",
-      "mood": "B",
-      "place": "day-bien",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "medium shot, running side by side",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "mid",
-          "expression": "bored, eyes ahead"
-        },
-        {
-          "id": "muc",
-          "version": "default",
-          "position": "fg",
-          "expression": "excited, out of breath"
-        }
-      ],
-      "action_en": "MUC runs panting beside HEN and looks up at her with shining eyes; HEN looks straight ahead",
-      "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "muc",
-          "type": "say",
-          "text": "Chị Hến! Dạy em chạy đi!",
-          "x": 72,
-          "y": 9
-        },
-        {
-          "who": "hen",
-          "type": "say",
-          "text": "Tôi chạy một mình.",
-          "x": 28,
-          "y": 88
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "04"
-    },
-    {
-      "id": "ch01-p05",
-      "mood": "B",
-      "place": "day-bien",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "wide shot from behind the boy",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "muc",
-          "version": "default",
-          "position": "fg",
-          "expression": "mouth hanging open, seen from behind"
-        },
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "bg",
-          "expression": "seen from behind, running away, small"
-        }
-      ],
-      "action_en": "MUC stands still in the foreground, seen from behind, empty hands hanging; far ahead HEN, small, seen from behind, sprints away across the mud with her orange scarf flying and one lantern in her hand, a long line of splashes behind her",
-      "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "muc",
-          "type": "say",
-          "text": "…Là chạy dữ chưa?",
-          "x": 35,
-          "y": 86
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "05"
-    },
-    {
-      "id": "ch01-p06",
-      "mood": "A",
-      "place": "day-bien",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "dynamic side view",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "fg",
-          "expression": "calm concentration"
-        }
-      ],
-      "action_en": "HEN runs along the top rail of a tilted rusty shipwreck, arms out for balance, lantern swinging",
-      "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [
-        {
-          "text": "CỘP CỘP",
-          "size": "M",
-          "x": 70,
-          "y": 72,
-          "rotate": -8
-        }
-      ],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "06"
-    },
-    {
-      "id": "ch01-p07",
-      "mood": "A",
-      "place": "vach-do",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "low angle portrait",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "kinh",
-          "version": "default",
-          "position": "fg",
-          "expression": "cold, commanding"
-        }
-      ],
-      "action_en": "KINH stands with her arms crossed beside a big round red buoy, looking down at the viewer; behind her two men rake the mud smooth",
-      "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Kình — đội trưởng Đội Vạch",
-          "x": 50,
-          "y": 2
-        },
-        {
-          "who": "kinh",
-          "type": "shout",
-          "text": "Quá Vạch là chết!",
-          "x": 55,
-          "y": 86
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "07"
-    },
-    {
-      "id": "ch01-p08",
-      "mood": "D",
-      "place": "vach-do",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "wide shot, tiny figure",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "bg",
-          "expression": "alone"
-        }
-      ],
-      "action_en": "HEN stands tiny with her lantern at the line of red buoys, facing the endless black beyond",
-      "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Vạch Đỏ. Cách bờ năm cây số. Không ai đi xa hơn.",
-          "x": 50,
-          "y": 2
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "08"
-    },
-    {
-      "id": "ch01-p09",
-      "mood": "A",
-      "place": "vach-do",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "side view close to the ground",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "fg",
-          "expression": "eyes closed, listening"
-        }
-      ],
-      "action_en": "HEN lies on her stomach on the wet mud with the side of her head resting flat on the ground, one ear pressed to the mud, eyes closed; her lantern stands beside her",
-      "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "hen",
-          "type": "inner",
-          "text": "Tim biển vẫn đập.",
-          "x": 50,
-          "y": 10
-        }
-      ],
-      "sfx": [
-        {
-          "text": "THÌNH…",
-          "size": "M",
-          "x": 60,
-          "y": 82,
-          "rotate": 0
-        }
-      ],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "09"
-    },
-    {
-      "id": "ch01-p10",
-      "mood": "A",
-      "place": "vach-do",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "close-up of a face lying sideways",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "fg",
-          "expression": "eyes suddenly wide open, startled"
-        }
-      ],
-      "action_en": "close view of the face of HEN lying with one cheek on wet mud, tired, eyes wide open with ordinary dark brown irises, staring at something close to her on the ground, soft lantern light on her cheek",
-      "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "long",
-      "reuse": null,
-      "image": "10"
-    },
-    {
-      "id": "ch01-p11",
-      "mood": "A",
-      "place": "vach-do",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "close-up of the ground seen straight from above",
-      "group_with": null,
-      "cast": [],
-      "action_en": "a single print left by the SOLE of a heavy work boot in smooth wet mud: rectangular heel block, tread bars across the front, and one big raised X shape of thick stitches in the middle of the sole; no toes, not a bare foot; lantern light from the side makes the print deep and sharp",
-      "background_en": "smooth dark wet mud only",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "long",
-      "reuse": null,
-      "image": "11"
-    },
-    {
-      "id": "ch01-p12",
-      "mood": "E",
-      "place": "nha-hen",
-      "scene_tint": "faded sepia memory",
-      "shot": "close-up on hands and a boot",
-      "group_with": null,
-      "cast": [],
-      "action_en": "memory: a big worn brown boot lies upside down on a lap with its flat sole facing up; the hands of a teenage girl pull a needle and thick orange thread through the middle of the sole, making one big orange X",
-      "background_en": "faded warm blur",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "trai",
-          "type": "say",
-          "text": "Vá gì mà như chữ X vậy?",
-          "x": 70,
-          "y": 10
-        },
-        {
-          "who": "hen",
-          "type": "say",
-          "text": "Cho khỏi lạc.",
-          "x": 30,
-          "y": 88
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "12"
-    },
-    {
-      "id": "ch01-p13",
-      "mood": "A",
-      "place": "vach-do",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "close-up face, slight low angle",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "fg",
-          "expression": "shock, lips parted"
-        }
-      ],
-      "action_en": "HEN on her knees stares down at the ground, face lit by the lantern, one hand covering her mouth",
-      "background_en": "dark teal night",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "hen",
-          "type": "inner",
-          "text": "Giày của anh Trai.",
-          "x": 50,
-          "y": 88
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "13"
-    },
-    {
-      "id": "ch01-p14",
-      "mood": "D",
-      "place": "vach-do",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "high wide shot",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "bg",
-          "expression": "kneeling"
-        }
-      ],
-      "action_en": "HEN kneels tiny beside her lantern on the smooth mud; one single line of boot prints passes her and goes away between the red buoys into total darkness",
-      "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Trai, anh của Hến. Nước cuốn, ba năm trước.",
-          "x": 50,
-          "y": 2
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "14"
-    },
-    {
-      "id": "ch01-p15",
-      "mood": "A",
-      "place": "vach-do",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "close-up of hand and ground",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "fg",
-          "expression": "only her left hand and wristwatch visible"
-        }
-      ],
-      "action_en": "the left hand of HEN with the oversized old wristwatch gently touches the long drag mark behind the heel of a boot print in the mud",
-      "background_en": "smooth dark wet mud only",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "hen",
-          "type": "inner",
-          "text": "Gót kéo lê. Anh đau chân.",
-          "x": 50,
-          "y": 10
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "long",
-      "reuse": null,
-      "image": "15"
-    },
-    {
-      "id": "ch01-p16",
-      "mood": "D",
-      "place": "thap",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "low angle wide shot",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "den",
-          "version": "default",
-          "position": "mid",
-          "expression": "cheeks puffed, eyes shut"
-        }
-      ],
-      "action_en": "one old man, DEN, stands small in front of a giant spiral conch shell as big as a room, set into black rock; he leans in and blows into its mouthpiece; he is the only person in the picture",
-      "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Tù và về. Còn ba mươi phút.",
-          "x": 50,
-          "y": 98
-        }
-      ],
-      "sfx": [
-        {
-          "text": "TÙ… TÙ…",
-          "size": "L",
-          "x": 72,
-          "y": 13,
-          "rotate": -6
-        }
-      ],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "16"
-    },
-    {
-      "id": "ch01-p17",
-      "mood": "A",
-      "place": "day-bien",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "wide shot",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "bg",
-          "expression": "frozen, not moving"
-        }
-      ],
-      "action_en": "far away many small lanterns hurry back toward the glowing lighthouse on the horizon; in the foreground HEN is still kneeling alone, her back to them",
-      "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Từ Vạch Đỏ, chạy ngay thì dư năm phút. Hến đứng lại mất sáu.",
-          "x": 50,
-          "y": 2
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "17"
-    },
-    {
-      "id": "ch01-p18",
-      "mood": "A",
-      "place": "day-bien",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "low angle, sprinting toward the viewer",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "fg",
-          "expression": "gritted teeth"
-        }
-      ],
-      "action_en": "HEN sprints straight toward the viewer across the mud between tilted rusty shipwrecks, scarf flying; her right hand holds one single lantern, her left hand is an empty fist; mud splashing; a towering wall of dark sea water crashes far behind her",
-      "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [
-        {
-          "text": "RẦM",
-          "size": "L",
-          "x": 72,
-          "y": 16,
-          "rotate": 8
-        }
-      ],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "18"
-    },
-    {
-      "id": "ch01-p19",
-      "mood": "A",
-      "place": "day-bien",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "dynamic diagonal shot",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "mid",
-          "expression": "eyes fixed ahead"
-        }
-      ],
-      "action_en": "HEN slides on her side through the mud under a huge ship mast that is falling and splintering above her",
-      "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [
-        {
-          "text": "RẮC!",
-          "size": "L",
-          "x": 30,
-          "y": 20,
-          "rotate": -14
-        }
-      ],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "19"
-    },
-    {
-      "id": "ch01-p20",
-      "mood": "D",
-      "place": "day-bien",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "extreme high angle, poster shot",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "bg",
-          "expression": "tiny, running"
-        }
-      ],
-      "action_en": "seen from high above: one tiny running figure with one orange lantern on the dark seabed, and right behind her a gigantic curved wall of white foaming water as wide as the whole image",
-      "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "long",
-      "reuse": null,
-      "image": "20"
-    },
-    {
-      "id": "ch01-p21",
-      "mood": "A",
-      "place": "ben",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "close dynamic shot from below",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "fg",
-          "expression": "screaming with effort"
-        }
-      ],
-      "action_en": "HEN leaps with one arm stretched up and grabs a thick hanging rope at the stone harbour wall while foaming water explodes under her boots",
-      "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [
-        {
-          "text": "ÀO!",
-          "size": "L",
-          "x": 50,
-          "y": 84,
-          "rotate": -6
-        }
-      ],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "21"
-    },
-    {
-      "id": "ch01-p22",
-      "mood": "B",
-      "place": "ben",
-      "scene_tint": "deep teal night, warm orange lantern light",
-      "shot": "medium shot on the stone stairs",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "fg",
-          "expression": "flat on her back, exhausted"
-        },
-        {
-          "id": "muc",
-          "version": "default",
-          "position": "mid",
-          "expression": "grinning, holding the rope"
-        }
-      ],
-      "action_en": "HEN lies soaked on her back on the stone stairs, arms spread; MUC crouches next to her holding the end of the rope and grins",
-      "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "muc",
-          "type": "say",
-          "text": "Dạy em cách đó cũng được.",
-          "x": 65,
-          "y": 10
-        },
-        {
-          "who": "hen",
-          "type": "say",
-          "text": "Im.",
-          "x": 30,
-          "y": 88
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "long",
-      "reuse": null,
-      "image": "22"
-    },
-    {
-      "id": "ch01-p23",
-      "mood": "C",
-      "place": "nha-hen",
-      "scene_tint": "warm orange lamp light",
-      "shot": "medium shot, warm lamp light",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "den",
-          "version": "default",
-          "position": "mid",
-          "expression": "gentle"
-        },
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "fg",
-          "expression": "silent, wet hair, looking down"
-        }
-      ],
-      "action_en": "DEN sets a steaming bowl of rice porridge on the low table in front of HEN; an oil lamp on the table is filled to the brim with golden oil",
-      "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, height marks carved on the door frame, fishing nets on the wall",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Ông Đèn — người giữ tháp, nuôi Hến ba năm nay",
-          "x": 50,
-          "y": 2
-        },
-        {
-          "who": "den",
-          "type": "say",
-          "text": "Ăn cháo đi con.",
-          "x": 35,
-          "y": 86
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "23"
-    },
-    {
-      "id": "ch01-p24",
-      "mood": "D",
-      "place": "ben",
-      "scene_tint": "pale dawn",
-      "shot": "wide calm shot at dawn",
-      "group_with": null,
-      "cast": [],
-      "action_en": "dawn: the sea has returned and covers everything, flat and calm to the horizon, the small island and its white lighthouse in the distance",
-      "background_en": "calm open sea at dawn, pale pink and teal sky",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Mỗi sáng, nước xoá sạch đáy biển.",
-          "x": 50,
-          "y": 2
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "long",
-      "reuse": null,
-      "image": "24"
-    },
-    {
-      "id": "ch01-p25",
-      "mood": "C",
-      "place": "nha-hen",
-      "scene_tint": "warm orange lamp light",
-      "shot": "close-up of a table top seen from above",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "hen",
-          "version": "default",
-          "position": "fg",
-          "expression": "only her hand visible"
-        }
-      ],
-      "action_en": "on a dark wooden table one single hand of HEN, index finger pointing down, has just drawn a simple X with water: exactly two thin shiny wet strokes crossing, large in the middle of the picture; an untouched bowl of porridge at the edge",
-      "background_en": "dark wooden table top",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "hen",
-          "type": "inner",
-          "text": "Vậy dấu đó… mới in đêm nay.",
-          "x": 50,
-          "y": 90
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "25"
+     "who": "",
+     "type": "narr",
+     "text": "Còn 7 đêm tới Hội Cạn. Nước về 4:50.",
+     "x": 50,
+     "y": 2
     }
-  ]
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "01"
+  },
+  {
+   "id": "ch01-p02",
+   "mood": "D",
+   "place": "ben",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "high angle wide shot",
+   "group_with": null,
+   "cast": [],
+   "action_en": "hundreds of tiny villagers carrying orange lanterns stream down the long wooden ramp onto the bare seabed",
+   "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Mười hai năm nay, mỗi đêm biển quanh Hòn Neo rút cạn sáu tiếng.",
+     "x": 27,
+     "y": 16
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "02"
+  },
+  {
+   "id": "ch01-p03",
+   "mood": "A",
+   "place": "ben",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "low angle, full body in mid-air",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "focused, fearless"
+    }
+   ],
+   "action_en": "HEN leaps off the end of the wooden ramp down to the seabed, scarf flying, a lit lantern in her right hand",
+   "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hến — dân chạy cạn, 18 tuổi",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "03"
+  },
+  {
+   "id": "ch01-p04",
+   "mood": "B",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "medium shot, running side by side",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "bored, eyes ahead"
+    },
+    {
+     "id": "muc",
+     "version": "default",
+     "position": "fg",
+     "expression": "excited, out of breath"
+    }
+   ],
+   "action_en": "MUC runs panting beside HEN and looks up at her with shining eyes; HEN looks straight ahead",
+   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "muc",
+     "type": "say",
+     "text": "Chị Hến! Dạy em chạy đi!",
+     "x": 72,
+     "y": 9
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Tôi chạy một mình.",
+     "x": 28,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "04"
+  },
+  {
+   "id": "ch01-p05",
+   "mood": "B",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "wide shot from behind the boy",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "muc",
+     "version": "default",
+     "position": "fg",
+     "expression": "mouth hanging open, seen from behind"
+    },
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "bg",
+     "expression": "seen from behind, running away, small"
+    }
+   ],
+   "action_en": "MUC stands still in the foreground, seen from behind, empty hands hanging; far ahead HEN, small, seen from behind, sprints away across the mud with her orange scarf flying and one lantern in her hand, a long line of splashes behind her",
+   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "muc",
+     "type": "say",
+     "text": "Chạy gì dữ thần vậy trời…",
+     "x": 35,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "05"
+  },
+  {
+   "id": "ch01-p06",
+   "mood": "A",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "dynamic side view",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "calm concentration"
+    }
+   ],
+   "action_en": "HEN runs along the top rail of a tilted rusty shipwreck, arms out for balance, lantern swinging",
+   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "CỘP CỘP",
+     "size": "M",
+     "x": 70,
+     "y": 72,
+     "rotate": -8
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "06"
+  },
+  {
+   "id": "ch01-p07",
+   "mood": "A",
+   "place": "vach-do",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "low angle portrait",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "kinh",
+     "version": "default",
+     "position": "fg",
+     "expression": "cold, commanding"
+    }
+   ],
+   "action_en": "KINH stands with her arms crossed beside a big round red buoy, looking down at the viewer; behind her two men rake the mud smooth",
+   "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Kình — đội trưởng Đội Vạch",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "kinh",
+     "type": "shout",
+     "text": "Quá Vạch là chết!",
+     "x": 55,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "07"
+  },
+  {
+   "id": "ch01-p08",
+   "mood": "D",
+   "place": "vach-do",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "wide shot, tiny figure",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "bg",
+     "expression": "alone"
+    }
+   ],
+   "action_en": "HEN stands tiny with her lantern at the line of red buoys, facing the endless black beyond",
+   "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Vạch Đỏ. Cách bờ năm cây số. Không ai đi xa hơn.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "08"
+  },
+  {
+   "id": "ch01-p09",
+   "mood": "A",
+   "place": "vach-do",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "side view close to the ground",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "eyes closed, listening"
+    }
+   ],
+   "action_en": "HEN lies on her stomach on the wet mud with the side of her head resting flat on the ground, one ear pressed to the mud, eyes closed; her lantern stands beside her",
+   "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Tim biển vẫn đập.",
+     "x": 50,
+     "y": 10
+    }
+   ],
+   "sfx": [
+    {
+     "text": "THÌNH…",
+     "size": "M",
+     "x": 60,
+     "y": 82,
+     "rotate": 0
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "09"
+  },
+  {
+   "id": "ch01-p10",
+   "mood": "A",
+   "place": "vach-do",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "close-up of a face lying sideways",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "eyes suddenly wide open, startled"
+    }
+   ],
+   "action_en": "close view of the face of HEN lying with one cheek on wet mud, tired, eyes wide open with ordinary dark brown irises, staring at something close to her on the ground, soft lantern light on her cheek",
+   "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "10"
+  },
+  {
+   "id": "ch01-p11",
+   "mood": "A",
+   "place": "vach-do",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "close-up of the ground seen straight from above",
+   "group_with": null,
+   "cast": [],
+   "action_en": "a single print left by the SOLE of a heavy work boot in smooth wet mud: rectangular heel block, tread bars across the front, and one big raised X shape of thick stitches in the middle of the sole; no toes, not a bare foot; lantern light from the side makes the print deep and sharp",
+   "background_en": "smooth dark wet mud only",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "11"
+  },
+  {
+   "id": "ch01-p12",
+   "mood": "E",
+   "place": "nha-hen",
+   "scene_tint": "faded sepia memory",
+   "shot": "close-up on hands and a boot",
+   "group_with": null,
+   "cast": [],
+   "action_en": "memory: a big worn brown boot lies upside down on a lap with its flat sole facing up; the hands of a teenage girl pull a needle and thick orange thread through the middle of the sole, making one big orange X",
+   "background_en": "faded warm blur",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "khoi",
+     "type": "say",
+     "text": "Vá gì mà như chữ X vậy?",
+     "x": 70,
+     "y": 10
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Cho khỏi lạc.",
+     "x": 30,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "12"
+  },
+  {
+   "id": "ch01-p13",
+   "mood": "A",
+   "place": "vach-do",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "close-up face, slight low angle",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "shock, lips parted"
+    }
+   ],
+   "action_en": "HEN on her knees stares down at the ground, face lit by the lantern, one hand covering her mouth",
+   "background_en": "dark teal night",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Giày của anh Khơi.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "13"
+  },
+  {
+   "id": "ch01-p14",
+   "mood": "D",
+   "place": "vach-do",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "high wide shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "bg",
+     "expression": "kneeling"
+    }
+   ],
+   "action_en": "HEN kneels tiny beside her lantern on the smooth mud; one single line of boot prints passes her and goes away between the red buoys into total darkness",
+   "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khơi, anh ruột của Hến. Nước cuốn, ba năm trước.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "14"
+  },
+  {
+   "id": "ch01-p15",
+   "mood": "A",
+   "place": "vach-do",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "close-up of hand and ground",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "only her left hand and wristwatch visible"
+    }
+   ],
+   "action_en": "the left hand of HEN with the oversized old wristwatch gently touches the long drag mark behind the heel of a boot print in the mud",
+   "background_en": "smooth dark wet mud only",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Gót kéo lê. Anh đau chân.",
+     "x": 50,
+     "y": 10
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "15"
+  },
+  {
+   "id": "ch01-p16",
+   "mood": "D",
+   "place": "thap",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "low angle wide shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "den",
+     "version": "default",
+     "position": "mid",
+     "expression": "cheeks puffed, eyes shut"
+    }
+   ],
+   "action_en": "one old man, DEN, stands small in front of a giant spiral conch shell as big as a room, set into black rock; he leans in and blows into its mouthpiece; he is the only person in the picture",
+   "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tù và gọi về. Còn ba mươi phút.",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [
+    {
+     "text": "TÙ… TÙ…",
+     "size": "L",
+     "x": 72,
+     "y": 13,
+     "rotate": -6
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "16"
+  },
+  {
+   "id": "ch01-p17",
+   "mood": "A",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "wide shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "bg",
+     "expression": "frozen, not moving"
+    }
+   ],
+   "action_en": "far away many small lanterns hurry back toward the glowing lighthouse on the horizon; in the foreground HEN is still kneeling alone, her back to them",
+   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Từ Vạch Đỏ, chạy ngay thì dư năm phút. Hến đứng lại mất sáu.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "17"
+  },
+  {
+   "id": "ch01-p18",
+   "mood": "A",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "low angle, sprinting toward the viewer",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "gritted teeth"
+    }
+   ],
+   "action_en": "HEN sprints straight toward the viewer across the mud between tilted rusty shipwrecks, scarf flying; her right hand holds one single lantern, her left hand is an empty fist; mud splashing; a towering wall of dark sea water crashes far behind her",
+   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "RẦM",
+     "size": "L",
+     "x": 72,
+     "y": 16,
+     "rotate": 8
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "18"
+  },
+  {
+   "id": "ch01-p19",
+   "mood": "A",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "dynamic diagonal shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "eyes fixed ahead"
+    }
+   ],
+   "action_en": "HEN slides on her side through the mud under a huge ship mast that is falling and splintering above her",
+   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "RẮC!",
+     "size": "L",
+     "x": 30,
+     "y": 20,
+     "rotate": -14
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "19"
+  },
+  {
+   "id": "ch01-p20",
+   "mood": "D",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "extreme high angle, poster shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "bg",
+     "expression": "tiny, running"
+    }
+   ],
+   "action_en": "seen from high above: one tiny running figure with one orange lantern on the dark seabed, and right behind her a gigantic curved wall of white foaming water as wide as the whole image",
+   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "20"
+  },
+  {
+   "id": "ch01-p21",
+   "mood": "A",
+   "place": "ben",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "close dynamic shot from below",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "screaming with effort"
+    }
+   ],
+   "action_en": "HEN leaps with one arm stretched up and grabs a thick hanging rope at the stone harbour wall while foaming water explodes under her boots",
+   "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "ÀO!",
+     "size": "L",
+     "x": 50,
+     "y": 84,
+     "rotate": -6
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "21"
+  },
+  {
+   "id": "ch01-p22",
+   "mood": "B",
+   "place": "ben",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "medium shot on the stone stairs",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "flat on her back, exhausted"
+    },
+    {
+     "id": "muc",
+     "version": "default",
+     "position": "mid",
+     "expression": "grinning, holding the rope"
+    }
+   ],
+   "action_en": "HEN lies soaked on her back on the stone stairs, arms spread; MUC crouches next to her holding the end of the rope and grins",
+   "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "muc",
+     "type": "say",
+     "text": "Dạy em cách đó cũng được.",
+     "x": 65,
+     "y": 10
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Im.",
+     "x": 30,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "22"
+  },
+  {
+   "id": "ch01-p23",
+   "mood": "C",
+   "place": "nha-hen",
+   "scene_tint": "warm orange lamp light",
+   "shot": "medium shot, warm lamp light",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "den",
+     "version": "default",
+     "position": "mid",
+     "expression": "gentle"
+    },
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "silent, wet hair, looking down"
+    }
+   ],
+   "action_en": "DEN sets a steaming bowl of rice porridge on the low table in front of HEN; an oil lamp on the table is filled to the brim with golden oil",
+   "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, height marks carved on the door frame, fishing nets on the wall",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Đèn — người giữ tháp, nuôi Hến ba năm nay",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Đèn đầy dầu kìa. Con cảm ơn ông.",
+     "x": 72,
+     "y": 80
+    },
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Hả? Ăn cháo đi con.",
+     "x": 35,
+     "y": 92
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "23"
+  },
+  {
+   "id": "ch01-p24",
+   "mood": "D",
+   "place": "ben",
+   "scene_tint": "pale dawn",
+   "shot": "wide calm shot at dawn",
+   "group_with": null,
+   "cast": [],
+   "action_en": "dawn: the sea has returned and covers everything, flat and calm to the horizon, the small island and its white lighthouse in the distance",
+   "background_en": "calm open sea at dawn, pale pink and teal sky",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Mỗi sáng, nước xoá sạch đáy biển.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "24"
+  },
+  {
+   "id": "ch01-p25",
+   "mood": "C",
+   "place": "nha-hen",
+   "scene_tint": "warm orange lamp light",
+   "shot": "close-up of a table top seen from above",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "only her hand visible"
+    }
+   ],
+   "action_en": "on a dark wooden table one single hand of HEN, index finger pointing down, has just drawn a simple X with water: exactly two thin shiny wet strokes crossing, large in the middle of the picture; an untouched bowl of porridge at the edge",
+   "background_en": "dark wooden table top",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Vậy dấu đó mới in hồi đêm.",
+     "x": 50,
+     "y": 9
+    },
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Đêm nay, tôi qua Vạch.",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "25"
+  }
+ ]
 }

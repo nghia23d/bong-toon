@@ -6,22 +6,23 @@ Nét riêng: **đêm xanh cổ vịt, chỉ có ánh đèn dầu màu cam**, vi�
 
 ## 1. Giọng kể
 - Hình chạy trước, chữ theo sau. Câu ngắn, dân dã miền Nam nhẹ.
-- Mỗi chương mở bằng một thẻ duy nhất: "Còn N đêm. Nước về H:MM."
+- Mỗi chương mở bằng một thẻ duy nhất: "Còn N đêm. Nước về H:MM." (ch9–14: "Đêm Hội…")
 - Căng bằng giờ và khoảng cách, không bằng lời dọa. Mỗi chương một nhịp hài (Tép, bé Mực).
 
 ## 2. Xưng hô
 | Ai | Xưng / gọi |
 | --- | --- |
-| Hến | tôi; em (với Trai); con (với ông Đèn) |
+| Hến | tôi; em (với Khơi); con (với ông Đèn) |
 | Ông Đèn | ông – con |
 | Kình | tôi – cô |
 | Tép | tui – bà |
 | Bé Mực | em – chị |
+| Nhâm | tôi – cô, chen giữa hai nhịp đếm |
 
 Đúng giọng: "Quá Vạch là chết." · "Ăn cháo đi con." Sai giọng: "Ngươi dám…" (cổ trang) · "OK" (hiện đại).
 
 ## 3. Từ ngữ
-Theo `glossary.json` của truyện. Không Hán Việt khó. Không nhắc "Cửa Đáy" trước chương 6.
+Theo `glossary.json` của truyện. Không Hán Việt khó. Không nhắc "Cửa" trước cuối chương 5.
 
 ## 4. STYLE BLOCK
 Bold clean black lineart, flat cel shading with hard-edged shadows, limited palette of deep teal night and warm orange lantern light. Large simple shapes, simple uncluttered background, adult proportions, dynamic webtoon composition. Rust, wet mud and rope are drawn with a few confident strokes, never evenly detailed.
@@ -33,4 +34,4 @@ A đêm xanh một đèn cam · B sáng, hài · C trong nhà ấm · D cảnh r
 Avoid: any text, letters, numbers, watermark, photorealism, 3D render look, glossy skin, cluttered background, extra limbs, gore, nudity.
 
 ## 7. SFX và giới hạn
-THÌNH (tim biển) · TÙ… TÙ… · RẦM · RẮC · ÀO · TÍCH. Từ cuối chương 10, cảnh theo mắt Hến không có SFX. Không máu me, không cảnh chết đuối cận mặt.
+THÌNH (tim biển) · TÙ… TÙ… · RẦM · RẮC · ÀO · TÍCH. Từ cuối chương 11, cảnh theo mắt Hến không có SFX, lời người khác là bong bóng trống (`text: ""`). Không máu me, không cảnh chết đuối cận mặt.

@@ -1,0 +1,61 @@
+# Vẽ mọi khung của một chương trong một lần nạp model. ve-may.sh gọi; đọc từng dòng JSON {out, refs, prompt} từ stdin.
+# Mã hoá hết chữ trước rồi bỏ bộ đọc chữ khỏi RAM, model vẽ nạp một lần dùng cho cả chương.
+import gc, json, os, re, subprocess, sys, time
+from pathlib import Path
+import mlx.core as mx
+from PIL import Image
+from mflux.models.common.config.model_config import ModelConfig
+from mflux.models.common.vae.tiling_config import TilingConfig
+from mflux.models.flux2.variants import Flux2KleinEdit
+from mflux.models.flux2.variants.edit.flux2_klein_edit_helpers import _Flux2KleinEditHelpers as H
+
+M = Path(".may-ve")
+
+
+def nho(f):  # tờ mẫu thu còn 640px: vẫn giữ đúng mặt, áo mà nhanh gần gấp đôi (thời gian vẽ tăng theo cỡ ảnh mẫu)
+    g = M / "ref" / os.path.relpath(f).replace("/", "-")
+    if not g.exists() or g.stat().st_mtime < os.path.getmtime(f):
+        g.parent.mkdir(exist_ok=True)
+        im = Image.open(f).convert("RGB")
+        im.thumbnail((640, 640), Image.LANCZOS)
+        im.save(g)
+    return str(g)
+
+
+def doi_may_ranh():  # 22/12/2026 máy 16 GB dùng 12 GB swap thì treo cứng rồi tự khởi động lại: swap quá 7 GB thì dừng chờ
+    while float(re.search(r"used = ([\d.]+)M", subprocess.check_output(["sysctl", "-n", "vm.swapusage"], text=True))[1]) > 7000:
+        print(time.strftime("%H:%M"), "máy căng bộ nhớ, chờ 60 giây", flush=True)
+        time.sleep(60)
+
+
+viec = [json.loads(d) for d in sys.stdin if d.strip()]
+if not viec:
+    sys.exit()
+mx.set_cache_limit(5 * 10**8)
+doi_may_ranh()
+m = Flux2KleinEdit(model_path=str(M / "model"), model_config=ModelConfig.flux2_klein_4b())
+m.tiling_config = TilingConfig()
+chu = {}
+for v in viec:
+    e = m._encode_prompt_pair(prompt=v["prompt"], negative_prompt=None, guidance=1.0)
+    mx.eval(e[0], e[1])
+    chu[v["prompt"]] = e
+m.text_encoder = None
+gc.collect()
+mx.clear_cache()
+m._encode_prompt_pair = lambda *, prompt, **_: chu[prompt]
+
+# khung không có nhân vật nào thì không có ảnh mẫu: thư viện nối mảng rỗng là lỗi, nên đưa mảng dài 0
+mau = H.prepare_reference_image_conditioning
+H.prepare_reference_image_conditioning = lambda *, image_paths=None, **k: mau(image_paths=image_paths, **k) if image_paths else (mx.zeros((1, 0, 128)), mx.zeros((1, 0, 4)))
+
+for v in viec:
+    doi_may_ranh()
+    t = time.time()
+    out = Path(os.environ.get("RA") or os.path.dirname(v["out"])) / os.path.basename(v["out"])
+    out.parent.mkdir(parents=True, exist_ok=True)
+    anh = m.generate_image(seed=int(os.environ.get("HAT", 7)), prompt=v["prompt"], width=832, height=1248, num_inference_steps=4, image_paths=[nho(f) for f in v["refs"]] or None)
+    tam = out.with_suffix(".tam.png")  # ghi tạm rồi đổi tên: tắt ngang không để lại ảnh cụt
+    anh.image.save(tam)
+    os.replace(tam, out)
+    print(time.strftime("%H:%M"), out, round(time.time() - t), "giây", flush=True)

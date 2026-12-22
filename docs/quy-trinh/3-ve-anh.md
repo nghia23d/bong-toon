@@ -25,10 +25,11 @@ Vẽ lại một khung: đổi trường `image` sang tên mới (vd `18` → `1
 
 ## Vẽ trên máy (miễn phí, không cần Codex)
 
-- `TRUYEN=<slug> bash tools/ve-anh/ve-may.sh <chương>`: vẽ mọi khung còn thiếu bằng FLUX.2 klein 4B ngay trên Mac M4 16 GB, ~110 giây/khung 832×1248, ~5,5 GB RAM. Lần đầu tự tải vào `.may-ve/` (~5 GB, không lên git); xong truyện thì xoá.
+- `TRUYEN=<slug> bash tools/ve-anh/ve-may.sh <chương>`: vẽ mọi khung còn thiếu bằng FLUX.2 klein 4B ngay trên Mac M4 16 GB, 60–100 giây/khung 832×1248, ~4–5 GB RAM. Tờ mẫu tự thu còn 640px trước khi gửi: thời gian vẽ tăng theo cỡ ảnh mẫu, thu nhỏ thì nhanh gần gấp đôi mà vẫn đúng mặt. Lần đầu tự tải vào `.may-ve/` (~5 GB, không lên git); xong truyện thì xoá.
 - `RA=<thư mục>` để vẽ thử ra chỗ khác, `HAT=<số>` đổi hạt giống khi vẽ lại.
 - Chỉ dùng cho **truyện mới có nét riêng** (Nghĩa chốt 22/12). Truyện cũ giữ nét Codex.
-- Model nhỏ: chỉ đọc ~512 token, nên `tao-prompt.mjs` (`MAY=1`) gửi prompt ngắn: hành động, `identity_keys`, 2 câu đầu của STYLE. Mỗi khung một hành động, tối đa 2 người.
+- Model nhỏ: chỉ đọc ~512 token, nên `tao-prompt.mjs` (`MAY=1`) gửi prompt ngắn: hành động, `identity_keys`, 2 câu đầu của STYLE. Mỗi khung một hành động, tối đa 2 người có bản mẫu (người khác tả thẳng trong `action_en`). Bản trang phục khác `default` thì prompt lấy mô tả trong `versions` thay cho `identity_keys`.
+- Ảnh gốc của truyện vẽ bằng máy không đưa lên git (`.gitignore`): vẽ lại được miễn phí, chỉ giữ bản nén trong `public/`. Xong truyện thì xoá `out/` và `.may-ve/`.
 
 ## Giữ nhân vật nhất quán
 

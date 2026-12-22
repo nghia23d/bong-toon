@@ -1,0 +1,945 @@
+{
+ "n": 3,
+ "title": "Ngọn đèn đi ngược",
+ "hook": "Vậy chú Bảy đi đâu?",
+ "panels": [
+  {
+   "id": "ch03-p01",
+   "mood": "B",
+   "place": "xuong",
+   "scene_tint": "warm late afternoon light",
+   "shot": "medium shot, comic",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "impatient, hand on hip"
+    },
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "fg",
+     "expression": "only his legs visible"
+    }
+   ],
+   "action_en": "TEP lies on his back under a wooden sail sled, only his skinny legs and straw sandals sticking out; HEN stands over him, looking down",
+   "background_en": "a cluttered open boat shed by the harbour: a half-built wooden mud sled on two long ski runners, hanging patched sails, ropes and tools",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Còn 5 đêm. Nước về 4:38.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Cho tôi ra ngoài Vạch.",
+     "x": 62,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "01"
+  },
+  {
+   "id": "ch03-p02",
+   "mood": "B",
+   "place": "xuong",
+   "scene_tint": "warm late afternoon light",
+   "shot": "close comic shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "fg",
+     "expression": "shocked, mouth wide open"
+    }
+   ],
+   "action_en": "TEP pops up from behind the sled, brass goggles pushed up on his messy hair, grease on his nose, mouth wide open in shock",
+   "background_en": "a cluttered open boat shed by the harbour: a half-built wooden mud sled on two long ski runners, hanging patched sails, ropes and tools",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tép — thợ xe buồm, 19 tuổi",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "tep",
+     "type": "shout",
+     "text": "Bà khùng hả?!",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "02"
+  },
+  {
+   "id": "ch03-p03",
+   "mood": "B",
+   "place": "xuong",
+   "scene_tint": "warm late afternoon light",
+   "shot": "medium shot, comic",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "fg",
+     "expression": "sly merchant smile"
+    },
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "flat stare"
+    }
+   ],
+   "action_en": "TEP counts on the fingers of one hand with a sly merchant smile; HEN drops a small cloth coin bag onto the table",
+   "background_en": "a cluttered open boat shed by the harbour: a half-built wooden mud sled on two long ski runners, hanging patched sails, ropes and tools",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tep",
+     "type": "say",
+     "text": "Tiền xe. Tiền đêm. Tiền khùng.",
+     "x": 38,
+     "y": 9
+    },
+    {
+     "who": "tep",
+     "type": "say",
+     "text": "Thêm tiền giữ miệng.",
+     "x": 38,
+     "y": 80
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Đi.",
+     "x": 74,
+     "y": 92
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "03"
+  },
+  {
+   "id": "ch03-p04",
+   "mood": "D",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "wide shot, fast side view",
+   "group_with": null,
+   "cast": [],
+   "action_en": "a small wooden sail sled on two long ski runners with a patched yellow and orange triangular sail races over the dark mud at night, two small people on it, no lantern lit",
+   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "VÙÙÙ",
+     "size": "M",
+     "x": 70,
+     "y": 22,
+     "rotate": -8
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "04"
+  },
+  {
+   "id": "ch03-p05",
+   "mood": "A",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "medium two-shot on the moving sled",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "mid",
+     "expression": "worried"
+    },
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "focused"
+    }
+   ],
+   "action_en": "TEP steers holding a rope; HEN crouches in front looking ahead, scarf flying",
+   "background_en": "dark mud plain rushing by at night, teal sky, a patched yellow sail",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tep",
+     "type": "say",
+     "text": "Kình gác chỗ dấu giày rồi. Bắt kiểu gì?",
+     "x": 35,
+     "y": 9
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Đón ở ngoài. Ai đi ra cũng phải qua Phố Chìm.",
+     "x": 68,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "05"
+  },
+  {
+   "id": "ch03-p06",
+   "mood": "D",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "wide establishing shot, poster",
+   "group_with": null,
+   "cast": [],
+   "action_en": "a drowned ghost town on the dry seabed, one crooked church bell tower rising above ruined houses hung with seaweed; two tiny people walk in the street with no light",
+   "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Phố Chìm.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "06"
+  },
+  {
+   "id": "ch03-p07",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "low angle",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "alert"
+    },
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "fg",
+     "expression": "terrified, both hands over his mouth"
+    }
+   ],
+   "action_en": "the whole front wall of a ruined church is covered with sleeping giant crabs as big as cows, legs folded; HEN and TEP tiptoe past underneath",
+   "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tep",
+     "type": "say",
+     "text": "Đừng… thở…",
+     "x": 40,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "07"
+  },
+  {
+   "id": "ch03-p08",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "watchful"
+    },
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "mid",
+     "expression": "shivering"
+    }
+   ],
+   "action_en": "HEN and TEP lie on their stomachs side by side on the stone floor of an open bell tower and look down over the edge, a big bronze bell hanging behind them",
+   "background_en": "open top of a ruined stone bell tower, thick teal fog below",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tep",
+     "type": "say",
+     "text": "Rình ai vậy?",
+     "x": 68,
+     "y": 10
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Một người đi ra.",
+     "x": 32,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "08"
+  },
+  {
+   "id": "ch03-p09",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "medium close shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "fg",
+     "expression": "quiet, sad small smile"
+    }
+   ],
+   "action_en": "TEP holds a tiny wooden toy sail boat in his palm and looks at it, not smiling for once",
+   "background_en": "open top of a ruined stone bell tower, thick teal fog",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tep",
+     "type": "say",
+     "text": "Nước về nó đẩy theo một luồng gió. Cha tui nói bắt được gió đó thì nhanh hơn nước.",
+     "x": 50,
+     "y": 9
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "09"
+  },
+  {
+   "id": "ch03-p10",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "close two-shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "softened"
+    },
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "fg",
+     "expression": "eyes down"
+    }
+   ],
+   "action_en": "HEN looks sideways at TEP; TEP keeps looking down at the toy boat in his hand",
+   "background_en": "open top of a ruined stone bell tower, thick teal fog",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Rồi sao?",
+     "x": 30,
+     "y": 10
+    },
+    {
+     "who": "tep",
+     "type": "say",
+     "text": "Rồi cha tui thử.",
+     "x": 66,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "10"
+  },
+  {
+   "id": "ch03-p11",
+   "mood": "D",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "wide shot from above, silent",
+   "group_with": null,
+   "cast": [],
+   "action_en": "thick fog fills the drowned street; far away one single small orange lantern light appears, moving",
+   "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "11"
+  },
+  {
+   "id": "ch03-p12",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "close two-shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "fg",
+     "expression": "excited, whispering"
+    },
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "tense"
+    }
+   ],
+   "action_en": "TEP grabs the sleeve of HEN and points down with his other hand; HEN narrows her eyes",
+   "background_en": "open top of a ruined stone bell tower, thick teal fog",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tep",
+     "type": "say",
+     "text": "Có đèn!",
+     "x": 36,
+     "y": 9
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Đi ra hay đi vô?",
+     "x": 66,
+     "y": 78
+    },
+    {
+     "who": "tep",
+     "type": "say",
+     "text": "…Đi vô.",
+     "x": 36,
+     "y": 91
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "12"
+  },
+  {
+   "id": "ch03-p13",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "alarmed"
+    },
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "mid",
+     "expression": "squashed face"
+    }
+   ],
+   "action_en": "HEN and TEP crouch side by side behind a low stone wall; HEN presses one hand on top of the head of TEP to keep him down",
+   "background_en": "open top of a ruined stone bell tower, thick teal fog",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Đội Vạch. Nằm xuống.",
+     "x": 55,
+     "y": 9
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "13"
+  },
+  {
+   "id": "ch03-p14",
+   "mood": "D",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "extreme high angle looking straight down, poster, silent",
+   "group_with": null,
+   "cast": [],
+   "action_en": "a lone tall man, only a dark silhouette with one shoulder lower than the other, walks through the foggy street with a lantern, seen from high above; at the edge of the frame two small heads peek down from a tower",
+   "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "CỘP… CỘP…",
+     "size": "S",
+     "x": 62,
+     "y": 66,
+     "rotate": 0
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "14"
+  },
+  {
+   "id": "ch03-p15",
+   "mood": "D",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "wide shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "seen from behind"
+    }
+   ],
+   "action_en": "the small orange lantern light goes away through the fog toward a tiny distant white lighthouse; HEN watches it, seen from behind",
+   "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Không phải người mình chờ.",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "15"
+  },
+  {
+   "id": "ch03-p16",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "alarmed, listening"
+    }
+   ],
+   "action_en": "HEN lies with her ear pressed to the stone floor, eyes suddenly wide",
+   "background_en": "wet grey stone floor, teal fog",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Đá đang kêu.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [
+    {
+     "text": "RÍÍÍT",
+     "size": "M",
+     "x": 70,
+     "y": 16,
+     "rotate": -10
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "16"
+  },
+  {
+   "id": "ch03-p17",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "wide dynamic shot",
+   "group_with": null,
+   "cast": [],
+   "action_en": "a giant column of white water bursts up through the cobbled street and splits it in two, houses cracking apart",
+   "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "ẦM!",
+     "size": "L",
+     "x": 30,
+     "y": 20,
+     "rotate": -10
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "17"
+  },
+  {
+   "id": "ch03-p18",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "dynamic tilted shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "focused"
+    },
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "fg",
+     "expression": "screaming"
+    }
+   ],
+   "action_en": "HEN and TEP slide down a steep tiled roof side by side, sitting; behind them the stone bell tower leans over and breaks apart",
+   "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tep",
+     "type": "yell",
+     "text": "Cái này tính thêm tiền!!!",
+     "x": 45,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "18"
+  },
+  {
+   "id": "ch03-p19",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "low angle, action",
+   "group_with": null,
+   "cast": [],
+   "action_en": "a horde of giant crabs with raised claws charges down a narrow foggy street straight at the viewer",
+   "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "RẦM RẬP",
+     "size": "M",
+     "x": 50,
+     "y": 14,
+     "rotate": -6
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "19"
+  },
+  {
+   "id": "ch03-p20",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "dynamic back view",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "looking back"
+    },
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "fg",
+     "expression": "pulling the rope, panicking"
+    }
+   ],
+   "action_en": "a small wooden sail sled on two long ski runners with a patched yellow and orange triangular sail races through a narrow ruined street, HEN and TEP on it, giant crabs close behind on both sides, claws snapping",
+   "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "KẸP! KẸP!",
+     "size": "M",
+     "x": 26,
+     "y": 20,
+     "rotate": -12
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "20"
+  },
+  {
+   "id": "ch03-p21",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "dynamic medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "gritted teeth"
+    }
+   ],
+   "action_en": "HEN stands on the moving sled and cuts a thick hanging rope with a knife as they pass; above her a huge bronze church bell starts to drop",
+   "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "21"
+  },
+  {
+   "id": "ch03-p22",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, one warm orange lantern",
+   "shot": "wide shot",
+   "group_with": null,
+   "cast": [],
+   "action_en": "a huge bronze bell has crashed down and blocks a narrow alley, giant crabs piled up behind it; a small sail sled escapes toward the viewer",
+   "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "BOONG!!!",
+     "size": "L",
+     "x": 50,
+     "y": 18,
+     "rotate": -6
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "22"
+  },
+  {
+   "id": "ch03-p23",
+   "mood": "B",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "bay",
+     "version": "default",
+     "position": "fg",
+     "expression": "warm smile, sweating"
+    }
+   ],
+   "action_en": "BAY, bent forward, drags a small bronze ship bell over the mud with a rope over his shoulder and waves with a warm smile",
+   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Chú Bảy — dân chạy cạn",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "bay",
+     "type": "say",
+     "text": "Ông Đèn chia cho chú chỗ sát Vạch nè! Đồ nhiều lắm!",
+     "x": 50,
+     "y": 80
+    },
+    {
+     "who": "bay",
+     "type": "say",
+     "text": "Về lẹ nghen Hến!",
+     "x": 50,
+     "y": 93
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "23"
+  },
+  {
+   "id": "ch03-p24",
+   "mood": "D",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "wide shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "bay",
+     "version": "default",
+     "position": "bg",
+     "expression": "small, seen from far"
+    }
+   ],
+   "action_en": "far behind on the dark mud a large sail sled with a dark navy sail has stopped next to BAY; a tall woman reaches down her hand to help him climb on",
+   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Có xe chở rồi. Đỡ quá.",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "24"
+  },
+  {
+   "id": "ch03-p25",
+   "mood": "A",
+   "place": "ben",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "medium shot",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "kinh",
+     "version": "default",
+     "position": "fg",
+     "expression": "cold, eyes on the notebook"
+    }
+   ],
+   "action_en": "KINH stands on the stone quay with an open notebook and a pencil, striking out a line; around her villagers take off their hats and bow their heads",
+   "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "kinh",
+     "type": "say",
+     "text": "Bảy. Nước cuốn.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "25"
+  },
+  {
+   "id": "ch03-p26",
+   "mood": "A",
+   "place": "ben",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "close-up, dramatic",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "shocked, frozen"
+    }
+   ],
+   "action_en": "HEN turns her head sharply; behind her far below, the seabed is still dry and dozens of small lanterns are still walking home",
+   "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Nước còn chưa về mà.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "26"
+  }
+ ]
+}

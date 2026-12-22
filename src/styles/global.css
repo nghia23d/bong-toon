@@ -583,6 +583,8 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .bb-inner::before{content:"";position:absolute;inset:-.7em;z-index:-1;border-radius:50%;background:repeating-conic-gradient(#0B0C10 0 1.4deg,transparent 1.4deg 4deg);-webkit-mask:radial-gradient(closest-side,transparent 72%,#000 74%,#000 86%,transparent 100%);mask:radial-gradient(closest-side,transparent 72%,#000 74%,#000 86%,transparent 100%)}
 .bb-shout{isolation:isolate}
 .bb-shout::before{content:"";position:absolute;inset:-.55em;z-index:-1;background:#fff;clip-path:polygon(50% 0,58% 14%,72% 4%,74% 20%,92% 12%,86% 30%,100% 36%,88% 50%,100% 64%,86% 70%,92% 88%,74% 80%,72% 96%,58% 86%,50% 100%,42% 86%,28% 96%,26% 80%,8% 88%,14% 70%,0 64%,12% 50%,0 36%,14% 30%,8% 12%,26% 20%,28% 4%,42% 14%)}
+/* bong bóng trống (text để rỗng): nhân vật không nghe thấy lời này */
+.bb-rong{width:34%;height:4.2em}.bb-shout.bb-rong{width:30%;height:3.4em}
 .bb-tag b{display:block;width:max-content;margin-bottom:.2em;padding:0 .45em;border-radius:3px;background:#FF6B5E;color:#fff;font-family:var(--head);font-weight:800;font-size:1.12em;line-height:1.35}
 .sfx-S{font-size:clamp(20px,5.5cqw,40px)!important;-webkit-text-stroke:.05em #15171F}.sfx-L{font-size:clamp(44px,14cqw,118px)!important;color:#E8322B}
 
