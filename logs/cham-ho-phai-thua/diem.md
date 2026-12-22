@@ -1,0 +1,36 @@
+# Nhật ký chấm và sửa: ho-phai-thua
+
+Chuyển từ thẻ truyện ngày 22/12/2026. Chỉ để tra lại, không phải hướng dẫn.
+
+## Chấm điểm
+
+| Vòng | Thoại | Logic | Ấn tượng | Twist | Dễ hiểu | Ghi chú |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 (tự chấm, khắt khe) | 8,4 | 8,3 | 8,6 | 8,3 | 8,7 | Người chấm độc lập dự kiến thấp hơn ~0,4 |
+| 1 (Claude độc lập) | 8,4 | 7,8 | 8,8 | 7,3 | 8,2 | Đoán ra vua từ ch1–4; lỡ lời 9.16 chối được; vài bước tiện lợi. Danh sách sửa: `logs/cham-ho-phai-thua/v1/kq-claude.txt` |
+| 2 (tự chấm sau sửa, khắt khe) | 8,8 | 8,8 | 8,9 | 8,5 | 8,8 | Rải lại manh mối chỉ vua (mỗi cái có cách đọc vô tội), thêm động cơ/vật chứng cho Phụ chính, hướng nghi Nha Lễ; lỡ lời khi xích còn che; vá đủ mục logic, thoại, dễ hiểu, khung khó vẽ |
+| 2 (Claude độc lập) | 8,6 | 8,2 | 8,9 | 7,7 | 8,6 | Vẫn chắc vua từ ch4 (sẹo cả khung 4.16, roi tua vàng) và ch8 nói thẳng "thái tử, nay là vua". Danh sách sửa: `logs/cham-ho-phai-thua/v2/kq-claude.txt` |
+| 3 (tự chấm sau sửa cuối, khắt khe) | 8,7 | 8,6 | 8,9 | 8,3 | 8,8 | Bỏ "thái tử" khỏi ch8 (lời khai, danh sách "qua Nha Lễ"), chuyển sự thật vua = thái tử lên lời dẫn 1.12; 4.16 chỉ vệt nhạt; roi chỉ đoạn cuối, gậy Phụ chính có dây tua (mồi công bằng cho "cây trúc có tua"); hai chuỗi hạt khác hình; luật vết dao 1.15; bữa sáng ngày đấu; Thừa theo Bạch về núi; tách lời Phụ chính ch8. 29 ảnh tên mới. Chờ chấm vòng cuối rồi khóa chữ |
+
+## Việc còn dở
+- Chấm lần cuối, sau đó KHÓA CHỮ và vẽ (không sửa vòng nữa). Ảnh đổi ở vòng 2 mang đuôi `b`; vòng 3 lên một chữ (`16c`…) hoặc thêm `b`; khung chèn `09a` ở ch8. Vòng 3 đổi/thêm 29 ảnh: ch2 25b; ch3 01b 07b 23b; ch4 11c 14b 15c 16c 19b 23c; ch5 15b; ch6 03b 11b 15b 18b; ch7 15b; ch8 05b 09a; ch9 13b 15c 16c; ch10 01c 09c 10b 12c 19b 20b 21b 22b.
+- Vẽ thử 8 khung để chốt gói `cung-dinh-viet` (AI dễ trôi sang trang phục / mái nhà Trung: soát kỹ áo ngũ thân, khăn vấn, mái Huế); vẽ bản mẫu 6 nhân vật, nhất là Mun (ba vạch trán, mắt trái đục, tai phải sứt) và Bạch (tai trái sẹo bỏng).
+- Vẽ xong: đối chiếu `x`/`y` bong bóng theo tranh thật.
+- Rủi ro đã biết: 10.12: Mun chồm lên chân tường, hai chân sau còn trên cát, chỉ một bàn chân trước móc qua mép tường (Cẩm cúi ra mép); sẹo răng 4.16 chỉ vệt nhạt trong bóng (AI dễ vẽ quá rõ: soát), 9.20 cận cả khung vết trắng đậm; dây tua nâu vàng ở gậy Phụ chính và hai chuỗi hạt khác hình phải soát từng khung; ch10 không có reuse nên tốn ảnh nhất.
+
+## Chương
+
+| Số | Tên | Khung | Ảnh mới cần vẽ | Reuse | Khung không chữ | Khung chỉ lời dẫn |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Mật lệnh | 25 | 23 | 2 | 7 | 6 |
+| 2 | Nửa phần thịt | 25 | 24 | 1 | 7 | 2 |
+| 3 | Lá vông | 24 | 22 | 2 | 8 | 3 |
+| 4 | Chuỗi trầm | 25 | 24 | 1 | 8 | 0 |
+| 5 | Voi sợ lửa | 25 | 23 | 2 | 11 | 2 |
+| 6 | Mười tám móng | 24 | 23 | 1 | 9 | 1 |
+| 7 | Cây trúc | 23 | 22 | 1 | 8 | 3 |
+| 8 | Hạt sen | 25 | 23 | 2 | 7 | 1 |
+| 9 | Vết dao | 24 | 22 | 2 | 8 | 2 |
+| 10 | Ba hồi trống | 25 | 25 | 0 | 9 | 1 |
+
+Tổng: 245 khung, 231 ảnh mới, 14 khung `reuse` (5,7%; mỗi nguồn một lần, không 2 reuse liền nhau; 1 reuse chéo chương là hồi ức `ch08-p21` ← `ch04-p11`). Khung không chữ: 81 (33,1%); thêm 21 khung chỉ lời dẫn → 102 khung không thoại (41,6%). Tối đa 2 người nói mỗi khung.

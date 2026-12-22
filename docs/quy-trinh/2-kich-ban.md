@@ -96,4 +96,4 @@ Prompt cho cả ba lượt có trong `5-cham-diem.md`.
 - [ ] Thuật ngữ đúng glossary; nhân vật mới có thẻ tên
 - [ ] Có móc cuối chương, có khung poster
 - [ ] Chính tả, dấu tiếng Việt
-- [ ] Đổi thuật ngữ nào thì đã đổi cả `src/data/<slug>.js`, `world.json`, `story/outline.md`, tên chương
+- [ ] Đổi thuật ngữ nào thì đã đổi cả `src/data/<slug>.json`, `world.json`, `story/outline.md`, tên chương

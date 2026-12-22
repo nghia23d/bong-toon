@@ -1,5 +1,5 @@
 # Chạy Trước Biển (`chay-truoc-bien`)
-Thể loại: phiêu lưu, hành động, bí ẩn · Gói văn phong: `docs/the-loai/phieu-luu-bien.md` · 13+ · 14 chương, trọn bộ · Trạng thái: xem mục "Tiến độ" cuối trang. Web: `src/data/chay-truoc-bien.json`.
+Thể loại: phiêu lưu, hành động, bí ẩn · Gói văn phong: `docs/the-loai/phieu-luu-bien.md` · 13+ · 14 chương, trọn bộ · Trạng thái: chữ xong bản 6, đang vẽ bằng máy Mac; web còn `draft: true` trong `src/data/chay-truoc-bien.json`.
 
 ## Một câu
 Mỗi đêm biển quanh Hòn Neo rút cạn. Ba năm sau khi anh trai bị nước cuốn, Hến thấy dấu giày của anh in trên đáy biển, còn mới, hướng ra khơi.
@@ -21,3 +21,27 @@ Luật thế giới, bảng giờ, ai biết gì, manh mối, 14 chương: `truy
 
 ## Tranh
 Vẽ bằng model trên máy Mac (`tools/ve-anh/ve-may.sh`), không dùng Codex. Ảnh gốc PNG ở `chapters/*/out/` **không lên git** (nặng, vẽ lại miễn phí); web dùng bản nén trong `public/truyen/chay-truoc-bien/`.
+
+## Chương
+
+| Số | Tên | Khung |
+| --- | --- | --- |
+| 1 | Dấu giày | 25 |
+| 2 | Vạch Đỏ | 27 |
+| 3 | Ngọn đèn đi ngược | 26 |
+| 4 | Gió nước | 28 |
+| 5 | Thiếu một phút | 26 |
+| 6 | Nó về nhà rồi | 26 |
+| 7 | Năm mét | 30 |
+| 8 | Cháo buổi sáng | 27 |
+| 9 | Vạch nắng | 26 |
+| 10 | Cả đảo rượt theo | 26 |
+| 11 | Tù và kêu thì chạy | 26 |
+| 12 | Bảy phút | 26 |
+| 13 | Chạy trước biển | 26 |
+| 14 | Dậm ba cái | 28 |
+
+## Việc còn dở
+- Vẽ tiếp: `TRUYEN=chay-truoc-bien caffeinate -is bash tools/ve-anh/ve-may.sh 2 3 4 5 6 7 8 9 10 11 12 13 14` (khung đã có được bỏ qua). Khung còn thiếu: `node tools/ve-anh/con-thieu.mjs`.
+- Ảnh mẫu nơi chốn `places/thap.png`, `places/cua.png` vừa thêm, chưa thử trên khung thật: vẽ thử một khung chương 5 và một khung chương 11 trước.
+- Vẽ xong: soát từng chương, sửa vị trí bong bóng, bìa `ref/bia.png`, chân dung `characters/<id>/portrait.png`, nén, chấm, bỏ `draft`.

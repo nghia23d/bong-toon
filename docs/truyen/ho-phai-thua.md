@@ -1,5 +1,5 @@
 # Hổ Phải Thua (`ho-phai-thua`)
-Thể loại: cổ trang Việt, triều đấu cung đình, có thú, có cú lật · Gói văn phong: `docs/the-loai/cung-dinh-viet.md` (mới: bảng màu sơn mài trên nét webtoon sạch) · Độ tuổi: 13+ · Trạng thái: xong chữ 10 chương, bản sửa CUỐI (vòng 3, 16/12/2026) theo danh sách chấm vòng 2; chấm thêm một lần là KHÓA CHỮ rồi vẽ (luật chủ dự án: tối đa 3 vòng); chưa vẽ bản mẫu nhân vật; chưa vẽ chương. Web: `src/data/ho-phai-thua.json` đang `draft: true`. Pitch gốc: `docs/y-tuong/2026-12-16-pitch.md` (#3).
+Thể loại: cổ trang Việt, triều đấu cung đình, có thú, có cú lật · Gói văn phong: `docs/the-loai/cung-dinh-viet.md` (mới: bảng màu sơn mài trên nét webtoon sạch) · Độ tuổi: 13+ · Trạng thái: vẽ đủ 10 chương, web hiện chương 1–6 (`ra: 6` trong `src/data/ho-phai-thua.json`).
 
 ## Một câu
 Mùa xuân nào vua cũng xem voi đấu hổ, và hổ luôn phải thua vì voi là mệnh vua. Năm nay, ba mươi ngày trước lễ, Cẩm, cô gái nuôi hổ có cha bị chém sau trận đấu bốn năm trước, nhận mật lệnh từ chính nhà vua: hổ phải thắng.
@@ -20,7 +20,7 @@ Chi tiết nhân quả, bảng luật / giờ / ai biết gì / vật chứng / 
 ## Nhân vật
 
 | id | Tên | Vai trò | Xưng / gọi | Tật nói | Nhìn là nhận ra |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | `cam` | Cẩm | Con gái quản hổ, 17t | nô tì – Hoàng thượng / đại nhân, ngài; tôi – anh (Thừa); tôi – ông (Mạnh, ch7); mi (Mun) | Câu cộc 3–10 chữ; "Thú không nói dối." | Nhỏ, rắn, da cháy nắng; khăn vấn đỏ gạch quấn chặt; miếng da nâu ở cẳng tay TRÁI; áo ngũ thân đỏ gạch xắn tay; dao cha ở hông phải từ ch2 |
 | `vua` | Hoàng thượng | Vua trẻ 21t, phản diện thật | trẫm – ngươi | Cười trước khi nói; khen rồi đe; "Trời nói thì ai cãi được." | Rất gầy, tái; môi cười mắt lạnh; khăn vấn vàng; tay trái giấu trong tay áo (sẹo răng); chuỗi trầm tay phải; đi đêm: áo xám chàm, roi trúc tua vàng |
 | `phuchinh` | Phụ chính Đoàn Khiêm | Quan giữ ấn 60t | lão phu – ngươi; thần – Hoàng thượng | Chậm, con số, bóc hạt sen; "Đi chậm thì về được." | Cao khom; râu bạc dài tới ngực; áo tím Huế bổ tử hạc trắng; gậy trúc to mắt đốt (dây tua nâu vàng dưới cán: ghi trong `action_en` các khung có gậy, không ở bible) |
@@ -42,36 +42,24 @@ Chi tiết nhân quả, bảng luật / giờ / ai biết gì / vật chứng / 
 
 ## Chương
 
-| Số | Tên | Khung | Ảnh mới cần vẽ | Reuse | Khung không chữ | Khung chỉ lời dẫn | Ảnh đã vẽ |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Mật lệnh | 25 | 23 | 2 | 7 | 6 | 0 |
-| 2 | Nửa phần thịt | 25 | 24 | 1 | 7 | 2 | 0 |
-| 3 | Lá vông | 24 | 22 | 2 | 8 | 3 | 0 |
-| 4 | Chuỗi trầm | 25 | 24 | 1 | 8 | 0 | 0 |
-| 5 | Voi sợ lửa | 25 | 23 | 2 | 11 | 2 | 0 |
-| 6 | Mười tám móng | 24 | 23 | 1 | 9 | 1 | 0 |
-| 7 | Cây trúc | 23 | 22 | 1 | 8 | 3 | 0 |
-| 8 | Hạt sen | 25 | 23 | 2 | 7 | 1 | 0 |
-| 9 | Vết dao | 24 | 22 | 2 | 8 | 2 | 0 |
-| 10 | Ba hồi trống | 25 | 25 | 0 | 9 | 1 | 0 |
-
-Tổng: 245 khung, 231 ảnh mới, 14 khung `reuse` (5,7%; mỗi nguồn một lần, không 2 reuse liền nhau; 1 reuse chéo chương là hồi ức `ch08-p21` ← `ch04-p11`). Khung không chữ: 81 (33,1%); thêm 21 khung chỉ lời dẫn → 102 khung không thoại (41,6%). Tối đa 2 người nói mỗi khung.
-
-## Chấm điểm
-
-| Vòng | Thoại | Logic | Ấn tượng | Twist | Dễ hiểu | Ghi chú |
-| --- | --- | --- | --- | --- | --- | --- |
-| 0 (tự chấm, khắt khe) | 8,4 | 8,3 | 8,6 | 8,3 | 8,7 | Người chấm độc lập dự kiến thấp hơn ~0,4 |
-| 1 (Claude độc lập) | 8,4 | 7,8 | 8,8 | 7,3 | 8,2 | Đoán ra vua từ ch1–4; lỡ lời 9.16 chối được; vài bước tiện lợi. Danh sách sửa: `logs/cham-ho-phai-thua/v1/kq-claude.txt` |
-| 2 (tự chấm sau sửa, khắt khe) | 8,8 | 8,8 | 8,9 | 8,5 | 8,8 | Rải lại manh mối chỉ vua (mỗi cái có cách đọc vô tội), thêm động cơ/vật chứng cho Phụ chính, hướng nghi Nha Lễ; lỡ lời khi xích còn che; vá đủ mục logic, thoại, dễ hiểu, khung khó vẽ |
-| 2 (Claude độc lập) | 8,6 | 8,2 | 8,9 | 7,7 | 8,6 | Vẫn chắc vua từ ch4 (sẹo cả khung 4.16, roi tua vàng) và ch8 nói thẳng "thái tử, nay là vua". Danh sách sửa: `logs/cham-ho-phai-thua/v2/kq-claude.txt` |
-| 3 (tự chấm sau sửa cuối, khắt khe) | 8,7 | 8,6 | 8,9 | 8,3 | 8,8 | Bỏ "thái tử" khỏi ch8 (lời khai, danh sách "qua Nha Lễ"), chuyển sự thật vua = thái tử lên lời dẫn 1.12; 4.16 chỉ vệt nhạt; roi chỉ đoạn cuối, gậy Phụ chính có dây tua (mồi công bằng cho "cây trúc có tua"); hai chuỗi hạt khác hình; luật vết dao 1.15; bữa sáng ngày đấu; Thừa theo Bạch về núi; tách lời Phụ chính ch8. 29 ảnh tên mới. Chờ chấm vòng cuối rồi khóa chữ |
+| Số | Tên | Khung |
+| --- | --- | --- |
+| 1 | Mật lệnh | 25 |
+| 2 | Nửa phần thịt | 25 |
+| 3 | Lá vông | 24 |
+| 4 | Chuỗi trầm | 25 |
+| 5 | Voi sợ lửa | 25 |
+| 6 | Mười tám móng | 24 |
+| 7 | Cây trúc | 23 |
+| 8 | Hạt sen | 25 |
+| 9 | Vết dao | 24 |
+| 10 | Ba hồi trống | 25 |
 
 ## File dữ liệu
 `truyen/ho-phai-thua/`: `truyen.json`, `world.json`, `glossary.json`, `characters/{cam,vua,phuchinh,thua,mun,bach}/bible.json + voice.json`, `story/outline.md`, `chapters/ch01..ch10/script.json`. Web: `src/data/ho-phai-thua.json`. Gói vẽ: `tools/ve-anh/goi/cung-dinh-viet.mjs`.
 
 ## Việc còn dở
-- Chấm lần cuối, sau đó KHÓA CHỮ và vẽ (không sửa vòng nữa). Ảnh đổi ở vòng 2 mang đuôi `b`; vòng 3 lên một chữ (`16c`…) hoặc thêm `b`; khung chèn `09a` ở ch8. Vòng 3 đổi/thêm 29 ảnh: ch2 25b; ch3 01b 07b 23b; ch4 11c 14b 15c 16c 19b 23c; ch5 15b; ch6 03b 11b 15b 18b; ch7 15b; ch8 05b 09a; ch9 13b 15c 16c; ch10 01c 09c 10b 12c 19b 20b 21b 22b.
-- Vẽ thử 8 khung để chốt gói `cung-dinh-viet` (AI dễ trôi sang trang phục / mái nhà Trung: soát kỹ áo ngũ thân, khăn vấn, mái Huế); vẽ bản mẫu 6 nhân vật, nhất là Mun (ba vạch trán, mắt trái đục, tai phải sứt) và Bạch (tai trái sẹo bỏng).
-- Vẽ xong: đối chiếu `x`/`y` bong bóng theo tranh thật.
-- Rủi ro đã biết: 10.12: Mun chồm lên chân tường, hai chân sau còn trên cát, chỉ một bàn chân trước móc qua mép tường (Cẩm cúi ra mép); sẹo răng 4.16 chỉ vệt nhạt trong bóng (AI dễ vẽ quá rõ: soát), 9.20 cận cả khung vết trắng đậm; dây tua nâu vàng ở gậy Phụ chính và hai chuỗi hạt khác hình phải soát từng khung; ch10 không có reuse nên tốn ảnh nhất.
+- Chương 7–10: soát ảnh, bong bóng rồi tăng `ra`.
+- Khi vẽ lại: áo ngũ thân, khăn vấn, mái Huế (AI dễ trôi sang kiểu Trung). Mun đen sọc nâu gỉ, ba vạch trán, mắt trái đục, tai phải sứt; Bạch có sẹo bỏng tai trái.
+
+Điểm và nhật ký sửa từng vòng: `logs/cham-ho-phai-thua/diem.md`. Khung còn thiếu: `node tools/ve-anh/con-thieu.mjs`.

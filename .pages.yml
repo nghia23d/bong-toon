@@ -155,7 +155,7 @@ content:
     type: collection
     path: chapters
     exclude: [out, done.txt]
-    operations: { create: false, rename: false, delete: false } # chương mới tạo bằng tools/ve-anh/tao-script.mjs
+    operations: { create: false, rename: false, delete: false } # chương mới tạo bằng tay, xem docs/quy-trinh/2-kich-ban.md
     view:
       fields: [n, title]
       primary: title

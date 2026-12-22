@@ -4,8 +4,8 @@
 
 ## Luật
 
-- Người chấm là **agent Claude mới** (không phải agent đã viết/sửa), model `sonnet`, dặn chấm khắt khe. Tự chấm thường cao hơn thật khoảng 1 điểm. **Codex chỉ dùng để vẽ** (Nghĩa chốt 16/12: credit Codex dồn cho ảnh). Lệnh Codex chấm bên dưới chỉ để tham khảo.
-- Mục tiêu 9/10, **8–9 là đạt**. Sửa theo danh sách rồi chấm lại; dừng khi đạt hoặc **hết 3 vòng** (tối đa 3 vòng, Nghĩa chốt 16/12) (ghi rõ còn thiếu gì vào thẻ truyện).
+- Người chấm là **agent Claude mới** (không phải agent đã viết/sửa), model `sonnet`, dặn chấm khắt khe. Tự chấm thường cao hơn thật khoảng 1 điểm. **Codex chỉ dùng để vẽ** (Nghĩa chốt 16/12: credit Codex dồn cho ảnh).
+- Mục tiêu 9/10, **8–9 là đạt**. Sửa theo danh sách rồi chấm lại; dừng khi đạt hoặc **hết 3 vòng** (tối đa 3 vòng, Nghĩa chốt 16/12) ; còn thiếu gì ghi vào thẻ truyện.
 - Chỉ đưa cho người chấm đúng dữ liệu cần (bản in thoại gọn, ảnh chụp), không đưa cả repo: đỡ token.
 - Không nhận góp ý làm sai giọng nhân vật hoặc sai thuật ngữ đã chốt; ghi lý do bỏ.
 
@@ -19,7 +19,7 @@ Mọi lượt chấm ảnh đều làm y như sau, không tự chế lệnh khá
 4. Mỗi khung có **điểm nhất quán (NQ) riêng, mục tiêu 9, đạt từ 8.5** (Nghĩa chốt 17/12: lệch nhỏ đọc lướt không thấy thì được): nhân vật, đồ vật xuyên suốt (`props/`), bối cảnh lặp lại (`places/`) phải giống bản mẫu và giống nhau giữa các khung. NQ < 8.5 là vẽ lại dù điểm chung cao. Điểm chung (đúng đề bài, giải phẫu, không chữ, nét đồng đều) đạt ≥ 8.
 5. Khung NQ < 8.5 hoặc chung < 8 → vẽ lại bằng câu sửa trong bài chấm → chấm lại **chỉ các khung đó** bằng `cham-anh.mjs <chương> <tên khung>`; tối đa 3 vòng.
 
-## Lệnh chạy Codex chấm
+## In thoại gọn cho người chấm
 
 ```bash
 mkdir -p /tmp/cham && cd ~/bong-toon
@@ -33,10 +33,9 @@ for f in sorted(glob.glob('chapters/ch*/script.json')):   # truyện khác: 'tru
         o.append(f\"[{d['n']}.{i}] ({p['action_en'][:90]})\")
         o+= [f\"  {x['who'] or '-'}/{x['type']}: {x['text']}\" for x in p['dialogue']]
 open('/tmp/cham/thoai.txt','w').write('\n'.join(o))"
-codex exec -s read-only --skip-git-repo-check -C /tmp/cham - < /tmp/cham/p.txt
 ```
 
-## Prompt mẫu (ghi vào `p.txt`)
+## Câu lệnh mẫu cho người chấm
 
 **Lời thoại**
 ```
@@ -58,8 +57,8 @@ Vòng sau thêm: "Đây là bản đã sửa sau lượt chấm trước (x). Ch
 Bạn là người đọc lần đầu, không biết gì về truyện. Đọc thoai.txt theo thứ tự. Mỗi khi khựng lại (không biết ai nói, ai là ai, chuyện gì vừa xảy ra, từ lạ), ghi "[chương.khung] chỗ khựng → câu sửa". Tối đa 15 dòng.
 ```
 
-**Tranh / giao diện**: gửi ảnh chụp bằng `-i`, yêu cầu tự đặt 6–8 tiêu chí, chấm /10, liệt kê lỗi cụ thể + cách sửa. Tranh: kèm bản mẫu nhân vật để so `identity_keys`. Giao diện: ảnh 390 và 1440, sáng và tối.
+**Tranh / giao diện**: giao đường dẫn ảnh chụp, yêu cầu tự đặt 6–8 tiêu chí, chấm /10, liệt kê lỗi cụ thể + cách sửa. Tranh: kèm bản mẫu nhân vật để so `identity_keys`. Giao diện: ảnh 390 và 1440, sáng và tối.
 
 ## Kết quả đã có
 
-Ghi điểm từng vòng vào thẻ truyện `docs/truyen/<slug>.md`.
+Ghi điểm từng vòng vào `logs/cham-<slug>/diem.md`; thẻ truyện chỉ ghi điểm cuối.

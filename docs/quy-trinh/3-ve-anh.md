@@ -1,65 +1,84 @@
 # 3. Vẽ ảnh
 
-Đọc khi: vẽ bản mẫu nhân vật, vẽ khung, sửa nét vẽ. STYLE / MOOD / AVOID của thể loại nằm ở `docs/the-loai/<gói>.md` (bản máy đọc: `tools/ve-anh/khoi.mjs`).
+Đọc khi: vẽ bản mẫu nhân vật, vẽ hoặc vẽ lại khung.
 
-## Công cụ
+**Chọn cách vẽ theo truyện, không trộn hai nét trong một truyện:**
 
-- **Codex CLI**: `/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex exec -s workspace-write --skip-git-repo-check -C <thư mục> -i <ảnh>... - < prompt`. Vẽ bằng công cụ `image_gen` có sẵn, trừ vào hạn mức gói ChatGPT, không cần API key. Mất 1,5–3 phút mỗi ảnh. Không chọn được model hay chất lượng bằng cờ, chỉ dặn được trong prompt.
-- Rẻ và nhanh hơn khi có khóa API trả phí: Gemini Batch (Nano Banana), khoảng 2 USD một chương, chạy qua đêm. Chưa dùng.
-- Sau mỗi đợt vẽ: xóa `~/.codex/sessions` và thư mục `generated_images` của Codex để đỡ đầy ổ.
+| Truyện | Cách vẽ |
+| --- | --- |
+| Gió Ngược, Hương Cuối, Mười Ngày Hưu Thư, Hổ Phải Thua | A. Codex (tốn credit gói ChatGPT) |
+| Chạy Trước Biển, truyện mới có nét riêng | B. Máy Mac (miễn phí) |
 
-## Script (`tools/ve-anh/`)
+Nét vẽ (STYLE, MOOD, AVOID) của mỗi gói: `docs/the-loai/<gói>.md`, bản máy đọc `tools/ve-anh/goi/<gói>.mjs`. Truyện chọn bằng `TRUYEN=<slug>` trước lệnh; không đặt là Gió Ngược.
 
-| File | Việc | Chạy |
-| --- | --- | --- |
-| `khoi.mjs` | Chọn truyện (`TRUYEN=<slug>`), nạp gói thể loại `goi/<goi>.mjs` (STYLE, MOOD, AVOID, ROLE, MAU), đọc `world.json`, `characters/*/bible.json`. | (được import) |
-| `ve-sheet.mjs` | In prompt vẽ bản mẫu cho nhân vật chưa có `default.png` | `node tools/ve-anh/ve-sheet.mjs \| codex exec ... -` |
-| `tao-prompt.mjs` | Ghép prompt một chương từ `script.json` (bỏ qua khung đã có ảnh hoặc là `reuse`) | `node tools/ve-anh/tao-prompt.mjs 3` |
-| `ve.sh` | Gửi prompt + ảnh kèm cho Codex, lặp tối đa 4 lượt tới khi đủ khung, ghi `logs/cost.csv` | `bash tools/ve-anh/ve.sh 3` |
-| `ve-het.sh` | (cũ, tuần tự) Vẽ nhiều chương liền, nén sau mỗi chương. Nên dùng `ve-con-thieu.sh` | `bash tools/ve-anh/ve-het.sh 1 10` |
-| `ve-con-thieu.sh` | Vẽ mọi ảnh còn thiếu của mọi truyện, **song song nhiều luồng** (khoá theo chương), rồi nén, cuối lượt tự dọn đồ Codex; hết credit/hạn mức thì dừng. `CHI="a b"` chỉ vẽ các truyện đó (truyện chưa có bản mẫu nhân vật thì loại ra). Cách vẽ nhanh nhất. | `CHI=huong-cuoi bash tools/ve-anh/ve-con-thieu.sh 5` |
-| `tach-doi.mjs` | Chế độ **vẽ đôi** `DOI=1`: mỗi lần gọi vẽ 2 khung cạnh nhau (1536×1024), tốn credit bằng nửa; ve.sh tự cắt thành 2 file (khổ ~3:4, thấp hơn khung thường ~11%, đủ chi tiết và bối cảnh). Dùng khi credit eo hẹp. | `DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` |
-| `nen-anh.mjs` | Hậu kỳ + khung reuse có crop được cắt riêng từ PNG gốc thành `<id>.webp` (nét hơn, dấu chìm đúng cỡ) + **dấu chìm** (logo + "Nghĩa Toon" rộng ~28% khung, độ đục 33%, vị trí ngẫu nhiên cố định theo tên ảnh) + WebP 800px vào `public/truyen/<slug>/XX/NN.webp`, ghi `src/data/anh.json`. Ảnh PNG gốc không có dấu. | `node tools/ve-anh/nen-anh.mjs [--lai]` |
+## A. Vẽ bằng Codex
 
-Vẽ lại một khung: đổi trường `image` sang tên mới (vd `18` → `18b`, ảnh cũ để nguyên), sửa mô tả, rồi chạy `CHI=<slug> bash tools/ve-anh/ve-con-thieu.sh` (tự vẽ và nén).
+```bash
+TRUYEN=<slug> node tools/ve-anh/kiem-ve.mjs                        # soát lỗi trước, miễn phí
+CHI=<slug> XEM=0 DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5         # vẽ mọi khung còn thiếu, 5 luồng, rồi tự nén
+```
 
-## Vẽ trên máy (miễn phí, không cần Codex)
+- `CHI` bắt buộc: danh sách truyện được vẽ. `DOI=1` vẽ hai khung một ảnh, tốn nửa credit, khung thấp hơn khoảng 11%. `XEM=0` không để Codex tự soát, rẻ hơn khoảng 40%; người chấm bắt lỗi sau.
+- **Vẽ lại một khung:** đổi trường `image` trong `script.json` sang tên mới (`18` → `18b`, giữ ảnh cũ), sửa mô tả, chạy lại lệnh trên.
+- **Đổi prompt, cờ hay cách gộp thì thử nhỏ trước:** một chương, ít nhất hai lô, đo bằng `tools/ve-anh/do-token.py`, đạt (≤ 2,5 credit phần chữ mỗi lệnh vẽ) mới chạy song song. Không giết luồng giữa chừng: ảnh dở mất, credit vẫn trừ.
+- **Truyện mới:** vẽ chương 1, dừng lại soát, đạt mới vẽ tiếp.
+- Hết credit thì mọi luồng tự dừng (cờ `logs/.dung`). Một lần nạp lại vẽ được khoảng 130–170 khung.
+- Công cụ vẽ nhận tối đa 5 ảnh mẫu; script tự chọn theo thứ tự nhân vật, đồ vật, nơi chốn, mẫu nét. Không đính kèm ảnh bằng `-i`: bị gửi lại ở mọi lượt, rất tốn.
+- Codex ở `/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex`. Lượt vẽ xong script tự dọn ảnh tạm của Codex.
 
-- `TRUYEN=<slug> bash tools/ve-anh/ve-may.sh <chương>`: vẽ mọi khung còn thiếu bằng FLUX.2 klein 4B ngay trên Mac M4 16 GB, 60–100 giây/khung 832×1248, ~4–5 GB RAM. Tờ mẫu tự thu còn 640px trước khi gửi: thời gian vẽ tăng theo cỡ ảnh mẫu, thu nhỏ thì nhanh gần gấp đôi mà vẫn đúng mặt. Lần đầu tự tải vào `.may-ve/` (~5 GB, không lên git); xong truyện thì xoá.
-- `RA=<thư mục>` để vẽ thử ra chỗ khác, `HAT=<số>` đổi hạt giống khi vẽ lại.
-- Chỉ dùng cho **truyện mới có nét riêng** (Nghĩa chốt 22/12). Truyện cũ giữ nét Codex.
-- Model nhỏ: chỉ đọc ~512 token, nên `tao-prompt.mjs` (`MAY=1`) gửi prompt ngắn: hành động, `identity_keys`, 2 câu đầu của STYLE. Mỗi khung một hành động, tối đa 2 người có bản mẫu (người khác tả thẳng trong `action_en`). Bản trang phục khác `default` thì prompt lấy mô tả trong `versions` thay cho `identity_keys`.
-- Ảnh gốc của truyện vẽ bằng máy không đưa lên git (`.gitignore`): vẽ lại được miễn phí, chỉ giữ bản nén trong `public/`. Xong truyện thì xoá `out/` và `.may-ve/`.
+## B. Vẽ bằng máy Mac
 
-## Giữ nhân vật nhất quán
+```bash
+TRUYEN=<slug> caffeinate -is bash tools/ve-anh/ve-may.sh 3 4 5     # vẽ khung còn thiếu của chương 3, 4, 5
+TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs                        # nén lên web, ve-may.sh KHÔNG tự nén
+```
 
-1. Ngoại hình viết **một lần** trong `characters/<id>/bible.json`: `appearance_en` (câu đầu nói giới tính/loài), `identity_keys` (3–5 điểm bắt buộc), `versions` (`{"default": "ch1-10", "<tên>": "chX-Y: mô tả trang phục tiếng Anh"}`: phần trước dấu `:` là chương áp dụng, script chỉ đưa phần mô tả vào prompt), thêm `want`, `fear`, `flaw`, `color` cho nhân vật chính. Script chèn nguyên văn.
-2. **Câu đầu mô tả nói rõ giới tính và loài**: "VY is a WOMAN", "LOC is a small white FOX, not a person". Thiếu câu này model vẽ nữ tóc dài thành nam, linh thú thành người.
-3. Mỗi khung có dòng `Refs:` (do `tao-prompt.mjs` tạo): chỉ bản mẫu của nhân vật có trong khung + 1 ảnh chuẩn nét `style/anchor-<mood>.png`. Codex đưa đúng các đường dẫn đó cho công cụ vẽ. **Không** đính kèm ảnh bằng `-i`: ảnh đính kèm bị gửi lại ở mọi lượt hội thoại.
-4. Vẽ bản mẫu **từng tấm một**, lưu ngay. Vẽ cả loạt dễ kẹt và lẫn tấm.
-5. Sau chương 1, chọn 1 khung đẹp nhất cho mỗi mood làm `style/anchor-<mood>.png`, gửi kèm mọi chương sau.
-6. Prompt ghi STYLE/MOOD/AVOID **một lần ở đầu** và dặn Codex chép nguyên văn vào từng ảnh (đỡ token). Thêm dòng CLEAN: "large simple shapes, only the details that matter, simple uncluttered background". Chủ dự án không thích ảnh rối.
-7. Chừa 12% trên và dưới khung không có mặt người, để đặt bong bóng.
+- FLUX.2 klein 4B, khoảng 75 giây một khung 832×1248 trên Mac M4 16 GB. Lần đầu tự tải khoảng 5 GB vào `.may-ve/`.
+- **Vẽ lại một khung:** xóa PNG trong `chapters/chXX/out/`, chạy lại với `HAT=<số khác>`, rồi nén. `RA=<thư mục>` để vẽ thử ra chỗ khác.
+- **Dễ sập máy.** Ngày 22/12/2026 máy treo rồi tự khởi động lại ba lần, vì hết bộ nhớ và vì ổ đĩa đầy. Script tự chờ khi swap quá 5 GB hoặc ổ còn dưới 12 GB. Đừng chạy hai model hay nhiều trình duyệt cùng lúc. Bị ngắt thì chạy lại đúng lệnh cũ, khung đã có được bỏ qua.
+- Model chỉ đọc khoảng 512 token đầu nên prompt ngắn: hành động, `identity_keys`, hai câu đầu của STYLE. Mỗi khung **một hành động, tối đa hai nhân vật có bản mẫu**; người khác tả thẳng trong `action_en`.
+- PNG gốc của truyện vẽ bằng máy không lên git. Xong truyện thì xóa `out/` và `.may-ve/`.
 
-## Bản mẫu nhân vật
+## Giữ nhân vật, đồ vật, nơi chốn giống nhau
 
-Nền trắng phẳng, ánh sáng trung tính, khổ ngang 3:2: mặt trước, nghiêng, 3/4, 6 biểu cảm (thường, giận, cười, sốc, hài, đỏ mặt), 1 toàn thân. Thiết kế cũ để tham khảo ở `characters/_cu/`, không dùng làm mẫu nét.
+1. Ngoại hình viết một lần trong `characters/<id>/bible.json`: `appearance_en` (câu đầu nói rõ giới tính, loài: "VY is a WOMAN", "LOC is a small white FOX, not a person"), `identity_keys` (3–5 điểm bắt buộc), `versions` (`"<tên>": "chX-Y: mô tả trang phục"`). Script chèn nguyên văn.
+2. `appearance_en` chỉ tả thứ cố định nhìn thấy được. Tật biểu cảm để ở `voice.json`: "hay nhăn mũi" từng thành vết xước trên mặt ở 25 khung.
+3. **Bản mẫu lấn át chữ.** Chữ trong bible phải khớp ảnh `default.png`; sửa bible thì vẽ lại cả bản mẫu. Trang phục khác dùng từ 10 khung trở lên cần bản mẫu riêng `characters/<id>/<version>.png` (`ve-sheet.mjs` tự vẽ).
+4. **Đồ vật lặp lại:** `props/<id>.json` gồm `id`, `name`, `appearance_en`, `keys`, `match` (cụm từ; khung nào có cụm này thì tự gửi kèm mẫu) và `props/<id>.png`.
+5. **Nơi chốn lặp lại:** `places/<id>.png`, `id` trùng `world.json → places`. Khung có `background_en` bắt đầu bằng `visual_en` của nơi đó thì tự gửi kèm.
+6. Luật chung cho mọi khung (con vật nền, bên nào đeo dao): `world.json → draw_rules_en`.
+7. Mọi nhân vật có mặt trong khung phải nằm trong `cast`, kể cả chỉ lộ bàn tay. Khung chỉ thấy tay thì tả lại màu áo trong `action_en`.
+8. Sau chương 1, chọn khung đẹp nhất mỗi mood làm `style/anchor-<mood>.png`.
+9. Chừa 12% trên và dưới khung không có mặt người để đặt bong bóng.
 
-## Hậu kỳ (đã có trong `nen-anh.mjs`)
+**Bản mẫu nhân vật:** nền trắng, khổ ngang 3:2, gồm mặt trước, nghiêng, 3/4, sáu biểu cảm, một toàn thân. Vẽ từng tấm một.
 
-**Không thêm hạt nhiễu** (cả hậu kỳ lẫn prompt): ở 800px WebP hạt thành gai lợn cợn và làm ảnh nặng gấp ~4. Mood E giảm bão hòa; A, D tăng tương phản; B, C tăng nhẹ bão hòa. WebP chất lượng 82. Không làm mịn, không blur. Giữ bản gốc PNG.
+## Script trong `tools/ve-anh/`
 
-## Kiểm tra ảnh (dính ≥ 2 lỗi thì vẽ lại)
+| File | Việc |
+| --- | --- |
+| `con-thieu.mjs` | Đếm khung còn thiếu của mọi truyện |
+| `ve-con-thieu.sh`, `ve.sh` | Codex: nhiều chương song song · một chương |
+| `ve-may.sh`, `ve-may.py` | Máy Mac |
+| `tao-prompt.mjs`, `khoi.mjs` | Ghép prompt từ kịch bản, bible, world (hai cách vẽ dùng chung) |
+| `kiem-ve.mjs` | Soát lỗi trước khi vẽ (`ve.sh` tự chạy) |
+| `ve-sheet.mjs`, `ve-vat.sh`, `ve-bia.mjs` | Codex: bản mẫu nhân vật · mẫu đồ vật, nơi chốn · bìa và chân dung |
+| `tach-doi.mjs` | Cắt ảnh đôi (`ve.sh` tự chạy) |
+| `nen-anh.mjs` | Chỉnh màu, dấu chìm, WebP 800px vào `public/truyen/<slug>/`, ghi `src/data/anh.json`. Ảnh PNG mới hơn thì làm lại; `--lai` làm lại hết |
+| `cham-anh.mjs` | Tạo bộ chấm ảnh (`5-cham-diem.md`) |
+| `do-token.py` | Đo credit Codex, ghi `logs/token.csv` |
+| `ve-het.sh` | Bản cũ của `ve-con-thieu.sh`, đừng dùng |
 
-- [ ] Sai `identity_keys` (giới tính, tóc, sẹo, tay máy, món đồ đặc trưng)
-- [ ] Da bóng airbrush, bóng đổ mềm, kiểu concept art
-- [ ] Chi tiết đều khắp khung, nền rối
-- [ ] Sai mood hoặc sai `scene_tint`
-- [ ] Có chữ, watermark
-- [ ] Tay, ngón tay lỗi
+Sửa `tao-prompt.mjs` hoặc `khoi.mjs` xong phải chạy thử `node tools/ve-anh/tao-prompt.mjs <chương> | head`: lỗi cú pháp làm hỏng cả lượt vẽ.
 
-Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact sheet) rồi nhìn một lượt.
+## Soát mỗi chương vừa vẽ (dính lỗi nào thì vẽ lại)
 
-## Chi phí thực tế
+Ghép tờ tổng hợp, ảnh ≥ 400px mỗi khung, so với `action_en` và thoại:
+- [ ] Đúng người, đúng `identity_keys`, đồ riêng đúng người đeo, đúng bên
+- [ ] Đúng nơi, đúng hành động; điện thoại, thư quay mặt chữ về người đọc
+- [ ] Hai tay, năm ngón, không tay thừa hay lơ lửng, không vết lạ trên mặt
+- [ ] Không chữ, không da bóng kiểu 3D, nền không rối, đúng `scene_tint`
 
-`logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
+Lỗi lặp từ ba khung trở lên thì sửa bible, bản mẫu hoặc `draw_rules_en` trước khi vẽ lại. Sửa chữ thì grep hết cả `script.json`.
+
+Đừng thêm hạt nhiễu, đừng hạ chất lượng WebP dưới 80 (Nghĩa chê "ảnh gai gai ghê quá").

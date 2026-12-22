@@ -6,6 +6,7 @@
 
 ```bash
 npm run dev      # xem ở máy
+DRAFT=1 npm run build    # xem cả truyện nháp ở máy
 npm run build    # chạy npm run check rồi dựng ra dist/ (phải xanh trước khi push)
 npm run deploy   # build với BASE_PATH=/bong-toon rồi đẩy lên nhánh gh-pages → https://nghia23d.github.io/bong-toon/
 node worker/test.mjs   # tự kiểm Worker lượt xem / đánh giá (không cần Cloudflare)
@@ -50,7 +51,8 @@ astro.config.mjs               Gắn base path, sitemap (bỏ /404, /tu-truyen, 
 | `origin` | Xuất xứ: `Việt Nam` cho truyện gốc; `Hàn Quốc`, `Trung Quốc`, `Nhật Bản`. |
 | `author`, `art`, `published`, `updated` | Tác giả, ghi chú tranh, ngày ra mắt, ngày cập nhật (`YYYY-MM-DD`, sắp xếp "Mới cập nhật"). |
 | `featured` | `true` = Đề cử ở trang chủ (lấy truyện đầu tiên có cờ này). |
-| `draft` | `true` = chưa hiện lên web (chuẩn bị truyện mới). |
+| `draft` | `true` = chưa hiện lên web. Chỉ ẩn trang: ảnh trong `public/truyen/<slug>/` vẫn được đẩy lên. |
+| `ra` | `N` = chỉ hiện chương 1..N, cuối chương N báo "đang vẽ". Dùng cho truyện đang vẽ dở. |
 | `accent`, `font` | Màu riêng `#RRGGBB` và kiểu chữ tên truyện (`""` mặc định, `"serif"` có chân). Chỉ dùng trong trang truyện và trang đọc. |
 | `cast[]` | `id` (trùng `characters/<id>`), `name`, `role` ("vai, NN tuổi"), `color`, `tags`, `look`, `about`, `story`, `voice`. `look` viết từ `bible.json`. |
 
@@ -77,7 +79,7 @@ Lựa chọn của `status`, `origin`, `age` nằm trong `FILTERS` (`src/config.
 
 ## Sửa nội dung bằng Pages CMS
 
-Vào https://app.pagescms.org, đăng nhập GitHub, chọn repo. Sửa được: thông tin + nhân vật (`src/data/*.json`), lời thoại / loại / vị trí bong bóng / SFX / khoảng nghỉ từng khung (`script.json`), thuật ngữ (`glossary.json`, sửa thẳng JSON). Mỗi lần lưu là một commit; kéo về máy rồi `npm run build` (tự kiểm cả khuôn kịch bản, phòng khi CMS ghi hỏng) và `npm run deploy`. Chương mới vẫn tạo bằng `tools/ve-anh/tao-script.mjs`.
+Vào https://app.pagescms.org, đăng nhập GitHub, chọn repo. Sửa được: thông tin + nhân vật (`src/data/*.json`), lời thoại / loại / vị trí bong bóng / SFX / khoảng nghỉ từng khung (`script.json`), thuật ngữ (`glossary.json`, sửa thẳng JSON). Mỗi lần lưu là một commit; kéo về máy rồi `npm run build` (tự kiểm cả khuôn kịch bản, phòng khi CMS ghi hỏng) và `npm run deploy`. Chương mới tạo bằng tay theo `2-kich-ban.md`, không tạo qua CMS.
 
 ## Chống copy / crawl (không hại SEO)
 
