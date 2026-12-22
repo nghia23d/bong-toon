@@ -25,7 +25,7 @@ const F = [['look', 'Ngoại hình'], ['about', 'Con người'], ['story', 'Tron
         <h3>{c.name}</h3>
         {k.age && <p class="prof-age">{k.age}</p>}
         {k.tags.length > 0 && <ul class="tags">{k.tags.map((t) => <li>{t}</li>)}</ul>}
-        <div class="prof-tabs" role="tablist" aria-label={`Hồ sơ ${c.name}`}>
+        <div class="prof-tabs" data-fade role="tablist" aria-label={`Hồ sơ ${c.name}`}>
           {F.map(([f, label], j) => <button type="button" role="tab" id={`t-${c.id}-${f}`} aria-selected={j === 0 ? 'true' : 'false'} aria-controls={`p-${c.id}-${f}`} tabindex={j === 0 ? 0 : -1}>{label}</button>)}
         </div>
         <div class="prof-panes">{F.map(([f, label], j) => <div class={`prof-pane${j === 0 ? ' on' : ''}`} id={`p-${c.id}-${f}`} role="tabpanel" aria-labelledby={`t-${c.id}-${f}`}><h4 class="prof-h">{label}</h4><p>{c[f]}</p></div>)}</div>

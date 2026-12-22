@@ -13,7 +13,7 @@ const n = s.chapters.length;
   </span>
   <span class="story-card-txt">
     <strong>{s.title}</strong>
-    <small>{s.genres.join(', ')}</small>
+    <small>{s.genres.map((g) => g.replaceAll(' ', '\u00a0')).join(', ')}</small>
     <small>{n ? `${n} chương` : 'Chưa có chương'}{s.origin && `, ${s.origin}`}</small>
     <small class="stat" data-stat={s.slug} hidden></small>
   </span>

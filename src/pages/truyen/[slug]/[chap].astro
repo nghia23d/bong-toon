@@ -22,7 +22,7 @@ const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter
   {first && c.panels[0]?.im && <link slot="head" rel="preload" as="image" href={first.src} fetchpriority="high">}
   <div class="rprog" id="prog" aria-hidden="true"></div>
   <header class="rbar" id="rbar">
-    <a class="ic-btn rbar-back" href={`/truyen/${s.slug}/`} aria-label={`Về trang truyện ${s.title}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></a>
+    <a class="ic-btn rbar-back" href={`/truyen/${s.slug}/`} aria-label={`Về trang truyện ${s.title}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6H20M9.5 12H20M9.5 18H20M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg></a>
     <p class="rbar-title"><span>{s.title}</span><b>Chương {c.n}<em>: {c.title}</em></b></p>
     <nav class="rnav" aria-label="Chuyển chương">
       {prev ? <a class="ic-btn" href={chapUrl(s.slug, prev.n)} rel="prev" aria-label={`Chương trước: ${prev.n}`} title="Chương trước (phím ←)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></a> : <span class="ic-btn off" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></span>}

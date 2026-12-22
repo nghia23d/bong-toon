@@ -71,7 +71,8 @@ function rate(box, s) {
   if ('ask' in box.dataset && mine()[slug]) return; // ô mời chấm cuối chương: đã chấm rồi thì thôi
   const show = (s) => {
     if (!$('.rate-num', box)) return; // ô cuối chương chỉ có phần chấm, không có số trung bình
-    $('.rate-num', box).textContent = s.rating_count ? num(s.rating_avg) : '–';
+    $('.rate-num', box).hidden = $('.rate-stars', box).hidden = !s.rating_count; // chưa ai chấm: chỉ hiện câu mời, không hiện điểm rỗng
+    $('.rate-num', box).textContent = num(s.rating_avg);
     $('.rate-stars', box).style.setProperty('--v', s.rating_count ? Math.round(s.rating_avg * 2) / 2 : 0);
     $('.rate-stars', box).setAttribute('aria-label', s.rating_count ? `Trung bình ${num(s.rating_avg)} trên 5 sao` : 'Chưa có đánh giá');
     $('.rate-count', box).textContent = s.rating_count ? `${s.rating_count} lượt chấm` : 'Chưa có ai chấm, bạn chấm đầu tiên nhé';

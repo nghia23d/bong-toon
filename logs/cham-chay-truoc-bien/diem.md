@@ -28,3 +28,9 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Người đọc lạ, lượt 2 đến 6 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 6.5 / 7.5 / 6.5 / 8 · 6.5 / 7.5 / 7 / 8 · 7 / 8 / 7 / 8.5 · 7 / 8 / 7 / 8.5 · 7.5 / 8.5 / 7.5 / 9. Lượt nào cũng kể lại đúng cả chương; vướng nhiều nhất là đoạn ngọn đèn đi vô bờ.
 - Sau lượt 6: khung 11 và 15 ghép bóng người xách đèn (trước chỉ thấy cây đèn đứng một mình), vẽ lại 04 (thấy hai người trên xe) và 20 (thấy rõ xe bị càng cua kẹp), Kình mặc thêm quần tối ở mọi khung cũ, đổi 7 câu thoại.
 - Người đọc lạ, lượt 7 (sau khi sửa tranh và thoại): **7.5 / 8.5 / 7.5 / 9**, kể lại đúng cả chương. Sửa thêm 5 câu bị nhắc → đăng. Còn yếu: đoạn tháp, chuông, cua thiếu khung nối không gian.
+
+## Chương 4 · 23/12
+- Tranh lượt 1: **NQ 8.8, chung 8.1** (đạt).
+- Người đọc lạ, lượt 1 đến 3 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 6 / 7.5 / 7 / 8 · 7 / 8 / 7 / 8 · **7.5 / 8 / 7 / 8.5**. Lượt nào cũng kể lại đúng cả chương.
+- Đã sửa theo người đọc: thẻ tên Kình, lời dẫn "Kình cắt dây buồm của Tép", dấu giày là Hến vẽ bằng than, bong bóng chỉ sai người (08, 17), khung 21 đổi thành hai đứa ngồi đối mặt sóng lúc hô "GIỜ!!!", khung 22 cận cánh buồm bung, gỡ mũ trùm trên áo Tép, 4 câu cuối bị nhắc → đăng.
+- Còn yếu: khung cắt dây hơi rối, kiểu dấu giày trên bùn và dấu than chưa giống hẳn nhau.
