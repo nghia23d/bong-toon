@@ -90,7 +90,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bánh xe này kéo cửa đá, nhờ vậy biển mới rút. Thiếu một người đẩy là nó trượt.",
+     "text": "Đẩy bánh xe thì cửa đá mở, biển mới rút. Thiếu một người là cửa sập.",
      "x": 50,
      "y": 2
     }
@@ -210,9 +210,9 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Đẩy trước đi. Hỏi sau.",
-     "x": 32,
-     "y": 88
+     "text": "Để tôi đẩy! Hỏi sau đi!",
+     "x": 24,
+     "y": 76
     }
    ],
    "sfx": [],
@@ -256,8 +256,8 @@
     {
      "who": "nhon",
      "type": "say",
-     "text": "Nghỉ đi Bảy. Bác còn sức.",
-     "x": 50,
+     "text": "Nghỉ đi Bảy. Để bác đẩy cho.",
+     "x": 30,
      "y": 88
     }
    ],
@@ -278,7 +278,15 @@
    "action_en": "the big hand of a man cuts a new short notch with a knife high on a wooden door frame, above a row of old small notches",
    "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, height marks carved on the door frame, fishing nets on the wall",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Trong nhà Hến, có người khắc thêm một vạch đo chiều cao lên khung cửa.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "XOẸT",
@@ -350,7 +358,15 @@
    "action_en": "a tall broad man with long black hair tied low sits on a small wooden chair facing a closed door, straightening his collar with both hands, seen from behind",
    "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, a fishing net on a hook, smooth blank plank walls",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Rồi người đó ngồi đợi, mắt không rời cánh cửa.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -452,16 +468,26 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Đêm nào nó cũng chạy về nhà tìm cô.",
+     "text": "Đêm nào nó cũng chạy về tìm cô.",
      "x": 62,
-     "y": 9
+     "y": 9,
+     "off": true
+    },
+    {
+     "who": "nham",
+     "type": "say",
+     "text": "Mà đêm nào cô cũng không có nhà.",
+     "x": 64,
+     "y": 68,
+     "off": true
     },
     {
      "who": "nham",
      "type": "say",
      "text": "Đêm nay tụi tôi đẩy thay, cho nó ở nhà chờ cô.",
      "x": 50,
-     "y": 88
+     "y": 90,
+     "off": true
     }
    ],
    "sfx": [],
@@ -475,7 +501,33 @@
    "mood": "A",
    "place": "vach-do",
    "scene_tint": "deep teal night, warm orange lantern light",
-   "shot": "full body shot from the front",
+   "shot": "close-up of boots and prints",
+   "group_with": null,
+   "cast": [],
+   "action_en": "two big worn brown boots seen from the front on dark mud, toes pointing at the viewer; in front of the boots a row of boot sole prints with a big X, toes of the prints also pointing at the viewer",
+   "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Dấu giày chỉ ra biển…",
+     "x": 74,
+     "y": 38
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "14"
+  },
+  {
+   "id": "ch06-p14a",
+   "mood": "A",
+   "place": "vach-do",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "full body front view, tall panel",
    "group_with": null,
    "cast": [
     {
@@ -485,30 +537,30 @@
      "expression": "smiling to himself, careful"
     }
    ],
-   "action_en": "KHOI faces the viewer and walks BACKWARDS away from the viewer across smooth raked mud, a lantern in one hand, his head turned to look back over his shoulder at a small white lighthouse far behind him; on the mud between the viewer and his feet lies one row of shoe sole marks, the toes of the marks pointing at the viewer; only one person in the picture",
+   "action_en": "KHOI faces the viewer and walks BACKWARDS toward a small white lighthouse far behind him, lantern in one hand, smiling to himself; a row of boot sole prints with a big X in front of him, toes pointing at the viewer; only one person in the picture",
    "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "inner",
-     "text": "Dấu giày chỉ ra biển… vì anh đi lùi vô nhà.",
+     "text": "…vì anh quay mặt ra biển, đi lùi về đảo.",
      "x": 50,
-     "y": 9
+     "y": 5
     },
     {
      "who": "hen",
      "type": "inner",
      "text": "Để cả đảo không biết có người về.",
      "x": 50,
-     "y": 88
+     "y": 95
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "14"
+   "image": "14a"
   },
   {
    "id": "ch06-p15",
@@ -532,7 +584,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Người xách đèn đi vô bờ đêm đó… cũng là anh.",
+     "text": "Người xách đèn ở Phố Chìm đêm đó… cũng là anh.",
      "x": 50,
      "y": 9
     }
@@ -565,7 +617,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đôi giày đi trên đầu em, dưới gầm bến… cũng là anh.",
+     "text": "Đêm em núp dưới gầm bến, người đi ngay trên đầu… cũng là anh.",
      "x": 50,
      "y": 9
     }
@@ -747,6 +799,13 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Nước đã lên. Hến kẹt lại trong hang.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "hen",
      "type": "inner",
      "text": "Đêm duy nhất anh ở lại chờ…",
@@ -789,7 +848,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi — anh trai của Hến",
+     "text": "Rạng sáng, trong nhà Hến. Cửa vừa mở.",
      "x": 50,
      "y": 2
     },
@@ -798,7 +857,7 @@
      "type": "shout",
      "text": "Hến!",
      "x": 50,
-     "y": 88
+     "y": 57
     }
    ],
    "sfx": [],
@@ -861,7 +920,7 @@
      "who": "den",
      "type": "say",
      "text": "Con Hến không có ở nhà đâu con.",
-     "x": 40,
+     "x": 30,
      "y": 9
     }
    ],
@@ -894,8 +953,8 @@
      "who": "den",
      "type": "say",
      "text": "Dấu chân nó đi ra biển.",
-     "x": 50,
-     "y": 9
+     "x": 25,
+     "y": 8
     },
     {
      "who": "den",

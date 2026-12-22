@@ -362,7 +362,8 @@
      "type": "say",
      "text": "Thôi con… thôi…",
      "x": 50,
-     "y": 88
+     "y": 88,
+     "off": true
     }
    ],
    "sfx": [],
@@ -579,11 +580,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Hến bị nhốt trong kho muối. Kình canh cửa.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "hen",
      "type": "say",
      "text": "Chị xoá dấu giày cho anh Khơi về nhà mà. Sao giờ chị im?",
      "x": 40,
-     "y": 9
+     "y": 14
     },
     {
      "who": "kinh",
@@ -794,7 +802,8 @@
      "type": "say",
      "text": "Chị áp tai xuống đất nghe thử đi.",
      "x": 34,
-     "y": 9
+     "y": 9,
+     "off": true
     }
    ],
    "sfx": [
