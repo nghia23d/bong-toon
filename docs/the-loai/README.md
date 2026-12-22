@@ -8,6 +8,7 @@
 | `ngon-tinh-hien-dai.md` | Ngôn tình hiện đại kiểu manhua Trung (đô thị, tên Hán Việt), màu, cuộn dọc, 16+ | Mới, dùng cho Hương Cuối; chưa vẽ thử 8 khung |
 | `ngon-tinh-co-trang.md` | Ngôn tình cổ trang kiểu manhua Trung (phủ quan, hậu viện, nha môn), màu, cuộn dọc, 13+ | Mới, dùng cho Mười Ngày Hưu Thư; chưa vẽ thử 8 khung |
 | `cung-dinh-viet.md` | Cổ trang Việt, cung đình / triều đấu (phỏng theo Huế thế kỷ 19), bảng màu sơn mài trên nét webtoon sạch, 13+ | Mới, dùng cho Hổ Phải Thua; chưa vẽ thử 8 khung |
+| `phieu-luu-bien.md` | Phiêu lưu – hành động biển, làng chài hư cấu, đêm xanh đèn cam, vẽ bằng máy Mac, 13+ | Mới, dùng cho Chạy Trước Biển; đang thử chương 1 |
 | (tạo mới) manhua tu tiên, manga học đường, hiện đại lãng mạn… | | Chép mẫu dưới đây |
 
 ## Một gói gồm 7 mục (giữ đúng thứ tự, để AI đọc nhanh)

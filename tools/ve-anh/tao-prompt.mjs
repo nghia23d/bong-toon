@@ -29,6 +29,14 @@ Expression and action: ${p.action_en}.
 Lighting: follow the mood. Scene tint over everything: ${p.scene_tint}.
 Background: ${p.background_en}.${tech ? `\nTechnique effect: ${tech.visual_en}.` : ''}${propsOf(p).length ? `\nProps (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): ${propsOf(p).map((v) => `${v.appearance_en} Must show: ${v.keys.join('; ')}.`).join(' ')}` : ''}
 Refs: ${refs([p]).join(', ') || 'none'}`; };
+// MAY=1: vẽ bằng model trên máy (ve-may.sh), miễn phí. In mỗi khung một dòng JSON {out, refs, prompt}; prompt ngắn vì model chỉ đọc khoảng 512 token đầu, ngoại hình đã có trong ảnh mẫu.
+if (process.env.MAY) {
+  const ten = (f) => { const [, loai, id] = f.match(/(characters|props|places|style)\/([^/.]+)/) || []; return { characters: `character sheet of ${id?.toUpperCase()}`, props: `prop sheet of ${id}`, places: 'the location', style: 'finished panel, copy its drawing style only' }[loai]; };
+  const ngan = (c) => { const b = BIBLE[c.id]; return b ? `${c.id.toUpperCase()} (${(b.identity_keys || []).join('; ')})${c.expression && c.expression !== '-' ? `, expression: ${c.expression}` : ''}` : c.id; };
+  for (const p of todo) { const rf = refs([p]);
+    console.log(JSON.stringify({ out: `${dir}/out/${stem(p)}.png`, refs: rf, prompt: `ONE single illustration painted right up to all four edges of the image, no margin, no frame line around it, not a character sheet. ${p.shot}. ${p.action_en}. ${p.cast.length ? `Only these characters, each exactly once, same face, hair and clothes as their sheet: ${p.cast.map(ngan).join(' | ')}.` : 'No people.'} Background: ${p.background_en}. Light: ${p.scene_tint}. ${rf.map((f, i) => `Image ${i + 1}: ${ten(f)}`).join('. ')}. ${STYLE.split(/(?<=\.)\s/).slice(0, 2).join(' ')} Each person has two arms and two hands. No text, no letters, no speech bubbles.` })); }
+  process.exit();
+}
 console.log(`You are the lead artist of ${ROLE}. Draw ${nhom.flat().length} panels of chapter ${n} ("${S.title}"). Work inside the current directory.
 For each entry below generate ONE high-quality portrait 2:3 image (1024x1536) with your image generation tool from that entry's full prompt and save it to the given path.
 CREDIT RULES (every extra turn re-sends this whole conversation and costs credit, so work in few turns):
