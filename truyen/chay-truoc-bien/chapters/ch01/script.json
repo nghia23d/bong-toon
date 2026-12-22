@@ -11,7 +11,7 @@
    "shot": "wide establishing shot from the sea",
    "group_with": null,
    "cast": [],
-   "action_en": "the dark sea is draining away from a small rocky island at night, leaving shining wet mud; a slim white lighthouse glows on the cliff",
+   "action_en": "the sea is draining away from a small rocky island at night: wet sand and mud with puddles lie bare, a wooden fishing boat stands stranded on the bare ground, water is still leaving at the left; a slim white lighthouse glows on the cliff",
    "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
    "technique": null,
    "dialogue": [
@@ -109,7 +109,7 @@
      "expression": "excited, out of breath"
     }
    ],
-   "action_en": "HEN jogs forward and looks straight ahead with a bored face; MUC runs beside her on her left, looks up at her with shining eyes, mouth open, panting",
+   "action_en": "HEN jogs forward with her mouth closed and looks straight ahead with a bored face; MUC, a skinny barefoot boy with bare feet, runs beside her, turns his head up to look at her with shining eyes and a big open-mouthed smile",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
@@ -325,7 +325,7 @@
    "mood": "A",
    "place": "vach-do",
    "scene_tint": "deep teal night, warm orange lantern light",
-   "shot": "close-up of a face lying sideways",
+   "shot": "close-up of a face, low angle from the ground",
    "group_with": null,
    "cast": [
     {
@@ -335,7 +335,7 @@
      "expression": "eyes suddenly wide open, startled"
     }
    ],
-   "action_en": "close view of the face of HEN lying with one cheek on wet mud, tired, eyes wide open with ordinary dark brown irises, staring at something close to her on the ground, soft lantern light on her cheek",
+   "action_en": "HEN lies flat on her stomach on the wet mud, seen from the front, her face low over the ground, lit from below by soft lantern light, eyes wide open, ordinary dark brown irises, staring at something in the mud right in front of her hands, lips slightly open",
    "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
    "technique": null,
    "dialogue": [],
@@ -353,7 +353,7 @@
    "shot": "close-up of the ground seen straight from above",
    "group_with": null,
    "cast": [],
-   "action_en": "a single print left by the SOLE of a heavy work boot in smooth wet mud: rectangular heel block, tread bars across the front, and one big raised X shape of thick stitches in the middle of the sole; no toes, not a bare foot; lantern light from the side makes the print deep and sharp",
+   "action_en": "a single deep print left by the SOLE of a heavy work boot in dark wet mud, sunken, with a rim of pushed-up mud: rectangular heel block, tread bars around the edge and one big X in the middle, raised X shape; a lantern at the top left corner lights it",
    "background_en": "smooth dark wet mud only",
    "technique": null,
    "dialogue": [],
@@ -368,26 +368,33 @@
    "mood": "E",
    "place": "nha-hen",
    "scene_tint": "faded sepia memory",
-   "shot": "close-up on hands and a boot",
+   "shot": "extreme close-up of the underside of a boot",
    "group_with": null,
-   "cast": [],
-   "action_en": "memory: a big worn brown boot lies upside down on a lap with its flat sole facing up; the two small brown-skinned hands of a teenage girl pull a needle and thick orange thread through the middle of the sole, making one big orange X",
-   "background_en": "faded warm blur",
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "only her two hands visible"
+    }
+   ],
+   "action_en": "the flat rubber SOLE of one big old brown work boot fills the picture, heel block and tread bars facing the viewer, no laces visible; thick orange thread is stitched through the middle of the sole in one big X; the two brown-skinned hands of HEN hold the sole at both sides",
+   "background_en": "plain soft warm brown blur",
    "technique": null,
    "dialogue": [
     {
      "who": "khoi",
      "type": "say",
      "text": "Vá gì mà như chữ X vậy?",
-     "x": 70,
-     "y": 10
+     "x": 50,
+     "y": 4
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Cho khỏi lạc.",
-     "x": 30,
-     "y": 88
+     "x": 80,
+     "y": 65
     }
    ],
    "sfx": [],
@@ -500,18 +507,18 @@
    "mood": "D",
    "place": "thap",
    "scene_tint": "deep teal night, warm orange lantern light",
-   "shot": "low angle wide shot",
+   "shot": "front view, medium wide shot",
    "group_with": null,
    "cast": [
     {
      "id": "den",
      "version": "default",
      "position": "mid",
-     "expression": "cheeks puffed, eyes shut"
+     "expression": "solemn, tired, eyes lowered"
     }
    ],
-   "action_en": "one old man, DEN, seen from the side, blows hard into the pointed tip of a giant spiral conch shell like into a horn, both hands cupped around his mouth; the shell is as big as a room and much taller than him; he is the only person in the picture",
-   "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock",
+   "action_en": "DEN stands behind the big conch shell and bends over it, head bowed, eyes lowered, both hands resting on top of the shell, right after blowing it; he is the only person in the picture",
+   "background_en": "the foot of a bright white stone lighthouse on black rock at night, a giant spiral conch shell as big as a room set into the bedrock",
    "technique": null,
    "dialogue": [
     {
@@ -526,8 +533,8 @@
     {
      "text": "TÙ… TÙ…",
      "size": "L",
-     "x": 72,
-     "y": 13,
+     "x": 70,
+     "y": 5,
      "rotate": -6
     }
    ],
@@ -551,7 +558,7 @@
      "expression": "frozen, not moving"
     }
    ],
-   "action_en": "HEN kneels alone in the foreground, seen from behind; far away on the horizon a tiny glowing lighthouse and a row of very small people walking away with tiny orange lanterns in their hands",
+   "action_en": "HEN kneels alone in the foreground, seen from behind; far away a row of very small villagers seen from behind walks AWAY from the viewer toward a tiny glowing lighthouse on the horizon, tiny orange lanterns in their hands",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
@@ -607,7 +614,7 @@
    "mood": "A",
    "place": "day-bien",
    "scene_tint": "deep teal night, warm orange lantern light",
-   "shot": "dynamic diagonal shot",
+   "shot": "dynamic side action shot",
    "group_with": null,
    "cast": [
     {
@@ -617,7 +624,7 @@
      "expression": "eyes fixed ahead"
     }
    ],
-   "action_en": "HEN slides on her side through the mud under a huge ship mast that is falling and splintering above her",
+   "action_en": "HEN dives low to the right at full speed, body stretched almost flat over the mud, both boots splashing brown mud behind her, just under a thick wooden ship mast that cracks and breaks diagonally above her; wood splinters fly",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [],
@@ -698,7 +705,7 @@
    "mood": "B",
    "place": "ben",
    "scene_tint": "deep teal night, warm orange lantern light",
-   "shot": "medium shot on the stone stairs",
+   "shot": "medium shot from above",
    "group_with": null,
    "cast": [
     {
@@ -714,7 +721,7 @@
      "expression": "grinning, holding the rope"
     }
    ],
-   "action_en": "HEN lies soaked on her back on the stone stairs, arms spread; MUC crouches next to her holding the end of the rope and grins",
+   "action_en": "HEN, a young woman with a soft slim feminine face, lies flat on her back on wet stone stairs, eyes half closed, mouth open, panting, wet hair stuck to her forehead, water drops on her face, both arms spread wide, her hands open and empty; MUC, a skinny little boy, crouches at her side, he alone holds the end of a rope in his hands and grins down at her with a gap between his front teeth",
    "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
    "technique": null,
    "dialogue": [
@@ -761,7 +768,7 @@
     }
    ],
    "action_en": "DEN sets a steaming bowl of rice porridge on the low table in front of HEN, who sits at the table; an oil lamp on the table is filled to the brim with golden oil; plain bare wooden walls",
-   "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, height marks carved on the door frame, fishing nets on the wall",
+   "background_en": "a small plain wooden kitchen at night: clay stove, a fishing net on a hook, smooth blank plank walls with nothing written or hung on them",
    "technique": null,
    "dialogue": [
     {
@@ -823,17 +830,10 @@
    "mood": "C",
    "place": "nha-hen",
    "scene_tint": "warm orange lamp light",
-   "shot": "close-up of a table top seen from above",
+   "shot": "straight top-down close-up of a table",
    "group_with": null,
-   "cast": [
-    {
-     "id": "hen",
-     "version": "default",
-     "position": "fg",
-     "expression": "only her hand visible"
-    }
-   ],
-   "action_en": "on a dark wooden table one single brown-skinned hand of HEN, index finger pointing down, has just drawn a simple X with water: exactly two thin shiny wet strokes crossing, large in the middle of the picture; an untouched bowl of porridge at the edge",
+   "cast": [],
+   "action_en": "a big letter X drawn with clear water on a dark wooden table, two crossing trails of transparent water with droplets; the right hand of a tan-skinned young woman in a grey sleeve, index finger touching the X; the edge of a white bowl at the top left",
    "background_en": "dark wooden table top",
    "technique": null,
    "dialogue": [

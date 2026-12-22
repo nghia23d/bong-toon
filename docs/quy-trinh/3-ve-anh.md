@@ -37,6 +37,12 @@ TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs                        # nén lên w
 - **Vẽ lại một khung:** xóa PNG trong `chapters/chXX/out/`, chạy lại với `HAT=<số khác>`, rồi nén. `RA=<thư mục>` để vẽ thử ra chỗ khác.
 - **Dễ sập máy.** Ngày 22/12/2026 máy treo rồi tự khởi động lại ba lần, vì ổ đĩa đầy: chỉ mục Spotlight hỏng, tự phình 90 GB (xem `mdutil -s /System/Volumes/Data`), ổ hết chỗ thì máy hết luôn bộ nhớ đệm. Script tự chờ khi swap quá 5 GB hoặc ổ còn dưới 12 GB. Đừng chạy hai model hay nhiều trình duyệt cùng lúc. Bị ngắt thì chạy lại đúng lệnh cũ, khung đã có được bỏ qua.
 - Model chỉ đọc khoảng 512 token đầu nên prompt ngắn: hành động, `identity_keys`, hai câu đầu của STYLE. Mỗi khung **một hành động, tối đa hai nhân vật có bản mẫu**; người khác tả thẳng trong `action_en`.
+- **Model này vẽ dở mấy thứ sau, tả cách khác ngay từ đầu:**
+  - Môi chạm kèn, tù và, tẩu: ra cây kèn rời. Quay lưng, hoặc cho miệng khuất sau vật.
+  - Dấu ủng trên đất: ra bàn chân hoặc chiếc ủng nổi. Đưa ảnh đế ủng làm ảnh mẫu rồi bảo "pressed DOWN into the mud".
+  - Tường bếp, bảng: ra chữ vô nghĩa. Ghi "smooth blank plank walls".
+  - Khung chỉ có bàn tay: bỏ trống `cast`, tả màu da và tay áo trong `action_en`, không thì ra đồng hồ lạ, tay nhợt.
+  - Lỗi nhỏ trên ảnh đẹp (thừa chiếc ủng, cột đèn, da lệch màu) thì sửa điểm ảnh, nhanh hơn vẽ lại và không mất dáng.
 - PNG gốc của truyện vẽ bằng máy không lên git: truyện mới thì thêm một dòng `truyen/<slug>/chapters/*/out/` vào `.gitignore`. Xong truyện thì xóa `out/` và `.may-ve/`.
 
 ## Giữ nhân vật, đồ vật, nơi chốn giống nhau
