@@ -38,11 +38,20 @@ TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs                        # nén lên w
 - **Dễ sập máy.** Ngày 22/12/2026 máy treo rồi tự khởi động lại ba lần, vì ổ đĩa đầy: chỉ mục Spotlight hỏng, tự phình 90 GB (xem `mdutil -s /System/Volumes/Data`), ổ hết chỗ thì máy hết luôn bộ nhớ đệm. Script tự chờ khi swap quá 5 GB hoặc ổ còn dưới 12 GB. Đừng chạy hai model hay nhiều trình duyệt cùng lúc. Bị ngắt thì chạy lại đúng lệnh cũ, khung đã có được bỏ qua.
 - Model chỉ đọc khoảng 512 token đầu nên prompt ngắn: hành động, `identity_keys`, hai câu đầu của STYLE. Mỗi khung **một hành động, tối đa hai nhân vật có bản mẫu**; người khác tả thẳng trong `action_en`.
 - **Model này vẽ dở mấy thứ sau, tả cách khác ngay từ đầu:**
+  - **Người ở xa: ra trẻ con đầu to.** Cảnh rộng thì bỏ hẳn người, hoặc tả "the small black silhouette of one adult woman", hoặc kéo máy lại gần (từ đầu gối, từ eo trở lên). Chỉ một người thì ghi "only one person in the picture".
+  - **Hai người:** ghi rõ bên, "HEN on the left …, TEP on the right …", rồi đặt `x` của bong bóng đúng bên đó. Ôm, cõng, nắm tay hay hỏng: tách thành cận mặt và cận tay.
+  - Người chìm nửa mình trong bùn, nước: "up to her chest" ra người đứng trên vũng. Tả phần nhìn thấy: "the whole lower half of the picture is mud, only her head, shoulders and arms stick out".
+  - Chữ "lantern" trong `scene_tint`: đèn mọc khắp nơi. Khung không có đèn thì ghi "deep teal night, pale moonlight".
+  - Ví người hay vật với con vật ("like a crab"): ra đúng con vật đó.
+  - Nhắc tên đồ vật có bản mẫu là cả món hiện ra, xin cận cảnh cũng không được. Vẽ xong cắt đúng chỗ cần rồi phóng lại 832×1248 (Lanczos, làm nét nhẹ): đẹp hơn vẽ lại.
+  - Đáy biển cạn, bến tàu lúc nước rút: ghi "dry dark mud, no sea, no water".
   - Môi chạm kèn, tù và, tẩu: ra cây kèn rời. Quay lưng, hoặc cho miệng khuất sau vật.
   - Dấu ủng trên đất: ra bàn chân hoặc chiếc ủng nổi. Đưa ảnh đế ủng làm ảnh mẫu rồi bảo "pressed DOWN into the mud".
   - Tường bếp, bảng: ra chữ vô nghĩa. Ghi "smooth blank plank walls".
   - Khung chỉ có bàn tay: bỏ trống `cast`, tả màu da và tay áo trong `action_en`, không thì ra đồng hồ lạ, tay nhợt.
   - Lỗi nhỏ trên ảnh đẹp (thừa chiếc ủng, cột đèn, da lệch màu) thì sửa điểm ảnh, nhanh hơn vẽ lại và không mất dáng.
+- **Khung gần đẹp, chỉ sai một chỗ:** đừng vẽ lại từ đầu. Đưa chính khung đó làm ảnh mẫu thứ nhất, bản mẫu nhân vật làm ảnh thứ hai (cách viết dòng JSON ở cuối mục sau), prompt bắt đầu bằng "Edit Image 1: keep … exactly as they are. Only change …". Giữ được bố cục, trúng hơn vẽ mới.
+- Khung được phép cao thấp khác nhau: cắt dải ngang cận mắt, cận chân, hoặc nối thêm trời phía trên để bong bóng khỏi che mặt. Web lấy đúng tỉ lệ ảnh; khung thấp hơn bề ngang chỉ đóng một dấu web ở mép.
 - PNG gốc của truyện vẽ bằng máy không lên git: truyện mới thì thêm một dòng `truyen/<slug>/chapters/*/out/` vào `.gitignore`. Xong truyện thì xóa `out/` và `.may-ve/`.
 
 ## Giữ nhân vật, đồ vật, nơi chốn giống nhau
@@ -90,6 +99,7 @@ RA=<thư mục thử> HF_HUB_OFFLINE=1 .may-ve/venv/bin/python tools/ve-anh/ve-m
 | `tach-doi.mjs` | Cắt ảnh đôi (`ve.sh` tự chạy) |
 | `nen-anh.mjs` | Chỉnh màu, dấu chìm, WebP 800px vào `public/truyen/<slug>/`, ghi `src/data/anh.json`. Ảnh PNG mới hơn thì làm lại; `--lai` làm lại hết |
 | `cham-anh.mjs` | Tạo bộ chấm ảnh (`5-cham-diem.md`) |
+| `doc-thu.mjs` | Chụp trang đọc cỡ điện thoại, viết đề cho người đọc lạ (`5-cham-diem.md`) |
 | `do-token.py` | Đo credit Codex, ghi `logs/token.csv` |
 | `ve-het.sh` | Bản cũ của `ve-con-thieu.sh`, đừng dùng |
 

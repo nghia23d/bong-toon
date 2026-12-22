@@ -2,7 +2,7 @@
 
 Dành cho: phiêu lưu – hành động ngoài biển, làng chài hư cấu hơi hướng Việt, 13+. Đang dùng: Chạy Trước Biển (`chay-truoc-bien`).
 Bản máy đọc của mục 4–6: `tools/ve-anh/goi/phieu-luu-bien.mjs` (sửa ở đây thì sửa cả ở đó).
-Nét riêng: **đêm xanh cổ vịt, chỉ có ánh đèn dầu màu cam**, viền đen đậm, tô mảng phẳng. Vẽ bằng model trên máy Mac (`3-ve-anh.md`, mục "Vẽ trên máy"), không dùng Codex.
+Nét riêng: **đêm xanh cổ vịt, chỉ có ánh đèn dầu màu cam**, viền đen đậm, tô mảng phẳng. Vẽ bằng model trên máy Mac (`quy-trinh/3-ve-anh.md` phần B), không dùng Codex.
 
 ## 1. Giọng kể
 - Hình chạy trước, chữ theo sau. Câu ngắn, dân dã miền Nam nhẹ.

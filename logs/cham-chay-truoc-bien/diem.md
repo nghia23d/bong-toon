@@ -34,3 +34,9 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Người đọc lạ, lượt 1 đến 3 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 6 / 7.5 / 7 / 8 · 7 / 8 / 7 / 8 · **7.5 / 8 / 7 / 8.5**. Lượt nào cũng kể lại đúng cả chương.
 - Đã sửa theo người đọc: thẻ tên Kình, lời dẫn "Kình cắt dây buồm của Tép", dấu giày là Hến vẽ bằng than, bong bóng chỉ sai người (08, 17), khung 21 đổi thành hai đứa ngồi đối mặt sóng lúc hô "GIỜ!!!", khung 22 cận cánh buồm bung, gỡ mũ trùm trên áo Tép, 4 câu cuối bị nhắc → đăng.
 - Còn yếu: khung cắt dây hơi rối, kiểu dấu giày trên bùn và dấu than chưa giống hẳn nhau.
+
+## Chương 5 · 23/12
+- Tranh lượt 1: NQ 8.5, chung 7.2. Lượt 2: **NQ 8.8, chung 7.4** (bị trừ nhiều vì khác lời tả lúc vẽ, người đọc không thấy). Sau đó còn sửa 01, 05, 08, 14, 17, 18, 22, không chấm lại bằng máy.
+- Người đọc lạ, lượt 1 đến 3 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 7.5 / 7.5 / 7 / 8.5 · 7.5 / 8 / 7 / 8.5 · **8 / 8 / 7.5 / 9**. Lượt nào cũng kể lại đúng cả chương.
+- Đã sửa theo người đọc: đồng hồ khớp giờ trong lời, phao có mặt ở hông từ trước lúc thả, vết bùn liền mạch giữa các khung, bong bóng người ngoài khung bỏ đuôi (`off`), khăn khung 22 về đúng màu cam, thêm mốc "nước lên 4 giờ 15" ngay lúc Hến tính giờ, lời dẫn "bám mép đá, ngó xuống" ở cái vực → đăng.
+- Còn yếu: khung 07 (đế giày nhìn qua khe ván) phải nhìn kỹ mới hiểu.

@@ -40,7 +40,7 @@
      "type": "say",
      "text": "Tối nay lên tháp ngủ với ông cho ấm.",
      "x": 62,
-     "y": 12
+     "y": 9
     },
     {
      "who": "hen",
@@ -80,7 +80,14 @@
      "type": "say",
      "text": "Hả? Ừ, ông đốt lò rồi đó.",
      "x": 50,
-     "y": 88
+     "y": 84
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Dạo này ông Đèn hay nghe lộn.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -113,7 +120,15 @@
    "action_en": "HEN lies in a narrow wooden bed with her eyes closed, a thick blanket pulled up to her chin, only her head visible; DEN stands beside the bed with a small oil lamp in one hand and looks down at her with a tender smile",
    "background_en": "the round lamp room at the top of the lighthouse: a big old glass lantern with a small oil flame inside, a large brass wall clock with a long swinging pendulum, a wooden desk, shelves with round tin boxes, windows over the dark sea",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Rốt cuộc Hến vẫn phải lên tháp ngủ.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -156,7 +171,15 @@
    "action_en": "a narrow wooden bed with a long lump under the blanket, the corner of a pillow sticks out at the top end; the window beside the bed is wide open and a thick rope is tied to the bed leg and leads out through the window; no people",
    "background_en": "the round lamp room at the top of the lighthouse: a big old glass lantern with a small oil flame inside, a large brass wall clock with a long swinging pendulum, a wooden desk, shelves with round tin boxes, windows over the dark sea",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nửa đêm, Hến leo cửa sổ trốn đi.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -302,7 +325,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Anh ơi, trên đảo không có anh. Đêm nay em ra tận chỗ anh hay đi.",
+     "text": "Anh Khơi ơi, cả ngày nay em tìm khắp đảo không thấy. Vậy đêm nay em ra biển tìm.",
      "x": 50,
      "y": 88
     }
@@ -335,7 +358,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Không còn dấu giày để theo. Nhưng còn nghe được tim biển.",
+     "text": "Không còn dấu giày. Nhưng áp tai xuống vẫn nghe tim biển đập.",
      "x": 50,
      "y": 9
     }
@@ -359,17 +382,24 @@
    "mood": "D",
    "place": "day-bien",
    "scene_tint": "deep teal night, pale moonlight",
-   "shot": "extreme wide shot from above",
+   "shot": "wide shot from behind",
    "group_with": null,
-   "cast": [],
-   "action_en": "seen from very high above: an endless dark seabed of rock ridges and shiny puddles at night with one single small orange lantern light in the middle of it, a thin line of shoe marks in the mud behind the light; no people visible",
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "seen from behind, face not visible"
+    }
+   ],
+   "action_en": "HEN seen from behind, full body in the middle of the picture, walks away from the viewer across an endless dark seabed of rock ridges and shiny puddles, a glowing orange lantern in her left hand, her orange scarf hanging down her back; one line of shoe marks in the mud behind her; only one person in the picture",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "inner",
-     "text": "Tim biển lạ lắm. Cứ nhịp thứ ba là hụt.",
+     "text": "Tim biển đêm nay lạ lắm. Cứ ba nhịp lại có một nhịp yếu.",
      "x": 50,
      "y": 88
     }
@@ -393,7 +423,7 @@
    "mood": "A",
    "place": "day-bien",
    "scene_tint": "deep teal night, warm orange lantern light",
-   "shot": "medium shot",
+   "shot": "medium close-up",
    "group_with": null,
    "cast": [
     {
@@ -403,10 +433,18 @@
      "expression": "shocked"
     }
    ],
-   "action_en": "HEN is stuck up to her chest in a pool of black mud, both arms thrown wide, her lantern falling beside her",
-   "background_en": "a dark round mud pit at night",
+   "action_en": "the whole lower half of the picture is a flat surface of thick shiny black mud; HEN is sunk into it up to her armpits: only her head, her shoulders and her two raised arms stick out of the mud, everything below her chest is hidden under the mud, no legs visible; mouth open in shock; a lantern lies tilted on the mud beside her; only one person in the picture",
+   "background_en": "a flat dark mud field at night under a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hố bùn. Hến lún tới bụng.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "ỤP!",
@@ -436,10 +474,18 @@
      "expression": "straining, mud on her face"
     }
    ],
-   "action_en": "HEN, up to her chest in black mud, pulls with both hands on her long orange scarf, which is tied tight around a big rusty iron anchor on the right side; she leans back and strains; only one person in the picture",
-   "background_en": "a dark mud pit at night, a big rusty anchor at its edge",
+   "action_en": "the whole lower half of the picture is a flat surface of thick shiny black mud; HEN is sunk into it up to her chest, no legs visible, and pulls with both hands on a long orange cloth rope that is tied around a big rusty iron ship anchor standing on the right side; she leans back, teeth clenched; only one person in the picture",
+   "background_en": "a flat dark mud field at night under a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hến nắm dây mỏ neo kéo mình lên. Cây đèn chìm mất.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -489,7 +535,15 @@
    "action_en": "HEN seen from behind from the waist up, standing in the lower middle of the picture, looks out over a wide dark plain covered with hundreds of huge round jellyfish that glow soft blue and violet like lamps; only one person in the picture",
    "background_en": "a dark mud plain at night covered with huge stranded jellyfish glowing soft blue and violet",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cả bầy sứa mắc cạn, sáng rực.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -551,14 +605,14 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Giờ này mà quay lại…",
+     "text": "Đã 2 giờ 40. Nước lên 4 giờ 15, giờ chạy về là trễ mất một phút.",
      "x": 50,
      "y": 9
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "…thì cũng trễ một phút. Hết đường về rồi.",
+     "text": "Hết đường về rồi.",
      "x": 50,
      "y": 88
     }
@@ -587,7 +641,15 @@
    "action_en": "HEN stands still in the middle of the picture, seen from the knees up, and looks back over her shoulder; far away on the left horizon one tiny orange spark of a lighthouse, far away on the right a faint blue glow rises from the ground; only one person in the picture",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Đằng kia có ánh sáng lạ.",
+     "x": 50,
+     "y": 88
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -609,9 +671,16 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Vậy thì khỏi quay lại. Chạy tới luôn.",
+     "text": "Về không kịp thì chạy tới đó luôn.",
      "x": 50,
      "y": 9
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hến thả luôn phao cứu mạng xuống bùn, chạy cho nhẹ.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [
@@ -652,7 +721,7 @@
      "text": "THÌNH! THÌNH! THÌNH!",
      "size": "M",
      "x": 50,
-     "y": 14,
+     "y": 5,
      "rotate": -4
     }
    ],
@@ -666,7 +735,7 @@
    "mood": "A",
    "place": "vuc",
    "scene_tint": "cold blue light from below, dark night",
-   "shot": "low angle",
+   "shot": "extreme low angle from below",
    "group_with": null,
    "cast": [
     {
@@ -676,10 +745,18 @@
      "expression": "stunned, lips parted"
     }
    ],
-   "action_en": "HEN stops at the edge of a cliff and looks down, her face lit from below by cold blue light",
+   "action_en": "seen from far below, looking up out of a deep rocky chasm: HEN leans over the rocky edge above and looks straight down at the viewer, only her head, shoulders and two hands gripping the edge of the rock are visible, her face lit from below by cold blue light, eyes wide, mouth open; dark night sky behind her; only one person in the picture",
    "background_en": "the rocky rim of a vast round chasm in the dry seabed at night, cold blue light rising from deep below",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Giữa đáy biển có một cái vực sáng rực. Hến bám mép đá, ngó xuống.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -768,7 +845,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "…là tiếng chân người đẩy bánh xe.",
+     "text": "…là tiếng chân người đẩy bánh xe đá.",
      "x": 50,
      "y": 88
     }
@@ -803,7 +880,8 @@
      "type": "shout",
      "text": "Chú Bảy?! Chú còn sống?!",
      "x": 50,
-     "y": 9
+     "y": 9,
+     "off": true
     }
    ],
    "sfx": [],

@@ -552,6 +552,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .bb-shout::after,.bb-yell::after{content:"";position:absolute;left:calc(50% + var(--tx,0px));width:.85em;height:.85em;background:inherit;border:3px solid #15171F;border-top:0;border-left:0;transform:translateX(-50%) rotate(45deg) skew(12deg,12deg)}
 .bb-yell.bb-t::after{bottom:-.55em}.bb-yell.bb-b::after{top:-.55em;transform:translateX(-50%) rotate(225deg) skew(12deg,12deg)}
 .bb-shout::after{border:0;background:#fff;width:.8em;height:1.3em;transform:translateX(-50%);clip-path:polygon(0 0,100% 0,50% 100%)}
+.bb-off::after{display:none} /* người nói ở ngoài khung (off: true): không đuôi, kẻo chỉ nhầm người trong tranh */
 .bb-shout.bb-t::after{bottom:-1.55em}.bb-shout.bb-b::after{top:-1.55em;clip-path:polygon(50% 0,100% 100%,0 100%)}
 
 .bb-shout{background:#fff;border-width:3px;border-radius:.4em;-webkit-text-stroke:0;font-family:var(--sfx);font-size:clamp(16.2px,3.15cqw,26px);letter-spacing:.04em;padding:.45em .9em;transform:translate(-50%,-50%) rotate(-2deg);box-shadow:5px 5px 0 #15171F}

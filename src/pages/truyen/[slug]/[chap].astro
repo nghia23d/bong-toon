@@ -47,7 +47,7 @@ const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter
              : <div class="panel-ph"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16zM14 7l3 3"/></svg>Khung {i + 1}<small>Tranh đang được vẽ</small></span></div>}
         {p.sfx && <span class={`sfx sfx-${p.sfx[4] || 'M'}`} style={`left:${p.sfx[1]}%;top:${p.sfx[2]}%;--r:${p.sfx[3]}deg`} aria-hidden="true">{p.sfx[0]}</span>}
         {p.b.length > 0 && <figcaption>{p.b.map((b) => { const tag = b[0] === 'narr' && b[3].includes(' — ') ? b[3].split(' — ') : null; // lời dẫn giới thiệu nhân vật "Tên — mô tả": hiện như thẻ tên
-          return <p class={`bb bb-${b[0]} ${b[2] < 50 ? 'bb-t' : 'bb-b'}${tag ? ' bb-tag' : ''}${b[0] === 'sms' ? (b[1] >= 50 ? ' bb-me' : ' bb-them') : ''}${b[3] ? '' : ' bb-rong'}`} style={`--x:${b[1]}%;top:${b[2]}%`}>{tag ? <><b>{tag[0]}</b><span class="sr"> — </span>{tag.slice(1).join(' — ')}</> : b[3] || <span class="sr">(không nghe thấy gì)</span>}</p>; })}</figcaption>}
+          return <p class={`bb bb-${b[0]} ${b[2] < 50 ? 'bb-t' : 'bb-b'}${tag ? ' bb-tag' : ''}${b[0] === 'sms' ? (b[1] >= 50 ? ' bb-me' : ' bb-them') : ''}${b[3] ? '' : ' bb-rong'}${b[4] ? ' bb-off' : ''}`} style={`--x:${b[1]}%;top:${b[2]}%`}>{tag ? <><b>{tag[0]}</b><span class="sr"> — </span>{tag.slice(1).join(' — ')}</> : b[3] || <span class="sr">(không nghe thấy gì)</span>}</p>; })}</figcaption>}
       </figure>); })}
     <footer class="strip-end" id="end">
       <p class="end-k">Hết chương {c.n}</p>

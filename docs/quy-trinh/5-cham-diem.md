@@ -11,7 +11,7 @@
 | --- | --- |
 | Dàn ý, kịch bản | > 9. Hết 3 vòng chưa tới thì tự quyết: hay là làm tiếp, ghi điểm thật vào thẻ truyện (Nghĩa chốt 22/12) |
 | Từng khung tranh | nhất quán ≥ 8,5 và điểm chung ≥ 8 |
-| Một chương | mọi khung đạt, không khung nào thiếu, chữ không đè mặt |
+| Một chương | mọi khung đạt, không khung nào thiếu, chữ không đè mặt; người lạ đọc thử kể lại đúng, dễ hiểu ≥ 8 |
 | Giao diện web | > 9 |
 
 - Chỉ đưa cho người chấm đúng dữ liệu cần (bản in thoại gọn, ảnh chụp), không đưa cả repo: đỡ token.
@@ -26,6 +26,17 @@ Mọi lượt chấm ảnh đều làm y như sau, không tự chế lệnh khá
 3. Bài chấm phải có dòng `ĐÃ LÀM: bản mẫu ✓ | lưới n/n ✓ | ảnh gốc đã mở: ...`. Thiếu dòng này, hoặc không mở đủ ảnh gốc bắt buộc → **bài không tính**, giao lại agent mới.
 4. Mỗi khung có **điểm nhất quán (NQ) riêng, mục tiêu 9, đạt từ 8.5** (Nghĩa chốt 17/12: lệch nhỏ đọc lướt không thấy thì được): nhân vật, đồ vật xuyên suốt (`props/`), bối cảnh lặp lại (`places/`) phải giống bản mẫu và giống nhau giữa các khung. NQ < 8.5 là vẽ lại dù điểm chung cao. Điểm chung (đúng đề bài, giải phẫu, không chữ, nét đồng đều) đạt ≥ 8.
 5. Khung NQ < 8.5 hoặc chung < 8 → vẽ lại bằng câu sửa trong bài chấm → chấm lại **chỉ các khung đó** bằng `cham-anh.mjs <chương> <tên khung>`; tối đa 3 vòng.
+
+## ĐỌC THỬ: bắt buộc trước khi đăng mỗi chương
+
+Người chấm đã biết truyện luôn thấy dễ hiểu, nên điểm của họ không tính (Nghĩa từng chê chương 1 Chạy Trước Biển khó hiểu trong khi người chấm cho 8,2).
+
+1. Ghi tóm tắt chương vừa xong vào `<truyện>/story/da-ke.json` (`{"1": "...", "2": "..."}`), chỉ gồm điều người đọc đã biết, không lộ bí mật.
+2. `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs <chương>` → ảnh màn hình điện thoại, tờ ghép `to-*.jpg`, `lenh.txt`. Tự soát tờ ghép trước: bong bóng chỉ đúng người, không che mặt, lời khớp tranh.
+3. Giao **agent Sonnet mới** đúng một câu: `Đọc <đường dẫn lenh.txt> và làm đúng từng bước.` Thiếu dòng `ĐÃ ĐỌC: <đủ số ảnh>` thì bài không tính.
+4. Kể sai, hoặc dễ hiểu dưới 8: sửa chữ rồi giao agent mới khác. Tối đa 3 vòng; hết vòng mà kể lại đã đúng thì sửa nốt các câu bị chê rồi đăng, ghi điểm thật.
+
+Chỗ người đọc hay khựng: nhân vật phụ không được nhắc tên trong chương (thêm thẻ tên ở lần đầu xuất hiện), không nói ai làm gì và vì sao, tranh có chi tiết lạ mà không ai giải thích.
 
 ## In thoại gọn cho người chấm
 
@@ -60,7 +71,7 @@ Vòng sau thêm: "Đây là bản đã sửa sau lượt chấm trước (x). Ch
 [Twist] Manh mối có công bằng không (gieo trước, đọc lại thấy hợp lý), người đọc mới đoán ra ở chương mấy, twist có bất ngờ không. Chấm twist /10.
 ```
 
-**Đọc như người mới**
+**Đọc như người mới** (chỉ khi chưa có tranh; có tranh thì dùng mục ĐỌC THỬ)
 ```
 Bạn là người đọc lần đầu, không biết gì về truyện. Đọc thoai.txt theo thứ tự. Mỗi khi khựng lại (không biết ai nói, ai là ai, chuyện gì vừa xảy ra, từ lạ), ghi "[chương.khung] chỗ khựng → câu sửa". Tối đa 15 dòng.
 ```

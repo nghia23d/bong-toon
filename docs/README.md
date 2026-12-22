@@ -15,6 +15,8 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 | **Vẽ, vẽ lại** khung bằng Codex | `quy-trinh/3-ve-anh.md` phần A | `<truyện>/chapters/`, `characters/` | `CHI=<slug> XEM=0 DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` |
 | **Vẽ, vẽ lại** khung bằng máy Mac (Chạy Trước Biển) | `quy-trinh/3-ve-anh.md` phần B | như trên | `TRUYEN=<slug> bash tools/ve-anh/ve-may.sh <chương>` rồi `TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs` |
 | **Chấm** ảnh, chữ, giao diện | `quy-trinh/5-cham-diem.md` | (chỉ đọc) | `TRUYEN=<slug> node tools/ve-anh/cham-anh.mjs <chương>` |
+| **Người lạ đọc thử** một chương (bắt buộc trước khi đăng) | `quy-trinh/5-cham-diem.md` mục ĐỌC THỬ | `<truyện>/story/da-ke.json` | `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs <chương>` |
+| **Đăng thêm chương** của truyện đang ra | thẻ truyện, `quy-trinh/5-cham-diem.md` | `ra` và `updated` trong `src/data/<slug>.json`; đủ chương thì bỏ `ra`, `status` thành "Trọn bộ" | `TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs`, `npm run build`, commit, push, `npm run deploy` |
 | **Giao diện web**, ẩn / hiện truyện, chống copy | `quy-trinh/4-web.md` | `src/` | `npm run build`, `npm run deploy` |
 | Deploy khi agent khác đang sửa dở | `quy-trinh/4-web.md` | commit phần mình trước | `bash scripts/deploy-sach.sh` |
 | Chia việc cho nhiều AI | `quy-trinh/0-phan-vai.md` | | |
@@ -43,7 +45,7 @@ docs/
   truyen/<slug>.md       Thẻ truyện: tóm tắt, nhân vật, thuật ngữ, luật, việc còn dở.
   y-tuong/               Ý tưởng truyện chưa làm.
   bai-hoc.md             Lỗi sẽ lặp lại và gu của Nghĩa.
-truyen/<slug>/           Dữ liệu một truyện: truyen.json, world.json, glossary.json, story/outline.md,
+truyen/<slug>/           Dữ liệu một truyện: truyen.json, world.json, glossary.json, story/outline.md, story/da-ke.json (tóm tắt cho đọc thử),
                          characters/<id>/ (bible.json, voice.json, default.png), props/ và places/ (ảnh mẫu đồ vật, nơi chốn),
                          ref/bia.png, chapters/chXX/ (script.json, out/ = PNG gốc).
 world.json, glossary.json, characters/, story/, chapters/, style/   Cùng bộ file đó của Gió Ngược, nằm ở gốc repo.

@@ -11,7 +11,7 @@
    "shot": "close-up of hands, warm",
    "group_with": null,
    "cast": [],
-   "action_en": "two big scarred hands of a man pour golden oil from a small clay jug into an oil lamp on a table until it is full to the brim",
+   "action_en": "one big light-skinned hand of a man with old scars pours a thin stream of golden oil from a small clay jug into the round brass oil tank of an old oil lamp standing on a wooden table; the tank is full to the brim; the tall glass chimney of the lamp stands beside it on the table; only one hand and forearm visible, no face",
    "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, a fishing net on a hook, smooth blank plank walls",
    "technique": null,
    "dialogue": [
@@ -90,7 +90,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Thiếu một người đẩy, bánh xe trượt. Nước biển bắt đầu trào lên.",
+     "text": "Bánh xe này kéo cửa đá, nhờ vậy biển mới rút. Thiếu một người đẩy là nó trượt.",
      "x": 50,
      "y": 2
     }
@@ -492,9 +492,16 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Dấu giày đó là anh đi lùi. Mũi giày chỉ ra, người đi vô.",
+     "text": "Dấu giày chỉ ra biển… vì anh đi lùi vô nhà.",
      "x": 50,
      "y": 9
+    },
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Để cả đảo không biết có người về.",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -525,7 +532,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Ngọn đèn trong sương đêm đó là anh.",
+     "text": "Người xách đèn đi vô bờ đêm đó… cũng là anh.",
      "x": 50,
      "y": 9
     }
@@ -558,7 +565,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Tiếng giày trên ván cũng là anh.",
+     "text": "Đôi giày đi trên đầu em, dưới gầm bến… cũng là anh.",
      "x": 50,
      "y": 9
     }
@@ -591,7 +598,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Dầu trong đèn cũng là anh rót.",
+     "text": "Đèn trong nhà đêm nào cũng đầy dầu… là anh rót.",
      "x": 50,
      "y": 9
     }
@@ -780,11 +787,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Khơi — anh trai của Hến",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "khoi",
      "type": "shout",
      "text": "Hến!",
      "x": 50,
-     "y": 9
+     "y": 88
     }
    ],
    "sfx": [],
@@ -879,7 +893,7 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Dấu chân nó đi ra khơi.",
+     "text": "Dấu chân nó đi ra biển.",
      "x": 50,
      "y": 9
     },

@@ -62,6 +62,7 @@ Cách làm: khung kế cuối im lặng hoặc `gap_after: "long"`, khung cuối
 - `hook` (tùy chọn, ở cấp chương): câu móc, hiện ở cuối trang đọc của chương. `group_with`, `inset_portrait`: chưa dùng, để `null`.
 - `type`: `say` thoại · `shout` hét (viền gai) · `yell` gào (khung méo) · `inner` nội tâm / câu chốt · `narr` lời dẫn · `sms` tin nhắn điện thoại (`x` < 50 = tin đến, xám, bên trái; `x` ≥ 50 = tin mình gửi, xanh, bên phải; xếp chồng giữa khung màn hình điện thoại được).
 - `narr` dạng `"Tên — vai trò"` tự hiện thành **thẻ tên** góc trên trái: dùng cho lần đầu mỗi nhân vật xuất hiện.
+- `"off": true` (tùy chọn) = người nói **không có trong khung**: bong bóng không vẽ đuôi, khỏi chỉ nhầm vào người đang đứng đó.
 - `text: ""` = **bong bóng trống**: nhân vật đang theo dõi không nghe thấy lời này (Chạy Trước Biển chương 14).
 - `x`, `y`: theo % khung. **`x` = vị trí ngang của người nói trong tranh** (đuôi bong bóng chỉ vào đó; web tự dịch thân bong bóng cho vừa khung). Viết trước khi vẽ thì chỉ là ước lượng: vẽ xong phải đối chiếu tranh và sửa lại. Bong bóng đặt ở dải trên (y ≈ 8–20) hoặc dải dưới (y ≈ 80–92); `narr` đặt y = 2 hoặc 98. Câu cùng hàng bị đè thì web tự tách (`src/scripts/bubbles.js`), nhưng vẫn nên đặt so le.
 - `gap_after`: `short` cùng cảnh · `mid` đổi góc · `long` thời gian trôi / chuyển cảnh.
@@ -86,7 +87,7 @@ Cách làm: khung kế cuối im lặng hoặc `gap_after: "long"`, khung cuối
 1. **Logic**: liệt kê lỗ hổng nhân quả, động cơ, thời gian, luật thế giới. Vá bằng thoại trước.
 2. **Dễ hiểu**: chấm và viết lại câu khó.
 3. **Đọc như người mới**: đọc từng khung như người chưa biết gì, ghi mọi chỗ khựng lại. Lượt này tìm ra nhiều lỗi nhất.
-   Người chấm lượt này phải là agent mới, chỉ xem ảnh chụp trang đọc của chương (không dàn ý, không mô tả cảnh), rồi kể lại chuyện. Kể sai hoặc điểm dễ hiểu dưới 8 thì sửa chữ. Người đã đọc cả truyện chấm thì điểm không tính: Chạy Trước Biển từng được 8.2 mà người đọc vẫn không hiểu chương 1.
+   Có tranh rồi thì đọc thử lần nữa bằng ảnh màn hình điện thoại: mục "ĐỌC THỬ" trong `5-cham-diem.md`.
 
 Prompt cho cả ba lượt có trong `5-cham-diem.md`.
 
