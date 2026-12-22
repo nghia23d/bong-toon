@@ -43,5 +43,5 @@ Vẽ bằng model trên máy Mac (`tools/ve-anh/ve-may.sh`), không dùng Codex.
 
 ## Việc còn dở
 - Vẽ tiếp: `TRUYEN=chay-truoc-bien caffeinate -is bash tools/ve-anh/ve-may.sh 2 3 4 5 6 7 8 9 10 11 12 13 14` (khung đã có được bỏ qua). Khung còn thiếu: `node tools/ve-anh/con-thieu.mjs`.
-- Ảnh mẫu nơi chốn `places/thap.png`, `places/cua.png` vừa thêm, chưa thử trên khung thật: vẽ thử một khung chương 5 và một khung chương 11 trước.
+- Nơi chốn đã có ảnh mẫu: `places/thap.png` (hải đăng), `places/cua.png` (hang bánh xe). Xưởng chỉ 5 khung nên không làm.
 - Vẽ xong: soát từng chương, sửa vị trí bong bóng, bìa `ref/bia.png`, chân dung `characters/<id>/portrait.png`, nén, chấm, bỏ `draft`.
