@@ -1,7 +1,7 @@
 {
  "n": 2,
  "title": "Vạch Đỏ",
- "hook": "Sao đội trưởng phải xoá nó?",
+ "hook": "Sao Kình phải xoá dấu giày của Khơi?",
  "panels": [
   {
    "id": "ch02-p01",
@@ -18,7 +18,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 6 đêm. Nước về 4:45.",
+     "text": "Còn 6 đêm tới Hội Cạn. Đêm nay nước sẽ lên lúc 4 giờ 45, sớm hơn đêm qua.",
      "x": 50,
      "y": 2
     },
@@ -66,7 +66,7 @@
     {
      "who": "all",
      "type": "shout",
-     "text": "Tù và tắt thì đứng!",
+     "text": "Tù và im thì đứng!",
      "x": 50,
      "y": 10
     }
@@ -99,7 +99,7 @@
     {
      "who": "all",
      "type": "say",
-     "text": "Mực thua!!",
+     "text": "Thằng Mực thua!!",
      "x": 60,
      "y": 10
     }
@@ -146,16 +146,16 @@
     {
      "who": "muc",
      "type": "say",
-     "text": "Chị Hến! Em đứng được ba giây lận!",
+     "text": "Chị Hến! Em đứng im được ba giây lận!",
      "x": 70,
      "y": 10
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Ngoài kia ba giây là chết.",
-     "x": 30,
-     "y": 88
+     "text": "Ngoài biển mà đứng ba giây là chết.",
+     "x": 28,
+     "y": 52
     }
    ],
    "sfx": [],
@@ -192,16 +192,16 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Đồng hồ con nhanh bảy phút kìa.",
+     "text": "Đồng hồ của con nhanh hơn đồng hồ tháp bảy phút kìa.",
      "x": 38,
      "y": 10
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Của anh Khơi. Con không chỉnh.",
+     "text": "Đồng hồ của anh Khơi. Con không chỉnh đâu.",
      "x": 74,
-     "y": 88
+     "y": 20
     }
    ],
    "sfx": [],
@@ -215,24 +215,17 @@
    "mood": "C",
    "place": "dinh-thap",
    "scene_tint": "soft daylight from the windows",
-   "shot": "close-up of a wrist in front of a clock",
+   "shot": "close-up of a wrist",
    "group_with": null,
-   "cast": [
-    {
-     "id": "hen",
-     "version": "default",
-     "position": "fg",
-     "expression": "only her left hand and wristwatch visible"
-    }
-   ],
-   "action_en": "the left wrist of HEN with an oversized old round wristwatch, held up in front of the big brass wall clock",
+   "cast": [],
+   "action_en": "close-up of one raised left forearm and closed fist of a tan-skinned young woman; her loose grey-blue sleeve is one soft crumpled cloth sleeve pushed up at the elbow; an oversized old round wristwatch on the wrist faces the viewer; a big round brass wall clock far behind, out of focus",
    "background_en": "the round lamp room at the top of the lighthouse: a big old glass lantern with a small oil flame inside, a large brass wall clock with a long swinging pendulum, a wooden desk, shelves with round tin boxes, windows over the dark sea",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Cả đảo sống theo đồng hồ tháp.",
+     "text": "Cả đảo xem giờ theo đồng hồ tháp. Chỉ mình Hến theo đồng hồ của anh.",
      "x": 50,
      "y": 98
     }
@@ -279,7 +272,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Ông. Đêm đó tù và trễ thật mà.",
+     "text": "Đêm anh Khơi bị cuốn, tù và gọi về trễ thật mà ông.",
      "x": 30,
      "y": 10
     }
@@ -338,14 +331,14 @@
      "expression": "eyes closed, listening"
     }
    ],
-   "action_en": "HEN leans her cheek and ear flat against the smooth wall of a giant spiral shell that is much taller than her, both palms on the shell, eyes closed, listening",
+   "action_en": "HEN, a young woman, kneels on the black rock next to the one big conch shell and hugs it with both arms, her cheek and ear pressed flat against its curved pale side, eyes closed, listening; only one shell in the picture",
    "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Ốc này thổi, cả đáy biển nghe. Áp tai vào, nghe được cả đáy biển.",
+     "text": "Tù và làm bằng vỏ ốc. Thổi lên, cả đáy biển nghe. Áp tai vào, nghe được đáy biển.",
      "x": 50,
      "y": 2
     }
@@ -385,30 +378,30 @@
      "expression": "unimpressed"
     }
    ],
-   "action_en": "DEN presses a lump of yellow wax into his own ear with one finger, a small round tin box open in his other hand; HEN stands next to him and watches him with a flat look; behind them only the curved wall of the giant spiral shell",
+   "action_en": "DEN presses a lump of yellow wax into his own ear with one finger, a small round tin box open in his other hand; HEN stands next to him and watches him with a flat look; behind them the one big conch shell on the black rock",
    "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip",
    "technique": null,
    "dialogue": [
     {
      "who": "den",
      "type": "say",
-     "text": "Thổi mà không bịt sáp, vài hơi là điếc.",
+     "text": "Thổi tù và mà không bịt tai bằng sáp thì vài hơi là điếc.",
      "x": 35,
      "y": 10
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Ông bịt mười hai năm mà vẫn điếc.",
+     "text": "Ông bịt mười hai năm rồi mà vẫn lãng tai đó.",
      "x": 72,
-     "y": 78
+     "y": 56
     },
     {
      "who": "den",
      "type": "say",
      "text": "Hả?",
-     "x": 35,
-     "y": 92
+     "x": 26,
+     "y": 66
     }
    ],
    "sfx": [],
@@ -439,7 +432,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nửa đêm.",
+     "text": "Nửa đêm. Hến lén chui qua Vạch Đỏ.",
      "x": 50,
      "y": 2
     },
@@ -472,14 +465,14 @@
      "expression": "seen from behind"
     }
    ],
-   "action_en": "HEN stands small, seen from behind, before a graveyard of giant rusty ships, her single lantern glowing",
-   "background_en": "a graveyard of huge rusty shipwrecks lying on dark wet mud at night, broken masts and torn rigging against a teal sky",
+   "action_en": "HEN, small, seen from behind, both arms covered by long grey-blue sleeves down to her knuckles, stands on the dark mud and raises one glowing lantern high in her right hand; in front of her many giant rusty shipwrecks tower up on both sides like buildings",
+   "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "inner",
-     "text": "Chưa ai nói chết vì cái gì.",
+     "text": "Mà anh Khơi đi ngoài này vẫn còn sống đó.",
      "x": 50,
      "y": 10
     }
@@ -506,13 +499,13 @@
     }
    ],
    "action_en": "a single row of shoe sole marks pressed into dark mud stops at the edge of bare black rock; the hand of HEN holds a lantern above the last mark",
-   "background_en": "a graveyard of huge rusty shipwrecks lying on dark wet mud at night, broken masts and torn rigging against a teal sky",
+   "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "inner",
-     "text": "Hết bùn. Mất dấu.",
+     "text": "Tới đá thì hết bùn. Mất dấu giày của anh rồi.",
      "x": 50,
      "y": 88
     }
@@ -531,14 +524,14 @@
    "shot": "wide shot, backlit",
    "group_with": null,
    "cast": [],
-   "action_en": "three guards in long dark coats stand between two shipwrecks, each man holds one lantern up in his raised hand; they shout and point at the viewer",
-   "background_en": "a graveyard of huge rusty shipwrecks lying on dark wet mud at night, broken masts and torn rigging against a teal sky",
+   "action_en": "three rough patrol men in plain dark grey work shirts with rolled sleeves, dark work trousers and black rubber boots stand between two shipwrecks, each man holds one lantern up in his raised hand; they shout and point at the viewer",
+   "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "all",
      "type": "shout",
-     "text": "Ai đó?!",
+     "text": "Đội Vạch đây! Ai đó?!",
      "x": 50,
      "y": 10
     }
@@ -565,7 +558,7 @@
     }
    ],
    "action_en": "seen from inside a dark rusty ship hull: HEN climbs in through a round porthole, her head, shoulders and both arms already inside, a lantern in one hand",
-   "background_en": "a graveyard of huge rusty shipwrecks lying on dark wet mud at night, broken masts and torn rigging against a teal sky",
+   "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
    "dialogue": [],
    "sfx": [
@@ -598,7 +591,7 @@
     }
    ],
    "action_en": "HEN climbs fast up a tall leaning broken ship mast, high above the ground; far below two small lanterns look up",
-   "background_en": "a graveyard of huge rusty shipwrecks lying on dark wet mud at night, broken masts and torn rigging against a teal sky",
+   "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
    "dialogue": [],
    "sfx": [],
@@ -623,15 +616,15 @@
     }
    ],
    "action_en": "KINH stands at the foot of the mast and points up at it with one straight arm; next to her a guard lifts an axe",
-   "background_en": "a graveyard of huge rusty shipwrecks lying on dark wet mud at night, broken masts and torn rigging against a teal sky",
+   "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "kinh",
      "type": "say",
-     "text": "Chặt.",
-     "x": 50,
-     "y": 88
+     "text": "Chặt cột xuống!",
+     "x": 28,
+     "y": 15
     }
    ],
    "sfx": [],
@@ -656,9 +649,17 @@
     }
    ],
    "action_en": "HEN runs down the length of a huge ship mast while it is falling, splinters flying around her, scarf streaming",
-   "background_en": "a graveyard of huge rusty shipwrecks lying on dark wet mud at night, broken masts and torn rigging against a teal sky",
+   "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Ba tiếng… giống anh Khơi dậm chân.",
+     "x": 50,
+     "y": 90
+    }
+   ],
    "sfx": [
     {
      "text": "RẮC!",
@@ -678,7 +679,7 @@
    "mood": "E",
    "place": "nha-hen",
    "scene_tint": "faded sepia memory",
-   "shot": "soft memory shot",
+   "shot": "wide shot, one child only",
    "group_with": null,
    "cast": [
     {
@@ -688,14 +689,14 @@
      "expression": "scared, hopeful"
     }
    ],
-   "action_en": "memory: at night a tiny girl of seven, HEN, sits alone on the kitchen floor hugging her knees and stares at a closed wooden door; bright light shines through the gap under the door with the shadows of two feet in it; plain bare walls",
+   "action_en": "memory: one small child, HEN aged seven, short black hair, pale yellow pyjamas, sits cross-legged on the wooden kitchen floor beside a low round table with one small oil lamp on it and looks up hopefully at a closed wooden door",
    "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, a fishing net on a hook, smooth blank plank walls",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Hồi nhỏ, anh dậm ba cái trước thềm thì em mới mở cửa.",
+     "text": "Hồi nhỏ, nghe anh Khơi dậm chân ba cái trước thềm thì Hến mới mở cửa.",
      "x": 50,
      "y": 2
     }
@@ -740,16 +741,23 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ba năm trước, đêm Khơi bị nước cuốn.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "khoi",
      "type": "say",
-     "text": "Phao có một cái. Em nhẹ hơn.",
+     "text": "Chỉ còn một cái phao. Em nhẹ hơn, em đeo đi.",
      "x": 35,
-     "y": 10
+     "y": 13
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Còn anh?!",
+     "text": "Còn anh thì sao?!",
      "x": 68,
      "y": 88
     }
@@ -775,7 +783,7 @@
     {
      "who": "khoi",
      "type": "shout",
-     "text": "Dậm ba cái là anh về!",
+     "text": "Nghe dậm ba cái là anh về nghen!",
      "x": 50,
      "y": 10
     }
@@ -809,10 +817,18 @@
      "expression": "arms over her face"
     }
    ],
-   "action_en": "HEN crashes feet first through the rotten wooden deck of a wrecked ship into its dark hold, broken planks flying",
-   "background_en": "a graveyard of huge rusty shipwrecks lying on dark wet mud at night, broken masts and torn rigging against a teal sky",
+   "action_en": "HEN falls down feet first through a jagged hole in a broken wooden ship deck, only her upper body is still above the deck, both arms thrown up, planks and splinters flying around her",
+   "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cột gãy. Hến rơi thủng boong, lọt vào bụng một con tàu.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "RẦM",
@@ -845,7 +861,15 @@
    "action_en": "HEN crouches inside the pitch dark hold of a ship, pressing her orange scarf over her mouth; a thin line of lantern light passes over her face through a hole in the hull",
    "background_en": "the pitch dark inside of a wooden ship hold, one small ragged hole in the hull",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đội Vạch đi ngang qua, không ai thấy.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -867,10 +891,18 @@
      "expression": "startled, lips parted"
     }
    ],
-   "action_en": "KINH kneels alone on smooth raked mud and holds a lantern over a single boot print with a big X in the sole",
+   "action_en": "KINH kneels on one knee on dark smooth mud and lowers a lantern beside a flat boot print pressed into the ground in front of her; the print is only a shallow mark in the mud, with a big X in the sole; no loose boot anywhere",
    "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Lát sau, Kình quay lại Vạch Đỏ một mình.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -910,7 +942,7 @@
    "shot": "close-up of a boot on the ground",
    "group_with": null,
    "cast": [],
-   "action_en": "the tall black boot of a woman drags across a boot print in the wet mud, wiping half of it away",
+   "action_en": "close-up at ground level: a tall black rubber boot of a woman stands sideways on dark wet mud and smears a long flat streak through a row of tread marks, half of the marks already wiped away, the navy blue hem of a long coat above",
    "background_en": "smooth dark wet mud, lantern light from the side",
    "technique": null,
    "dialogue": [],
@@ -950,7 +982,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Cô ta biết dấu giày đó.",
+     "text": "Kình nhận ra dấu giày của anh tôi. Sao lại xoá đi?",
      "x": 50,
      "y": 90
     }

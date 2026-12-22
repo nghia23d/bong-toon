@@ -8,3 +8,11 @@
 | 22/12/2026 | Tranh chương 1, vòng 1 (23 khung) | 7,9 | nhất quán 8,6. Vẽ lại 01, 10, 11, 17, 19, 22; dấu ủng khung 11 khớp đế khung 12 |
 | 22/12/2026 | Tranh chương 1, vòng 2 (9 khung) | 7,4 | nhất quán 8,7. Xoá cột đèn khổng lồ khung 01, vẽ lại 16 và 22; giữ 10, 12, 17, 19 vì đọc lướt không thấy sai |
 | 23/12/2026 | Tranh chương 1, vòng 3 (01, 16, 22) | 7,8 | khung 01 đạt 8,5; 16 giữ (tóc khớp bản mẫu); 22 cắt tóc, xoá giọt nước sau khi chấm. Cả chương lấy điểm cuối mỗi khung: 8,1 |
+
+## Dễ hiểu (người đọc lạ, chỉ xem ảnh chụp trang đọc) · 23/12
+Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
+- Ch1 lượt 1 (sau khi viết lại lần đầu): 6.5 / 6 / 7.5. Vướng: Hội Cạn khác đêm thường chỗ nào, chữ X "cho anh khỏi lạc", bong bóng xa người nói.
+- Ch1 lượt 2: **8 / 8 / 8.5** → đăng.
+- Ch2 lượt 1: 6.5 / 8 / 8. Vướng: rượt → hồi tưởng → rơi tàu không có câu nối; "hỏi chết vì cái gì" chỏi với chương 1. Đã sửa, chấm lại sau khi vẽ lại 6 khung.
+- Cả truyện (đọc chữ + mô tả tranh): dễ hiểu 7.5, thoại 8.5, cảm xúc 9, muốn đọc tiếp 9; yếu nhất ch9–11 (lý lẽ đồng hồ, bánh xe) → đã sửa chữ.
+- Tranh ch2 lượt 2: NQ 8.3, chung 7.2; vẽ lại 06, 12, 19, 22, 24, 26.

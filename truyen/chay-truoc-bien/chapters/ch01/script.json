@@ -18,7 +18,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 7 đêm tới Hội Cạn. Nước về 4:50.",
+     "text": "Đảo Hòn Neo. Đêm nào biển quanh đảo cũng rút cạn, sáu tiếng sau nước mới lên lại.",
      "x": 50,
      "y": 2
     }
@@ -44,9 +44,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười hai năm nay, mỗi đêm biển quanh Hòn Neo rút cạn sáu tiếng.",
+     "text": "Mười hai năm nay, ai chạy được thì xuống đó mò cá, nhặt đồ, rồi về trước khi nước lên.",
      "x": 27,
      "y": 16
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm nay, nước lên lúc 4 giờ 50 sáng.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -77,7 +84,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hến — dân chạy cạn, 18 tuổi",
+     "text": "Hến — chạy nhanh nhất đảo, 18 tuổi",
      "x": 50,
      "y": 2
     }
@@ -116,14 +123,14 @@
     {
      "who": "muc",
      "type": "say",
-     "text": "Chị Hến! Dạy em chạy đi!",
+     "text": "Chị Hến! Bảy đêm nữa là Hội Cạn, em được xuống biển rồi! Dạy em chạy đi!",
      "x": 72,
      "y": 9
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Tôi chạy một mình.",
+     "text": "Không dạy đâu, Mực. Tôi chạy một mình.",
      "x": 28,
      "y": 88
     }
@@ -160,11 +167,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Hội Cạn: mỗi năm một đêm, cả đảo cùng xuống biển, gom đồ ăn cho mùa đông.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "muc",
      "type": "say",
      "text": "Chạy gì dữ thần vậy trời…",
-     "x": 35,
-     "y": 86
+     "x": 66,
+     "y": 21
     }
    ],
    "sfx": [],
@@ -228,16 +242,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Kình — đội trưởng Đội Vạch",
+     "text": "Kình — đội trưởng đội canh Vạch Đỏ",
      "x": 50,
      "y": 2
     },
     {
      "who": "kinh",
      "type": "shout",
-     "text": "Quá Vạch là chết!",
-     "x": 55,
-     "y": 86
+     "text": "Đứng lại! Qua Vạch Đỏ là chết!",
+     "x": 50,
+     "y": 47
     }
    ],
    "sfx": [],
@@ -268,7 +282,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Vạch Đỏ. Cách bờ năm cây số. Không ai đi xa hơn.",
+     "text": "Vạch Đỏ cách bờ năm cây số. Qua khỏi đó thì chạy không kịp về.",
      "x": 50,
      "y": 2
     }
@@ -301,7 +315,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Tim biển vẫn đập.",
+     "text": "Dưới bùn lại có tiếng đập. Tôi gọi nó là tim biển.",
      "x": 50,
      "y": 10
     }
@@ -383,18 +397,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ba năm trước, Hến vá giày cho anh Khơi.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "khoi",
      "type": "say",
-     "text": "Vá gì mà như chữ X vậy?",
+     "text": "Sao vá hình chữ X vậy?",
      "x": 50,
-     "y": 4
+     "y": 13
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Cho khỏi lạc.",
-     "x": 80,
-     "y": 65
+     "text": "Để anh đi đâu em cũng nhận ra dấu giày.",
+     "x": 62,
+     "y": 66
     }
    ],
    "sfx": [],
@@ -425,7 +446,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Giày của anh Khơi.",
+     "text": "Đây là giày của anh Khơi!",
      "x": 50,
      "y": 88
     }
@@ -458,9 +479,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi, anh ruột của Hến. Nước cuốn, ba năm trước.",
+     "text": "Khơi là anh của Hến. Ba năm trước anh bị nước cuốn, cả đảo tin anh đã chết.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Dấu còn mới. Mà lại đi ra ngoài xa.",
+     "x": 38,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -491,7 +519,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Gót kéo lê. Anh đau chân.",
+     "text": "Gót kéo lê… Anh đau chân hả?",
      "x": 50,
      "y": 10
     }
@@ -524,7 +552,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tù và gọi về. Còn ba mươi phút.",
+     "text": "Tiếng tù và trên đảo: ba mươi phút nữa nước lên, ai cũng phải chạy về.",
      "x": 50,
      "y": 98
     }
@@ -565,7 +593,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Từ Vạch Đỏ, chạy ngay thì dư năm phút. Hến đứng lại mất sáu.",
+     "text": "Chạy liền thì vừa kịp. Nhưng Hến còn quỳ nhìn dấu giày thêm sáu phút.",
      "x": 50,
      "y": 2
     }
@@ -594,7 +622,15 @@
    "action_en": "HEN sprints straight toward the viewer across the mud between tilted rusty shipwrecks, scarf flying; her right hand holds one single lantern, her left hand is an empty fist; mud splashing; a towering wall of dark sea water crashes far behind her",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Trễ rồi!",
+     "x": 50,
+     "y": 92
+    }
+   ],
    "sfx": [
     {
      "text": "RẦM",
@@ -728,7 +764,7 @@
     {
      "who": "muc",
      "type": "say",
-     "text": "Dạy em cách đó cũng được.",
+     "text": "Không dạy chạy thì dạy em nhảy vậy đi chị!",
      "x": 65,
      "y": 10
     },
@@ -736,8 +772,8 @@
      "who": "hen",
      "type": "say",
      "text": "Im.",
-     "x": 30,
-     "y": 88
+     "x": 13,
+     "y": 33
     }
    ],
    "sfx": [],
@@ -774,23 +810,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Đèn — người giữ tháp, nuôi Hến ba năm nay",
+     "text": "Ông Đèn — người giữ tháp và thổi tù và, nuôi Hến ba năm nay",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Đèn đầy dầu kìa. Con cảm ơn ông.",
+     "text": "Đêm nào ông cũng đổ đầy dầu đèn cho con. Con cảm ơn ông.",
      "x": 72,
-     "y": 80
+     "y": 18
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Hả? Ăn cháo đi con.",
-     "x": 35,
-     "y": 92
+     "text": "Hả? Dầu nào? Ăn cháo đi con.",
+     "x": 26,
+     "y": 52
     }
    ],
    "sfx": [],
@@ -814,7 +850,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mỗi sáng, nước xoá sạch đáy biển.",
+     "text": "Sáng nào nước lên cũng xoá sạch dấu chân dưới đáy biển.",
      "x": 50,
      "y": 2
     }
@@ -840,14 +876,14 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Vậy dấu đó mới in hồi đêm.",
+     "text": "Dấu chưa bị nước xoá, vậy là mới in đêm qua. Anh Khơi còn sống!",
      "x": 50,
      "y": 9
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đêm nay, tôi qua Vạch.",
+     "text": "Tối nay tôi qua Vạch Đỏ tìm anh.",
      "x": 50,
      "y": 90
     }

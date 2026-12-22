@@ -73,7 +73,7 @@ Cách làm: khung kế cuối im lặng hoặc `gap_after: "long"`, khung cuối
 
 1. **Dễ hiểu trước, hay sau.** Mỗi bong bóng một ý, chủ ngữ rõ, không đảo ngữ. Đọc to mà vấp thì viết lại.
 2. Tối đa khoảng 20 chữ một bong bóng, 3 bong bóng một khung.
-3. **Không giải thích điều hình đã cho thấy.** Lời dẫn ngắn, chỉ để nối cảnh, đổi thời gian, giới thiệu tên.
+3. **Không giải thích điều hình đã cho thấy.** Lời dẫn ngắn, để nối cảnh, đổi thời gian, giới thiệu tên, và giải thích luật lạ của thế giới ngay lần đầu nó xuất hiện (câu đủ chủ ngữ, không bắt người đọc làm toán giờ).
 4. Mỗi nhân vật nói đúng `voice.json` của mình (xưng hô, độ dài câu, tật nói, từ cấm). Hai nhân vật không được nói cùng một giọng.
 5. Thuật ngữ đúng `glossary.json`. Tên riêng lạ phải kèm nghĩa ở lần đầu ("Mộc Điểu, máy bay gỗ của Khoa").
 6. Bước nhảy cảnh (đổi nơi, đổi giờ, thoát nạn) luôn có một câu dẫn nối. Lời dẫn luôn ở ngôi thứ ba (không dùng "lão nương", "ta" trong lời dẫn).
@@ -86,6 +86,7 @@ Cách làm: khung kế cuối im lặng hoặc `gap_after: "long"`, khung cuối
 1. **Logic**: liệt kê lỗ hổng nhân quả, động cơ, thời gian, luật thế giới. Vá bằng thoại trước.
 2. **Dễ hiểu**: chấm và viết lại câu khó.
 3. **Đọc như người mới**: đọc từng khung như người chưa biết gì, ghi mọi chỗ khựng lại. Lượt này tìm ra nhiều lỗi nhất.
+   Người chấm lượt này phải là agent mới, chỉ xem ảnh chụp trang đọc của chương (không dàn ý, không mô tả cảnh), rồi kể lại chuyện. Kể sai hoặc điểm dễ hiểu dưới 8 thì sửa chữ. Người đã đọc cả truyện chấm thì điểm không tính: Chạy Trước Biển từng được 8.2 mà người đọc vẫn không hiểu chương 1.
 
 Prompt cho cả ba lượt có trong `5-cham-diem.md`.
 

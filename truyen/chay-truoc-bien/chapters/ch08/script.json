@@ -1,7 +1,7 @@
 {
  "n": 8,
  "title": "Cháo buổi sáng",
- "hook": "Mai là Hội. Cả đảo sẽ xuống biển.",
+ "hook": "Mai là Hội Cạn. Cả đảo sẽ xuống biển.",
  "panels": [
   {
    "id": "ch08-p01",
@@ -25,7 +25,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 1 đêm. Nước về 3:30.",
+     "text": "Còn 1 đêm tới Hội Cạn. Nước lên lúc 3 giờ 30.",
      "x": 50,
      "y": 2
     }
@@ -123,14 +123,14 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Ông khóc thật.",
+     "text": "Ông khóc thật lòng.",
      "x": 50,
      "y": 9
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Vậy mới sợ.",
+     "text": "Vậy mới đáng sợ.",
      "x": 50,
      "y": 88
     }
@@ -169,7 +169,7 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Con ở đâu ra?",
+     "text": "Cả đêm qua con ở đâu?",
      "x": 32,
      "y": 9
     },
@@ -205,7 +205,15 @@
    "action_en": "an old hand in a mustard-yellow sleeve gives a steaming bowl to a young open palm that is covered with fresh round blisters",
    "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, a fishing net on a hook, smooth blank plank walls",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Tay tôi phồng rộp vì đẩy bánh xe. Ông thấy rồi.",
+     "x": 50,
+     "y": 90
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -265,7 +273,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Không có thư, không ai tin mình.",
+     "text": "Chưa có mấy lá thư của anh thì không ai tin mình.",
      "x": 74,
      "y": 9
     }
@@ -304,7 +312,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Con cảm ơn ông đổ dầu cho con.",
+     "text": "Con cảm ơn ông đêm nào cũng đổ dầu đèn cho con.",
      "x": 34,
      "y": 9
     },
@@ -344,14 +352,14 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Vạch mới khắc. Anh đoán mình cao tới đây.",
+     "text": "Dấu đo này mới khắc. Anh đoán mình cao tới đây.",
      "x": 50,
      "y": 9
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Dư năm phân.",
+     "text": "Anh đoán dư năm phân.",
      "x": 50,
      "y": 88
     }
@@ -456,9 +464,16 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Mua gió không anh? Gió nước chính hiệu!",
+     "text": "Mua gió không anh? Gió biển đóng hũ chính hiệu!",
      "x": 50,
      "y": 9
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tép lo dụ lính gác, cho Hến lẻn vào tháp.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -489,7 +504,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Thư mà còn thì chỉ có thể nằm trên đỉnh tháp.",
+     "text": "Thư của Khơi chỉ có thể nằm trong phòng ông Đèn, trên đỉnh tháp.",
      "x": 50,
      "y": 2
     }
@@ -530,7 +545,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Tích thì leo. Tắc thì im.",
+     "text": "Đồng hồ kêu tích thì leo, cho khỏi ai nghe.",
      "x": 50,
      "y": 9
     }
@@ -701,7 +716,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Chín lá. Ông không đốt.",
+     "text": "Chín lá thư của anh. Ông giấu mà không đốt.",
      "x": 50,
      "y": 88
     }
@@ -734,7 +749,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "“Anh chạy hai chục cây về tới nơi thì em đi mất tiêu. Huề.”",
+     "text": "“Anh chạy hai chục cây số về tới nhà thì em đi mất tiêu. Uổng ghê.”",
      "x": 50,
      "y": 2
     },
@@ -774,7 +789,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "“Nhà mình còn cái chén mẻ. Anh mừng muốn xỉu.”",
+     "text": "“Nhà mình còn cái chén mẻ hồi nhỏ. Anh mừng muốn xỉu.”",
      "x": 50,
      "y": 2
     },
@@ -814,7 +829,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "“Anh đi lùi qua dải bùn. Tụi nó không biết đâu.”",
+     "text": "“Anh đi lùi qua dải bùn để Đội Vạch khỏi biết anh về.”",
      "x": 50,
      "y": 2
     },
@@ -861,7 +876,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "“Bánh xe sắp gãy. Đêm Hội đừng cho ai xuống.”",
+     "text": "“Bánh xe sắp gãy. Đêm Hội đừng cho ai xuống biển.”",
      "x": 50,
      "y": 98
     }

@@ -44,4 +44,4 @@ Vẽ bằng model trên máy Mac (`tools/ve-anh/ve-may.sh`), không dùng Codex.
 ## Việc còn dở
 - Vẽ tiếp: `TRUYEN=chay-truoc-bien caffeinate -is bash tools/ve-anh/ve-may.sh 2 3 4 5 6 7 8 9 10 11 12 13 14` (khung đã có được bỏ qua). Khung còn thiếu: `node tools/ve-anh/con-thieu.mjs`.
 - Nơi chốn đã có ảnh mẫu: `places/thap.png` (hải đăng), `places/cua.png` (hang bánh xe). Xưởng chỉ 5 khung nên không làm.
-- Vẽ xong: soát từng chương, sửa vị trí bong bóng, bìa `ref/bia.png`, chân dung `characters/<id>/portrait.png`, nén, chấm, bỏ `draft`.
+- Đăng dần từng chương: `ra` trong `src/data/chay-truoc-bien.json` là số chương đang mở. Xong một chương thì soát tranh, chấm (`cham-anh.mjs`), nén, tăng `ra`, `npm run build`, push, `npm run deploy`. Đủ 14 chương thì bỏ `ra`, `status` thành "Trọn bộ".
