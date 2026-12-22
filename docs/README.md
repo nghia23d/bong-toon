@@ -6,11 +6,12 @@
 
 `<truyện>` = gốc repo với Gió Ngược, `truyen/<slug>/` với mọi truyện khác. Thẻ truyện là file khác, ở `docs/truyen/<slug>.md`.
 
-Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev` để thấy cả truyện nháp). Đẩy `main` không làm web đổi, phải `npm run deploy`.
+Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev` để thấy cả truyện nháp và chương chưa đăng). Đẩy `main` không làm web đổi, phải `npm run deploy`; chạy `git pull` trước, kẻo đè mất bài vừa sửa qua Pages CMS.
 
 | Việc | Đọc | Sửa ở | Lệnh |
 | --- | --- | --- | --- |
 | Làm **truyện mới** | `quy-trinh/1-truyen-moi.md` → một gói trong `the-loai/` → `quy-trinh/2-kich-ban.md` | `docs/truyen/<slug>.md`, `truyen/<slug>/` | theo file 1 |
+| Viết **chương mới** cho truyện đang có | `docs/truyen/<slug>.md`, `<truyện>/story/outline.md` → `quy-trinh/2-kich-ban.md` | `<truyện>/chapters/chXX/script.json` | `npm run check`, rồi lần lượt các dòng Chấm, Vẽ, Người lạ đọc thử, Đăng thêm chương bên dưới |
 | Sửa **lời thoại, vị trí bong bóng, kịch bản** | `docs/truyen/<slug>.md` → `quy-trinh/2-kich-ban.md` | `<truyện>/chapters/chXX/script.json` (`text`, `x`, `y` tính theo % khung) | `npm run check`, xem bằng `npm run dev`, commit, `npm run deploy` |
 | **Vẽ, vẽ lại** khung bằng Codex | `quy-trinh/3-ve-anh.md` phần A | `<truyện>/chapters/`, `characters/` | `CHI=<slug> XEM=0 DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` |
 | **Vẽ, vẽ lại** khung bằng máy Mac (Chạy Trước Biển) | `quy-trinh/3-ve-anh.md` phần B | như trên | `TRUYEN=<slug> bash tools/ve-anh/ve-may.sh <chương>` rồi `TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs` |
@@ -18,7 +19,7 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 | **Người lạ đọc thử** một chương (bắt buộc trước khi đăng) | `quy-trinh/5-cham-diem.md` mục ĐỌC THỬ | `<truyện>/story/da-ke.json` | `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs <chương>` |
 | **Đăng thêm chương** của truyện đang ra | thẻ truyện, `quy-trinh/5-cham-diem.md` | `ra` và `updated` trong `src/data/<slug>.json`; đủ chương thì bỏ `ra`, `status` thành "Trọn bộ" | `TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs`, `npm run build`, commit, push, `npm run deploy` |
 | **Giao diện web**, ẩn / hiện truyện, chống copy | `quy-trinh/4-web.md` | `src/` | `npm run build`, `npm run deploy` |
-| Deploy khi agent khác đang sửa dở | `quy-trinh/4-web.md` | commit phần mình trước | `bash scripts/deploy-sach.sh` |
+| Deploy khi agent khác đang sửa dở | `quy-trinh/0-phan-vai.md` | commit phần mình trước | `bash scripts/deploy-sach.sh` |
 | Chia việc cho nhiều AI | `quy-trinh/0-phan-vai.md` | | |
 | Thêm **thể loại** mới | `the-loai/README.md` | `the-loai/<gói>.md` + `tools/ve-anh/goi/<gói>.mjs` | |
 | Tránh lỗi cũ, gu của Nghĩa | `bai-hoc.md` | | |
@@ -52,7 +53,8 @@ world.json, glossary.json, characters/, story/, chapters/, style/   Cùng bộ f
 public/truyen/<slug>/    Ảnh đã nén cho web. public/assets/: logo, ảnh chia sẻ.
 src/                     Mã web. Thông tin truyện hiện trên web: src/data/<slug>.json.
 tools/kiem-tra.mjs       npm run check. tools/web/: ảnh nhỏ cho web.
-tools/ve-anh/            Vẽ, nén, chấm ảnh. goi/ = gói thể loại bản máy đọc.
+tools/ve-anh/            Vẽ, nén, chấm ảnh. goi/ = gói thể loại bản máy đọc, ref/ = logo và bìa mẫu.
+                         out/, log/, mau-net/, mau-ui/ là đồ tạm, không lên git.
 worker/, .pages.yml      Bộ đếm lượt xem riêng (chưa bật) và cấu hình Pages CMS.
 scripts/                 deploy.sh, deploy-sach.sh.
 logs/                    Nhật ký vẽ, điểm chấm từng vòng (cham-<slug>/), credit (cost.csv, token.csv). Không cần đọc.

@@ -24,7 +24,7 @@
 | 4 | Kịch bản từng chương | `chapters/chXX/script.json` | Ba lượt rà chữ (`2-kich-ban.md`), chấm đạt (`5-cham-diem.md`). **Rà chữ trước khi vẽ**: sửa thoại miễn phí, sửa cảnh tốn ảnh. |
 | 5 | Vẽ chương 1, chọn ảnh chuẩn nét | `chapters/ch01/out/`, `style/anchor-A…E.png` | Chủ dự án xem chương 1 trước khi vẽ tiếp. |
 | 6 | Vẽ các chương còn lại | `3-ve-anh.md`: Codex (phần A) hoặc máy Mac (phần B) | Xem tờ tổng hợp mọi khung sau mỗi chương; khung lệch thì xóa và vẽ lại. |
-| 7 | Đưa lên web | `src/data/<slug>.json` (`draft`, `ra`: xem `4-web.md`), `npm run build`, `npm run deploy` | Xem `4-web.md`: chụp 390 và 1440, không tràn, không đè chữ. |
+| 7 | Đưa lên web | `src/data/<slug>.json` (`draft`, `ra`: xem `4-web.md`), bìa và chân dung (`ve-bia.mjs`), `story/da-ke.json` cho đọc thử, thêm dòng ở bảng "Truyện đang có" của `docs/README.md` và ở `README.md`; `npm run build`, `npm run deploy` | Xem `4-web.md`: chụp 390 và 1440, không tràn, không đè chữ. |
 | 8 | Chấm cuối + báo cáo | | Đạt theo bảng ngưỡng ở `5-cham-diem.md`; nhân vật và bối cảnh phải ổn mới duyệt vẽ. Chuẩn mẫu: Gió Ngược (Nghĩa đã ưng), truyện mới không được kém hơn. Cập nhật `docs/truyen/<slug>.md` và `bai-hoc.md`. |
 
 Điểm DỪNG xin duyệt: sau bước 1, sau bước 3, sau chương 1 (bước 5). **Chủ dự án giao việc buổi tối / nói "làm full" / "tự quyết" thì không dừng: làm trọn gói chữ + ảnh + soát + deploy, sáng gửi báo cáo** (ghi rõ các quyết định đã tự chọn). Truyện phải mạch lạc, logic; mỗi chương có móc cuối (`2-kich-ban.md`).

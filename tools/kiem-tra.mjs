@@ -1,5 +1,5 @@
 // Kiểm tra nhất quán chữ trước khi build/deploy. Chạy: node tools/kiem-tra.mjs  (lỗi thì thoát mã 1)
-// 1) từ cấm trong glossary._cam ở lời thoại + src/data/<truyện>.js · 2) người nói có trong characters/ hoặc danh sách vai phụ
+// 1) từ cấm trong glossary._cam ở lời thoại + src/data/<truyện>.json · 2) người nói có trong characters/ hoặc danh sách vai phụ
 // 3) bong bóng ≤ 20 chữ, khung ≤ 3 bong bóng · 4) cast trên web (src/data/<slug>.json) có characters/<id>/bible.json
 // 5) script.json đúng khuôn (sửa bằng Pages CMS có thể làm hỏng: thiếu mảng, reuse rỗng, loại bong bóng lạ)
 import { readFileSync, readdirSync, existsSync } from 'node:fs';

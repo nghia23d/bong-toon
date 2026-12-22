@@ -50,10 +50,10 @@ astro.config.mjs               Gắn base path, sitemap (bỏ /404, /tu-truyen, 
 | `status` | `Đang ra` / `Trọn bộ` / `Sắp ra`. |
 | `origin` | Xuất xứ: `Việt Nam` cho truyện gốc; `Hàn Quốc`, `Trung Quốc`, `Nhật Bản`. |
 | `author`, `art`, `published`, `updated` | Tác giả, ghi chú tranh, ngày ra mắt, ngày cập nhật (`YYYY-MM-DD`, sắp xếp "Mới cập nhật"). |
-| `featured` | `true` = Đề cử ở trang chủ (lấy truyện đầu tiên có cờ này). |
-| `docThu` | (tùy chọn) số thứ tự khung ở chương 1 dùng cho khối "Đọc thử" trang chủ: khung đẹp, có đúng một câu thoại dài ở nửa trên. Không ghi thì web tự chọn khung gần giữa chương. |
+| `featured` | `true` = Đề cử ở trang chủ (lấy truyện đầu tiên có cờ này, nên bật ở truyện mới thì tắt ở truyện cũ). |
+| `docThu` | (tùy chọn) số thứ tự khung ở chương 1 dùng cho khối "Đọc thử" trang chủ (khối này tự lấy truyện mới cập nhật nhất không phải Đề cử; trường này chỉ chọn khung): khung đẹp, có đúng một câu thoại dài ở nửa trên. Không ghi thì web tự chọn khung gần giữa chương. |
 | `draft` | `true` = chưa hiện lên web. Chỉ ẩn trang: ảnh trong `public/truyen/<slug>/` vẫn được đẩy lên. |
-| `ra` | `N` = chỉ hiện chương 1..N, cuối chương N báo "đang vẽ". Dùng cho truyện đang vẽ dở. |
+| `ra` | `N` = chỉ hiện chương 1..N, cuối chương N báo "đang vẽ". Dùng cho truyện đang vẽ dở. Xem các chương sau N: `DRAFT=1 npm run dev`. |
 | `khe` | (tùy chọn) màu `#RRGGBB` tô khe giữa các khung trên trang đọc, cho truyện toàn cảnh đêm (khe trắng làm chói mắt). Đầu và cuối chương vẫn theo giao diện sáng / tối. |
 | `accent`, `font` | Màu riêng `#RRGGBB` và kiểu chữ tên truyện (`""` mặc định, `"serif"` có chân). Chỉ dùng trong trang truyện và trang đọc. |
 | `cast[]` | `id` (trùng `characters/<id>`), `name`, `role` ("vai, NN tuổi"), `color`, `tags`, `look`, `about`, `story`, `voice`. `look` viết từ `bible.json`. |
@@ -81,7 +81,7 @@ Lựa chọn của `status`, `origin`, `age` nằm trong `FILTERS` (`src/config.
 
 ## Sửa nội dung bằng Pages CMS
 
-Vào https://app.pagescms.org, đăng nhập GitHub, chọn repo. Sửa được: thông tin + nhân vật (`src/data/*.json`), lời thoại / loại / vị trí bong bóng / SFX / khoảng nghỉ từng khung (`script.json`), thuật ngữ (`glossary.json`, sửa thẳng JSON). Mỗi lần lưu là một commit; kéo về máy rồi `npm run build` (tự kiểm cả khuôn kịch bản, phòng khi CMS ghi hỏng) và `npm run deploy`. Chương mới tạo bằng tay theo `2-kich-ban.md`, không tạo qua CMS.
+Vào https://app.pagescms.org, đăng nhập GitHub, chọn repo. Sửa được: thông tin + nhân vật (`src/data/*.json`), lời thoại / loại / vị trí bong bóng / SFX / khoảng nghỉ từng khung (`script.json`), thuật ngữ của Gió Ngược (`glossary.json` ở gốc repo, sửa thẳng JSON). Mỗi lần lưu là một commit; kéo về máy rồi `npm run build` (tự kiểm cả khuôn kịch bản, phòng khi CMS ghi hỏng) và `npm run deploy`. Chương mới tạo bằng tay theo `2-kich-ban.md`, không tạo qua CMS.
 
 ## Chống copy / crawl (không hại SEO)
 

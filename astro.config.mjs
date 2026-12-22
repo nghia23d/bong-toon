@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE } from './src/config.mjs';
 
-// SITE_URL / BASE_PATH do GitHub Actions truyền vào khi deploy lên GitHub Pages (web nằm trong thư mục con).
+// SITE_URL / BASE_PATH do scripts/deploy.sh truyền vào khi deploy lên GitHub Pages (web nằm trong thư mục con).
 // Khi dùng tên miền riêng hoặc Cloudflare Pages thì không cần đặt, web chạy ở gốc "/".
 const base = process.env.BASE_PATH || '/';
 

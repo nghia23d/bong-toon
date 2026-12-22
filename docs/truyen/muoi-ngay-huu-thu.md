@@ -1,5 +1,5 @@
 # Mười Ngày Hưu Thư (`muoi-ngay-huu-thu`)
-Thể loại: ngôn tình cổ trang, bí ẩn, có cú lật · Gói văn phong: `docs/the-loai/ngon-tinh-co-trang.md` · Độ tuổi: 13+ · Trạng thái: vẽ 204/208 khung, web hiện chương 1–5 (`ra: 5` trong `src/data/muoi-ngay-huu-thu.json`).
+Thể loại: ngôn tình cổ trang, bí ẩn, có cú lật · Gói văn phong: `docs/the-loai/ngon-tinh-co-trang.md` · Độ tuổi: 13+ · Trạng thái: còn thiếu vài khung (xem `node tools/ve-anh/con-thieu.mjs`), web hiện chương 1–5 (`ra: 5` trong `src/data/muoi-ngay-huu-thu.json`).
 
 ## Một câu
 Trong tiệc mừng một năm thành thân, thợ bồi tranh Khúc Tiên sắp bị giải về phủ Kinh Triệu tra hỏi vì bức tranh vua ban nàng vừa bồi bị tuyên là giả; chồng nàng, phán quan Bùi Diễn, viết hưu thư ngay giữa tiệc. Luật cho nàng mười ngày, và nàng đi tìm bức thật theo chỉ dẫn của người bạn thư "Nhạn", người hóa ra chính là kẻ dựng bẫy.
