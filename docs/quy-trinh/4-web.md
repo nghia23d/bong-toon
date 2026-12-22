@@ -58,7 +58,7 @@ Lựa chọn của `status`, `origin`, `age` nằm trong `FILTERS` (`src/config.
 
 ## Trang chủ: bức tường tranh, bìa bay
 
-- Bức tường tranh: ảnh đại diện từng chương (`chapThumb`, ảnh nhỏ), xen kẽ các truyện, tối đa 18 khung chia 3 cột; mỗi cột in hai lần để trôi lặp liền mạch (bản sao `aria-hidden`, `tabindex=-1`). Bấm khung là mở chương ở `#k<số khung>`. Trôi dọc ở PC, thành hai băng ngang ở ≤ 900px. Dừng khi rê chuột, khi Tab vào, khi bấm nút "Dừng tranh trôi" (nhớ ở `bt:tuong`), khi cuộn khỏi màn hình; giảm chuyển động thì đứng yên và cuộn được.
+- Bức tường tranh: ảnh đại diện từng chương (`chapThumb`, ảnh nhỏ), xen kẽ các truyện, tối đa 18 khung chia 3 cột; mỗi cột in hai lần để trôi lặp liền mạch (bản sao `aria-hidden`, `tabindex=-1`). Bấm khung là mở trang giới thiệu truyện (Nghĩa chốt 22/12, không vào thẳng chương). Trôi dọc ở PC, thành hai băng ngang ở ≤ 900px. Không có nút dừng (Nghĩa bỏ 22/12); dừng khi rê chuột, khi Tab vào, khi cuộn khỏi màn hình; giảm chuyển động thì đứng yên và cuộn được.
 - Bìa bay (View Transitions giữa hai trang): link có `data-vt="<slug>"`, ảnh bìa trong thẻ có `data-vt-cover` (hoặc nằm trong khối `data-vt-box`). app.js chỉ gắn `view-transition-name: bia` cho đúng ảnh vừa bấm, vì tên phải là duy nhất trên trang; trang truyện có sẵn tên đó ở `.story-cover` và `<link rel="expect" href="#bia" blocking="render">`. Thêm thẻ truyện mới thì dùng `StoryCard.astro` là có sẵn.
 - Tránh: đặt thuộc tính `data-chaps` lên phần tử khác ngoài danh sách chương (stats.js coi đó là danh sách chương và gửi yêu cầu đếm thừa).
 

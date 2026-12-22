@@ -94,14 +94,9 @@ addEventListener('click', (e) => {
 });
 addEventListener('pageshow', vtOff);
 
-// Bức tường tranh (trang chủ): nút dừng / cho trôi, nhớ lựa chọn; tự dừng khi cuộn khỏi màn hình cho đỡ tốn pin
+// Bức tường tranh (trang chủ): tự dừng khi cuộn khỏi màn hình cho đỡ tốn pin (rê chuột / Tab vào cũng dừng, xem global.css)
 const wall = $('[data-wall]');
 if (wall) {
-  const btn = $('[data-wall-btn]', wall), label = $('span', btn);
-  const set = (p) => { wall.classList.toggle('is-paused', p); label.textContent = p ? 'Cho tranh trôi tiếp' : 'Dừng tranh trôi'; };
-  let p = false; try { p = localStorage.getItem('bt:tuong') === 'dung'; } catch (e) {}
-  set(p);
-  btn.addEventListener('click', () => { p = !p; set(p); keep('bt:tuong', p ? 'dung' : 'troi'); });
   new IntersectionObserver(([en]) => wall.classList.toggle('is-off', !en.isIntersecting)).observe(wall);
   // Dùng phím Tab: khung đang chọn có thể nằm ngoài vùng nhìn, kéo cột tới cho thấy rõ; rời tường thì cột trôi lại như cũ
   const cols = $$('.wall-col', wall), box = $('.wall-in', wall);

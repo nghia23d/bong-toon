@@ -1,6 +1,6 @@
 ---
 // Trang chủ của nền tảng: lời chào theo giờ + khẩu hiệu + ô tìm, bên cạnh là bức tường tranh trôi chậm (khung thật của các truyện,
-// bấm là đọc từ đúng khung đó). Rồi Đọc tiếp (lịch sử trên máy), Đề cử, Theo thể loại, Đọc thử, Tất cả truyện. Tự dài ra theo số truyện.
+// bấm là mở trang giới thiệu truyện đó). Rồi Đọc tiếp (lịch sử trên máy), Đề cử, Theo thể loại, Đọc thử, Tất cả truyện. Tự dài ra theo số truyện.
 import Base from '../layouts/Base.astro';
 import StoryCard from '../components/StoryCard.astro';
 import Rail from '../components/Rail.astro';
@@ -45,24 +45,17 @@ const accent = (s) => (/^#[0-9a-f]{6}$/i.test(s.accent || '') ? `--acc:${s.accen
       </div>
 
       {cols.length > 0 && <div class="wall" data-wall>
-        <h2 class="sr" id="wall-h">Khung tranh từ các truyện, bấm để đọc từ khung đó</h2>
+        <h2 class="sr" id="wall-h">Khung tranh từ các truyện, bấm để xem giới thiệu truyện</h2>
         <div class="wall-in" role="group" aria-labelledby="wall-h">
           {cols.map((col, j) => <ul class="wall-col">
             {[...col, ...col].map((x, i) => { const dup = i >= col.length; return (
-              <li aria-hidden={dup ? 'true' : undefined} style={accent(x.s)}><a href={`${chapUrl(x.s.slug, x.c.n)}#k${x.t.k}`} tabindex={dup ? '-1' : undefined} aria-label={dup ? undefined : `Đọc ${x.s.title}, chương ${x.c.n}: ${x.c.title}, từ khung này`}>
+              <li aria-hidden={dup ? 'true' : undefined} style={accent(x.s)}><a href={storyUrl(x.s.slug)} tabindex={dup ? '-1' : undefined} aria-label={dup ? undefined : `Xem truyện ${x.s.title}`}>
                 <img src={x.t.src} alt="" width={x.t.w} height={x.t.h} loading={dup || j === 2 ? 'lazy' : undefined} decoding="async" fetchpriority={i < 2 && j < 2 ? undefined : 'low'}>
-                <span class="wall-cap" aria-hidden="true">{x.s.title}<small>Chương {x.c.n}: {x.c.title}</small></span>
+                <span class="wall-cap" aria-hidden="true">{x.s.title}<small>{x.s.genres.join(', ')}</small></span>
               </a></li>); })}
           </ul>)}
         </div>
-        <div class="wall-bar">
-          <p>Bấm vào một khung để đọc từ đúng khung đó.</p>
-          <button class="wall-btn" type="button" data-wall-btn>
-            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
-            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
-            <span>Dừng tranh trôi</span>
-          </button>
-        </div>
+        <p class="wall-bar">Bấm vào một khung để xem giới thiệu truyện đó.</p>
       </div>}
     </div>
   </section>
