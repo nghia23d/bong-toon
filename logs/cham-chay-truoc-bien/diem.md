@@ -88,3 +88,9 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Người đọc lạ, hai người đọc cùng một bản (dễ hiểu / thoại / tranh / muốn đọc tiếp): 5.5 / 7.5 / 6.5 / 8 · **5.5 / 7 / 6 / 7.5**. Đọc trước khi sửa chữ và tranh, chưa thử lại.
 - Đã sửa theo người đọc: lời dẫn đầu chương nói rõ vì sao phải chạy bằng gió, khung 04 thấy rõ tay bà Cân nắm tay Tép, khung 18 bước giữa hai chiếc xe trượt (trước nhìn như hai chiếc thuyền), khung 24 hai vợ chồng ngồi tựa nhau trên xe gãy, chữ ở 16, 17, 19, 20, 22, 23 và câu cuối chương nói rõ ai làm gì → đăng.
 - Còn yếu: khung 22 Kình cầm đèn trong lúc quăng thằng Lượm.
+
+## Chương 14 · 24/12 (chương cuối)
+- Tranh lượt 1: **NQ 8.3, chung 7.4** (NQ và mức chung đều dưới ngưỡng 8,5 / 8). Sau đó thay khung 03, 07, 22, 24, không chấm lại.
+- Người đọc lạ (dễ hiểu / thoại / tranh / muốn đọc tiếp): lượt 1 người thứ nhất 4.5 / 6 / 6.5 / 5. Sửa chữ xong, hai người mới: **7.5 / 8.5 / 6.5 / 4** · **6.5 / 7.5 / 6.5 / 5** (điểm cuối thấp vì truyện đã khép, web lúc đó còn báo có chương 15).
+- Đã sửa theo người đọc: bong bóng trống bị tưởng là web lỗi, giờ là chữ nhòe (`nhoe`); lời dẫn nói rõ xe mất là xe chị Kình, Khơi còn sống; câu "trả bảy phút" viết lại; câu hỏi của bác Nhơn nhắc lại nguyên văn từ chương 7 → đăng.
+- Còn yếu: khung 10 châm dầu vào hũ tròn chứ không phải cây đèn, khung 25 chỉ thấy bốn bàn tay chứ chưa thấy cả đảo, khung 27 Hến nhắm mắt. Sẽ vẽ lại.

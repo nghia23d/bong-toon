@@ -8,7 +8,7 @@ const pad = (n) => String(n).padStart(2, '0');
 const GAP = { short: 8, mid: 40, long: 150 }; // khoảng nghỉ trước khung, px ở bề rộng 800
 const BB = { say: 'say', shout: 'shout', yell: 'shout', inner: 'inner', narr: 'narr', sms: 'sms', card: 'card' };
 // Chuyển khung từ script.json sang dạng trang đọc dùng: c = id nhân vật, b = [loại, x, y, chữ], sfx, gap, reuse
-const toPanel = (p, i) => ({ id: p.id, c: p.cast.map((x) => x.id), b: p.dialogue.map((d) => [BB[d.type] + (d.type === 'card' && !d.who ? '0' : ''), d.x, d.y, d.text, d.off || (d.type === 'inner' && !p.cast.some((x) => x.id === d.who)), ...(d.nhap ? [1] : [])]), sfx: p.sfx[0] ? [p.sfx[0].text, p.sfx[0].x, p.sfx[0].y, p.sfx[0].rotate, p.sfx[0].size] : null, gap: GAP[p.gap_after] ?? 40, mood: p.mood, reuse: p.reuse?.from ? { ch: +(p.reuse.from.match(/ch(\d+)/)?.[1] || 0), id: p.reuse.from, crop: p.reuse.crop } : null,
+const toPanel = (p, i) => ({ id: p.id, c: p.cast.map((x) => x.id), b: p.dialogue.map((d) => [BB[d.type] + (d.type === 'card' && !d.who ? '0' : ''), d.x, d.y, d.text, d.off || (d.type === 'inner' && !p.cast.some((x) => x.id === d.who)), ...(d.nhap ? [1] : d.nhoe ? [2] : [])]), sfx: p.sfx[0] ? [p.sfx[0].text, p.sfx[0].x, p.sfx[0].y, p.sfx[0].rotate, p.sfx[0].size] : null, gap: GAP[p.gap_after] ?? 40, mood: p.mood, reuse: p.reuse?.from ? { ch: +(p.reuse.from.match(/ch(\d+)/)?.[1] || 0), id: p.reuse.from, crop: p.reuse.crop } : null,
   im: p.reuse ? null : p.image || pad(i + 1) }); // im = tên file ảnh của khung (trường image; chưa có thì theo số thứ tự). reuse.from = id khung nguồn (chương này hoặc chương khác)
 const chaptersOf = (slug) => {
   const dir = slug === ROOT ? 'chapters' : `truyen/${slug}/chapters`;

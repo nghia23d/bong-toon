@@ -21,7 +21,7 @@ Chủ đề: ai cũng thấy có gì đó sai, không ai hỏi, vì hỏi thì p
 1. **Biển là đồng hồ.** Mỗi chương mở bằng một thẻ: "Còn 7 đêm. Nước về 4:50." Số cứ nhỏ dần.
 2. **Tim biển.** Hến áp tai xuống đáy biển nghe "THÌNH… THÌNH…". Đó là tiếng chân người đẩy bánh xe.
 3. **Trò chơi tù và** của con nít đảo: "Tù và kêu thì chạy, tù và tắt thì đứng!" Gieo như trò hài ở ch2, ch11 cả đảo chơi thật để sống.
-4. **Truyện mất tiếng.** Từ cuối ch11, mọi cảnh theo mắt Hến không còn chữ tiếng động, lời người khác là bong bóng trống.
+4. **Truyện mất tiếng.** Từ cuối ch11, mọi cảnh theo mắt Hến không còn chữ tiếng động, lời người khác là chữ nhòe (không để bong bóng trống).
 5. **Dậm ba cái.** "Dậm ba cái là anh về." Gieo ở ch2, trả ở khung gần cuối.
 
 ## Luật (chỉ bốn luật lên trang, mỗi luật một câu)

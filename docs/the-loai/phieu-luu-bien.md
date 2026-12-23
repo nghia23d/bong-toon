@@ -34,4 +34,4 @@ A đêm xanh một đèn cam · B sáng, hài · C trong nhà ấm · D cảnh r
 Avoid: any text, letters, numbers, watermark, photorealism, 3D render look, glossy skin, cluttered background, extra limbs, gore, nudity.
 
 ## 7. SFX và giới hạn
-THÌNH (tim biển) · TÙ… TÙ… · RẦM · RẮC · ÀO · TÍCH. Từ cuối chương 11, cảnh theo mắt Hến không có SFX, lời người khác là bong bóng trống (`text: ""`). Không máu me, không cảnh chết đuối cận mặt.
+THÌNH (tim biển) · TÙ… TÙ… · RẦM · RẮC · ÀO · TÍCH. Từ cuối chương 11, cảnh theo mắt Hến không có SFX, lời người khác là chữ nhòe (`"nhoe": true`). Không máu me, không cảnh chết đuối cận mặt.
