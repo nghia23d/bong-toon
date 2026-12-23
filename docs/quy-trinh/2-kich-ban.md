@@ -66,6 +66,7 @@ Cách làm: khung kế cuối im lặng hoặc `gap_after: "long"`, khung cuối
 - `text: ""` = **bong bóng trống**: nhân vật đang theo dõi không nghe thấy lời này (Chạy Trước Biển chương 14).
 - `x`, `y`: theo % khung. **`x` = vị trí ngang của người nói trong tranh** (đuôi bong bóng chỉ vào đó; web tự dịch thân bong bóng cho vừa khung). Viết trước khi vẽ thì chỉ là ước lượng: vẽ xong phải đối chiếu tranh và sửa lại. Bong bóng đặt ở dải trên (y ≈ 8–20) hoặc dải dưới (y ≈ 80–92); `narr` đặt y = 2 hoặc 98. Câu cùng hàng bị đè thì web tự tách (`src/scripts/bubbles.js`), nhưng vẫn nên đặt so le.
 - `gap_after`: `short` cùng cảnh · `mid` đổi góc · `long` thời gian trôi / chuyển cảnh.
+- `ne` (tùy chọn): `[trái, trên, rộng, cao]` theo %, vùng có chi tiết quan trọng mà dấu chìm không được đè lên.
 - `image`: tên file ảnh của khung (`"05"` → `out/05.png`, web `05.webp`); khung reuse để `null`. Khung chèn thêm sau này lấy id + chữ cái (`ch01-p05a`, image `"05a"`), nên chèn khung không làm lệch ảnh cũ.
 - `reuse`: `{ "from": "ch01-p05", "crop": [x, y, w, h] }` theo %, không vẽ ảnh mới. `from` được trỏ sang **chương trước** nhưng phải là khung có ảnh vẽ thật (không trỏ vào một khung reuse khác).
 - Prompt vẽ được ghép tự động từ các trường này. **Không ai viết prompt vẽ tay.**

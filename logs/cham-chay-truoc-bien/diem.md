@@ -46,3 +46,9 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Người đọc lạ, lượt 1 đến 3 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 7.5 / 8 / 7 / 8.5 · 7.5 / 8 / 7 / 8.5 · **7 / 8 / 7 / 8.5**. Lượt nào cũng kể lại đúng cả chương.
 - Đã sửa theo người đọc: cửa đá hé sáng lúc đang đẩy và dập lại lúc buông, mũi tên từ dấu giày về hải đăng, lời dẫn nói rõ cách bánh xe chạy và chỗ Hến kẹt lại, câu "Mà đêm nào cô cũng không có nhà", bong bóng người ngoài khung có đuôi quay ra mép, bỏ cánh tay thừa của chú Bảy, bỏ ngọn lửa trong ống khói đèn đã tháo → đăng.
 - Còn yếu: cảnh nước trở lại vẽ thành cột nước phụt từ hố, chưa thấy biển dâng; cái lò ở góc nhà đổi kiểu giữa khung 23 và 24.
+
+## Chương 7 · 23/12
+- Tranh lượt 1: NQ 8.8, chung 7.9. Lượt 2 (12 khung sửa và khung có tên trên vách): **NQ 8.8, chung 8.2** (đạt).
+- Người đọc lạ, lượt 1 và 2 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 7 / 8 / 7 / 9 · **7.5 / 8 / 7 / 8.5**. Lượt nào cũng kể lại đúng cả chương. Sau lượt 2 sửa 7 câu bị nhắc và khung 21, không đọc thử lại (Nghĩa cần máy) → đăng.
+- Đã sửa theo người đọc: hai người đứng cạnh nhau sau một thanh đẩy (13, 14, 16), đế giày chữ X vẽ lại thành bước chân thật (22), khung "năm mét" có đủ xe, đá, hai anh em (24), dấu ủng của Hến dẫn về hải đăng (28), thẻ tên nhắc lại cho Nhâm, Út Lượm, bác Nhơn, chú Bảy.
+- Còn yếu: vết nứt vẽ trên mặt bánh đá chứ không thấy trục, cột ở sân đình có thanh ngang (khác ảnh mẫu `places/san-dinh.png`), tấm ván sau lưng Khơi ở khung 24.

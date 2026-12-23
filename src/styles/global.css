@@ -366,6 +366,7 @@ html.vt-theme .story-cover{view-transition-name:none}
   .rate-pick:where(:has(label:nth-child(5):hover)) label:nth-child(-n+5) svg{fill:#FFD66B}
 }
 .rate-msg{min-height:1.4em;color:var(--ink2);font-size:14px;font-weight:600}
+.rate .rate-msg{min-height:0} /* trang truyện: không chừa dòng trống giữa hàng sao và câu mời */
 /* Danh sách chương: thẻ dọc như một khung truyện (hàng cuối thiếu ô thì căn giữa cho đều hai bên) */
 .chaps{--n:6;--g:16px;display:flex;flex-wrap:wrap;gap:22px var(--g)}
 .chaps>li{width:calc((100% - (var(--n) - 1) * var(--g)) / var(--n))}
