@@ -30,7 +30,7 @@ for (const n of chs) {
 // ảnh mẫu đồ vật/bối cảnh còn thiếu (chỉ những cái ve-vat.mjs sẽ vẽ: địa điểm ≥ 2 chương, ≥ 4 khung)
 for (const l of execFileSync('node', ['tools/ve-anh/ve-vat.mjs'], { env: { ...process.env, LO: '999' }, encoding: 'utf8' }).split('\n')) { const m = l.match(/^- (PROP SHEET|PLACE REFERENCE) → (\S+):/); if (m) nhac.push(m[2]); }
 // nhân vật có TÊN viết hoa trong action_en (vd "MANH, a stocky guard...") xuất hiện ở ≥ 2 chương mà không có hồ sơ → mỗi chương AI vẽ một người khác
-{ const biet = new Set(Object.values(BIBLE).flatMap((b) => b.appearance_en.split(' is ')[0].match(/\b[A-Z]{3,}\b/g) || []));
+{ const biet = new Set(['LEFT', 'RIGHT'].concat(Object.values(BIBLE).flatMap((b) => b.appearance_en.split(' is ')[0].match(/\b[A-Z]{3,}\b/g) || [])));
   const o = {}; for (const c of readdirSync(`${R}/chapters`).filter((c) => /^ch\d+$/.test(c))) { const f = `${RR}chapters/${c}/script.json`; if (!existsSync(f)) continue;
     for (const p of JSON.parse(readFileSync(f, 'utf8')).panels) for (const m of p.action_en.matchAll(/\b([A-Z]{3,}(?: [A-Z]{3,})?)(?:'S)?, an? /g)) if (!m[1].split(' ').some((w) => biet.has(w))) (o[m[1]] ||= new Set()).add(c); }
   for (const [nm, s] of Object.entries(o)) if (s.size >= 2) loi.push(`nhân vật "${nm}" có ở ${s.size} chương (${[...s].join(',')}) mà chưa có hồ sơ characters/<id>/bible.json → tạo hồ sơ + thêm vào cast`); }

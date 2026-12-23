@@ -1,11 +1,11 @@
 // Vẽ bản mẫu ĐỒ VẬT (<R>/props/<id>.png) và ẢNH MẪU BỐI CẢNH (<R>/places/<id>.png) còn thiếu, mỗi phiên tối đa LO tấm (mặc định 3).
 // Chạy lặp tới khi đủ: TRUYEN=<slug> bash tools/ve-anh/ve-vat.sh
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
-import { STYLE, PROPS, WORLD, R, ROLE } from './khoi.mjs';
+import { STYLE, PROPS, WORLD, R, ROLE, placeOf } from './khoi.mjs';
 const P = R === '.' ? '' : R + '/';
 // địa điểm cần ảnh mẫu: ≥ 2 chương và ≥ 4 khung; cảnh đêm gộp vào cảnh ngày cùng tên
 const dem = {}; for (const c of readdirSync(`${R}/chapters`)) { const f = `${R}/chapters/${c}/script.json`; if (!existsSync(f)) continue;
-  for (const p of JSON.parse(readFileSync(f, 'utf8')).panels) { const x = (WORLD.places || []).find((x) => x.visual_en && (p.background_en || '').startsWith(x.visual_en.slice(0, 50))); if (!x || p.reuse) continue; const id = (WORLD.places.some((y) => y.id === x.id.replace(/-dem$/, '')) ? x.id.replace(/-dem$/, '') : x.id); (dem[id] ||= { k: 0, ch: new Set() }).k++; dem[id].ch.add(c); } }
+  for (const p of JSON.parse(readFileSync(f, 'utf8')).panels) { const x = placeOf(p); if (!x || p.reuse) continue; const id = (WORLD.places.some((y) => y.id === x.id.replace(/-dem$/, '')) ? x.id.replace(/-dem$/, '') : x.id); (dem[id] ||= { k: 0, ch: new Set() }).k++; dem[id].ch.add(c); } }
 const places = (WORLD.places || []).filter((x) => dem[x.id] && dem[x.id].k >= 4 && dem[x.id].ch.size >= 2);
 mkdirSync(`${R}/places`, { recursive: true });
 // gộp 2 địa điểm vào 1 ảnh ngang (trái | phải, rãnh trắng giữa), tach-doi.mjs cắt ra: tiết kiệm nửa số lần vẽ

@@ -1,7 +1,7 @@
 {
  "n": 13,
  "title": "Chạy trước biển",
- "hook": "Đèn của anh đâu?",
+ "hook": "Thiếu một ngọn đèn. Hến không biết anh mình ngồi xe nào.",
  "panels": [
   {
    "id": "ch13-p01",
@@ -119,7 +119,7 @@
     {
      "who": "bacan",
      "type": "say",
-     "text": "Con nói sao bà nghe vậy.",
+     "text": "Tép, con nói sao bà Cân nghe vậy.",
      "x": 50,
      "y": 88
     }
@@ -507,14 +507,14 @@
     {
      "who": "khoi",
      "type": "say",
-     "text": "Bao nhiêu tiền?",
+     "text": "Quay lại một chuyến, bao nhiêu tiền?",
      "x": 40,
      "y": 9
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Trời ơi… KHỎI!!!",
+     "text": "Trời ơi… KHỎI TRẢ!!!",
      "x": 66,
      "y": 88
     }
@@ -543,7 +543,15 @@
    "action_en": "KHOI stands upright with his legs spread wide, one boot on the deck of a small wooden sled on the left and the other boot on the deck of a second small wooden sled on the right, both arms open for balance; white foam and a giant wave behind him; only one person in the picture",
    "background_en": "a colossal dark wave with white foam filling the whole sky at night",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khơi đứng giữa, ghì hai chiếc xe sát vô nhau.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -628,8 +636,8 @@
     {
      "text": "RẮC",
      "size": "L",
-     "x": 34,
-     "y": 20,
+     "x": 20,
+     "y": 47,
      "rotate": -12
     }
    ],
@@ -660,7 +668,7 @@
     {
      "who": "tep",
      "type": "yell",
-     "text": "CÒN MỘT CHỖ! THÊM NỮA LÀ LÚN!!!",
+     "text": "CÒN ĐÚNG MỘT CHỖ! THÊM NỮA LÀ LÚN!!!",
      "x": 50,
      "y": 88
     }
@@ -738,9 +746,9 @@
     {
      "who": "kinh",
      "type": "shout",
-     "text": "Tôi bắt nó xuống. Tôi trả nó về!",
-     "x": 62,
-     "y": 88
+     "text": "Hồi đó tôi chở nó xuống. Giờ tôi trả nó về!",
+     "x": 60,
+     "y": 7
     }
    ],
    "sfx": [],
@@ -777,14 +785,14 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Đêm nay anh khỏi phải đếm nhịp nữa.",
+     "text": "Vậy là khỏi phải đếm nhịp nữa rồi.",
      "x": 62,
      "y": 9
     },
     {
      "who": "kinh",
      "type": "say",
-     "text": "Ừ. Ngồi sát vô.",
+     "text": "Ừ. Anh ngồi sát vô đây.",
      "x": 36,
      "y": 88
     }
@@ -803,7 +811,7 @@
    "shot": "extreme wide poster shot, silent",
    "group_with": null,
    "cast": [],
-   "action_en": "one small broken wooden sled with a snapped mast and one glowing orange lantern stands alone on the dark seabed in front of an endless towering dark wave; no people visible",
+   "action_en": "the broken wooden sled of KINH with a snapped mast and a torn dark navy sail lies on the dark seabed; two tiny people sit close together on it beside one glowing orange lantern, seen from far behind, in front of an endless towering dark wave",
    "background_en": "a colossal dark wave with white foam filling the whole sky at night",
    "technique": null,
    "dialogue": [],

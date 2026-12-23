@@ -60,7 +60,7 @@ Cách làm: khung kế cuối im lặng hoặc `gap_after: "long"`, khung cuối
 - `sfx`: web chỉ hiện chữ đầu tiên, mỗi khung ghi một.
 - `mood`: A–E, định nghĩa trong gói thể loại. `position`: `fg` (tiền cảnh) / `mid` hoặc `mg` (trung cảnh) / `bg` (hậu cảnh, nhỏ).
 - `hook` (tùy chọn, ở cấp chương): câu móc, hiện ở cuối trang đọc của chương. `group_with`, `inset_portrait`: chưa dùng, để `null`.
-- `type`: `say` thoại · `shout` hét (viền gai) · `yell` gào (vẽ giống `shout`) · `inner` nội tâm / câu chốt · `narr` lời dẫn · `sms` tin nhắn điện thoại (`x` < 50 = tin đến, xám, bên trái; `x` ≥ 50 = tin mình gửi, xanh, bên phải; xếp chồng giữa khung màn hình điện thoại được).
+- `type`: `say` thoại · `shout` hét (viền gai) · `yell` gào (vẽ giống `shout`) · `inner` nội tâm / câu chốt · `narr` lời dẫn · `sms` tin nhắn điện thoại (`x` < 50 = tin đến, xám, bên trái; `x` ≥ 50 = tin mình gửi, xanh, bên phải; xếp chồng giữa khung màn hình điện thoại được). · `card` thẻ gõ máy: giấy kem, chữ tím, chữ m đỏ tụt xuống (Thuê Anh Xin Lỗi Em, dùng cho mọi câu đọc từ thẻ).
 - `narr` dạng `"Tên — vai trò"` tự hiện thành **thẻ tên** góc trên trái: dùng cho lần đầu mỗi nhân vật xuất hiện.
 - `"off": true` (tùy chọn) = người nói **không có trong khung**: đuôi bong bóng quay ra mép khung gần nó (`x` < 50 là mép trái), khỏi chỉ nhầm vào người đang đứng đó.
 - `text: ""` = **bong bóng trống**: nhân vật đang theo dõi không nghe thấy lời này (Chạy Trước Biển chương 14).
@@ -70,6 +70,19 @@ Cách làm: khung kế cuối im lặng hoặc `gap_after: "long"`, khung cuối
 - `image`: tên file ảnh của khung (`"05"` → `out/05.png`, web `05.webp`); khung reuse để `null`. Khung chèn thêm sau này lấy id + chữ cái (`ch01-p05a`, image `"05a"`), nên chèn khung không làm lệch ảnh cũ.
 - `reuse`: `{ "from": "ch01-p05", "crop": [x, y, w, h] }` theo %, không vẽ ảnh mới. `from` được trỏ sang **chương trước** nhưng phải là khung có ảnh vẽ thật (không trỏ vào một khung reuse khác).
 - Prompt vẽ được ghép tự động từ các trường này. **Không ai viết prompt vẽ tay.**
+
+## Tả hình cho máy vẽ hiểu
+
+Máy chỉ đọc chữ và vẽ một ảnh đứng yên. Mỗi dòng dưới đây là một kiểu hỏng đã gặp nhiều lần.
+
+1. Một khung một động tác. "Đứng dậy rồi quay lại" là hai khung.
+2. Không viết câu phủ định trong `action_en`: viết thứ có trong hình, đừng viết thứ không có.
+3. Ai cũng phải ghi đứng LEFT hay RIGHT và quay mặt về đâu. Nơi có góc máy cố định (cổng xanh) thì nhìn từ trong ra mọi thứ lật ngược, cả đèn lẫn nắng.
+4. Tối đa hai, ba bàn tay một khung. Cận tay thì ghi tay nào, tay áo màu gì.
+5. Dấu riêng ở một bên người (miếng vá khuỷu trái, mực ở ngón cái tay phải) phải nhắc lại ở mọi khung nhìn thấy chỗ đó.
+6. Có bong bóng nằm trên đầu thì ghi thêm "the head starts one quarter down from the top".
+7. Màn hình điện thoại ghi "seen from her own eyes" kèm màu ốp máy.
+8. Khung đáng nhớ nhất chương ghi "key visual" và nói rõ thứ nào sáng nhất trong tranh.
 
 ## Lời thoại
 

@@ -12,6 +12,8 @@ import '@fontsource/be-vietnam-pro/600.css';
 import '@fontsource/be-vietnam-pro/700.css';
 import '@fontsource/grandstander/600.css'; // chữ trong bong bóng thoại: đậm, dấu tiếng Việt rõ ở cỡ nhỏ (người đọc thử từng đọc nhầm MÀ thành HÀ với phông mảnh)
 import '@fontsource/bangers/400.css'; // chữ hiệu ứng (SFX)
+import '@fontsource/ibm-plex-mono/latin-500.css'; // chữ máy đánh chữ cho bong bóng "đọc thẻ" (type card), trình duyệt chỉ tải khi trang có dùng
+import '@fontsource/ibm-plex-mono/vietnamese-500.css';
 import '../styles/global.css';
 // style = màu / kiểu chữ riêng của truyện (storyStyle trong src/data/index.js), chỉ truyền ở trang truyện và trang đọc
 const { title, description = SITE.description, image = '/assets/og.jpg', page, type = 'website', ld = [], crumbs, reader = false, noindex = false, style } = Astro.props;

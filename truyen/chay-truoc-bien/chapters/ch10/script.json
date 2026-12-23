@@ -64,7 +64,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Phải đập vỏ ốc. Dưới kia không nghe tù và thì họ không đẩy bánh xe.",
+     "text": "Phải đập cái tù và. Dưới kia không nghe thổi thì họ không đẩy bánh xe.",
      "x": 32,
      "y": 9
     },
@@ -78,7 +78,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Vậy tối nay khỏi ai chết. Người dưới đó, mai mình tính cách đón.",
+     "text": "Thì khỏi ai xuống, khỏi ai chết. Người dưới đó, mai mình đón.",
      "x": 32,
      "y": 92
     }
@@ -270,9 +270,9 @@
     {
      "text": "ĐÙNG",
      "size": "M",
-     "x": 70,
-     "y": 30,
-     "rotate": 10
+     "x": 80,
+     "y": 88,
+     "rotate": 8
     }
    ],
    "inset_portrait": null,
@@ -360,9 +360,9 @@
     {
      "who": "all",
      "type": "say",
-     "text": "Thôi con… thôi…",
-     "x": 50,
-     "y": 88,
+     "text": "Thôi Hến ơi… thôi con…",
+     "x": 76,
+     "y": 9,
      "off": true
     }
    ],
@@ -543,7 +543,7 @@
     {
      "who": "bacan",
      "type": "say",
-     "text": "…Trong thư không có tên con tôi.",
+     "text": "Thư ghi ai còn sống… mà không có tên con tôi.",
      "x": 50,
      "y": 88
     }
@@ -589,8 +589,8 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Chị xoá dấu giày cho anh Khơi về nhà mà. Sao giờ chị im?",
-     "x": 40,
+     "text": "Chị từng xoá dấu giày cho anh Khơi lén về nhà. Sao giờ chị làm thinh?",
+     "x": 29,
      "y": 14
     },
     {
@@ -659,7 +659,15 @@
    "action_en": "MUC walks with a lantern in one hand and a basket on his back and looks back over his shoulder, a little unsure; behind him many small blurred orange lantern lights; only one person in the picture",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bé Mực đi Hội lần đầu, quàng khăn cam cho giống chị Hến.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -694,7 +702,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Ông Đèn hứa với chị qua Hội sẽ sửa bánh xe phải không?",
+     "text": "Ông Đèn hứa với chị hết Hội là sửa bánh xe, phải không?",
      "x": 34,
      "y": 9
     },
@@ -734,7 +742,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Muốn sửa thì phải đóng Cửa. Đóng mấy đêm hả chị?",
+     "text": "Muốn sửa bánh xe thì phải đóng Cửa đá. Đóng mấy đêm hả chị?",
      "x": 50,
      "y": 9
     }
@@ -766,8 +774,8 @@
    "dialogue": [
     {
      "who": "kinh",
-     "type": "inner",
-     "text": "Ít nhất hai đêm. Mà đóng hai đêm là dưới đó chết ngạt hết.",
+     "type": "say",
+     "text": "Ít nhất hai đêm… Đóng lâu vậy thì người dưới đó chết ngạt hết.",
      "x": 50,
      "y": 88
     }
@@ -833,11 +841,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Dưới đáy biển, chỗ đẩy bánh xe.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "kinh",
      "type": "inner",
-     "text": "Nhịp thứ ba bị hụt…",
+     "text": "Cứ tới bước thứ ba là hụt…",
      "x": 50,
-     "y": 9
+     "y": 16
     },
     {
      "who": "kinh",
@@ -875,7 +890,7 @@
     {
      "who": "kinh",
      "type": "inner",
-     "text": "Nhịp chân ảnh… vừa đứt rồi.",
+     "text": "Nhịp chân đó… vừa đứt rồi.",
      "x": 50,
      "y": 90
     }

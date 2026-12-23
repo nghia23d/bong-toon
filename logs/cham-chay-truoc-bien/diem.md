@@ -64,3 +64,9 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Người đọc lạ, lượt 1 và 2 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 6.5 / 7.5 / 6 / 8 · **8 / 8 / 6.5 / 8.5**. Lượt nào cũng kể lại đúng cả chương.
 - Đã sửa theo người đọc: vạch sơn mười hai giờ được giải thích trước khi dùng làm bằng chứng, nói thẳng "thổi tù và trễ bảy phút, rồi vặn đồng hồ lùi cho khớp", câu buộc tội và câu cuối viết ngắn lại → đăng.
 - Còn yếu: người đọc vẫn chê tranh ở mức 6.5, tay và đồ vật nhỏ chưa đều giữa các khung.
+
+## Chương 10 · 24/12
+- Tranh lượt 1: NQ 7.9, chung 7.2. Lượt 2 (sau khi vẽ lại các khung bị nhắc): **NQ 8.1, chung 7.3** (dưới mức 8.5 / 8; phần lớn là khác lời tả lúc vẽ: con ốc nhỏ, hướng lưới, đồng hồ).
+- Người đọc lạ, lượt 1 và 2 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 6.5 / 8 / 6.5 / 8.5 · 7 / 8 / 6.5 / 8.5; sau khi sửa: **7 / 8 / 6.5 / 8.5**. Lượt nào cũng kể lại đúng cả chương.
+- Đã sửa theo người đọc: Kình trả lời thành tiếng thay vì nghĩ trong đầu, "Cứ tới bước thứ ba là hụt", câu của bà Cân nói rõ là thư ghi ai còn sống, bong bóng dì nuôi dời lên chỗ người đứng → đăng.
+- Còn yếu: cây búa biến mất lúc Hến chạy và đu dây (đang vẽ lại 05, 07), khung căng dây nền trơn (đang vẽ lại 08), tấm lưới khung 15, 16 không liền nhau.

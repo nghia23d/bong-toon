@@ -1,7 +1,7 @@
 {
  "n": 12,
  "title": "Bảy phút",
- "hook": "Mười bốn chiếc xe. Mười cây số. Một ngọn gió.",
+ "hook": "Mười bốn chiếc xe. Mười cây số về bờ. Một ngọn gió.",
  "panels": [
   {
    "id": "ch12-p01",
@@ -18,7 +18,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Một giờ sáng. Trục đã nứt đôi, nhưng dưới đó người ta vẫn ráng đẩy để giữ biển.",
+     "text": "Một giờ sáng. Trục đã nứt đôi. Dưới đó người ta vẫn ráng đẩy cho Cửa đá khỏi sập.",
      "x": 50,
      "y": 2
     }
@@ -40,7 +40,15 @@
    "action_en": "a middle-aged woman in a faded pink blouse, seen from behind, stands alone at the edge of a stone quay and looks out at the dark seabed; only one person in the picture",
    "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to dry dark mud, a few tilted fishing boats lying on the mud, red lanterns on tall poles, a slim white lighthouse on the rock above; no sea, no water",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Má của Út Lượm đi trước.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -115,7 +123,7 @@
     {
      "who": "all",
      "type": "say",
-     "text": "Con bà đâu có tên trong thư…",
+     "text": "Bà Cân ơi, con bà đâu có tên trong thư…",
      "x": 50,
      "y": 9,
      "off": true
@@ -123,7 +131,7 @@
     {
      "who": "bacan",
      "type": "say",
-     "text": "Nhưng con người ta có.",
+     "text": "Con tôi không có. Con người khác thì có.",
      "x": 50,
      "y": 88
     }
@@ -255,7 +263,15 @@
    "action_en": "KHOI pushes the wooden bar with his right shoulder, face twisted with effort; the stone axle beside him is covered with glowing cracks",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khơi — anh của Hến",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "KÉTTT",
@@ -296,11 +312,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Nhâm — chồng Kình",
+     "x": 70,
+     "y": 2
+    },
+    {
      "who": "nham",
      "type": "say",
-     "text": "Em xuống đây làm gì?",
-     "x": 66,
-     "y": 9
+     "text": "Kình? Em xuống đây làm gì?",
+     "x": 62,
+     "y": 11
     },
     {
      "who": "kinh",
@@ -460,7 +483,7 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Họ… quay lại hả?",
+     "text": "Người trên đảo… quay lại hả?",
      "x": 50,
      "y": 88
     }
@@ -654,9 +677,16 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Hồi đó con hứa với con Hến dậm mấy cái?",
+     "text": "Khơi. Hồi đó con hứa với con Hến dậm mấy cái?",
      "x": 36,
      "y": 9
+    },
+    {
+     "who": "khoi",
+     "type": "say",
+     "text": "…Ba cái.",
+     "x": 66,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -718,7 +748,7 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Nhắc con Hến… ăn sáng nghen!",
+     "text": "Khơi! Nhắc con Hến… ăn sáng nghen!",
      "x": 72,
      "y": 88,
      "off": true

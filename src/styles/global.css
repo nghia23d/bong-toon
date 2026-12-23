@@ -582,6 +582,11 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .bb-inner.bb-t::before{top:calc(100% + .14em)}.bb-inner.bb-t::after{top:calc(100% + 1.05em)}
 .bb-inner.bb-b::before{bottom:calc(100% + .14em)}.bb-inner.bb-b::after{bottom:calc(100% + 1.05em)}
 .bb-inner.bb-off::before,.bb-inner.bb-off::after{display:none}
+/* card = câu nhân vật đọc từ tấm thẻ viết sẵn: thẻ giấy kem, chữ máy đánh chữ tím, chữ "m" dính mực đỏ và tụt hàng. Nhìn là biết không phải lời của chính người đó */
+.bb.bb-card{padding:.7em 1em;border-color:#8C7B57;border-radius:.3em;background:#FFF7E2;color:#4A2A86;font-family:"IBM Plex Mono",var(--f);font-weight:500;font-size:clamp(14px,2.3cqw,18px);line-height:1.4;text-transform:none;letter-spacing:-.02em}
+.bb-card i{position:relative;top:.11em;font-style:normal;color:#CF2F2A}
+.bb-say.bb-card::after{background:#FFF7E2;border-color:#8C7B57}
+.bb-say.bb-card0::after{display:none}
 .bb-shout{isolation:isolate}
 .bb-shout::before{content:"";position:absolute;inset:-.55em;z-index:-1;background:#fff;clip-path:polygon(50% 0,58% 14%,72% 4%,74% 20%,92% 12%,86% 30%,100% 36%,88% 50%,100% 64%,86% 70%,92% 88%,74% 80%,72% 96%,58% 86%,50% 100%,42% 86%,28% 96%,26% 80%,8% 88%,14% 70%,0 64%,12% 50%,0 36%,14% 30%,8% 12%,26% 20%,28% 4%,42% 14%)}
 /* bong bóng trống (text để rỗng): nhân vật không nghe thấy lời này */

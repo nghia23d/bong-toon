@@ -46,7 +46,7 @@
 
 ### Mười một thứ Năm, 17:00 (ngoặc kép: lời khách nhắn)
 
-1. 26/11, nắng xiên. "Vì đã để người đó tin một điều không đúng về mình."
+1. 26/11, nắng xiên. "Tôi để người ta tin sai về mình."
 2. 3/12, sương mù. "Người đó không khóc. Đừng viết cho người khóc."
 3. 10/12, mưa bụi. "Chuyện đó xảy ra vào một thứ Năm."
 4. 17/12, gió, trăng hơn nửa. "Có một chuyến xe mười giờ đêm." 18:00 lên dây lượt một.
@@ -90,24 +90,24 @@ Câu **in đậm** kịch bản giữ nguyên chữ. **Cổng** là khung chữ 
 *26/11*
 **Mặc:** Ngân áo len kem, yếm nhung đỏ mận; Tín khăn mù tạt.
 **Muốn:** Tín cần tiền thuê tiệm. Ngân muốn anh tưởng lời mình mở được cổng.
-1. Dốc dã quỳ, Tín ôm chậu hoa. Cổng hé, còn xích, trong khe một con mắt hổ phách. *(poster)* **"Tôi tới xin lỗi cô." "Mình quen nhau à?" "Dạ không. Có người trả tiền rồi."**
-2. Anh đọc thẻ: "Anh xin lỗi vì đã không biết trân trọng em. Làm lại từ đầu, anh sẽ tới sớm nhất." Bà bán rau: "Tha cho nó đi con." "Bác lấy nó không?" *(hài)* **"Chưa đúng. Câu này đem xin lỗi con mèo cũng được."**
+1. Dốc dã quỳ, Tín ôm chậu hoa. Cổng hé, còn xích, trong khe một con mắt hổ phách. *(poster)* **"Tôi tới xin lỗi cô." "Mình quen nhau hả?" "Dạ không. Có người trả tiền rồi."**
+2. Anh đọc thẻ: "Anh xin lỗi vì đã không biết trân trọng em. Nếu được làm lại, anh sẽ không buông tay em." Bà bán rau: "Tha cho nó đi con." "Bác thương thì dắt về đi." "Ốm nhách. Thôi, bác bán rau." *(hài)* **"Chưa đúng. Câu này đem xin lỗi con mèo cũng được."**
 3. Cô là thợ lên dây đàn. Anh đổi ba giọng, cô gõ âm thoa cả ba. **"Hả?" "Chữ 'hả' thì đúng."** *(rung động)*
-4. Tối, anh xin lỗi hộ một ông. Bà vợ khóc, anh đếm tiền. "Lỡ bả đòi chia tay, có câu nào không?" "Món đó tiệm bỏ lâu rồi."
-5. Sau cổng, tờ lịch khoanh đỏ mười thứ Năm, mỗi ô vẽ cái cổng hé thêm một chút. Ô cuối treo ổ khóa mới. Dưới lịch, chín tấm thẻ cũ úp mặt.
+4. Tối, anh xin lỗi hộ một ông. Bà vợ khóc, anh đếm tiền. "Thằng em tôi tính chia tay bồ, có câu nào không?" "Câu chia tay thì tiệm nghỉ bán lâu rồi."
+5. Sau cổng, tờ lịch mười ô, mỗi ô vẽ cái cổng hé thêm một chút. Cô gạch chéo đỏ ô đầu (tuần nào xong thì gạch một ô). Ô cuối treo ổ khóa mới. Dưới lịch, chín tấm thẻ cũ úp mặt.
 
 **Móc:** điện thoại cô sáng, tin Tín nhắn khách: "Cô này khó. Muốn thôi không?" Cô nhìn ổ khóa, gõ: **"Không. Còn chín lần."**
-**Cổng:** hé một bàn tay; cây sót lá vàng. **"Trời còn nắng, sao cô bật đèn?" "Cho anh thấy đường về."**
+**Cổng:** hé một bàn tay; cây sót lá vàng. **"Trời còn nắng, sao cô bật đèn?" "Để anh thấy đường mà về."**
 
 ### 2. Em khó quá.
 *3/12*
 **Mặc:** Ngân cardigan đỏ mận, quần ống rộng kem; Tín sơ mi sọc nâu, găng hở ngón.
 **Muốn:** Tín đòi một chữ "đúng". Ngân dò anh.
 1. Ba má Tín ngồi sát nhau mà nói qua con. "Nói với ba con đôi ủng đó quăng đi." "Má khen ủng ba bền." *(hài)* Hỏi gì má cũng "Để từ từ". Đàn phủ khăn, trên nắp bông cúc trắng còn ướt.
-2. Ở tiệm, máy chữ kẹt; cận tấm thẻ, một vệt đỏ tụt khỏi hàng tím. Cạnh máy ghim tấm thẻ viết tay: "Cảm ơn anh đã viết đàng hoàng." **"Khách khen hả?" "…Ừ. Khen."**
+2. Ở tiệm, máy chữ kẹt; cận tấm thẻ, một vệt đỏ tụt khỏi hàng tím. Cạnh máy ghim tấm thẻ viết tay: "Cảm ơn anh đã viết đàng hoàng." **"Khách khen hả?" "…Dạ. Khen."**
 3. Anh đọc: "Anh xin lỗi vì đã giấu em rằng anh không giỏi như em tưởng. Anh sợ em thất vọng." Trong chậu hoa anh giấu ly sữa đậu nành nóng. *(poster)* **"Câu đầu anh đoán. Câu sau anh đang nghĩ tới tiền."**
-4. **"Anh viết cho ai, anh có biết không?" "Luật tiệm không hỏi tên người nhận." "Ừ. Vậy cho nhẹ."** Anh quạu: "Cô khó quá." Mặt cô trắng đi. Cổng khép.
-5. Anh nói bừa: **"Mà khó thì sao. Người dễ tính lên dây thì cả Đà Lạt đàn sai hết."** Cổng dừng, rồi mở thêm một gang. *(rung động)* Quay đi, anh nhắn khách.
+4. **"Anh viết cho ai, anh có biết không?" "Luật tiệm không hỏi tên người nhận." "Ừ. Không biết thì khỏi áy náy."** Anh quạu: "Cô khó quá." Mặt cô trắng đi. Cổng khép.
+5. Anh nói bừa: **"Mà khó thì sao. Thợ lên dây mà dễ tính thì cả Đà Lạt đàn sai hết."** Cổng dừng, rồi mở thêm một gang. *(rung động)* Quay đi, anh nhắn khách.
 
 **Móc:** túi áo Ngân rung. Cô làm rơi máy ra ngoài khe, úp mặt xuống. Tín cúi xuống: **"Để tôi lượm cho."**
 **Cổng:** một gang, còn xích; cành trơ trong sương.
@@ -119,9 +119,9 @@ Câu **in đậm** kịch bản giữ nguyên chữ. **Cổng** là khung chữ 
 1. RẮC. Chân cô thò qua khe, đạp lên lưng máy. "Cô… đạp bể máy rồi." **"Kệ nó. Đang nghe anh."** "Bạn trai nhắn hả?" "Không. Một người nói nhiều." *(hài)*
 2. Thứ Năm sau, mưa. Tín trượt chân, rách khuỷu áo, vẫn đọc: "Anh xin lỗi vì đã quên thứ Năm hôm đó. Với anh là một ngày, với em là cả mùa mưa." **"Đẹp. Mà không thấy ai đau." "Tôi đang đau nè."** Cô bật cười: "Đưa áo đây tôi vá."
 3. Sao cô không gọi thẳng cho người kia? **"Người đó còn chưa biết mình có lỗi." "Biết chứ. Ảnh trả tiền cho tôi mà."**
-4. "Có người từng gửi thẻ cho tôi: 'Cái gì em cũng nghe ra.'" Tín khựng. Bàn tay dính mực giấu ra sau lưng. "Chia tay ai chẳng nói vậy." Cô thấy. Anh chống chế: **"Mà người viết câu đó chắc chưa gặp cô bao giờ."** Im. Xích rơi. Cổng mở nửa cánh. *(poster)*
-5. Thùng đồ trên hiên: hết tháng Một cô vào nhà hát Sài Gòn, vừa đúng mười lần. "Trong đó thiếu cả thợ chính lẫn chân phụ. Tôi xin chân phụ thôi." Anh phá luật: **"Cô tên gì?" "…Ngân."** *(rung động)*
-6. Để còn cớ gặp, anh nhờ cô coi cây đàn của má. Ba bán cây cũ không hỏi má, mua cây này đền, mười bảy năm chưa ai mở. **"Phủ khăn không?" "Sao cô biết?" "Đàn bỏ lâu ai cũng phủ khăn."** Đầu dốc, một người áo be xách giỏ trái cây ngó vào cổng. Tín: "Khách của mình đây rồi."
+4. "Có người từng gửi thẻ cho tôi: 'Cái gì em cũng nghe ra.'" Tín khựng. Bàn tay dính mực giấu ra sau lưng. "Chia tay ai chẳng nói vậy." Cô thấy. Anh chống chế: **"Mà người viết câu đó… chắc chưa gặp cô lần nào."** Im. Xích rơi. Cổng mở nửa cánh. *(poster)*
+5. Thùng đồ trên hiên: hết tháng Một cô vào nhà hát Sài Gòn, vừa đúng mười lần. "Làm thợ phụ cho nhà hát." (nhà hát thiếu cả thợ chính mà cô chỉ dám xin phụ: đã gieo ở khung 19) Anh phá luật: **"Cô tên gì?" "…Ngân."** *(rung động)*
+6. Để còn cớ gặp, anh nhờ cô coi cây đàn của má. Ba bán cây cũ không hỏi má, mua cây này đền, mười bảy năm chưa ai mở. **"Phủ khăn không?" "Ủa, sao Ngân biết?" "Đàn bỏ lâu ai cũng phủ khăn."** Đầu dốc, một người áo be xách giỏ trái cây ngó vào cổng. Tín: "Khách của mình đây rồi."
 
 **Móc:** tối, Tín lật sổ đơn cũ. Tập mẫu "gói chia tay mười câu", tấm thứ ba, vệt đỏ tụt hàng. Anh đọc ra tiếng: **"'Cái gì em cũng nghe ra.'"** Anh bán cho bốn mươi mốt người. Anh gập sổ, không dám dò tiếp.
 **Cổng:** hết xích, nửa cánh; nụ li ti; thùng giấy trên hiên.
@@ -130,27 +130,27 @@ Câu **in đậm** kịch bản giữ nguyên chữ. **Cổng** là khung chữ 
 *Đêm 16, rồi 17/12*
 **Mặc:** Ngân sơ mi kem xắn tay, gi-lê thợ đỏ mận; Tín áo len lạc đà, rồi blazer đã vá.
 **Muốn:** Tín định thú thật. Ngân muốn thấy cái khăn.
-1. Đêm, Ngân treo áo anh lên móc cạnh gương, đứng tập: tay chìa xấp thẻ, tay bấm ổ khóa. *Tách.* Cái áo rớt xuống, cô giật mình xin lỗi cái áo. *(hài)*
+1. Đêm, Ngân treo áo anh lên móc cạnh gương, đứng tập đuổi anh lần cuối: "Đủ mười lần rồi. Anh về đi." Tay bấm ổ khóa. *Tách.* Cái áo rớt trúng đầu, cô giật mình xin lỗi cái áo. *(hài)*
 2. Nhà Tín. Cô trả áo, khuỷu trái vá nỉ đỏ. Cô mở một tin thoại cũ, giọng ông già: **"Dây căng quá thì nghỉ tay, con."** "Ông thợ ở nhà hát. Dạy tôi qua điện thoại." Tin cuối còn chấm chưa nghe. "Còn một cái kìa." **"Để từ từ."**
-3. Cô đứng rất lâu trước cây đàn phủ khăn. Tín: "Ngân mở đi. Tôi chịu." Một nốt vang lên. Ba từ vườn chạy vào, lần đầu sau mười bảy năm hỏi thẳng má: **"Bà… cho mở rồi hả?"** Má hé môi. Tín hoảng: "Dạ con cho mở! Má không có ý gì đâu ba." "Ờ." Vai ba xụi.
-4. **"Má anh vừa lấy hơi. Anh nói mất rồi."** Cô cần im để nghe dây, nên anh phải ghé tai cô mà đọc: "Anh xin lỗi vì bữa đó đã lên xe mà không quay lại nhìn em." *(poster)* "Ngược rồi." Rồi: **"Tim anh một trăm hai." "Tại leo dốc." "Anh ngồi đây nửa tiếng rồi."** *(rung động)*
-5. Anh lấy hơi: "Ngân, tôi…" Cô ngừng tay, đợi. "…lấy nước cho Ngân nha."
+3. Cô đứng rất lâu trước cây đàn phủ khăn. Tín: "Ngân mở đi. Có gì tôi chịu." Một nốt vang lên. Ba từ vườn chạy vào, lần đầu sau mười bảy năm hỏi thẳng má: **"Bà… cho mở rồi hả?"** Má hé môi. Tín hoảng: "Dạ con cho mở! Má không có ý gì đâu ba." "Ờ." Vai ba xụi.
+4. **"Má anh vừa lấy hơi. Anh nói giùm mất rồi."** Cô cần im để nghe dây, nên anh phải ghé tai cô mà đọc: "Anh xin lỗi vì bữa đó đã lên xe mà không quay lại nhìn em." *(poster)* "Ngược rồi. Bữa đó có ai lên xe đâu." Rồi: **"…Mà tim anh một trăm hai." "Tại leo dốc." "Anh ngồi đây nửa tiếng rồi."** *(rung động)*
+5. Anh nhớ ra câu "Ở cạnh em, anh phải nói nhỏ" cũng là anh viết. Anh lấy hơi: "Ngân, tôi…" Cô ngừng tay, đợi. "…lấy nước cho Ngân nha."
 6. Bàn đạp kẹt, cô định tháo tấm ván dưới. Tín chặn: **"Dưới đó… để từ từ."** Cô hẹn ba tuần nữa lên lượt hai.
 7. Về tiệm, anh nhắn khách: "Tôi xin trả đơn. Tôi không có quyền xin lỗi cô ấy."
 
-**Móc:** Ngân đọc tin, cầm ổ khóa lên, rất lâu.
+**Móc:** Ngân đọc tin, cầm ổ khóa lên, rất lâu: "…Vậy ai có?"
 **Cổng:** đủ một người, Ngân đứng phía ngoài; cây đầy nụ.
 
 ### 5. (Câu này để sau)
 *24/12*
 **Mặc:** Ngân váy len dài đỏ mận, áo choàng kem; Tín cổ lọ đen, không đeo vòng thẻ.
 **Muốn:** Tín tới để thú thật. Ngân muốn anh tự nói ra.
-1. Khách không cho trả đơn, chỉ cho nghỉ. Đèn cổng vẫn sáng. "Quên tắt." **"Hôm nay không ai thuê tôi." "Vậy anh tới làm gì?" "Tôi… có chuyện muốn nói. Mà lạnh quá, đi chỗ này đã."**
+1. Khách không cho trả đơn, chỉ cho nghỉ. Đèn cổng vẫn sáng. "Quên tắt." **"Hôm nay không ai thuê tôi." "Vậy anh tới làm gì?" "Tôi… có chuyện muốn nói. Mà đi đằng này với tôi cái đã."**
 2. Nhà kính của ba, mấy trăm bóng đèn thắp cho cúc tưởng trời chưa tối, khỏi nở sớm. *(poster)* **"Hoa mà cũng bị gạt. Gạt lâu vậy, nở nổi không?" "Nổi. Trễ thôi."**
 3. Ông Lâm núp sau luống hoa thấp tè. "Ba tôi đang núp." "Núp dở quá." *(hài)* Tín đi nướng khoai, ông mới ló ra: **"Đàn đó… còn kêu được hả con?" "Dạ được." "Ờ."**
-4. "Rồi, chuyện gì?" **"Hồi trước tiệm tôi có bán thẻ chia tay." "Rồi sao?" "…Rồi thôi, không bán nữa."** Cô đợi. Anh đưa củ khoai. Cô nhìn đèn, kể đêm chín tuổi chờ mẹ. "Từ đó tôi ghét nhất là đợi."
+4. "Rồi, chuyện gì?" **"Hồi trước tiệm tôi có bán thẻ chia tay." "Rồi sao?" "…Rồi thôi, không bán nữa."** Cô đợi. Anh đưa củ khoai. Cô nhìn đèn, kể đêm chín tuổi chờ mẹ. "Từ đó, tôi ghét đợi."
 5. Cô hát theo chuông nhà thờ, phô, anh không khen. Lá vướng tóc cô, anh đưa tay rồi rụt lại: **"Xin lỗi. Tôi chưa hỏi."** "…Câu đó được." *(rung động)*
-6. Trước cổng. **"Chuyện hồi nãy, có vậy thôi hả?" "…Còn. Thứ Năm tới tôi kể hết. Tôi hứa."** Một khung im. **"Ừ. Tôi đợi."**
+6. Trước cổng. **"Chuyện hồi nãy, có vậy thôi hả?" "…Còn. Mà bữa nay vui quá, tôi không nỡ. Thứ Năm tới tôi kể hết. Tôi hứa."** Một khung im. **"Ừ. Tôi đợi."**
 
 **Móc:** Ngân vừa vào nhà, Quân bước ra dưới đèn cổng, tay xách giỏ. "Anh thuê tôi phải không? Tôi là Tín, tiệm Nói Hộ." "…Phải. Hồi đó tôi có thuê anh viết…" Quân ngó cửa sổ cô còn sáng, tự bỏ lửng. Tín biến sắc.
 **Cổng:** để ngỏ một cánh, hai người xuống dốc; vài bông đầu tiên.
@@ -211,7 +211,7 @@ Câu **in đậm** kịch bản giữ nguyên chữ. **Cổng** là khung chữ 
 2. Má đọc tới câu "Tha thì bà mở nắp đàn". "Vậy bữa con Ngân gõ một cái…" "Tôi tưởng bà tha rồi." "Tôi lấy hơi rồi. Nó nói trước." Hai người nhìn Tín. Ba đứng dậy, ra vườn.
 3. Ba đứng giữa luống cúc, cầm kéo mà không cắt. Tín đứng ngoài cửa kính. **"Sáng nào con cũng thấy ba đặt hoa." "Dạ." "Thấy mà không nói." "…Dạ."** Anh đợi một tiếng "Ờ". Ba không ờ. Má hâm lại cơm: **"Má còn giận. Mà hồi đó con mới mười hai tuổi."**
 4. Năm giờ, đèn cổng sáng lại. Anh ngồi ngoài bậc. **"Cổng đâu có khóa." "Tôi biết. Tôi đợi cô mở." "…Kêu Ngân được rồi."** "Nói rồi hả?" "Rồi. Ba tôi không thèm ờ." Mắt anh đỏ. "Tôi ôm Ngân được không?" *(rung động)*
-5. "Khoan. Nghe cái này đã." Cô đưa anh tấm năm: "Của đàn nhà anh. Đem về đi." Rồi đặt xuống bậc tám tấm kia, tờ lịch, ổ khóa. **"Mỗi tuần tôi mở thêm một gang cho anh tin. Lần cuối bắt anh đọc to mấy câu này, rồi khóa anh ở ngoài."** Im. "Tôi xin lỗi. Vì đã để anh tin một điều không đúng về mình."
+5. "Khoan. Nghe cái này đã." Cô đưa anh tấm năm: "Của đàn nhà anh. Đem về đi." Rồi đặt xuống bậc tám tấm kia, tờ lịch, ổ khóa. **"Mỗi tuần tôi mở thêm một gang cho anh tin. Lần cuối bắt anh đọc to mấy câu này, rồi khóa anh ở ngoài."** Im. "Tôi xin lỗi. Tôi để anh tin sai về mình."
 6. Anh nhìn ô thứ hai trên lịch, rất lâu. *(poster)* **"Bữa cô mở thêm một gang, cũng là tính hả?" "…Bữa đó tôi tự nhủ vậy."** Đứng riêng một khung: **"Tôi mừng cả tuần."** Rồi: **"Tôi đâu có quyền giận. Mà tôi giận. Thứ Năm tới đừng đợi." "Đợi hay không là chuyện của tôi."**
 7. Đêm nào cô cũng để đèn, mở cổng; bên kia dốc, Tín kéo rèm. Chiều 27/1 nhà hát gọi: vẫn chưa có thợ chính, tám giờ sáng mai cô có mặt thì nhận luôn. Phải đi tối nay. Anh dặn đừng đợi, cô không nhắn.
 8. Tối 27/1, ba đem cúc vô. **"Mười bảy năm cúc trắng, ông cúng tôi hả?" "Bà có nói bà thích gì đâu." "Ông có hỏi đâu."** *(hài)* Má buột miệng: **"Bán cây đàn ông cũng có hỏi đâu."** Im phắc. "Vậy giờ tôi hỏi. Bà mở không?" "…Để từ từ." Ba xách va li ra nhà kính.

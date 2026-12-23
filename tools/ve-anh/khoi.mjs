@@ -14,5 +14,5 @@ export const PROPS = existsSync(`${R}/props`) ? readdirSync(`${R}/props`).filter
 export const propsOf = (p) => { const t = `${p.action_en} ${p.background_en}`.toLowerCase(); return PROPS.filter((v) => (v.match || []).some((m) => t.includes(m.toLowerCase()))); };
 // Ảnh mẫu bối cảnh: <R>/places/<id>.png cho địa điểm world.places có ≥ 2 chương và ≥ 4 khung; cảnh đêm (<id>-dem) dùng chung ảnh cảnh ngày nếu có.
 const PL = WORLD.places || [];
-export const placeOf = (p) => PL.find((x) => x.visual_en && (p.background_en || '').startsWith(x.visual_en.slice(0, 50)));
+export const placeOf = (p) => PL.find((x) => x.visual_en && (p.background_en || '').startsWith(x.visual_en.slice(0, 50))) || PL.find((x) => x.visual_en && x.id === p.place); // khung cận tự tả nền riêng vẫn được kèm ảnh mẫu nơi chốn theo trường place
 export const placeImg = (x) => { const base = x.id.replace(/-dem$/, ''); return existsSync(`${R}/places/${base}.png`) ? `places/${base}.png` : existsSync(`${R}/places/${x.id}.png`) ? `places/${x.id}.png` : null; };
