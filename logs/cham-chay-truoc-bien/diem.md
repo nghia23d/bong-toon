@@ -76,3 +76,9 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Người đọc lạ, hai người đọc cùng một bản (dễ hiểu / thoại / tranh / muốn đọc tiếp): 6 / 7 / 6.5 / 7.5 · **6 / 7.5 / 6 / 7.5**. Đọc trước khi sửa chữ và tranh, chưa thử lại.
 - Đã sửa theo người đọc: chữ ở khung 03 đến 06, 16 đến 18, 21 nói rõ ai làm gì; khung 04 Hến níu tay áo Đèn (trước nhìn như bắt tay); khung 13 cột nước phụt sau lưng Tư Lưới; khung 19 bốn người dân khác nhau; khung 21 đáy biển đúng màu cả chương → đăng.
 - Còn yếu: khung 10 Hến nắm khăn thay vì ôm ốc, khung 17 Múc để ngón tay sát miệng.
+
+## Chương 12 · 24/12
+- Tranh lượt 1: **NQ 8.3, chung 7.6** (dưới mức 8.5 / 8; phần lớn là khác lời tả lúc vẽ). Sau đó thay khung 20, không chấm lại.
+- Người đọc lạ, hai người đọc cùng một bản (dễ hiểu / thoại / tranh / muốn đọc tiếp): 5.5 / 8 / 7 / 8 · **6.5 / 8.5 / 7.5 / 8.5**. Đọc trước khi sửa chữ, chưa thử lại.
+- Đã sửa theo người đọc: lời dẫn đầu chương nhắc trục đã nứt và người ở dưới đang ráng đẩy (01, 02), bà Cân nói rõ ra đón họ về (04), "Con tôi không có. Con người khác thì có." (09, 10), ông Đèn hỏi người trên đảo có quay lại không (15), Khơi và ông Đèn nói rõ ai ở lại giữ cửa (21, 23), câu cuối chương → đăng.
+- Còn yếu: hai khung đầu ông Đèn dưới giếng tối, khó thấy cái trục nứt.
