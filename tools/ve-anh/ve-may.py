@@ -22,8 +22,12 @@ def nho(f):  # tờ mẫu thu còn 640px: vẫn giữ đúng mặt, áo mà nhan
     return str(g)
 
 
-def doi_may_ranh():  # 22/12/2026 máy 16 GB treo cứng rồi tự khởi động lại hai lần: swap lên 12 GB, và ổ đĩa đầy không ghi được swap
-    while float(re.search(r"used = ([\d.]+)M", subprocess.check_output(["sysctl", "-n", "vm.swapusage"], text=True))[1]) > 5000 or shutil.disk_usage("/System/Volumes/Data").free < 12e9:
+def so(ten):
+    return subprocess.check_output(["sysctl", "-n", ten], text=True)
+
+
+def doi_may_ranh():  # 22/12/2026 máy 16 GB treo cứng rồi tự khởi động lại hai lần: swap lên 12 GB, và ổ đĩa đầy không ghi được swap. Mức căng 1 là bình thường
+    while int(so("kern.memorystatus_vm_pressure_level")) > 1 or float(re.search(r"used = ([\d.]+)M", so("vm.swapusage"))[1]) > 10000 or shutil.disk_usage("/System/Volumes/Data").free < 12e9:
         print(time.strftime("%H:%M"), "máy căng bộ nhớ hoặc ổ đĩa sắp đầy, chờ 60 giây", flush=True)
         time.sleep(60)
 

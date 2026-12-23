@@ -1,0 +1,12 @@
+// Gói ngôn tình phố núi: bản máy đọc của docs/the-loai/ngon-tinh-pho-nui.md mục 4 đến 6. Sửa ở đây thì sửa cả file md.
+export const ROLE = 'an original contemporary Vietnamese romance webtoon set in a cool-season highland town';
+export const STYLE = 'Original contemporary hill-town romance webtoon, full color 2D illustration for phone reading. Delicate tapered lineart in warm dark brown, slightly firmer outer contour, very light lines on nose and lips. Clean cel shading in two soft tones, warm peach bounce light in skin shadows, gentle rosy blush. Expressive eyes: defined upper lash line, layered iris, one clear catchlight, visible upper eyelid. Hair in large flowing locks with fine loose strands and one soft sheen band. Attractive adults, natural elegant proportions, about seven and a half heads tall, each with a clearly different face shape, eyes, nose, hair and build. Stylish clothes with believable folds. Simplified backgrounds, clear cool air, soft depth of field, warm directional light, matte finish.';
+export const MOOD = {
+  A: 'Quiet tension: cool blue-grey light with one small warm light source, soft rim light on hair and shoulders, still posture, eyes partly shaded but catchlight kept, generous negative space.',
+  B: 'Bright airy light in soft pastels, simple background. Light comic reaction: wider eyes, pink ears and cheeks, one small sweat drop, lively asymmetric pose. Faces stay on-model and pretty, never chibi.',
+  C: 'Golden sun or lamp backlight, glowing hair edges, soft bokeh, blush on cheeks and ears, close framing, shallow depth of field, small space between the two, crisp eyes.',
+  D: 'Clear soft daylight or cosy practical lamps, believable lived-in location with a few telling objects, calm composition, natural relaxed body language, accurate perspective.',
+  E: 'Gentle memory: faded warm cream and lilac palette, soft light leaks, lighter lineart, blurred vignette edges, faces remain clear.',
+};
+export const AVOID = 'Avoid: photorealism, 3D render, glossy plastic or airbrushed skin, wet-looking highlights all over the face, grey or muddy skin, identical faces, childlike adults, chibi bodies, oversized eyes, needle-sharp chins, huge necks or shoulders, permanent frown, thick uniform outlines, harsh black shadows, stray lines, scratches or X marks on faces, extra or fused fingers, stiff symmetrical standing, cluttered or neon backgrounds, any text, letters, logos, speech bubbles, watermark, nudity, gore.';
+export const MAU = null;

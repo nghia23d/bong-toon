@@ -9,6 +9,7 @@
 | `ngon-tinh-co-trang.md` | Ngôn tình cổ trang kiểu manhua Trung (phủ quan, hậu viện, nha môn), màu, cuộn dọc, 13+ | Đã dùng cho Mười Ngày Hưu Thư |
 | `cung-dinh-viet.md` | Cổ trang Việt, cung đình / triều đấu (phỏng theo Huế thế kỷ 19), bảng màu sơn mài trên nét webtoon sạch, 13+ | Đã dùng cho Hổ Phải Thua |
 | `phieu-luu-bien.md` | Phiêu lưu – hành động biển, làng chài hư cấu, đêm xanh đèn cam, vẽ bằng máy Mac, 13+ | Đang dùng cho Chạy Trước Biển |
+| `ngon-tinh-pho-nui.md` | Tình cảm hiện đại Việt, phố núi mùa lạnh, ấm và trong, màu, cuộn dọc, vẽ bằng Codex, 16+ | Dành cho Thuê Anh Xin Lỗi Em, chưa vẽ thử |
 | (tạo mới) manhua tu tiên, manga học đường, hiện đại lãng mạn… | | Chép mẫu dưới đây |
 
 ## Một gói gồm 7 mục (giữ đúng thứ tự, để AI đọc nhanh)

@@ -16,8 +16,10 @@ const thieu = Array.from({ length: n - 1 }, (_, i) => i + 1).filter((i) => !ke[i
 if (thieu.length) { console.error(`Thiếu tóm tắt chương ${thieu.join(', ')} trong ${R}/story/da-ke.json`); process.exit(1); }
 const OUT = `tools/ve-anh/out/doc/${slug}-ch${pad(n)}`, DIST = 'tools/ve-anh/out/doc/dist';
 rmSync(OUT, { recursive: true, force: true }); mkdirSync(OUT, { recursive: true });
+if (!process.env.DA_DUNG) { // chụp chương thứ hai trở đi trong cùng một lần: DA_DUNG=1 để khỏi dựng lại trang
 execFileSync('node', ['tools/ve-anh/nen-anh.mjs'], { stdio: 'ignore' });
 execFileSync('npx', ['astro', 'build', '--outDir', DIST], { env: { ...process.env, DRAFT: '1' }, stdio: ['ignore', 'ignore', 'inherit'] });
+}
 
 const { chromium } = createRequire(`${homedir()}/pt-coach/`)('playwright-core');
 const b = await chromium.launch({ executablePath: process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' });

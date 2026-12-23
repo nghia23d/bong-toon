@@ -1,9 +1,10 @@
 // Vẽ bản mẫu nhân vật (docs/quy-trinh/3-ve-anh.md): in prompt vẽ character sheet cho mọi nhân vật, Codex lưu vào characters/<id>/default.png.
-// Chạy: [TRUYEN=<slug>] node tools/ve-anh/ve-sheet.mjs | codex exec -s workspace-write --skip-git-repo-check -C . [-i <ảnh mẫu nét>...] -
+// Chạy: [TRUYEN=<slug>] [AI=<id,id>] node tools/ve-anh/ve-sheet.mjs | codex exec -s workspace-write --skip-git-repo-check -C . [-i <ảnh mẫu nét>...] -
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { STYLE, AVOID, BIBLE, R, ROLE } from './khoi.mjs';
 const P = R === '.' ? '' : R + '/';
-const todo = Object.values(BIBLE).filter((b) => !existsSync(`${P}characters/${b.id}/default.png`));
+const AI = process.env.AI?.split(','); // AI=ngan,tin: chỉ vẽ vài người (vẽ thử hai vai chính trước, ưng mới vẽ cả bộ)
+const todo = Object.values(BIBLE).filter((b) => (!AI || AI.includes(b.id)) && !existsSync(`${P}characters/${b.id}/default.png`));
 // bản mẫu theo trang phục: bản (version) dùng >=10 khung thì có tờ riêng characters/<id>/<version>.png, vì chữ "OUTFIT" không thắng được áo trên tờ default
 const dem = {}; for (const d of existsSync(`${P}chapters`) ? readdirSync(`${P}chapters`) : []) { const f = `${P}chapters/${d}/script.json`; if (existsSync(f)) for (const p of JSON.parse(readFileSync(f, 'utf8')).panels) for (const c of p.cast || []) if (c.version && c.version !== 'default') dem[`${c.id}/${c.version}`] = (dem[`${c.id}/${c.version}`] || 0) + 1; }
 const bo = Object.entries(dem).filter(([k, n]) => n >= 10 && existsSync(`${P}characters/${k.split('/')[0]}/default.png`) && !existsSync(`${P}characters/${k}.png`)).map(([k]) => { const [id, v] = k.split('/'); return { b: BIBLE[id], v, vt: BIBLE[id].versions[v].replace(/^[^:]*:\s*/, '') }; });

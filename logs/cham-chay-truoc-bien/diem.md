@@ -52,3 +52,15 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Người đọc lạ, lượt 1 và 2 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 7 / 8 / 7 / 9 · **7.5 / 8 / 7 / 8.5**. Lượt nào cũng kể lại đúng cả chương. Sau lượt 2 sửa 7 câu bị nhắc và khung 21, không đọc thử lại (Nghĩa cần máy) → đăng.
 - Đã sửa theo người đọc: hai người đứng cạnh nhau sau một thanh đẩy (13, 14, 16), đế giày chữ X vẽ lại thành bước chân thật (22), khung "năm mét" có đủ xe, đá, hai anh em (24), dấu ủng của Hến dẫn về hải đăng (28), thẻ tên nhắc lại cho Nhâm, Út Lượm, bác Nhơn, chú Bảy.
 - Còn yếu: vết nứt vẽ trên mặt bánh đá chứ không thấy trục, cột ở sân đình có thanh ngang (khác ảnh mẫu `places/san-dinh.png`), tấm ván sau lưng Khơi ở khung 24.
+
+## Chương 8 · 24/12
+- Tranh lượt 1: NQ 8.1, chung 6.7. Lượt 2 (vẽ lại 14 khung): NQ 8.4, chung 7.4. Lượt 3 (thay 13, 17): **NQ 8.3, chung 7.4** (dưới mức 8.5 / 8; phần lớn là khác lời tả lúc vẽ, người đọc không thấy; hết ba lượt nên lấy bản tốt nhất).
+- Người đọc lạ, lượt 1 và 2 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 7 / 8 / 6 / 9 · **7 / 8 / 6.5 / 8.5**. Lượt nào cũng kể lại đúng cả chương.
+- Đã sửa theo người đọc: nói rõ vì sao cần thư của anh Khơi, vì sao Hến nghi ông Đèn, vết khắc trên cột nhà là anh Khơi đoán em cao tới đâu, đồng hồ kêu thì leo cho át tiếng xích, câu Tép dụ lính gác → đăng.
+- Còn yếu: khung 13 không thấy ốc xà cừ sau tháp, khung 17 không thấy dây xích, đồng hồ của Hến mất ở khung 06 và 20, mặt đồng hồ tường ở khung 26 khác khung 19 và 27.
+
+## Chương 9 · 24/12
+- Tranh lượt 1: **NQ 9.1, chung 8.2** (đạt).
+- Người đọc lạ, lượt 1 và 2 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 6.5 / 7.5 / 6 / 8 · **8 / 8 / 6.5 / 8.5**. Lượt nào cũng kể lại đúng cả chương.
+- Đã sửa theo người đọc: vạch sơn mười hai giờ được giải thích trước khi dùng làm bằng chứng, nói thẳng "thổi tù và trễ bảy phút, rồi vặn đồng hồ lùi cho khớp", câu buộc tội và câu cuối viết ngắn lại → đăng.
+- Còn yếu: người đọc vẫn chê tranh ở mức 6.5, tay và đồ vật nhỏ chưa đều giữa các khung.
