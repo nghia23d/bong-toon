@@ -11,3 +11,19 @@ Hai người đọc lạ (A, B) + một biên tập chấm chữ; đạo diễn 
 | 24/12/2026 | Lời tả hình ch2 đến ch5 | 6,8 · 7,2 · 7,0 · 7,4 | 30 lỗi, sửa cả 30: hướng đứng trước cổng, vật thiếu tờ mẫu, hai động tác trong một khung, câu phủ định |
 | 24/12/2026 | Kịch bản ch6 đến ch10, lượt 1 | A 8,5 · 8 · 8,5 · 8,3 · 8,3 (cả truyện 8,4) — B 7,8 · 7,2 · 7,9 · 8,1 · 7,7 (cả truyện 7,8) | sửa: tấm thẻ mười, tin "Đừng đi." chưa gửi, bến xe ch8, thêm khung gạch nợ và khung ông khách tự viết ở ch10 |
 - Biên tập chương 6 đến 10: 8.8 / 8.7 / 8.2 / 8.9 / 8.6, cả truyện **8.6**. Đạo diễn tranh (phân cảnh) chương 6 đến 10: 8.3 / 7.5 / 8.1 / 8.0 / 7.9; đã sửa đủ 30 chỗ bị nhắc (người ba tay, bong bóng đè điểm nhấn, đàn sai vách, miếng vá nhảy sang tay kia), chưa chấm lại.
+
+## Tranh và đọc thử (sau khi vẽ)
+
+Người đọc lạ chấm: dễ hiểu / thoại / tranh / muốn đọc tiếp. Mỗi lượt là người mới.
+
+| Ngày | Chương | Điểm | Ghi chú |
+| --- | --- | --- | --- |
+| 24/12/2026 | 1, tranh | nhất quán 9,1 · chung 8,5 | 26 khung, vẽ lại 9 khung sau lượt này |
+| 24/12/2026 | 1, đọc lượt 1 | 7/8/7,5/8 · 7/7,5/7,5/8 · 8/8,5/8,5/8,5 | |
+| 24/12/2026 | 1, đọc lượt 2 | 7/8/8/8 · 7,5/8,5/8,5/8,5 | chữ m đỏ bị tưởng lỗi phông: thêm nhãn "Thẻ gõ máy cũ" |
+| 24/12/2026 | 1, đọc lượt 3 | **8/8,5/8,5/8,5 · 8/8/7,5/8** | cả hai kể lại đúng; sửa nốt câu bị chê rồi đăng |
+| 24/12/2026 | 2, tranh lượt 1 rồi 2 | 8,6 · 8,4 → 9,0 · 8,7 | sửa 08, 19, 20, 22, 23; còn 15 và 24 vẽ sai cổng |
+| 24/12/2026 | 2, đọc lượt 1 | 6/7/6,5/8 · 6,5/8/7/8 · 7/7,5/7,5/8,5 | |
+| 24/12/2026 | 2, đọc lượt 2 | 7/8/7,5/8 · 7/8/7,5/8,5 · 7,5/8,5/7,5/8,5 | chưa đăng: chờ vẽ lại 15, 24 |
+
+Còn yếu ở chương 1: mặt dây âm thoa khung 14, 26 trông như cái kẹp; mặt trong cổng gắn xích bằng bản sắt, mặt ngoài móc vào vòng nên dễ tưởng vẽ lệch.

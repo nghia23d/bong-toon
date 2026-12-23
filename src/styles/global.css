@@ -515,6 +515,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .strip-end{padding:80px 20px 110px;text-align:center;display:grid;gap:16px;justify-items:center;line-height:1.5}
 .end-k{display:flex;align-items:center;gap:14px;font:800 20px/1 var(--head);letter-spacing:.02em;color:var(--ink2)}
 .end-k::before,.end-k::after{content:"";width:28px;height:5px;background:var(--main);clip-path:polygon(0 45%,100% 0,97% 100%,3% 85%)}
+.end-cho{color:var(--ink2);max-width:26em;text-wrap:balance}
 .end-hook{font-weight:700;font-size:clamp(21px,4.4cqw,28px);line-height:1.35;max-width:20em;text-wrap:balance}
 .end-next{display:grid;grid-template-columns:64px minmax(0,1fr) 24px;gap:16px;align-items:center;width:min(100%,480px);margin-top:10px;padding:10px 18px 10px 10px;border-radius:var(--r);background:var(--main);color:var(--on-main);text-decoration:none;text-align:left;box-shadow:0 5px 0 var(--main-d);transition:transform var(--t) var(--spring),box-shadow var(--t) var(--spring)}
 .end-next:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--main-d)}
@@ -558,8 +559,8 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 /* có JS: bong bóng đặt đúng chỗ người nói, bubbles.js tự dịch thân cho vừa khung và giữ đuôi chỉ vào người nói */
 .bb{position:absolute;transform:translate(-50%,-50%);max-width:52%;width:max-content;margin:0;padding:1em 1.5em;font-family:var(--talk);font-weight:600;font-size:clamp(14.6px,2.4cqw,19px);line-height:1.2;text-transform:uppercase;letter-spacing:.01em;text-align:center;color:#111318;background:#F6F6F8;border:1.5px solid #2A2C33;border-radius:50%;text-wrap:balance;box-shadow:0 2px 0 rgba(0,0,0,.08)} /* bong bóng elip trắng xám, chữ in hoa viết tay đậm, như truyện chính hiệu */
 .bb-say::after{content:"";position:absolute;left:calc(50% + var(--tx,0px));width:.8em;height:.8em;background:#F6F6F8;border:1.5px solid #2A2C33;border-top:0;border-left:0;transform:translateX(-50%) rotate(45deg) skew(12deg,12deg)}
-.bb-say.bb-t::after{bottom:-.47em}
-.bb-say.bb-b::after{top:-.47em;transform:translateX(-50%) rotate(225deg) skew(12deg,12deg)}
+.bb-say.bb-t::after{bottom:calc(var(--ty,0px) - .47em)}
+.bb-say.bb-b::after{top:calc(var(--ty,0px) - .47em);transform:translateX(-50%) rotate(225deg) skew(12deg,12deg)}
 /* bong bóng hét cũng có đuôi chỉ người nói (nhìn là biết ai) */
 .bb-shout::after{content:"";position:absolute;left:calc(50% + var(--tx,0px));width:.8em;height:1.3em;background:#fff;transform:translateX(-50%);clip-path:polygon(0 0,100% 0,50% 100%)}
 .bb-off::after{display:none} /* người nói ở ngoài khung (off: true): không chỉ vào ai trong tranh; câu nói thường thì đuôi quay ra mép trái hoặc phải */

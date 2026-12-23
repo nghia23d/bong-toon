@@ -93,4 +93,4 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Tranh lượt 1: **NQ 8.3, chung 7.4** (NQ và mức chung đều dưới ngưỡng 8,5 / 8). Sau đó thay khung 03, 07, 22, 24, không chấm lại.
 - Người đọc lạ (dễ hiểu / thoại / tranh / muốn đọc tiếp): lượt 1 người thứ nhất 4.5 / 6 / 6.5 / 5. Sửa chữ xong, hai người mới: **7.5 / 8.5 / 6.5 / 4** · **6.5 / 7.5 / 6.5 / 5** (điểm cuối thấp vì truyện đã khép, web lúc đó còn báo có chương 15).
 - Đã sửa theo người đọc: bong bóng trống bị tưởng là web lỗi, giờ là chữ nhòe (`nhoe`); lời dẫn nói rõ xe mất là xe chị Kình, Khơi còn sống; câu "trả bảy phút" viết lại; câu hỏi của bác Nhơn nhắc lại nguyên văn từ chương 7 → đăng.
-- Còn yếu: khung 10 châm dầu vào hũ tròn chứ không phải cây đèn, khung 25 chỉ thấy bốn bàn tay chứ chưa thấy cả đảo, khung 27 Hến nhắm mắt. Sẽ vẽ lại.
+- Còn yếu: khung 10 châm dầu vào hũ tròn chứ không phải cây đèn, khung 25 chỉ thấy bốn bàn tay chứ chưa thấy cả đảo, khung 27 Hến nhắm mắt. Đã nhờ Codex vẽ lại cả bốn khung 10, 25, 26, 27 (24/12).

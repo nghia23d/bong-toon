@@ -7,7 +7,7 @@ function fix(cap) {
   const bs = [...cap.querySelectorAll('.bb')];
   if (!bs.length) return;
   cap.classList.add('bb-do'); // đo ở cỡ thật: hiệu ứng scale lúc chưa hiện làm lệch tâm
-  bs.forEach((el) => { el.style.marginTop = el.style.marginLeft = el.style.width = ''; el.style.removeProperty('--tx'); });
+  bs.forEach((el) => { el.style.marginTop = el.style.marginLeft = el.style.width = ''; el.style.removeProperty('--tx'); el.style.removeProperty('--ty'); });
   // chữ xuống dòng thì hộp giữ nguyên bề rộng tối đa, hai bên trống hoác: thu hộp vừa dòng dài nhất
   for (const el of bs) {
     const r = document.createRange(); r.selectNodeContents(el); const ls = [...r.getClientRects()].filter((x) => x.width > 1);
@@ -19,10 +19,13 @@ function fix(cap) {
   // tràn mép trái/phải: dịch thân bong bóng vào trong, đuôi dịch ngược lại để vẫn chỉ vào người nói
   for (const el of bs) {
     if (el.classList.contains('bb-narr')) continue;
-    const b = box(el), dx = b.l < H.left + E ? H.left + E - b.l : b.r > H.right - E ? H.right - E - b.r : 0;
+    const b = box(el), le = el.dataset.than ? ((+el.dataset.than - parseFloat(el.style.getPropertyValue('--x'))) / 100) * H.width : 0; // than: thân bong bóng đặt ở chỗ khác người nói (né mặt), đuôi vẫn ở x
+    b.l += le; b.r += le; const dx = le + (b.l < H.left + E ? H.left + E - b.l : b.r > H.right - E ? H.right - E - b.r : 0);
     if (!dx) continue;
     const lim = el.offsetWidth / 2 - 18;
-    el.style.marginLeft = dx + 'px'; el.style.setProperty('--tx', Math.max(-lim, Math.min(lim, -dx)) + 'px');
+    const tx = Math.max(-lim, Math.min(lim, -dx)), a = el.offsetWidth / 2;
+    el.style.marginLeft = dx + 'px'; el.style.setProperty('--tx', tx + 'px');
+    if (el.matches('.bb-say:not(.bb-card)')) el.style.setProperty('--ty', (el.offsetHeight / 2) * (1 - Math.sqrt(1 - (tx / a) ** 2)) + 'px'); // bong bóng bầu dục: đuôi càng xa giữa càng phải nhích vào mới dính mép
   }
   // lời dẫn, thẻ tên xếp trước ở mép khung (hai lời dẫn cùng chỗ thì xếp chồng); bong bóng thoại né quanh chúng
   const order = [...bs.filter((e) => e.classList.contains('bb-narr')), ...bs.filter((e) => !e.classList.contains('bb-narr'))];

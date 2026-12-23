@@ -46,8 +46,8 @@
 
 ### Mười một thứ Năm, 17:00 (ngoặc kép: lời khách nhắn)
 
-1. 26/11, nắng xiên. "Tôi để người ta tin sai về mình."
-2. 3/12, sương mù. "Người đó không khóc. Đừng viết cho người khóc."
+1. 26/11, nắng xiên. "Tôi để người ta hiểu lầm mình."
+2. 3/12, sương mù. "Người đó không dễ khóc đâu. Đừng viết kiểu mùi mẫn."
 3. 10/12, mưa bụi. "Chuyện đó xảy ra vào một thứ Năm."
 4. 17/12, gió, trăng hơn nửa. "Có một chuyến xe mười giờ đêm." 18:00 lên dây lượt một.
 5. 24/12, trăng mười sáu. "Chưa cho trả đơn. Tuần này nghỉ. Câu số năm để sau." 21:00 gặp Quân.
@@ -211,7 +211,7 @@ Câu **in đậm** kịch bản giữ nguyên chữ. **Cổng** là khung chữ 
 2. Má đọc tới câu "Tha thì bà mở nắp đàn". "Vậy bữa con Ngân gõ một cái…" "Tôi tưởng bà tha rồi." "Tôi lấy hơi rồi. Nó nói trước." Hai người nhìn Tín. Ba đứng dậy, ra vườn.
 3. Ba đứng giữa luống cúc, cầm kéo mà không cắt. Tín đứng ngoài cửa kính. **"Sáng nào con cũng thấy ba đặt hoa." "Dạ." "Thấy mà không nói." "…Dạ."** Anh đợi một tiếng "Ờ". Ba không ờ. Má hâm lại cơm: **"Má còn giận. Mà hồi đó con mới mười hai tuổi."**
 4. Năm giờ, đèn cổng sáng lại. Anh ngồi ngoài bậc. **"Cổng đâu có khóa." "Tôi biết. Tôi đợi cô mở." "…Kêu Ngân được rồi."** "Nói rồi hả?" "Rồi. Ba tôi không thèm ờ." Mắt anh đỏ. "Tôi ôm Ngân được không?" *(rung động)*
-5. "Khoan. Nghe cái này đã." Cô đưa anh tấm năm: "Của đàn nhà anh. Đem về đi." Rồi đặt xuống bậc tám tấm kia, tờ lịch, ổ khóa. **"Mỗi tuần tôi mở thêm một gang cho anh tin. Lần cuối bắt anh đọc to mấy câu này, rồi khóa anh ở ngoài."** Im. "Tôi xin lỗi. Tôi để anh tin sai về mình."
+5. "Khoan. Nghe cái này đã." Cô đưa anh tấm năm: "Của đàn nhà anh. Đem về đi." Rồi đặt xuống bậc tám tấm kia, tờ lịch, ổ khóa. **"Mỗi tuần tôi mở thêm một gang cho anh tin. Lần cuối bắt anh đọc to mấy câu này, rồi khóa anh ở ngoài."** Im. "Tôi xin lỗi. Tôi để anh hiểu lầm mình."
 6. Anh nhìn ô thứ hai trên lịch, rất lâu. *(poster)* **"Bữa cô mở thêm một gang, cũng là tính hả?" "…Bữa đó tôi tự nhủ vậy."** Đứng riêng một khung: **"Tôi mừng cả tuần."** Rồi: **"Tôi đâu có quyền giận. Mà tôi giận. Thứ Năm tới đừng đợi." "Đợi hay không là chuyện của tôi."**
 7. Đêm nào cô cũng để đèn, mở cổng; bên kia dốc, Tín kéo rèm. Chiều 27/1 nhà hát gọi: vẫn chưa có thợ chính, tám giờ sáng mai cô có mặt thì nhận luôn. Phải đi tối nay. Anh dặn đừng đợi, cô không nhắn.
 8. Tối 27/1, ba đem cúc vô. **"Mười bảy năm cúc trắng, ông cúng tôi hả?" "Bà có nói bà thích gì đâu." "Ông có hỏi đâu."** *(hài)* Má buột miệng: **"Bán cây đàn ông cũng có hỏi đâu."** Im phắc. "Vậy giờ tôi hỏi. Bà mở không?" "…Để từ từ." Ba xách va li ra nhà kính.

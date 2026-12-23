@@ -1,7 +1,7 @@
 {
  "n": 1,
  "title": "Em không cần ai.",
- "hook": "Người trả tiền cho Tín đang đứng ngay sau cổng xanh. Cô còn chín lần, và một ổ khóa.",
+ "hook": "Vì sao cô tự thuê người tới xin lỗi mình? Còn chín thứ Năm nữa là tới ô treo ổ khóa.",
  "panels": [
   {
    "id": "ch01-p01",
@@ -58,7 +58,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tín — chủ tiệm Nói Hộ, cả Đà Lạt có đúng một tiệm",
+     "text": "Tín — chủ tiệm Nói Hộ",
      "x": 14,
      "y": 3
     },
@@ -66,8 +66,9 @@
      "who": "tin",
      "type": "inner",
      "text": "Ai ngại xin lỗi thì thuê tôi nói hộ.",
-     "x": 62,
-     "y": 13
+     "x": 56,
+     "y": 11,
+     "than": 84
     },
     {
      "who": "tin",
@@ -105,7 +106,7 @@
     {
      "who": "khach",
      "type": "sms",
-     "text": "Mười thứ Năm liền, năm giờ chiều, tới cổng xanh xin lỗi một cô giùm tôi.",
+     "text": "5 giờ chiều thứ Năm, tới cổng xanh xin lỗi một cô giùm tôi. Mười tuần liền.",
      "x": 34,
      "y": 28
     },
@@ -119,7 +120,7 @@
     {
      "who": "khach",
      "type": "sms",
-     "text": "Tôi để người ta tin sai về mình.",
+     "text": "Tôi để người ta hiểu lầm mình.",
      "x": 34,
      "y": 65
     }
@@ -199,8 +200,8 @@
      "who": "tin",
      "type": "say",
      "text": "Dạ không. Có người trả tiền rồi.",
-     "x": 68,
-     "y": 90
+     "x": 26,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -232,15 +233,24 @@
      "who": "tin",
      "type": "card",
      "text": "Anh xin lỗi vì đã không biết trân trọng em.",
-     "x": 58,
-     "y": 14
+     "x": 42,
+     "y": 8,
+     "than": 76
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Thẻ gõ máy cũ — chữ m nào cũng đỏ",
+     "x": 78,
+     "y": 58
     },
     {
      "who": "tin",
      "type": "card",
      "text": "Nếu được làm lại, anh sẽ không buông tay em.",
-     "x": 68,
-     "y": 90
+     "x": 40,
+     "y": 93,
+     "than": 56
     }
    ],
    "sfx": [
@@ -295,14 +305,6 @@
      "text": "Trời ơi, nghe đứt ruột. Tha cho nó đi con.",
      "x": 34,
      "y": 16
-    },
-    {
-     "who": "ngan",
-     "type": "say",
-     "text": "Bác thương thì dắt về đi.",
-     "x": 80,
-     "y": 90,
-     "off": true
     }
    ],
    "sfx": [],
@@ -337,11 +339,20 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "ngan",
+     "type": "say",
+     "text": "Con không tha đâu. Bác thương ổng thì dắt ổng về đi.",
+     "x": 50,
+     "y": 9,
+     "than": 68
+    },
+    {
      "who": "barau",
      "type": "say",
-     "text": "…Ốm nhách. Thôi, bác đi bán rau.",
-     "x": 68,
-     "y": 24
+     "text": "Ốm nhách. Dắt về tốn cơm. Thôi, bác đi bán rau.",
+     "x": 76,
+     "y": 91,
+     "than": 70
     }
    ],
    "sfx": [],
@@ -372,7 +383,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cô gái sau cổng xanh",
+     "text": "Bên trong cổng xanh.",
      "x": 14,
      "y": 3
     },
@@ -380,15 +391,17 @@
      "who": "ngan",
      "type": "say",
      "text": "Chưa đúng.",
-     "x": 26,
-     "y": 20
+     "x": 54,
+     "y": 14,
+     "than": 41
     },
     {
      "who": "ngan",
      "type": "say",
      "text": "Câu này đem xin lỗi con mèo cũng được.",
-     "x": 40,
-     "y": 91
+     "x": 56,
+     "y": 91,
+     "than": 42
     }
    ],
    "sfx": [],
@@ -473,8 +486,8 @@
     {
      "who": "tin",
      "type": "card",
-     "text": "Xin lỗi em mà. Nha? Nha nha?",
-     "x": 74,
+     "text": "Xin lỗi em mà. Nha nha?",
+     "x": 80,
      "y": 78
     }
    ],
@@ -523,8 +536,8 @@
     {
      "text": "TINH",
      "size": "M",
-     "x": 66,
-     "y": 24,
+     "x": 28,
+     "y": 30,
      "rotate": 0
     }
    ],
@@ -555,7 +568,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Nặng. Ướt. Ngọt dính răng.",
+     "text": "Giọng một nặng. Giọng hai ướt. Giọng ba ngọt dính răng.",
      "x": 58,
      "y": 8
     },
@@ -609,7 +622,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Nãy giờ chưa có chữ nào của anh hết.",
+     "text": "Nãy giờ anh toàn đọc thẻ. Chưa nói chữ nào của anh hết.",
      "x": 76,
      "y": 9
     },
@@ -623,7 +636,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Chữ 'hả' thì đúng.",
+     "text": "Chữ 'hả' mới đúng là của anh.",
      "x": 76,
      "y": 90
     }
@@ -683,7 +696,15 @@
    "action_en": "TIN crouches on his heels on the LEFT side of the gap, in profile facing RIGHT, both hands around the pot of white chrysanthemums as he sets it on the step right under the gap, its fullest flowers toward the gate; his own RIGHT ear, still deep pink, is toward us and clearly visible; the apology card is stuffed forgotten into his blazer pocket; above him, in the narrow dark gap, NGAN's own LEFT amber eye and the corner of her mouth in a very small smile, looking down at his ear",
    "background_en": "close view of the two tall solid plank gate leaves painted faded sky blue, worn to pale wood along the edges, standing open only a hand's width in the middle with a thin steel chain across the gap at chest height; a rough grey stone post on the right with a small round white enamel lamp, lit; ochre-yellow plaster wall; a few last yellow leaves hanging in from the upper left",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tin",
+     "type": "say",
+     "text": "Chậu cúc khách trả tiền rồi. Tôi để sát cổng cho cô.",
+     "x": 38,
+     "y": 10
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -719,15 +740,16 @@
      "who": "tin",
      "type": "say",
      "text": "Trời còn nắng, sao cô mở đèn?",
-     "x": 40,
-     "y": 79
+     "x": 34,
+     "y": 11
     },
     {
      "who": "ngan",
      "type": "say",
      "text": "…Để anh thấy đường mà về.",
-     "x": 66,
-     "y": 93
+     "x": 57,
+     "y": 25,
+     "than": 69
     }
    ],
    "sfx": [],
@@ -803,7 +825,7 @@
     {
      "who": "bakhach",
      "type": "say",
-     "text": "Ông ơi là ông… Hu hu…",
+     "text": "Trời ơi, giờ ông mới chịu nói… Hu hu…",
      "x": 66,
      "y": 90
     }
@@ -883,7 +905,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Chữ đó có gì mà đúng?",
+     "text": "Chữ 'hả' thì có gì mà đúng?",
      "x": 56,
      "y": 90
     }
@@ -916,7 +938,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Lạ. Cô đó không hỏi ai thuê tôi. Cứ như không cần ai.",
+     "text": "Lạ. Cô đó chẳng thèm hỏi ai thuê tôi. Cứ như không cần ai hết.",
      "x": 50,
      "y": 8
     },
@@ -1022,7 +1044,7 @@
     {
      "who": "ngan",
      "type": "sms",
-     "text": "Tôi để người ta tin sai về mình.",
+     "text": "Tôi để người ta hiểu lầm mình.",
      "x": 68,
      "y": 26
     },

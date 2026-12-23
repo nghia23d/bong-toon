@@ -1,7 +1,7 @@
 {
  "n": 2,
  "title": "Em khó quá.",
- "hook": "Điện thoại của Ngân nằm úp trước mũi giày Tín. Tin vừa sáng trên đó là của chính anh.",
+ "hook": "Tín mà lật chiếc máy đó lên, anh sẽ thấy tin nhắn của chính mình.",
  "panels": [
   {
    "id": "ch02-p01",
@@ -226,7 +226,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Máy già rồi. Cứ gõ chữ m là đỏ mặt, tụt xuống.",
+     "text": "Máy già rồi. Chữ m nào gõ ra cũng đỏ lè, tụt xuống.",
      "x": 50,
      "y": 90
     }
@@ -235,8 +235,8 @@
     {
      "text": "KẸT",
      "size": "M",
-     "x": 72,
-     "y": 22,
+     "x": 82,
+     "y": 48,
      "rotate": -6
     }
    ],
@@ -273,16 +273,18 @@
     {
      "who": "khach",
      "type": "sms",
-     "text": "Người đó không khóc. Đừng viết cho người khóc.",
+     "text": "Người đó không dễ khóc đâu. Đừng viết kiểu mùi mẫn.",
      "x": 34,
-     "y": 10
+     "y": 8,
+     "than": 74
     },
     {
      "who": "tin",
      "type": "sms",
      "text": "Dạ. Chớ người đó là người ra sao anh?",
      "x": 68,
-     "y": 32
+     "y": 44,
+     "than": 29
     },
     {
      "who": "khach",
@@ -320,7 +322,7 @@
     {
      "who": "khachong",
      "type": "say",
-     "text": "Bả còn giận chú ơi. Bán tôi câu nữa đi.",
+     "text": "Chú ơi, bả còn giận. Bán tôi câu nữa đi.",
      "x": 36,
      "y": 10
     }
@@ -351,11 +353,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ông khách ngó lên bảng.",
+     "x": 50,
+     "y": 3
+    },
+    {
      "who": "khachong",
      "type": "say",
-     "text": "Gì đây? 'Cảm ơn anh đã viết đàng hoàng.' Khách khen hả?",
+     "text": "'Cảm ơn anh đã viết đàng hoàng.' Khách khen hả?",
      "x": 50,
-     "y": 9,
+     "y": 15,
      "off": true
     },
     {
@@ -428,15 +437,16 @@
      "who": "tin",
      "type": "card",
      "text": "Anh xin lỗi vì đã giấu em chuyện anh không giỏi như em tưởng.",
-     "x": 56,
-     "y": 10
+     "x": 46,
+     "y": 8,
+     "than": 76
     },
     {
      "who": "tin",
      "type": "card",
      "text": "Anh sợ em thất vọng.",
-     "x": 62,
-     "y": 91
+     "x": 44,
+     "y": 93
     }
    ],
    "sfx": [],
@@ -467,14 +477,14 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Câu đầu anh đoán.",
+     "text": "Câu đầu anh đoán mò.",
      "x": 34,
      "y": 8
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "Câu sau anh đang nghĩ tới tiền.",
+     "text": "Câu sau anh vừa đọc vừa nghĩ tới tiền.",
      "x": 62,
      "y": 91
     }
@@ -553,7 +563,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Đâu có cấm thêm sữa đậu nành.",
+     "text": "Đâu có cấm ghé mua sữa đậu nành.",
      "x": 34,
      "y": 92
     }
@@ -584,11 +594,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Bên trong cổng.",
+     "x": 50,
+     "y": 3
+    },
+    {
      "who": "ngan",
      "type": "say",
      "text": "Ừm… cái này thì đúng.",
      "x": 58,
-     "y": 8
+     "y": 14
     },
     {
      "who": "tin",
@@ -654,7 +671,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Ừ. Không biết thì khỏi áy náy.",
+     "text": "Ừ. Không biết thì anh khỏi áy náy ha.",
      "x": 74,
      "y": 92
     }
@@ -751,10 +768,17 @@
    "dialogue": [
     {
      "who": "",
+     "type": "narr",
+     "text": "Câu này, cô từng đọc trên một tấm thẻ cũ.",
+     "x": 50,
+     "y": 3
+    },
+    {
+     "who": "",
      "type": "card",
      "text": "Em khó quá.",
-     "x": 68,
-     "y": 86,
+     "x": 84,
+     "y": 30,
      "off": true
     }
    ],
@@ -787,8 +811,8 @@
     {
      "text": "KÉT",
      "size": "M",
-     "x": 30,
-     "y": 18,
+     "x": 68,
+     "y": 24,
      "rotate": 0
     }
    ],
@@ -819,7 +843,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Mà khó thì sao.",
+     "text": "Mà khó cũng đâu có sao.",
      "x": 32,
      "y": 10
     },
@@ -929,7 +953,7 @@
     {
      "who": "tin",
      "type": "sms",
-     "text": "Anh ơi, cổ mở thêm một gang!",
+     "text": "Anh ơi, cổ hé cổng thêm một gang!",
      "x": 66,
      "y": 90
     }

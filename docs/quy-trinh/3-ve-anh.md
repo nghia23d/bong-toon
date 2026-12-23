@@ -6,7 +6,7 @@
 
 | Truyện | Cách vẽ |
 | --- | --- |
-| Gió Ngược, Hương Cuối, Mười Ngày Hưu Thư, Hổ Phải Thua | A. Codex (tốn credit gói ChatGPT) |
+| Gió Ngược, Hương Cuối, Mười Ngày Hưu Thư, Hổ Phải Thua, Thuê Anh Xin Lỗi Em | A. Codex (tốn credit gói ChatGPT) |
 | Chạy Trước Biển, truyện mới có nét riêng | B. Máy Mac (miễn phí) |
 
 Nét vẽ (STYLE, MOOD, AVOID) của mỗi gói: `docs/the-loai/<gói>.md`, bản máy đọc `tools/ve-anh/goi/<gói>.mjs`. Truyện chọn bằng `TRUYEN=<slug>` trước lệnh; không đặt là Gió Ngược.
@@ -19,6 +19,7 @@ CHI=<slug> XEM=0 DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5         # vẽ mọi 
 ```
 
 - `CHI` bắt buộc: danh sách truyện được vẽ. `DOI=1` vẽ hai khung một ảnh, tốn nửa credit, khung thấp hơn khoảng 11%. `XEM=0` không để Codex tự soát, rẻ hơn khoảng 40%; người chấm bắt lỗi sau.
+- Muốn tự chọn khung nào vẽ, khung nào chung một ảnh: `TRUYEN=<slug> bash tools/ve-anh/ve-cap.sh <chương> "05+16 07+08 21"`. Dùng khi máy Mac vẽ phần lớn, Codex chỉ vẽ khung khó, hoặc khi muốn ghép đôi cho khéo: `TRUYEN=<slug> node tools/ve-anh/ghep-cap.mjs <chương> 4` in sẵn 4 dòng, mỗi dòng cho một phiên. Mỗi phiên tối đa 4 ảnh, dài hơn thì phần chữ đắt dần. Đo 24/12/2026: một ảnh (hai khung) tốn khoảng 1,4% cửa sổ 5 giờ, 0,23% tuần.
 - **Vẽ lại một khung:** đổi trường `image` trong `script.json` sang tên mới (`18` → `18b`, giữ ảnh cũ), sửa mô tả, chạy lại lệnh trên.
 - **Đổi prompt, cờ hay cách gộp thì thử nhỏ trước:** một chương, ít nhất hai lô, đo bằng `tools/ve-anh/do-token.py`, đạt (≤ 2,5 credit phần chữ mỗi lệnh vẽ) mới chạy song song. Không giết luồng giữa chừng: ảnh dở mất, credit vẫn trừ.
 - **Truyện mới:** vẽ chương 1, dừng lại soát, đạt mới vẽ tiếp.
@@ -50,7 +51,7 @@ TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs                        # nén lên w
   - Tường bếp, bảng: ra chữ vô nghĩa. Ghi "smooth blank plank walls".
   - Khung chỉ có bàn tay: bỏ trống `cast`, tả màu da và tay áo trong `action_en`, không thì ra đồng hồ lạ, tay nhợt.
   - Lỗi nhỏ trên ảnh đẹp (thừa chiếc ủng, cột đèn, da lệch màu) thì sửa điểm ảnh, nhanh hơn vẽ lại và không mất dáng.
-- **Khung gần đẹp, chỉ sai một chỗ:** đừng vẽ lại từ đầu. Đưa chính khung đó làm ảnh mẫu thứ nhất, bản mẫu nhân vật làm ảnh thứ hai (cách viết dòng JSON ở cuối mục sau), prompt bắt đầu bằng "Edit Image 1: keep … exactly as they are. Only change …". Giữ được bố cục, trúng hơn vẽ mới.
+- **Khung gần đẹp, chỉ sai một chỗ:** đừng vẽ lại từ đầu. Đưa chính khung đó làm ảnh mẫu thứ nhất, bản mẫu nhân vật làm ảnh thứ hai (cách viết dòng JSON ở cuối mục sau), prompt bắt đầu bằng "Edit Image 1: keep … exactly as they are. Only change …". Giữ được bố cục, trúng hơn vẽ mới. Khung Codex vẽ cũng sửa được cách này; máy làm mờ mặt thì chỉ lấy đúng chỗ cần bằng `ghep-sua.py`.
 - Khung được phép cao thấp khác nhau: cắt dải ngang cận mắt, cận chân, hoặc nối thêm trời phía trên để bong bóng khỏi che mặt. Web lấy đúng tỉ lệ ảnh; khung thấp hơn bề ngang chỉ đóng một dấu web ở mép.
 - PNG gốc của truyện vẽ bằng máy không lên git: truyện mới thì thêm một dòng `truyen/<slug>/chapters/*/out/` vào `.gitignore`. Xong truyện thì xóa `out/` và `.may-ve/`.
 
@@ -59,8 +60,8 @@ TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs                        # nén lên w
 1. Ngoại hình viết một lần trong `characters/<id>/bible.json`: `appearance_en` (câu đầu nói rõ giới tính, loài: "VY is a WOMAN", "LOC is a small white FOX, not a person"), `identity_keys` (3–5 điểm bắt buộc), `versions` (`"<tên>": "chX-Y: mô tả trang phục"`). Script chèn nguyên văn.
 2. `appearance_en` chỉ tả thứ cố định nhìn thấy được. Tật biểu cảm để ở `voice.json`: "hay nhăn mũi" từng thành vết xước trên mặt ở 25 khung.
 3. **Bản mẫu lấn át chữ.** Chữ trong bible phải khớp ảnh `default.png`; sửa bible thì vẽ lại cả bản mẫu. Trang phục khác dùng từ 10 khung trở lên cần bản mẫu riêng `characters/<id>/<version>.png` (`ve-sheet.mjs` tự vẽ).
-4. **Đồ vật lặp lại:** `props/<id>.json` gồm `id`, `name`, `appearance_en`, `keys`, `match` (cụm từ; khung nào có cụm này thì tự gửi kèm mẫu) và `props/<id>.png`.
-5. **Nơi chốn lặp lại:** `places/<id>.png`, `id` trùng `world.json → places`. Khung có `background_en` bắt đầu bằng `visual_en` của nơi đó thì tự gửi kèm.
+4. **Đồ vật lặp lại:** `props/<id>.json` gồm `id`, `name`, `appearance_en`, `keys`, `match` (cụm từ; khung nào có cụm này thì tự gửi kèm mẫu), `khong` (tùy chọn: khung có cụm này thì KHÔNG gửi, ví dụ đàn đang phủ khăn dùng mẫu khác) và `props/<id>.png`. Mỗi ảnh gửi tối đa 5 mẫu theo thứ tự nhân vật, nơi chốn có `"uu_tien": true` trong `world.json`, đồ vật, nơi chốn khác, mẫu nét.
+5. **Nơi chốn lặp lại:** `places/<id>.png`, `id` trùng `world.json → places`. Khung có `background_en` bắt đầu bằng `visual_en` của nơi đó thì tự gửi kèm. Nơi thay đổi theo thời gian (cây trổ hoa, cổng mở dần): khai ở `world.json → theo_chuong`, khóa là chương `"1"`, khoảng chương `"2-6"`, hay khoảng khung `"3:1-15"`, giá trị là tên file khác trong `places/`; khóa cụ thể viết trước, file chưa có thì được bỏ qua.
 6. Luật chung cho mọi khung (con vật nền, bên nào đeo dao): `world.json → draw_rules_en`.
 7. Mọi nhân vật có mặt trong khung phải nằm trong `cast`, kể cả chỉ lộ bàn tay. Khung chỉ thấy tay thì tả lại màu áo trong `action_en`.
 8. Sau chương 1, chọn khung đẹp nhất mỗi mood làm `style/anchor-<mood>.png`.
@@ -100,6 +101,9 @@ RA=<thư mục thử> HF_HUB_OFFLINE=1 .may-ve/venv/bin/python tools/ve-anh/ve-m
 | `nen-anh.mjs` | Chỉnh màu, dấu chìm, WebP 800px vào `public/truyen/<slug>/`, ghi `src/data/anh.json`. Ảnh PNG mới hơn thì làm lại; `--lai` làm lại hết |
 | `cham-anh.mjs` | Tạo bộ chấm ảnh (`5-cham-diem.md`) |
 | `doc-thu.mjs` | Chụp trang đọc cỡ điện thoại, viết đề cho người đọc lạ (`5-cham-diem.md`) |
+| `ghep-cap.mjs`, `ve-cap.sh` | Codex: gợi ý ghép đôi · vẽ đúng các cặp đã chọn |
+| `ghep-sua.py` | Lấy một vùng từ bản máy Mac sửa ghép vào ảnh gốc, chỗ khác giữ nguyên |
+| `nen-png.py` | Nén lại PNG bản mẫu trước khi commit, không mất điểm ảnh nào |
 | `do-token.py` | Đo credit Codex, ghi `logs/token.csv` |
 | `ve-het.sh` | Bản cũ của `ve-con-thieu.sh`, đừng dùng |
 

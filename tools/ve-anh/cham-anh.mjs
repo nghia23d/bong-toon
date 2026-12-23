@@ -28,7 +28,7 @@ for (let k = 0; k < ps.length; k += MOI) {
 // tờ bản mẫu: mọi nhân vật có mặt, mỗi tấm cao 420
 const cast = [...new Set(ps.flatMap((p) => p.cast.map((c) => c.id)))].filter((id) => existsSync(`${RR}characters/${id}/default.png`));
 const vat = [...new Map(ps.flatMap(propsOf).map((v) => [v.id, v])).values()]; // đồ vật xuyên suốt có trong các khung
-const anhMau = [...cast.map((id) => [id, `${RR}characters/${id}/default.png`]), ...vat.filter((v) => existsSync(`${RR}props/${v.id}.png`)).map((v) => [v.id, `${RR}props/${v.id}.png`]), ...[...new Set(ps.map(placeOf).filter(Boolean).map(placeImg).filter(Boolean))].map((f) => [f.split('/').pop().replace('.png', ''), `${RR}${f}`])];
+const anhMau = [...cast.map((id) => [id, `${RR}characters/${id}/default.png`]), ...vat.filter((v) => existsSync(`${RR}props/${v.id}.png`)).map((v) => [v.id, `${RR}props/${v.id}.png`]), ...[...new Set(ps.map((p) => placeOf(p) && placeImg(placeOf(p), p)).filter(Boolean))].map((f) => [f.split('/').pop().replace('.png', ''), `${RR}${f}`])];
 if (anhMau.length) {
   const tam = await Promise.all(anhMau.map(([, f]) => sharp(f).resize({ height: 420 }).toBuffer({ resolveWithObject: true })));
   let x = 0; const c = tam.map((t) => { const o = { input: t.data, left: x, top: T }; x += t.info.width + 8; return o; });
@@ -56,7 +56,7 @@ HỒ SƠ NHÂN VẬT
 ${cast.map((id) => `- ${id}: ${BIBLE[id]?.appearance_en || '(không có hồ sơ)'}\n  identity_keys: ${(BIBLE[id]?.identity_keys || []).join('; ')}`).join('\n')}
 
 ${vat.length ? `ĐỒ VẬT XUYÊN SUỐT (phải giống bản mẫu đồ vật và giống nhau ở mọi khung)\n${vat.map((v) => `- ${v.id}: ${v.appearance_en}\n  keys: ${v.keys.join('; ')}`).join('\n')}\n\n` : ''}ĐỀ BÀI TỪNG KHUNG (truyện ${slug}, chương ${n})
-${ps.map((p) => `[${ten(p)}] Nhân vật: ${p.cast.map((c) => c.id + ver(c)).join(', ') || 'không'}\n  Hành động: ${p.action_en}\n  Bối cảnh: ${p.background_en}${placeOf(p) && placeImg(placeOf(p)) ? ` (ảnh mẫu: ${placeImg(placeOf(p)).split('/').pop().replace('.png', '')})` : ''}${propsOf(p).length ? `\n  Đồ vật: ${propsOf(p).map((v) => v.id).join(', ')}` : ''}`).join('\n')}
+${ps.map((p) => `[${ten(p)}] Nhân vật: ${p.cast.map((c) => c.id + ver(c)).join(', ') || 'không'}\n  Hành động: ${p.action_en}\n  Bối cảnh: ${p.background_en}${placeOf(p) && placeImg(placeOf(p), p) ? ` (ảnh mẫu: ${placeImg(placeOf(p), p).split('/').pop().replace('.png', '')})` : ''}${propsOf(p).length ? `\n  Đồ vật: ${propsOf(p).map((v) => v.id).join(', ')}` : ''}`).join('\n')}
 
 TRẢ LỜI ĐÚNG MẪU, NGẮN (≤ 300 chữ):
 ĐÃ LÀM: bản mẫu ✓ | lưới ${luoi.length}/${luoi.length} ✓ | ảnh gốc đã mở: <liệt kê>
