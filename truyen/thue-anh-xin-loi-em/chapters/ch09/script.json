@@ -1,7 +1,7 @@
 {
  "n": 9,
  "title": "Em không có lỗi gì.",
- "hook": "Hai chữ “Đừng đi” đã gõ xong. Ngón tay Tín dừng trên nút gửi.",
+ "hook": "Hai chữ “Đừng đi” gõ xong rồi, ngón tay Tín còn dừng trên nút gửi. Xe mười giờ vừa lăn bánh.",
  "panels": [
   {
    "id": "ch09-p01",
@@ -30,7 +30,7 @@
      "expression": "frozen with a piece of tofu between his chopsticks"
     }
    ],
-   "action_en": "TIN's RIGHT inky hand has just laid one small deeply yellowed envelope down exactly in the middle of the table between the rice bowls; DIEU on the LEFT and LAM on the RIGHT both stare down at it",
+   "action_en": "TIN's RIGHT inky hand has just laid the hidden envelope, small and deeply yellowed, down exactly in the middle of the table between the rice bowls; DIEU on the LEFT and LAM on the RIGHT both stare down at it",
    "background_en": "the ground-floor family room of Tin's wooden house, one fixed view from the kitchen end: against the LEFT wall an old upright instrument, its short side toward us, always seen at a three-quarter angle from its right front; CENTRE a rectangular family dining table with a pale green oilcloth, a wooden bench on the far side and two chairs on the near side; BACK wall a wide glass garden door with the greenhouse beyond it; RIGHT wall one window with mustard-brown curtains looking across the valley to the opposite slope; honey-coloured plank walls, a low hanging lamp over the table, a wall clock with a blank face. STATE (noon): lunch on the table; the instrument covered by its dusty-mauve velvet cloth, a small glass vase of fresh white chrysanthemums on top; LAM's old suitcase beside it",
    "technique": null,
    "dialogue": [
@@ -123,7 +123,7 @@
      "expression": "serious, looking up, proud to be trusted"
     }
    ],
-   "action_en": "in a honey-coloured wooden room LAMXUA on the RIGHT kneels on one knee and gives a small new cream envelope to the boy TINNHO on the LEFT, who takes it with both hands; behind them stands a walnut-brown upright piano, just delivered, still half wrapped in brown paper",
+   "action_en": "in a honey-coloured wooden room LAMXUA on the RIGHT kneels on one knee and gives a small new cream envelope to the boy TINNHO on the LEFT, who takes it with both hands; behind them stands the mother's piano, just delivered, still half wrapped in brown paper",
    "background_en": "honey-coloured plank walls in faded light",
    "technique": null,
    "dialogue": [
@@ -169,24 +169,17 @@
      "expression": "seen from behind, small, shoulders shaking"
     }
    ],
-   "action_en": "night: in the foreground on the LEFT the boy TINNHO kneels at the walnut-brown piano and pushes the small envelope deep into the dark opening under the keyboard; through the half open door on the RIGHT DIEUXUA sits at the edge of a bed with her back to us and cries",
+   "action_en": "night: in the foreground on the LEFT the boy TINNHO kneels at the mother's piano and pushes the small envelope deep into the dark opening under the keyboard; through the half open door on the RIGHT DIEUXUA sits at the edge of a bed with her back to us and cries",
    "background_en": "dark wooden house in faded blue",
    "technique": null,
    "dialogue": [
     {
      "who": "tin",
      "type": "say",
-     "text": "Đêm đó con thấy má khóc. Con sợ má đọc xong rồi bỏ đi.",
+     "text": "Đêm đó má khóc. Con đâu biết trong thư viết gì. Con sợ má đọc xong rồi bỏ đi.",
      "x": 50,
      "y": 8,
      "off": true
-    },
-    {
-     "who": "tinnho",
-     "type": "say",
-     "text": "Ba ơi, má nói… để từ từ.",
-     "x": 36,
-     "y": 91
     }
    ],
    "sfx": [],
@@ -197,6 +190,52 @@
   },
   {
    "id": "ch09-p05",
+   "mood": "E",
+   "place": "nha-tin",
+   "scene_tint": "faded memory light, soft dusty rose and pale gold, everything a little lighter than the present",
+   "shot": "medium two-shot, eye level of the child, soft edges, heads start one quarter down from the top",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tinnho",
+     "version": "default",
+     "position": "fg",
+     "expression": "looking at the floor, voice very small"
+    },
+    {
+     "id": "lamxua",
+     "version": "default",
+     "position": "mg",
+     "expression": "the hope going out of his face"
+    }
+   ],
+   "action_en": "TINNHO on the LEFT stands in front of his father with both hands behind his back; LAMXUA on the RIGHT sits on a wooden bench and bends down to him, his big hands open on his knees",
+   "background_en": "honey-coloured plank walls in faded light",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tinnho",
+     "type": "say",
+     "text": "Ba ơi, má nói… để từ từ.",
+     "x": 34,
+     "y": 9
+    },
+    {
+     "who": "lamxua",
+     "type": "say",
+     "text": "…Ờ.",
+     "x": 68,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "04b"
+  },
+  {
+   "id": "ch09-p06",
    "mood": "A",
    "place": "nha-tin",
    "scene_tint": "bright cold noon light from the glass garden door, honey-coloured wood",
@@ -229,7 +268,7 @@
    "image": "05"
   },
   {
-   "id": "ch09-p06",
+   "id": "ch09-p07",
    "mood": "A",
    "place": "nha-tin",
    "scene_tint": "bright cold noon light from the glass garden door, honey-coloured wood",
@@ -262,21 +301,21 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "Vậy bữa con Ngân gõ một tiếng đàn…",
+     "text": "Vậy bữa con Ngân bấm một tiếng đàn…",
      "x": 32,
      "y": 9
     },
     {
      "who": "lam",
      "type": "say",
-     "text": "Tôi tưởng bà tha rồi.",
+     "text": "Tôi tưởng bà tha rồi. Nó nói không phải, tôi mới soạn va li.",
      "x": 70,
      "y": 20
     },
     {
      "who": "dieu",
      "type": "say",
-     "text": "Bữa đó tôi lấy hơi rồi. Nó nói trước.",
+     "text": "Bữa đó tôi lấy hơi rồi. Thằng Tín nói trước.",
      "x": 36,
      "y": 90
     }
@@ -288,7 +327,7 @@
    "image": "06"
   },
   {
-   "id": "ch09-p07",
+   "id": "ch09-p08",
    "mood": "A",
    "place": "nha-tin",
    "scene_tint": "bright cold noon light from the glass garden door, honey-coloured wood",
@@ -325,7 +364,7 @@
    "image": "07"
   },
   {
-   "id": "ch09-p08",
+   "id": "ch09-p09",
    "mood": "A",
    "place": "nha-kinh",
    "scene_tint": "soft white cold daylight through fogged glass",
@@ -345,7 +384,7 @@
      "expression": "a blurred shape behind the fogged glass, waiting"
     }
    ],
-   "action_en": "LAM stands among the knee-high white chrysanthemums with the open wooden-handled shears in his hand and cuts nothing; behind him, outside the closed fogged glass door on the RIGHT, stands TIN",
+   "action_en": "LAM stands among the knee-high white chrysanthemums with the open wooden-handled shears hanging still in his hand; behind him, outside the closed fogged glass door on the RIGHT, stands TIN",
    "background_en": "the inside of a long old glass greenhouse, looking down its central earth path: arched thin white-painted iron frames, slightly fogged panes, long low beds of knee-high chrysanthemums on both sides, white ones on the LEFT and yellow ones still in green bud on the RIGHT, lines of bare bulbs strung overhead, a glass door at the far end, a wooden work table with pots just inside on the RIGHT",
    "technique": null,
    "dialogue": [
@@ -378,7 +417,7 @@
    "image": "08"
   },
   {
-   "id": "ch09-p09",
+   "id": "ch09-p10",
    "mood": "A",
    "place": "nha-kinh",
    "scene_tint": "soft white cold daylight, fogged glass",
@@ -418,7 +457,7 @@
    "image": "09"
   },
   {
-   "id": "ch09-p10",
+   "id": "ch09-p11",
    "mood": "D",
    "place": "nha-tin",
    "scene_tint": "bright cold noon light from the glass garden door, honey-coloured wood",
@@ -464,7 +503,7 @@
    "image": "10"
   },
   {
-   "id": "ch09-p11",
+   "id": "ch09-p12",
    "mood": "A",
    "place": "cong-xanh",
    "scene_tint": "clear cold late sun, pale gold, low from the RIGHT, first blue shadows",
@@ -512,7 +551,7 @@
    "image": "11"
   },
   {
-   "id": "ch09-p12",
+   "id": "ch09-p13",
    "mood": "C",
    "place": "cong-xanh",
    "scene_tint": "clear cold late sun, pale gold, low from the RIGHT, first blue shadows",
@@ -545,7 +584,7 @@
    "image": "12"
   },
   {
-   "id": "ch09-p13",
+   "id": "ch09-p14",
    "mood": "C",
    "place": "cong-xanh",
    "scene_tint": "clear cold late sun, pale gold, low from the RIGHT, first blue shadows",
@@ -598,7 +637,7 @@
    "image": "13"
   },
   {
-   "id": "ch09-p14",
+   "id": "ch09-p15",
    "mood": "A",
    "place": "cong-xanh",
    "scene_tint": "clear cold late sun, pale gold, low from the RIGHT, first blue shadows",
@@ -612,7 +651,7 @@
      "expression": "only her two hands and the fringe of the shawl visible"
     }
    ],
-   "action_en": "NGAN's hands lay things in a row on the grey stone: a small stack of yellowed cream cards, one large sheet with ten small drawn gates of which eight are crossed out in red, and one heavy bright brass padlock",
+   "action_en": "NGAN's hands lay things in a row on the grey stone: a small stack of old cards, the calendar sheet with eight of its ten small drawn gates crossed out in red, one heavy bright brass padlock, and a little apart one single old card with a bent corner",
    "background_en": "worn grey stone with fallen pink petals",
    "technique": null,
    "dialogue": [
@@ -622,6 +661,13 @@
      "text": "Khoan. Coi cái này đã.",
      "x": 50,
      "y": 9
+    },
+    {
+     "who": "ngan",
+     "type": "say",
+     "text": "Tấm này nói cây đàn nhà anh. Anh giữ đi.",
+     "x": 50,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -631,7 +677,7 @@
    "image": "14"
   },
   {
-   "id": "ch09-p15",
+   "id": "ch09-p16",
    "mood": "A",
    "place": "cong-xanh",
    "scene_tint": "clear cold late sun, pale gold, low from the RIGHT, first blue shadows",
@@ -645,14 +691,14 @@
      "expression": "says it plainly, does not spare herself"
     }
    ],
-   "action_en": "NGAN sits on the step, her hands clasped around her knees, and looks at the things on the stone and not at him",
+   "action_en": "NGAN sits on the step, her hands clasped around her knees, and looks down at the things on the stone",
    "background_en": "sky-blue plank leaves and pink cherry blossom, softly blurred",
    "technique": null,
    "dialogue": [
     {
      "who": "ngan",
      "type": "say",
-     "text": "Mỗi tuần tôi mở thêm một gang, cho anh tin.",
+     "text": "Mỗi tuần tôi mở thêm một gang, cho anh tưởng thiệt.",
      "x": 56,
      "y": 9
     },
@@ -671,7 +717,7 @@
    "image": "15"
   },
   {
-   "id": "ch09-p16",
+   "id": "ch09-p17",
    "mood": "A",
    "place": "cong-xanh",
    "scene_tint": "clear cold late sun, pale gold, low from the RIGHT, first blue shadows",
@@ -711,7 +757,7 @@
    "image": "16"
   },
   {
-   "id": "ch09-p17",
+   "id": "ch09-p18",
    "mood": "A",
    "place": "cong-xanh",
    "scene_tint": "clear cold late sun, pale gold, low from the RIGHT, first blue shadows",
@@ -731,7 +777,7 @@
      "expression": "small beside him, watching his finger"
     }
    ],
-   "action_en": "seen over TIN's shoulder: he holds the large sheet with ten small drawn gates on his knees and his RIGHT inky fingertip rests on the second gate, which stands open just one hand wide and is crossed out in red; NGAN sits on the RIGHT",
+   "action_en": "seen over TIN's shoulder: he holds the calendar sheet with its ten small drawn gates on his knees and his RIGHT inky fingertip rests on the second gate, which stands open just one hand wide and is crossed out in red; NGAN sits on the RIGHT",
    "background_en": "sky-blue plank leaves and pink cherry blossom, softly blurred",
    "technique": null,
    "dialogue": [
@@ -745,7 +791,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "…Bữa đó tôi tự nhủ vậy.",
+     "text": "…Tôi cứ tự gạt mình là vậy.",
      "x": 66,
      "y": 90
     }
@@ -757,7 +803,7 @@
    "image": "17"
   },
   {
-   "id": "ch09-p18",
+   "id": "ch09-p19",
    "mood": "A",
    "place": "cong-xanh",
    "scene_tint": "clear cold late sun, pale gold, low from the RIGHT, first blue shadows",
@@ -790,7 +836,7 @@
    "image": "18"
   },
   {
-   "id": "ch09-p19",
+   "id": "ch09-p20",
    "mood": "A",
    "place": "cong-xanh",
    "scene_tint": "clear cold late sun, pale gold, low from the RIGHT, first blue shadows",
@@ -810,7 +856,7 @@
      "expression": "standing in the open gate, chin up, shawl held tight"
     }
    ],
-   "action_en": "on the LEFT TIN stands down on the cobbles with one single yellowed card in his hand; on the RIGHT NGAN stands on the top step in the open gate under the lit lamp",
+   "action_en": "on the LEFT TIN stands down on the cobbles with the fifth card in his hand; on the RIGHT NGAN stands on the top step in the open gate under the lit lamp",
    "background_en": "sky-blue plank leaves and pink cherry blossom, softly blurred",
    "technique": null,
    "dialogue": [
@@ -831,7 +877,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Đợi hay không là chuyện của tôi.",
+     "text": "Cổng tôi để mở. Anh tới giờ nào thì vô giờ đó.",
      "x": 66,
      "y": 90
     }
@@ -843,7 +889,7 @@
    "image": "19"
   },
   {
-   "id": "ch09-p20",
+   "id": "ch09-p21",
    "mood": "B",
    "place": "nha-tin",
    "scene_tint": "dark room, one tiny warm light far outside",
@@ -883,7 +929,7 @@
    "image": "20"
   },
   {
-   "id": "ch09-p21",
+   "id": "ch09-p22",
    "mood": "A",
    "place": "nha-ngan",
    "scene_tint": "cold late afternoon light through the bare window",
@@ -897,16 +943,23 @@
      "expression": "standing very straight, making up her mind"
     }
    ],
-   "action_en": "NGAN stands alone in the middle of the empty room beside the one round table, her cracked phone at her ear, and looks at the cream suitcase by the front door",
+   "action_en": "NGAN stands alone in the middle of the empty room beside the one round table, her cracked phone at her ear, and looks at NGAN's suitcase by the front door",
    "background_en": "Ngan's living room in the old villa: one plain square room with cream walls, dark wooden floorboards and a low wooden ceiling. BACK wall: a small brick fireplace nook on the left that is no longer used, a plain stretch of wall in the middle, kitchen doorway on the right. LEFT wall: one wide window over the front yard, and beneath it a large pale rectangle on the floor and wall where a piano once stood. RIGHT wall: the front door, a tall narrow oval mirror and three wooden coat hooks beside it. STATE (21 to 26 January): empty room: bare floorboards, the pale piano rectangle clearly visible; in the CENTRE only the small round wooden table and one chair under one cloth-shaded hanging lamp; the closed suitcase by the front door",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Thứ Tư. Mai là lần thứ mười.",
+     "x": 50,
+     "y": 2
+    },
     {
      "who": "nhahat",
      "type": "say",
      "text": "Vẫn chưa có thợ chính. Tám giờ sáng mai cô có mặt thì nhận luôn.",
      "x": 50,
-     "y": 9,
+     "y": 15,
      "off": true
     },
     {
@@ -924,7 +977,7 @@
    "image": "21"
   },
   {
-   "id": "ch09-p22",
+   "id": "ch09-p23",
    "mood": "B",
    "place": "nha-tin",
    "scene_tint": "warm honey-gold lamp light, deep blue night behind the glass garden door",
@@ -944,7 +997,7 @@
      "expression": "holding the vase like a schoolboy"
     }
    ],
-   "action_en": "on the RIGHT LAM holds a small glass vase of fresh white chrysanthemums with both hands; on the LEFT DIEU stands in front of the piano with the dusty-mauve velvet cloth and looks at the flowers",
+   "action_en": "on the RIGHT LAM holds a small glass vase of fresh white chrysanthemums with both hands; on the LEFT DIEU stands in front of the mother's piano under its dusty-mauve velvet cloth and looks at the flowers",
    "background_en": "the ground-floor family room of Tin's wooden house, one fixed view from the kitchen end: against the LEFT wall an old upright instrument, its short side toward us, always seen at a three-quarter angle from its right front; CENTRE a rectangular family dining table with a pale green oilcloth, a wooden bench on the far side and two chairs on the near side; BACK wall a wide glass garden door with the greenhouse beyond it; RIGHT wall one window with mustard-brown curtains looking across the valley to the opposite slope; honey-coloured plank walls, a low hanging lamp over the table, a wall clock with a blank face. STATE (night of 27 January, before TIN puts anything down): the instrument covered by its dusty-mauve velvet cloth, a small glass vase of fresh white chrysanthemums on top; LAM's old suitcase beside it until he carries it out; in the RIGHT window one tiny warm lamp on the opposite slope",
    "technique": null,
    "dialogue": [
@@ -977,7 +1030,7 @@
    "image": "22"
   },
   {
-   "id": "ch09-p23",
+   "id": "ch09-p24",
    "mood": "A",
    "place": "nha-tin",
    "scene_tint": "warm honey-gold lamp light, deep blue night behind the glass garden door",
@@ -1010,7 +1063,7 @@
    "image": "23"
   },
   {
-   "id": "ch09-p24",
+   "id": "ch09-p25",
    "mood": "A",
    "place": "nha-tin",
    "scene_tint": "warm honey-gold lamp light, deep blue night behind the glass garden door",
@@ -1030,7 +1083,7 @@
      "expression": "turned away, lips trembling"
     }
    ],
-   "action_en": "on the RIGHT LAM stands beside the big old scuffed chestnut-brown suitcase, one hand already on its handle, and looks at his wife; on the LEFT DIEU has turned her face away",
+   "action_en": "on the RIGHT LAM stands beside LAM's old suitcase, one hand already on its handle, and looks at his wife; on the LEFT DIEU has turned her face away",
    "background_en": "the ground-floor family room of Tin's wooden house, one fixed view from the kitchen end: against the LEFT wall an old upright instrument, its short side toward us, always seen at a three-quarter angle from its right front; CENTRE a rectangular family dining table with a pale green oilcloth, a wooden bench on the far side and two chairs on the near side; BACK wall a wide glass garden door with the greenhouse beyond it; RIGHT wall one window with mustard-brown curtains looking across the valley to the opposite slope; honey-coloured plank walls, a low hanging lamp over the table, a wall clock with a blank face. STATE (night of 27 January, before TIN puts anything down): the instrument covered by its dusty-mauve velvet cloth, a small glass vase of fresh white chrysanthemums on top; LAM's old suitcase beside it until he carries it out; in the RIGHT window one tiny warm lamp on the opposite slope",
    "technique": null,
    "dialogue": [
@@ -1063,7 +1116,7 @@
    "image": "24"
   },
   {
-   "id": "ch09-p25",
+   "id": "ch09-p26",
    "mood": "A",
    "place": "nha-tin",
    "scene_tint": "warm honey-gold lamp light, deep blue night behind the glass garden door",
@@ -1083,7 +1136,7 @@
      "expression": "his own mouth pressed shut with effort, waiting"
     }
    ],
-   "action_en": "on the RIGHT DIEU stands at the covered piano and draws breath to speak; on the LEFT TIN, who had already opened his mouth, holds his RIGHT inky hand over his own lips and waits for her",
+   "action_en": "on the RIGHT DIEU stands at the covered mother's piano and draws breath to speak; on the LEFT TIN, who had already opened his mouth, holds his RIGHT inky hand over his own lips and waits for her",
    "background_en": "honey-coloured plank walls, softly blurred",
    "technique": null,
    "dialogue": [],
@@ -1094,7 +1147,7 @@
    "image": "25"
   },
   {
-   "id": "ch09-p26",
+   "id": "ch09-p27",
    "mood": "A",
    "place": "nha-tin",
    "scene_tint": "warm honey-gold lamp light, deep blue night behind the glass garden door",
@@ -1114,7 +1167,7 @@
      "expression": "eyes filling, the corner of her mouth moving"
     }
    ],
-   "action_en": "on the LEFT TIN lays one single yellowed card with a bent corner on the dusty-mauve velvet, on the spot where the vase of flowers always stood, and looks at his mother; DIEU stands on the RIGHT",
+   "action_en": "on the LEFT TIN lays the fifth card with its bent corner on the dusty-mauve velvet, on the spot where the vase of flowers always stood, and looks at his mother; DIEU stands on the RIGHT",
    "background_en": "the ground-floor family room of Tin's wooden house, one fixed view from the kitchen end: against the LEFT wall an old upright instrument, its short side toward us, always seen at a three-quarter angle from its right front; CENTRE a rectangular family dining table with a pale green oilcloth, a wooden bench on the far side and two chairs on the near side; BACK wall a wide glass garden door with the greenhouse beyond it; RIGHT wall one window with mustard-brown curtains looking across the valley to the opposite slope; honey-coloured plank walls, a low hanging lamp over the table, a wall clock with a blank face. STATE (later the same night, still nobody plays): the instrument covered by its dusty-mauve velvet cloth, the vase moved to the dining table, one old card lying on the cloth exactly where the flowers stood; the floor beside the instrument empty; in the RIGHT window one tiny warm lamp on the opposite slope",
    "technique": null,
    "dialogue": [
@@ -1148,7 +1201,7 @@
    "image": "26"
   },
   {
-   "id": "ch09-p27",
+   "id": "ch09-p28",
    "mood": "C",
    "place": "nha-tin",
    "scene_tint": "warm honey-gold lamp light, deep blue night behind the glass garden door",
@@ -1162,7 +1215,7 @@
      "expression": "seen from behind, very straight, one arm still stretched out"
     }
    ],
-   "action_en": "the big heavy dusty-mauve velvet cloth slides off the walnut-brown upright piano and falls in soft waves toward us onto the floor; behind it DIEU stands with her arm stretched out, the lid already open, ivory-yellow keys shining under the lamp",
+   "action_en": "the big heavy dusty-mauve velvet cloth slides off the mother's piano and falls in soft waves toward us onto the floor; behind it DIEU stands with her arm stretched out, the lid already open, ivory-yellow keys shining under the lamp",
    "background_en": "honey-coloured plank walls, deep blue night in the garden door",
    "technique": null,
    "dialogue": [],
@@ -1173,7 +1226,7 @@
    "image": "27"
   },
   {
-   "id": "ch09-p28",
+   "id": "ch09-p29",
    "mood": "C",
    "place": "nha-tin",
    "scene_tint": "warm honey-gold lamp, everything around soft and dark",
@@ -1193,7 +1246,7 @@
      "expression": "sitting on the floor against the wall, face in his hands"
     }
    ],
-   "action_en": "DIEU sits at the open piano in profile facing LEFT and plays with both hands; a thin glowing ribbon of warm golden light, the melody, rises from the strings and flows past her out through the open garden door into the blue night; TIN sits on the floor in the background on the RIGHT",
+   "action_en": "DIEU sits at the open mother's piano in profile facing LEFT and plays with both hands; a thin glowing ribbon of warm golden light, the melody, rises from the strings and flows past her out through the open garden door into the blue night; TIN sits on the floor in the background on the RIGHT",
    "background_en": "honey-coloured wood, dusty-mauve cloth on the floor",
    "technique": null,
    "dialogue": [],
@@ -1204,7 +1257,7 @@
    "image": "28"
   },
   {
-   "id": "ch09-p29",
+   "id": "ch09-p30",
    "mood": "C",
    "place": "nha-kinh-dem",
    "scene_tint": "hundreds of small warm bulbs against deep blue",
@@ -1218,7 +1271,7 @@
      "expression": "thunderstruck, mouth open, tears in his silver stubble"
     }
    ],
-   "action_en": "LAM stands on the earth path between the beds of chrysanthemums; the big old chestnut-brown suitcase has slipped out of his hand and lies on its side; a thin glowing ribbon of warm golden light, the melody, flows in through the open glass door and past his shoulder",
+   "action_en": "LAM stands on the earth path between the beds of chrysanthemums; LAM's old suitcase has slipped out of his hand and lies on its side; a thin glowing ribbon of warm golden light, the melody, flows in through the open glass door and past his shoulder",
    "background_en": "at night inside the long old glass greenhouse, looking down its central earth path: hundreds of small round warm bulbs hanging overhead in long straight rows above long low beds of knee-high chrysanthemums, arched thin white iron frames, fogged panes with dark blue night behind them, a glass door at the far end, a wooden work table with pots and a small charcoal grill just inside on the RIGHT",
    "technique": null,
    "dialogue": [
@@ -1237,7 +1290,7 @@
    "image": "29"
   },
   {
-   "id": "ch09-p30",
+   "id": "ch09-p31",
    "mood": "C",
    "place": "cong-xanh-dem",
    "scene_tint": "cold clear night, deep blue, one warm round pool of light from the enamel lamp on the RIGHT",
@@ -1251,7 +1304,7 @@
      "expression": "eyes closed, face lifted, smiling with wet lashes"
     }
    ],
-   "action_en": "NGAN in her buttoned plum-red overcoat and cream beret sits on her upright cream suitcase in the open RIGHT half of the gate under the lit enamel lamp and listens; a thin glowing ribbon of warm golden light, the melody, comes over the dark valley and touches her cheek",
+   "action_en": "NGAN in her buttoned plum-red overcoat and cream beret sits on NGAN's suitcase, which stands upright, in the open RIGHT half of the gate under the lit enamel lamp and listens; a thin glowing ribbon of warm golden light, the melody, comes over the dark valley and touches her cheek",
    "background_en": "at night in front of the sky-blue garden gate seen from the street: two tall solid plank leaves painted faded sky blue, black iron ring handles, two square rough grey stone posts, ochre-yellow plaster wall; round white enamel lamp on a curved black iron bracket on the RIGHT post with a small grey tin mailbox under it; old forked cherry tree inside the wall on the LEFT arching over the gate; two wide worn stone steps down to a sloping cobbled lane; the small cream-yellow villa with a steep dark tiled roof on its terrace behind. STATE (night): the RIGHT leaf fully open, the LEFT leaf closed, lamp lit, tree almost fully in bloom, bare villa window",
    "technique": null,
    "dialogue": [
@@ -1277,7 +1330,7 @@
    "image": "30"
   },
   {
-   "id": "ch09-p31",
+   "id": "ch09-p32",
    "mood": "A",
    "place": "cong-xanh-dem",
    "scene_tint": "cold clear night, deep blue, one warm round pool of light from the enamel lamp on the RIGHT",
@@ -1291,7 +1344,7 @@
      "expression": "calm, sad, decided, looking down the valley"
     }
    ],
-   "action_en": "NGAN stands beside the open gate, one hand on the handle of her suitcase, the other already on the edge of the gate leaf; far below in the valley the two small headlights of a waiting bus",
+   "action_en": "NGAN stands beside the open gate, one hand on the handle of NGAN's suitcase, the other already on the edge of the gate leaf; far below in the valley the two small headlights of the waiting night coach",
    "background_en": "dark pines and scattered valley lights",
    "technique": null,
    "dialogue": [
@@ -1325,7 +1378,7 @@
    "image": "31"
   },
   {
-   "id": "ch09-p32",
+   "id": "ch09-p33",
    "mood": "A",
    "place": "cong-xanh-dem",
    "scene_tint": "deep blue night, no lamp, faint starlight on metal",
@@ -1358,7 +1411,7 @@
    "image": "32"
   },
   {
-   "id": "ch09-p33",
+   "id": "ch09-p34",
    "mood": "A",
    "place": "nha-tin",
    "scene_tint": "warm lamp behind him, cold blue night in the window",
@@ -1372,7 +1425,7 @@
      "expression": "the blood leaves his face"
     }
    ],
-   "action_en": "seen through the window from outside: TIN has pulled the mustard-brown curtain wide open and stares over our heads into the dark, one palm flat on the glass; behind him in the warm room the open piano",
+   "action_en": "seen through the window from outside: TIN has pulled the mustard-brown curtain wide open and stares over our heads into the dark, one palm flat on the glass; behind him in the warm room the open mother's piano",
    "background_en": "dark window frame, faint reflections of black pines on the glass",
    "technique": null,
    "dialogue": [
@@ -1391,7 +1444,7 @@
    "image": "33"
   },
   {
-   "id": "ch09-p34",
+   "id": "ch09-p35",
    "mood": "A",
    "place": "cong-xanh",
    "scene_tint": "deep blue night without a moon, the phone in his hand is the only near light",
@@ -1405,7 +1458,7 @@
      "expression": "seen from behind, breathless, shoulders sunk"
     }
    ],
-   "action_en": "TIN stands with his back to us at the foot of the steps in front of the closed and padlocked gate, the pale glow of the phone in his RIGHT hand on his curls and shoulder; far away at the LEFT edge two tiny red lights of a bus on the valley road",
+   "action_en": "TIN stands with his back to us at the foot of the steps in front of the closed and padlocked gate, the pale glow of TIN's phone in his RIGHT hand on his curls and shoulder; far away at the LEFT edge the two tiny red tail lights of the night coach on the valley road",
    "background_en": "the sky-blue garden gate seen from the street, locked-off camera: straight frontal view at adult eye level, about five metres back, gate exactly centred in the frame. Two tall solid plank leaves painted faded sky blue, worn to pale wood along the lower edges, one plain black iron ring handle on each leaf, a little taller than a tall man, hung between two square rough grey stone posts; low wall of old ochre-yellow plaster on both sides. RIGHT post: a round white enamel lamp on a short curved black iron bracket near the top, and a small dented grey tin mailbox at chest height under it. LEFT side: one old highland cherry tree growing just inside the wall, forked trunk, branches arching over the top of the gate from left to right. In front of the gate two wide worn stone steps going down to a sloping cobbled lane. Behind and above the gate, on a raised terrace: a small one-storey old hill villa with cream-yellow walls, a steep dark brown tiled roof, one brick chimney on the left, a narrow wooden veranda, a brown front door, and one wide window to the right of the door; dark pine tops behind the roof. STATE (night): both leaves closed tight, a new brass padlock hanging on the OUTSIDE from the hasp in the middle; the enamel lamp is OFF; the cherry tree almost fully in bloom, pale pink-grey in the dark; empty veranda, dark bare window; TIN from behind in front of the steps, the glow of the phone in his hand the only near light; far city glow, stars, no moon",
    "technique": null,
    "dialogue": [
@@ -1414,7 +1467,8 @@
      "type": "sms",
      "text": "Đừng đi.",
      "x": 56,
-     "y": 90
+     "y": 90,
+     "nhap": true
     }
    ],
    "sfx": [],

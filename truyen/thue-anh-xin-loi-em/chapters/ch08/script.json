@@ -24,7 +24,7 @@
      "expression": "standing at the table, curious, a stack of bowls in her hands"
     }
    ],
-   "action_en": "in the foreground on the LEFT NGAN kneels beside the walnut-brown upright piano and slides one small yellowed envelope into her cream canvas tool roll with one hand; in the background on the RIGHT DIEU stands at the dining table with a stack of bowls and looks over at her",
+   "action_en": "in the foreground on the LEFT NGAN kneels beside the mother's piano and slides one small yellowed envelope into her cream canvas tool roll with one hand; in the background on the RIGHT DIEU stands at the dining table with a stack of bowls and looks over at her",
    "background_en": "honey-coloured plank walls, a low warm hanging lamp, blue evening behind the glass garden door, softly blurred",
    "technique": null,
    "dialogue": [
@@ -71,7 +71,7 @@
      "expression": "awake, forehead against the cold glass, thinking hard"
     }
    ],
-   "action_en": "TIN sits in the window seat on the RIGHT, his forehead leaning against the wide dark window, both hands on a thick dark green account book on his knees; behind the glass black pines and a few far town lights slide by",
+   "action_en": "TIN sits in the window seat on the RIGHT, his forehead leaning against the wide dark window, both hands on the thick order ledger on his knees; behind the glass black pines and a few far town lights slide by",
    "background_en": "inside an intercity coach at night: two rows of dark green cloth seats with cream headrest covers, narrow aisle, dim small ceiling lights, a wide cool window on the RIGHT showing black pine slopes, the driver's silhouette far ahead",
    "technique": null,
    "dialogue": [
@@ -92,7 +92,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Vậy để tôi vô đó hỏi.",
+     "text": "Vậy để tôi vô nhà hát hỏi.",
      "x": 46,
      "y": 91
     }
@@ -113,7 +113,7 @@
    "cast": [
     {
      "id": "tin",
-     "version": "beanie",
+     "version": "stubble",
      "position": "mg",
      "expression": "out of place in his warm clothes, politely nervous"
     },
@@ -138,15 +138,15 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Dạ, có người nhờ con hỏi…",
-     "x": 30,
-     "y": 18
+     "text": "Dạ, có người nhờ con hỏi… À không. Con tự hỏi.",
+     "x": 32,
+     "y": 17
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "À không. Con tự hỏi.",
-     "x": 32,
+     "text": "Ba năm trước, có cô học nghề hẹn mà không tới. Bác nhớ không?",
+     "x": 34,
      "y": 90
     }
    ],
@@ -158,52 +158,6 @@
   },
   {
    "id": "ch08-p04",
-   "mood": "D",
-   "place": "cua-sau-nha-hat",
-   "scene_tint": "bright soft southern morning light",
-   "shot": "medium two-shot in side view, heads start one quarter down from the top",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "tin",
-     "version": "beanie",
-     "position": "mg",
-     "expression": "careful, choosing every word"
-    },
-    {
-     "id": "bagac",
-     "version": "default",
-     "position": "mg",
-     "expression": "eyes lighting up, she loves this question"
-    }
-   ],
-   "action_en": "on the LEFT TIN stands bent forward a little, his hands clasped; on the RIGHT BAGAC sits on her stool, the palm-leaf fan stopped in the air",
-   "background_en": "dark-brown wooden door leaf and pale-grey stucco, softly blurred",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "tin",
-     "type": "say",
-     "text": "Ba năm trước, có cô học nghề hẹn tới mà không tới. Bác nhớ không?",
-     "x": 36,
-     "y": 10
-    },
-    {
-     "who": "bagac",
-     "type": "say",
-     "text": "Cô Đà Lạt chớ gì? Sao không nhớ.",
-     "x": 64,
-     "y": 89
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": null,
-   "image": "04"
-  },
-  {
-   "id": "ch08-p05",
    "mood": "A",
    "place": "cua-sau-nha-hat",
    "scene_tint": "bright soft southern morning light",
@@ -224,9 +178,17 @@
     {
      "who": "bagac",
      "type": "say",
-     "text": "Cục gạch đó còn đây nè. Bữa đó ổng…",
+     "text": "Cô Đà Lạt chớ gì? Sao không nhớ.",
      "x": 50,
-     "y": 10,
+     "y": 9,
+     "off": true
+    },
+    {
+     "who": "bagac",
+     "type": "say",
+     "text": "Thấy cục gạch này không? Bữa đó ổng…",
+     "x": 50,
+     "y": 90,
      "off": true
     }
    ],
@@ -237,7 +199,7 @@
    "image": "05"
   },
   {
-   "id": "ch08-p06",
+   "id": "ch08-p05",
    "mood": "A",
    "place": "cua-sau-nha-hat",
    "scene_tint": "bright soft southern morning light",
@@ -246,7 +208,7 @@
    "cast": [
     {
      "id": "tin",
-     "version": "beanie",
+     "version": "stubble",
      "position": "mg",
      "expression": "stunned, eyes full, he has just understood what she missed"
     }
@@ -262,7 +224,7 @@
    "image": "06"
   },
   {
-   "id": "ch08-p07",
+   "id": "ch08-p06",
    "mood": "D",
    "place": "cong-xanh-dem",
    "scene_tint": "deep blue night, the only near light is the small oil lamp in the old woman's basket",
@@ -315,7 +277,7 @@
    "image": "07"
   },
   {
-   "id": "ch08-p08",
+   "id": "ch08-p07",
    "mood": "A",
    "place": "cong-xanh",
    "scene_tint": "windy grey-blue late afternoon, thin cold light from the RIGHT",
@@ -339,6 +301,20 @@
      "text": "Thứ Năm, mười bốn tháng Một. Năm giờ chiều.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "tin",
+     "type": "inner",
+     "text": "Đèn tắt. Chắc cổ chưa về.",
+     "x": 34,
+     "y": 17
+    },
+    {
+     "who": "tin",
+     "type": "inner",
+     "text": "Chuyện cục gạch phải nói tận mặt. Nhắn không được.",
+     "x": 42,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -348,7 +324,7 @@
    "image": "08"
   },
   {
-   "id": "ch08-p09",
+   "id": "ch08-p08",
    "mood": "A",
    "place": "san-trong-cong",
    "scene_tint": "windy grey-blue late afternoon, thin cold light from the LEFT",
@@ -367,6 +343,20 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ngân về hồi trưa. Đèn vẫn tắt.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "ngan",
+     "type": "inner",
+     "text": "Tuần trước tôi chạy theo, anh đi mất tiêu.",
+     "x": 56,
+     "y": 15
+    },
+    {
      "who": "ngan",
      "type": "inner",
      "text": "Mở lên là lại ngồi đợi.",
@@ -381,7 +371,7 @@
    "image": "09"
   },
   {
-   "id": "ch08-p10",
+   "id": "ch08-p09",
    "mood": "B",
    "place": "ben-xe-khuya",
    "scene_tint": "cold deep blue night, one pale yellow pool of light from the lamp post above the bench",
@@ -406,16 +396,23 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Khuya đó, bến xe.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "ngan",
      "type": "say",
      "text": "Cuối tháng, chuyến mười giờ còn ghế không cô?",
      "x": 40,
-     "y": 9
+     "y": 14
     },
     {
      "who": "banve",
      "type": "say",
-     "text": "Còn. Mà cô quen cậu kia không? Cả tuần nay đêm nào cũng ngồi lẩm bẩm.",
+     "text": "Còn. Mà cô quen cậu kia không? Đêm nào cũng ra ngóng xe Bảo Lộc, ngồi lẩm bẩm.",
      "x": 50,
      "y": 90,
      "off": true
@@ -428,7 +425,7 @@
    "image": "10"
   },
   {
-   "id": "ch08-p11",
+   "id": "ch08-p10",
    "mood": "B",
    "place": "ben-xe-khuya",
    "scene_tint": "cold deep blue night, one pale yellow pool of light from the lamp post above the bench",
@@ -474,7 +471,7 @@
    "image": "11"
   },
   {
-   "id": "ch08-p12",
+   "id": "ch08-p11",
    "mood": "A",
    "place": "ben-xe-khuya",
    "scene_tint": "cold deep blue night, one pale yellow pool of light from the lamp post above the bench",
@@ -527,7 +524,7 @@
    "image": "12"
   },
   {
-   "id": "ch08-p13",
+   "id": "ch08-p12",
    "mood": "A",
    "place": "ben-xe-khuya",
    "scene_tint": "cold deep blue night, one pale yellow pool of light from the lamp post above the bench",
@@ -567,7 +564,7 @@
    "image": "13"
   },
   {
-   "id": "ch08-p14",
+   "id": "ch08-p13",
    "mood": "A",
    "place": "ben-xe-khuya",
    "scene_tint": "cold deep blue night, one pale yellow pool of light from the lamp post above the bench",
@@ -600,7 +597,7 @@
    "image": "14"
   },
   {
-   "id": "ch08-p15",
+   "id": "ch08-p14",
    "mood": "A",
    "place": "ben-xe-khuya",
    "scene_tint": "cool phone glow on cold fingers, blue night around",
@@ -633,7 +630,7 @@
    "image": "15"
   },
   {
-   "id": "ch08-p16",
+   "id": "ch08-p15",
    "mood": "E",
    "place": "cua-sau-nha-hat",
    "scene_tint": "faded memory light, soft dusty rose and pale gold noon sun, everything a little lighter than the present",
@@ -673,6 +670,31 @@
    "image": "16"
   },
   {
+   "id": "ch08-p16",
+   "mood": "A",
+   "place": "ben-xe-khuya",
+   "scene_tint": "cold deep blue night, one pale yellow pool of light from the lamp post above the bench",
+   "shot": "close-up portrait, three-quarter view turned to the LEFT, very still, the head starts one quarter down from the top",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "ngan",
+     "version": "scarf",
+     "position": "fg",
+     "expression": "eyes closed, tears running down, lips pressed together, listening to the very end"
+    }
+   ],
+   "action_en": "NGAN holds NGAN's phone to her ear with her RIGHT hand, her head bent a little toward it; one tear hangs at her chin in the pale yellow lamp light",
+   "background_en": "pale station wall, dark wet asphalt and black pines, one pale yellow lamp, softly blurred",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "16b"
+  },
+  {
    "id": "ch08-p17",
    "mood": "C",
    "place": "ben-xe-khuya",
@@ -693,7 +715,7 @@
      "expression": "not daring to come closer, his whole face asking"
     }
    ],
-   "action_en": "on the RIGHT NGAN sits bent forward on the long green bench, the plum-red phone pressed to her ear with both hands, tears running down; on the LEFT TIN stands two steps away beside the end of the bench",
+   "action_en": "on the RIGHT NGAN sits bent forward on the long green bench, NGAN's phone pressed to her ear with both hands, tears running down; on the LEFT TIN stands two steps away beside the end of the bench",
    "background_en": "a small highland bus station late at night: one open waiting shelter with a long green wooden bench against a pale wall, a lit ticket booth with a round window on the LEFT, a single empty parking bay on wet asphalt on the RIGHT, one tall lamp post, dark pines and a downhill road behind",
    "technique": null,
    "dialogue": [
@@ -770,23 +792,30 @@
      "expression": "red-eyed, looking down at the page"
     }
    ],
-   "action_en": "on the bench TIN on the LEFT holds the thick dark green account book open on both hands toward NGAN on the RIGHT; at the bottom of the page one wide row is empty",
+   "action_en": "on the bench TIN on the LEFT holds the thick order ledger open on both hands toward NGAN on the RIGHT; at the bottom of the page one wide row is empty",
    "background_en": "pale station wall, dark wet asphalt and black pines, one pale yellow lamp, softly blurred",
    "technique": null,
    "dialogue": [
     {
-     "who": "tin",
+     "who": "ngan",
      "type": "say",
-     "text": "Bốn mươi đơn có địa chỉ. Đơn cuối bỏ trống.",
-     "x": 36,
+     "text": "Nửa câu còn lại đâu?",
+     "x": 66,
      "y": 9
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "Bữa mưa tôi thấy vậy, mà gập sổ lại. Tôi hèn.",
+     "text": "Bốn mươi mốt đơn chia tay. Đơn cuối không ghi địa chỉ.",
+     "x": 34,
+     "y": 24
+    },
+    {
+     "who": "tin",
+     "type": "say",
+     "text": "Bữa mưa đó tôi thấy, sợ là cô, nên gập sổ lại. Tôi hèn.",
      "x": 42,
-     "y": 90
+     "y": 91
     }
    ],
    "sfx": [],
@@ -816,7 +845,7 @@
      "expression": "quiet, certain, no anger in it"
     }
    ],
-   "action_en": "on the LEFT TIN and on the RIGHT NGAN have turned their heads and look at each other over the open account book",
+   "action_en": "on the LEFT TIN and on the RIGHT NGAN have turned their heads and look at each other over the open order ledger",
    "background_en": "pale station wall, dark wet asphalt and black pines, one pale yellow lamp, softly blurred",
    "technique": null,
    "dialogue": [
@@ -862,7 +891,7 @@
      "expression": "only his inky fingers holding the edge of the book"
     }
    ],
-   "action_en": "NGAN's hand with a small blue pen writes one line of loose round blue handwriting into the empty row at the bottom of the page; above it neat rows of violet pen squiggles; TIN's fingertips hold the LEFT edge of the book",
+   "action_en": "NGAN's hand with a small blue pen writes one line of loose round blue handwriting into the empty row at the bottom of the page of the order ledger; above it neat rows of violet pen squiggles; TIN's fingertips hold the LEFT edge of the book",
    "background_en": "dark green cloth cover on two knees",
    "technique": null,
    "dialogue": [
@@ -915,14 +944,14 @@
      "expression": "turned to stone, twelve years old again for a moment"
     }
    ],
-   "action_en": "on the RIGHT NGAN holds out one small deeply yellowed envelope with both hands; on the LEFT TIN stares at it, his own hands lifted halfway and stopped",
+   "action_en": "on the RIGHT NGAN holds out the hidden envelope, small and deeply yellowed, with both hands; on the LEFT TIN stares at it, his own hands lifted halfway and stopped",
    "background_en": "pale station wall, dark wet asphalt and black pines, one pale yellow lamp, softly blurred",
    "technique": null,
    "dialogue": [
     {
      "who": "tin",
      "type": "say",
-     "text": "Ngân đưa má tôi giùm…",
+     "text": "Cô đưa má tôi giùm…",
      "x": 32,
      "y": 9
     },
@@ -955,14 +984,14 @@
      "expression": "looking at the card as if it had been written by somebody he does not like"
     }
    ],
-   "action_en": "TIN stands behind the walnut desk at the bare cork strip and holds one small yellowed cream card between two inky fingers; on the LEFT end of the desk in front of him a pale clean rectangle where the typewriter used to stand",
+   "action_en": "TIN stands behind the walnut desk at the bare cork strip and holds the tenth card between two inky fingers; on the LEFT end of the desk in front of him a pale clean empty rectangle in the dusty wood",
    "background_en": "the inside of a tiny one-room card shop, looking from the front door to the back wall: a heavy old walnut desk across the room facing the door, a green glass desk lamp on its RIGHT end; on the back wall directly behind the desk a narrow cork strip at eye level, and to the right of it a tall pigeonhole cabinet full of blank cream cards; two plain wooden visitor chairs in front of the desk; dark green lower wall panels, warm white plaster above, worn brown floor tiles; a small brass bell over the door. STATE: the LEFT end of the desk is empty, a paler clean rectangle where the machine stood; the cork strip is bare with one pin hole",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Trả hết tiền cho Ngân, Tín bán máy chữ để đóng tiền nhà.",
+     "text": "Trả hết tiền cho Ngân, Tín bán máy chữ để đóng tiền thuê tiệm.",
      "x": 50,
      "y": 2
     },
@@ -1036,7 +1065,7 @@
      "expression": "standing up from his chair, frightened by how calm she is"
     }
    ],
-   "action_en": "CHIKHACH, a calm slender woman of forty-five in a plain dark-grey wool coat, chin-length wavy black hair with one silver strand, tired gentle eyes, stands on the RIGHT in front of the desk and lays a small neat stack of yellowed cream cards on the wood with one gloved hand; on the LEFT behind the desk TIN has half risen from his chair",
+   "action_en": "CHIKHACH, a calm slender woman of forty-five in a plain dark-grey wool coat, chin-length wavy black hair with one silver strand, tired gentle eyes, stands on the RIGHT in front of the desk and lays a small neat stack of ten old cards on the wood with one gloved hand; on the LEFT behind the desk TIN has half risen from his chair",
    "background_en": "dark green lower wall panels and warm plaster, softly blurred",
    "technique": null,
    "dialogue": [
@@ -1050,7 +1079,7 @@
     {
      "who": "chikhach",
      "type": "say",
-     "text": "Anh ấy mất hai năm nay. Mấy tấm này tôi giữ như lời cuối.",
+     "text": "Người gửi mấy tấm này mất hai năm rồi. Tôi giữ làm lời cuối.",
      "x": 58,
      "y": 90
     }
@@ -1076,7 +1105,7 @@
     {
      "who": "chikhach",
      "type": "say",
-     "text": "Hôm qua tôi còn mười tấm chữ của anh ấy.",
+     "text": "Hôm qua tôi còn mười tấm người ta viết cho tôi.",
      "x": 50,
      "y": 9
     },
@@ -1109,7 +1138,7 @@
      "expression": "head bowed very low, both hands flat on the wood"
     }
    ],
-   "action_en": "TIN stands alone behind the desk with his head bowed; in front of him under the green lamp lie ten yellowed cream cards; far behind him the glass shop door is just falling shut",
+   "action_en": "TIN stands alone behind the desk with his head bowed; in front of him under the green lamp lie ten old cards; far behind him the glass shop door is just falling shut",
    "background_en": "worn walnut desk, dark empty room",
    "technique": null,
    "dialogue": [
@@ -1143,7 +1172,7 @@
      "expression": "stopped in the middle of the movement, looking sideways"
     }
    ],
-   "action_en": "night: TIN kneels on the floor in front of the piano that is covered by a heavy dusty-mauve velvet cloth, the yellowed envelope in his RIGHT hand almost back in the dark opening under it; on the RIGHT, right beside the piano, stands a big old scuffed chestnut-brown suitcase, leaning a little",
+   "action_en": "night: TIN kneels on the floor in front of the mother's piano, covered by its heavy dusty-mauve velvet cloth, the hidden envelope in his RIGHT hand almost back in the dark opening under it; on the RIGHT, right beside it, stands LAM's old suitcase, leaning a little",
    "background_en": "dark floorboards, sleeping house",
    "technique": null,
    "dialogue": [
@@ -1195,7 +1224,7 @@
      "expression": "seen from behind between them, chopsticks stopped in the air"
     }
    ],
-   "action_en": "noon: DIEU sits on the LEFT and LAM on the RIGHT at the two ends of the table with the pale green oilcloth; TIN sits between them with his back to us; behind them in the picture the covered piano and the old chestnut-brown suitcase beside it",
+   "action_en": "noon: DIEU sits on the LEFT and LAM on the RIGHT at the two ends of the table with the pale green oilcloth; TIN sits between them with his back to us; behind them in the picture the covered mother's piano and LAM's old suitcase beside it",
    "background_en": "the ground-floor family room of Tin's wooden house, one fixed view from the kitchen end: against the LEFT wall an old upright instrument, its short side toward us, always seen at a three-quarter angle from its right front; CENTRE a rectangular family dining table with a pale green oilcloth, a wooden bench on the far side and two chairs on the near side; BACK wall a wide glass garden door with the greenhouse beyond it; RIGHT wall one window with mustard-brown curtains looking across the valley to the opposite slope; honey-coloured plank walls, a low hanging lamp over the table, a wall clock with a blank face. STATE: the instrument covered by its dusty-mauve velvet cloth, a small glass vase of fresh white chrysanthemums on top; LAM's old suitcase standing beside it",
    "technique": null,
    "dialogue": [

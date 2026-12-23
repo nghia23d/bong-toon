@@ -49,7 +49,7 @@ const who = (p) => p.c.map((id) => s.cast.find((x) => x.id === id)?.name).filter
         {p.b.length > 0 && <figcaption>{p.b.map((b) => { const tag = b[0] === 'narr' && b[3].includes(' — ') ? b[3].split(' — ') : null; // lời dẫn giới thiệu nhân vật "Tên — mô tả": hiện như thẻ tên
           const the = b[0].startsWith('card'); // card0 = tấm thẻ nhớ lại, không ai đọc: không có đuôi
           const chu = the ? b[3].split(/(m)/i).map((t) => (/^m$/i.test(t) ? <i>{t}</i> : t)) : b[3]; // đọc thẻ: chữ "m" của cái máy hỏng dính mực đỏ, tụt hàng
-          return <p class={`bb bb-${the ? `say bb-card bb-${b[0]}` : b[0]} ${b[2] < 50 ? 'bb-t' : 'bb-b'}${tag ? ' bb-tag' : ''}${b[0] === 'sms' ? (b[1] >= 50 ? ' bb-me' : ' bb-them') : ''}${b[3] ? '' : ' bb-rong'}${b[4] ? (b[1] < 50 ? ' bb-off bb-l' : ' bb-off') : ''}`} style={`--x:${b[1]}%;top:${b[2]}%`}>{tag ? <><b>{tag[0]}</b><span class="sr"> — </span>{tag.slice(1).join(' — ')}</> : b[3] ? chu : <span class="sr">(không nghe thấy gì)</span>}</p>; })}</figcaption>}
+          return <p class={`bb bb-${the ? `say bb-card bb-${b[0]}` : b[0]} ${b[2] < 50 ? 'bb-t' : 'bb-b'}${tag ? ' bb-tag' : ''}${b[0] === 'sms' ? (b[1] >= 50 ? ' bb-me' : ' bb-them') : ''}${b[3] ? '' : ' bb-rong'}${b[4] ? (b[1] < 50 ? ' bb-off bb-l' : ' bb-off') : ''}${b[5] ? ' bb-nhap' : ''}`} style={`--x:${b[1]}%;top:${b[2]}%`}>{tag ? <><b>{tag[0]}</b><span class="sr"> — </span>{tag.slice(1).join(' — ')}</> : b[3] ? <>{chu}{b[5] && <small>chưa gửi</small>}</> : <span class="sr">(không nghe thấy gì)</span>}</p>; })}</figcaption>}
       </figure>); })}
     <footer class="strip-end" id="end">
       <p class="end-k">Hết chương {c.n}</p>

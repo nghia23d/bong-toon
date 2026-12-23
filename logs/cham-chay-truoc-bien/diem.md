@@ -70,3 +70,9 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Người đọc lạ, lượt 1 và 2 (dễ hiểu / thoại / tranh / muốn đọc tiếp): 6.5 / 8 / 6.5 / 8.5 · 7 / 8 / 6.5 / 8.5; sau khi sửa: **7 / 8 / 6.5 / 8.5**. Lượt nào cũng kể lại đúng cả chương.
 - Đã sửa theo người đọc: Kình trả lời thành tiếng thay vì nghĩ trong đầu, "Cứ tới bước thứ ba là hụt", câu của bà Cân nói rõ là thư ghi ai còn sống, bong bóng dì nuôi dời lên chỗ người đứng → đăng.
 - Còn yếu: cây búa biến mất lúc Hến chạy và đu dây (đang vẽ lại 05, 07), khung căng dây nền trơn (đang vẽ lại 08), tấm lưới khung 15, 16 không liền nhau.
+
+## Chương 11 · 24/12
+- Tranh lượt 1: **NQ 8.3, chung 7.3** (dưới mức 8.5 / 8; phần lớn là khác lời tả lúc vẽ). Sau đó thay năm khung, không chấm lại.
+- Người đọc lạ, hai người đọc cùng một bản (dễ hiểu / thoại / tranh / muốn đọc tiếp): 6 / 7 / 6.5 / 7.5 · **6 / 7.5 / 6 / 7.5**. Đọc trước khi sửa chữ và tranh, chưa thử lại.
+- Đã sửa theo người đọc: chữ ở khung 03 đến 06, 16 đến 18, 21 nói rõ ai làm gì; khung 04 Hến níu tay áo Đèn (trước nhìn như bắt tay); khung 13 cột nước phụt sau lưng Tư Lưới; khung 19 bốn người dân khác nhau; khung 21 đáy biển đúng màu cả chương → đăng.
+- Còn yếu: khung 10 Hến nắm khăn thay vì ôm ốc, khung 17 Múc để ngón tay sát miệng.

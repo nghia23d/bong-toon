@@ -551,7 +551,11 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 /* tin nhắn điện thoại (type sms): x < 50 = tin đến (trái, xám), x ≥ 50 = tin mình gửi (phải, xanh) */
 .bb.bb-sms{border:0;border-radius:1.1em;padding:.55em .95em;font-family:var(--f);font-weight:600;font-size:clamp(14px,2.3cqw,17px);line-height:1.35;text-transform:none;letter-spacing:0;text-align:left;-webkit-text-stroke:0;box-shadow:0 2px 8px rgba(0,0,0,.18);background:#ECEDF2;color:#15171F}
 .bb.bb-sms.bb-them{border-bottom-left-radius:.3em}
-.bb.bb-sms.bb-me{background:#2F6BFF;color:#fff;border-bottom-right-radius:.3em} /* có JS: bong bóng đặt đúng chỗ người nói, bubbles.js tự dịch thân cho vừa khung và giữ đuôi chỉ vào người nói */
+.bb.bb-sms.bb-me{background:#2F6BFF;color:#fff;border-bottom-right-radius:.3em}
+/* tin gõ rồi mà chưa gửi (nhap: true) */
+.bb.bb-sms.bb-nhap{background:rgba(20,28,56,.72);color:#DCE6FF;outline:1.5px dashed #8FB0FF;outline-offset:-1px}
+.bb-nhap small{display:block;margin-top:.15em;font-size:.76em;font-weight:500;text-align:right;color:#A9C0FF}
+/* có JS: bong bóng đặt đúng chỗ người nói, bubbles.js tự dịch thân cho vừa khung và giữ đuôi chỉ vào người nói */
 .bb{position:absolute;transform:translate(-50%,-50%);max-width:52%;width:max-content;margin:0;padding:1em 1.5em;font-family:var(--talk);font-weight:600;font-size:clamp(14.6px,2.4cqw,19px);line-height:1.2;text-transform:uppercase;letter-spacing:.01em;text-align:center;color:#111318;background:#F6F6F8;border:1.5px solid #2A2C33;border-radius:50%;text-wrap:balance;box-shadow:0 2px 0 rgba(0,0,0,.08)} /* bong bóng elip trắng xám, chữ in hoa viết tay đậm, như truyện chính hiệu */
 .bb-say::after{content:"";position:absolute;left:calc(50% + var(--tx,0px));width:.8em;height:.8em;background:#F6F6F8;border:1.5px solid #2A2C33;border-top:0;border-left:0;transform:translateX(-50%) rotate(45deg) skew(12deg,12deg)}
 .bb-say.bb-t::after{bottom:-.47em}
