@@ -66,6 +66,12 @@ nohup caffeinate -is bash tools/ve-anh/hang-ve.sh >> .may-ve/ve.log 2>&1 &    # 
   9. **Nét đã được chủ web duyệt (24/12/2026): anime Nhật**, mắt đẹp, tóc mảnh, màu dịu. Bộ thẻ ở `world.json → anime.dau` của Chạy Trước Biển. Đã thử và bị chê "kỳ kỳ, dị dị": nét nửa giống người thật (`semi-realistic, realistic proportions`), dù người chấm máy cho nét đó điểm tự nhiên cao hơn. Mắt chủ web quyết định.
   10. **Máy hay đặt nắng phía sau** nên mặt xám. Vẽ xong chạy `tools/ve-anh/sang.py` (mức 1.2 cảnh ngày, 0.7 cảnh đêm). Không tả màu rực: khăn `dusty orange`, áo `cream`, trời `pale sky`.
   11. Chân dung lấy từ ngực trở lên, `hands out of frame`: bàn tay là chỗ hỏng nhiều nhất.
+  12. **Soát lời tả trước khi vẽ cả chương** (24/12/2026: 272 trên 374 khung phải viết lại; trình tạo chỉ ghép chữ, không hiểu cảnh). Giao một agent mỗi hai chương, đưa kịch bản cạnh lời tả, soát theo mấy điều:
+     - Thẻ đếm người đứng đầu phải đúng số người thấy trong tranh (`1girl, 2boys`, `crowd`); `solo` chỉ khi có đúng một người, kể cả người ngủ, người đứng xa.
+     - Khung bàn tay, bàn chân: `close-up, hands focus, head out of frame`, chỉ tả tay áo. Khung nhìn từ sau lưng, người ở xa: chỉ tả tóc, áo, không tả mắt.
+     - Không viết câu phủ định ("no faces"), tả thứ nhìn thấy. Nằm, bò, nhảy thì phải có thẻ dáng (`lying, on stomach`, `midair`).
+     - Hai người: "On the left, … On the right, …". Cảm xúc là thứ vẽ được (`tears`, `looking away`), không phải ý nghĩ.
+     - Đoạn nhận dạng của nhân vật giữ nguyên từng chữ theo bible.
 - **klein vẽ cỡ lớn hơn** (1152×1536, khoảng 180 giây) rồi thu nhỏ thì nét mảnh và mặt đẹp hơn hẳn 832×1120.
 
 ### FLUX klein
