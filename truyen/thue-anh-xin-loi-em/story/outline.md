@@ -141,7 +141,7 @@ Câu **in đậm** kịch bản giữ nguyên chữ. **Cổng** là khung chữ 
 **Móc:** Ngân đọc tin, cầm ổ khóa lên, rất lâu: "…Vậy ai có?"
 **Cổng:** đủ một người, Ngân đứng phía ngoài; cây đầy nụ.
 
-### 5. (Câu này để sau)
+### 5. Câu đó, để bữa khác.
 *24/12*
 **Mặc:** Ngân váy len dài đỏ mận, áo choàng kem; Tín cổ lọ đen, không đeo vòng thẻ.
 **Muốn:** Tín tới để thú thật. Ngân muốn anh tự nói ra.

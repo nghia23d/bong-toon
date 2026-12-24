@@ -35,4 +35,4 @@ Chỉ ghi điều sẽ lặp lại ở truyện khác. Đã thành luật trong 
 
 ## Gu của Nghĩa
 - **Thích:** nhất quán hơn hết; điện thoại trước rồi máy tính kỹ như nhau; menu hamburger; thanh tiến độ thẳng mảnh; trang chủ gọn; chương 20–25 khung; nhân vật nhìn là biết ai; làm tới đâu ra tới đó, thiếu vài khung bổ sung sau; chống copy nhưng không hại SEO.
-- **Không thích:** cốt truyện làng nhàng, điều hướng dưới đáy, % tiến độ, họa tiết riêng của một truyện dùng cho cả web, slogan sáo, liệt kê tính năng cơ bản, ảnh rối, nhân vật "AI" chung chung, bong bóng to, ảnh lặp hoặc cắt lại nhiều lần, ảnh gai, nền chấm bi, nhiều hiệu ứng.
+- **Không thích:** nhân vật xấu hoặc nhìn không ra nam nữ ("nhân vật xấu, tao không muốn đọc luôn": bản mẫu phải đạt 9,5 rồi mới viết, `quy-trinh/1-truyen-moi.md`), cốt truyện làng nhàng, điều hướng dưới đáy, % tiến độ, họa tiết riêng của một truyện dùng cho cả web, slogan sáo, liệt kê tính năng cơ bản, ảnh rối, nhân vật "AI" chung chung, bong bóng to, ảnh lặp hoặc cắt lại nhiều lần, ảnh gai, nền chấm bi, nhiều hiệu ứng.

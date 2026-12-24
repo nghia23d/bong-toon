@@ -10,7 +10,7 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 
 | Việc | Đọc | Sửa ở | Lệnh |
 | --- | --- | --- | --- |
-| Làm **truyện mới** | `quy-trinh/1-truyen-moi.md` → một gói trong `the-loai/` → `quy-trinh/2-kich-ban.md` | `docs/truyen/<slug>.md`, `truyen/<slug>/` | theo file 1 |
+| Làm **truyện mới** | `quy-trinh/1-truyen-moi.md` (nhân vật đẹp, chấm đạt 9,5 rồi mới viết) → một gói trong `the-loai/` → `quy-trinh/2-kich-ban.md` | `docs/truyen/<slug>.md`, `truyen/<slug>/` | theo file 1 |
 | Viết **chương mới** cho truyện đang có | `docs/truyen/<slug>.md`, `<truyện>/story/outline.md` → `quy-trinh/2-kich-ban.md` | `<truyện>/chapters/chXX/script.json` | `npm run check`, rồi lần lượt các dòng Chấm, Vẽ, Người lạ đọc thử, Đăng thêm chương bên dưới |
 | Sửa **lời thoại, vị trí bong bóng, kịch bản** | `docs/truyen/<slug>.md` → `quy-trinh/2-kich-ban.md` | `<truyện>/chapters/chXX/script.json` (`text`, `x`, `y` tính theo % khung) | `npm run check`, xem bằng `npm run dev`, commit, `npm run deploy` |
 | **Vẽ, vẽ lại** khung bằng Codex | `quy-trinh/3-ve-anh.md` phần A | `<truyện>/chapters/`, `characters/` | `CHI=<slug> XEM=0 DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` |

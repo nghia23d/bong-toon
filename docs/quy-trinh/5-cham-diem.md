@@ -9,6 +9,7 @@
 
 | Chấm gì | Đạt khi |
 | --- | --- |
+| **Nhân vật** (trước khi viết truyện) | vai chính và phản diện ≥ 9,5, mọi người còn lại ≥ 9, đoán đúng nam nữ và tuổi khi chưa đọc hồ sơ (Nghĩa chốt 24/12/2026) |
 | Dàn ý, kịch bản | > 9. Hết 3 vòng chưa tới thì tự quyết: hay là làm tiếp, ghi điểm thật vào thẻ truyện (Nghĩa chốt 22/12) |
 | Từng khung tranh | nhất quán ≥ 8,5 và điểm chung ≥ 8 |
 | Một chương | mọi khung đạt, không khung nào thiếu, chữ không đè mặt; người lạ đọc thử kể lại đúng, dễ hiểu ≥ 8 |
@@ -55,6 +56,17 @@ open('/tmp/cham/thoai.txt','w').write('\n'.join(o))"
 ```
 
 ## Câu lệnh mẫu cho người chấm
+
+**Nhân vật đẹp** (hai agent Sonnet mới, mỗi người chấm cả dàn)
+```
+Bạn là độc giả webtoon khó tính, mỗi ngày lướt cả chục bộ, thấy nhân vật xấu là bỏ. Mở từng ảnh: <đường dẫn tờ mẫu và chân dung của mọi nhân vật>.
+Bước 1, CHƯA đọc hồ sơ: mỗi người ghi nam hay nữ, khoảng mấy tuổi, tính cách, cảm giác đầu tiên.
+Bước 2, chấm gắt thang 10 từng mục: MẶT (đẹp, cân, mắt có hồn) · TÓC và DÁNG (khối, ánh sáng, tỉ lệ, bàn tay) · TRANG PHỤC (có gu, có món đồ riêng) · DỄ NHỚ (bóng dáng khác hẳn người khác trong dàn) · MUỐN ĐỌC TIẾP vì người này.
+Mốc: 10 = ngang nhân vật chính của webtoon top đầu; 9 = rất đẹp; 8 = đẹp thường; 7 = thấy thiếu; 5 = xấu. Phản diện, người già, trẻ con chấm cùng mốc, đẹp theo kiểu của họ.
+Bước 3, đọc <đường dẫn bible.json>, ghi chỗ vẽ sai hồ sơ.
+Trả lời mỗi người một dòng: id | đoán: … | năm điểm | TỔNG | một câu tiếng Anh sửa gì để lên 9,5. Cuối cùng: ai yếu nhất, hai người nào dễ lẫn nhau.
+```
+
 
 **Lời thoại**
 ```
