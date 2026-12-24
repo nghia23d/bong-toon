@@ -25,12 +25,15 @@ if not viec:
     sys.exit()
 mx.set_cache_limit(5 * 10**8)
 doi_may_ranh()
+nap, mx.eval = mx.eval, lambda *_: None  # mflux nạp cả ba phần (3,7 GB) vào RAM một lượt; để lười thì bộ đọc chữ (1,1 GB) dùng xong bỏ rồi mới nạp phần vẽ, máy 16 GB đỡ căng lúc khởi động
 m = Anima(model_path=f".may-ve/anima-{KIEU}", model_config=getattr(ModelConfig, f"anima_{KIEU}")())
+mx.eval = nap
 O = TilingConfig(vae_decode_tile_size=192, vae_encode_tile_size=320)  # ghép ảnh từ ô nhỏ: đỡ đỉnh bộ nhớ, máy 16 GB còn chỗ cho việc khác
 for v in viec:  # mã hoá hết chữ trước rồi bỏ bộ đọc chữ khỏi RAM
     m._encode_prompt(v["prompt"])
     if v.get("cfg", CFG) != 1:
         m._encode_prompt(v.get("am", AM))
+mx.eval(list(m.prompt_cache.values()))
 m.text_encoder = None
 gc.collect()
 mx.clear_cache()
