@@ -36,6 +36,14 @@ Người đọc lạ chấm: dễ hiểu / thoại / tranh / muốn đọc tiế
 | 24/12/2026 | 6, tranh | nhất quán 9,0 · chung 8,9 | |
 | 24/12/2026 | 6, đọc lượt 1 | 6,5/7,5/7,5/8,5 | viết lại tám câu, đặt câu thẻ "hợp ở một mình" lên đúng xấp thẻ |
 | 24/12/2026 | 6, đọc lượt 2 | **7,5/8,5/8/9** | kể lại đúng; sửa ba câu bị chê (cổng kẹt, "mới về", "viết cho ai") rồi đăng |
+| 24/12/2026 | 7, tranh | nhất quán 8,7 · chung 8,6 | chấm trước khi sửa 13, 16, 19, 20, 23 |
+| 24/12/2026 | 7, đọc lượt 1, 2, 3 | 6/7,5/8/8 · 6,5/7,5/8/8 · **7/8/8/8,5** | kể lại đúng; hết ba vòng, sửa năm câu bị chê rồi đăng |
+| 24/12/2026 | 8, tranh | nhất quán 8,8 · chung 8,7 | |
+| 24/12/2026 | 8, đọc lượt 1, 2, 3 | 6,5/8/7/8,5 · 7/8/7,5/8,5 · **6,5/8/8/8,5** | kể lại đúng; hết ba vòng, sửa năm câu bị chê (máy chữ, chồng thẻ chị khách để lại, phong bì) rồi đăng |
+| 24/12/2026 | 9, tranh | nhất quán 9,2 · chung 8,8 | |
+| 24/12/2026 | 9, đọc lượt 1, 2, 3 | 7/8/8/8,5 · 7,5/8,5/8,5/9 · **7,5/8,5/7,5/8,5** | kể lại đúng; hết ba vòng, sửa sáu câu bị chê rồi đăng |
+
+Còn yếu ở chương 7 đến 9: nét mặt Tín cười ở vài khung đang buồn (ch07-01, 05; ch08-20, 24; ch09-02, 10), miếng vá khuỷu có khung lộ cả hai bên, bìa sổ của Tín lúc nâu lúc xanh rêu (ch08). Đáng vẽ lại trước khi đọc thử vòng mới.
 
 Còn yếu ở chương 2: khung 24 máy rơi ngửa mặt mà khung 25 đã nằm úp; tấm thẻ khen ở khung 08 chỉ là nét ngoằn ngoèo; dây xích có khung không thấy.
 
