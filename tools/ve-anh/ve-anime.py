@@ -73,4 +73,5 @@ for v in viec:
     Image.fromarray((a.transpose(1, 2, 0) * 255).round().astype(np.uint8)).save(tam)
     os.replace(tam, out)
     mx.clear_cache()
-    print(time.strftime("%H:%M"), out, round(time.time() - t0), "giây", flush=True)
+    print(time.strftime("%H:%M"), out, round(time.time() - t0), "giây, đỉnh", round(mx.get_peak_memory() / 1e9, 1), "GB", flush=True)
+    mx.reset_peak_memory()
