@@ -165,3 +165,14 @@ Chương 3 (27 khung), cùng cách chấm:
 - Vòng nào cả hai cũng kể lại đúng, móc cuối chương được khen nhất.
 - Vòng 1 chê: chuông không treo vào sợi dây Hến cắt, nước biển còn đầy dưới xuồng, tóc Tép đổi màu. Vòng 2 đã sửa, thêm dây vắt qua xà gỗ, cổ áo Tép xanh, tóc chú Bảy bạc.
 - Vòng 3 còn chê: không thấy xuồng thoát khỏi càng cua, người xách đèn không rõ đi vô hay đi ra, hai câu suy luận của Hến gượng. Sau vòng này đã thêm khung 22b (hai đứa chạy khỏi Phố Chìm), thêm câu dẫn nói rõ hướng ngọn đèn, viết lại hai câu, bỏ kẹp sắt che chỗ dao cắt dây và que tua tủa trong xuồng. Chấm lại cùng cả bộ.
+
+Chấm lại cả ba chương sáng 25/12 (mỗi chương một người đọc mới, một giám khảo tranh), sau khi đã sửa theo các vòng trên:
+
+| Chương | Người đọc | Giám khảo tranh (nhất quán / chung) |
+| --- | --- | --- |
+| 1 | 8,5 / 8 / 7,5 / 8 | 8,6 / 8,1 |
+| 2 | 8,5 / 8 / 7 / 8 | 8,6 / 7,9 |
+| 3 | 8,5 / 8,5 / 7,5 / 9 | 8,9 / 8,5 |
+
+- Chữ cả ba chương đã từ 8 trở lên, người đọc nào cũng kể lại đúng. Tranh theo người đọc vẫn 7 đến 7,5.
+- Chê nhiều nhất: Mực lúc quần đùi lúc quần dài, Khơi ở khung nhường phao trông già, tóc chú Bảy và dây chuông nhìn như cắt dán. Sau vòng này đã vẽ lại 1:22, 2:03, 2:20, 3:23, vẽ lại dây ở 3:21, sửa câu ở 1:05, 2:07, 3:21. Chưa chấm lại sau lần sửa này.
