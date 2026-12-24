@@ -59,7 +59,7 @@ Chi tiết nhân quả, bảng luật / giờ / ai biết gì / vật chứng / 
 `truyen/ho-phai-thua/`: `truyen.json`, `world.json`, `glossary.json`, `characters/{cam,vua,phuchinh,thua,mun,bach}/bible.json + voice.json`, `story/outline.md`, `chapters/ch01..ch10/script.json`. Web: `src/data/ho-phai-thua.json`. Gói vẽ: `tools/ve-anh/goi/cung-dinh-viet.mjs`.
 
 ## Việc còn dở
-- Chương 7–10: soát ảnh, bong bóng rồi tăng `ra`.
+- Trọn bộ 10 chương, mở hết ngày 24/12. Khung còn yếu ghi cuối `logs/cham-ho-phai-thua/diem.md`.
 - Khi vẽ lại: áo ngũ thân, khăn vấn, mái Huế (AI dễ trôi sang kiểu Trung). Mun đen sọc nâu gỉ, ba vạch trán, mắt trái đục, tai phải sứt; Bạch có sẹo bỏng tai trái.
 
 Điểm và nhật ký sửa từng vòng: `logs/cham-ho-phai-thua/diem.md`. Khung còn thiếu: `node tools/ve-anh/con-thieu.mjs`.

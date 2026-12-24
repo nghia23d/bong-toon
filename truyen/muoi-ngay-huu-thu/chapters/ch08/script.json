@@ -25,7 +25,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ tám.",
+     "text": "Ngày thứ tám, đêm. Tiên lén đi tìm tranh thật.",
      "x": 50,
      "y": 2
     }
@@ -59,14 +59,15 @@
      "who": "dongqua",
      "type": "say",
      "text": "Đệ sợ bóng tối... nhưng đệ đi!",
-     "x": 40,
-     "y": 10
+     "x": 50,
+     "y": 6,
+     "than": 38
     },
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Đệ thề có bánh bao!",
-     "x": 55,
+     "text": "Đệ thề trên cái bánh bao này!",
+     "x": 54,
      "y": 86
     }
    ],
@@ -105,8 +106,8 @@
     {
      "text": "hự",
      "size": "L",
-     "x": 30,
-     "y": 75,
+     "x": 82,
+     "y": 60,
      "rotate": -10
     }
    ],
@@ -145,7 +146,15 @@
    "action_en": "extreme wide high-angle establishing shot at night: the riverside warehouse district under a huge full moon, rows of dark wooden warehouses and moored boats on a silver river; at one half-open loading door a single orange lantern where THOI waits; two tiny figures, TIEN in her hooded cloak and DONG QUA clinging to her, approach along the planks",
    "background_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Giờ Tý. Kho Bến Tây.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -180,16 +189,17 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Giờ Tý, Bến Tây.",
+     "text": "Thôi Vân Hạc — giám họa",
      "x": 50,
      "y": 2
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Lính canh tại hạ đã lo. Chúng ta chỉ có một nén nhang.",
-     "x": 30,
-     "y": 12
+     "text": "Lính canh, tại hạ lo xong rồi. Tìm nhanh, chỉ được một nén nhang.",
+     "x": 45,
+     "y": 84,
+     "than": 40
     }
    ],
    "sfx": [],
@@ -233,13 +243,13 @@
      "who": "dongqua",
      "type": "shout",
      "text": "Cứu đệ!",
-     "x": 50,
-     "y": 12
+     "x": 52,
+     "y": 92
     }
    ],
    "sfx": [
     {
-     "text": "ụych",
+     "text": "uỵch",
      "size": "L",
      "x": 70,
      "y": 75,
@@ -287,7 +297,15 @@
    "action_en": "TIEN pulls a long dark wooden scroll box out from under sacks: a carved pear-blossom family crest on its lid and a pale water stain across one corner of the lid",
    "background_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Hộp khắc gia huy họ Bùi!",
+     "x": 48,
+     "y": 7
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -312,7 +330,15 @@
    "action_en": "TIEN kneels and unrolls the scroll on a crate by lantern light: a misty spring river ferry with white pear trees and pale mountains, pale blue wave-pattern silk border, exactly like BEN XUAN, except one small difference: a brown water stain along the lower edge of the border, as if from the damp warehouse",
    "background_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Đúng là Bến Xuân!",
+     "x": 46,
+     "y": 12
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -337,7 +363,15 @@
    "action_en": "reuse crop of ch08-p09: TIEN's face lit gold by the lantern, eyes wet",
    "background_en": "a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Mép dưới ố rồi... chắc do ẩm.",
+     "x": 40,
+     "y": 10
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -374,9 +408,10 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Phu nhân giữ nó. Ngày thứ mười, phu nhân tự trình, người ta mới tin.",
-     "x": 50,
-     "y": 10
+     "text": "Phu nhân giữ tranh. Ngày thứ mười, chính phu nhân trình, Thượng cung mới tin.",
+     "x": 62,
+     "y": 66,
+     "than": 68
     }
    ],
    "sfx": [],
@@ -405,11 +440,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Gần sáng.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "tien",
      "type": "inner",
-     "text": "Ngày thứ mười, chính ta trình nó. Nếu nó cũng giả... kẻ trình tranh giả là ta.",
-     "x": 50,
-     "y": 10
+     "text": "Lỡ bức này cũng giả mà ta đem trình, tội sẽ đổ lên ta.",
+     "x": 53,
+     "y": 15
     }
    ],
    "sfx": [],
@@ -440,16 +482,16 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Bóc ngự vật là tội chết.",
-     "x": 50,
-     "y": 86
+     "text": "Tự ý bóc tranh vua ban là tội chết.",
+     "x": 60,
+     "y": 8
     },
     {
      "who": "tien",
      "type": "inner",
-     "text": "Nhưng lớp bồi ngoài do ta bồi. Ta phải xem tay nghề của mình.",
-     "x": 50,
-     "y": 10
+     "text": "Nhưng bức thật có lớp giấy ta bồi. Bóc ra là biết.",
+     "x": 66,
+     "y": 86
     }
    ],
    "sfx": [],
@@ -481,8 +523,8 @@
     {
      "text": "xoẹt",
      "size": "S",
-     "x": 70,
-     "y": 25,
+     "x": 84,
+     "y": 66,
      "rotate": -8
     }
    ],
@@ -531,18 +573,18 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Không phải lớp ta bồi. Và... dấu nhạn.",
-     "x": 50,
-     "y": 86
+     "text": "Không phải lớp giấy ta bồi. Bức này giả!",
+     "x": 74,
+     "y": 88
     }
    ],
    "sfx": [
     {
      "text": "thịch",
      "size": "M",
-     "x": 80,
-     "y": 20,
-     "rotate": 10
+     "x": 20,
+     "y": 14,
+     "rotate": -10
     }
    ],
    "inset_portrait": null,
@@ -576,7 +618,15 @@
    "action_en": "TIEN holds an old pale green letter beside the scroll corner: the red goose wax seal on the letter and the tiny goose seal in the paper are the same",
    "background_en": "workbench",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Dấu nhạn này giống hệt trên thư Nhạn!",
+     "x": 64,
+     "y": 9
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -598,16 +648,18 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Dấu này nằm trên văn tự giả, trong ngăn kéo của chàng.",
+     "text": "Dấu này cũng có trên văn tự giả, trong ngăn kéo của chàng.",
      "x": 50,
-     "y": 10
+     "y": 10,
+     "off": true
     },
     {
      "who": "tien",
      "type": "inner",
      "text": "Hộp gia huy họ Bùi, dấu nhạn... Chàng là Nhạn?",
      "x": 50,
-     "y": 86
+     "y": 86,
+     "off": true
     }
    ],
    "sfx": [],
@@ -644,11 +696,18 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "tien",
-     "type": "inner",
-     "text": "Thư Nhạn dừng khi lão đưa thư chết. Hôm sau, Thôi đại nhân tới tận nơi.",
+     "who": "",
+     "type": "narr",
+     "text": "Nhưng còn Thôi đại nhân: lão bán giấy vừa chết, thư Nhạn cũng dứt.",
      "x": 50,
-     "y": 86
+     "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ngay hôm sau, hắn tự tìm tới.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -670,6 +729,12 @@
      "version": "default",
      "position": "fg",
      "expression": "-"
+    },
+    {
+     "id": "tien",
+     "version": "dem",
+     "position": "fg",
+     "expression": "-"
     }
    ],
    "action_en": "reuse crop of ch07-p12, faded as a memory: THOI's hand smoothing a crumpled scrap of paper on her bench",
@@ -680,15 +745,16 @@
      "who": "hac",
      "type": "say",
      "text": "Giấy nhàu thế này, hẳn phu nhân khó chịu.",
-     "x": 35,
-     "y": 12
+     "x": 45,
+     "y": 7
     },
     {
      "who": "tien",
      "type": "inner",
-     "text": "Chuyện giấy nhàu, ta chỉ kể trong thư.",
-     "x": 50,
-     "y": 86
+     "text": "Chuyện ta ghét giấy nhàu, ta chỉ kể với Nhạn.",
+     "x": 84,
+     "y": 86,
+     "than": 72
     }
    ],
    "sfx": [],
@@ -727,9 +793,16 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Nét nghiêng phải. Bản đồ của Thôi đại nhân, giống hệt thư Nhạn.",
-     "x": 50,
-     "y": 86
+     "text": "So chữ trên bản đồ hắn vẽ cho ta với thư Nhạn...",
+     "x": 62,
+     "y": 8
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Chữ đều nghiêng sang phải. Cùng một nét bút!",
+     "x": 62,
+     "y": 51
     }
    ],
    "sfx": [],
@@ -760,9 +833,9 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Thôi đại nhân? Hay chàng giả nét chữ ấy?",
-     "x": 50,
-     "y": 10
+     "text": "Thôi đại nhân là Nhạn? Hay chồng ta giả nét chữ hắn?",
+     "x": 65,
+     "y": 9
     }
    ],
    "sfx": [],
@@ -801,9 +874,16 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Phải hỏi thẳng chàng. Bức trong từ đường cũng phải bóc lớp trong cùng.",
+     "text": "Giữ mảnh này làm chứng. Phải hỏi thẳng chàng.",
      "x": 50,
      "y": 10
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Bức bị chê giả ở từ đường, ta cũng phải bóc xem.",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -830,7 +910,15 @@
    "action_en": "TIEN stands in the doorway of DIEN's study, a small lamp in one hand and the rolled forged scroll clutched to her chest with the other (the brown water stain visible on the rolled edge of its border); the study is empty, the candle cold, the chair pushed back",
    "background_en": "empty dark study",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Thư phòng Bùi Diễn. Không có ai.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -865,16 +953,18 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Thợ họ Khúc không tin tranh nào khi chưa bóc nó.",
-     "x": 55,
-     "y": 10
+     "text": "Thợ họ Khúc, chưa bóc thì chẳng tin tranh nào.",
+     "x": 82,
+     "y": 7,
+     "than": 68
     },
     {
      "who": "hac",
      "type": "say",
      "text": "Tại hạ cứ tưởng phu nhân không dám bóc ngự vật.",
-     "x": 70,
-     "y": 10
+     "x": 82,
+     "y": 86,
+     "than": 72
     }
    ],
    "sfx": [],

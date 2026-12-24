@@ -31,7 +31,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ sáu. Thôi Vân Hạc mang tờ cầm đồ tới so ấn.",
+     "text": "Ngày thứ sáu. Thôi Vân Hạc đem tờ cầm đồ tới. Tiên so với ấn trên hưu thư.",
      "x": 50,
      "y": 2
     }
@@ -57,9 +57,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Son Tiên làm cho Diễn ngâm nước không phai. Son thường gặp nước sẽ loang.",
+     "text": "Hai dấu ấn giống hệt nhau.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nhưng son Tiên làm cho Diễn ngâm nước không phai. Son thường sẽ loang.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -96,16 +103,16 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Để ta nhỏ nước thử. Một giọt thôi.",
-     "x": 50,
-     "y": 10
+     "text": "Để ta nhỏ nước thử son. Một giọt thôi.",
+     "x": 80,
+     "y": 8
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Vật chứng phải nguyên vẹn trình Thượng cung. Tại hạ giữ nó.",
-     "x": 50,
-     "y": 20
+     "text": "Vật chứng phải còn nguyên để trình Thượng cung. Cứ để tại hạ giữ.",
+     "x": 34,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -175,23 +182,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Vạn Bảo, lần thứ hai.",
+     "text": "Tiên quay lại hiệu cầm đồ Vạn Bảo.",
      "x": 50,
      "y": 2
     },
     {
      "who": "chuhieu",
      "type": "say",
-     "text": "Hôm trước tiểu nhân sợ liên lụy. Người cầm tranh là một vị quan rất cao.",
-     "x": 50,
-     "y": 10
+     "text": "Hôm trước tiểu nhân sợ nên chối.",
+     "x": 72,
+     "y": 13
     },
     {
      "who": "chuhieu",
      "type": "say",
-     "text": "Lông mày trái có vết sẹo.",
-     "x": 50,
-     "y": 20
+     "text": "Người đem cầm bức Bến Xuân thật là một ông quan rất cao, mày trái có sẹo.",
+     "x": 72,
+     "y": 54
     }
    ],
    "sfx": [],
@@ -218,7 +225,15 @@
    "action_en": "night: alone at her workbench, TIEN practises with the bamboo spatula on a torn scrap of old mounted paper, splitting the layers again and again, a pile of failed scraps beside the lamp",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tiên tập bóc giấy, chờ được phép bóc bức giả.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -253,17 +268,17 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Chủ hiệu Vạn Bảo tả đúng vết sẹo của chàng.",
-     "x": 30,
-     "y": 10
+     "text": "Người đem cầm Bến Xuân có vết sẹo y như chàng.",
+     "x": 33,
+     "y": 12
     }
    ],
    "sfx": [
     {
      "text": "bộp",
      "size": "L",
-     "x": 30,
-     "y": 70,
+     "x": 34,
+     "y": 89,
      "rotate": -8
     }
    ],
@@ -295,8 +310,8 @@
      "who": "dien",
      "type": "say",
      "text": "Không phải ta.",
-     "x": 50,
-     "y": 86
+     "x": 62,
+     "y": 56
     }
    ],
    "sfx": [],
@@ -333,23 +348,23 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Ấn của chàng.",
-     "x": 72,
-     "y": 10
+     "text": "Tờ cầm đồ có ấn của chàng.",
+     "x": 28,
+     "y": 14
     },
     {
      "who": "dien",
      "type": "say",
      "text": "Ấn làm giả được.",
-     "x": 28,
-     "y": 20
+     "x": 78,
+     "y": 51
     },
     {
      "who": "tien",
      "type": "say",
      "text": "Chữ cũng giả được. Lòng người cũng vậy.",
-     "x": 70,
-     "y": 86
+     "x": 26,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -380,9 +395,9 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Ta chỉ đóng ấn bằng hộp son nàng làm.",
-     "x": 50,
-     "y": 10
+     "text": "Ấn của ta chỉ đóng bằng son nàng làm. Nhỏ nước là biết.",
+     "x": 74,
+     "y": 72
     }
    ],
    "sfx": [],
@@ -427,16 +442,16 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Còn câu này? Chàng thật sự tin thiếp sao?",
-     "x": 40,
-     "y": 86
+     "text": "Còn câu “Ta tin nàng”? Chàng tin thiếp thật sao?",
+     "x": 28,
+     "y": 14
     },
     {
      "who": "dien",
      "type": "say",
      "text": "Đợi ta bốn ngày.",
-     "x": 70,
-     "y": 10
+     "x": 80,
+     "y": 79
     }
    ],
    "sfx": [],
@@ -463,7 +478,15 @@
    "action_en": "reuse crop of ch06-p06: DIEN, lips pressed, unable to answer",
    "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Thiếp hỏi một câu, chàng chỉ bảo đợi.",
+     "x": 52,
+     "y": 12
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -506,38 +529,31 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chiều, cửa sau bị khóa.",
+     "text": "Bùi Diễn cho khóa cửa sau.",
      "x": 50,
      "y": 2
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Mẫu thân, chàng bán Bến Xuân trả nợ.",
-     "x": 30,
-     "y": 14
+     "text": "Mẫu thân, nhà đang nợ. Phu quân đem Bến Xuân đi cầm rồi.",
+     "x": 24,
+     "y": 18
     },
     {
      "who": "lao",
      "type": "shout",
-     "text": "Câm miệng. Con ta không bán tổ tiên.",
-     "x": 70,
-     "y": 84
-    },
-    {
-     "who": "lao",
-     "type": "say",
-     "text": "Nó đã nói với ta rồi.",
-     "x": 60,
-     "y": 94
+     "text": "Câm miệng. Con ta không đời nào đem cầm tranh vua ban. Nó nói với ta rồi.",
+     "x": 74,
+     "y": 80
     }
    ],
    "sfx": [
     {
      "text": "cộp",
      "size": "M",
-     "x": 55,
-     "y": 70,
+     "x": 64,
+     "y": 95,
      "rotate": 0
     }
    ],
@@ -574,23 +590,9 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Chủ hiệu đã chuyển tranh ra kho Bến Tây.",
-     "x": 30,
-     "y": 10
-    },
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Đêm thứ tám, thuyền chở nó đi phương nam. Chỉ có đêm ấy.",
-     "x": 32,
-     "y": 20
-    },
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Tại hạ sẽ đi cùng phu nhân.",
-     "x": 30,
-     "y": 10
+     "text": "Chủ hiệu đã chuyển tranh ra kho Bến Tây. Đây là bản đồ tại hạ vẽ.",
+     "x": 43,
+     "y": 7
     }
    ],
    "sfx": [],
@@ -617,7 +619,15 @@
    "action_en": "THOI looks at her earnestly, handkerchief at his lips",
    "background_en": "warm lamp, blurred room",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Đêm thứ tám, thuyền sẽ chở tranh đi. Muốn lấy lại, chỉ còn đêm ấy.",
+     "x": 62,
+     "y": 8
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -642,7 +652,15 @@
    "action_en": "reuse crop of ch06-p16: TIEN, decided",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Tại hạ sẽ đi cùng phu nhân.",
+     "x": 68,
+     "y": 6
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -683,11 +701,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Tiên nhờ Đông Qua theo dõi Bùi Diễn.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "dongqua",
      "type": "say",
      "text": "Đệ là cái giỏ. Đệ là cái giỏ...",
-     "x": 40,
-     "y": 86
+     "x": 28,
+     "y": 24
     }
    ],
    "sfx": [],
@@ -720,7 +745,15 @@
    "action_en": "DIEN stops without turning and holds a small brown paper packet of sugared hawthorns back over his shoulder toward the basket",
    "background_en": "simple pastel street",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Đói chưa?",
+     "x": 82,
+     "y": 51
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -749,24 +782,24 @@
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Sư tỷ chỉ sai đệ xem đại nhân gặp ai thôi!",
-     "x": 50,
-     "y": 10
+     "text": "Sư tỷ chỉ nhờ tiểu nhân xem đại nhân gặp ai thôi!",
+     "x": 42,
+     "y": 9
     },
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Còn Thôi đại nhân định đưa sư tỷ ra Bến Tây... ơ.",
-     "x": 50,
-     "y": 20
+     "text": "Còn chuyện Thôi đại nhân sắp đưa sư tỷ ra Bến Tây... Ơ, lỡ miệng!",
+     "x": 42,
+     "y": 88
     }
    ],
    "sfx": [
     {
      "text": "ực",
      "size": "M",
-     "x": 75,
-     "y": 80,
+     "x": 82,
+     "y": 74,
      "rotate": 8
     }
    ],
@@ -801,18 +834,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm, dưới cây lê.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "dien",
      "type": "say",
      "text": "Đêm thứ tám, đừng tới Bến Tây.",
-     "x": 30,
-     "y": 10
+     "x": 76,
+     "y": 52
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Đông Qua nói rồi sao?",
-     "x": 70,
-     "y": 86
+     "text": "Đông Qua khai với chàng rồi à?",
+     "x": 28,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -844,22 +884,23 @@
      "who": "dien",
      "type": "say",
      "text": "Bến Tây là bẫy. Đừng đi với Thôi huynh.",
-     "x": 45,
-     "y": 10
+     "x": 52,
+     "y": 6
     },
     {
      "who": "tien",
      "type": "say",
      "text": "Chứng cứ đâu?",
-     "x": 85,
-     "y": 86
+     "x": 18,
+     "y": 54,
+     "off": true
     },
     {
      "who": "dien",
      "type": "say",
      "text": "...Chưa có.",
-     "x": 50,
-     "y": 10
+     "x": 54,
+     "y": 68
     }
    ],
    "sfx": [],
@@ -954,9 +995,9 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Tin chồng... hay tin người đang giúp ta?",
-     "x": 50,
-     "y": 86
+     "text": "Tin chồng... hay tin Thôi Vân Hạc?",
+     "x": 52,
+     "y": 84
     }
    ],
    "sfx": [],

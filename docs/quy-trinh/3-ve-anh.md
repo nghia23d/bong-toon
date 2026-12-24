@@ -29,6 +29,26 @@ CHI=<slug> XEM=0 DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5         # vẽ mọi 
 
 ## B. Vẽ bằng máy Mac
 
+Hai model, miễn phí cả hai:
+
+| Model | Chạy bằng | Dùng khi |
+| --- | --- | --- |
+| **Anima** 2B, chuyên truyện tranh (`ve-anime.py`) | tả bằng chữ kiểu tag, không nhận ảnh mẫu; khoảng 60 giây một khung 832×1120 | cần nhân vật đẹp: tự chấm 8,8–9 so với 7,3–7,8 của klein trên cùng nhân vật (24/12/2026) |
+| FLUX.2 klein 4B (`ve-may.py`, `ve-may.sh`) | nhận tới 5 ảnh mẫu, sửa được ảnh có sẵn | cần đúng một món đồ, sửa một chỗ trong tranh, vẽ người theo ảnh mẫu |
+
+**Hàng vẽ chạy nền cả ngày, không giành máy với người đang dùng:**
+
+```bash
+nohup caffeinate -is bash tools/ve-anh/hang-ve.sh >> .may-ve/ve.log 2>&1 &    # một hàng cho cả hai model
+```
+
+- Bỏ việc vào `.may-ve/viec/<thứ tự>-<tên>.jsonl`, mỗi dòng một ảnh, `out` ghi đường dẫn tuyệt đối. Tên có `.anime-turbo.` thì vẽ bằng Anima, còn lại là klein. Các trường của mỗi dòng ghi ở đầu `ve-anime.py` và `ve-may.py`.
+- Chỉ vẽ khi không ai chạm máy 5 phút, swap dưới 10 GB, ổ còn trên 12 GB; có người chạm thì trả máy sau tấm đang vẽ. Dừng hẳn: tạo `.may-ve/DUNG`. Vẽ cả lúc có người dùng: `.may-ve/CU-VE`. Đừng nới các mức này, máy 16 GB từng treo vì chúng.
+- **Anima:** mở đầu `masterpiece, best quality, score_7, safe`, rồi `1girl` hay `1boy`, ngoại hình, hành động, góc máy, nơi chốn, ánh sáng. Tô đè lên tranh cũ (`anh` + `manh`): mạnh 0,6 thì giữ nguyên bố cục và cả nét viền dày, da tối của tranh cũ; vẽ thẳng từ chữ đẹp hơn hẳn nên khung có người thì vẽ từ chữ, rồi đặt lại bong bóng. Áo quần càng đơn giản càng ít lệch giữa các khung.
+- **klein vẽ cỡ lớn hơn** (1152×1536, khoảng 180 giây) rồi thu nhỏ thì nét mảnh và mặt đẹp hơn hẳn 832×1120.
+
+### FLUX klein
+
 ```bash
 TRUYEN=<slug> caffeinate -is bash tools/ve-anh/ve-may.sh 3 4 5     # vẽ khung còn thiếu của chương 3, 4, 5
 TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs                        # nén lên web, ve-may.sh KHÔNG tự nén
@@ -36,7 +56,7 @@ TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs                        # nén lên w
 
 - FLUX.2 klein 4B, khoảng 75 giây một khung 832×1248 trên Mac M4 16 GB. Lần đầu tự tải khoảng 5 GB vào `.may-ve/`.
 - **Vẽ lại một khung:** xóa PNG trong `chapters/chXX/out/`, chạy lại với `HAT=<số khác>`, rồi nén. `RA=<thư mục>` để vẽ thử ra chỗ khác.
-- **Dễ sập máy.** Ngày 22/12/2026 máy treo rồi tự khởi động lại ba lần, vì ổ đĩa đầy: chỉ mục Spotlight hỏng, tự phình 90 GB (xem `mdutil -s /System/Volumes/Data`), ổ hết chỗ thì máy hết luôn bộ nhớ đệm. Script tự chờ khi swap quá 5 GB hoặc ổ còn dưới 12 GB. Đừng chạy hai model hay nhiều trình duyệt cùng lúc. Bị ngắt thì chạy lại đúng lệnh cũ, khung đã có được bỏ qua.
+- **Dễ sập máy.** Ngày 22/12/2026 máy treo rồi tự khởi động lại ba lần, vì ổ đĩa đầy: chỉ mục Spotlight hỏng, tự phình 90 GB (xem `mdutil -s /System/Volumes/Data`), ổ hết chỗ thì máy hết luôn bộ nhớ đệm. Script tự chờ khi swap quá 10 GB hoặc ổ còn dưới 12 GB (`may_ranh.py`). Đừng chạy hai model hay nhiều trình duyệt cùng lúc. Bị ngắt thì chạy lại đúng lệnh cũ, khung đã có được bỏ qua.
 - Model chỉ đọc khoảng 512 token đầu nên prompt ngắn: hành động, `identity_keys`, hai câu đầu của STYLE. Mỗi khung **một hành động, tối đa hai nhân vật có bản mẫu**; người khác tả thẳng trong `action_en`.
 - **Model này vẽ dở mấy thứ sau, tả cách khác ngay từ đầu:**
   - **Người ở xa: ra trẻ con đầu to.** Cảnh rộng thì bỏ hẳn người, hoặc tả "the small black silhouette of one adult woman", hoặc kéo máy lại gần (từ đầu gối, từ eo trở lên). Chỉ một người thì ghi "only one person in the picture".
@@ -93,7 +113,8 @@ RA=<thư mục thử> HF_HUB_OFFLINE=1 .may-ve/venv/bin/python tools/ve-anh/ve-m
 | --- | --- |
 | `con-thieu.mjs` | Đếm khung còn thiếu của mọi truyện |
 | `ve-con-thieu.sh`, `ve.sh` | Codex: nhiều chương song song · một chương |
-| `ve-may.sh`, `ve-may.py` | Máy Mac |
+| `ve-may.sh`, `ve-may.py` | Máy Mac, model klein |
+| `ve-anime.py`, `hang-ve.sh`, `may_ranh.py` | Máy Mac, model Anima · hàng vẽ chạy nền · luật nhường máy |
 | `tao-prompt.mjs`, `khoi.mjs` | Ghép prompt từ kịch bản, bible, world (hai cách vẽ dùng chung) |
 | `kiem-ve.mjs` | Soát lỗi trước khi vẽ (`ve.sh` tự chạy) |
 | `ve-sheet.mjs`, `ve-vat.mjs`, `ve-vat.sh`, `ve-bia.mjs` | Codex: bản mẫu nhân vật · mẫu đồ vật, nơi chốn · bìa và chân dung |

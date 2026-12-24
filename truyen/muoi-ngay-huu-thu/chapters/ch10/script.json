@@ -1,7 +1,7 @@
 {
  "n": 10,
  "title": "Ngày thứ mười",
- "hook": "Kết: hưu thư bị xé trước giờ Dậu, tờ tự thú bị đốt, và ba thước cuối cùng không còn.",
+ "hook": "Hưu thư đã xé, tờ tự thú đã đốt, ba thước cuối cùng cũng không còn.",
  "panels": [
   {
    "id": "ch10-p01",
@@ -37,16 +37,25 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ mười, rạng sáng.",
+     "text": "Rạng sáng ngày thứ mười. Từ đường.",
      "x": 50,
      "y": 2
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Góc này thiếu mảnh ta đã bóc!",
-     "x": 30,
-     "y": 14
+     "text": "Bức này giả! Chỗ thiếp bóc dấu nhạn vẫn khuyết một góc.",
+     "x": 38,
+     "y": 19,
+     "than": 58
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Ta đã tráo tranh. Bức vua ban cất rồi, đây là mồi.",
+     "x": 12,
+     "y": 66,
+     "than": 26
     }
    ],
    "sfx": [],
@@ -75,25 +84,19 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dien",
+     "who": "linh",
      "type": "say",
-     "text": "Bức vua ban, ta đã cất. Bức này là mồi.",
-     "x": 50,
-     "y": 8
+     "text": "Canh năm bắt được gia nhân Phúc rạch tranh, dao còn trên tay.",
+     "x": 67,
+     "y": 20
     },
     {
      "who": "linh",
      "type": "say",
-     "text": "Bẩm, canh năm bắt được Phúc, dao còn trên tay.",
-     "x": 50,
-     "y": 74
-    },
-    {
-     "who": "linh",
-     "type": "say",
-     "text": "Từ đó cửa khóa. Chỉ đại nhân và phu nhân được vào.",
-     "x": 50,
-     "y": 88
+     "text": "Từ đó cửa khóa, chỉ đại nhân và phu nhân được vào.",
+     "x": 61,
+     "y": 62,
+     "than": 41
     }
    ],
    "sfx": [],
@@ -146,7 +149,22 @@
    "action_en": "grand establishing shot from high at the back of the hall at noon, the hall packed with some sixty people: SENIOR PALACE MATRON HA, an elderly court lady about 65, small and very straight-backed, silver hair in a formal bun with plain jade pins, dark green palace robe embroidered with pale clouds, calm sharp eyes, sits at the head; before her on a table lies a long dark wooden scroll box from the Ben Tay warehouse, a carved pear-blossom crest on the lid and a pale water stain across one corner of the lid, closed; BUI OLD MADAM to one side; THOI stands with a folded yellow paper; DIEN in crimson official robe and winged hat; LUC, a stern capital-prefecture official in his forties with a thin moustache, dark blue official robe and black winged hat stands by the wall; guests packed along the walls; TIEN small in her work apron at the back; noon light pours through the open lattice doors",
    "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Người trong cung tới rước tranh.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Thượng cung Hạ — nữ quan phán tranh thật giả",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -173,25 +191,26 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "hac",
+     "type": "say",
+     "text": "Bẩm Thượng cung, tranh trong phủ là giả. Ba giám họa đã ký.",
+     "x": 57,
+     "y": 9
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Bức thật đã bị đem cầm. Tờ cầm đồ có ấn Bùi Diễn.",
+     "x": 50,
+     "y": 78,
+     "than": 32
+    },
+    {
      "who": "",
      "type": "narr",
-     "text": "Giờ Ngọ. Thượng cung Hạ tới rước tranh.",
+     "text": "Thôi Vân Hạc — giám họa, kẻ vẽ bức giả",
      "x": 50,
-     "y": 2
-    },
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Bẩm Thượng cung, bức trong phủ là giả. Ba giám họa đã ký.",
-     "x": 50,
-     "y": 12
-    },
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Bức vua ban đã bị đem cầm. Tờ cầm đồ này đóng ấn thật của Bùi Diễn.",
-     "x": 50,
-     "y": 22
+     "y": 98
     }
    ],
    "sfx": [],
@@ -222,9 +241,9 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Nghe nói đêm qua bức trong phủ còn bị rạch ba đường. Phi tang thì phải.",
-     "x": 50,
-     "y": 10
+     "text": "Nghe nói đêm qua bức giả bị rạch ba đường. Phi tang thì phải.",
+     "x": 66,
+     "y": 11
     }
    ],
    "sfx": [],
@@ -264,15 +283,15 @@
      "who": "thuongcung",
      "type": "say",
      "text": "Bùi đại nhân, ngài nói sao?",
-     "x": 30,
-     "y": 10
+     "x": 22,
+     "y": 19
     },
     {
      "who": "dien",
      "type": "say",
      "text": "Để vợ ta nói.",
-     "x": 70,
-     "y": 86
+     "x": 76,
+     "y": 53
     }
    ],
    "sfx": [],
@@ -328,16 +347,17 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Xin Thượng cung cho ta nhỏ nước thử son.",
-     "x": 50,
-     "y": 10
+     "text": "Xin cho nhỏ nước thử hai dấu ấn, trên hưu thư và tờ cầm đồ.",
+     "x": 68,
+     "y": 8
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Son đã khô từ lâu, phu nhân. Nước làm gì được nó.",
-     "x": 50,
-     "y": 84
+     "text": "Son đã khô, phu nhân. Nước làm gì được nó.",
+     "x": 30,
+     "y": 93,
+     "off": true
     }
    ],
    "sfx": [
@@ -365,17 +385,25 @@
    "action_en": "reuse crop of ch10-p11: the two seals close; the seal on the divorce letter stays crisp, the seal on the pawn ticket blurs and bleeds pink into the paper",
    "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nước vừa chạm, ấn trên hưu thư vẫn rõ. Ấn trên tờ cầm đồ nhòe hẳn.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": {
     "from": "ch10-p11",
     "crop": [
-     10,
-     30,
-     80,
-     55
+     33,
+     62,
+     54,
+     33
     ]
    },
    "image": null
@@ -403,22 +431,23 @@
      "who": "tien",
      "type": "say",
      "text": "Ấn có thể thật. Son thì không.",
-     "x": 50,
-     "y": 8
+     "x": 36,
+     "y": 12,
+     "than": 27
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Son của chàng do thiếp làm riêng. Ngâm nước không phai.",
-     "x": 50,
-     "y": 20
+     "text": "Chồng ta chỉ dùng son ta làm, ngâm nước không phai.",
+     "x": 38,
+     "y": 72
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Chứng cứ đâu, Thôi đại nhân?",
-     "x": 50,
-     "y": 86
+     "text": "Ông còn chứng cứ nào không, Thôi đại nhân?",
+     "x": 38,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -461,23 +490,24 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Xin Thượng cung cho phép ta bóc lớp trong cùng của bức vua ban.",
-     "x": 50,
-     "y": 10
+     "text": "Đây mới là bức vua ban. Xin Thượng cung cho bóc lớp trong cùng.",
+     "x": 73,
+     "y": 8
     },
     {
      "who": "thuongcung",
      "type": "say",
-     "text": "Cô đã bóc một bức rồi. Bức nào?",
-     "x": 50,
-     "y": 20
+     "text": "Tự ý bóc là tội chết. Cô tìm gì trong đó?",
+     "x": 12,
+     "y": 36,
+     "than": 26
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Bức giả của Thôi Vân Hạc.",
-     "x": 50,
-     "y": 84
+     "text": "Mảnh giấy cha ta giấu. Tranh thật không sợ bóc.",
+     "x": 72,
+     "y": 53
     }
    ],
    "sfx": [],
@@ -522,7 +552,15 @@
    "action_en": "the whole hall holds its breath: SENIOR PALACE MATRON HA, an elderly court lady about 65 in a dark green palace robe embroidered with pale clouds, has nodded and leans forward at the head; TIEN bends over the long table, the bamboo spatula slipped under a corner of the painting; DIEN stands at her side; BUI OLD MADAM, LUC and the guests crane in silence; THOI rigid at the edge; one shaft of noon sunlight falls across the table",
    "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Thượng cung gật đầu.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -569,23 +607,23 @@
     {
      "who": "thuongcung",
      "type": "say",
-     "text": "Mười lăm năm trước, Khúc Mặc giấu nó trước mặt ta.",
-     "x": 50,
+     "text": "Mười lăm năm trước, cha cô giấu mảnh giấy này trước mặt ta.",
+     "x": 32,
      "y": 8
     },
     {
      "who": "thuongcung",
      "type": "say",
-     "text": "Hồ đã khô liền lõi. Không ai nhét vào sau được.",
-     "x": 50,
-     "y": 20
+     "text": "Lớp hồ dán khô cứng từ đó, không ai nhét thêm được.",
+     "x": 32,
+     "y": 21
     },
     {
      "who": "thuongcung",
      "type": "say",
      "text": "Bức này là thật.",
-     "x": 50,
-     "y": 86
+     "x": 38,
+     "y": 57
     }
    ],
    "sfx": [],
@@ -630,9 +668,16 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Ba đường. Cửa khóa từ canh năm. Sao huynh biết?",
-     "x": 30,
-     "y": 10
+     "text": "Huynh nói bức giả bị rạch ba đường.",
+     "x": 28,
+     "y": 8
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Cửa khóa từ canh năm, chưa ai được xem. Sao huynh biết?",
+     "x": 26,
+     "y": 60
     }
    ],
    "sfx": [],
@@ -663,9 +708,17 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Mảnh này bóc từ bức giả. Dấu nhạn, y như trên văn tự vụ Thôi Nhạn.",
-     "x": 50,
-     "y": 10
+     "text": "Mảnh này bóc từ bức giả. Dấu nhạn y hệt trên văn tự giả năm xưa.",
+     "x": 38,
+     "y": 8,
+     "than": 32
+    },
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Em ông nhận tội vụ ấy, đã bị chém. Vậy bức này ai vẽ?",
+     "x": 42,
+     "y": 54
     }
    ],
    "sfx": [],
@@ -706,29 +759,22 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "phuc",
+     "who": "dien",
      "type": "say",
-     "text": "Thôi đại nhân bảo dọa lão thôi... Tiểu nhân chỉ đẩy một cái.",
-     "x": 50,
-     "y": 8
+     "text": "Phúc, áo ngươi dính bùn sông đúng đêm lão bán giấy chết.",
+     "x": 77,
+     "y": 13
     },
     {
-     "who": "kinhtrieu",
+     "who": "phuc",
      "type": "say",
-     "text": "Chủ hiệu Vạn Bảo cũng đã khai. Kẻ sai khiến chịu thêm tội mưu sát.",
-     "x": 50,
-     "y": 86
+     "text": "Thôi đại nhân chỉ sai tiểu nhân dọa lão. Tiểu nhân lỡ tay đẩy...",
+     "x": 36,
+     "y": 74,
+     "than": 30
     }
    ],
-   "sfx": [
-    {
-     "text": "rầm",
-     "size": "M",
-     "x": 70,
-     "y": 80,
-     "rotate": 8
-    }
-   ],
+   "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
@@ -760,25 +806,26 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "kinhtrieu",
-     "type": "say",
-     "text": "Giải đi.",
-     "x": 50,
-     "y": 10
-    },
-    {
      "who": "hac",
      "type": "say",
-     "text": "Những lá thư ấy, nàng tin được câu nào không?",
-     "x": 30,
-     "y": 20
+     "text": "Thư ta viết, nàng từng tin câu nào không?",
+     "x": 68,
+     "y": 8
     },
     {
      "who": "tien",
      "type": "say",
      "text": "Câu nào cũng đẹp. Như tranh giả của ông.",
-     "x": 70,
-     "y": 84
+     "x": 22,
+     "y": 50,
+     "than": 27
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Chủ hiệu Vạn Bảo cũng khai. Thôi Vân Hạc bị giải đi.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -813,18 +860,26 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Lục Thiếu doãn — quan phủ Kinh Triệu",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "kinhtrieu",
      "type": "say",
-     "text": "Bùi đại nhân, tờ tự thú của ngài. Bản quan chưa mở.",
-     "x": 50,
-     "y": 10
+     "text": "Tờ tự thú của ngài, bản quan chưa mở. Chưa tới giờ Dậu.",
+     "x": 32,
+     "y": 21,
+     "off": true
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Đốt đi.",
-     "x": 50,
-     "y": 86
+     "text": "Nàng vô sự rồi. Đốt đi.",
+     "x": 49,
+     "y": 60
     }
    ],
    "sfx": [],
@@ -876,22 +931,23 @@
      "who": "lao",
      "type": "say",
      "text": "Lần sau muốn hưu vợ thì hỏi mẹ trước.",
-     "x": 30,
-     "y": 10
+     "x": 32,
+     "y": 7,
+     "than": 27
     },
     {
      "who": "dien",
      "type": "say",
      "text": "...Vâng.",
-     "x": 72,
+     "x": 74,
      "y": 50
     },
     {
      "who": "lao",
      "type": "say",
-     "text": "Ta biết từ trước tiệc. Nó chỉ báo, không hỏi.",
-     "x": 30,
-     "y": 86
+     "text": "Chuyện hưu thư, ta biết từ trước tiệc. Nó chỉ báo, có thèm hỏi đâu.",
+     "x": 31,
+     "y": 80
     }
    ],
    "sfx": [],
@@ -928,7 +984,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Giờ Thân. Chưa tới giờ Dậu, hưu thư chưa thành.",
+     "text": "Chiều. Quá giờ Dậu, hưu thư sẽ thành.",
      "x": 50,
      "y": 2
     },
@@ -936,22 +992,15 @@
      "who": "tien",
      "type": "say",
      "text": "Thiếp vẫn giận chàng.",
-     "x": 70,
-     "y": 10
+     "x": 75,
+     "y": 18
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Ừ. Từ nay ta không quyết thay nàng nữa.",
-     "x": 30,
-     "y": 20
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Nàng quyết.",
-     "x": 30,
-     "y": 84
+     "text": "Ừ. Từ nay ta không quyết thay nàng nữa. Xé hay giữ, nàng quyết.",
+     "x": 22,
+     "y": 51
     }
    ],
    "sfx": [],
@@ -986,26 +1035,26 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Lớp trong, Tiên giữ từ đêm thứ năm.",
-     "x": 50,
-     "y": 2
+     "who": "tien",
+     "type": "say",
+     "text": "Vậy chàng xé đi.",
+     "x": 28,
+     "y": 15
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Lớp ngoài mang ấn hưu thư. Chính tay Bùi Diễn xé nó trước giờ Dậu.",
+     "text": "Xé trước giờ Dậu, hưu thư không thành. Họ vẫn là vợ chồng.",
      "x": 50,
-     "y": 94
+     "y": 98
     }
    ],
    "sfx": [
     {
      "text": "xoẹt",
      "size": "M",
-     "x": 70,
-     "y": 30,
+     "x": 82,
+     "y": 77,
      "rotate": -12
     }
    ],
@@ -1032,7 +1081,15 @@
    "action_en": "TIEN's indigo-stained fingertip dabs a little paste along the frayed edge of the thin translucent inner layer, where it was peeled five nights ago, and presses it smooth on her palm, then tucks the mended sheet back into the collar of her robe",
    "background_en": "petals",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Lớp trong ghi “Ta tin nàng”, Tiên giữ lại, cất vào cổ áo.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -1059,18 +1116,18 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dien",
-     "type": "say",
-     "text": "Ba năm trước. Tiệm họ Khúc. Bức chân dung rách.",
-     "x": 35,
-     "y": 10
+     "who": "",
+     "type": "narr",
+     "text": "Ba năm trước, có người mang chân dung rách tới tiệm họ Khúc.",
+     "x": 50,
+     "y": 2
     },
     {
      "who": "tien",
      "type": "say",
      "text": "Rách thì vá.",
-     "x": 65,
-     "y": 86
+     "x": 52,
+     "y": 50
     }
    ],
    "sfx": [],
@@ -1107,23 +1164,24 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "...Là chàng?",
-     "x": 70,
-     "y": 84
+     "text": "Người ấy... là chàng?",
+     "x": 32,
+     "y": 20,
+     "than": 27
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Từ đó, ta nhớ nàng. A Tiên.",
-     "x": 30,
-     "y": 10
+     "text": "Từ hôm đó, ta cứ nhớ nàng mãi, A Tiên.",
+     "x": 72,
+     "y": 52
     },
     {
      "who": "tien",
      "type": "say",
      "text": "Vậy sao suốt một năm ngồi cách thiếp ba thước?",
-     "x": 70,
-     "y": 22
+     "x": 30,
+     "y": 83
     }
    ],
    "sfx": [],
@@ -1155,8 +1213,8 @@
      "who": "dien",
      "type": "say",
      "text": "Gần hơn ba thước, ta không nghĩ được gì.",
-     "x": 50,
-     "y": 10
+     "x": 45,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -1165,10 +1223,10 @@
    "reuse": {
     "from": "ch10-p23",
     "crop": [
+     45,
      0,
-     0,
-     60,
-     70
+     55,
+     65
     ]
    },
    "image": null
@@ -1239,15 +1297,16 @@
      "who": "dongqua",
      "type": "shout",
      "text": "Sư tỷ, lão phu nhân gọi...",
-     "x": 40,
-     "y": 8
+     "x": 30,
+     "y": 10
     },
     {
      "who": "dongqua",
      "type": "shout",
-     "text": "Không còn tấc nào... Đệ không thấy gì hết!",
-     "x": 60,
-     "y": 22
+     "text": "Hết ba thước rồi... Đệ không thấy gì hết!",
+     "x": 28,
+     "y": 80,
+     "than": 42
     }
    ],
    "sfx": [],

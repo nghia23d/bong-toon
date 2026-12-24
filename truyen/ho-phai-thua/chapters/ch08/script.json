@@ -1,7 +1,7 @@
 {
   "n": 8,
   "title": "Hạt sen",
-  "hook": "Chỉ hai kẻ biết ai vào Hổ Viên đêm ấy: kẻ cầm dao, và con hổ.",
+  "hook": "Đêm ấy ai vào Hổ Viên, chỉ con hổ còn nhớ.",
   "panels": [
     {
       "id": "ch08-p01",
@@ -32,8 +32,8 @@
           "who": "phuchinh",
           "type": "say",
           "text": "Ăn hạt sen không? Dao để đó đã.",
-          "x": 62,
-          "y": 12
+          "x": 79,
+          "y": 27
         }
       ],
       "sfx": [],
@@ -64,9 +64,9 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Dao của cha. Hoàng thượng nói tìm thấy trong nhà ngài.",
-          "x": 45,
-          "y": 88
+          "text": "Dao của cha nô tì. Vua nói tìm thấy trong nhà ngài.",
+          "x": 50,
+          "y": 90
         }
       ],
       "sfx": [],
@@ -99,7 +99,7 @@
           "type": "say",
           "text": "Dao ấy lão phu chưa từng thấy.",
           "x": 50,
-          "y": 12
+          "y": 6
         }
       ],
       "sfx": [],
@@ -130,9 +130,9 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Lời khai năm ấy do Nha Lễ đưa lên. Lão phu đã tin.",
+          "text": "Lời khai của Mạnh do Nha Lễ đưa lên. Lão phu đã tin.",
           "x": 50,
-          "y": 88
+          "y": 8
         }
       ],
       "sfx": [],
@@ -164,8 +164,8 @@
           "who": "phuchinh",
           "type": "say",
           "text": "Lão phu ký án. Đó là lỗi của lão phu.",
-          "x": 55,
-          "y": 88
+          "x": 44,
+          "y": 91
         }
       ],
       "sfx": [],
@@ -203,15 +203,15 @@
           "who": "cam",
           "type": "say",
           "text": "Sao nô tì phải tin ngài?",
-          "x": 35,
-          "y": 88
+          "x": 24,
+          "y": 7
         },
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Đừng tin. Thử đi.",
-          "x": 62,
-          "y": 12
+          "text": "Đừng tin. Tự ngươi xét xem ai nói dối.",
+          "x": 77,
+          "y": 16
         }
       ],
       "sfx": [],
@@ -249,15 +249,15 @@
           "who": "cam",
           "type": "say",
           "text": "Sao ngài không tố vụ móng?",
-          "x": 35,
-          "y": 88
+          "x": 31,
+          "y": 8
         },
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Tố ngươi, vua sẽ đưa người của vua vào nuôi hổ.",
-          "x": 62,
-          "y": 12
+          "text": "Tố ngươi thì vua sẽ cài người của vua vào nuôi hổ.",
+          "x": 77,
+          "y": 21
         }
       ],
       "sfx": [],
@@ -288,9 +288,10 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Danh sách ba trăm tên năm ấy cũng qua Nha Lễ.",
-          "x": 50,
-          "y": 12
+          "text": "Danh sách ba trăm người sẽ bị chém cũng do Nha Lễ lập.",
+          "x": 54,
+          "y": 8,
+          "than": 74
         }
       ],
       "sfx": [],
@@ -321,9 +322,17 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Mạnh nhận lệnh từ Nha Lễ, không phải từ lão phu.",
-          "x": 80,
-          "y": 10
+          "text": "Mạnh khai là nhận lệnh từ Nha Lễ. Đâu phải từ lão phu.",
+          "x": 76,
+          "y": 9,
+          "off": true
+        },
+        {
+          "who": "cam",
+          "type": "say",
+          "text": "Năm ấy ai giữ Nha Lễ?",
+          "x": 50,
+          "y": 88
         }
       ],
       "sfx": [],
@@ -387,9 +396,9 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Năm ấy, Lộc giữ Nha Lễ.",
-          "x": 50,
-          "y": 12
+          "text": "Lộc. Nay hắn hầu bên Hoàng thượng.",
+          "x": 48,
+          "y": 10
         }
       ],
       "sfx": [],
@@ -426,16 +435,17 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Vua hứa thả Mun về núi.",
-          "x": 35,
-          "y": 88
+          "text": "Vua hứa hổ thắng thì thả Mun.",
+          "x": 28,
+          "y": 8
         },
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Hổ thắng thì vua phải tự tay chém hổ. Không thì điềm không thành.",
-          "x": 62,
-          "y": 12
+          "text": "Không thả đâu. Muốn thay triều, vua phải tự tay chém con hổ thắng.",
+          "x": 66,
+          "y": 21,
+          "than": 74
         }
       ],
       "sfx": [],
@@ -466,9 +476,10 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Lá vông này của ai? Ngài muốn Mun ngủ?",
-          "x": 40,
-          "y": 10
+          "text": "Lá vông gây ngủ trong thịt của Mun, ngài sai trộn phải không?",
+          "x": 46,
+          "y": 8,
+          "than": 28
         }
       ],
       "sfx": [],
@@ -499,9 +510,9 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Một con hổ, hay ba trăm người.",
-          "x": 50,
-          "y": 12
+          "text": "Phải. Mất một con hổ, giữ ba trăm người.",
+          "x": 45,
+          "y": 6
         }
       ],
       "sfx": [],
@@ -557,16 +568,17 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Mun nằm theo tay ta. Bạch quỳ được không?",
-          "x": 50,
-          "y": 12
+          "text": "Mun nằm, Bạch quỳ thì khỏi đánh nhau.",
+          "x": 46,
+          "y": 10,
+          "than": 64
         },
         {
           "who": "cam",
           "type": "say",
           "text": "Lệ \"trời không nói\" còn không?",
-          "x": 45,
-          "y": 88
+          "x": 46,
+          "y": 90
         }
       ],
       "sfx": [],
@@ -597,23 +609,16 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Còn. Hai trăm năm chưa ai dùng.",
-          "x": 50,
-          "y": 12
-        },
-        {
-          "who": "phuchinh",
-          "type": "say",
-          "text": "Thịt Nha Lễ phát, lão phu không đổi nổi. Ngươi tự liệu.",
-          "x": 50,
-          "y": 50
-        },
-        {
-          "who": "phuchinh",
-          "type": "say",
-          "text": "Hôm ấy không ai bị giết, người lẫn thú.",
+          "text": "Còn. Hết ba hồi trống mà voi hổ không chạm nhau thì thả cả hai.",
           "x": 55,
-          "y": 86
+          "y": 7
+        },
+        {
+          "who": "phuchinh",
+          "type": "say",
+          "text": "Khỏi ai chết. Mà hai trăm năm chưa ai làm được.",
+          "x": 56,
+          "y": 73
         }
       ],
       "sfx": [],
@@ -621,6 +626,47 @@
       "gap_after": "long",
       "reuse": null,
       "image": "16"
+    },
+    {
+      "id": "ch08-p17b",
+      "mood": "A",
+      "place": "phu-phu-chinh",
+      "scene_tint": "warm lamp gold and deep Hue-purple shadows",
+      "shot": "crop of ch08-p10",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "phuchinh",
+          "version": "nha",
+          "position": "fg",
+          "expression": "grave"
+        }
+      ],
+      "action_en": "reuse crop: the Regent leans closer, a quiet warning",
+      "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "phuchinh",
+          "type": "say",
+          "text": "Lão phu đổi ý. Đừng cho Mun ăn thịt Nha Lễ phát nữa.",
+          "x": 50,
+          "y": 90
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch08-p10",
+        "crop": [
+          12,
+          10,
+          74,
+          66
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch08-p17",
@@ -679,7 +725,15 @@
       "action_en": "in the tiger yard CAM holds a burning stick of agarwood incense right at the cage bars, the smoke curling inside FIX: Knife hilt black horn wrapped in red cord. MUN's very dark coat exactly as on his sheet (black-brown base with wide dark rust-brown stripes, never orange), left eye milky white. Three vertical stripes on the forehead, notch in the RIGHT ear. FIX: CAM: knife in brown sheath ONLY on her RIGHT hip, meat pouch ONLY on her LEFT hip (opposite sides), leather guard on her LEFT forearm only. Dark ochre cage roof tiles, not yellow.",
       "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Đêm vua tới, Mun gầm. Tại mùi trầm thật sao?",
+          "x": 43,
+          "y": 15
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -709,8 +763,8 @@
         {
           "text": "oáp",
           "size": "M",
-          "x": 30,
-          "y": 40,
+          "x": 86,
+          "y": 36,
           "rotate": -8
         }
       ],
@@ -741,9 +795,9 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Không phải mùi trầm.",
-          "x": 50,
-          "y": 88
+          "text": "Vậy không phải mùi trầm.",
+          "x": 25,
+          "y": 90
         }
       ],
       "sfx": [],
@@ -770,17 +824,25 @@
       "action_en": "reuse crop, memory: the KING walking in at night, the end of the thin bamboo crop with its yellow tassel at his hip",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Đêm Mun gầm, vua đứng ngay đây.",
+          "x": 50,
+          "y": 2
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": {
         "from": "ch04-p11",
         "crop": [
-          25,
-          20,
-          70,
-          70
+          26,
+          9,
+          74,
+          76
         ]
       },
       "image": null
@@ -809,14 +871,22 @@
       "action_en": "CAM bangs a brass pot with a stick right beside the cage; MUN leaps to his feet",
       "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Cẩm gõ nồi, tập cho Mun quen tiếng ồn.",
+          "x": 50,
+          "y": 2
+        }
+      ],
       "sfx": [
         {
           "text": "BOONG",
           "size": "L",
-          "x": 30,
-          "y": 30,
-          "rotate": -12
+          "x": 71,
+          "y": 86,
+          "rotate": -8
         }
       ],
       "inset_portrait": null,
@@ -848,7 +918,15 @@
       "action_en": "the pot still ringing at her feet, CAM raises her open left palm; MUN lies down again, eyes on her hand FIX: MUN's very dark coat exactly as on his sheet (black-brown base with wide dark rust-brown stripes, never orange), left eye milky white. FIX: CAM: knife in brown sheath ONLY on her RIGHT hip, meat pouch ONLY on her LEFT hip (opposite sides), leather guard on her LEFT forearm only.",
       "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Dù ồn cỡ nào, ta ra hiệu là nó phải nằm.",
+          "x": 22,
+          "y": 25
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -875,11 +953,11 @@
       "technique": null,
       "dialogue": [
         {
-          "who": "cam",
-          "type": "inner",
-          "text": "Nó ghét một mùi khác. Mùi gì?",
+          "who": "",
+          "type": "narr",
+          "text": "Đêm, Cẩm nghĩ mãi: Mun ghét mùi gì?",
           "x": 50,
-          "y": 88
+          "y": 2
         }
       ],
       "sfx": [],

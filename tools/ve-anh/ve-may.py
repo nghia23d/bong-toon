@@ -1,7 +1,7 @@
 # Vẽ mọi khung của một chương trong một lần nạp model. ve-may.sh gọi; đọc từng dòng JSON {out, refs, prompt} từ stdin.
 # Tuỳ chọn mỗi dòng: rong, cao (cỡ ảnh ra, bội số 16), mau (cỡ ảnh mẫu, mặc định 640; sửa ảnh cần giữ mặt thì để bằng cỡ ảnh ra), hat (hạt giống, để vẽ lại đúng bản đó).
 # Mã hoá hết chữ trước rồi bỏ bộ đọc chữ khỏi RAM, model vẽ nạp một lần dùng cho cả chương.
-import gc, json, os, re, shutil, subprocess, sys, time
+import gc, json, os, sys, time
 from pathlib import Path
 import mlx.core as mx
 from PIL import Image
@@ -9,6 +9,7 @@ from mflux.models.common.config.model_config import ModelConfig
 from mflux.models.common.vae.tiling_config import TilingConfig
 from mflux.models.flux2.variants import Flux2KleinEdit
 from mflux.models.flux2.variants.edit.flux2_klein_edit_helpers import _Flux2KleinEditHelpers as H
+from may_ranh import doi_may_ranh, nguoi_dung
 
 M = Path(".may-ve")
 
@@ -21,23 +22,6 @@ def nho(f, co=640):  # tờ mẫu thu còn 640px: vẫn giữ đúng mặt, áo 
         im.thumbnail((co, co), Image.LANCZOS)
         im.save(g)
     return str(g)
-
-
-def so(ten):
-    return subprocess.check_output(["sysctl", "-n", ten], text=True)
-
-
-def doi_may_ranh():  # 22/12/2026 máy 16 GB treo cứng rồi tự khởi động lại hai lần: swap lên 12 GB, và ổ đĩa đầy không ghi được swap. Mức căng 1 là bình thường
-    while int(so("kern.memorystatus_vm_pressure_level")) > 1 or float(re.search(r"used = ([\d.]+)M", so("vm.swapusage"))[1]) > 10000 or shutil.disk_usage("/System/Volumes/Data").free < 12e9:
-        print(time.strftime("%H:%M"), "máy căng bộ nhớ hoặc ổ đĩa sắp đầy, chờ 60 giây", flush=True)
-        time.sleep(60)
-
-
-def nguoi_dung():  # NHUONG=<giây>: vừa có người chạm phím, chuột trong chừng đó giây thì thôi, trả máy (mã thoát 75; hàng vẽ đợi máy rảnh rồi chạy lại, tấm nào có rồi thì bỏ qua)
-    n = float(os.environ.get("NHUONG", 0))
-    ra = subprocess.run(["ioreg", "-c", "IOHIDSystem", "-d", "4", "-r"], capture_output=True, text=True).stdout if n else ""
-    k = re.search(r'"HIDIdleTime" = (\d+)', ra)
-    return bool(k) and int(k[1]) / 1e9 < n
 
 
 viec = [json.loads(d) for d in sys.stdin if d.strip()]

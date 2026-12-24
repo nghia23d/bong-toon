@@ -34,3 +34,17 @@ Chuyển từ thẻ truyện ngày 22/12/2026. Chỉ để tra lại, không ph�
 | 10 | Ba hồi trống | 25 | 25 | 0 | 9 | 1 |
 
 Tổng: 245 khung, 231 ảnh mới, 14 khung `reuse` (5,7%; mỗi nguồn một lần, không 2 reuse liền nhau; 1 reuse chéo chương là hồi ức `ch08-p21` ← `ch04-p11`). Khung không chữ: 81 (33,1%); thêm 21 khung chỉ lời dẫn → 102 khung không thoại (41,6%). Tối đa 2 người nói mỗi khung.
+
+## Mở nốt các chương cuối · 24/12
+Người đọc lạ (mỗi vòng người mới, chỉ xem trang trên điện thoại và mấy câu "đã kể"), điểm: dễ hiểu / thoại / tranh / muốn đọc tiếp.
+
+| Chương | Vòng 1 (bản cũ) | Vòng 2 | Vòng 3 |
+| --- | --- | --- | --- |
+| 7 | 6 / 6,5 / 7 / 8 | 6,5 / 7 / 7,5 / 8 | **7 / 7 / 8 / 8,5** |
+| 8 | 4,5 / 6 / 7,5 / 6,5 | 5,5 / 6,5 / 7,5 / 7 | **7 / 7,5 / 7,5 / 8** |
+| 9 | 5 / 6,5 / 5,5 / 7,5 | 7 / 7,5 / 7,5 / 8,5 | **8 / 8 / 7,5 / 8,5** |
+| 10 | 6,5 / 7,5 / 6,5 / 7,5 | 7,5 / 7,5 / 6 / 6,5 | **7,5 / 7,5 / 6,5 / 6,5** |
+
+- Chữ: viết lại lời thoại theo từng câu người đọc phải đọc hai lần, giữ nguyên cốt truyện. Sau vòng 3 còn sửa thêm 14 câu, không chấm lại (đủ ba vòng).
+- Tranh vá tay, không vẽ lại: áo vua ở ch9 khung 16, 20, 21 từ vàng về màu tối như 15; mắt trái đục của Mun ở ch4 khung 11; ch8 khung 21 lấy cả mặt vua để khỏi lẫn với Lộc; thêm khung `ch08-p17b` (cắt từ `ch08-p10`).
+- Còn yếu: ch10 khung 10 Bạch không có Thừa trên lưng, khung 18 Cẩm chỉ ngang chứ không chỉ lên lầu vua; ch9 khung 19 Mun ngồi ngoài song.

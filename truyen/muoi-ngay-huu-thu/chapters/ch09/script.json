@@ -31,7 +31,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Canh tư, đêm thứ tám.",
+     "text": "Canh tư, thư phòng Bùi Diễn. Thôi Vân Hạc đã giật lấy cuộn tranh.",
      "x": 50,
      "y": 2
     },
@@ -39,15 +39,17 @@
      "who": "hac",
      "type": "say",
      "text": "Cửa sau có người mở cho ta.",
-     "x": 60,
-     "y": 12
+     "x": 42,
+     "y": 14,
+     "than": 38
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Ngồi đi. Ta muốn nàng biết ai thắng.",
-     "x": 60,
-     "y": 24
+     "text": "Ngồi đi. Ta muốn nàng biết mình đã thua ai.",
+     "x": 42,
+     "y": 53,
+     "than": 36
     }
    ],
    "sfx": [],
@@ -78,9 +80,9 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "“Nàng.” Giống hệt trong thư.",
-     "x": 60,
-     "y": 86
+     "text": "Giọng điệu này... y hệt trong thư Nhạn!",
+     "x": 50,
+     "y": 50
     }
    ],
    "sfx": [],
@@ -119,16 +121,16 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "“Đừng tin chồng nàng. Ta mới là người tin nàng.”",
-     "x": 50,
-     "y": 86
+     "text": "Thư trên bàn, ta chưa kịp gửi. Vẫn ướp hoa lê.",
+     "x": 52,
+     "y": 54
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Lá này chưa kịp gửi. Vẫn ướp hoa lê, như mọi lá.",
-     "x": 50,
-     "y": 10
+     "text": "Vẫn câu ấy: “Đừng tin chồng nàng.”",
+     "x": 52,
+     "y": 89
     }
    ],
    "sfx": [],
@@ -165,23 +167,25 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Vì sao?",
-     "x": 70,
+     "text": "Ngươi là Nhạn? Sao lại làm vậy?",
+     "x": 34,
      "y": 10
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "“Nhạn” là tên em trai ta, Thôi Nhạn. Ta mượn tên nó ký thư.",
-     "x": 30,
-     "y": 86
+     "text": "Nhạn chính là ta. Ta mượn tên em trai, Thôi Nhạn.",
+     "x": 78,
+     "y": 56,
+     "than": 72
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Hai năm trước, nó nhận tội làm giả văn tự. Bùi Diễn xử chém.",
-     "x": 70,
-     "y": 22
+     "text": "Hai năm trước, em ta nhận tội làm giả văn tự. Bùi Diễn xử chém nó.",
+     "x": 78,
+     "y": 76,
+     "than": 70
     }
    ],
    "sfx": [],
@@ -208,7 +212,15 @@
    "action_en": "a public execution square two years ago seen from behind the crowd: a young man in a white prisoner robe kneels with his back to us, head bowed; DIEN in crimson official robe sits on the high judge platform; no violence shown",
    "background_en": "a stone square, crowd silhouettes, banners without writing",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ngày xử Thôi Nhạn.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -262,16 +274,16 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Văn tự là ta làm. Nó chết thay ta.",
-     "x": 50,
-     "y": 10
+     "text": "Văn tự giả là ta làm. Nó chết thay ta.",
+     "x": 58,
+     "y": 7
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Tranh giả nhìn mãi cũng ra. Người thì không.",
-     "x": 50,
-     "y": 86
+     "text": "Tranh giả nhìn lâu còn lộ. Ta giả làm người tốt, có ai thấy đâu.",
+     "x": 60,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -327,23 +339,18 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Bức này ta vẽ. Bức thật vẫn treo trong từ đường.",
-     "x": 50,
-     "y": 10
+     "text": "Bức này ta vẽ. Bức ở từ đường mới là thật. Ta bảo nó giả đấy.",
+     "x": 60,
+     "y": 62,
+     "than": 45
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Mùa này, cái gì cũng dễ vỡ. Kể cả họ Bùi.",
-     "x": 50,
-     "y": 22
-    },
-    {
-     "who": "hac",
-     "type": "say",
-     "text": "Mai, chẳng ai tin lời nàng nữa.",
-     "x": 50,
-     "y": 86
+     "text": "Nàng có nói ra cũng chẳng ai tin. Ta mới là giám họa.",
+     "x": 60,
+     "y": 86,
+     "than": 52
     }
    ],
    "sfx": [],
@@ -374,23 +381,24 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Còn tờ hưu thư kia... hắn tính giỏi thật.",
-     "x": 70,
-     "y": 4
+     "text": "Còn tờ hưu thư kia... Bùi Diễn tính giỏi thật.",
+     "x": 82,
+     "y": 5,
+     "off": true
     },
     {
      "who": "tien",
      "type": "inner",
-     "text": "Đêm tiệc, không có tờ này, ta đã vào ngục Kinh Triệu...",
+     "text": "Đêm tiệc, nhờ hưu thư mà ta không bị giải đi.",
      "x": 50,
-     "y": 86
+     "y": 68
     },
     {
      "who": "tien",
      "type": "inner",
-     "text": "Hưu thư... là để giữ ta?",
+     "text": "Chàng viết nó... là để giữ ta?",
      "x": 50,
-     "y": 22
+     "y": 88
     }
    ],
    "sfx": [],
@@ -459,15 +467,15 @@
      "who": "dien",
      "type": "say",
      "text": "Để bức tranh lại.",
-     "x": 30,
-     "y": 10
+     "x": 78,
+     "y": 52
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Cửa sau, ta cho mở.",
-     "x": 30,
-     "y": 84
+     "text": "Cửa sau là ta cho mở. Để đợi huynh.",
+     "x": 78,
+     "y": 70
     }
    ],
    "sfx": [],
@@ -498,9 +506,18 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Giữ đi, Diễn đệ. Giờ Ngọ, tờ cầm đồ của ta vẫn đủ.",
-     "x": 50,
-     "y": 10
+     "text": "Đệ thích thì cứ giữ, Diễn đệ. Ta về.",
+     "x": 24,
+     "y": 17,
+     "off": true
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Giờ Ngọ ngày thứ mười, tờ cầm đồ kia đủ buộc tội đệ.",
+     "x": 26,
+     "y": 31,
+     "off": true
     }
    ],
    "sfx": [],
@@ -545,23 +562,26 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Sao chàng để hắn đi?",
-     "x": 50,
-     "y": 86
+     "text": "Hắn nhận tội rồi, sao chàng để hắn đi?",
+     "x": 38,
+     "y": 14,
+     "than": 28
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Chỉ vợ chồng ta nghe. Hắn sẽ chối.",
-     "x": 50,
-     "y": 10
+     "text": "Chỉ vợ chồng ta nghe. Ra công đường, hắn sẽ chối.",
+     "x": 73,
+     "y": 54,
+     "than": 78
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Ta cần hắn ra mặt giờ Ngọ.",
-     "x": 50,
-     "y": 22
+     "text": "Ta cần hắn tự lộ mặt trước mọi người.",
+     "x": 73,
+     "y": 86,
+     "than": 72
     }
    ],
    "sfx": [],
@@ -623,16 +643,18 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Chàng để thiếp làm mồi. Cả lão bán giấy nữa.",
+     "text": "Chàng lấy thiếp làm mồi. Cả lão bán giấy nữa!",
      "x": 30,
-     "y": 86
+     "y": 13,
+     "than": 26
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Ta đi sau nàng từng bước.",
-     "x": 70,
-     "y": 10
+     "text": "Ở Bến Tây, ta theo sau nàng từng bước.",
+     "x": 72,
+     "y": 53,
+     "than": 75
     }
    ],
    "sfx": [],
@@ -664,22 +686,22 @@
      "who": "dien",
      "type": "say",
      "text": "Lão chết vì ta.",
-     "x": 50,
-     "y": 10
+     "x": 60,
+     "y": 7
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Sáng ra, Phúc bảo lão về nhà.",
-     "x": 50,
-     "y": 22
+     "text": "Sáng lão chết, gia nhân Phúc lại bảo ta lão đã về nhà. Hắn nói dối.",
+     "x": 60,
+     "y": 67
     },
     {
      "who": "dien",
      "type": "say",
      "text": "Chưa có chứng cứ. Ta chờ Phúc dẫn tới kẻ sai khiến.",
-     "x": 50,
-     "y": 86
+     "x": 60,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -699,7 +721,15 @@
    "action_en": "faded memory of the riverbank on the fifth morning: the hem of a grey servant tunic caked with fresh wet river mud, a hand in a grey sleeve hanging beside it; no face visible",
    "background_en": "muddy riverbank, reeds, mist",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Sáng hôm lão chết, gấu áo Phúc dính bùn sông.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -729,22 +759,17 @@
      "who": "tien",
      "type": "say",
      "text": "Sao chàng không nói với thiếp?",
-     "x": 45,
-     "y": 10
+     "x": 42,
+     "y": 15,
+     "than": 38
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Nàng không biết nói dối.",
-     "x": 85,
-     "y": 86
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Hôm qua nàng bảo không đi. Tai đỏ cả lên.",
-     "x": 50,
-     "y": 10
+     "text": "Nàng không biết nói dối. Hôm qua bảo không đi, tai đỏ cả lên.",
+     "x": 84,
+     "y": 63,
+     "than": 76
     }
    ],
    "sfx": [],
@@ -789,23 +814,26 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Vậy xé nó đi.",
-     "x": 70,
-     "y": 10
+     "text": "Vậy chàng xé hưu thư đi.",
+     "x": 16,
+     "y": 18,
+     "than": 26
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Chưa. Mai ta thua, nó giữ nàng ngoài vụ này.",
-     "x": 30,
-     "y": 22
+     "text": "Chưa. Nếu ta thua, hưu thư giữ nàng khỏi vạ lây.",
+     "x": 76,
+     "y": 67,
+     "than": 78
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Tờ tự thú cũng vậy. Ta nhận một mình.",
-     "x": 30,
-     "y": 86
+     "text": "Tờ tự thú cũng để giữ nàng. Mất tranh vua ban, một mình ta chịu tội.",
+     "x": 76,
+     "y": 84,
+     "than": 78
     }
    ],
    "sfx": [],
@@ -855,9 +883,10 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Mai Thượng cung về. Ta xin bà cho bóc lớp trong cùng.",
-     "x": 30,
-     "y": 12
+     "text": "Mai Thượng cung về. Ta xin cho nàng bóc lớp trong cùng, chứng minh tranh thật.",
+     "x": 24,
+     "y": 11,
+     "than": 28
     }
    ],
    "sfx": [],
@@ -889,8 +918,9 @@
      "who": "lao",
      "type": "say",
      "text": "Nhà họ Bùi không để con dâu đứng một mình.",
-     "x": 50,
-     "y": 10
+     "x": 10,
+     "y": 4,
+     "than": 32
     }
    ],
    "sfx": [],
@@ -935,16 +965,16 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Kẹo. Của ta.",
-     "x": 30,
-     "y": 10
+     "text": "Kẹo ở cửa sổ mỗi đêm... là ta để.",
+     "x": 38,
+     "y": 6
     },
     {
      "who": "tien",
      "type": "say",
      "text": "Thiếp biết. Cả bát lê chưng nữa.",
-     "x": 70,
-     "y": 86
+     "x": 77,
+     "y": 84
     }
    ],
    "sfx": [],
@@ -971,7 +1001,15 @@
    "action_en": "late afternoon in the ancestral hall: only DIEN's large hands and crimson-lined black sleeves, closing the lid of the long dark wooden scroll box from the Ben Tay warehouse, a carved pear-blossom crest on the lid and a pale water stain across one corner of the lid; what is inside cannot be seen; the niche is out of frame",
    "background_en": "a quiet ancestral hall: black ancestor tablets on a tiered altar, incense smoke, and on the side wall the hanging scroll painting of a spring river ferry inside a glass-less wooden display niche",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khuya, ở từ đường, Bùi Diễn khép chiếc hộp lấy từ Bến Tây.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -1008,19 +1046,11 @@
      "who": "dongqua",
      "type": "shout",
      "text": "Sư tỷ! Bức tranh trong từ đường... bị rạch rồi!",
-     "x": 40,
-     "y": 86
+     "x": 38,
+     "y": 27
     }
    ],
-   "sfx": [
-    {
-     "text": "xoẹt",
-     "size": "L",
-     "x": 70,
-     "y": 40,
-     "rotate": -20
-    }
-   ],
+   "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,

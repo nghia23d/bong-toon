@@ -72,7 +72,15 @@
    "action_en": "reuse crop of ch07-p02: TIEN looking down at the candy packet",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Kẹo ở cửa sổ này của đệ à?",
+     "x": 52,
+     "y": 80
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -109,16 +117,16 @@
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Kẹo đó không phải của đệ! Đêm nào cũng có!",
-     "x": 50,
-     "y": 86
+     "text": "Đâu phải! Đêm nào Bùi đại nhân cũng để đó.",
+     "x": 58,
+     "y": 8
     },
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Lính gác giả ngủ ở cửa sau... cũng do đại nhân dặn.",
-     "x": 50,
-     "y": 10
+     "text": "Lính cửa sau giả ngủ cũng do đại nhân dặn.",
+     "x": 70,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -149,9 +157,16 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Chàng mở cửa cho ta đi. Lão bán giấy chết, chàng mới khóa.",
-     "x": 50,
-     "y": 86
+     "text": "Thì ra chàng vẫn để ngỏ cửa cho ta.",
+     "x": 52,
+     "y": 6
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Lão bán giấy chết rồi, chàng mới khóa cửa.",
+     "x": 52,
+     "y": 94
     }
    ],
    "sfx": [],
@@ -188,16 +203,16 @@
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Diêm Vương sai mang lê chưng đường phèn cho sư tỷ!",
+     "text": "Diêm Vương... à, đại nhân sai mang lê chưng cho sư tỷ!",
      "x": 30,
-     "y": 10
+     "y": 9
     },
     {
      "who": "dongqua",
      "type": "say",
      "text": "Đệ không ăn vụng. Đệ thử độc.",
      "x": 30,
-     "y": 20
+     "y": 23
     }
    ],
    "sfx": [],
@@ -228,9 +243,9 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Mùi này... mùi thư Nhạn.",
-     "x": 50,
-     "y": 10
+     "text": "Mùi lê này... giống hệt mùi thư Nhạn.",
+     "x": 52,
+     "y": 8
     }
    ],
    "sfx": [],
@@ -265,18 +280,18 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Phòng lão phu nhân.",
-     "x": 50,
-     "y": 2
-    },
-    {
      "who": "lao",
      "type": "say",
      "text": "Ta không bênh cô. Ta chỉ không muốn cô hiểu sai con ta.",
-     "x": 30,
-     "y": 86
+     "x": 56,
+     "y": 10
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bùi lão phu nhân — mẹ chồng Tiên",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -307,9 +322,9 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Một năm trước, nó quỳ ba ngày ngoài cửa này xin cưới con gái nhà thợ.",
-     "x": 50,
-     "y": 86
+     "text": "Một năm trước, nó quỳ ba ngày ngoài cửa này, xin cưới cô, con nhà thợ.",
+     "x": 42,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -336,7 +351,15 @@
    "action_en": "reuse crop of ch07-p07: TIEN at the door, shocked",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "lao",
+     "type": "say",
+     "text": "Ta hỏi vì sao, nó không nói.",
+     "x": 20,
+     "y": 6
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -373,16 +396,17 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Hỏi vì sao, nó không nói. Nó giống cha nó.",
-     "x": 40,
+     "text": "Y như cha nó.",
+     "x": 30,
      "y": 10
     },
     {
      "who": "lao",
      "type": "say",
-     "text": "Hai năm trước, nó xử chém em trai Thôi đại nhân. Cũng chẳng nói một lời.",
+     "text": "Hai năm trước, nó xử chém em trai Thôi đại nhân. Cũng chẳng giải thích nửa lời.",
      "x": 40,
-     "y": 86
+     "y": 90,
+     "than": 60
     }
    ],
    "sfx": [],
@@ -421,7 +445,14 @@
      "type": "say",
      "text": "Đêm mai, giờ Tý, tại hạ chờ phu nhân ở cửa kho Bến Tây.",
      "x": 30,
-     "y": 10
+     "y": 14
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Thôi Vân Hạc — giám họa",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -452,9 +483,9 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Giấy nhàu thế này, hẳn phu nhân khó chịu.",
-     "x": 50,
-     "y": 12
+     "text": "Tại hạ ghi sẵn giờ hẹn. Giấy nhàu thế này, hẳn phu nhân khó chịu.",
+     "x": 36,
+     "y": 51
     }
    ],
    "sfx": [],
@@ -481,7 +512,15 @@
    "action_en": "reuse crop of ch07-p11: TIEN smiling faintly",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Thấy giấy nhàu là ta ngứa tay.",
+     "x": 53,
+     "y": 5
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -551,7 +590,23 @@
    "action_en": "the rain has stopped; DIEN stands under the dripping pear tree, robe darkened with water; TIEN opens her lattice window",
    "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm. Bùi Diễn đứng ngoài sân.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Ta chỉ đi ngang, thấy đèn còn sáng.",
+     "x": 63,
+     "y": 52,
+     "than": 85
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -587,15 +642,15 @@
      "who": "tien",
      "type": "say",
      "text": "Nếu thiếp hỏi, chàng có nói thật không?",
-     "x": 70,
-     "y": 10
+     "x": 33,
+     "y": 7
     },
     {
      "who": "dien",
      "type": "say",
      "text": "Có.",
-     "x": 30,
-     "y": 86
+     "x": 80,
+     "y": 62
     }
    ],
    "sfx": [],
@@ -627,22 +682,24 @@
      "who": "tien",
      "type": "say",
      "text": "Đêm lão bán giấy chết, chàng ở đâu?",
-     "x": 50,
-     "y": 10
+     "x": 55,
+     "y": 5
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Am Tịnh Thủy. Chờ kẻ tới nhận thư nàng.",
-     "x": 50,
-     "y": 74
+     "text": "Ở am Tịnh Thủy, rình Nhạn tới lấy thư nàng.",
+     "x": 76,
+     "y": 62,
+     "off": true
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Lão chỉ thả thư vào hốc am. Chưa từng thấy mặt hắn.",
-     "x": 50,
-     "y": 88
+     "text": "Lão chỉ bỏ thư vào hốc am. Lão chưa từng gặp Nhạn.",
+     "x": 74,
+     "y": 78,
+     "off": true
     }
    ],
    "sfx": [],
@@ -681,23 +738,17 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Chàng có bán tranh không?",
-     "x": 85,
-     "y": 10
+     "text": "Chàng có bán Bến Xuân không?",
+     "x": 24,
+     "y": 6,
+     "off": true
     },
     {
      "who": "dien",
      "type": "say",
      "text": "Không. Đêm mai, nàng ở yên trong phủ.",
-     "x": 45,
-     "y": 86
-    },
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "...Thiếp không đi đâu cả.",
-     "x": 50,
-     "y": 10
+     "x": 47,
+     "y": 76
     }
    ],
    "sfx": [],
@@ -724,7 +775,22 @@
    "action_en": "TIEN at the window looks away to the side; the tip of her ear turns bright red under the low bun with the bamboo spatula",
    "background_en": "lattice window frame, wet pear blossoms, moonlight",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "...Thiếp không đi đâu cả.",
+     "x": 58,
+     "y": 6
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tiên cứ nói dối là tai đỏ.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -796,7 +862,15 @@
    "action_en": "through the half-open door of DIEN's study, DONG QUA hiding behind a pillar of the walkway watches DIEN hand a thick folded document sealed across the fold with a red seal strip to a messenger of the capital prefecture (Kinh Trieu) in a dark blue tunic; two large bold brush characters are written on its face FIX: No readable characters anywhere: only messy brush strokes on the file; bare walls, one candle.",
    "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khuya, thư phòng Bùi Diễn.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -831,16 +905,16 @@
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Sư tỷ! Đại nhân gửi phong thư niêm tới phủ Kinh Triệu!",
-     "x": 50,
-     "y": 10
+     "text": "Sư tỷ! Đại nhân gửi thư niêm kín tới phủ Kinh Triệu!",
+     "x": 28,
+     "y": 9
     },
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Đệ thấy chữ 'tự thú'!",
-     "x": 50,
-     "y": 22
+     "text": "Ngoài bì đề “tự thú”, dặn giờ Dậu ngày thứ mười mới được mở!",
+     "x": 28,
+     "y": 23
     }
    ],
    "sfx": [],
@@ -871,9 +945,10 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Tờ tự thú... giấy tự nhận tội. Chàng nhận tội gì?",
-     "x": 50,
-     "y": 86
+     "text": "Tự thú... Chàng nhận tội gì? Bán tranh? Hay giết người?",
+     "x": 52,
+     "y": 66,
+     "than": 70
     }
    ],
    "sfx": [

@@ -61,10 +61,10 @@ Chi tiết chuỗi nhân quả, bảng giả thuyết từng chương, bảng ma
 - `truyen/muoi-ngay-huu-thu/story/outline.md` (cú lật, nhân quả, bảng manh mối, beat sheet, tự chấm dàn ý).
 - `truyen/muoi-ngay-huu-thu/chapters/ch01..ch10/script.json`.
 - Gói: `docs/the-loai/ngon-tinh-co-trang.md`, `tools/ve-anh/goi/ngon-tinh-co-trang.mjs`.
-- Web: `src/data/muoi-ngay-huu-thu.json` (`ra: 5`, màu son `#9E2B25`, chữ serif).
+- Web: `src/data/muoi-ngay-huu-thu.json` (màu son `#9E2B25`, chữ serif).
 
 ## Việc còn dở
-- Chương 6–10: soát ảnh, bong bóng, vùng cắt của khung `reuse` rồi tăng `ra`.
+- Trọn bộ 10 chương, mở hết ngày 24/12. Khung còn yếu ghi cuối `logs/cham-muoi-ngay-huu-thu/diem.md`.
 - Khi vẽ lại: sẹo ở lông mày TRÁI của Diễn, ngón chàm chỉ ở tay PHẢI của Tiên.
 
 Điểm và nhật ký sửa từng vòng: `logs/cham-muoi-ngay-huu-thu/diem.md`.

@@ -31,23 +31,16 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Ngày đấu. Giờ Dần.",
+          "text": "Ngày đấu, giờ Dần. Cẩm lén vào.",
           "x": 50,
           "y": 2
         },
         {
           "who": "cam",
           "type": "inner",
-          "text": "Thịt Nha Lễ phát sáng nay, ta bỏ.",
-          "x": 50,
-          "y": 88
-        },
-        {
-          "who": "cam",
-          "type": "inner",
-          "text": "Cá thôi. Nó phải tỉnh để nghe tay ta.",
-          "x": 50,
-          "y": 88
+          "text": "Thịt Nha Lễ phát, ta bỏ. Mun có tỉnh mới nhìn được hiệu tay ta.",
+          "x": 33,
+          "y": 66
         }
       ],
       "sfx": [],
@@ -114,26 +107,26 @@
       "technique": null,
       "dialogue": [
         {
-          "who": "",
-          "type": "narr",
-          "text": "Khâm Thiên giám — quan đọc điềm",
-          "x": 50,
-          "y": 2
-        },
-        {
           "who": "khamthien",
           "type": "shout",
           "text": "Hồi thứ nhất!",
-          "x": 45,
-          "y": 86
+          "x": 26,
+          "y": 9
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Quan Khâm Thiên giám — đánh trống, đọc điềm",
+          "x": 50,
+          "y": 98
         }
       ],
       "sfx": [
         {
           "text": "TÙNG",
           "size": "L",
-          "x": 70,
-          "y": 40,
+          "x": 48,
+          "y": 46,
           "rotate": -10
         }
       ],
@@ -185,7 +178,15 @@
       "action_en": "on the far wall top, among a row of kneeling servants, CAM leans over the edge and raises her open left palm high",
       "background_en": "a large round open-air arena with high thick earthen walls about four metres tall plastered pale ochre, a flat sandy floor, a raised royal viewing pavilion on the wall top with a small curved yellow-glazed tile roof, a heavy wooden tiger gate at the base of the wall and a wide elephant gate opposite, a big drum on a red stand on the wall top, green Hue hills beyond",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Bị cấm đứng ở cửa hổ, Cẩm lẻn lên tường sân đấu.",
+          "x": 50,
+          "y": 2
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -348,22 +349,14 @@
       "technique": null,
       "dialogue": [
         {
-          "who": "khamthien",
-          "type": "shout",
-          "text": "Hồi thứ hai!",
-          "x": 30,
-          "y": 12
+          "who": "",
+          "type": "narr",
+          "text": "Hồi trống thứ hai.",
+          "x": 50,
+          "y": 2
         }
       ],
-      "sfx": [
-        {
-          "text": "ĐÙNG ĐÙNG",
-          "size": "L",
-          "x": 65,
-          "y": 70,
-          "rotate": 8
-        }
-      ],
+      "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
@@ -398,11 +391,19 @@
           "who": "thua",
           "type": "shout",
           "text": "Bạch! Đứng yên!",
-          "x": 60,
-          "y": 12
+          "x": 40,
+          "y": 6
         }
       ],
-      "sfx": [],
+      "sfx": [
+        {
+          "text": "ĐÙNG ĐÙNG",
+          "size": "L",
+          "x": 50,
+          "y": 92,
+          "rotate": -5
+        }
+      ],
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
@@ -432,13 +433,21 @@
       "action_en": "out of the smoke MUN has reared up against the foot of the earthen wall, his hind paws still planted on the sand: at this stretch the wall is lower, only about 2.5 metres, and CAM kneels right at its edge; one huge dark-striped front paw is hooked over the pale ochre top edge, its long curved claws sunk across the left forearm of CAM, who leans far over the edge with her arm reaching down, tearing the leather guard away; her open palm does not pull back FIX: MUN wears NO collar and no chain: bare neck with one clean pale diagonal knife scar on the RIGHT side of his neck.",
       "background_en": "a large round open-air arena with high thick earthen walls about four metres tall plastered pale ochre, a flat sandy floor, a raised royal viewing pavilion on the wall top with a small curved yellow-glazed tile roof, a heavy wooden tiger gate at the base of the wall and a wide elephant gate opposite, a big drum on a red stand on the wall top, green Hue hills beyond",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Mun hoảng vì pháo, vồ trúng tay Cẩm. Cô ngã xuống sân cát.",
+          "x": 50,
+          "y": 2
+        }
+      ],
       "sfx": [
         {
           "text": "XOẸT",
           "size": "L",
-          "x": 55,
-          "y": 45,
+          "x": 28,
+          "y": 46,
           "rotate": 10
         }
       ],
@@ -470,8 +479,8 @@
           "who": "cam",
           "type": "say",
           "text": "Mun. Nằm.",
-          "x": 45,
-          "y": 88
+          "x": 39,
+          "y": 50
         }
       ],
       "sfx": [],
@@ -500,19 +509,19 @@
       "technique": null,
       "dialogue": [
         {
-          "who": "khamthien",
-          "type": "shout",
-          "text": "Hồi thứ ba!",
-          "x": 60,
-          "y": 12
+          "who": "",
+          "type": "narr",
+          "text": "Hồi trống thứ ba.",
+          "x": 50,
+          "y": 2
         }
       ],
       "sfx": [
         {
           "text": "TÙNG",
           "size": "L",
-          "x": 25,
-          "y": 45,
+          "x": 57,
+          "y": 29,
           "rotate": -8
         }
       ],
@@ -573,16 +582,16 @@
         {
           "who": "khamthien",
           "type": "shout",
-          "text": "Ba hồi trống. Hai con chưa rời sân cát. Chưa chạm nhau.",
-          "x": 50,
-          "y": 10
+          "text": "Dứt ba hồi trống. Hai con không chạm nhau!",
+          "x": 60,
+          "y": 9
         },
         {
           "who": "khamthien",
           "type": "shout",
-          "text": "Trời không nói.",
-          "x": 50,
-          "y": 88
+          "text": "Trời không nói! Thả cả hai về núi!",
+          "x": 60,
+          "y": 84
         }
       ],
       "sfx": [],
@@ -614,8 +623,8 @@
           "who": "vua",
           "type": "shout",
           "text": "Có kẻ ném pháo! Đấu lại!",
-          "x": 50,
-          "y": 12
+          "x": 32,
+          "y": 6
         }
       ],
       "sfx": [],
@@ -647,15 +656,16 @@
           "who": "cam",
           "type": "shout",
           "text": "Pháo bay từ lầu vua!",
-          "x": 40,
-          "y": 10
+          "x": 72,
+          "y": 8
         },
         {
           "who": "cam",
           "type": "shout",
-          "text": "Tay có chuỗi hạt đó! Hắn rải độc cỏ Bạch!",
-          "x": 40,
-          "y": 88
+          "text": "Lộc đeo chuỗi hạt đen! Hắn bỏ độc vào cỏ Bạch!",
+          "x": 72,
+          "y": 24,
+          "than": 68
         }
       ],
       "sfx": [],
@@ -698,9 +708,9 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Lệ không có đấu lại. Bắt kẻ ném pháo.",
-          "x": 55,
-          "y": 12
+          "text": "Lệ không cho đấu lại. Bắt kẻ ném pháo.",
+          "x": 23,
+          "y": 10
         }
       ],
       "sfx": [],
@@ -735,11 +745,18 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Hổ không thắng, triều không bị thay.",
+          "x": 50,
+          "y": 2
+        },
+        {
           "who": "vua",
           "type": "say",
-          "text": "Trời không nói thì ai cãi được.",
-          "x": 50,
-          "y": 88
+          "text": "Trời đã không nói, trẫm chịu. Chỉ năm nay thôi.",
+          "x": 29,
+          "y": 62
         }
       ],
       "sfx": [],
@@ -802,15 +819,17 @@
           "who": "phuchinh",
           "type": "say",
           "text": "Án cha ngươi, lão phu đã xóa.",
-          "x": 60,
-          "y": 12
+          "x": 37,
+          "y": 53,
+          "than": 28
         },
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Lên núi đi. Kinh thành không còn chỗ cho ngươi.",
-          "x": 62,
-          "y": 86
+          "text": "Đưa hổ lên núi rồi đừng về nữa. Về là vua không tha ngươi.",
+          "x": 37,
+          "y": 88,
+          "than": 28
         }
       ],
       "sfx": [],
@@ -848,8 +867,8 @@
           "who": "thua",
           "type": "say",
           "text": "Bạch về núi. Tui theo luôn.",
-          "x": 40,
-          "y": 12
+          "x": 58,
+          "y": 14
         }
       ],
       "sfx": [],
@@ -942,11 +961,18 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Trong cung, một cũi trống.",
+          "x": 50,
+          "y": 2
+        },
+        {
           "who": "vua",
           "type": "say",
           "text": "Năm sau, trẫm tự chọn hổ.",
-          "x": 50,
-          "y": 88
+          "x": 39,
+          "y": 54
         }
       ],
       "sfx": [],
