@@ -8,7 +8,7 @@
    "mood": "A",
    "place": "cong-xanh",
    "scene_tint": "soft white highland fog, muted cool light with one warm glow of the lamp on the RIGHT",
-   "shot": "extreme low angle at ground level, dynamic",
+   "shot": "extreme low close-up at ground level, camera on the wet stone step, only things below knee height are in the picture, dynamic",
    "group_with": null,
    "cast": [
     {
@@ -24,7 +24,7 @@
      "expression": "only his RIGHT hand and teal velvet sleeve visible"
     }
    ],
-   "action_en": "NGAN's brown ankle boot, reaching out low through the narrow gap under the chain, is stamped flat on the plum-red back of NGAN's phone, which lies face down on the wet stone step in the middle of the picture; small glass splinters fly out from under the edges of the phone; at the LEFT edge TIN's open RIGHT hand in its dark brown fingerless knit glove, violet ink on the thumb and index fingertip, has stopped a hand's width from the boot",
+   "action_en": "no faces and no upper bodies in this picture; in the middle, large and sharp, NGAN's brown ankle boot, reaching out low through a gap only 20 cm wide between the two sky-blue plank gate leaves, is stamped flat on the plum-red back of NGAN's phone, which lies face down on the wet stone step; a spider-web crack runs across the plum-red back and small glass splinters fly out from under its edges; the hem of her cream trouser leg just above the boot; from the LEFT edge TIN's open RIGHT hand in its dark brown fingerless knit glove, teal velvet cuff, violet ink on the thumb tip and the index fingertip, has stopped a hand's width from the boot",
    "background_en": "close view of the two tall solid plank gate leaves painted faded sky blue, worn to pale wood along the edges, open one hand-span (about 20 cm) in the middle with a thin steel chain across the gap at chest height; a rough grey stone post on the right with a small round white enamel lamp, lit; ochre-yellow plaster wall; white fog, bare thin branches from the upper left",
    "technique": null,
    "dialogue": [],
@@ -32,8 +32,8 @@
     {
      "text": "RẮC",
      "size": "L",
-     "x": 60,
-     "y": 20,
+     "x": 78,
+     "y": 90,
      "rotate": -8
     }
    ],
@@ -71,15 +71,16 @@
      "who": "tin",
      "type": "say",
      "text": "Cô… đạp bể máy rồi.",
-     "x": 30,
-     "y": 8
+     "x": 26,
+     "y": 6
     },
     {
      "who": "ngan",
      "type": "say",
      "text": "Kệ nó. Tôi đang nghe anh.",
-     "x": 58,
-     "y": 20
+     "x": 53,
+     "y": 57,
+     "than": 72
     }
    ],
    "sfx": [],
@@ -109,7 +110,7 @@
      "expression": "teasing, jealous without noticing it"
     }
    ],
-   "action_en": "in the narrow gap RIGHT of centre one vertical strip of NGAN standing inside: half of her face with the beauty mark above the chain, and one hand pressing her cracked phone flat against the cream top at her chest, its plum-red back toward us; on the LEFT TIN outside leans his LEFT shoulder on the closed LEFT leaf, turned to the RIGHT, head tilted, eyes on the phone",
+   "action_en": "in the narrow gap RIGHT of centre one vertical strip of NGAN standing inside: half of her face with the beauty mark above the chain, and one hand pressing her cracked phone flat against the cream top at her chest, its plum-red back toward us with one large spider-web crack clearly visible on it; on the LEFT TIN outside leans his LEFT shoulder on the closed LEFT leaf, turned to the RIGHT, head tilted, eyes on the phone",
    "background_en": "close view of the two tall solid plank gate leaves painted faded sky blue, worn to pale wood along the edges, open one hand-span (about 20 cm) in the middle with a thin steel chain across the gap at chest height; a rough grey stone post on the right with a small round white enamel lamp, lit; ochre-yellow plaster wall; white fog, bare thin branches from the upper left",
    "technique": null,
    "dialogue": [
@@ -117,8 +118,8 @@
      "who": "tin",
      "type": "say",
      "text": "Bạn trai nhắn hả?",
-     "x": 30,
-     "y": 9
+     "x": 28,
+     "y": 6
     },
     {
      "who": "ngan",
@@ -163,7 +164,7 @@
     {
      "who": "khach",
      "type": "sms",
-     "text": "Bữa đó cũng là thứ Năm.",
+     "text": "Cái bữa tôi có lỗi, cũng là thứ Năm.",
      "x": 34,
      "y": 14
     },
@@ -349,8 +350,9 @@
      "who": "ngan",
      "type": "say",
      "text": "Đưa áo đây tôi vá.",
-     "x": 68,
-     "y": 9
+     "x": 84,
+     "y": 9,
+     "than": 66
     }
    ],
    "sfx": [],
@@ -394,9 +396,10 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Người đó còn chưa biết mình có lỗi.",
-     "x": 68,
-     "y": 91
+     "text": "Ảnh còn chưa biết là ảnh có lỗi mà.",
+     "x": 56,
+     "y": 91,
+     "than": 66
     }
    ],
    "sfx": [],
@@ -460,7 +463,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Có người từng gửi tôi cả xấp thẻ chia tay.",
+     "text": "Có người từng gửi tôi cả xấp thẻ chia tay. Có tấm ghi:",
      "x": 44,
      "y": 8
     },
@@ -537,7 +540,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Chia tay thì ai cũng nói vậy hết.",
+     "text": "Chia tay mà, người ta nói đại vậy thôi.",
      "x": 34,
      "y": 8
     },
@@ -784,14 +787,14 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Áo còn ướt. Tuần sau tôi trả.",
+     "text": "Áo còn ướt, tuần sau tôi trả. Khăn nè, lau đi.",
      "x": 70,
      "y": 8
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "Luật tiệm không cho hỏi. Mà… cô tên gì?",
+     "text": "Luật tiệm cấm hỏi tên. Mà… cô tên gì?",
      "x": 32,
      "y": 78
     },
@@ -862,23 +865,26 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Nhà tôi có cây đàn ba mua đền má. Mười bảy năm má chưa mở lần nào.",
-     "x": 40,
-     "y": 8
+     "text": "Nhà tôi có cây đàn, ba mua để xin lỗi má. Mười bảy năm má chưa mở lần nào.",
+     "x": 18,
+     "y": 8,
+     "than": 38
     },
     {
      "who": "tin",
      "type": "say",
      "text": "Ngân coi giùm được không?",
-     "x": 38,
-     "y": 82
+     "x": 18,
+     "y": 80,
+     "than": 36
     },
     {
      "who": "ngan",
      "type": "say",
      "text": "Phủ khăn không?",
-     "x": 68,
-     "y": 93
+     "x": 52,
+     "y": 93,
+     "than": 66
     }
    ],
    "sfx": [],
@@ -916,15 +922,17 @@
      "who": "tin",
      "type": "say",
      "text": "Ủa, sao Ngân biết?",
-     "x": 28,
-     "y": 8
+     "x": 20,
+     "y": 8,
+     "than": 28
     },
     {
      "who": "ngan",
      "type": "say",
      "text": "Đàn bỏ lâu ai cũng phủ khăn.",
-     "x": 74,
-     "y": 19
+     "x": 57,
+     "y": 19,
+     "than": 70
     }
    ],
    "sfx": [],
@@ -961,7 +969,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Khách của mình đây rồi.",
+     "text": "Ai ôm giỏ trái cây lấp ló vậy? Chắc ông khách giấu tên.",
      "x": 30,
      "y": 91
     }
@@ -1036,13 +1044,14 @@
      "who": "tin",
      "type": "inner",
      "text": "Bốn mươi mốt người mua.",
-     "x": 50,
-     "y": 9
+     "x": 42,
+     "y": 8,
+     "than": 22
     },
     {
      "who": "tin",
      "type": "inner",
-     "text": "…Đâu chắc tới tay cổ.",
+     "text": "…Chắc gì tấm của cổ là từ tiệm mình.",
      "x": 50,
      "y": 91
     }

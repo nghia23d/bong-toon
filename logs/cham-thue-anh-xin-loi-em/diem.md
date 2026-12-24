@@ -27,6 +27,15 @@ Người đọc lạ chấm: dễ hiểu / thoại / tranh / muốn đọc tiế
 | 24/12/2026 | 2, đọc lượt 2 | 7/8/7,5/8 · 7/8/7,5/8,5 · 7,5/8,5/7,5/8,5 | chờ vẽ lại 15, 24 |
 | 24/12/2026 | 2, tranh lượt 3 | nhất quán 8,9 · chung 8,5 | 15, 24 ghép tay từ hình cũ: khe cổng còn một gang, đèn gắn đúng trụ |
 | 24/12/2026 | 2, đọc lượt 3 | **7,5/8,5/8,5/9 · 7,5/8,5/8/8,5 · 7,5/8/8/8,5** | cả ba kể lại đúng; hết ba vòng, sửa bốn câu bị chê (thẻ khen, thẻ cũ, "áy náy", ly sữa) rồi đăng |
+| 24/12/2026 | 3, tranh | nhất quán 8,8 · chung 8,6 | vẽ lại 01, 03 sau lượt này |
+| 24/12/2026 | 3, đọc lượt 1, 2, 3 | 7,5/8,5/8/9 · 7,5/8/8/8,5 · **7,5/8/8/8,5** | cả ba kể lại đúng; hết ba vòng, sửa câu bị chê rồi đăng |
+| 24/12/2026 | 4, tranh lượt 1 rồi 2 | 8,4 · 8,3 → 8,8 · 8,6 | vẽ lại 05, 06, 07, 17, 23, 24; miếng vá đổi thành vá cả hai khuỷu |
+| 24/12/2026 | 4, đọc lượt 1, 2, 3 | 7/8,5/8/8,5 · 7/8/8/8,5 · **7/8/7,5/8,5** | cả ba kể lại đúng; hết ba vòng, sửa câu bị chê rồi đăng |
+| 24/12/2026 | 5, tranh | nhất quán 8,9 · chung 8,7 | |
+| 24/12/2026 | 5, đọc lượt 1 | **8/8,5/8/8,5** | sửa thêm bốn câu bị chê rồi đăng |
+| 24/12/2026 | 6, tranh | nhất quán 9,0 · chung 8,9 | |
+| 24/12/2026 | 6, đọc lượt 1 | 6,5/7,5/7,5/8,5 | viết lại tám câu, đặt câu thẻ "hợp ở một mình" lên đúng xấp thẻ |
+| 24/12/2026 | 6, đọc lượt 2 | **7,5/8,5/8/9** | kể lại đúng; sửa ba câu bị chê (cổng kẹt, "mới về", "viết cho ai") rồi đăng |
 
 Còn yếu ở chương 2: khung 24 máy rơi ngửa mặt mà khung 25 đã nằm úp; tấm thẻ khen ở khung 08 chỉ là nét ngoằn ngoèo; dây xích có khung không thấy.
 

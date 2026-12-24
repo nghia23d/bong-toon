@@ -61,7 +61,7 @@ Cách làm: khung kế cuối im lặng hoặc `gap_after: "long"`, khung cuối
 - `mood`: A–E, định nghĩa trong gói thể loại. `position`: `fg` (tiền cảnh) / `mid` hoặc `mg` (trung cảnh) / `bg` (hậu cảnh, nhỏ).
 - `hook` (tùy chọn, ở cấp chương): câu móc, hiện ở cuối trang đọc của chương. `group_with`, `inset_portrait`: chưa dùng, để `null`.
 - `type`: `say` thoại · `shout` hét (viền gai) · `yell` gào (vẽ giống `shout`) · `inner` nội tâm / câu chốt · `narr` lời dẫn · `sms` tin nhắn điện thoại (`x` < 50 = tin đến, xám, bên trái; `x` ≥ 50 = tin mình gửi, xanh, bên phải; xếp chồng giữa khung màn hình điện thoại được). Thêm `"nhap": true` = tin gõ rồi mà chưa gửi (viền đứt, có chữ "chưa gửi"). · `card` thẻ gõ máy: giấy kem, chữ tím, chữ m đỏ tụt xuống (Thuê Anh Xin Lỗi Em, dùng cho mọi câu đọc từ thẻ).
-- `narr` dạng `"Tên — vai trò"` tự hiện thành **thẻ tên** góc trên trái: dùng cho lần đầu mỗi nhân vật xuất hiện.
+- `narr` dạng `"Tên — vai trò"` tự hiện thành **thẻ tên** sát mép trái (`x` trên 60 thì sát mép phải, đặt cạnh đúng người): dùng cho lần đầu mỗi nhân vật xuất hiện.
 - `"off": true` (tùy chọn) = người nói **không có trong khung**: đuôi bong bóng quay ra mép khung gần nó (`x` < 50 là mép trái), khỏi chỉ nhầm vào người đang đứng đó.
 - `"than": <x%>` (tùy chọn) = **thân** bong bóng nằm ở chỗ khác, đuôi vẫn chỉ vào `x`: dùng khi đặt ngay trên người nói thì che mặt. Đừng xa quá nửa bề ngang bong bóng.
 - `"nhoe": true` = **chữ nhòe**: vẫn ghi lời thật vào `text`, web làm nhòe để thấy có người nói mà nhân vật chính không nghe được (Chạy Trước Biển chương 14). Đừng để bong bóng trống: người đọc tưởng web lỗi chữ.
@@ -96,6 +96,11 @@ Máy chỉ đọc chữ và vẽ một ảnh đứng yên. Mỗi dòng dưới �
 7. Không lặp một thông tin quá 2 lần trong cả truyện (lỗi hay gặp: nhân vật xin lỗi đi xin lỗi lại).
 8. Thứ tự đọc: bong bóng nói trước nằm cao hơn / bên trái, câu đáp thấp hơn / bên phải.
 9. Câu đáp phải khớp câu hỏi ngay trước nó ("Gửi cho ai?" → "Gửi lão Trấn…", không phải "Lão Trấn.").
+10. Bốn chỗ người đọc lạ hay vấp (đọc thử 8 lượt, 24/12/2026):
+    - Câu lửng mất chủ ngữ: "Đâu chắc tới tay cổ." → "Chắc gì tấm của cổ là từ tiệm mình."
+    - Đồ vật đổi chỗ giữa hai khung mà không ai thấy: thêm lời dẫn ngắn ("Ổ khóa sập. Cái áo tuột móc.").
+    - Tiếng trong điện thoại, tin nhắn đọc lên: lời dẫn báo trước, không thì tưởng người trong khung nói.
+    - Câu hỏi "Rồi sao?" đặt lên khung cận mặt người kia: tưởng người trong khung nói. Để dành cho khung có mặt người hỏi.
 
 ## Ba lượt rà chữ (trước khi vẽ)
 

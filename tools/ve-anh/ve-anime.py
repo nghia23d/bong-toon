@@ -26,7 +26,7 @@ if not viec:
 mx.set_cache_limit(5 * 10**8)
 doi_may_ranh()
 m = Anima(model_path=f".may-ve/anima-{KIEU}", model_config=getattr(ModelConfig, f"anima_{KIEU}")())
-O = TilingConfig(vae_decode_tile_size=320, vae_encode_tile_size=320)  # ghép ảnh từ ô nhỏ: đỡ đỉnh bộ nhớ, máy 16 GB còn chỗ cho việc khác
+O = TilingConfig(vae_decode_tile_size=192, vae_encode_tile_size=320)  # ghép ảnh từ ô nhỏ: đỡ đỉnh bộ nhớ, máy 16 GB còn chỗ cho việc khác
 for v in viec:  # mã hoá hết chữ trước rồi bỏ bộ đọc chữ khỏi RAM
     m._encode_prompt(v["prompt"])
     if v.get("cfg", CFG) != 1:
@@ -64,6 +64,7 @@ for v in viec:
         u = ve(x, mx.reshape(g, (1,)))
         x = may.step(i, x, u, x - g * u)
         mx.eval(x)
+    dinh = mx.get_peak_memory(); mx.clear_cache(); mx.reset_peak_memory()
     a = VAEUtil.decode(m.vae, x.astype(ModelConfig.precision), O)
     a = np.array(mx.clip(a[0].astype(mx.float32) * 0.5 + 0.5, 0, 1))
     a = a[:, 0] if a.ndim == 4 else a
@@ -73,5 +74,5 @@ for v in viec:
     Image.fromarray((a.transpose(1, 2, 0) * 255).round().astype(np.uint8)).save(tam)
     os.replace(tam, out)
     mx.clear_cache()
-    print(time.strftime("%H:%M"), out, round(time.time() - t0), "giây, đỉnh", round(mx.get_peak_memory() / 1e9, 1), "GB", flush=True)
+    print(time.strftime("%H:%M"), out, round(time.time() - t0), "giây, đỉnh vẽ", round(dinh / 1e9, 1), "giải mã", round(mx.get_peak_memory() / 1e9, 1), "GB", flush=True)
     mx.reset_peak_memory()

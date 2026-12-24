@@ -39,7 +39,7 @@
     {
      "who": "khach",
      "type": "sms",
-     "text": "Câu số năm để sau.",
+     "text": "Câu xin lỗi số năm để sau.",
      "x": 34,
      "y": 46
     },
@@ -290,8 +290,8 @@
      "who": "tin",
      "type": "say",
      "text": "Ngân đứng yên đó nha.",
-     "x": 16,
-     "y": 12
+     "x": 14,
+     "y": 5
     }
    ],
    "sfx": [
@@ -368,8 +368,9 @@
      "who": "tin",
      "type": "say",
      "text": "Thắp cho cúc tưởng trời chưa tối. Để nó đừng nở trước Tết.",
-     "x": 36,
-     "y": 8
+     "x": 42,
+     "y": 8,
+     "than": 64
     },
     {
      "who": "ngan",
@@ -382,7 +383,7 @@
      "who": "tin",
      "type": "say",
      "text": "Nổi. Trễ thôi.",
-     "x": 32,
+     "x": 24,
      "y": 93
     }
    ],
@@ -599,16 +600,7 @@
    "action_en": "TIN's face lit orange from below, his mouth already open for the next sentence, looking straight at her; the cardboard fan has stopped at the edge of the picture",
    "background_en": "deep blue and gold bokeh",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "ngan",
-     "type": "say",
-     "text": "Rồi sao?",
-     "x": 66,
-     "y": 9,
-     "off": true
-    }
-   ],
+   "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -641,11 +633,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "ngan",
+     "type": "say",
+     "text": "Rồi sao?",
+     "x": 80,
+     "y": 13
+    },
+    {
      "who": "tin",
      "type": "say",
      "text": "…Rồi thôi, không bán nữa. Khoai chín rồi nè.",
      "x": 36,
-     "y": 9
+     "y": 91
     }
    ],
    "sfx": [],
@@ -723,8 +722,15 @@
      "who": "ngan",
      "type": "say",
      "text": "Từ đó, tôi ghét đợi.",
-     "x": 44,
-     "y": 90
+     "x": 74,
+     "y": 8
+    },
+    {
+     "who": "ngan",
+     "type": "say",
+     "text": "Mà thôi, Noel. Để tôi hát cho nghe.",
+     "x": 66,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -748,16 +754,9 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Thôi, Noel mà. Để tôi hát.",
-     "x": 34,
-     "y": 36
-    },
-    {
-     "who": "ngan",
-     "type": "say",
      "text": "Là la lá… la…",
-     "x": 38,
-     "y": 50
+     "x": 36,
+     "y": 44
     }
    ],
    "sfx": [
@@ -881,7 +880,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Xin lỗi. Tôi chưa hỏi.",
+     "text": "Xin lỗi. Suýt đụng tóc Ngân mà chưa hỏi.",
      "x": 36,
      "y": 9
     }
@@ -1108,7 +1107,7 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "…Phải. Hồi đó tôi có thuê anh viết…",
+     "text": "…Phải. Hồi đó tôi có thuê anh viết thẻ chia tay.",
      "x": 64,
      "y": 90
     }
@@ -1147,7 +1146,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Gói thẻ chia tay đó… là gửi cho Ngân.",
+     "text": "Đứng ngay cổng này… Vậy gói thẻ đó là gửi cho Ngân.",
      "x": 34,
      "y": 91
     }

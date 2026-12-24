@@ -100,6 +100,9 @@ TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs                        # nén lên w
 7. Mọi nhân vật có mặt trong khung phải nằm trong `cast`, kể cả chỉ lộ bàn tay. Khung chỉ thấy tay thì tả lại màu áo trong `action_en`.
 8. Sau chương 1, chọn khung đẹp nhất mỗi mood làm `style/anchor-<mood>.png`.
 9. Chừa 12% trên và dưới khung không có mặt người để đặt bong bóng.
+10. **Đừng gài dấu hiệu lệch một bên.** Codex luôn vẽ miếng vá, vết sẹo, hình xăm vào tay gần người xem, dặn "bên trái" cũng vậy: 14 trên 28 khung vẽ sai bên (24/12/2026). Cho cả hai bên giống nhau, hoặc chọn bên hay quay ra ngoài.
+11. Màn hình điện thoại: dặn "completely blank lit screen, no bubbles", không thì nó vẽ sẵn bong bóng trống nằm lệch dưới tin nhắn của web.
+12. Một món đồ chỉ hiện một lần trong khung: tả áo "đang mặc nửa chừng, người kia cầm phần còn lại" là ra hai cái áo. Tả lúc đã mặc xong.
 
 **Bản mẫu nhân vật:** nền trắng, khổ ngang 3:2, gồm mặt trước, nghiêng, 3/4, sáu biểu cảm, một toàn thân. Vẽ từng tấm một.
 

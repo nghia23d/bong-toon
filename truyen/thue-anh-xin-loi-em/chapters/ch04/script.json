@@ -18,7 +18,7 @@
      "expression": "trying to look cold and cruel, not very good at it"
     }
    ],
-   "action_en": "NGAN stands on the RIGHT in profile, facing LEFT, chin up, one eyebrow raised, one arm stretched out, holding an open brass padlock up in front of her; on the LEFT TIN's peacock-teal velvet blazer hangs flat and empty on a wooden wall hook, its collar and the hook clearly visible, one oval bright-red felt patch on its LEFT elbow",
+   "action_en": "NGAN stands on the RIGHT in profile, facing LEFT, chin up, one eyebrow raised, one arm stretched out, holding an open brass padlock up in front of her; on the LEFT TIN's peacock-teal velvet blazer hangs flat and empty on a wooden wall hook, its collar and the hook clearly visible, one oval bright-red felt patch on each elbow",
    "background_en": "one plain cream wall of NGAN's living room at night, seen straight on: three wooden coat hooks on the LEFT, a tall narrow oval mirror on the same wall at the RIGHT edge, dark wooden floorboards, one cloth-shaded hanging lamp, a few brown cardboard boxes in soft shadow",
    "technique": null,
    "dialogue": [
@@ -32,9 +32,10 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Khỏi đủ mười lần. Anh về đi.",
-     "x": 60,
-     "y": 91
+     "text": "Khỏi cần đủ mười lần. Anh về đi.",
+     "x": 72,
+     "y": 13,
+     "than": 62
     }
    ],
    "sfx": [],
@@ -63,19 +64,26 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ổ khóa sập. Cái áo tuột móc.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "ngan",
      "type": "say",
-     "text": "Á! Xin lỗi, xin lỗi!",
-     "x": 50,
-     "y": 90
+     "text": "Á! Xin lỗi, tôi không cố ý!",
+     "x": 56,
+     "y": 91
     }
    ],
    "sfx": [
     {
      "text": "TÁCH",
      "size": "M",
-     "x": 24,
-     "y": 46,
+     "x": 20,
+     "y": 31,
      "rotate": -6
     }
    ],
@@ -102,7 +110,15 @@
    "action_en": "NGAN sits on the floorboards with the velvet blazer in her lap, the locked brass padlock lying beside her knee; she has just noticed that she apologised to a jacket; without looking she smooths the red felt patch with her thumb",
    "background_en": "dark wooden floorboards, warm lamp glow",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "ngan",
+     "type": "inner",
+     "text": "Mình vừa xin lỗi… một cái áo.",
+     "x": 50,
+     "y": 91
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -130,7 +146,7 @@
      "expression": "taken by surprise, eyebrows up, mouth a little open"
     }
    ],
-   "action_en": "NGAN already stands OUTSIDE on the top stone step, just RIGHT of the open gap, so that the dark opening beside her, about as wide as she is, stays clearly visible; her cream canvas tool roll in one hand, the teal velvet blazer over her other arm; TIN, in a soft camel sweater, stands on the cobbles below the steps in the LEFT third of the picture, looking up at her; a pot of white chrysanthemums stands on the lowest step; wind blows dry leaves across the cobbles",
+   "action_en": "NGAN already stands OUTSIDE on the top stone step, just RIGHT of the open gap, so that the dark opening beside her, about as wide as she is, stays clearly visible; her cream canvas tool roll, tightly rolled up into one thick cylinder and tied with a dark red cord, no tools visible, hugged under one arm, the teal velvet blazer over her other arm; TIN, in a soft camel sweater, stands on the cobbles below the steps in the LEFT third of the picture, looking up at her; a pot of white chrysanthemums stands on the lowest step; wind blows dry leaves across the cobbles",
    "background_en": "the sky-blue garden gate seen from the street, locked-off camera: straight frontal view at adult eye level, about five metres back, gate exactly centred in the frame. Two tall solid plank leaves painted faded sky blue, worn to pale wood along the lower edges, one plain black iron ring handle on each leaf, a little taller than a tall man, hung between two square rough grey stone posts; low wall of old ochre-yellow plaster on both sides. RIGHT post: a round white enamel lamp on a short curved black iron bracket near the top, and a small dented grey tin mailbox at chest height under it. LEFT side: one old highland cherry tree growing just inside the wall, forked trunk, branches arching over the top of the gate from left to right. In front of the gate two wide worn stone steps going down to a sloping cobbled lane. Behind and above the gate, on a raised terrace: a small one-storey old hill villa with cream-yellow walls, a steep dark brown tiled roof, one brick chimney on the left, a narrow wooden veranda, a brown front door, and one wide window to the right of the door; dark pine tops behind the roof. STATE: the RIGHT leaf is open just wide enough for one person (about 60 cm), the LEFT leaf closed; enamel lamp lit; branches crowded with swollen pink buds; on the veranda five stacked cardboard boxes and two flower pots, lace curtain still up. Windy clear sky",
    "technique": null,
    "dialogue": [
@@ -145,15 +161,17 @@
      "who": "tin",
      "type": "say",
      "text": "Ủa, Ngân đi đâu đó?",
-     "x": 34,
-     "y": 80
+     "x": 20,
+     "y": 32,
+     "than": 28
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "Đi coi đàn. Anh dẫn đường đi.",
-     "x": 68,
-     "y": 92
+     "text": "Đi coi đàn. Nhà anh hướng nào?",
+     "x": 63,
+     "y": 92,
+     "than": 66
     }
    ],
    "sfx": [],
@@ -183,14 +201,14 @@
      "expression": "frowning at his phone like at a riddle"
     }
    ],
-   "action_en": "NGAN walks down the windy lane toward us in front on the RIGHT, her cream canvas tool roll under one arm and the folded teal velvet blazer over the other; three steps behind her on the LEFT TIN walks with TIN's phone held low at his hip, its lit screen turned up toward his lowered eyes",
+   "action_en": "NGAN walks down the windy lane toward us in front on the RIGHT, her cream canvas tool roll, tightly rolled up into one thick cylinder tied with a dark red cord, under one arm and the folded teal velvet blazer over the other; three steps behind her on the LEFT TIN walks with TIN's phone held low at his hip, its lit screen turned up toward his lowered eyes; far behind them at the top of the lane, small, the closed sky-blue wooden plank gate between two rough grey stone posts, not an iron fence; no pink blossoms on the trees",
    "background_en": "a steep narrow cobbled hill lane coming down toward us between low stone retaining walls: along the LEFT bank only bare brown withered stalks with dry seed heads, tall pines on the RIGHT bank, one wooden electric pole, the small sky-blue gate and ochre wall at the upper end, red and brown tiled roofs of a highland town stepping down into the valley",
    "technique": null,
    "dialogue": [
     {
      "who": "khach",
      "type": "sms",
-     "text": "Đêm đó có một chuyến xe mười giờ.",
+     "text": "Nhắc anh nè: đêm đó có một chuyến xe mười giờ.",
      "x": 34,
      "y": 9
     },
@@ -198,8 +216,9 @@
      "who": "tin",
      "type": "inner",
      "text": "Khách nhắn từ trưa. Đọc hoài vẫn như câu đố.",
-     "x": 40,
-     "y": 90
+     "x": 28,
+     "y": 90,
+     "than": 42
     }
    ],
    "sfx": [],
@@ -213,7 +232,7 @@
    "mood": "C",
    "place": "nha-tin",
    "scene_tint": "warm honey-gold lamp light, blue evening behind the glass garden door",
-   "shot": "medium two-shot from behind, eye level, just inside the house, heads start one quarter down from the top",
+   "shot": "medium two-shot from the side, eye level, just inside the house, heads start one quarter down from the top",
    "group_with": null,
    "cast": [
     {
@@ -224,12 +243,12 @@
     },
     {
      "id": "tin",
-     "version": "camel",
+     "version": "patched",
      "position": "fg",
      "expression": "twisting to see his own elbow, touched"
     }
    ],
-   "action_en": "seen from behind: on the LEFT TIN stands with his back to us, his LEFT arm already in the sleeve of the velvet blazer and bent, so that the bright-red oval felt patch with even cream stitches on the back of his LEFT elbow faces us, large and clear; he looks down at it over his LEFT shoulder, his face in profile; on the RIGHT NGAN holds up the rest of the blazer by the collar with both hands",
+   "action_en": "TIN on the LEFT, turned to the RIGHT, already wears the teal velvet blazer completely, both arms in its sleeves, over his camel sweater; he lifts his bent near arm in front of him with the other hand on its cuff, so that the elbow points toward us and the red felt patch on his elbow with its even cream stitches faces us, large and clear, and he looks down at it; NGAN on the RIGHT, turned to the LEFT, her cream canvas tool roll, a thick tied cylinder, under one arm, looks at the seam; there is only ONE blazer in the picture",
    "background_en": "honey-coloured plank walls, a low warm hanging lamp, blue evening behind the glass garden door, softly blurred",
    "technique": null,
    "dialogue": [
@@ -244,15 +263,17 @@
      "who": "tin",
      "type": "say",
      "text": "Vá đỏ luôn hả?",
-     "x": 34,
-     "y": 14
+     "x": 36,
+     "y": 11,
+     "than": 20
     },
     {
      "who": "ngan",
      "type": "say",
      "text": "Nỉ lót đàn. Tôi chỉ còn màu đó.",
-     "x": 66,
-     "y": 90
+     "x": 76,
+     "y": 90,
+     "than": 66
     }
    ],
    "sfx": [],
@@ -289,7 +310,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Cổ vá áo cho mình. Mà câu làm cổ đau là tiệm mình bán.",
+     "text": "Cổ vá áo cho mình. Còn mình từng bán cái câu làm cổ đau.",
      "x": 50,
      "y": 91
     }
@@ -374,8 +395,9 @@
      "who": "tin",
      "type": "say",
      "text": "Ngân mở đi. Có gì tôi chịu.",
-     "x": 50,
-     "y": 9
+     "x": 78,
+     "y": 91,
+     "than": 70
     }
    ],
    "sfx": [],
@@ -407,8 +429,8 @@
     {
      "text": "TENG",
      "size": "L",
-     "x": 62,
-     "y": 24,
+     "x": 24,
+     "y": 52,
      "rotate": 0
     }
    ],
@@ -440,15 +462,16 @@
      "who": "lam",
      "type": "say",
      "text": "Bà… cho mở rồi hả?",
-     "x": 50,
-     "y": 9
+     "x": 52,
+     "y": 6,
+     "than": 32
     },
     {
-     "who": "tin",
-     "type": "inner",
+     "who": "",
+     "type": "narr",
      "text": "Ba hỏi thẳng má. Lần đầu trong mười bảy năm.",
      "x": 50,
-     "y": 91
+     "y": 98
     }
    ],
    "sfx": [],
@@ -517,8 +540,8 @@
      "who": "tin",
      "type": "say",
      "text": "Dạ con kêu mở đó ba. Không phải má đâu.",
-     "x": 44,
-     "y": 9
+     "x": 42,
+     "y": 8
     },
     {
      "who": "lam",
@@ -587,9 +610,10 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Má anh mới lấy hơi. Anh nói hớt rồi.",
-     "x": 60,
-     "y": 90
+     "text": "Má anh tính trả lời đó. Anh nói giành mất rồi.",
+     "x": 64,
+     "y": 34,
+     "than": 58
     }
    ],
    "sfx": [],
@@ -616,33 +640,42 @@
      "id": "tin",
      "version": "patched",
      "position": "mg",
-     "expression": "sitting on the end of the bench, hugging his knees"
+     "expression": "sitting on a low chair, leaning forward, listening, curious"
     }
    ],
-   "action_en": "on the RIGHT NGAN sits at the open mother's piano and turns the tuning lever; her cracked phone lies on the walnut lid in the middle of the picture, its lit screen with plain grey sound-wave bars tilted toward us; on the LEFT TIN sits on the end of the bench, turned to the RIGHT, eyebrows up, looking at the phone",
+   "action_en": "on the RIGHT NGAN sits at the open mother's piano and turns the tuning lever; her phone lies on the flat walnut lid in the middle of the picture, its lit screen tilted toward us with a row of plain grey vertical sound-wave bars and nothing else; on the LEFT TIN sits on a low wooden kitchen chair beside her, both boots flat on the floor, elbows on his knees, leaning forward, turned to the RIGHT, eyebrows up, looking at the phone, the red felt patch on his elbow; behind them the honey-coloured pine plank wall of the room and the dark garden door, no white wall, no bookshelf",
    "background_en": "open walnut upright piano seen close, warm lamp",
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Điện thoại Ngân phát tin thoại cũ.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "ongtho",
      "type": "say",
      "text": "“Dây căng quá thì nghỉ tay, con.”",
-     "x": 50,
-     "y": 9
+     "x": 88,
+     "y": 11,
+     "than": 72
     },
     {
      "who": "tin",
      "type": "say",
      "text": "Ai vậy?",
-     "x": 24,
-     "y": 76
+     "x": 30,
+     "y": 66
     },
     {
      "who": "ngan",
      "type": "say",
      "text": "Ông thợ ở nhà hát. Dạy tôi qua điện thoại.",
-     "x": 70,
-     "y": 91
+     "x": 52,
+     "y": 91,
+     "than": 64
     }
    ],
    "sfx": [],
@@ -768,15 +801,17 @@
      "who": "ngan",
      "type": "say",
      "text": "Trật rồi. Bữa đó có ai lên xe đâu.",
-     "x": 66,
-     "y": 9
+     "x": 72,
+     "y": 9,
+     "than": 66
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "…Mà tim anh một trăm hai.",
-     "x": 62,
-     "y": 90
+     "text": "Mà tim anh đập một trăm hai kìa.",
+     "x": 72,
+     "y": 91,
+     "than": 62
     }
    ],
    "sfx": [],
@@ -814,8 +849,9 @@
      "who": "tin",
      "type": "say",
      "text": "Tại leo dốc.",
-     "x": 34,
-     "y": 9
+     "x": 20,
+     "y": 10,
+     "than": 28
     },
     {
      "who": "ngan",
@@ -859,9 +895,10 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Tính nói: ở cạnh Ngân phải nói nhỏ. Mà câu đó tiệm bán rồi.",
-     "x": 34,
-     "y": 8
+     "text": "“Ở cạnh em, anh phải nói nhỏ.” Thôi, câu đó tiệm bán rồi.",
+     "x": 42,
+     "y": 7,
+     "than": 28
     },
     {
      "who": "tin",
@@ -882,7 +919,7 @@
    "mood": "A",
    "place": "nha-tin",
    "scene_tint": "warm honey-gold lamp light, blue evening behind the glass garden door",
-   "shot": "medium shot from behind her shoulder",
+   "shot": "medium shot from behind her shoulder, frontal view of him",
    "group_with": null,
    "cast": [
     {
@@ -898,7 +935,7 @@
      "expression": "seen from behind, only her cheek visible"
     }
    ],
-   "action_en": "TIN is already walking backwards to the kitchen with one thumb pointing over his shoulder, his RIGHT inky hand hidden behind his back",
+   "action_en": "TIN on the LEFT, seen from the FRONT, his whole face toward us, walks backwards away from her toward the kitchen; his arm at the RIGHT side of the picture is bent up, thumb pointing back over his shoulder, the red felt patch on his elbow showing at its outer edge; his other arm, at the LEFT side of the picture, is behind his back so that this hand cannot be seen; NGAN's shoulder, braid and cheek from behind, soft, in the RIGHT foreground",
    "background_en": "honey-coloured plank walls, a low warm hanging lamp, blue evening behind the glass garden door, softly blurred",
    "technique": null,
    "dialogue": [
@@ -906,8 +943,9 @@
      "who": "tin",
      "type": "say",
      "text": "…lấy nước cho Ngân nha.",
-     "x": 50,
-     "y": 90
+     "x": 32,
+     "y": 91,
+     "than": 44
     }
    ],
    "sfx": [],
@@ -937,7 +975,7 @@
      "expression": "on his knees, pale, breath held, eyes wide on NGAN"
     }
    ],
-   "action_en": "on the RIGHT NGAN crouches in front of the flat wooden panel under the keyboard of the mother's piano with a screwdriver, one brass pedal stuck down; on the LEFT TIN kneels and presses his flat RIGHT hand against the panel to hold it shut, a glass of water tipped over beside him",
+   "action_en": "on the RIGHT NGAN crouches in front of the flat wooden panel under the keyboard of the mother's piano, a screwdriver in one hand and the other hand resting on her knee, looking at TIN; one of the three brass pedals below the panel is stuck down; on the LEFT TIN kneels and has thrown his near arm forward, his flat RIGHT hand pressed against the middle of the panel to hold it shut, the red felt patch on his elbow; a glass of water has tipped over on the floor beside him; only four hands in the picture",
    "background_en": "walnut panel, brass pedals, honey floorboards",
    "technique": null,
    "dialogue": [
@@ -945,25 +983,36 @@
      "who": "ngan",
      "type": "say",
      "text": "Bàn đạp kẹt. Tôi tháo ván coi thử.",
-     "x": 68,
-     "y": 8
+     "x": 62,
+     "y": 6,
+     "than": 70
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "Dưới đó… để từ từ.",
+     "text": "Khoan! Dưới đó… để từ từ.",
      "x": 32,
-     "y": 20
+     "y": 14,
+     "than": 24
     },
     {
      "who": "tin",
      "type": "inner",
-     "text": "Đồ tôi giấu dưới đó mười bảy năm rồi. Chắc vẫn còn.",
-     "x": 40,
-     "y": 93
+     "text": "Hồi nhỏ mình giấu đồ dưới đó. Mười bảy năm rồi, chắc vẫn còn.",
+     "x": 22,
+     "y": 93,
+     "than": 40
     }
    ],
-   "sfx": [],
+   "sfx": [
+    {
+     "text": "CỘP",
+     "size": "S",
+     "x": 14,
+     "y": 80,
+     "rotate": -6
+    }
+   ],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
@@ -1003,16 +1052,9 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Dây mới lên còn tuột. Ba tuần nữa tôi lên lại.",
+     "text": "Dây mới lên còn tuột. Ba tuần nữa tôi qua chỉnh, tháo ván luôn.",
      "x": 72,
      "y": 9
-    },
-    {
-     "who": "ngan",
-     "type": "say",
-     "text": "Bữa đó phải tháo ván.",
-     "x": 72,
-     "y": 90
     }
    ],
    "sfx": [],
@@ -1077,8 +1119,8 @@
      "who": "tin",
      "type": "sms",
      "text": "Tôi không có quyền xin lỗi cổ.",
-     "x": 34,
-     "y": 9
+     "x": 40,
+     "y": 5
     },
     {
      "who": "ngan",

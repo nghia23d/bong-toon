@@ -2,7 +2,7 @@
 
 > Bản 5, 24/12/2026. Chỗ nào khác `.may-ve/truyen-moi/chot.md` thì theo file này.
 
-16+, 10 chương, mỗi chương 20–25 khung (ch9 29, ch10 27). Đà Lạt, 26/11/2026 tới 28 Tết.
+16+, 10 chương, mỗi chương 25–30 khung (ch9 35, ch10 42). Đà Lạt, 26/11/2026 tới 28 Tết.
 
 ## 1. Trái tim truyện
 
@@ -80,7 +80,7 @@ Giao thừa 5/2.
 4. **Phong bì trong đàn.** Ngân lấy 7/1, đưa Tín 14/1, lên bàn ăn 21/1.
 5. **Tin thoại ông thợ già.** Trong máy Ngân, mở ở 8.
 
-Miếng vá nỉ đỏ ở khuỷu TRÁI blazer (từ 4), cây, nhà trống dần chỉ để đẹp. Tấm thẻ trắng chỉ có ở 10.
+Miếng vá nỉ đỏ ở hai khuỷu blazer (từ 4), cây, nhà trống dần chỉ để đẹp. Tấm thẻ trắng chỉ có ở 10.
 
 ## 4. Mười chương
 
@@ -131,7 +131,7 @@ Câu **in đậm** kịch bản giữ nguyên chữ. **Cổng** là khung chữ 
 **Mặc:** Ngân sơ mi kem xắn tay, gi-lê thợ đỏ mận; Tín áo len lạc đà, rồi blazer đã vá.
 **Muốn:** Tín định thú thật. Ngân muốn thấy cái khăn.
 1. Đêm, Ngân treo áo anh lên móc cạnh gương, đứng tập đuổi anh lần cuối: "Đủ mười lần rồi. Anh về đi." Tay bấm ổ khóa. *Tách.* Cái áo rớt trúng đầu, cô giật mình xin lỗi cái áo. *(hài)*
-2. Nhà Tín. Cô trả áo, khuỷu trái vá nỉ đỏ. Cô mở một tin thoại cũ, giọng ông già: **"Dây căng quá thì nghỉ tay, con."** "Ông thợ ở nhà hát. Dạy tôi qua điện thoại." Tin cuối còn chấm chưa nghe. "Còn một cái kìa." **"Để từ từ."**
+2. Nhà Tín. Cô trả áo, hai khuỷu vá nỉ đỏ. Cô mở một tin thoại cũ, giọng ông già: **"Dây căng quá thì nghỉ tay, con."** "Ông thợ ở nhà hát. Dạy tôi qua điện thoại." Tin cuối còn chấm chưa nghe. "Còn một cái kìa." **"Để từ từ."**
 3. Cô đứng rất lâu trước cây đàn phủ khăn. Tín: "Ngân mở đi. Có gì tôi chịu." Một nốt vang lên. Ba từ vườn chạy vào, lần đầu sau mười bảy năm hỏi thẳng má: **"Bà… cho mở rồi hả?"** Má hé môi. Tín hoảng: "Dạ con cho mở! Má không có ý gì đâu ba." "Ờ." Vai ba xụi.
 4. **"Má anh vừa lấy hơi. Anh nói giùm mất rồi."** Cô cần im để nghe dây, nên anh phải ghé tai cô mà đọc: "Anh xin lỗi vì bữa đó đã lên xe mà không quay lại nhìn em." *(poster)* "Ngược rồi. Bữa đó có ai lên xe đâu." Rồi: **"…Mà tim anh một trăm hai." "Tại leo dốc." "Anh ngồi đây nửa tiếng rồi."** *(rung động)*
 5. Anh nhớ ra câu "Ở cạnh em, anh phải nói nhỏ" cũng là anh viết. Anh lấy hơi: "Ngân, tôi…" Cô ngừng tay, đợi. "…lấy nước cho Ngân nha."

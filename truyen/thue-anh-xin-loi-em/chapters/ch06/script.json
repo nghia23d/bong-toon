@@ -39,8 +39,9 @@
      "who": "tin",
      "type": "say",
      "text": "Nói nhỏ thôi. Nhà cổ còn sáng đèn.",
-     "x": 36,
-     "y": 12
+     "x": 26,
+     "y": 10,
+     "than": 32
     }
    ],
    "sfx": [],
@@ -78,22 +79,22 @@
      "who": "",
      "type": "narr",
      "text": "Quân — người yêu cũ của Ngân",
-     "x": 14,
-     "y": 3
+     "x": 80,
+     "y": 96
     },
     {
      "who": "tin",
      "type": "say",
      "text": "Hồi đó anh mua thẻ. Giờ lại thuê tôi xin lỗi?",
-     "x": 36,
-     "y": 16
+     "x": 34,
+     "y": 7
     },
     {
      "who": "quan",
      "type": "say",
-     "text": "Nhưng mà cổ biết…",
+     "text": "Ủa? Giờ tôi đâu có thuê…",
      "x": 70,
-     "y": 90
+     "y": 83
     }
    ],
    "sfx": [],
@@ -130,16 +131,17 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "…là anh có lỗi. Tôi biết. Khỏi mua thẻ nữa.",
-     "x": 38,
-     "y": 8
+     "text": "Thôi khỏi chối. Cũng khỏi mua thẻ nữa.",
+     "x": 46,
+     "y": 7,
+     "than": 64
     },
     {
      "who": "tin",
      "type": "say",
      "text": "Chiều ba mốt, năm giờ, anh tới tự nói.",
      "x": 40,
-     "y": 91
+     "y": 92
     }
    ],
    "sfx": [],
@@ -176,17 +178,17 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "Dạ vợ sắp cưới ơi, anh về liền nè!",
-     "x": 64,
-     "y": 90
+     "text": "Dạ em! Mai mình đi chọn thiệp cưới, anh nhớ mà!",
+     "x": 62,
+     "y": 7
     }
    ],
    "sfx": [
     {
      "text": "RENG",
      "size": "S",
-     "x": 72,
-     "y": 16,
+     "x": 88,
+     "y": 20,
      "rotate": 6
     }
    ],
@@ -218,15 +220,15 @@
      "who": "tin",
      "type": "sms",
      "text": "Bữa nay mới thấy mặt anh. Anh hiền hơn tôi tưởng.",
-     "x": 66,
-     "y": 72
+     "x": 60,
+     "y": 5
     },
     {
      "who": "tin",
      "type": "sms",
      "text": "Bỏ giỏ trái cây đi, cổ không ngó giỏ đâu.",
-     "x": 66,
-     "y": 89
+     "x": 60,
+     "y": 95
     }
    ],
    "sfx": [],
@@ -298,21 +300,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cô gõ rồi xóa. Bốn lần.",
+     "text": "Cô gõ rồi xóa bốn lần. Tín nhắn tiếp:",
      "x": 50,
      "y": 2
     },
     {
      "who": "tin",
      "type": "sms",
-     "text": "Cổng kẹt thì đừng đẩy.",
+     "text": "Cổ chưa mở cổng thì đừng đẩy.",
      "x": 34,
      "y": 52
     },
     {
      "who": "tin",
      "type": "sms",
-     "text": "Cổ tự mở.",
+     "text": "Để cổ tự mở.",
      "x": 34,
      "y": 64
     }
@@ -429,15 +431,15 @@
      "who": "quan",
      "type": "say",
      "text": "Anh xin…",
-     "x": 62,
-     "y": 8
+     "x": 64,
+     "y": 9
     },
     {
      "who": "tin",
      "type": "say",
      "text": "Lỗi.",
-     "x": 26,
-     "y": 20
+     "x": 28,
+     "y": 12
     },
     {
      "who": "quan",
@@ -483,7 +485,7 @@
      "type": "say",
      "text": "Anh phải tự nói chứ!",
      "x": 32,
-     "y": 9
+     "y": 8
     },
     {
      "who": "quan",
@@ -534,8 +536,8 @@
      "who": "ngan",
      "type": "say",
      "text": "Sao tới bữa nay anh mới nói?",
-     "x": 70,
-     "y": 9
+     "x": 76,
+     "y": 32
     }
    ],
    "sfx": [],
@@ -608,7 +610,16 @@
    "action_en": "in the lower LEFT foreground, large and sharp, TIN's RIGHT hand in a white cuff and teal velvet sleeve, half closed, the violet-stained thumb pressed against the violet-stained index fingertip; on the RIGHT above it QUAN's face in silver glasses, turned back over his shoulder to the LEFT, a little softer but clearly readable, his eyes lowered to that hand",
    "background_en": "deep blue dusk bokeh",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tin",
+     "type": "inner",
+     "text": "Ảnh gửi, còn mình viết. Mà mình thì chưa xin lỗi.",
+     "x": 28,
+     "y": 93,
+     "than": 44
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -644,8 +655,9 @@
      "who": "ngan",
      "type": "say",
      "text": "Về cưới vợ đi. Có gì thì tự nói với người ta.",
-     "x": 62,
-     "y": 9
+     "x": 74,
+     "y": 18,
+     "than": 66
     }
    ],
    "sfx": [],
@@ -690,8 +702,9 @@
      "who": "ngan",
      "type": "say",
      "text": "Anh ăn cơm chưa?",
-     "x": 64,
-     "y": 17
+     "x": 58,
+     "y": 18,
+     "than": 66
     }
    ],
    "sfx": [],
@@ -729,15 +742,15 @@
      "who": "tin",
      "type": "say",
      "text": "Giấy gì vậy?",
-     "x": 28,
-     "y": 60
+     "x": 32,
+     "y": 20
     },
     {
      "who": "ngan",
      "type": "say",
      "text": "Giấy nhóm lò.",
-     "x": 70,
-     "y": 88
+     "x": 74,
+     "y": 23
     }
    ],
    "sfx": [],
@@ -768,16 +781,17 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Thẻ của tiệm mình.",
-     "x": 50,
-     "y": 9
+     "text": "Thẻ của tiệm mình. Câu đó mình viết.",
+     "x": 36,
+     "y": 7,
+     "than": 18
     },
     {
-     "who": "tin",
-     "type": "inner",
-     "text": "“Em hợp ở một mình hơn.” Câu đó cũng tôi viết.",
-     "x": 50,
-     "y": 91
+     "who": "",
+     "type": "card",
+     "text": "Em hợp ở một mình hơn.",
+     "x": 46,
+     "y": 78
     }
    ],
    "sfx": [],
@@ -815,8 +829,8 @@
      "who": "ngan",
      "type": "say",
      "text": "Bữa trước anh hứa kể chuyện gì?",
-     "x": 68,
-     "y": 9
+     "x": 74,
+     "y": 17
     }
    ],
    "sfx": [],
@@ -849,7 +863,7 @@
      "type": "inner",
      "text": "Cổ sắp đốt rồi. Đốt là khỏi ai nhắc nữa.",
      "x": 50,
-     "y": 9
+     "y": 80
     }
    ],
    "sfx": [],
@@ -882,14 +896,14 @@
      "type": "inner",
      "text": "Nói ra là hết được ăn canh ở đây.",
      "x": 50,
-     "y": 9
+     "y": 79
     },
     {
      "who": "tin",
      "type": "say",
      "text": "…Quên rồi. Canh ngon quá.",
-     "x": 50,
-     "y": 90
+     "x": 42,
+     "y": 93
     }
    ],
    "sfx": [],
@@ -984,16 +998,17 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Ủa, ổng mới về mà.",
+     "text": "Khách nhắn nè. Ủa, anh Quân còn nhắn gì nữa?",
      "x": 32,
-     "y": 9
+     "y": 12
     },
     {
      "who": "ngan",
      "type": "say",
      "text": "Đọc đi. Tôi muốn nghe.",
-     "x": 68,
-     "y": 90
+     "x": 80,
+     "y": 21,
+     "than": 70
     }
    ],
    "sfx": [],
@@ -1025,8 +1040,8 @@
      "who": "khach",
      "type": "sms",
      "text": "Em như cây đàn phủ khăn.",
-     "x": 34,
-     "y": 9
+     "x": 28,
+     "y": 7
     },
     {
      "who": "tin",
@@ -1066,12 +1081,12 @@
      "type": "inner",
      "text": "Trong tin chỉ có nửa câu đầu.",
      "x": 50,
-     "y": 9
+     "y": 5
     },
     {
      "who": "tin",
      "type": "inner",
-     "text": "Câu này tôi viết riêng cho đúng một người khách.",
+     "text": "Nửa sau mình tự đọc ra. Câu này mình chỉ viết đúng một lần.",
      "x": 50,
      "y": 91
     }
@@ -1105,8 +1120,8 @@
      "who": "ngan",
      "type": "sms",
      "text": "Em như cây đàn phủ khăn.",
-     "x": 62,
-     "y": 48
+     "x": 57,
+     "y": 56
     }
    ],
    "sfx": [],
@@ -1145,22 +1160,23 @@
      "type": "card",
      "text": "Em như cây đàn phủ khăn. Ai cũng khen mà không ai mở.",
      "x": 50,
-     "y": 9,
+     "y": 6,
      "off": true
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "Câu này tôi viết… cho ai?",
+     "text": "Tấm này… hồi đó gửi cho ai?",
      "x": 22,
-     "y": 80
+     "y": 19
     },
     {
      "who": "ngan",
      "type": "say",
      "text": "Cho tôi.",
-     "x": 74,
-     "y": 93
+     "x": 70,
+     "y": 34,
+     "than": 82
     }
    ],
    "sfx": [],

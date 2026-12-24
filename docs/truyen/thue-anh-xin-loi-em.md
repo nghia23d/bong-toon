@@ -21,9 +21,9 @@ Chuyện thật, luật của tiệm, lịch mười một thứ Năm, ai biết
 ## Tranh
 - Codex vẽ (`docs/quy-trinh/3-ve-anh.md`), hai khung chung một ảnh: `node tools/ve-anh/ghep-cap.mjs <chương>` gợi ý cặp, `bash tools/ve-anh/ve-cap.sh <chương> "05+16 07+08"` vẽ. Ảnh gốc PNG ở `chapters/*/out/` **không lên git** (nặng); web dùng bản nén trong `public/truyen/thue-anh-xin-loi-em/`.
 - Quần áo từng chương có tờ mẫu riêng: `characters/<id>/<tên bộ>.png`. Khung nào ghi `version` nào thì công cụ tự lấy tờ đó.
-- **Cây anh đào trước cổng đổi theo mùa**, ảnh nơi chốn khai trong `theo_chuong` của `world.json`: chương 1 vài lá vàng, chương 2–6 trơ cành, từ chương 7 dùng ảnh nở hoa. Chương 1–6 không được có hoa hồng, cánh hoa hồng.
+- **Cây anh đào trước cổng đổi theo mùa**, ảnh nơi chốn khai trong `theo_chuong` của `world.json`: chương 1 vài lá vàng, chương 2 tới đêm Noel đầu chương 6 trơ cành, từ chiều 31/12 (chương 6, khung 09) hoa nở. Trước mốc đó không được có hoa hồng, cánh hoa hồng.
 - **Cổng mở thêm từng chút mỗi chương.** Chương 1–2 chỉ hở một bàn tay, Ngân luôn ở trong, Tín luôn ở ngoài, tới chương 6 Tín mới bước qua.
-- Hay lệch, soát kỹ: âm thoa cầm ở tay thì không còn đeo ở cổ; mực tím chỉ ở ngón cái, ngón trỏ tay **phải** Tín; miếng vá đỏ chỉ ở khuỷu tay **trái** (từ chương 4); điện thoại Ngân lưng đỏ mận, của Tín lưng xám; nốt ruồi dưới đuôi mắt trái Ngân; bím tóc vắt vai trái.
+- Hay lệch, soát kỹ: âm thoa cầm ở tay thì không còn đeo ở cổ; mực tím chỉ ở ngón cái, ngón trỏ tay **phải** Tín; miếng vá đỏ ở **cả hai** khuỷu tay áo (từ chương 4); điện thoại Ngân lưng đỏ mận, của Tín lưng xám; nốt ruồi dưới đuôi mắt trái Ngân; bím tóc vắt vai trái.
 
 ## Chương
 
