@@ -123,7 +123,7 @@ Bảy người đọc lạ mới, tranh vẫn là tranh cũ. Dễ hiểu / tho�
 - Chữ sửa mãi trên tranh cũ không lên nữa, vì chỗ khó hiểu nằm ở tranh. Bản viết lại lần 3 (303 chỗ, trong đó 89 lời tả tranh) để riêng ở `.may-ve/ve-lai/kich-ban/`, lên web cùng lúc với tranh mới của từng chương.
 
 ### Vẽ lại toàn bộ bằng máy Mac, chữ bản 3 · từ 25/12
-Dàn nhân vật vẽ lại hết theo nét anime, Hến rõ là con gái. Chương 1 chấm bốn vòng bằng người đọc lạ (dễ hiểu / thoại / tranh / muốn đọc tiếp):
+Dàn nhân vật vẽ lại hết theo nét anime, Hến rõ là con gái. Chương 1 chấm bảy vòng bằng người đọc lạ (dễ hiểu / thoại / tranh / muốn đọc tiếp):
 
 | Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
 | --- | --- | --- | --- |
@@ -131,6 +131,10 @@ Dàn nhân vật vẽ lại hết theo nét anime, Hến rõ là con gái. Chư�
 | 2 | 8,5 / 8 / 7 / 8,5 | | |
 | 3 | 8 / 8 / 7 / 8 | 8 / 8 / 7 / 8 | 8,2 / 7,7 |
 | 4 | 8 / 8 / 6,5 / 8 | 8,5 / 8,5 / 7 / 8,5 | 8,2 / 7,7 |
+| 5 | 8,5 / 8 / 7 / 8,5 | 8,5 / 8 / 7 / 8,5 | 8,4 / 7,9 |
+| 6 | 8,5 / 8 / 7,5 / 8 | 8,5 / 8 / 7,5 / 8,5 | 8,6 / 7,8 |
+| 7 | 8,5 / 8 / 7,5 / 8 | 8,5 / 8 / 7,5 / 8 | 8,5 / 7,9 |
 
 - Vòng nào người đọc cũng kể lại đúng chương. Chữ đã qua 8, tranh chưa.
 - Chê lặp lại ở vòng 3 và 4: dấu giày nhìn như miếng đế nổi, cột buồm không thấy đổ, khung nắm dây thiếu Mực nên tưởng Hến tự gọi mình, Hến lúc già lúc như con nít ở khung toàn thân.
+- Vòng 5 đến 7 đã sửa hết các chỗ trên (dấu giày lõm, Hến đúng tuổi, thêm khung Mực ném dây). Sau vòng 7 sửa thêm: đồng hồ chỉ sai giờ, đuôi khăn nhìn như bàn tay, cây đèn tự biến mất (thêm chữ "bỏ đèn"). Tranh còn 7,5, chưa tới 8; để dành chấm lại cùng cả bộ.
