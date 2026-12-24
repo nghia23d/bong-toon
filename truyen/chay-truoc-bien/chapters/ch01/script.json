@@ -432,15 +432,21 @@
    "id": "ch01-p12",
    "mood": "E",
    "place": "nha-hen",
-   "scene_tint": "faded sepia memory",
+   "scene_tint": "faded warm sepia memory",
    "shot": "extreme close-up of the underside of a boot",
    "group_with": null,
    "cast": [
     {
+     "id": "khoi",
+     "version": "xua",
+     "position": "mid",
+     "expression": "gentle smile"
+    },
+    {
      "id": "hen",
-     "version": "default",
-     "position": "fg",
-     "expression": "only her two hands visible"
+     "version": "nho",
+     "position": "mid",
+     "expression": "happy grin"
     }
    ],
    "action_en": "memory in warm brown light: the flat rubber sole of one big old brown work boot fills the picture, heel block and tread bars facing the viewer; the two slim tan hands of a teenage girl with bare wrists sew it, her left hand holds the sole, her right hand pulls a needle with thick orange thread through it; the orange stitches form one big X in the middle of the sole",
@@ -458,16 +464,16 @@
      "who": "khoi",
      "type": "say",
      "text": "Hến, vá gì mà ra chữ X vậy em?",
-     "x": 82,
-     "y": 14,
-     "off": true
+     "x": 38,
+     "y": 20,
+     "than": 22
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Cho dễ tìm anh. Thấy chữ X là biết anh đi đâu.",
-     "x": 50,
-     "y": 93
+     "x": 70,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -621,8 +627,8 @@
     {
      "text": "TÙ… TÙ…",
      "size": "L",
-     "x": 31,
-     "y": 25,
+     "x": 50,
+     "y": 73,
      "rotate": -6
     }
    ],
