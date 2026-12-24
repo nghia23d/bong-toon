@@ -63,6 +63,9 @@ nohup caffeinate -is bash tools/ve-anh/hang-ve.sh >> .may-ve/ve.log 2>&1 &    # 
   6. Bản turbo không đọc câu cấm (`am`): muốn bỏ thứ gì thì tả thứ thay vào.
   7. Áo quần càng đơn giản càng ít lệch giữa các khung.
   8. Khung chỉ có bàn tay, bàn chân: ghi `only her two hands visible` ở `expression`, trình tạo sẽ bỏ hết chữ tả mặt, tóc.
+  9. **Muốn người tự nhiên, ra người Việt** (Chạy Trước Biển, chấm mù 24/12: đẹp 7,6 → 7,9, tự nhiên 6,3 → 7,2, hợp người Việt 3,5 → 7,1): nét dùng `korean romance webtoon, semi-realistic, soft gradient shading, east asian features, small natural eyes`; mỗi người thêm `vietnamese man`, `vietnamese old man`, mắt nâu, tóc đen hay nâu sẫm (tóc sáng màu, mắt xanh là ra người Tây). Mỗi khung cho một nét mặt cụ thể (`gentle laugh, crinkled eyes`), chỉ ghi "natural expression" thì mặt đơ.
+  10. Ánh sáng ban ngày: `soft diffused daylight, even lighting, pale blue sky, white clouds`. `bright morning sunlight, front lighting` ra nắng xế gắt, mặt tối một nửa; `overcast` ra tranh xám.
+  11. Chân dung lấy từ ngực trở lên, `hands out of frame`: bàn tay là chỗ hỏng nhiều nhất.
 - **klein vẽ cỡ lớn hơn** (1152×1536, khoảng 180 giây) rồi thu nhỏ thì nét mảnh và mặt đẹp hơn hẳn 832×1120.
 
 ### FLUX klein
