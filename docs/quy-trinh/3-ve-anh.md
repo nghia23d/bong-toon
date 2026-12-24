@@ -44,7 +44,21 @@ nohup caffeinate -is bash tools/ve-anh/hang-ve.sh >> .may-ve/ve.log 2>&1 &    # 
 
 - Bỏ việc vào `.may-ve/viec/<thứ tự>-<tên>.jsonl`, mỗi dòng một ảnh, `out` ghi đường dẫn tuyệt đối. Tên có `.anime-turbo.` thì vẽ bằng Anima, còn lại là klein. Các trường của mỗi dòng ghi ở đầu `ve-anime.py` và `ve-may.py`.
 - Chỉ vẽ khi không ai chạm máy 5 phút, swap dưới 10 GB, ổ còn trên 12 GB; có người chạm thì trả máy sau tấm đang vẽ. Dừng hẳn: tạo `.may-ve/DUNG`. Vẽ cả lúc có người dùng: `.may-ve/CU-VE`. Đừng nới các mức này, máy 16 GB từng treo vì chúng.
-- **Anima:** mở đầu `masterpiece, best quality, score_7, safe`, rồi `1girl` hay `1boy`, ngoại hình, hành động, góc máy, nơi chốn, ánh sáng. Tô đè lên tranh cũ (`anh` + `manh`): mạnh 0,6 thì giữ nguyên bố cục và cả nét viền dày, da tối của tranh cũ; vẽ thẳng từ chữ đẹp hơn hẳn nên khung có người thì vẽ từ chữ, rồi đặt lại bong bóng. Áo quần càng đơn giản càng ít lệch giữa các khung.
+- **Anima, cách làm một chương** (vẽ ra thư mục mới, chọn xong mới chép đè; không ghi `RA=` là vẽ đè thẳng lên PNG đang dùng):
+
+  ```bash
+  TRUYEN=<slug> RA=.may-ve/ve-lai/ch01 HAT="7 22" node tools/ve-anh/tao-prompt-anime.mjs 1 > .may-ve/viec/10-ch01.anime-turbo.jsonl
+  ```
+
+  Mỗi người được tả bằng đúng một bộ chữ ở trường `anime` trong `characters/<id>/bible.json` (`goi` cách gọi thay tên, `dau` mặt và tóc, `tren`, `duoi` quần áo theo phiên bản). Máy vẽ không nhìn ảnh mẫu, người giống nhau từ khung này sang khung kia là nhờ bộ chữ đó. Khung khó thì viết riêng lời tả ở trường `anime` của khung trong `script.json`.
+- **Anima, luật rút ra ngày 24/12/2026:**
+  1. Chữ tả nét vẽ đứng **đầu** câu. Để cuối câu thì viền dày, tô gạch chéo như truyện Mỹ.
+  2. **Không đưa tên nhân vật** vào lời nhắc, nó viết tên lên tranh.
+  3. "wavy" ra tóc xoăn, "ribbon" ra nơ tai thỏ, "huge eyes" hay "big ears" ra trẻ con đầu to. Tả bằng chữ khác.
+  4. Áo cổ chéo phải ghi "collar closed at the neck", không thì cổ khoét sâu.
+  5. Tô đè lên tranh cũ (`anh` + `manh` 0,6) giữ bố cục nhưng giữ cả nét dày, da tối của tranh cũ: chỉ dùng cho khung không người. Khung có người thì vẽ thẳng từ chữ, rồi đặt lại bong bóng.
+  6. Bản turbo không đọc câu cấm (`am`): muốn bỏ thứ gì thì tả thứ thay vào.
+  7. Áo quần càng đơn giản càng ít lệch giữa các khung.
 - **klein vẽ cỡ lớn hơn** (1152×1536, khoảng 180 giây) rồi thu nhỏ thì nét mảnh và mặt đẹp hơn hẳn 832×1120.
 
 ### FLUX klein
