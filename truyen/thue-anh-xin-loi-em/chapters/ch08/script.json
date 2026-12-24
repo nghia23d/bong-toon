@@ -345,7 +345,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngân về hồi trưa. Đèn vẫn tắt.",
+     "text": "Ngân về hồi trưa. Bật đèn cổng lên, rồi lại tắt.",
      "x": 50,
      "y": 2
     },
@@ -359,7 +359,7 @@
     {
      "who": "ngan",
      "type": "inner",
-     "text": "Mở lên là lại ngồi đợi.",
+     "text": "Để đèn là lại ngồi đợi.",
      "x": 52,
      "y": 90
     }
@@ -412,10 +412,10 @@
     {
      "who": "banve",
      "type": "say",
-     "text": "Còn. Mà cô quen cậu kia không? Đêm nào cũng ra ngóng xe Bảo Lộc, ngồi lẩm bẩm.",
+     "text": "Còn. Mà con quen cậu kia không? Đêm nào cậu cũng ra ngóng xe Bảo Lộc, ngồi lẩm bẩm.",
      "x": 14,
-     "y": 90,
-     "than": 34
+     "y": 72,
+     "than": 28
     }
    ],
    "sfx": [],
@@ -460,8 +460,9 @@
      "who": "ngan",
      "type": "say",
      "text": "Đừng kêu tên tôi.",
-     "x": 62,
-     "y": 90
+     "x": 84,
+     "y": 90,
+     "than": 74
     }
    ],
    "sfx": [],
@@ -799,21 +800,14 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Nửa câu còn lại đâu?",
-     "x": 68,
+     "text": "Thẻ anh để lại: “Tôi xin lỗi vì bữa mưa đó tôi…” Nửa sau đâu?",
+     "x": 66,
      "y": 7
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "Đơn chia tay cuối trong sổ không ghi địa chỉ.",
-     "x": 30,
-     "y": 17
-    },
-    {
-     "who": "tin",
-     "type": "say",
-     "text": "Bữa mưa đó tôi ngờ là của cô. Tôi gập sổ, không nói. Tôi hèn.",
+     "text": "“…biết tấm thẻ là của cô rồi.” Mà tôi gập sổ, không nói. Tôi hèn.",
      "x": 42,
      "y": 91
     }
@@ -852,7 +846,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Vậy cây đàn trong thẻ là đàn nhà anh. Đâu phải đàn tôi.",
+     "text": "Vậy câu “cây đàn phủ khăn” là anh viết về nhà anh. Đâu phải về tôi.",
      "x": 64,
      "y": 9
     },
@@ -898,7 +892,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Ngân. Ba năm trước. Lỡ xe.",
+     "text": "Tôi ghi vô sổ anh nè: Ngân, ba năm trước, lỡ xe.",
      "x": 58,
      "y": 9
     },
@@ -912,7 +906,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Ừ. Nợ tôi một chuyến xe.",
+     "text": "Ừ. Anh nợ tôi một chuyến xe.",
      "x": 72,
      "y": 35
     }
@@ -991,7 +985,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trả hết tiền cho Ngân, Tín bán máy chữ để đóng tiền thuê tiệm.",
+     "text": "Gửi trả Ngân hết tiền công, Tín kẹt tiền thuê tiệm. Anh bán máy chữ.",
      "x": 50,
      "y": 2
     },
@@ -999,14 +993,14 @@
      "who": "",
      "type": "card",
      "text": "Đây là lời thật lòng của anh.",
-     "x": 60,
-     "y": 15,
+     "x": 50,
+     "y": 72,
      "off": true
     },
     {
      "who": "tin",
      "type": "inner",
-     "text": "Tấm mười. Tôi bán câu này bốn mươi mốt lần.",
+     "text": "Thẻ của tiệm tôi. Câu này tôi bán cho bốn mươi mốt người rồi.",
      "x": 44,
      "y": 93
     }
@@ -1039,7 +1033,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Còn bốn mươi người kia. Lá nào tôi cũng viết tay. Lá nào cũng dở.",
+     "text": "Ngoài Ngân còn bốn mươi người. Tôi viết tay xin lỗi từng người. Lá nào cũng dở.",
      "x": 50,
      "y": 91
     }
@@ -1079,7 +1073,7 @@
     {
      "who": "chikhach",
      "type": "say",
-     "text": "Người gửi mấy tấm này mất hai năm rồi. Tôi giữ làm lời cuối.",
+     "text": "Mấy tấm này chồng tôi tặng. Ảnh qua đời rồi, tôi giữ làm lời cuối.",
      "x": 66,
      "y": 20
     }
@@ -1105,14 +1099,14 @@
     {
      "who": "chikhach",
      "type": "say",
-     "text": "Hôm qua tôi còn mười tấm người ta viết cho tôi.",
+     "text": "Hôm qua tôi còn mười tấm chồng viết cho tôi.",
      "x": 50,
      "y": 9
     },
     {
      "who": "chikhach",
      "type": "say",
-     "text": "Đọc thư anh xong, tôi không còn tấm nào.",
+     "text": "Đọc thư anh xong, tôi không còn tấm nào của ảnh.",
      "x": 50,
      "y": 90
     }
@@ -1142,6 +1136,13 @@
    "background_en": "worn walnut desk, two empty wooden visitor chairs, dark room, cold street light in the glass door",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Chị để lại cả chồng thẻ. Tấm trên cùng ghi:",
+     "x": 50,
+     "y": 2
+    },
     {
      "who": "",
      "type": "card",
@@ -1179,7 +1180,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Nhét lại là xong. Nhà vẫn yên.",
+     "text": "Nhét phong bì lại là xong. Nhà vẫn yên.",
      "x": 32,
      "y": 9
     },
@@ -1231,7 +1232,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trưa hai mươi mốt tháng Một.",
+     "text": "Trưa hai mươi mốt tháng Một. Phong bì vẫn trong túi áo Tín.",
      "x": 50,
      "y": 2
     },
