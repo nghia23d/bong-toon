@@ -22,14 +22,14 @@ const khuon = (p) => { const t = p.shot.toLowerCase(), h = p.action_en.toLowerCa
   const vat = /\b(of|on) (a |the |his |her )?(hands?|feet|ground|floor|wrist|boot|table|hand)\b/.test(t);
   let can = true;
   if (/extreme close/.test(t)) { the.push('close-up'); can = false; } else if (/close-up|portrait/.test(t)) { the.push(vat ? 'close-up' : 'portrait, face focus'); can = false; }
-  else if (/close/.test(t)) { the.push('upper body'); can = false; } else if (/wide|establishing|full body|poster/.test(t)) the.push('full body, wide shot');
+  else if (/close/.test(t)) { the.push('upper body'); can = false; } else if (/wide|establishing|full body|poster/.test(t)) the.push(p.cast.length ? 'full body, wide shot' : 'wide shot');
   else if (/medium|two-shot/.test(t)) { can = /\b(run|jump|leap|climb|kneel|lies|lying|crouch|hang|swing|fall|walk|kick|feet|legs?|boots?|sled)/.test(h); the.push(can ? 'cowboy shot' : 'upper body'); }
   if (/low angle|from below/.test(t)) the.push('from below'); if (/high angle|from above/.test(t)) the.push('from above');
   if (/behind|back view/.test(t)) the.push('from behind'); if (/side/.test(t)) the.push('from side'); if (/dynamic|action/.test(t)) the.push('dynamic angle'); return [the.join(', '), can, vat]; };
 const nguoi = (c, can, nhieu, phan) => { const a = BIBLE[c.id]?.anime; if (!a) return ''; const bo = (o) => (typeof o === 'string' ? o : o[c.version] || o.default), dau = a.rieng?.[c.version] || a.dau;
   const o = c.position === 'bg' ? ' in the background' : nhieu && c.position === 'fg' ? ' in the foreground' : '';
   if (phan) return `Hand focus, head out of frame, ${bo(a.tren)}, ${c.expression}.`; // chỉ thấy bàn tay, bàn chân: đừng tả mặt tóc, máy sẽ vẽ cả người
-  return `${nhieu || o ? `${a.goi[0].toUpperCase() + a.goi.slice(1)}${o}: ` : ''}${dau}, ${bo(a.tren)}${can ? ', ' + bo(a.duoi) : ''}${c.expression && c.expression !== '-' ? `, ${goiTen(c.expression).replace(/\.$/, '')}` : ''}.`; };
+  return `${nhieu || o ? `${a.goi[0].toUpperCase() + a.goi.slice(1)}${o}: ` : ''}${dau}, ${bo(a.tren)}${can ? ', ' + bo(a.duoi) : ''}${c.expression && c.expression !== '-' ? `, ${goiTen(c.expression).replace(/\.$/, '').replace(/\bfrozen\b/gi, 'motionless')}` : ''}.`; };
 for (const p of S.panels) {
   if (p.reuse || (chon.length && !chon.includes(stem(p)) && !chon.includes('p' + (S.panels.indexOf(p) + 1)))) continue;
   const [the, can, vat] = khuon(p), cu = resolve(`${dir}/out/${stem(p)}.png`), dem = { girl: 0, boy: 0 };
