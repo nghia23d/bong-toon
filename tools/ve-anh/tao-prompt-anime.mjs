@@ -10,7 +10,7 @@ import { BIBLE, R } from './khoi.mjs';
 const n = +process.argv[2], pad = (x) => String(x).padStart(2, '0'), goc = R === '.' ? '' : R + '/', dir = `${goc}chapters/ch${pad(n)}`;
 const S = JSON.parse(readFileSync(process.env.KB ? `${process.env.KB}/ch${pad(n)}.json` : `${dir}/script.json`, 'utf8')), W = JSON.parse(readFileSync(`${goc}world.json`, 'utf8')).anime || {};
 const chon = process.argv.slice(3), HAT = (process.env.HAT || String(W.hat || 7)).split(/\s+/).map(Number), RA = process.env.RA;
-const DAU = process.env.DAU || W.dau || 'masterpiece, best quality, score_9, score_8, safe, newest, highres, absurdres, official art, key visual, game cg, thin lineart, soft shading, smooth gradients, detailed eyes, shiny hair, colorful, bright, soft light on face';
+const DAU = process.env.DAU || W.dau || 'masterpiece, best quality, score_9, score_8, safe, newest, highres, absurdres, manhwa, webtoon, otome game, delicate features, thin lineart, airbrushed shading, detailed eyes, shiny hair, glowing skin, bright, pastel highlights, soft light on face, depth of field';
 // Tả bằng THẺ ngắn (kiểu Danbooru), chỉ câu hành động là câu thường: cùng nội dung mà tả bằng câu dài thì người đứng đơ, mặt ra truyện Mỹ (thử 24/12/2026).
 // Ánh sáng và nơi chốn đổi sang thẻ theo bảng "sang", "nen" trong world.json → anime: [đoạn chữ có trong scene_tint / background_en, thẻ]; không khớp dòng nào thì dùng nguyên câu.
 const the1 = (bang, t) => (bang || []).find(([k]) => t.includes(k))?.[1] || t.replace(/\.$/, '');
