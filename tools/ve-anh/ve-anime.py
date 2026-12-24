@@ -1,5 +1,5 @@
 # Vẽ bằng Anima, model chuyên truyện tranh 2B, trên máy Mac. Không nhận ảnh mẫu nhân vật: tả bằng chữ, hoặc đưa "anh" để tô lại một tranh có sẵn.
-# Đọc từng dòng JSON từ stdin: out, prompt; tuỳ chọn am (điều không muốn, chỉ có tác dụng khi cfg > 1), rong, cao, hat, buoc, cfg, may (er_sde | euler), anh (tranh nền), manh (0..1, mạnh thì đổi nhiều).
+# Đọc từng dòng JSON từ stdin: out, prompt; tuỳ chọn am (điều không muốn, chỉ có tác dụng khi cfg > 1), rong, cao, hat, buoc, cfg, may (er_sde: màu phẳng, viền sắc | euler | euler_a: viền mảnh, tô mềm), anh (tranh nền), manh (0..1, mạnh thì đổi nhiều).
 # KIEU=turbo (mặc định, nhanh) | aesthetic (chậm gấp sáu; đã xoá khỏi máy 24/12/2026 cho nhẹ ổ, cần thì tải lại vào .may-ve/anima-aesthetic). RA=<thư mục> để vẽ ra chỗ khác.
 import gc, json, os, sys, time
 from pathlib import Path
@@ -36,6 +36,24 @@ gc.collect()
 mx.clear_cache()
 
 
+class EulerA:  # euler ancestral cho rectified flow (như ComfyUI sample_euler_ancestral_RF): tác giả Anima ghi là viền mềm, mảnh hơn er_sde
+    def __init__(self, sig, hat, eta=1.0):
+        self.s, self.k, self.eta = [float(a) for a in np.array(sig)], mx.random.key(hat ^ 0xA41A), eta
+
+    def sigma(self, i):
+        return mx.array(self.s[i], mx.float32)
+
+    def step(self, i, x, u, x0):
+        a, b = self.s[i], self.s[i + 1]
+        if b == 0:
+            return x0
+        xuong = b * (1 + (b / a - 1) * self.eta)
+        x = xuong / a * x + (1 - xuong / a) * x0
+        self.k, k = mx.random.split(self.k)
+        ti = (1 - b) / (1 - xuong)
+        return ti * x + mx.random.normal(x.shape, key=k) * max(b * b - (xuong * ti) ** 2, 0) ** 0.5
+
+
 def nen(f, w, h):  # tranh nền → latent
     im = Image.open(f).convert("RGB")
     k = max(w / im.width, h / im.height)
@@ -51,7 +69,7 @@ for v in viec:
         sys.exit(75)
     t0, w, h, hat, cfg = time.time(), v.get("rong", 832), v.get("cao", 1216), int(v.get("hat", 7)), v.get("cfg", CFG)
     sig = AnimaScheduler.compute_sigmas(v.get("buoc", BUOC))
-    may = AnimaSampler.make(v.get("may"), sig, hat)
+    may = EulerA(sig, hat, v.get("eta", 1.0)) if v.get("may") == "euler_a" else AnimaSampler.make(v.get("may"), sig, hat)
     x = AnimaLatentCreator.create_noise(seed=hat, height=h, width=w)
     dau = 0
     if v.get("anh"):
