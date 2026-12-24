@@ -1,4 +1,4 @@
-# luoi.py <cột> <glob…> : tờ xem nhanh các bản vẽ, nhãn khung-hạt → .may-ve/xem.jpg
+# (chạy bằng .may-ve/venv/bin/python) luoi.py <cột> <glob…> : tờ xem nhanh các bản vẽ, nhãn khung-hạt → .may-ve/xem.jpg
 import cv2,numpy as np,glob,sys,os
 B=os.path.abspath(__file__).split('/tools/ve-anh/')[0]+'/'; TR=os.environ.get('TRUYEN','chay-truoc-bien')
 F=[f for g in sys.argv[2:] for f in sorted(glob.glob(g))]; c=int(sys.argv[1]); L=[]; w=min(400,int(2576/c)); h=w*3//2
