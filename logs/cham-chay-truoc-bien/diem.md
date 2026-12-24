@@ -138,3 +138,11 @@ Dàn nhân vật vẽ lại hết theo nét anime, Hến rõ là con gái. Chư�
 - Vòng nào người đọc cũng kể lại đúng chương. Chữ đã qua 8, tranh chưa.
 - Chê lặp lại ở vòng 3 và 4: dấu giày nhìn như miếng đế nổi, cột buồm không thấy đổ, khung nắm dây thiếu Mực nên tưởng Hến tự gọi mình, Hến lúc già lúc như con nít ở khung toàn thân.
 - Vòng 5 đến 7 đã sửa hết các chỗ trên (dấu giày lõm, Hến đúng tuổi, thêm khung Mực ném dây). Sau vòng 7 sửa thêm: đồng hồ chỉ sai giờ, đuôi khăn nhìn như bàn tay, cây đèn tự biến mất (thêm chữ "bỏ đèn"). Tranh còn 7,5, chưa tới 8; để dành chấm lại cùng cả bộ.
+
+Chương 2 (29 khung), cùng cách chấm:
+
+| Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
+| --- | --- | --- | --- |
+| 1 | 7,5 / 7,5 / 6 / 8 | 7,5 / 8 / 7 / 8 | 8,0 / 7,4 |
+
+- Vòng 1: cả hai kể lại đúng. Chê: Hến trong hồi ức ba năm trước vẽ như 8 đến 10 tuổi (phải 15), Khơi đứng tạo dáng giữa bão, sau lưng Kình là phố có đèn đường, ủng và đồng hồ đổi màu, mặt tỉnh lúc rơi xuống hầm.

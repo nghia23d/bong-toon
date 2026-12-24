@@ -27,6 +27,8 @@ Máy vẽ ra chiếc giày thật, chữ X nổi, mặt đồng hồ có số l�
 | Mặt đồng hồ đúng giờ | `matdh.py`: `ve(a, tâm, r1, r2, nghiêng, góc số 12, giờ, phút)` | Để số 12 ở trên cùng. Xoay theo dây đeo là người đọc đọc sai giờ |
 | Chữ X khâu trên đế giày | `khau.py` | |
 | Đuôi khăn, tua khăn vẽ ra hình bàn tay | `tua_khan.py` | |
+| Ủng đen bị ánh đèn nhuộm nâu | `nhuom_den.py`: `den(a, [đa giác])` | Người đọc lạ để ý ủng, đồng hồ, khăn đổi màu giữa các khung hơn là mặt |
+| Hàng dấu giày đi xa dần | chiếu từng dấu lên mặt đất rồi gọi `in_dau`, dấu xa thì chỉ tô bóng | Hai chân lệch hai bên đường đi, bước cách đều |
 
 `sang.py` chạy đúng một lần mỗi ảnh. Tranh đã sáng sẵn thì mức 0,3; ảnh in bằng tính toán 0,05–0,25.
 
