@@ -8,8 +8,10 @@ import { R, SLUG } from './khoi.mjs';
 const P = R === '.' ? '' : R + '/', REF = R === '.' ? 'tools/ve-anh/ref' : `${R}/ref`, MAN = 'src/data/anh.json', W = 800, LAI = process.argv.includes('--lai');
 const man = JSON.parse(readFileSync(MAN, 'utf8')), pad = (n) => String(n).padStart(2, '0');
 const save = async (img, dst, q = 82) => { mkdirSync(`public${dst}`.replace(/\/[^/]+$/, ''), { recursive: true }); const i = await img.webp({ quality: q, effort: 6 }).toFile(`public${dst}`), d = (await sharp(`public${dst}`).stats()).dominant; man[dst] = [i.width, i.height, '#' + [d.r, d.g, d.b].map((v) => v.toString(16).padStart(2, '0')).join('')]; };
+const MEM = existsSync(`${P}world.json`) && !!JSON.parse(readFileSync(`${P}world.json`, 'utf8')).anime?.may;
 async function hauKy(src, mood) {
   let img = sharp(src).resize({ width: W });
+  if (MEM && mood !== 'E') return img; // tranh anime mềm đã nâng sáng bằng sang.py: tăng tương phản nữa là tối và gắt lại
   if (mood === 'A' || mood === 'D') img = img.linear(1.1, -14); // tăng tương phản, vùng tối về gần đen
   if (mood === 'B' || mood === 'C') img = img.modulate({ saturation: 1.08 });
   if (mood === 'E') img = img.modulate({ saturation: 0.6 });

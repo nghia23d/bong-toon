@@ -8,6 +8,9 @@ const n = +process.argv[2], chi = process.argv.slice(3), pad = (x) => String(x).
 const RR = R === '.' ? '' : R + '/', dir = `${RR}chapters/ch${pad(n)}`, slug = R === '.' ? 'gio-nguoc' : R.split('/').pop();
 const S = JSON.parse(readFileSync(`${dir}/script.json`, 'utf8'));
 const ten = (p) => p.image || pad(S.panels.indexOf(p) + 1);
+// Truyện vẽ bằng máy Mac: lời tả thật nằm ở ta-anh.json ("<chương>:<khung>"); ảnh mẫu đồ vật và bối cảnh còn nét cũ nên không đưa vào tờ mẫu.
+const TA = existsSync(`${RR}ta-anh.json`) ? JSON.parse(readFileSync(`${RR}ta-anh.json`, 'utf8')) : null;
+const taCua = (p) => TA?.[`${n}:${ten(p)}`]?.replace(/\{([a-z]+)(?:-([a-z]+))?\}/g, (_, a, v) => a.toUpperCase() + (v ? ` (${v})` : ''));
 const ps = S.panels.filter((p) => !p.reuse && existsSync(`${dir}/out/${ten(p)}.png`) && (!chi.length || chi.includes(ten(p))));
 if (!ps.length) { console.error('Không có khung nào để chấm'); process.exit(1); }
 const OUT = `tools/ve-anh/out/cham/${slug}-ch${pad(n)}`; rmSync(OUT, { recursive: true, force: true }); mkdirSync(OUT, { recursive: true }); // xóa lưới cũ để agent không chấm nhầm
@@ -28,7 +31,7 @@ for (let k = 0; k < ps.length; k += MOI) {
 // tờ bản mẫu: mọi nhân vật có mặt, mỗi tấm cao 420
 const cast = [...new Set(ps.flatMap((p) => p.cast.map((c) => c.id)))].filter((id) => existsSync(`${RR}characters/${id}/default.png`));
 const vat = [...new Map(ps.flatMap(propsOf).map((v) => [v.id, v])).values()]; // đồ vật xuyên suốt có trong các khung
-const anhMau = [...cast.map((id) => [id, `${RR}characters/${id}/default.png`]), ...vat.filter((v) => existsSync(`${RR}props/${v.id}.png`)).map((v) => [v.id, `${RR}props/${v.id}.png`]), ...[...new Set(ps.map((p) => placeOf(p) && placeImg(placeOf(p), p)).filter(Boolean))].map((f) => [f.split('/').pop().replace('.png', ''), `${RR}${f}`])];
+const anhMau = [...cast.map((id) => [id, `${RR}characters/${id}/default.png`]), ...vat.filter((v) => !TA && existsSync(`${RR}props/${v.id}.png`)).map((v) => [v.id, `${RR}props/${v.id}.png`]), ...[...new Set(ps.map((p) => !TA && placeOf(p) && placeImg(placeOf(p), p)).filter(Boolean))].map((f) => [f.split('/').pop().replace('.png', ''), `${RR}${f}`])];
 if (anhMau.length) {
   const tam = await Promise.all(anhMau.map(([, f]) => sharp(f).resize({ height: 420 }).toBuffer({ resolveWithObject: true })));
   let x = 0; const c = tam.map((t) => { const o = { input: t.data, left: x, top: T }; x += t.info.width + 8; return o; });
@@ -37,7 +40,7 @@ if (anhMau.length) {
 }
 // khung có tay/đồ vật quan trọng: bắt buộc soi ảnh gốc
 const TAY = /\b(hand|hands|finger|fingers|palm|holds?|holding|grip|grips|clasp|wrist|arm|arms|hug|hugs|touch|touches)\b/i;
-const soi = ps.filter((p) => TAY.test(p.action_en)).map(ten);
+const soi = ps.filter((p) => TAY.test(taCua(p) || p.action_en)).map(ten);
 const ver = (c) => { const v = BIBLE[c.id]?.versions?.[c.version]; return v ? ` [${c.version}: ${v.replace(/^[^:]*:\s*/, '')}]` : ''; };
 const CWD = process.cwd(); // agent chấm có thể đứng ở thư mục khác: mọi đường dẫn tuyệt đối
 const lenh = `Bạn là giám khảo ảnh webtoon KHẮT KHE, chưa từng tham gia vẽ. Chỉ chấm, không sửa file nào. Làm ĐỦ và ĐÚNG THỨ TỰ các bước; bỏ bước nào thì bài chấm không được tính.
@@ -55,8 +58,8 @@ BƯỚC 4. Mỗi khung chấm HAI điểm thang 10: NQ = điểm NHẤT QUÁN (c
 HỒ SƠ NHÂN VẬT
 ${cast.map((id) => `- ${id}: ${BIBLE[id]?.appearance_en || '(không có hồ sơ)'}\n  identity_keys: ${(BIBLE[id]?.identity_keys || []).join('; ')}`).join('\n')}
 
-${vat.length ? `ĐỒ VẬT XUYÊN SUỐT (phải giống bản mẫu đồ vật và giống nhau ở mọi khung)\n${vat.map((v) => `- ${v.id}: ${v.appearance_en}\n  keys: ${v.keys.join('; ')}`).join('\n')}\n\n` : ''}ĐỀ BÀI TỪNG KHUNG (truyện ${slug}, chương ${n})
-${ps.map((p) => `[${ten(p)}] Nhân vật: ${p.cast.map((c) => c.id + ver(c)).join(', ') || 'không'}\n  Hành động: ${p.action_en}\n  Bối cảnh: ${p.background_en}${placeOf(p) && placeImg(placeOf(p), p) ? ` (ảnh mẫu: ${placeImg(placeOf(p), p).split('/').pop().replace('.png', '')})` : ''}${propsOf(p).length ? `\n  Đồ vật: ${propsOf(p).map((v) => v.id).join(', ')}` : ''}`).join('\n')}
+${vat.length ? `ĐỒ VẬT XUYÊN SUỐT (${TA ? 'giống mô tả' : 'phải giống bản mẫu đồ vật'} và giống nhau ở mọi khung)\n${vat.map((v) => `- ${v.id}: ${v.appearance_en}\n  keys: ${v.keys.join('; ')}`).join('\n')}\n\n` : ''}ĐỀ BÀI TỪNG KHUNG (truyện ${slug}, chương ${n})
+${ps.map((p) => `[${ten(p)}] Nhân vật: ${p.cast.map((c) => c.id + ver(c)).join(', ') || 'không'}${taCua(p) ? `\n  Đề bài: ${taCua(p)}` : `\n  Hành động: ${p.action_en}\n  Bối cảnh: ${p.background_en}`}${!TA && placeOf(p) && placeImg(placeOf(p), p) ? ` (ảnh mẫu: ${placeImg(placeOf(p), p).split('/').pop().replace('.png', '')})` : ''}${propsOf(p).length ? `\n  Đồ vật: ${propsOf(p).map((v) => v.id).join(', ')}` : ''}`).join('\n')}
 
 TRẢ LỜI ĐÚNG MẪU, NGẮN (≤ 300 chữ):
 ĐÃ LÀM: bản mẫu ✓ | lưới ${luoi.length}/${luoi.length} ✓ | ảnh gốc đã mở: <liệt kê>

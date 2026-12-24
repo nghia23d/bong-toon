@@ -18,9 +18,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đảo Hòn Neo. Đêm nào biển cũng rút cạn trơ đáy, gần sáng nước mới lên lại.",
+     "text": "Đảo Hòn Neo. Mười hai năm nay, đêm nào biển cũng rút cạn.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Không ai hỏi vì sao.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -44,14 +51,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười hai năm nay, biển cạn là dân đảo chạy xuống đáy bắt cá, lượm đồ.",
-     "x": 27,
-     "y": 16
+     "text": "Tù và kêu lần một, dân đảo xuống đáy biển bắt cá, lượm đồ.",
+     "x": 50,
+     "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Ai về trễ là bị nước cuốn. Đêm nay, nước lên lúc 4 giờ 50.",
+     "text": "Kêu lần hai là phải về. Ai trễ là bị nước cuốn.",
      "x": 50,
      "y": 98
     }
@@ -87,6 +94,13 @@
      "text": "Hến — cô gái 18 tuổi, chạy nhanh nhất đảo",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm nay, nước lên lúc 4 giờ 50.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -123,23 +137,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bé Mực — 13 tuổi, trốn xuống biển theo Hến",
+     "text": "Bé Mực — 13 tuổi, mê chạy như Hến",
      "x": 50,
      "y": 2
     },
     {
      "who": "muc",
      "type": "say",
-     "text": "Chị Hến! Bảy đêm nữa Hội Cạn, em khỏi phải trốn nữa! Dạy em chạy đi!",
-     "x": 68,
-     "y": 75
+     "text": "Chị Hến! Em trốn theo chị xuống đây nè! Dạy em chạy đi!",
+     "x": 75,
+     "y": 26
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Không dạy đâu. Chị chạy một mình quen rồi.",
-     "x": 28,
-     "y": 90
+     "x": 31,
+     "y": 56
     }
    ],
    "sfx": [],
@@ -176,7 +190,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hội Cạn là đêm duy nhất trong năm cả đảo cùng xuống biển, gom đồ ăn mùa đông.",
+     "text": "Tới đêm Hội Cạn con nít mới được xuống biển. Còn bảy đêm nữa.",
      "x": 50,
      "y": 2
     },
@@ -184,9 +198,8 @@
      "who": "muc",
      "type": "say",
      "text": "Chạy gì mà dữ thần vậy trời…",
-     "x": 40,
-     "y": 22,
-     "than": 64
+     "x": 36,
+     "y": 50
     }
    ],
    "sfx": [],
@@ -210,24 +223,31 @@
      "expression": "calm concentration"
     }
    ],
-   "action_en": "HEN runs along the top rail of a tilted rusty shipwreck, arms out for balance, lantern swinging",
+   "action_en": "HEN runs at full speed from left to right across the wide dark wet seabed, past one tilted rusty shipwreck, a lit lantern in her right hand, scarf streaming behind her; ahead of her on the right a long line of big round red buoys lies on the mud",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Hến chạy một mạch ra Vạch Đỏ, hàng phao đỏ cách bờ năm cây số.",
+     "text": "Đêm nào Hến cũng chạy ra Vạch Đỏ, hàng phao cách bờ năm cây số.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Từ ngày mất anh trai, cô chưa bỏ đêm nào.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [
     {
      "text": "CỘP CỘP",
      "size": "M",
-     "x": 70,
-     "y": 72,
+     "x": 38,
+     "y": 78,
      "rotate": -8
     }
    ],
@@ -266,8 +286,8 @@
      "who": "kinh",
      "type": "shout",
      "text": "Hến! Đứng lại! Qua Vạch Đỏ là chết!",
-     "x": 50,
-     "y": 47
+     "x": 57,
+     "y": 52
     }
    ],
    "sfx": [],
@@ -298,14 +318,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đi quá Vạch Đỏ là chạy về không kịp, nước lên cuốn mất.",
+     "text": "Nghe tù và lần hai, từ Vạch chạy về là vừa kịp. Đi xa hơn là trễ.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Kình đi rồi, Hến còn nán lại.",
+     "text": "Kình đi canh chỗ khác. Hến còn nán lại.",
      "x": 50,
      "y": 98
     }
@@ -347,8 +367,8 @@
     {
      "text": "THÌNH…",
      "size": "M",
-     "x": 60,
-     "y": 82,
+     "x": 40,
+     "y": 91,
      "rotate": 0
     }
    ],
@@ -375,7 +395,15 @@
    "action_en": "HEN lies flat on her stomach on the wet mud, seen from the front, her face low over the ground, lit from below by soft lantern light, eyes wide open, sea-green irises, staring at something in the mud right in front of her hands, lips slightly open",
    "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Ủa? Dấu giày của ai đây?",
+     "x": 50,
+     "y": 8
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -390,7 +418,7 @@
    "shot": "close-up of the ground seen straight from above",
    "group_with": null,
    "cast": [],
-   "action_en": "a single deep print left by the SOLE of a heavy work boot in dark wet mud, sunken, with a rim of pushed-up mud: rectangular heel block, tread bars around the edge and one big X in the middle, raised X shape; a lantern at the top left corner lights it",
+   "action_en": "one single deep boot print pressed into bare smooth dark wet mud, sunken, with a rim of pushed-up mud: rectangular heel block, tread bars around the edge and one big X in the middle, raised X shape; bare smooth mud all around the print; lantern light falls on it from the top left corner",
    "background_en": "smooth dark wet mud only",
    "technique": null,
    "dialogue": [],
@@ -415,7 +443,7 @@
      "expression": "only her two hands visible"
     }
    ],
-   "action_en": "the flat rubber SOLE of one big old brown work boot fills the picture, heel block and tread bars facing the viewer, no laces visible; thick orange thread is stitched through the middle of the sole in one big X; the two brown-skinned hands of HEN hold the sole at both sides",
+   "action_en": "memory in warm brown light: the flat rubber sole of one big old brown work boot fills the picture, heel block and tread bars facing the viewer; the two slim tan hands of a teenage girl with bare wrists sew it, her left hand holds the sole, her right hand pulls a needle with thick orange thread through it; the orange stitches form one big X in the middle of the sole",
    "background_en": "plain soft warm brown blur",
    "technique": null,
    "dialogue": [
@@ -429,17 +457,17 @@
     {
      "who": "khoi",
      "type": "say",
-     "text": "Vá kiểu gì ra chữ X vậy em?",
-     "x": 30,
+     "text": "Hến, vá gì mà ra chữ X vậy em?",
+     "x": 82,
      "y": 14,
      "off": true
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Cho dễ tìm. Thấy dấu chữ X là em biết anh đi đâu.",
-     "x": 80,
-     "y": 88
+     "text": "Cho dễ tìm anh. Thấy chữ X là biết anh đi đâu.",
+     "x": 50,
+     "y": 93
     }
    ],
    "sfx": [],
@@ -471,8 +499,8 @@
      "who": "hen",
      "type": "inner",
      "text": "Dấu chữ X này… là giày của anh Khơi!",
-     "x": 50,
-     "y": 88
+     "x": 52,
+     "y": 8
     }
    ],
    "sfx": [],
@@ -511,8 +539,9 @@
      "who": "hen",
      "type": "inner",
      "text": "Dấu còn mới. Mà đi thẳng ra ngoài Vạch Đỏ!",
-     "x": 38,
-     "y": 92
+     "x": 70,
+     "y": 36,
+     "than": 64
     }
    ],
    "sfx": [],
@@ -544,8 +573,8 @@
      "who": "hen",
      "type": "inner",
      "text": "Gót giày kéo lê một vệt dài. Anh đau chân hả?",
-     "x": 50,
-     "y": 10
+     "x": 40,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -569,7 +598,7 @@
      "expression": "solemn, tired, eyes lowered"
     }
    ],
-   "action_en": "DEN stands behind the big conch shell and bends over it, head bowed, eyes lowered, both hands resting on top of the shell, right after blowing it; he is the only person in the picture",
+   "action_en": "DEN stands behind the giant spiral conch shell, which is bigger than a man and set into the black rock; he leans over its top and hugs it with both arms, cheeks puffed, eyes squeezed shut, his mouth hidden behind the upper edge of the shell, blowing with his whole body; pale circular sound waves spread from the wide opening of the shell; only one person in the picture",
    "background_en": "the foot of a bright white stone lighthouse on black rock at night, a giant spiral conch shell as big as a room set into the bedrock",
    "technique": null,
    "dialogue": [
@@ -592,8 +621,8 @@
     {
      "text": "TÙ… TÙ…",
      "size": "L",
-     "x": 70,
-     "y": 5,
+     "x": 31,
+     "y": 25,
      "rotate": -6
     }
    ],
@@ -617,7 +646,7 @@
      "expression": "frozen, not moving"
     }
    ],
-   "action_en": "HEN kneels alone in the foreground, seen from behind; far away a row of very small villagers seen from behind walks AWAY from the viewer toward a tiny glowing lighthouse on the horizon, tiny orange lanterns in their hands",
+   "action_en": "HEN kneels alone in the foreground on dry dark mud, seen from behind, her lantern beside her; far away many tiny orange lantern lights move away from her across the mud toward a rocky island on the horizon, a slim white lighthouse glowing on the cliff of the island",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
@@ -694,13 +723,21 @@
    "action_en": "HEN dives low to the right at full speed, body stretched almost flat over the mud, both boots splashing brown mud behind her, just under a thick wooden ship mast that cracks and breaks diagonally above her; wood splinters fly",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đất rung, cột buồm tàu đắm gãy đổ. Hến chui lọt qua.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "RẮC!",
      "size": "L",
-     "x": 30,
-     "y": 20,
+     "x": 20,
+     "y": 22,
      "rotate": -14
     }
    ],
@@ -757,8 +794,8 @@
     {
      "text": "ÀO!",
      "size": "L",
-     "x": 50,
-     "y": 84,
+     "x": 76,
+     "y": 92,
      "rotate": -6
     }
    ],
@@ -796,15 +833,17 @@
      "who": "muc",
      "type": "say",
      "text": "Không dạy chạy thì dạy em nhảy vậy đi chị!",
-     "x": 65,
-     "y": 10
+     "x": 78,
+     "y": 42,
+     "than": 70
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Im. Cho chị thở cái đã.",
-     "x": 22,
-     "y": 33
+     "x": 52,
+     "y": 61,
+     "than": 30
     }
    ],
    "sfx": [],
@@ -841,23 +880,25 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nhà Hến, gần sáng. Từ ngày Khơi mất, sáng nào ông Đèn cũng đem cháo qua.",
+     "text": "Nhà Hến, gần sáng. Sáng nào ông Đèn cũng đem cháo qua.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Lạ ghê. Đêm nào con về, đèn cũng đầy dầu. Ông châm hả?",
-     "x": 74,
-     "y": 79
+     "text": "Đèn của con đốt hoài mà đêm nào cũng đầy dầu. Ông châm hả?",
+     "x": 35,
+     "y": 56,
+     "than": 29
     },
     {
      "who": "den",
      "type": "say",
      "text": "Hả? Ừ… Ăn cháo đi con, nguội bây giờ.",
-     "x": 28,
-     "y": 92
+     "x": 77,
+     "y": 71,
+     "than": 73
     }
    ],
    "sfx": [],
@@ -900,7 +941,7 @@
    "shot": "straight top-down close-up of a table",
    "group_with": null,
    "cast": [],
-   "action_en": "a big letter X drawn with clear water on a dark wooden table, two crossing trails of transparent water with droplets; the right hand of a tan-skinned young woman in a cream linen sleeve, index finger touching the X; the edge of a white bowl at the top left",
+   "action_en": "a big wet shiny letter X freshly smeared with water on a dark wooden table, two thick crossing strokes; the right hand of a tan-skinned young woman in a cream linen sleeve, her index finger still at the end of one stroke; the edge of a white bowl at the top left",
    "background_en": "dark wooden table top",
    "technique": null,
    "dialogue": [

@@ -1,7 +1,7 @@
 # Vẽ bằng Anima, model chuyên truyện tranh 2B, trên máy Mac. Không nhận ảnh mẫu nhân vật: tả bằng chữ, hoặc đưa "anh" để tô lại một tranh có sẵn.
 # Đọc từng dòng JSON từ stdin: out, prompt; tuỳ chọn am (điều không muốn, chỉ có tác dụng khi cfg > 1), rong, cao, hat, buoc, cfg, may (er_sde: màu phẳng, viền sắc | euler | euler_a: viền mảnh, tô mềm), anh (tranh nền), manh (0..1, mạnh thì đổi nhiều).
 # KIEU=turbo (mặc định, nhanh) | aesthetic (chậm gấp sáu; đã xoá khỏi máy 24/12/2026 cho nhẹ ổ, cần thì tải lại vào .may-ve/anima-aesthetic). RA=<thư mục> để vẽ ra chỗ khác.
-import gc, json, os, sys, time
+import gc, glob, json, os, sys, time
 from pathlib import Path
 import mlx.core as mx
 import numpy as np
@@ -86,6 +86,11 @@ for v in viec:
         x = may.step(i, x, u, x - g * u)
         mx.eval(x)
     dinh = mx.get_peak_memory(); mx.clear_cache(); mx.reset_peak_memory()
+    # Nhả phần vẽ (2,4 GB) trước khi giải mã: load_weights gắn lại mảng lười, tấm sau đọc lại từ đĩa mất khoảng 1 giây. Đỉnh bộ nhớ 4,9 → 3,4 GB, máy 16 GB khỏi căng sau mỗi tấm
+    m.transformer.load_weights([w for f in glob.glob(f".may-ve/anima-{KIEU}/transformer/*.safetensors") for w in mx.load(f).items()])
+    ve = None
+    gc.collect()
+    mx.clear_cache()
     a = VAEUtil.decode(m.vae, x.astype(ModelConfig.precision), O)
     a = np.array(mx.clip(a[0].astype(mx.float32) * 0.5 + 0.5, 0, 1))
     a = a[:, 0] if a.ndim == 4 else a
