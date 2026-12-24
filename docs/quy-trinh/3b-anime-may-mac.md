@@ -8,7 +8,7 @@
 
 `PY=.may-ve/venv/bin/python`, `X=tools/ve-anh/xuong`, chương 3 làm ví dụ. Kịch bản mới để ở `.may-ve/ve-lai/kich-ban/ch03.json` tới khi đủ tranh.
 
-1. `BAC=10 python3 $X/ra-hang.py 3` bỏ việc vào hàng vẽ (`hang-ve.sh`), tranh ra `.may-ve/ve-lai/an03/ch03-XX-h7.png`. Khoảng 72 giây một khung.
+1. Soát lời tả trước khi vẽ, rẻ hơn vẽ lại: workflow `$X/soat-loi-ta.js`, `args: {goc, nhom:[[3,4],[5,6]]}`, mỗi nhóm một agent; đọc lại rồi chép chỗ sửa vào `ta-anh.json`. Sau đó `BAC=10 python3 $X/ra-hang.py 3` bỏ việc vào hàng vẽ (`hang-ve.sh`), tranh ra `.may-ve/ve-lai/an03/ch03-XX-h7.png`. Khoảng 72 giây một khung.
 2. `$PY $X/the.py 3` làm thẻ soát: tranh có lưới phần trăm, dưới là cảnh và thoại, để ở `.may-ve/ve-lai/the/ch03/`. Xem nhanh cả chương: `$PY $X/luoi.py 7 ".may-ve/ve-lai/an03/*.png"` ra `.may-ve/xem.jpg`.
 3. Giao một agent soát thẻ theo mục dưới (workflow `$X/soat-anh.js`, `args: {goc, ch:[{n:3}]}`), rồi `python3 $X/nhan.py <tệp kết quả>` ghi lời tả mới và in dòng bong bóng.
 4. Vẽ lại khung hỏng bằng **hạt mới** (tệp đã có thì máy bỏ qua): `BAC=09 python3 $X/ra-hang.py 3 05=22,33 11=22`. Hai hạt là đủ, sai cả hai thì đổi lời tả hoặc góc máy, đừng thử hạt thứ năm.
@@ -65,6 +65,11 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 13. Chạy thoát thân: `running, sprinting, leaning forward, speed lines, terrified, screaming, wide open mouth, wide eyes, sweat`, bỏ `holding lantern` (cầm đèn là mặt tỉnh bơ, đi thong thả).
 14. Vỏ ốc khổng lồ: `giant white spiral conch shell, bigger than a house, embedded in the black rock`. Cháo: `shallow white bowl of smooth creamy white soup with chopped green onions`. Đồng hồ chỉ ghi cho người đeo, thẻ `wristwatch` hay lây sang người đứng cạnh.
 15. Trẻ con luôn `long pants`. Anh em ruột ghi `siblings` và chừa khoảng cách, không thì ra đôi tình nhân.
+16. Xuồng buồm: `small open wooden sailboat with a flat bottom and a patched yellow and orange triangular sail` (xuồng Kình: `large open wooden sailboat with a dark navy sail`). Đừng viết `sled`, `raft`, `tracks`: máy vẽ ra ván trượt, bè, đường ray. Khung nào có xuồng cũng phải có thẻ `dried seabed, dark wet mud ground` ở câu đầu và câu cuối `The sailboat slides fast over smooth dark mud ground, mud spraying behind.` (đậu thì `The sailboat stands on dark muddy ground.`), không thì máy vẽ nước.
+17. Hai người trong một khung hay lây áo quần của nhau. Cho hai người mặc giống nhau ở món dễ lây (Hến và Tép đều `loose baggy brown pants, black boots`), chỉ ghi khác nhau ở áo khoác, khăn, tóc. Khăn chỉ nhắc một lần, trong phần tả Hến; viết thêm `scarf flying` ở câu cuối là cả hai cùng quàng khăn.
+18. Đồ to tả đứng trước mặt nhân vật (`a boat in front of her`) ra đồ chơi. Muốn đồ to thì cho nó thành nền: `behind the side of a big wooden boat hull`, hoặc bỏ hẳn.
+19. Trong nhà ghi `indoors, …, brown plank walls` ngay câu đầu; đêm ngoài trời ghi `dark teal night sky background`. Thiếu là nền trắng trơn.
+20. Cùng một cảnh mà hai khung liền nhau thì chép y câu tả áo quần, da (`light skin`), vật nền từ khung trước.
 
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.
