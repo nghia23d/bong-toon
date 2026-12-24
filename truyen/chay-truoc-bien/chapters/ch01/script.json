@@ -146,14 +146,14 @@
      "type": "say",
      "text": "Chị Hến! Em trốn theo chị xuống đây nè! Dạy em chạy đi!",
      "x": 75,
-     "y": 26
+     "y": 12
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Không dạy đâu. Chị chạy một mình quen rồi.",
-     "x": 31,
-     "y": 56
+     "x": 30,
+     "y": 54
     }
    ],
    "sfx": [],
@@ -318,7 +318,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nghe tù và lần hai, từ Vạch chạy về là vừa kịp. Đi xa hơn là trễ.",
+     "text": "Đứng ở Vạch Đỏ nghe tù và lần hai thì chạy về vừa kịp. Đi xa hơn là trễ.",
      "x": 50,
      "y": 2
     },
@@ -618,7 +618,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tù và lần hai: ba mươi phút nữa nước lên!",
+     "text": "Tù và ốc kêu lần hai: ba mươi phút nữa nước lên!",
      "x": 50,
      "y": 98
     }
@@ -659,7 +659,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ai cũng xách đèn chạy về. Hến còn quỳ nhìn dấu giày thêm sáu phút.",
+     "text": "Dân đảo về hết, còn hàng đèn dẫn lối. Hến vẫn quỳ nhìn dấu giày thêm sáu phút.",
      "x": 50,
      "y": 2
     }
@@ -694,15 +694,15 @@
      "type": "inner",
      "text": "Chết rồi, trễ rồi!",
      "x": 50,
-     "y": 92
+     "y": 93
     }
    ],
    "sfx": [
     {
      "text": "RẦM",
      "size": "L",
-     "x": 72,
-     "y": 16,
+     "x": 24,
+     "y": 14,
      "rotate": 8
     }
    ],
@@ -733,7 +733,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đất rung, cột buồm tàu đắm gãy đổ. Hến chui lọt qua.",
+     "text": "Đất rung, cột buồm tàu đắm đổ xuống. Hến kịp chui qua bên dưới.",
      "x": 50,
      "y": 2
     }
@@ -742,8 +742,8 @@
     {
      "text": "RẮC!",
      "size": "L",
-     "x": 76,
-     "y": 15,
+     "x": 24,
+     "y": 33,
      "rotate": -14
     }
    ],
@@ -778,6 +778,39 @@
    "image": "20"
   },
   {
+   "id": "ch01-p20b",
+   "mood": "A",
+   "place": "ben",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "low angle, looking up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "muc",
+     "version": "default",
+     "position": "fg",
+     "expression": "shouting, scared"
+    }
+   ],
+   "action_en": "MUC leans over the edge of the high stone harbour wall, shouts and throws a thick rope down to HEN",
+   "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "muc",
+     "type": "shout",
+     "text": "Chị Hến! Nắm dây nè!",
+     "x": 52,
+     "y": 57
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "20b"
+  },
+  {
    "id": "ch01-p21",
    "mood": "A",
    "place": "ben",
@@ -795,22 +828,13 @@
    "action_en": "HEN leaps with one arm stretched up and grabs a thick hanging rope at the stone harbour wall while foaming water explodes under her boots",
    "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
    "technique": null,
-   "dialogue": [
-    {
-     "who": "muc",
-     "type": "say",
-     "off": true,
-     "text": "Chị Hến! Nắm dây nè!",
-     "x": 74,
-     "y": 8
-    }
-   ],
+   "dialogue": [],
    "sfx": [
     {
      "text": "ÀO!",
      "size": "L",
-     "x": 76,
-     "y": 92,
+     "x": 74,
+     "y": 90,
      "rotate": -6
     }
    ],
@@ -848,17 +872,15 @@
      "who": "muc",
      "type": "say",
      "text": "Không dạy chạy thì dạy em đu dây vậy đi chị!",
-     "x": 78,
-     "y": 42,
-     "than": 70
+     "x": 72,
+     "y": 11
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Im. Cho chị thở cái đã.",
-     "x": 52,
-     "y": 61,
-     "than": 30
+     "x": 30,
+     "y": 52
     }
    ],
    "sfx": [],
@@ -904,14 +926,14 @@
      "type": "say",
      "text": "Đèn của con đốt hoài mà đêm nào cũng đầy dầu. Ông châm hả?",
      "x": 27,
-     "y": 58
+     "y": 60
     },
     {
      "who": "den",
      "type": "say",
      "text": "Hả? Ừ… Ăn cháo đi con, nguội bây giờ.",
-     "x": 76,
-     "y": 71
+     "x": 74,
+     "y": 72
     }
    ],
    "sfx": [],
