@@ -6,13 +6,16 @@ T3=np.ones((3,3),np.uint8)
 def u(m,s): return cv2.GaussianBlur(m,(0,0),max(.4,s))
 def cung(m,s,ng=.5,mem=6.): return np.clip((u(m,s)-ng)*mem+.5,0,1)
 def doi(m,dx,dy): return cv2.warpAffine(m,np.float32([[1,0,dx],[0,1,dy]]),(m.shape[1],m.shape[0]),borderMode=cv2.BORDER_REPLICATE)
-def de(L,trai,hat):
+def de(L,trai,hat,ho=True):
+    """ho: để hở dải bùn giữa mũi và gót (gót ủng cao không in phần giữa) cho ra dấu ủng, không ra chiếc dép"""
     le=int(L*.12); M=[cv2.copyMakeBorder(i,le,le,le,le,cv2.BORDER_CONSTANT,value=0).astype(np.float32)/255 for i in dg.de(L,trai)]
     h,w=M[0].shape; r=np.random.default_rng(hat)
     n=lambda sc,am: cv2.resize(r.standard_normal((max(3,int(h/sc)),max(3,int(w/sc)))).astype(np.float32),(w,h),interpolation=cv2.INTER_CUBIC)*am
     yy,xx=np.mgrid[0:h,0:w].astype(np.float32); X=xx+n(L*.16,L*.0055)+n(L*.045,L*.0028); Y=yy+n(L*.16,L*.0055)+n(L*.045,L*.0028)
     D,G,K,Xx=[cv2.remap(m,X,Y,cv2.INTER_LINEAR) for m in M]
-    mo=np.clip(.62+n(L*.13,.55),0,1); return D,G*mo,K,Xx  # gai chỗ rõ chỗ mờ, như bùn thật
+    mo=np.clip(.62+n(L*.13,.55),0,1)
+    if ho: yk=(Y-le)/L-.025*np.sin((X-w*.5)/w*6); hr=np.clip((.036-np.abs(yk-.600))*L/5,0,1); D=D*(1-hr); K=K*0; D=np.clip((cv2.GaussianBlur(D,(0,0),L*.014)-.5)*L*.04+.5,0,1); Xx=Xx*D
+    return D,G*mo*(D>.5),K,Xx  # gai chỗ rõ chỗ mờ, như bùn thật
 def in_dau(a,dau=(),keo=(),sang=(-.62,-.62),hat=7,nuoc=False,mau_sang=(178,214,250),SS=2,do=1.0,toi=.70):
     H,W=a.shape[:2]; h,w=H*SS,W*SS; o=cv2.resize(a,(w,h),interpolation=cv2.INTER_CUBIC).astype(np.float32); sg=np.array(sang,np.float32); sg/=np.hypot(*sg)
     Ms=np.array(mau_sang,np.float32); Bd=np.array([.66,.50,.52],np.float32) # bóng ngả tím

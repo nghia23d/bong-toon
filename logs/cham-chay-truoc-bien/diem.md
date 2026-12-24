@@ -144,5 +144,9 @@ Chương 2 (29 khung), cùng cách chấm:
 | Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
 | --- | --- | --- | --- |
 | 1 | 7,5 / 7,5 / 6 / 8 | 7,5 / 8 / 7 / 8 | 8,0 / 7,4 |
+| 2 | 8,5 / 8,5 / 7 / 8,5 | 7,5 / 8 / 7,5 / 8,5 | 8,6 / 7,9 |
+| 3 | 8 / 8 / 6,5 / 8,5 | 8 / 8 / 7,5 / 8,5 | 8,5 / 7,8 |
 
 - Vòng 1: cả hai kể lại đúng. Chê: Hến trong hồi ức ba năm trước vẽ như 8 đến 10 tuổi (phải 15), Khơi đứng tạo dáng giữa bão, sau lưng Kình là phố có đèn đường, ủng và đồng hồ đổi màu, mặt tỉnh lúc rơi xuống hầm.
+- Vòng 2 đã sửa: dấu giày tách mũi và gót cho ra dấu ủng, bỏ cây đèn dính hông Hến, lính canh không còn nắm tay, câu dẫn hồi ức chuyển sang đúng khung Hến 15 tuổi.
+- Vòng 3: cả hai kể lại đúng, chữ và móc cuối chương từ 8 trở lên. Chê nặng nhất là Khơi ở khung 20 (da ngăm, quần đen) khác khung 21, tù và ở khung 10 khác khung 09. Đã sửa cả hai sau vòng này: đổi màu da và quần cho trùng, vẽ lại vỏ ốc dựng đứng. Chấm lại cùng cả bộ.
