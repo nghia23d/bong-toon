@@ -2,15 +2,18 @@
 // lấy ở trường "anime" trong characters/<id>/bible.json: dem (girl | boy), goi (cách gọi thay tên, đừng đưa tên vào vì máy vẽ luôn chữ), dau (mặt, tóc), tren, duoi (quần áo nửa trên, nửa dưới theo phiên bản).
 // In mỗi khung một dòng JSON. Khung không người: tô lại tranh cũ nếu có (manh 0.6), không thì vẽ mới.
 // TRUYEN=<slug> node tools/ve-anh/tao-prompt-anime.mjs <chương> [khung khung…, tên ảnh 04 hoặc số thứ tự p4] > .may-ve/viec/<tên>.anime-turbo.jsonl
+// KB=<thư mục có chNN.json>: đọc kịch bản mới để riêng (đang vẽ lại cả truyện thì script.json giữ bản khớp với ảnh đang đăng).
 // HAT="7 22" vẽ mấy bản để chọn (tên file thêm -h7), RA=<thư mục> vẽ ra chỗ khác. Lời nhắc sửa tay cho một khung: trường "anime" của khung trong script.json (thay câu hành động).
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { BIBLE, R } from './khoi.mjs';
 const n = +process.argv[2], pad = (x) => String(x).padStart(2, '0'), goc = R === '.' ? '' : R + '/', dir = `${goc}chapters/ch${pad(n)}`;
-const S = JSON.parse(readFileSync(`${dir}/script.json`, 'utf8')), W = JSON.parse(readFileSync(`${goc}world.json`, 'utf8')).anime || {};
+const S = JSON.parse(readFileSync(process.env.KB ? `${process.env.KB}/ch${pad(n)}.json` : `${dir}/script.json`, 'utf8')), W = JSON.parse(readFileSync(`${goc}world.json`, 'utf8')).anime || {};
 const chon = process.argv.slice(3), HAT = (process.env.HAT || String(W.hat || 7)).split(/\s+/).map(Number), RA = process.env.RA;
-const DAU = W.dau || 'masterpiece, best quality, score_7, safe, year 2025, newest, highres, official art, manhwa style webtoon illustration, thin delicate lineart, soft smooth shading, soft gradient colors, gentle rim light, beautiful detailed eyes';
-const NET = W.net || ''; // phong cách phải nằm ĐẦU câu (DAU): để cuối câu thì nét dày, tô gạch như truyện Mỹ (thử 24/12/2026)
+const DAU = process.env.DAU || W.dau || 'masterpiece, best quality, score_9, score_8, safe, newest, highres, absurdres, official art, key visual, game cg, thin lineart, soft shading, smooth gradients, detailed eyes, shiny hair, colorful, bright, soft light on face';
+// Tả bằng THẺ ngắn (kiểu Danbooru), chỉ câu hành động là câu thường: cùng nội dung mà tả bằng câu dài thì người đứng đơ, mặt ra truyện Mỹ (thử 24/12/2026).
+// Ánh sáng và nơi chốn đổi sang thẻ theo bảng "sang", "nen" trong world.json → anime: [đoạn chữ có trong scene_tint / background_en, thẻ]; không khớp dòng nào thì dùng nguyên câu.
+const the1 = (bang, t) => (bang || []).find(([k]) => t.includes(k))?.[1] || t.replace(/\.$/, '');
 const SO = ['no humans', '1', '2', '3', '4', '5'];
 const stem = (p) => p.image || pad(S.panels.indexOf(p) + 1);
 const goiTen = (t) => Object.keys(BIBLE).reduce((s, id) => { const a = BIBLE[id].anime; if (!a) return s; const k = id.toUpperCase(); return s.replace(new RegExp(`(^|[.!?] )${k}\\b`, 'g'), (_, d) => d + a.goi[0].toUpperCase() + a.goi.slice(1)).replace(new RegExp(`\\b${k}\\b`, 'g'), a.goi); }, t);
@@ -23,18 +26,19 @@ const khuon = (p) => { const t = p.shot.toLowerCase(), h = p.action_en.toLowerCa
   else if (/medium|two-shot/.test(t)) { can = /\b(run|jump|leap|climb|kneel|lies|lying|crouch|hang|swing|fall|walk|kick|feet|legs?|boots?|sled)/.test(h); the.push(can ? 'cowboy shot' : 'upper body'); }
   if (/low angle|from below/.test(t)) the.push('from below'); if (/high angle|from above/.test(t)) the.push('from above');
   if (/behind|back view/.test(t)) the.push('from behind'); if (/side/.test(t)) the.push('from side'); if (/dynamic|action/.test(t)) the.push('dynamic angle'); return [the.join(', '), can, vat]; };
-const nguoi = (c, can, nhieu) => { const a = BIBLE[c.id]?.anime; if (!a) return ''; const bo = (o) => (typeof o === 'string' ? o : o[c.version] || o.default), dau = a.rieng?.[c.version] || a.dau;
-  const o = c.position === 'bg' ? 'In the background' : nhieu && c.position === 'fg' ? 'In the foreground' : '';
-  return `${o ? o + ', ' + a.goi : a.goi[0].toUpperCase() + a.goi.slice(1)}: ${dau}, wearing ${bo(a.tren)}${can ? ', ' + bo(a.duoi) : ''}${c.expression && c.expression !== '-' ? `, ${goiTen(c.expression).replace(/\.$/, '')}` : ''}.`; };
+const nguoi = (c, can, nhieu, phan) => { const a = BIBLE[c.id]?.anime; if (!a) return ''; const bo = (o) => (typeof o === 'string' ? o : o[c.version] || o.default), dau = a.rieng?.[c.version] || a.dau;
+  const o = c.position === 'bg' ? ' in the background' : nhieu && c.position === 'fg' ? ' in the foreground' : '';
+  if (phan) return `Hand focus, head out of frame, ${bo(a.tren)}, ${c.expression}.`; // chỉ thấy bàn tay, bàn chân: đừng tả mặt tóc, máy sẽ vẽ cả người
+  return `${nhieu || o ? `${a.goi[0].toUpperCase() + a.goi.slice(1)}${o}: ` : ''}${dau}, ${bo(a.tren)}${can ? ', ' + bo(a.duoi) : ''}${c.expression && c.expression !== '-' ? `, ${goiTen(c.expression).replace(/\.$/, '')}` : ''}.`; };
 for (const p of S.panels) {
   if (p.reuse || (chon.length && !chon.includes(stem(p)) && !chon.includes('p' + (S.panels.indexOf(p) + 1)))) continue;
   const [the, can, vat] = khuon(p), cu = resolve(`${dir}/out/${stem(p)}.png`), dem = { girl: 0, boy: 0 };
   for (const c of p.cast) dem[BIBLE[c.id]?.anime?.dem || 'boy']++;
   const phan = p.cast.length === 1 && /\bonly (her|his)\b/.test(p.cast[0].expression || ''); // chỉ thấy một phần người
   const conNguoi = !p.cast.length && !/no (people|person|humans)|no people visible/i.test(p.action_en) && /\b(man|men|woman|women|girl|boy|people|villagers?|hands?|crowd|children|feet|faces?|heads?)\b/i.test(p.action_en); // vắng nhân vật chính mà vẫn có dân làng, bàn tay
-  const so = p.cast.length ? [...['girl', 'boy'].filter((g) => dem[g]).map((g) => SO[dem[g]] + g + (dem[g] > 1 ? 's' : '')), ...(p.cast.length === 1 ? ['solo'] : [])].join(', ') : conNguoi ? (/hand|feet|foot/i.test(p.shot) ? 'close-up' : 'multiple people') : 'no humans, scenery';
+  const so = phan ? 'solo focus, hands' : p.cast.length ? [...['girl', 'boy'].filter((g) => dem[g]).map((g) => SO[dem[g]] + g + (dem[g] > 1 ? 's' : '')), ...(p.cast.length === 1 ? ['solo'] : [])].join(', ') : conNguoi ? (/hand|feet|foot/i.test(p.shot) ? 'close-up' : 'multiple people') : 'no humans, scenery';
   const nen = !p.cast.length && existsSync(cu) && !p.anime;
-  const prompt = [`${DAU}, ${so}${the ? ', ' + the : ''}.`, `${p.shot[0].toUpperCase() + p.shot.slice(1)}.`, ...p.cast.map((c) => nguoi(c, can && !phan, p.cast.length > 1)),
-    `${goiTen(p.anime || p.action_en).replace(/^./, (x) => x.toUpperCase()).replace(/\.$/, '')}.`, phan ? 'The face is out of frame.' : '', `Background: ${p.background_en.replace(/\.$/, '')}.`, `Light: ${p.scene_tint}.`, NET].filter(Boolean).join(' ');
+  const prompt = [`${DAU}, ${so}${the ? ', ' + the : ''}, ${the1(W.sang, p.scene_tint)}, ${the1(W.nen, p.background_en)}.`, ...p.cast.map((c) => nguoi(c, can, p.cast.length > 1, phan)),
+    `${goiTen(p.anime || p.action_en).replace(/^./, (x) => x.toUpperCase()).replace(/\.$/, '')}.`].filter(Boolean).join(' ');
   for (const hat of HAT) console.log(JSON.stringify({ out: RA ? `${resolve(RA)}/ch${pad(n)}-${stem(p)}-h${hat}.png` : cu, prompt, rong: 832, cao: 1248, hat, ...(nen ? { anh: cu, manh: 0.6 } : {}) }));
 }

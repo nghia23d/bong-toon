@@ -106,3 +106,18 @@ Bảy người đọc lạ (Sonnet), mỗi người hai chương liền nhau, c�
 - Từng chương, dễ hiểu bản cũ → lần 1: 7→8, 7→7,5, 7→7,5, 7→7, 7,5→7,5, 6→6,5, 6,5→7, 7→7,5, 7→6,5, 6,5→6, 5,5→6, 6→6, 5,5→7,5, 6,5→7,5.
 - Sau đó sửa thêm 116 câu đúng chỗ người đọc còn khựng (chưa chấm lại; chấm lại cùng lúc với tranh mới).
 - Gần như chương nào cũng bị chê: Hến nhìn như con trai, dân làng giống nhau. Chữ không gỡ được chỗ này, phải vẽ lại.
+
+### Đọc lại sau 116 câu sửa thêm, rồi viết lại lần 3 · 24/12 chiều
+Bảy người đọc lạ mới, tranh vẫn là tranh cũ. Dễ hiểu / thoại / nhân vật đẹp / tranh / muốn đọc tiếp:
+
+| Ch | | Ch | |
+| --- | --- | --- | --- |
+| 1 | 7 / 7,5 / 6,5 / 7 / 8 | 8 | 7,5 / 8 / 6,5 / 7,5 / 8,5 |
+| 2 | 6 / 7,5 / 6,5 / 6,5 / 8 | 9 | 7 / 7,5 / 7 / 7 / 8 |
+| 3 | 7,5 / 8 / 7,5 / 7,5 / 8,5 | 10 | 6,5 / 7 / 7,5 / 7 / 8,5 |
+| 4 | 6,5 / 7,5 / 7,5 / 7 / 8 | 11 | 6,5 / 7 / 6,5 / 6,5 / 7,5 |
+| 5 | 7,5 / 7,5 / 7,5 / 8 / 8,5 | 12 | 6,5 / 8 / 7 / 7 / 8 |
+| 6 | 7 / 7,5 / 7,5 / 8 / 8,5 | 13 | 7 / 7,5 / 7 / 6 / 8 |
+| 7 | 6,5 / 7,5 / 6,5 / 7,5 / 8 | 14 | 8 / 8 / 6 / 6 / 6 |
+
+- Chữ sửa mãi trên tranh cũ không lên nữa, vì chỗ khó hiểu nằm ở tranh. Bản viết lại lần 3 (303 chỗ, trong đó 89 lời tả tranh) để riêng ở `.may-ve/ve-lai/kich-ban/`, lên web cùng lúc với tranh mới của từng chương.

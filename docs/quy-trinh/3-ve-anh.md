@@ -50,8 +50,11 @@ nohup caffeinate -is bash tools/ve-anh/hang-ve.sh >> .may-ve/ve.log 2>&1 &    # 
   TRUYEN=<slug> RA=.may-ve/ve-lai/ch01 HAT="7 22" node tools/ve-anh/tao-prompt-anime.mjs 1 > .may-ve/viec/10-ch01.anime-turbo.jsonl
   ```
 
+  Đang vẽ lại cả truyện đã đăng: để kịch bản mới ở `.may-ve/ve-lai/kich-ban/chNN.json`, chạy lệnh trên kèm `KB=.may-ve/ve-lai/kich-ban`, duyệt xong chương nào mới chép kịch bản và ảnh chương đó vào cùng lúc. Sửa thẳng `script.json` là chữ trên web lệch với ảnh cũ.
+
   Mỗi người được tả bằng đúng một bộ chữ ở trường `anime` trong `characters/<id>/bible.json` (`goi` cách gọi thay tên, `dau` mặt và tóc, `tren`, `duoi` quần áo theo phiên bản). Máy vẽ không nhìn ảnh mẫu, người giống nhau từ khung này sang khung kia là nhờ bộ chữ đó. Khung khó thì viết riêng lời tả ở trường `anime` của khung trong `script.json`.
 - **Anima, luật rút ra ngày 24/12/2026:**
+  0. **Tả bằng thẻ ngắn kiểu Danbooru** (`1girl, solo, from below, night, harbor, …`), chỉ hành động là một câu thường. Cùng nội dung mà tả bằng câu dài thì người đứng đơ, mặt ra truyện Mỹ. Bộ thẻ nét đẹp nhất đã thử nằm ở `world.json → anime.dau` của Chạy Trước Biển ("official art, key visual, game cg, thin lineart, soft shading, colorful, bright"); ánh sáng, nơi chốn đổi sang thẻ ở `anime.sang`, `anime.nen`. Thêm `cfg 2` với câu cấm không đẹp hơn mà lâu gấp đôi.
   1. Chữ tả nét vẽ đứng **đầu** câu. Để cuối câu thì viền dày, tô gạch chéo như truyện Mỹ.
   2. **Không đưa tên nhân vật** vào lời nhắc, nó viết tên lên tranh.
   3. "wavy" ra tóc xoăn, "ribbon" ra nơ tai thỏ, "huge eyes" hay "big ears" ra trẻ con đầu to. Tả bằng chữ khác.
@@ -59,6 +62,7 @@ nohup caffeinate -is bash tools/ve-anh/hang-ve.sh >> .may-ve/ve.log 2>&1 &    # 
   5. Tô đè lên tranh cũ (`anh` + `manh` 0,6) giữ bố cục nhưng giữ cả nét dày, da tối của tranh cũ: chỉ dùng cho khung không người. Khung có người thì vẽ thẳng từ chữ, rồi đặt lại bong bóng.
   6. Bản turbo không đọc câu cấm (`am`): muốn bỏ thứ gì thì tả thứ thay vào.
   7. Áo quần càng đơn giản càng ít lệch giữa các khung.
+  8. Khung chỉ có bàn tay, bàn chân: ghi `only her two hands visible` ở `expression`, trình tạo sẽ bỏ hết chữ tả mặt, tóc.
 - **klein vẽ cỡ lớn hơn** (1152×1536, khoảng 180 giây) rồi thu nhỏ thì nét mảnh và mặt đẹp hơn hẳn 832×1120.
 
 ### FLUX klein
