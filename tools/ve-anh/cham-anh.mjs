@@ -9,7 +9,9 @@ const RR = R === '.' ? '' : R + '/', dir = `${RR}chapters/ch${pad(n)}`, slug = R
 const S = JSON.parse(readFileSync(`${dir}/script.json`, 'utf8'));
 const ten = (p) => p.image || pad(S.panels.indexOf(p) + 1);
 // Truyện vẽ bằng máy Mac: lời tả thật nằm ở ta-anh.json ("<chương>:<khung>"); ảnh mẫu đồ vật và bối cảnh còn nét cũ nên không đưa vào tờ mẫu.
-const TA = existsSync(`${RR}ta-anh.json`) ? JSON.parse(readFileSync(`${RR}ta-anh.json`, 'utf8')) : null;
+// ghep.json: khung được ghép, sửa tay sau khi vẽ → đề bài đúng với tranh cuối cùng, thắng ta-anh.json.
+const doc = (f) => (existsSync(`${RR}${f}`) ? JSON.parse(readFileSync(`${RR}${f}`, 'utf8')) : null);
+const TA = doc('ta-anh.json') && { ...doc('ta-anh.json'), ...doc('ghep.json') };
 const taCua = (p) => TA?.[`${n}:${ten(p)}`]?.replace(/\{([a-z]+)(?:-([a-z]+))?\}/g, (_, a, v) => a.toUpperCase() + (v ? ` (${v})` : ''));
 const ps = S.panels.filter((p) => !p.reuse && existsSync(`${dir}/out/${ten(p)}.png`) && (!chi.length || chi.includes(ten(p))));
 if (!ps.length) { console.error('Không có khung nào để chấm'); process.exit(1); }
