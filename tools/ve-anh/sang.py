@@ -2,6 +2,7 @@
 # .may-ve/venv/bin/python tools/ve-anh/sang.py <vào.png> <ra.png> [mức]: 1.2 cho cảnh ngày (mặc định), khoảng 0.7 cho cảnh đêm. Chạy một lần mỗi tấm, chạy lại là sáng thêm.
 import sys,cv2,numpy as np
 a=cv2.imread(sys.argv[1]); m=float(sys.argv[3]) if len(sys.argv)>3 else 1.2
+for c in (36,28): a=cv2.bilateralFilter(a,9,c,5)  # bớt vân nhỏ trên đá, gỗ, vải; nét viền đậm vẫn sắc (chủ web dặn giảm texture, 24/12/2026)
 L=cv2.cvtColor(a.astype(np.float32)/255,cv2.COLOR_BGR2LAB); l=L[...,0]
 x=np.array([0,12,30,50,65,78,90,100],float); y=x+m*np.array([0,.5,4,10,13,11,5,0]); L[...,0]=np.interp(l,x,y).astype(np.float32)
 L[...,1:]*=1+0.06*m

@@ -78,6 +78,8 @@ nohup caffeinate -is bash tools/ve-anh/hang-ve.sh >> .may-ve/ve.log 2>&1 &    # 
   13. **Bộ lấy mẫu quyết định nét, thẻ chữ gần như không.** `er_sde` (mặc định) cho viền đen dày, bóng gắt, chủ web chê "chưa chuẩn". `euler_a` cho nét mảnh, mềm, đúng anime Nhật: ghi `"may":"euler_a"` ở `world.json → anime.may`.
   14. **Ba bộ thẻ nét theo ánh sáng** trong `world.json → anime`: `dau` ngoài trời ban ngày, `dem` ban đêm, `trong` trong nhà, trong hang. Để thẻ `airy soft light, pale tones` ở cảnh đêm là trời sáng trưng.
   15. Người lớn tuổi: `handsome elder, slender face, large gentle eyes`, bỏ `wrinkles`, không thì mặt ra người thật. Áo da ra bóng loáng như cao su, ghi `wool coat`.
+  17. **Ít vân, ít nét gạch** (chủ web dặn 24/12/2026): bỏ thẻ `highres, absurdres`, `detailed`, `delicate`, `fine hair strands`; dùng `simple soft shading, smooth clean coloring, smooth surfaces, minimal texture`. `sang.py` làm mịn thêm lần nữa.
+  18. Việc trong hàng vẽ nên gộp từ 20 ảnh trở lên một file, đỡ nạp model nhiều lần.
   16. Bản duyệt chân dung chưa đủ: vẽ thử hai ba khung toàn thân, cảnh đêm, hai người rồi mới chạy cả chương.
 - **klein vẽ cỡ lớn hơn** (1152×1536, khoảng 180 giây) rồi thu nhỏ thì nét mảnh và mặt đẹp hơn hẳn 832×1120.
 
