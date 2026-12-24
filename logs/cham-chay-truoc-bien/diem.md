@@ -134,6 +134,7 @@ Dàn nhân vật vẽ lại hết theo nét anime, Hến rõ là con gái. Chư�
 | 5 | 8,5 / 8 / 7 / 8,5 | 8,5 / 8 / 7 / 8,5 | 8,4 / 7,9 |
 | 6 | 8,5 / 8 / 7,5 / 8 | 8,5 / 8 / 7,5 / 8,5 | 8,6 / 7,8 |
 | 7 | 8,5 / 8 / 7,5 / 8 | 8,5 / 8 / 7,5 / 8 | 8,5 / 7,9 |
+| 8 | 8,5 / 8 / 7,5 / 8,5 | 8,5 / 8 / 8 / 8,5 | 8,7 / 8,1 |
 
 - Vòng nào người đọc cũng kể lại đúng chương. Chữ đã qua 8, tranh chưa.
 - Chê lặp lại ở vòng 3 và 4: dấu giày nhìn như miếng đế nổi, cột buồm không thấy đổ, khung nắm dây thiếu Mực nên tưởng Hến tự gọi mình, Hến lúc già lúc như con nít ở khung toàn thân.
@@ -146,7 +147,21 @@ Chương 2 (29 khung), cùng cách chấm:
 | 1 | 7,5 / 7,5 / 6 / 8 | 7,5 / 8 / 7 / 8 | 8,0 / 7,4 |
 | 2 | 8,5 / 8,5 / 7 / 8,5 | 7,5 / 8 / 7,5 / 8,5 | 8,6 / 7,9 |
 | 3 | 8 / 8 / 6,5 / 8,5 | 8 / 8 / 7,5 / 8,5 | 8,5 / 7,8 |
+| 4 | 8,5 / 8 / 7,5 / 8,5 | 8 / 8 / 7 / 8,5 | 8,5 / 7,9 |
 
 - Vòng 1: cả hai kể lại đúng. Chê: Hến trong hồi ức ba năm trước vẽ như 8 đến 10 tuổi (phải 15), Khơi đứng tạo dáng giữa bão, sau lưng Kình là phố có đèn đường, ủng và đồng hồ đổi màu, mặt tỉnh lúc rơi xuống hầm.
 - Vòng 2 đã sửa: dấu giày tách mũi và gót cho ra dấu ủng, bỏ cây đèn dính hông Hến, lính canh không còn nắm tay, câu dẫn hồi ức chuyển sang đúng khung Hến 15 tuổi.
 - Vòng 3: cả hai kể lại đúng, chữ và móc cuối chương từ 8 trở lên. Chê nặng nhất là Khơi ở khung 20 (da ngăm, quần đen) khác khung 21, tù và ở khung 10 khác khung 09. Đã sửa cả hai sau vòng này: đổi màu da và quần cho trùng, vẽ lại vỏ ốc dựng đứng. Chấm lại cùng cả bộ.
+- Vòng 4: cả hai kể lại đúng. Chê tranh ở vài khung lẻ: Mực nằm sấp chân rời, tóc ông Đèn mỗi khung một kiểu, tù và khung 10 khác khung 09, Khơi trông già ở khung 20. Vẽ lại các khung này, đeo găng cho Kình ở chương 1 và bỏ cột đèn đường giữa đáy biển.
+
+Chương 3 (27 khung), cùng cách chấm:
+
+| Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
+| --- | --- | --- | --- |
+| 1 | 7,5 / 8 / 6,5 / 8,5 | 7,5 / 8 / 6,5 / 8,5 | 7,6 / 7,6 |
+| 2 | 7,5 / 8 / 7 / 8,5 | 8 / 8,5 / 7,5 / 8,5 | 8,7 / 8,4 |
+| 3 | 7,5 / 8 / 7 / 8,5 | 8 / 8,5 / 7,5 / 8,5 | 8,8 / 8,3 |
+
+- Vòng nào cả hai cũng kể lại đúng, móc cuối chương được khen nhất.
+- Vòng 1 chê: chuông không treo vào sợi dây Hến cắt, nước biển còn đầy dưới xuồng, tóc Tép đổi màu. Vòng 2 đã sửa, thêm dây vắt qua xà gỗ, cổ áo Tép xanh, tóc chú Bảy bạc.
+- Vòng 3 còn chê: không thấy xuồng thoát khỏi càng cua, người xách đèn không rõ đi vô hay đi ra, hai câu suy luận của Hến gượng. Sau vòng này đã thêm khung 22b (hai đứa chạy khỏi Phố Chìm), thêm câu dẫn nói rõ hướng ngọn đèn, viết lại hai câu, bỏ kẹp sắt che chỗ dao cắt dây và que tua tủa trong xuồng. Chấm lại cùng cả bộ.

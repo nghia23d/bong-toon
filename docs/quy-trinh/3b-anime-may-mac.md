@@ -70,6 +70,8 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 18. Đồ to tả đứng trước mặt nhân vật (`a boat in front of her`) ra đồ chơi. Muốn đồ to thì cho nó thành nền: `behind the side of a big wooden boat hull`, hoặc bỏ hẳn.
 19. Trong nhà ghi `indoors, …, brown plank walls` ngay câu đầu; đêm ngoài trời ghi `dark teal night sky background`. Thiếu là nền trắng trơn.
 20. Cùng một cảnh mà hai khung liền nhau thì chép y câu tả áo quần, da (`light skin`), vật nền từ khung trước.
+21. Khung từ hai người trở lên: bỏ đồng hồ, găng, khuyên tai của riêng một người (máy đeo cho cả hai). Áo Tép luôn ghi đủ `open mustard yellow jacket, teal collar, plain white t-shirt`; thiếu là áo trong ra màu xanh.
+22. Vật quyết định cốt truyện (dây treo chuông, chuông bít hẻm, dấu giày) phải tả nó nối với cái gì, choán bao nhiêu khung. Người đọc lạ trừ điểm ở đúng mấy khung này. Vẽ chưa ra thì phóng to, dán lại bằng mã (`.may-ve/xuong/ch03-va3.py` là ví dụ).
 
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.

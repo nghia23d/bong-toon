@@ -51,6 +51,7 @@ astro.config.mjs               Gắn base path, sitemap (bỏ /404, /tu-truyen, 
 | `origin` | Xuất xứ: `Việt Nam` cho truyện gốc; `Hàn Quốc`, `Trung Quốc`, `Nhật Bản`. |
 | `author`, `art`, `published`, `updated` | Tác giả, ghi chú tranh, ngày ra mắt, ngày cập nhật (`YYYY-MM-DD`, sắp xếp "Mới cập nhật"). |
 | `featured` | `true` = Đề cử ở trang chủ (lấy truyện đầu tiên có cờ này, nên bật ở truyện mới thì tắt ở truyện cũ). |
+| `note` | (tùy chọn) một câu báo cho người đọc, hiện cạnh số chương ở mục "Danh sách chương" của trang truyện (ví dụ đang vẽ lại tranh). Hết việc thì xoá dòng này. |
 | `docThu` | (tùy chọn) số thứ tự khung ở chương 1 dùng cho khối "Đọc thử" trang chủ (khối này tự lấy truyện mới cập nhật nhất không phải Đề cử; trường này chỉ chọn khung): khung đẹp, có đúng một câu thoại dài ở nửa trên. Không ghi thì web tự chọn khung gần giữa chương. |
 | `draft` | `true` = chưa hiện lên web. Chỉ ẩn trang: ảnh trong `public/truyen/<slug>/` vẫn được đẩy lên. |
 | `ra` | `N` = chỉ hiện chương 1..N, cuối chương N báo "đang vẽ". Dùng cho truyện đang vẽ dở. Xem các chương sau N: `DRAFT=1 npm run dev`. |

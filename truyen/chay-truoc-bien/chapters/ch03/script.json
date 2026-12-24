@@ -33,9 +33,8 @@
      "who": "hen",
      "type": "say",
      "text": "Chở tôi qua Vạch Đỏ tìm anh tôi. Nhiêu tiền?",
-     "x": 36,
-     "y": 88,
-     "than": 60
+     "x": 50,
+     "y": 87
     }
    ],
    "sfx": [],
@@ -66,7 +65,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tép — 19 tuổi, lái xe buồm chạy trên bùn",
+     "text": "Tép — 19 tuổi, lái xuồng buồm chạy trên bùn",
      "x": 50,
      "y": 2
     },
@@ -75,7 +74,7 @@
      "type": "shout",
      "text": "Qua Vạch là hết đường về! Bà khùng hả Hến?!",
      "x": 50,
-     "y": 88
+     "y": 86
     }
    ],
    "sfx": [],
@@ -112,24 +111,23 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Tiền xe, tiền chạy đêm, cộng phí chở bà khùng.",
-     "x": 40,
-     "y": 8,
-     "than": 64
+     "text": "Tiền xuồng, tiền chạy đêm, cộng phí chở bà khùng.",
+     "x": 30,
+     "y": 80
     },
     {
      "who": "tep",
      "type": "say",
      "text": "Thêm tiền giữ bí mật nữa nha.",
-     "x": 38,
-     "y": 80
+     "x": 34,
+     "y": 89
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Đủ rồi đó. Đi.",
-     "x": 74,
-     "y": 92
+     "x": 77,
+     "y": 95
     }
    ],
    "sfx": [],
@@ -162,8 +160,8 @@
     {
      "text": "VÙÙÙ",
      "size": "M",
-     "x": 70,
-     "y": 22,
+     "x": 18,
+     "y": 24,
      "rotate": -8
     }
    ],
@@ -200,17 +198,18 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Chỗ có dấu giày bị Kình gác rồi. Mình đón anh Khơi ở đâu?",
-     "x": 40,
-     "y": 8,
-     "than": 70
+     "text": "Chỗ có dấu giày bị Kình canh rồi. Giờ đợi anh Khơi ở đâu?",
+     "x": 54,
+     "y": 9,
+     "than": 32
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Ở Phố Chìm. Ai ra biển cũng phải ngang qua đó.",
-     "x": 68,
-     "y": 88
+     "text": "Phố Chìm. Ai ra biển cũng phải đi ngang đó.",
+     "x": 42,
+     "y": 90,
+     "than": 62
     }
    ],
    "sfx": [],
@@ -234,7 +233,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Phố Chìm, một thị trấn cũ nằm dưới đáy biển.",
+     "text": "Phố Chìm, thị trấn cũ dưới đáy biển. Hai đứa đậu xuồng đầu phố.",
      "x": 50,
      "y": 2
     }
@@ -275,7 +274,8 @@
      "type": "say",
      "text": "Cua khổng lồ đang ngủ đó. Nín thở đi bà…",
      "x": 68,
-     "y": 88
+     "y": 88,
+     "off": true
     }
    ],
    "sfx": [],
@@ -305,22 +305,29 @@
      "expression": "shivering"
     }
    ],
-   "action_en": "HEN and TEP kneel close together behind a low stone wall at the top of the tower and peek down over it; above them hangs a big old dark bronze church bell, plain dull metal",
+   "action_en": "inside the open top of a ruined stone bell tower: a thick wooden beam between two stone arches carries a big old dark bronze church bell; under the bell HEN on the left and TEP on the right kneel close together behind a low stone wall and peek down over it",
    "background_en": "open top of a ruined stone bell tower with stone pillars, dark teal night sky and thick fog all around",
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Hai đứa leo lên gác chuông rình.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "tep",
      "type": "say",
-     "text": "Leo lên tháp chuông rồi. Anh Khơi tới từ hướng nào?",
+     "text": "Anh Khơi mất tích ngoài biển, sao dấu giày lại từ đảo đi ra?",
      "x": 70,
-     "y": 75
+     "y": 76
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Từ bờ đi ra. Dấu giày đi ra biển mà.",
-     "x": 30,
+     "text": "Gặp được là tôi hỏi liền.",
+     "x": 32,
      "y": 91
     }
    ],
@@ -353,22 +360,22 @@
      "who": "tep",
      "type": "say",
      "text": "Chờ lâu ghê. Coi nè, cha tui đẽo chiếc thuyền này đó.",
-     "x": 50,
-     "y": 9
+     "x": 46,
+     "y": 77
     },
     {
      "who": "tep",
      "type": "say",
      "text": "Cha nói trước khi nước ập tới có một luồng gió. Cha gọi là gió nước.",
-     "x": 50,
-     "y": 75
+     "x": 54,
+     "y": 87
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Đón trúng gió đó, xe buồm chạy lẹ hơn nước.",
-     "x": 50,
-     "y": 90
+     "text": "Đón trúng gió đó, xuồng buồm chạy lẹ hơn nước.",
+     "x": 46,
+     "y": 96
     }
    ],
    "sfx": [],
@@ -393,7 +400,7 @@
      "who": "hen",
      "type": "say",
      "text": "Rồi sao?",
-     "x": 30,
+     "x": 24,
      "y": 10,
      "off": true
     },
@@ -401,8 +408,8 @@
      "who": "tep",
      "type": "say",
      "text": "Rồi cha tui chạy thử. Không về nữa.",
-     "x": 66,
-     "y": 88
+     "x": 60,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -458,15 +465,16 @@
      "who": "tep",
      "type": "say",
      "text": "Có người xách đèn kìa!",
-     "x": 36,
-     "y": 9
+     "x": 50,
+     "y": 9,
+     "than": 30
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Đi ra biển hay đi vô bờ?",
-     "x": 66,
-     "y": 90
+     "x": 68,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -503,16 +511,16 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Suỵt! Cúi xuống!",
-     "x": 34,
-     "y": 9
+     "text": "Suỵt! Im coi!",
+     "x": 27,
+     "y": 85
     },
     {
      "who": "tep",
      "type": "say",
      "text": "Đi vô bờ… ngay dưới chân mình nè…",
      "x": 70,
-     "y": 88
+     "y": 94
     }
    ],
    "sfx": [],
@@ -532,13 +540,21 @@
    "action_en": "far below, one lone tall man, only a small black silhouette with long hair tied low at the neck, carries a small orange lantern along an empty foggy cobbled street between ruined houses; the man is small in the picture, his right shoulder hangs lower than his left; nobody else",
    "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ngọn đèn đi từ biển vô đảo, ngược hướng dấu giày anh Khơi.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "CỘP… CỘP…",
      "size": "S",
-     "x": 62,
-     "y": 66,
+     "x": 76,
+     "y": 89,
      "rotate": 0
     }
    ],
@@ -569,9 +585,9 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đi vô bờ thì không phải anh Khơi. Chắc lính canh.",
+     "text": "Dấu giày anh Khơi đi ra biển mà. Người này chắc lính canh thôi.",
      "x": 50,
-     "y": 90
+     "y": 91
     }
    ],
    "sfx": [],
@@ -603,16 +619,16 @@
      "who": "hen",
      "type": "say",
      "text": "Khoan! Trong đá có tiếng rít…",
-     "x": 50,
-     "y": 88
+     "x": 40,
+     "y": 90
     }
    ],
    "sfx": [
     {
      "text": "RÍÍÍT",
      "size": "M",
-     "x": 70,
-     "y": 16,
+     "x": 24,
+     "y": 8,
      "rotate": -10
     }
    ],
@@ -629,16 +645,16 @@
    "shot": "wide dynamic shot",
    "group_with": null,
    "cast": [],
-   "action_en": "a giant column of white water bursts up through the cobbled street and splits it in two, houses cracking apart",
+   "action_en": "a giant column of white water bursts up through the cobbled street right at the foot of a crooked stone bell tower; the wall of the tower cracks from bottom to top and the tower leans to the right, stones falling",
    "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
    "technique": null,
    "dialogue": [
     {
      "who": "tep",
      "type": "yell",
-     "text": "Nước phun lên kìa Hến! Tháp sắp sập, nhảy đi!",
+     "text": "Chưa tới giờ mà nước phun kìa! Tháp sắp sập, nhảy đi!",
      "x": 50,
-     "y": 88,
+     "y": 91,
      "off": true
     }
    ],
@@ -646,8 +662,8 @@
     {
      "text": "ẦM!",
      "size": "L",
-     "x": 30,
-     "y": 20,
+     "x": 24,
+     "y": 22,
      "rotate": -10
     }
    ],
@@ -682,11 +698,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Hai đứa tuột theo mái nhà xuống chỗ đậu xuồng.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "tep",
      "type": "yell",
      "text": "Cái này tính thêm tiền!!!",
-     "x": 70,
-     "y": 88
+     "x": 66,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -710,9 +733,9 @@
     {
      "who": "tep",
      "type": "yell",
-     "text": "Cua dậy hết rồi! Lên xe lẹ!",
+     "text": "Cua dậy hết rồi! Lên xuồng lẹ!",
      "x": 50,
-     "y": 88,
+     "y": 90,
      "off": true
     }
    ],
@@ -721,7 +744,7 @@
      "text": "RẦM RẬP",
      "size": "M",
      "x": 50,
-     "y": 14,
+     "y": 9,
      "rotate": -6
     }
    ],
@@ -738,16 +761,16 @@
    "shot": "low angle, action",
    "group_with": null,
    "cast": [],
-   "action_en": "one giant crab pincer with a smooth hard greenish brown shell reaches in from the right edge of the picture and clamps the back edge of the flat wooden deck of a small wooden sail sled with a patched yellow and orange triangular sail; the sled tilts, splinters fly, muddy water splashes; the whole sled with its mast and its yellow and orange sail is clearly visible; only the pincer is visible, no crab face, no eyes, no teeth, no people, no lamps",
+   "action_en": "a giant dark crab as big as a cow on the right holds the back edge of a small wooden sail sled with a patched yellow and orange triangular sail on the left in one huge raised pincer; the sled tilts, splinters fly, muddy water splashes; the whole sled with its mast and sail and the whole crab are clearly visible",
    "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
    "technique": null,
    "dialogue": [
     {
      "who": "tep",
      "type": "yell",
-     "text": "Buông xe tui ra!!!",
+     "text": "Buông xuồng tui ra!!!",
      "x": 50,
-     "y": 90,
+     "y": 92,
      "off": true
     }
    ],
@@ -756,7 +779,7 @@
      "text": "KẸP! KẸP!",
      "size": "M",
      "x": 26,
-     "y": 20,
+     "y": 13,
      "rotate": -12
     }
    ],
@@ -772,8 +795,15 @@
    "scene_tint": "foggy teal night, pale moonlight",
    "shot": "extreme close-up of one hand",
    "group_with": null,
-   "cast": [],
-   "action_en": "one tan-skinned slender hand of a young woman with a rolled up cream linen sleeve cuts one thick tight rope with a short knife; the rope is tied to an iron ring on a stone wall and goes straight up out of the picture; half of the rope is already cut, thin rope threads snap and fly; only one rope, no bell, no face",
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
+    }
+   ],
+   "action_en": "on the left HEN cuts one thick tight rope with a short knife, the rope is tied to an iron ring on a stone wall beside her; the rope runs up over a wooden beam to a huge dark bronze bell that hangs high above a narrow alley on the right; the rope is half cut, thin threads snap and fly",
    "background_en": "old wet stone wall, dark teal fog",
    "technique": null,
    "dialogue": [
@@ -788,7 +818,7 @@
      "who": "hen",
      "type": "shout",
      "text": "Né ra, Tép! Tôi cắt dây!",
-     "x": 28,
+     "x": 66,
      "y": 90
     }
    ],
@@ -806,16 +836,16 @@
    "shot": "wide shot, eye level",
    "group_with": null,
    "cast": [],
-   "action_en": "a huge dark bronze church bell stands upright on the ground like a tall smooth dome, its closed round top with an iron loop points to the sky, its wide mouth sits flat on the cracked wet cobblestones; a cloud of dust and flying broken stones around it; the bell fills the whole narrow alley between two brick houses like a plug; behind the bell only the tips of four giant greenish brown crab claws stick up, stuck",
+   "action_en": "a huge dark bronze church bell stands upright on the cracked wet cobblestones and fills the whole narrow alley between two brick houses like a plug, a cloud of dust around it; behind the bell two giant dark crabs as big as cows are stuck in the alley, their shells pressed against the bell, their claws raised above it",
    "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
    "technique": null,
    "dialogue": [
     {
      "who": "tep",
      "type": "yell",
-     "text": "Chuông bít hẻm, cua kẹt hết rồi! Về bờ thôi!",
+     "text": "Chuông bít hẻm, cua kẹt hết rồi!",
      "x": 50,
-     "y": 90,
+     "y": 92,
      "off": true
     }
    ],
@@ -824,7 +854,7 @@
      "text": "BOONG!!!",
      "size": "L",
      "x": 50,
-     "y": 18,
+     "y": 9,
      "rotate": -6
     }
    ],
@@ -832,6 +862,45 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "22"
+  },
+  {
+   "id": "ch03-p22b",
+   "mood": "A",
+   "place": "pho-chim",
+   "scene_tint": "foggy teal night, cold dim light",
+   "shot": "medium two-shot, from the front",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "looking back"
+    },
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "fg",
+     "expression": "relieved"
+    }
+   ],
+   "action_en": "HEN and TEP sit in the small sailboat and speed away over the mud; HEN looks back, TEP smiles with relief; the drowned town lies far behind them in fog",
+   "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nghe chuông, con cua giật mình buông xuồng. Hai đứa chạy một mạch khỏi Phố Chìm.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "22b"
   },
   {
    "id": "ch03-p23",
@@ -855,23 +924,30 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chú Bảy — hàng xóm của Hến, gặp trên đường về",
+     "text": "Chú Bảy — hàng xóm, đang lượm đồ sát Vạch Đỏ",
      "x": 50,
      "y": 2
     },
     {
-     "who": "bay",
+     "who": "hen",
      "type": "say",
-     "text": "Ông Đèn mách chú ra sát Vạch, nhiều đồ lắm. Được cả chuông tàu nè!",
-     "x": 45,
-     "y": 75,
-     "than": 32
+     "text": "Chú Bảy! Lên xuồng về luôn đi!",
+     "x": 24,
+     "y": 60,
+     "off": true
     },
     {
      "who": "bay",
      "type": "say",
-     "text": "Hến về trước đi con! Chú lượm thêm chút rồi về.",
-     "x": 50,
+     "text": "Ông Đèn chỉ chú chỗ này, nhiều đồ lắm!",
+     "x": 44,
+     "y": 74
+    },
+    {
+     "who": "bay",
+     "type": "say",
+     "text": "Xuồng chật rồi, tụi con về trước đi! Chú lượm thêm.",
+     "x": 54,
      "y": 91
     }
    ],
@@ -896,16 +972,17 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lát sau, xe Kình chở chú Bảy chạy ngang.",
+     "text": "Lát sau, hai đứa thấy xuồng Kình chở chú Bảy chạy ngang.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "May quá, chú Bảy được chở về.",
+     "text": "May quá, chị Kình chở chú Bảy về rồi.",
      "x": 50,
-     "y": 90
+     "y": 91,
+     "off": true
     }
    ],
    "sfx": [],
@@ -977,15 +1054,15 @@
      "who": "hen",
      "type": "inner",
      "text": "Nước đã lên đâu mà cuốn?",
-     "x": 50,
+     "x": 56,
      "y": 73
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Mình mới thấy chú ngồi trên xe chị Kình mà!",
-     "x": 50,
-     "y": 89
+     "text": "Mình mới thấy chú ngồi trên xuồng chị Kình mà!",
+     "x": 56,
+     "y": 88
     }
    ],
    "sfx": [],

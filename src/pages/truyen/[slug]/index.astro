@@ -47,7 +47,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.t
 
   <section class="sec sec-soft" id="chuong">
     <div class="wrap">
-      <div class="sec-head"><h2>Danh sách chương</h2><p>{n ? `${n} chương, đọc theo thứ tự. Chương đã đọc có dấu tích.` : 'Chương đầu đang được viết và vẽ. Lưu truyện vào tủ để quay lại sau.'}</p></div>
+      <div class="sec-head"><h2>Danh sách chương</h2><p>{n ? `${n} chương, đọc theo thứ tự. Chương đã đọc có dấu tích.${s.note ? ` ${s.note}` : ''}` : 'Chương đầu đang được viết và vẽ. Lưu truyện vào tủ để quay lại sau.'}</p></div>
       {n > 0 && <ChapterList s={s} />}
     </div>
   </section>
