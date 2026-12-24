@@ -1,5 +1,5 @@
 // Lời nhắc cho Anima (ve-anime.py, vẽ trên máy Mac, miễn phí). Anima không nhận ảnh mẫu: người giống nhau từ khung này sang khung kia là nhờ mỗi người luôn được tả bằng đúng một bộ chữ,
-// lấy ở trường "anime" trong characters/<id>/bible.json: dem (girl | boy), goi (cách gọi thay tên, đừng đưa tên vào vì máy vẽ luôn chữ), dau (mặt, tóc), tren, duoi (quần áo nửa trên, nửa dưới theo phiên bản).
+// lấy ở trường "anime" trong characters/<id>/bible.json: dem (girl | boy), goi (cách gọi thay tên, đừng đưa tên vào vì máy vẽ luôn chữ), dau (mặt, tóc), tren, duoi (quần áo nửa trên, nửa dưới theo phiên bản), bo (thẻ nét phải bỏ khi có người này).
 // In mỗi khung một dòng JSON. Khung không người: tô lại tranh cũ nếu có (manh 0.6), không thì vẽ mới.
 // TRUYEN=<slug> node tools/ve-anh/tao-prompt-anime.mjs <chương> [khung khung…, tên ảnh 04 hoặc số thứ tự p4] > .may-ve/viec/<tên>.anime-turbo.jsonl
 // KB=<thư mục có chNN.json>: đọc kịch bản mới để riêng (đang vẽ lại cả truyện thì script.json giữ bản khớp với ảnh đang đăng).
@@ -38,7 +38,8 @@ for (const p of S.panels) {
   const conNguoi = !p.cast.length && !/no (people|person|humans)|no people visible/i.test(p.action_en) && /\b(man|men|woman|women|girl|boy|people|villagers?|hands?|crowd|children|feet|faces?|heads?)\b/i.test(p.action_en); // vắng nhân vật chính mà vẫn có dân làng, bàn tay
   const so = phan ? 'solo focus, hands' : p.cast.length ? [...['girl', 'boy'].filter((g) => dem[g]).map((g) => SO[dem[g]] + g + (dem[g] > 1 ? 's' : '')), ...(p.cast.length === 1 ? ['solo'] : [])].join(', ') : conNguoi ? (/hand|feet|foot/i.test(p.shot) ? 'close-up' : 'multiple people') : 'no humans, scenery';
   const nen = !p.cast.length && existsSync(cu) && !p.anime;
-  const prompt = [`${DAU}, ${so}${the ? ', ' + the : ''}, ${the1(W.sang, p.scene_tint)}, ${the1(W.nen, p.background_en)}.`, ...p.cast.map((c) => nguoi(c, can, p.cast.length > 1, phan)),
+  const bo = new Set(p.cast.flatMap((c) => BIBLE[c.id]?.anime?.bo || [])), net = DAU.split(', ').filter((x) => !bo.has(x)).join(', '); // người đầu trọc, người già: bỏ mấy thẻ nét làm họ mọc tóc, trẻ lại (anime.bo trong bible)
+  const prompt = [`${net}, ${so}${the ? ', ' + the : ''}, ${the1(W.sang, p.scene_tint)}, ${the1(W.nen, p.background_en)}.`, ...p.cast.map((c) => nguoi(c, can, p.cast.length > 1, phan)),
     `${goiTen(p.anime || p.action_en).replace(/^./, (x) => x.toUpperCase()).replace(/\.$/, '')}.`].filter(Boolean).join(' ');
   for (const hat of HAT) console.log(JSON.stringify({ out: RA ? `${resolve(RA)}/ch${pad(n)}-${stem(p)}-h${hat}.png` : cu, prompt, rong: 832, cao: 1248, hat, ...(nen ? { anh: cu, manh: 0.6 } : {}) }));
 }
