@@ -44,7 +44,8 @@ nohup caffeinate -is bash tools/ve-anh/hang-ve.sh >> .may-ve/ve.log 2>&1 &    # 
 
 - Bỏ việc vào `.may-ve/viec/<thứ tự>-<tên>.jsonl`, mỗi dòng một ảnh, `out` ghi đường dẫn tuyệt đối. Tên có `.anime-turbo.` thì vẽ bằng Anima, còn lại là klein. Các trường của mỗi dòng ghi ở đầu `ve-anime.py` và `ve-may.py`.
 - Chỉ vẽ khi không ai chạm máy 5 phút, swap dưới 10 GB, ổ còn trên 12 GB; có người chạm thì trả máy sau tấm đang vẽ. Dừng hẳn: tạo `.may-ve/DUNG`. Vẽ cả lúc có người dùng: `.may-ve/CU-VE`. Đừng nới các mức này, máy 16 GB từng treo vì chúng.
-- **Anima, cách làm một chương** (vẽ ra thư mục mới, chọn xong mới chép đè; không ghi `RA=` là vẽ đè thẳng lên PNG đang dùng):
+- **Vẽ lại cả chương bằng Anima thì theo `3b-anime-may-mac.md`** (lời tả ở `ta-anh.json`, soát, chọn hạt, in thêm, ráp).
+- **Anima, cách làm một chương chưa có `ta-anh.json`** (vẽ ra thư mục mới, chọn xong mới chép đè; không ghi `RA=` là vẽ đè thẳng lên PNG đang dùng):
 
   ```bash
   TRUYEN=<slug> RA=.may-ve/ve-lai/ch01 HAT="7 22" node tools/ve-anh/tao-prompt-anime.mjs 1 > .may-ve/viec/10-ch01.anime-turbo.jsonl
@@ -162,6 +163,8 @@ RA=<thư mục thử> HF_HUB_OFFLINE=1 .may-ve/venv/bin/python tools/ve-anh/ve-m
 | `cham-anh.mjs` | Tạo bộ chấm ảnh (`5-cham-diem.md`) |
 | `doc-thu.mjs` | Chụp trang đọc cỡ điện thoại, viết đề cho người đọc lạ (`5-cham-diem.md`) |
 | `ghep-cap.mjs`, `ve-cap.sh` | Codex: gợi ý ghép đôi · vẽ đúng các cặp đã chọn |
+| `sang.py` | Nâng sáng, làm mịn tranh Anima, chạy một lần mỗi ảnh |
+| `xuong/` | Xưởng vẽ lại cả chương: ra hàng, thẻ soát, nhận kết quả, ráp, đặt bong bóng, in dấu giày, đồng hồ (`3b-anime-may-mac.md`) |
 | `ghep-sua.py` | Lấy một vùng từ bản máy Mac sửa ghép vào ảnh gốc, chỗ khác giữ nguyên |
 | `nen-png.py` | Nén lại PNG bản mẫu trước khi commit, không mất điểm ảnh nào |
 | `do-token.py` | Đo credit Codex, ghi `logs/token.csv` |

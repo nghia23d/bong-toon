@@ -1,0 +1,76 @@
+# 3b. Vẽ cả chương bằng Anima trên máy Mac
+
+Đọc khi: vẽ hay vẽ lại một chương Chạy Trước Biển, hoặc truyện mới vẽ bằng Anima. Cách cài, luật nét, hàng vẽ nền: `3-ve-anh.md` phần B.
+
+**Nguồn sự thật của tranh là `truyen/<slug>/ta-anh.json`**, khoá `"<chương>:<khung>"`, mỗi khung một lời tả tiếng Anh. `{hen}`, `{hen-lon}`, `{den}`… tự thay bằng trường `anime` (`dau`, `rieng`) trong `characters/<id>/bible.json`. Khung nào sửa tay sau khi vẽ thì tả lại hình cuối cùng trong `ghep.json`, không thì người chấm tranh so với lời tả cũ và trừ oan.
+
+## Một chương, từng bước
+
+`PY=.may-ve/venv/bin/python`, `X=tools/ve-anh/xuong`, chương 3 làm ví dụ. Kịch bản mới để ở `.may-ve/ve-lai/kich-ban/ch03.json` tới khi đủ tranh.
+
+1. `BAC=10 python3 $X/ra-hang.py 3` bỏ việc vào hàng vẽ (`hang-ve.sh`), tranh ra `.may-ve/ve-lai/an03/ch03-XX-h7.png`. Khoảng 72 giây một khung.
+2. `$PY $X/the.py 3` làm thẻ soát: tranh có lưới phần trăm, dưới là cảnh và thoại, để ở `.may-ve/ve-lai/the/ch03/`. Xem nhanh cả chương: `$PY $X/luoi.py 7 ".may-ve/ve-lai/an03/*.png"` ra `.may-ve/xem.jpg`.
+3. Giao một agent soát thẻ theo mục dưới (workflow `$X/soat-anh.js`, `args: {goc, ch:[{n:3}]}`), rồi `python3 $X/nhan.py <tệp kết quả>` ghi lời tả mới và in dòng bong bóng.
+4. Vẽ lại khung hỏng bằng **hạt mới** (tệp đã có thì máy bỏ qua): `BAC=09 python3 $X/ra-hang.py 3 05=22,33 11=22`. Hai hạt là đủ, sai cả hai thì đổi lời tả hoặc góc máy, đừng thử hạt thứ năm.
+5. In thứ máy không vẽ được (mục "In thêm" bên dưới).
+6. `$PY $X/rap.py sang 3 05:33 11:22` nâng sáng và gom khung đã chọn vào `xong/ch03`; `$PY $X/rap.py dua 3` cất bản cũ, chép tranh và kịch bản vào chương.
+7. Đặt bong bóng: `python3 $X/dat.py 3 <<< "05.1 70 12"` (khung.số bong bóng, x, y, chỗ đặt thân nếu lệch).
+8. `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs 3` và `cham-anh.mjs 3`, xem hai tờ `to-1.jpg`, `to-2.jpg`, rồi mới giao người lạ chấm (`$X/cham-doc.js`, `args: {goc, ch:[3], doc:2, tranh:1}`). Ghi điểm vào `logs/cham-<slug>/diem.md`.
+
+## In thêm bằng tính toán
+
+Máy vẽ ra chiếc giày thật, chữ X nổi, mặt đồng hồ có số lạ. Vẽ khung chừa chỗ trống rồi in vào:
+
+| Cần | Dùng | Ghi nhớ |
+| --- | --- | --- |
+| Dấu giày lõm trên bùn, có chữ X, vệt kéo lê | `dau2.py`: `in_dau(a, dau=[(goc(x,y,dài,độ),trái?,độ rõ)], keo=[(mặt nạ, sâu)], sang=(hướng tới đèn))` | Bóng tối nằm ở mép **gần** đèn, viền sáng mảnh ở mép xa đèn. Làm ngược là dấu nổi lên như miếng đế, người đọc nào cũng chê. Đêm thì tô bùn bằng `bun_dem` trước |
+| Mặt đồng hồ đúng giờ | `matdh.py`: `ve(a, tâm, r1, r2, nghiêng, góc số 12, giờ, phút)` | Để số 12 ở trên cùng. Xoay theo dây đeo là người đọc đọc sai giờ |
+| Chữ X khâu trên đế giày | `khau.py` | |
+| Đuôi khăn, tua khăn vẽ ra hình bàn tay | `tua_khan.py` | |
+
+`sang.py` chạy đúng một lần mỗi ảnh. Tranh đã sáng sẵn thì mức 0,3; ảnh in bằng tính toán 0,05–0,25.
+
+## Soát và viết lại lời tả
+
+Truyện: đảo Hòn Neo, mỗi đêm biển rút cạn, dân xuống đáy biển nhặt đồ rồi chạy về trước khi nước ập lại.
+Nhân vật: Hến (nữ 18, tóc nâu đậm rất dài buộc đuôi ngựa cao, mắt xanh lá, khăn cam, áo sơ mi kem, quần nâu, ủng đen, bông tai vỏ sò) · Khơi (anh trai Hến, 24, cao, tóc đen buộc thấp có lọn bạc, mắt xanh lá, áo ngà, đai xanh mòng két) · Bé Mực (nam 13, tóc đen bù xù, áo xanh bạc hà rộng, chân trần, đèn thiếc bên hông) · Tép (nam 19, tóc nâu rối, kính bảo hộ trên đầu, áo khoác vàng mù tạt) · Kình (nữ 39, tóc xanh đen tết một bím, mắt xám, sẹo chân mày, áo khoác xanh đen dài) · Nhâm (nam 42, đầu trọc, râu cằm nhỏ, vòng cổ hạt gỗ có nhẫn vàng) · Bà Cân (nữ 60, tóc bạc búi thấp, kính tròn, áo lụa tím) · Chú Bảy (nam 50, tròn trịa, ria đen, áo ca rô xanh nhạt) · Ông Đèn (nam 68, râu tóc trắng, áo mưa vàng nghệ) · Bác Nhơn (nam 66, tóc bạc rất dài, áo gi lê chàm) · Ông Tư Lưới (nam 55–60, tóc xám ngắn, khăn chàm trên trán) · Út Lượm (nam 17, tóc đỏ sẫm, tàn nhang).
+
+### A. Mỗi khung: giữ hay vẽ lại
+VẼ LẠI khi có lỗi người đọc sẽ thấy ngay:
+- Tranh kể sai chuyện: sai việc đang làm, thiếu hay thừa người, sai người, thiếu món đồ mà lời thoại nhắc tới, ngày thành đêm.
+- Thân người sai: thừa hay thiếu tay chân, bàn tay hỏng nặng, đầu to nhỏ vô lý, mặt méo, người đứt khúc.
+- Tranh bị chia thành hai ô, có chữ, có vật lạ lớn trôi lơ lửng.
+- Mặt xấu, mặt giống người thật, nét khác hẳn các khung còn lại; ăn mặc hở hang.
+- Hến trông già như 25 hoặc như con nít 12 tuổi; Hến mặc tạp dề, váy, áo khoác thay cho sơ mi kem và quần nâu; Bé Mực mất băng dán má hoặc mất cây đèn nhỏ ở khung nhìn rõ mặt.
+- Người đang la hét, hoảng hốt, đau mà mặt tỉnh bơ, miệng ngậm. Người đọc chê lỗi này nhiều nhất.
+- Trời ban ngày trắng trơn, không có nền; trời đêm mà trắng.
+GIỮ khi chỉ lệch nhỏ (đồng hồ nhầm tay, hoạ tiết áo khác chút, tay cầm đèn nhầm bên, ngón tay hơi lạ mà nhỏ). Mỗi lần vẽ lại tốn hơn một phút máy, đừng cầu toàn chỗ không ai để ý. Nhưng đừng bỏ qua lỗi thật.
+
+Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời tả là nguyên nhân (thường là vậy), hoặc để trống `ta_moi` nếu lời tả ổn và chỉ cần thử hạt khác. Luật viết:
+1. Mở đầu là thẻ ngắn kiểu Danbooru, đúng số người: `1girl, 1boy, <thẻ dáng>, <cỡ khung>, <giờ/ánh sáng>, <một nơi chốn chung>.`
+2. Rồi `The girl: … The old man: …`, cuối cùng một hai câu nối cả hai lại, nói rõ ai làm gì với ai.
+3. KHÔNG viết "On the left / On the right" cho người (tranh bị cắt hai ô). KHÔNG viết câu phủ định ("no…", "without…"), tả thứ nhìn thấy.
+4. Nhận dạng nhân vật ghi bằng chỗ trống `{hen}` (chỉ cận mặt, nửa người), `{hen-lon}` (mọi khung thấy cả người, cảnh rộng, đang chạy: giữ đúng tuổi 18), `{khoi}`, `{hen-nho}`, `{hen-be}`, `{khoi-xua}`, `{muc}`, `{tep}`, `{kinh}`, `{nham}`, `{bacan}`, `{bay}`, `{den}`, `{nhon}`, `{tuluoi}`, `{utluom}`: giữ nguyên dấu ngoặc, quần áo ghi theo lời tả cũ.
+5. Người nhìn từ sau lưng hoặc ở xa: chỉ tả tóc, áo, không tả mắt.
+6. Càng ít chi tiết càng dễ đúng: một hành động chính, tối đa hai ba món đồ. Cảnh khó (ôm, cõng, níu tay, nhiều người chồng nhau) thì đổi góc máy hoặc cỡ khung cho dễ mà vẫn kể đúng chuyện.
+7. Đồ vật lặp nhiều ("row of…") hay bị nhân lên thành cả cánh đồng: ghi số đếm (`three …, far apart`).
+8. Màu dịu, không rực: `dull red`, `dusty orange`, `cream`.
+9. Khung không người: `no humans`. Áo dài tay, cài kín, không hở.
+
+10. Biểu cảm ghi bằng thẻ rõ: `shouting, open mouth, angry eyes`, `gritted teeth, wide eyes, sweat`, `crying, tears`. Hến trẻ hơn thì thêm `petite, youthful face`.
+11. Dấu giày có chữ X và chữ X trên đế: máy vẽ không ra, tôi sẽ in vào sau. Lời tả chỉ cần chừa một khoảng bùn trống, phẳng ở chỗ cần in; ghi `in dấu giày` vào phần lỗi.
+12. Món đồ nhận ra nhân vật phải ghi rõ, không ghi là mất: khăn Hến `long dusty orange scarf around neck, scarf blowing in the wind`.
+13. Chạy thoát thân: `running, sprinting, leaning forward, speed lines, terrified, screaming, wide open mouth, wide eyes, sweat`, bỏ `holding lantern` (cầm đèn là mặt tỉnh bơ, đi thong thả).
+14. Vỏ ốc khổng lồ: `giant white spiral conch shell, bigger than a house, embedded in the black rock`. Cháo: `shallow white bowl of smooth creamy white soup with chopped green onions`. Đồng hồ chỉ ghi cho người đeo, thẻ `wristwatch` hay lây sang người đứng cạnh.
+15. Trẻ con luôn `long pants`. Anh em ruột ghi `siblings` và chừa khoảng cách, không thì ra đôi tình nhân.
+
+### B. Đặt bong bóng cho khung GIỮ
+Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.
+- `x` = vị trí ngang của MIỆNG người nói trong tranh (đuôi bong bóng chỉ vào đó). y < 50: bong bóng nằm trên, đuôi chỉ xuống. y ≥ 50: nằm dưới, đuôi chỉ lên.
+- Bong bóng nằm ở dải trên (y 7–20) hoặc dải dưới (y 80–93), không đè mặt, không đè chỗ quan trọng của tranh (dấu giày, bàn tay đang làm việc). Đầu người ở sát mép trên thì đặt bong bóng xuống dưới.
+- `than` = chỗ đặt thân bong bóng khi để thẳng trên người nói thì đè mặt; cách `x` tối đa 22.
+- Bong bóng rộng khoảng 45–60% khung và cao khoảng 6–10% tuỳ số chữ. Hai bong bóng không chồng nhau: cách nhau ít nhất 12 theo y, hoặc lệch hẳn hai bên.
+- Câu nói trước nằm cao hơn, hoặc bên trái. Người nói trước mà cả hai ở dải dưới thì câu trước y nhỏ hơn.
+- `narr` (lời dẫn, không có người nói): x 50, y 2 (mép trên) hoặc y 98 (mép dưới). Hai lời dẫn thì một trên một dưới.
+- Bong bóng ghi NGOÀI KHUNG: người nói không có trong tranh; x phải ở nửa phải (75–90).
+- Chỉ ghi dòng nào cần đổi so với vị trí hiện tại in trên thẻ; chỗ cũ đã đúng thì bỏ qua.

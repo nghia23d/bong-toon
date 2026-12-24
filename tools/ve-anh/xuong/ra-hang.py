@@ -1,0 +1,28 @@
+# ra-hang.py [chương…] [khung=hạt,hạt …]: ta-anh.json + bible + thẻ nét → .may-ve/viec/<bậc>-chNN.anime-turbo.jsonl
+# BAC=00-a40 đổi bậc trong hàng; HAT="7" hạt mặc định
+import json,re,sys,os,glob
+B=os.path.abspath(__file__).split('/tools/ve-anh/')[0]+'/'; TR=os.environ.get('TRUYEN','chay-truoc-bien')
+W=json.load(open(B+f'truyen/{TR}/world.json'))['anime']; T=json.load(open(B+f'truyen/{TR}/ta-anh.json'))
+BI={f.split('/')[-2]:json.load(open(f))['anime'] for f in glob.glob(B+f'truyen/{TR}/characters/*/bible.json')}
+MAT={'beautiful eyes','long eyelashes','small nose','light blush','soft light on face','glossy hair','smooth hair'}
+def loi(c,k,t):
+    dau=re.match(r'[^.]*',t)[0]
+    bo=set(b for i in re.findall(r'\{([a-z]+)',t) for b in BI[i].get('bo',[]))
+    if re.search(r'no humans|still life|(hands?|feet|boots?) focus|scenery',dau): bo|=MAT|({'fair glowing skin'} if 'no humans' in dau else set())
+    if re.search(r'indoors|cave|cavern|interior|inside|shed\b|kitchen|lamp room|stone tower',dau): net=W['trong']
+    elif re.search(r'\bnight\b|\bdark\b|starry',dau) and not re.search(r'sepia|memory',dau): net=W['dem']
+    else: net=W['dau']
+    def the(m):
+        i,_,v=m[1].partition('-'); a=BI[i]; return a['rieng'][v] if v else a['dau']
+    return ', '.join(x for x in net.split(', ') if x not in bo)+', '+re.sub(r'\{([a-z-]+)\}',the,t)
+if __name__=='__main__':
+    cs=[int(a) for a in sys.argv[1:] if a.isdigit()] or sorted({int(k.split(':')[0]) for k in T}); chon=dict(a.split('=') for a in sys.argv[1:] if '=' in a)
+    H=os.environ.get('HAT','7').split()
+    for c in cs:
+        L=[]
+        for kk,t in T.items():
+            cc,k=kk.split(':')
+            if int(cc)!=c or (chon and k not in chon): continue
+            for h in (chon[k].split(',') if chon else H):
+                L.append({'out':f'{B}.may-ve/ve-lai/an{c:02d}/ch{c:02d}-{k}-h{h}.png','prompt':loi(c,k,t),'rong':832,'cao':1248,'hat':int(h),'may':W['may']})
+        f=f"{B}.may-ve/viec/{os.environ.get('BAC','04')}-ch{c:02d}{'-lai' if chon else ''}.anime-turbo.jsonl"; open(f,'w').write(''.join(json.dumps(v,ensure_ascii=False)+'\n' for v in L)); print(os.path.basename(f),len(L))
