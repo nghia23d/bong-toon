@@ -1,6 +1,6 @@
 # Vẽ bằng Anima, model chuyên truyện tranh 2B, trên máy Mac. Không nhận ảnh mẫu nhân vật: tả bằng chữ, hoặc đưa "anh" để tô lại một tranh có sẵn.
 # Đọc từng dòng JSON từ stdin: out, prompt; tuỳ chọn am (điều không muốn, chỉ có tác dụng khi cfg > 1), rong, cao, hat, buoc, cfg, may (er_sde | euler), anh (tranh nền), manh (0..1, mạnh thì đổi nhiều).
-# KIEU=turbo (mặc định, nhanh) | aesthetic (đẹp hơn, chậm gấp sáu). RA=<thư mục> để vẽ ra chỗ khác.
+# KIEU=turbo (mặc định, nhanh) | aesthetic (chậm gấp sáu; đã xoá khỏi máy 24/12/2026 cho nhẹ ổ, cần thì tải lại vào .may-ve/anima-aesthetic). RA=<thư mục> để vẽ ra chỗ khác.
 import gc, json, os, sys, time
 from pathlib import Path
 import mlx.core as mx

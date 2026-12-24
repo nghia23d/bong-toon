@@ -3,6 +3,7 @@
 // In mỗi khung một dòng JSON. Khung không người: tô lại tranh cũ nếu có (manh 0.6), không thì vẽ mới.
 // TRUYEN=<slug> node tools/ve-anh/tao-prompt-anime.mjs <chương> [khung khung…, tên ảnh 04 hoặc số thứ tự p4] > .may-ve/viec/<tên>.anime-turbo.jsonl
 // KB=<thư mục có chNN.json>: đọc kịch bản mới để riêng (đang vẽ lại cả truyện thì script.json giữ bản khớp với ảnh đang đăng).
+// MOI=1: không tô lại tranh cũ (nét cũ khác nét mới).
 // HAT="7 22" vẽ mấy bản để chọn (tên file thêm -h7), RA=<thư mục> vẽ ra chỗ khác. Lời nhắc sửa tay cho một khung: trường "anime" của khung trong script.json (thay câu hành động).
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -16,6 +17,7 @@ const DAU = process.env.DAU || W.dau || 'masterpiece, best quality, score_9, sco
 const the1 = (bang, t) => (bang || []).find(([k]) => t.includes(k))?.[1] || t.replace(/\.$/, '');
 const SO = ['no humans', '1', '2', '3', '4', '5'];
 const stem = (p) => p.image || pad(S.panels.indexOf(p) + 1);
+const DA = / ?\b(sun-?tanned|tanned|tan-skinned|brown-skinned|tan)\b(?= )/g; // da mọi người theo thẻ nét chung, tả riêng "tan" là khung này khung kia khác da
 const goiTen = (t) => Object.keys(BIBLE).reduce((s, id) => { const a = BIBLE[id].anime; if (!a) return s; const k = id.toUpperCase(); return s.replace(new RegExp(`(^|[.!?] )${k}\\b`, 'g'), (_, d) => d + a.goi[0].toUpperCase() + a.goi.slice(1)).replace(new RegExp(`\\b${k}\\b`, 'g'), a.goi); }, t);
 // cỡ khung → thẻ Danbooru; can = tả cả quần và giày
 const khuon = (p) => { const t = p.shot.toLowerCase(), h = p.action_en.toLowerCase(), the = [];
@@ -32,14 +34,15 @@ const nguoi = (c, can, nhieu, phan) => { const a = BIBLE[c.id]?.anime; if (!a) r
   return `${nhieu || o ? `${a.goi[0].toUpperCase() + a.goi.slice(1)}${o}: ` : ''}${dau}, ${bo(a.tren)}${can ? ', ' + bo(a.duoi) : ''}${c.expression && c.expression !== '-' ? `, ${goiTen(c.expression).replace(/\.$/, '').replace(/\bfrozen\b/gi, 'motionless')}` : ''}.`; };
 for (const p of S.panels) {
   if (p.reuse || (chon.length && !chon.includes(stem(p)) && !chon.includes('p' + (S.panels.indexOf(p) + 1)))) continue;
-  const [the, can, vat] = khuon(p), cu = resolve(`${dir}/out/${stem(p)}.png`), dem = { girl: 0, boy: 0 };
+  let [the, can, vat] = khuon(p); const cu = resolve(`${dir}/out/${stem(p)}.png`), dem = { girl: 0, boy: 0 };
   for (const c of p.cast) dem[BIBLE[c.id]?.anime?.dem || 'boy']++;
   const phan = p.cast.length === 1 && /\bonly (her|his)\b/.test(p.cast[0].expression || ''); // chỉ thấy một phần người
   const conNguoi = !p.cast.length && !/no (people|person|humans)|no people visible/i.test(p.action_en) && /\b(man|men|woman|women|girl|boy|people|villagers?|hands?|crowd|children|feet|faces?|heads?)\b/i.test(p.action_en); // vắng nhân vật chính mà vẫn có dân làng, bàn tay
+  if (phan) the = the.replace('portrait, face focus', 'close-up'); // khung bàn tay: đừng gọi mặt ra
   const so = phan ? 'solo focus, hands' : p.cast.length ? [...['girl', 'boy'].filter((g) => dem[g]).map((g) => SO[dem[g]] + g + (dem[g] > 1 ? 's' : '')), ...(p.cast.length === 1 ? ['solo'] : [])].join(', ') : conNguoi ? (/hand|feet|foot/i.test(p.shot) ? 'close-up' : 'multiple people') : 'no humans, scenery';
-  const nen = !p.cast.length && existsSync(cu) && !p.anime;
+  const nen = !process.env.MOI && !p.cast.length && existsSync(cu) && !p.anime;
   const bo = new Set(p.cast.flatMap((c) => BIBLE[c.id]?.anime?.bo || [])), net = DAU.split(', ').filter((x) => !bo.has(x)).join(', '); // người đầu trọc, người già: bỏ mấy thẻ nét làm họ mọc tóc, trẻ lại (anime.bo trong bible)
   const prompt = [`${net}, ${so}${the ? ', ' + the : ''}, ${the1(W.sang, p.scene_tint)}, ${the1(W.nen, p.background_en)}.`, ...p.cast.map((c) => nguoi(c, can, p.cast.length > 1, phan)),
-    `${goiTen(p.anime || p.action_en).replace(/^./, (x) => x.toUpperCase()).replace(/\.$/, '')}.`].filter(Boolean).join(' ');
+    `${goiTen(p.anime || p.action_en).replace(DA, '').trim().replace(/^./, (x) => x.toUpperCase()).replace(/\.$/, '')}.`].filter(Boolean).join(' ');
   for (const hat of HAT) console.log(JSON.stringify({ out: RA ? `${resolve(RA)}/ch${pad(n)}-${stem(p)}-h${hat}.png` : cu, prompt, rong: 832, cao: 1248, hat, ...(nen ? { anh: cu, manh: 0.6 } : {}) }));
 }
