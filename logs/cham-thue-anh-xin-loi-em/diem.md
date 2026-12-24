@@ -24,6 +24,10 @@ Người đọc lạ chấm: dễ hiểu / thoại / tranh / muốn đọc tiế
 | 24/12/2026 | 1, đọc lượt 3 | **8/8,5/8,5/8,5 · 8/8/7,5/8** | cả hai kể lại đúng; sửa nốt câu bị chê rồi đăng |
 | 24/12/2026 | 2, tranh lượt 1 rồi 2 | 8,6 · 8,4 → 9,0 · 8,7 | sửa 08, 19, 20, 22, 23; còn 15 và 24 vẽ sai cổng |
 | 24/12/2026 | 2, đọc lượt 1 | 6/7/6,5/8 · 6,5/8/7/8 · 7/7,5/7,5/8,5 | |
-| 24/12/2026 | 2, đọc lượt 2 | 7/8/7,5/8 · 7/8/7,5/8,5 · 7,5/8,5/7,5/8,5 | chưa đăng: chờ vẽ lại 15, 24 |
+| 24/12/2026 | 2, đọc lượt 2 | 7/8/7,5/8 · 7/8/7,5/8,5 · 7,5/8,5/7,5/8,5 | chờ vẽ lại 15, 24 |
+| 24/12/2026 | 2, tranh lượt 3 | nhất quán 8,9 · chung 8,5 | 15, 24 ghép tay từ hình cũ: khe cổng còn một gang, đèn gắn đúng trụ |
+| 24/12/2026 | 2, đọc lượt 3 | **7,5/8,5/8,5/9 · 7,5/8,5/8/8,5 · 7,5/8/8/8,5** | cả ba kể lại đúng; hết ba vòng, sửa bốn câu bị chê (thẻ khen, thẻ cũ, "áy náy", ly sữa) rồi đăng |
+
+Còn yếu ở chương 2: khung 24 máy rơi ngửa mặt mà khung 25 đã nằm úp; tấm thẻ khen ở khung 08 chỉ là nét ngoằn ngoèo; dây xích có khung không thấy.
 
 Còn yếu ở chương 1: mặt dây âm thoa khung 14, 26 trông như cái kẹp; mặt trong cổng gắn xích bằng bản sắt, mặt ngoài móc vào vòng nên dễ tưởng vẽ lệch.
