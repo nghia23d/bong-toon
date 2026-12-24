@@ -190,7 +190,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tới đêm Hội Cạn con nít mới được xuống biển. Còn bảy đêm nữa.",
+     "text": "Con nít phải chờ đêm Hội Cạn mới được xuống biển. Còn bảy đêm, mà Mực đã trốn đi.",
      "x": 50,
      "y": 2
     },
@@ -418,7 +418,7 @@
    "shot": "close-up of the ground seen straight from above",
    "group_with": null,
    "cast": [],
-   "action_en": "one single deep boot print pressed into bare smooth dark wet mud, sunken, with a rim of pushed-up mud: rectangular heel block, tread bars around the edge and one big X in the middle, raised X shape; bare smooth mud all around the print; lantern light falls on it from the top left corner",
+   "action_en": "one deep boot print with a big raised X pressed into smooth wet mud, a second one further ahead",
    "background_en": "smooth dark wet mud only",
    "technique": null,
    "dialogue": [],
@@ -789,7 +789,16 @@
    "action_en": "HEN leaps with one arm stretched up and grabs a thick hanging rope at the stone harbour wall while foaming water explodes under her boots",
    "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "muc",
+     "type": "say",
+     "off": true,
+     "text": "Chị Hến! Nắm dây nè!",
+     "x": 74,
+     "y": 8
+    }
+   ],
    "sfx": [
     {
      "text": "ÀO!",
@@ -949,15 +958,15 @@
      "who": "hen",
      "type": "inner",
      "text": "Vậy dấu giày đó mới có đêm qua. Anh Khơi còn sống!",
-     "x": 50,
-     "y": 9
+     "x": 28,
+     "y": 38
     },
     {
      "who": "hen",
      "type": "inner",
      "text": "Tối nay mình qua Vạch Đỏ tìm anh.",
-     "x": 50,
-     "y": 90
+     "x": 75,
+     "y": 77
     }
    ],
    "sfx": [],
