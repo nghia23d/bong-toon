@@ -18,9 +18,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 4 đêm tới Hội Cạn. Nước lên lúc 4 giờ 28.",
+     "text": "Còn 4 đêm tới Hội Cạn, đêm cả đảo xuống biển. Nước lên lúc 4 giờ 28.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm qua, Kình chở chú Bảy đi, rồi nói dối là nước cuốn.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -55,24 +62,24 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "hen",
-     "type": "say",
-     "text": "Đêm qua xe Kình chở chú Bảy đi. Bám theo là biết chú ở đâu.",
-     "x": 32,
-     "y": 9
+     "who": "",
+     "type": "narr",
+     "text": "Tép — lái xe buồm cho Hến",
+     "x": 50,
+     "y": 2
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Bám xe Kình hả? Tiền công gấp đôi nha.",
-     "x": 68,
+     "text": "Bám theo xe Kình hả bà? Tiền công gấp đôi nha.",
+     "x": 70,
      "y": 78
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Tính đi.",
-     "x": 32,
+     "text": "Gấp đôi thì gấp đôi. Miễn kiếm ra chú Bảy.",
+     "x": 30,
      "y": 92
     }
    ],
@@ -90,15 +97,15 @@
    "shot": "extreme close-up from above",
    "group_with": null,
    "cast": [],
-   "action_en": "one brown-skinned hand with a rolled up grey sleeve points with its index finger at one long shoe sole mark pressed into dark wet mud; the mark is long like a big adult boot: a long rounded front part with small square tread blocks around its edge and a big X in the middle, and below it a separate round heel part with tread blocks; the whole mark is visible from toe to heel; the wooden edge of a sled on the right side; no toes, no animal tracks, no face",
+   "action_en": "one tan-skinned slender hand of a young woman with a rolled up cream linen sleeve points with its index finger at one long shoe sole mark pressed into dark wet mud; the mark is long like a big adult boot: a long rounded front part with small square tread blocks around its edge and a big X in the middle, and below it a separate round heel part with tread blocks; the whole mark is visible from toe to heel; the wooden edge of a sled on the right side; no toes, no animal tracks, no face",
    "background_en": "smooth dark wet mud with small shallow puddles",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "shout",
-     "text": "Dừng! Dấu giày anh Khơi!",
-     "x": 35,
+     "text": "Dừng! Dấu giày anh Khơi, còn mới!",
+     "x": 30,
      "y": 10
     },
     {
@@ -106,7 +113,8 @@
      "type": "shout",
      "text": "Xe này có thắng đâu mà dừng!",
      "x": 72,
-     "y": 88
+     "y": 90,
+     "off": true
     }
    ],
    "sfx": [],
@@ -130,9 +138,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Rừng san hô chết, ngoài Vạch Đỏ hai cây số.",
+     "text": "Xe không dừng được, lướt luôn qua Vạch Đỏ, vô rừng san hô.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Kình dừng xe. Hai đứa núp phía sau.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -163,14 +178,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Kình — đội trưởng Đội Vạch",
+     "text": "Kình — đội trưởng đội canh Vạch Đỏ",
      "x": 50,
      "y": 2
     },
     {
      "who": "kinh",
      "type": "say",
-     "text": "Ra đi. Tôi thấy hai người rồi.",
+     "text": "Khỏi núp nữa. Tôi thấy hai người rồi.",
      "x": 50,
      "y": 88
     }
@@ -230,8 +245,16 @@
      "who": "kinh",
      "type": "shout",
      "text": "Đứng lại!",
-     "x": 50,
-     "y": 90
+     "x": 60,
+     "y": 7
+    },
+    {
+     "who": "tep",
+     "type": "shout",
+     "text": "Chạy lẹ bà ơi! Bả nhảy qua kìa!",
+     "x": 70,
+     "y": 92,
+     "off": true
     }
    ],
    "sfx": [
@@ -278,7 +301,7 @@
      "type": "shout",
      "text": "Anh tôi đâu?! Chú Bảy đâu?!",
      "x": 66,
-     "y": 9
+     "y": 7
     },
     {
      "who": "kinh",
@@ -341,7 +364,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tù và gọi về. Ba mươi phút nữa nước lên.",
+     "text": "Ông Đèn — giữ tháp, thổi tù và",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tù và lần hai: ba mươi phút nữa nước lên.",
      "x": 50,
      "y": 98
     }
@@ -382,7 +412,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Kình cắt dây buồm của Tép.",
+     "text": "Kình lên xe bỏ đi. Tép rượt theo, bị Kình cắt đứt dây buồm.",
      "x": 50,
      "y": 98
     }
@@ -449,7 +479,7 @@
     {
      "who": "kinh",
      "type": "say",
-     "text": "Thích theo thì ở lại đây với nước.",
+     "text": "Ham theo lắm hả? Vậy ở đây mà chờ nước.",
      "x": 50,
      "y": 88
     }
@@ -475,7 +505,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Buồm rách, dây đứt, cách bờ bảy cây số. Chạy bộ kiểu gì cũng trễ mười phút.",
+     "text": "Buồm rách, cách bờ bảy cây số. Chạy bộ là nước đuổi kịp.",
      "x": 50,
      "y": 2
     }
@@ -514,14 +544,14 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Chạy.",
+     "text": "Vậy cũng phải chạy!",
      "x": 32,
      "y": 9
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Tui chạy dở lắm bà ơi.",
+     "text": "Tui chạy dở lắm bà ơi. Để tui vá buồm.",
      "x": 68,
      "y": 88
     }
@@ -554,16 +584,23 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Để tui vá. Cha tui nói nước lên là có gió, căng buồm lúc đó thì chạy lẹ hơn nước.",
+     "text": "Bà nhớ gió nước không? Nước lên là đẩy gió tới trước.",
      "x": 50,
-     "y": 9
+     "y": 6
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Có điều ổng không về được để kể.",
+     "text": "Căng buồm đón gió đó, xe chạy lẹ hơn nước.",
      "x": 50,
-     "y": 88
+     "y": 75
+    },
+    {
+     "who": "tep",
+     "type": "say",
+     "text": "Cha tui thử rồi không về. Giờ tới lượt tui.",
+     "x": 50,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -600,16 +637,16 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Không chạy mà ngồi đây chờ nước tới hả?!",
+     "text": "Vá xong sao chưa đi? Ngồi chờ nước hả?!",
      "x": 66,
      "y": 9
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Im. Để tui nghe gió.",
+     "text": "Nước tới gần mới có gió. Im, để tui nghe.",
      "x": 34,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -666,7 +703,7 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Chờ… nước tới gần mới có gió…",
+     "text": "Khoan… căng buồm sớm là lật đó…",
      "x": 50,
      "y": 10
     }
@@ -692,16 +729,16 @@
      "expression": "startled, eyes wide"
     }
    ],
-   "action_en": "a sudden strong wind blows from behind: the short black hair of HEN and the loose ends of her orange scarf fly to the left side of the picture; she looks up with wide open eyes; only one person in the picture",
+   "action_en": "a sudden strong wind blows from behind: the very long dark brown ponytail of HEN and the loose ends of her orange scarf fly to the left side of the picture; she looks up with wide open eyes; only one person in the picture",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "say",
-     "text": "Gió tới rồi…",
+     "text": "Gió nước tới rồi!",
      "x": 35,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -718,7 +755,7 @@
    "shot": "extreme dynamic poster shot",
    "group_with": null,
    "cast": [],
-   "action_en": "a small wooden sail sled with a patched yellow and orange triangular sail blown full of wind races down the front of a giant dark wave, seen from behind; two adult people sit side by side on its flat wooden deck with their backs to the viewer: on the left a young man with messy brown hair, goggles pushed up on his hair, a short red, yellow and teal patchwork jacket with a plain collar and no hood; on the right a young woman with short black hair, a plain blue-grey long-sleeved sweater with no hood, and a long orange scarf flying in the wind; white foam sprays on both sides",
+   "action_en": "a small wooden sail sled with a patched yellow and orange triangular sail blown full of wind races down the front of a giant dark wave, seen from behind; two adult people sit side by side on its flat wooden deck with their backs to the viewer: on the left a young man with messy chestnut hair, goggles pushed up on his hair and an open mustard-yellow patchwork jacket; on the right a young woman with a very long dark brown ponytail, a cream blouse and a long orange scarf flying in the wind; white foam sprays on both sides",
    "background_en": "a colossal dark wall of sea water with white foam on top filling the horizon at night",
    "technique": null,
    "dialogue": [
@@ -791,7 +828,7 @@
      "expression": "laughing with an open mouth"
     }
    ],
-   "action_en": "TEP on the left and HEN on the right sit side by side on the flat wooden deck of a small wooden sail sled with a patched yellow and orange triangular sail, the sail behind them blown full of wind; TEP holds the sail rope and screams with joy, tears flying; HEN laughs with her eyes shut, her short hair and orange scarf blowing in the wind; white foam sprays behind the sled",
+   "action_en": "TEP on the left and HEN on the right sit side by side on the flat wooden deck of a small wooden sail sled with a patched yellow and orange triangular sail, the sail behind them blown full of wind; TEP holds the sail rope and screams with joy, tears flying; HEN laughs with her eyes shut, her long ponytail and orange scarf blowing in the wind; white foam sprays behind the sled",
    "background_en": "a colossal dark wall of sea water with white foam on top filling the horizon at night",
    "technique": null,
    "dialogue": [
@@ -861,18 +898,25 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "tep",
-     "type": "say",
-     "text": "Tại tui run tay, bung buồm sớm chút xíu nên mới lật. Chắc hồi đó cha tui cũng vậy.",
-     "x": 42,
-     "y": 88
-    },
-    {
      "who": "",
      "type": "narr",
-     "text": "Gần tới bến thì xe lật. Sóng hất cả hai lên bậc đá.",
+     "text": "Gần tới bến, xe lật. Sóng hất hai đứa lên bậc đá.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "tep",
+     "type": "say",
+     "text": "Tại tui run tay, căng buồm sớm một nhịp. Chắc cha tui cũng vậy.",
+     "x": 32,
+     "y": 78
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Mà cha của ông nói đúng đó Tép. Chạy lẹ hơn nước thiệt.",
+     "x": 68,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -905,7 +949,7 @@
      "type": "say",
      "text": "Hai đứa này vượt Vạch Đỏ.",
      "x": 50,
-     "y": 9
+     "y": 4
     },
     {
      "who": "kinh",
@@ -936,16 +980,17 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Về nhà, Hến lấy than vẽ lại mấy dấu giày đã thấy.",
+     "text": "Về nhà, Hến vẽ lại dấu giày anh Khơi.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Dấu nào của anh cũng đi ra biển. Không có dấu nào đi vô.",
+     "text": "Nước xoá dấu giày mỗi sáng. Vậy mà đêm nào cũng có dấu mới, từ đảo đi ra.",
      "x": 50,
-     "y": 21
+     "y": 20,
+     "off": true
     }
    ],
    "sfx": [],
@@ -976,9 +1021,9 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Vậy là đêm nào anh cũng từ đảo đi ra. Ban ngày anh trốn ngay trên đảo này.",
+     "text": "Vậy là ban ngày anh trốn ngay trên đảo này!",
      "x": 50,
-     "y": 9
+     "y": 8
     },
     {
      "who": "hen",

@@ -26,7 +26,7 @@ if not viec:
 mx.set_cache_limit(5 * 10**8)
 doi_may_ranh()
 m = Anima(model_path=f".may-ve/anima-{KIEU}", model_config=getattr(ModelConfig, f"anima_{KIEU}")())
-O = TilingConfig()
+O = TilingConfig(vae_decode_tile_size=320, vae_encode_tile_size=320)  # ghép ảnh từ ô nhỏ: đỡ đỉnh bộ nhớ, máy 16 GB còn chỗ cho việc khác
 for v in viec:  # mã hoá hết chữ trước rồi bỏ bộ đọc chữ khỏi RAM
     m._encode_prompt(v["prompt"])
     if v.get("cfg", CFG) != 1:

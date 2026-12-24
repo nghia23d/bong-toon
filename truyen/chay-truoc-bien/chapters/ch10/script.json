@@ -25,9 +25,24 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm Hội. Mười phút nữa tới giờ thổi tù và.",
+     "text": "Đêm Hội Cạn. Hến báo bánh xe sắp gãy mà cả đảo vẫn đòi xuống biển.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Đập cái tù và này là biển hết cạn.",
+     "x": 46,
+     "y": 17,
+     "than": 24
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Không ai xuống được thì không ai chết.",
+     "x": 62,
+     "y": 89
     }
    ],
    "sfx": [],
@@ -62,25 +77,25 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "hen",
-     "type": "say",
-     "text": "Phải đập cái tù và. Dưới kia không nghe thổi thì họ không đẩy bánh xe.",
-     "x": 32,
-     "y": 9
+     "who": "",
+     "type": "narr",
+     "text": "Tép — bạn của Hến",
+     "x": 50,
+     "y": 2
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Không đẩy thì biển không cạn!",
+     "text": "Đập rồi lấy gì đền cả đảo? Còn mấy người dưới đáy thì sao?",
      "x": 68,
-     "y": 78
+     "y": 75
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Thì khỏi ai xuống, khỏi ai chết. Người dưới đó, mai mình đón.",
-     "x": 32,
-     "y": 92
+     "text": "Mai tính cách cứu họ. Mười phút nữa ông thổi rồi, đi!",
+     "x": 31,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -104,7 +119,7 @@
     {
      "who": "all",
      "type": "shout",
-     "text": "Con Hến trên mái kìa!!!",
+     "text": "Con Hến kìa! Nó tính đập tù và!",
      "x": 50,
      "y": 9
     }
@@ -196,16 +211,16 @@
     {
      "who": "all",
      "type": "shout",
-     "text": "Hến ơi, thôi con!",
-     "x": 50,
-     "y": 9
+     "text": "Đừng con! Đập là cả đảo đói đó!",
+     "x": 57,
+     "y": 10
     },
     {
      "who": "all",
      "type": "say",
-     "text": "Dì nuôi cơm con ba năm nay, nghe dì đi con!",
+     "text": "Dì nuôi cơm con ba năm nay. Nghe dì đi con!",
      "x": 50,
-     "y": 88
+     "y": 91
     }
    ],
    "sfx": [],
@@ -259,11 +274,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Bé Mực — mê chạy như Hến",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "muc",
      "type": "shout",
-     "text": "Chạy đi chị!!!",
-     "x": 36,
-     "y": 88
+     "text": "Em giăng dây cản mấy chú cho! Chạy đi chị!",
+     "x": 26,
+     "y": 91
     }
    ],
    "sfx": [
@@ -380,7 +402,7 @@
    "shot": "close-up of the ground",
    "group_with": null,
    "cast": [],
-   "action_en": "a big wooden hammer lies on black rock in front of two worn brown boots and the hem of a mustard-yellow coat; no face",
+   "action_en": "a big wooden hammer lies on black rock in front of two worn brown boots and the hem of an ochre-yellow coat; no face",
    "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip; behind the rock only a wide plain of dry dark mud at night, no sea, no water",
    "technique": null,
    "dialogue": [],
@@ -416,7 +438,22 @@
    "action_en": "DEN pushes a lump of yellow wax into his ear with one finger and looks down sadly, seen from the chest up",
    "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip; behind the rock only a wide plain of dry dark mud at night, no sea, no water",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Đèn — giữ tháp",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Bịt tai lại đi con. Ông thổi đây.",
+     "x": 35,
+     "y": 89
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -536,16 +573,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bà Cân — có con trai “nước cuốn” bốn năm trước",
+     "text": "Bà Cân — mất con trai bốn năm trước",
      "x": 50,
      "y": 2
     },
     {
      "who": "bacan",
      "type": "say",
-     "text": "Thư ghi ai còn sống… mà không có tên con tôi.",
-     "x": 50,
-     "y": 88
+     "text": "Thư không có tên con tôi… Nó chết thiệt rồi.",
+     "x": 45,
+     "y": 86
     }
    ],
    "sfx": [],
@@ -582,23 +619,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hến bị nhốt trong kho muối. Kình canh cửa.",
+     "text": "Kình — nhốt Hến trong kho muối",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Chị từng xoá dấu giày cho anh Khơi lén về nhà. Sao giờ chị làm thinh?",
-     "x": 29,
-     "y": 14
+     "text": "Chị từng xoá dấu giày giùm anh Khơi mà. Sao giờ nhốt tôi?",
+     "x": 27,
+     "y": 79
     },
     {
      "who": "kinh",
      "type": "say",
      "text": "Ngồi yên trong này.",
-     "x": 60,
-     "y": 88
+     "x": 69,
+     "y": 92
     }
    ],
    "sfx": [
@@ -663,7 +700,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bé Mực đi Hội lần đầu, quàng khăn cam cho giống chị Hến.",
+     "text": "Bé Mực lần đầu đi Hội, quàng khăn giống chị Hến.",
      "x": 50,
      "y": 2
     }
@@ -702,16 +739,16 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Ông Đèn hứa với chị hết Hội là sửa bánh xe, phải không?",
-     "x": 34,
-     "y": 9
+     "text": "Bánh xe gãy là anh Nhâm chết đó. Chồng chị mà chị không sợ hả?",
+     "x": 24,
+     "y": 11
     },
     {
      "who": "kinh",
      "type": "say",
-     "text": "Im.",
-     "x": 68,
-     "y": 88
+     "text": "Ông Đèn hứa hết Hội là sửa bánh xe.",
+     "x": 74,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -742,9 +779,9 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Muốn sửa bánh xe thì phải đóng Cửa đá. Đóng mấy đêm hả chị?",
+     "text": "Muốn sửa phải đóng Cửa đá dưới vực. Đóng mấy đêm hả chị?",
      "x": 50,
-     "y": 9
+     "y": 88
     }
    ],
    "sfx": [],
@@ -775,9 +812,16 @@
     {
      "who": "kinh",
      "type": "say",
-     "text": "Ít nhất hai đêm… Đóng lâu vậy thì người dưới đó chết ngạt hết.",
+     "text": "Ít nhất hai đêm…",
      "x": 50,
-     "y": 88
+     "y": 75
+    },
+    {
+     "who": "kinh",
+     "type": "say",
+     "text": "Mà đóng Cửa hai đêm là người dưới đó chết ngộp hết!",
+     "x": 50,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -808,9 +852,9 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Chị áp tai xuống đất nghe thử đi.",
-     "x": 34,
-     "y": 9,
+     "text": "Ông hứa lèo đó chị! Áp tai xuống đất, nghe bánh xe đi!",
+     "x": 30,
+     "y": 8,
      "off": true
     }
    ],
@@ -843,23 +887,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Dưới đáy biển, chỗ đẩy bánh xe.",
+     "text": "Kình nghe tiếng chân người đẩy bánh xe.",
      "x": 50,
      "y": 2
     },
     {
      "who": "kinh",
      "type": "inner",
-     "text": "Cứ tới bước thứ ba là hụt…",
+     "text": "Thình, thình… tiếng thứ ba yếu xìu.",
      "x": 50,
-     "y": 16
+     "y": 14
     },
     {
      "who": "kinh",
      "type": "inner",
-     "text": "…đó là bước chân chồng mình.",
+     "text": "Bước của người cụt ngón chân… Là anh Nhâm!",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -890,9 +934,9 @@
     {
      "who": "kinh",
      "type": "inner",
-     "text": "Nhịp chân đó… vừa đứt rồi.",
+     "text": "Tiếng chân anh… tắt ngang rồi!",
      "x": 50,
-     "y": 90
+     "y": 91
     }
    ],
    "sfx": [

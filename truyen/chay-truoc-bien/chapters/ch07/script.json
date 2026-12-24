@@ -18,14 +18,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 2 đêm tới Hội Cạn. Hến kẹt lại trong hang với những người đẩy bánh xe.",
+     "text": "Còn 2 đêm tới Hội Cạn, đêm cả đảo xuống biển. Nước lên lúc 3 giờ 55.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm nay nước lên lúc 3 giờ 55.",
+     "text": "Hến kẹt trong hang dưới biển, với những người cả đảo tưởng đã chết.",
      "x": 50,
      "y": 98
     }
@@ -64,7 +64,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trên vách khắc tên những người đã chết ở đây. Tên đầu tiên: anh Sáng.",
+     "text": "Vách hang khắc tên người chết vì đẩy bánh xe. Đầu tiên: Sáng, con trai ông Đèn.",
      "x": 50,
      "y": 98
     }
@@ -123,9 +123,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Đèn tìm ra cửa đá dưới đáy biển. Cửa mở thì biển rút, người ta xuống kiếm ăn được.",
+     "text": "Ông Đèn — giữ tháp, nuôi Hến",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ông tìm ra Cửa đá dưới đáy biển.",
+     "x": 50,
+     "y": 14
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cửa mở thì biển rút, cả đảo xuống kiếm ăn.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -149,9 +163,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Muốn mở phải đẩy bánh xe đá. Hai mươi bốn người xung phong. Đứng giữa là Sáng, con ông Đèn.",
+     "text": "Muốn mở Cửa, đêm nào cũng phải đẩy bánh xe đá.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hai mươi bốn người xung phong. Đi đầu là Sáng.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -182,7 +203,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bốn năm trước, họ chết gần hết. Ông lại đi tìm người.",
+     "text": "Bốn năm trước, họ kiệt sức chết gần hết. Ông cần người thay.",
      "x": 50,
      "y": 2
     },
@@ -236,7 +257,7 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Mà cũng không ai hỏi giữ biển là làm cái gì.",
+     "text": "Mà cũng không ai hỏi: “Giữ biển là làm gì?”",
      "x": 50,
      "y": 88
     }
@@ -275,7 +296,7 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Từ đó ông tự chọn người đưa xuống đây, rồi nói với đảo là nước cuốn.",
+     "text": "Từ đó ông Đèn tự chọn người đem xuống, rồi nói là nước cuốn.",
      "x": 66,
      "y": 9
     },
@@ -289,7 +310,7 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Kình. Vợ tôi đó.",
+     "text": "Đội trưởng Kình. Vợ tôi đó.",
      "x": 66,
      "y": 92
     }
@@ -326,32 +347,25 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "utluom",
-     "type": "say",
-     "text": "Đêm nào anh Khơi cũng để thư dưới chân đèn cho chị.",
-     "x": 36,
-     "y": 9
+     "who": "",
+     "type": "narr",
+     "text": "Út Lượm — mới bị đưa xuống tuần trước",
+     "x": 50,
+     "y": 2
     },
     {
      "who": "utluom",
      "type": "say",
-     "text": "Chị không đọc hả?",
+     "text": "Đêm nào anh Khơi cũng để thư dưới chân đèn cho chị. Chị không đọc hả?",
      "x": 36,
-     "y": 80
+     "y": 18
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Thư nào?",
+     "text": "Thư nào? Chị có thấy đâu.",
      "x": 72,
-     "y": 92
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Út Lượm — bị đưa xuống đây tuần trước",
-     "x": 50,
-     "y": 98
+     "y": 90
     }
    ],
    "sfx": [],
@@ -382,14 +396,14 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Sáng nào mình về tới, ông Đèn cũng ghé nhà trước rồi…",
+     "text": "Bữa nào mình về, ông Đèn cũng bưng cháo tới trước rồi…",
      "x": 50,
      "y": 9
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Thư là ông lấy.",
+     "text": "Vậy là ông lấy thư của anh.",
      "x": 50,
      "y": 88
     }
@@ -435,14 +449,14 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Buông tay là biển ập lại. Ngoài đó toàn người nhà mình.",
+     "text": "Buông tay là nước ập về, mà bà con mình đang mò cá ngoài kia.",
      "x": 34,
      "y": 78
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Còn nghỉ đẩy hai đêm, Cửa không mở là dưới này chết ngộp.",
+     "text": "Với lại Cửa đóng hai đêm là dưới này chết ngộp.",
      "x": 34,
      "y": 93
     }
@@ -481,16 +495,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm xuống. Tù và thổi là mọi người bắt đầu đẩy.",
+     "text": "Đêm xuống. Nghe tù và trên đảo, cả hang đẩy cho biển rút.",
      "x": 50,
      "y": 2
     },
     {
+     "who": "hen",
+     "type": "say",
+     "text": "Sao tới nhịp thứ ba là yếu xìu vậy?",
+     "x": 26,
+     "y": 80
+    },
+    {
      "who": "nham",
      "type": "say",
-     "text": "Cô nghe không, nhịp thứ ba cứ hụt? Tại chân tôi cụt một ngón.",
-     "x": 50,
-     "y": 88
+     "text": "Tại tôi. Chân tôi cụt một ngón.",
+     "x": 70,
+     "y": 93
     }
    ],
    "sfx": [
@@ -577,7 +598,15 @@
      "type": "say",
      "text": "Dạ…",
      "x": 84,
-     "y": 22,
+     "y": 14,
+     "off": true
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Bác Nhơn?",
+     "x": 84,
+     "y": 34,
      "off": true
     }
    ],
@@ -631,6 +660,13 @@
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bác Nhơn mất rồi. Hến vẫn không được buông tay.",
+     "x": 50,
+     "y": 2
+    },
     {
      "who": "hen",
      "type": "say",
@@ -699,7 +735,7 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Trục bánh xe nứt rồi. Tới đêm Hội là gãy.",
+     "text": "Trục bánh xe nứt cả tuần nay. Tới đêm Hội là gãy.",
      "x": 36,
      "y": 9
     },
@@ -739,23 +775,23 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Cô chạy nhanh nhất đảo. Về báo đi.",
+     "text": "Cô chạy nhanh nhất đảo. Về báo đi!",
      "x": 50,
      "y": 9
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Đừng cho Kình biết.",
+     "text": "Đừng cho Kình biết. Vợ tôi xót chồng, kéo tôi lên liền.",
      "x": 50,
-     "y": 82
+     "y": 79
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Vợ tôi mà kéo tôi lên, thiếu người đẩy là chết hết.",
+     "text": "Thiếu một người đẩy là chết hết.",
      "x": 50,
-     "y": 94
+     "y": 93
     }
    ],
    "sfx": [],
@@ -792,7 +828,14 @@
     {
      "who": "utluom",
      "type": "say",
-     "text": "Em đẩy thay cho. Chạy đi chị!",
+     "text": "Em đẩy thay cho! Chạy đi chị!",
+     "x": 34,
+     "y": 7
+    },
+    {
+     "who": "utluom",
+     "type": "say",
+     "text": "Nói má em khỏi cúng nữa! Có cúng thì cúng gà nghen!",
      "x": 34,
      "y": 88
     }
@@ -825,7 +868,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lên tới miệng vực, Hến thấy xe của Kình vừa chở một người tới.",
+     "text": "Lên tới miệng vực, Hến núp vội: xe Kình vừa chở ai tới.",
      "x": 50,
      "y": 2
     }
@@ -855,7 +898,16 @@
    "action_en": "extreme low angle close-up from behind: a man walks away from the viewer over wet mud, only one leg from the knee down is visible, dark rolled trousers and a big worn brown laced boot; the heel is lifted so that the whole sole faces the viewer, with a big X of thick orange thread stitched in the middle of the sole",
    "background_en": "dark night, orange lantern light",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Chữ X mình vá… Giày anh Khơi!",
+     "x": 50,
+     "y": 92,
+     "off": true
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -929,9 +981,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Giờ anh chỉ cách năm mét.",
+     "text": "Khơi — anh của Hến",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Giờ anh chỉ cách năm mét.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -962,14 +1021,14 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Ảnh mà thấy mình là bỏ bánh xe, đưa mình về liền.",
+     "text": "Mình mà kêu, anh sẽ bỏ hết để đưa mình về.",
      "x": 50,
      "y": 9
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Rồi ai đẩy?",
+     "text": "Bác Nhơn mất rồi. Thiếu thêm anh là chết cả hang.",
      "x": 50,
      "y": 88
     }
@@ -1027,7 +1086,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nước sắp lên. Hến chạy thẳng về đảo.",
+     "text": "Trục nứt, nước phụt lên khắp nơi. Hến chạy thẳng về đảo.",
      "x": 50,
      "y": 2
     }
@@ -1075,9 +1134,9 @@
     {
      "who": "khoi",
      "type": "inner",
-     "text": "Dấu giày của Hến… hướng về đảo.",
-     "x": 50,
-     "y": 9
+     "text": "Dấu giày của Hến! Em vừa chạy về đảo…",
+     "x": 40,
+     "y": 8
     }
    ],
    "sfx": [],
@@ -1121,14 +1180,14 @@
     {
      "who": "bay",
      "type": "say",
-     "text": "Kiếm con Hến hả con?",
+     "text": "Khơi! Hến nó xuống tận đây tìm con đó.",
      "x": 38,
      "y": 18
     },
     {
      "who": "bay",
      "type": "say",
-     "text": "Nó ra đây tìm con đó. Giờ nó chạy về đảo báo trục nứt.",
+     "text": "Nó mới chạy về báo trục sắp gãy.",
      "x": 38,
      "y": 88
     }
@@ -1161,7 +1220,7 @@
     {
      "who": "nham",
      "type": "yell",
-     "text": "THIẾU NGƯỜI!",
+     "text": "KHƠI ƠI!!!",
      "x": 20,
      "y": 9,
      "off": true
@@ -1169,7 +1228,7 @@
     {
      "who": "nham",
      "type": "yell",
-     "text": "NHANH LÊN!!!",
+     "text": "THIẾU NGƯỜI ĐẨY!!!",
      "x": 20,
      "y": 21,
      "off": true

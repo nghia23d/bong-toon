@@ -1,7 +1,7 @@
 {
  "n": 13,
  "title": "Chạy trước biển",
- "hook": "Thiếu một ngọn đèn. Hến không biết anh mình ngồi xe nào.",
+ "hook": "Thiếu một xe. Hến không biết anh mình ngồi xe nào.",
  "panels": [
   {
    "id": "ch13-p01",
@@ -18,17 +18,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cửa sập, biển ập tới. Sóng đẩy gió đi trước: căng buồm đúng lúc thì xe chạy nhanh hơn nước.",
+     "text": "Cửa đá sập, biển ập tới. Mười bốn xe còn cách bờ mười cây số.",
      "x": 50,
      "y": 2
     },
     {
-     "who": "tep",
-     "type": "yell",
-     "text": "QUAY LƯNG LẠI NƯỚC!!!",
+     "who": "",
+     "type": "narr",
+     "text": "Chỉ có gió nước, luồng gió thổi trước con sóng, mới kéo xe chạy kịp.",
      "x": 50,
-     "y": 88,
-     "off": true
+     "y": 98
     }
    ],
    "sfx": [
@@ -60,7 +59,7 @@
     {
      "who": "all",
      "type": "shout",
-     "text": "Căng buồm lúc nào?!",
+     "text": "Căng buồm chưa, Tép ơi?!",
      "x": 50,
      "y": 88
     }
@@ -91,11 +90,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Tép — lái xe buồm",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "tep",
      "type": "inner",
-     "text": "Chắc hồi đó cha cũng sợ, căng buồm sớm một nhịp.",
+     "text": "Hồi đó cha mình căng buồm sớm một nhịp mà chết.",
      "x": 50,
-     "y": 9
+     "y": 88
     }
    ],
    "sfx": [],
@@ -119,7 +125,7 @@
     {
      "who": "bacan",
      "type": "say",
-     "text": "Tép, con nói sao bà Cân nghe vậy.",
+     "text": "Bà ngồi đây với con. Cả đảo chờ con hô.",
      "x": 50,
      "y": 88
     }
@@ -325,7 +331,15 @@
    "action_en": "three small wooden sail sleds with full triangular sails race over a plain of glowing blue and violet jellyfish, a giant wave close behind them lit up in blue and violet; no people visible",
    "background_en": "a dark mud plain at night covered with huge stranded jellyfish glowing soft blue and violet",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Mười bốn xe chạy trước sóng, lao qua đồng sứa…",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "VÙÙÙÙ",
@@ -351,7 +365,15 @@
    "action_en": "three small wooden sail sleds race through the street of a drowned ruined town straight at the viewer; behind them a giant wave smashes a church bell tower; no people visible",
    "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "…qua Phố Chìm…",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "RẦM!!!",
@@ -377,7 +399,15 @@
    "action_en": "a giant wave lifts huge rusty shipwrecks into the air behind three small racing sail sleds with triangular sails; no people visible",
    "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "…qua bãi tàu đắm.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "RẮC RẮC RẮC",
@@ -414,7 +444,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Xe Kình gãy cột buồm.",
+     "text": "Kình — xe gãy cột buồm",
      "x": 50,
      "y": 2
     }
@@ -459,18 +489,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Khơi — anh của Hến",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "khoi",
      "type": "shout",
-     "text": "Quay lại! Áp sát vô xe Kình!",
-     "x": 34,
-     "y": 9
+     "text": "Quay lại cứu xe Kình!",
+     "x": 30,
+     "y": 76
     },
     {
      "who": "tep",
      "type": "yell",
      "text": "QUAY LẠI LÀ CHẾT ĐÓ!!!",
-     "x": 68,
-     "y": 88
+     "x": 70,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -507,16 +544,16 @@
     {
      "who": "khoi",
      "type": "say",
-     "text": "Quay lại một chuyến, bao nhiêu tiền?",
-     "x": 40,
-     "y": 9
+     "text": "Anh mướn em quay lại. Tính tiền đi!",
+     "x": 30,
+     "y": 76
     },
     {
      "who": "tep",
-     "type": "say",
-     "text": "Trời ơi… KHỎI TRẢ!!!",
-     "x": 66,
-     "y": 88
+     "type": "shout",
+     "text": "Trời ơi… KHỎI TÍNH TIỀN!!!",
+     "x": 70,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -547,7 +584,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi đứng giữa, ghì hai chiếc xe sát vô nhau.",
+     "text": "Khơi đứng một chân một xe, ghì hai xe sát nhau.",
      "x": 50,
      "y": 2
     }
@@ -627,9 +664,16 @@
     {
      "who": "tep",
      "type": "shout",
-     "text": "Tui giữ ông rồi!",
-     "x": 66,
-     "y": 88
+     "text": "Gãy vai rồi! Đừng cõng nữa!",
+     "x": 70,
+     "y": 78
+    },
+    {
+     "who": "khoi",
+     "type": "say",
+     "text": "Bên kia còn ba người…",
+     "x": 28,
+     "y": 91
     }
    ],
    "sfx": [
@@ -668,7 +712,7 @@
     {
      "who": "tep",
      "type": "yell",
-     "text": "CÒN ĐÚNG MỘT CHỖ! THÊM NỮA LÀ LÚN!!!",
+     "text": "XE TUI CÒN ĐÚNG MỘT CHỖ! THÊM LÀ CHÌM!!!",
      "x": 50,
      "y": 88
     }
@@ -705,11 +749,18 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "nham",
-     "type": "shout",
-     "text": "Vậy chở thằng Lượm về đi!",
+     "who": "",
+     "type": "narr",
+     "text": "Nhâm — chồng Kình",
      "x": 50,
-     "y": 9
+     "y": 2
+    },
+    {
+     "who": "nham",
+     "type": "say",
+     "text": "Cho thằng Lượm đi. Vợ chồng tôi ở lại.",
+     "x": 70,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -746,9 +797,16 @@
     {
      "who": "kinh",
      "type": "shout",
-     "text": "Hồi đó tôi chở nó xuống. Giờ tôi trả nó về!",
-     "x": 60,
-     "y": 7
+     "text": "Tép, chụp lấy nó!",
+     "x": 64,
+     "y": 6
+    },
+    {
+     "who": "kinh",
+     "type": "shout",
+     "text": "Tôi chở nó xuống. Giờ tôi trả nó về!",
+     "x": 78,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -785,15 +843,15 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Vậy là khỏi phải đếm nhịp nữa rồi.",
+     "text": "Mấy năm nay mỗi đêm gặp em có mười phút.",
      "x": 62,
-     "y": 9
+     "y": 8
     },
     {
      "who": "kinh",
      "type": "say",
-     "text": "Ừ. Anh ngồi sát vô đây.",
-     "x": 36,
+     "text": "Giờ thì trọn đêm. Ngồi sát vô em.",
+     "x": 34,
      "y": 88
     }
    ],
@@ -841,6 +899,13 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Hến — trên tháp đèn",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "hen",
      "type": "inner",
      "text": "Mười một xe. Mười hai. Mười ba.",
@@ -883,7 +948,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Anh lúc nào cũng đi sau cùng.",
+     "text": "Anh Khơi lúc nào cũng đi chót… Anh đâu rồi?",
      "x": 50,
      "y": 88
     }

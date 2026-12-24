@@ -18,7 +18,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đảo Hòn Neo. Đêm nào biển quanh đảo cũng rút cạn, sáu tiếng sau nước mới lên lại.",
+     "text": "Đảo Hòn Neo. Đêm nào biển cũng rút cạn trơ đáy, gần sáng nước mới lên lại.",
      "x": 50,
      "y": 2
     }
@@ -44,14 +44,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười hai năm nay, ai chạy được thì xuống đó mò cá, nhặt đồ, rồi về trước khi nước lên.",
+     "text": "Mười hai năm nay, biển cạn là dân đảo chạy xuống đáy bắt cá, lượm đồ.",
      "x": 27,
      "y": 16
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm nay, nước lên lúc 4 giờ 50 sáng.",
+     "text": "Ai về trễ là bị nước cuốn. Đêm nay, nước lên lúc 4 giờ 50.",
      "x": 50,
      "y": 98
     }
@@ -84,7 +84,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hến — chạy nhanh nhất đảo, 18 tuổi",
+     "text": "Hến — cô gái 18 tuổi, chạy nhanh nhất đảo",
      "x": 50,
      "y": 2
     }
@@ -121,18 +121,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Bé Mực — 13 tuổi, trốn xuống biển theo Hến",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "muc",
      "type": "say",
-     "text": "Chị Hến! Bảy đêm nữa là Hội Cạn, em được xuống biển rồi! Dạy em chạy đi!",
-     "x": 72,
-     "y": 9
+     "text": "Chị Hến! Bảy đêm nữa Hội Cạn, em khỏi phải trốn nữa! Dạy em chạy đi!",
+     "x": 68,
+     "y": 75
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Không dạy đâu, Mực. Tôi chạy một mình.",
+     "text": "Không dạy đâu. Chị chạy một mình quen rồi.",
      "x": 28,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -169,16 +176,17 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hội Cạn: mỗi năm một đêm, cả đảo cùng xuống biển, gom đồ ăn cho mùa đông.",
+     "text": "Hội Cạn là đêm duy nhất trong năm cả đảo cùng xuống biển, gom đồ ăn mùa đông.",
      "x": 50,
      "y": 2
     },
     {
      "who": "muc",
      "type": "say",
-     "text": "Chạy gì dữ thần vậy trời…",
-     "x": 66,
-     "y": 21
+     "text": "Chạy gì mà dữ thần vậy trời…",
+     "x": 40,
+     "y": 22,
+     "than": 64
     }
    ],
    "sfx": [],
@@ -205,7 +213,15 @@
    "action_en": "HEN runs along the top rail of a tilted rusty shipwreck, arms out for balance, lantern swinging",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hến chạy một mạch ra Vạch Đỏ, hàng phao đỏ cách bờ năm cây số.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "CỘP CỘP",
@@ -242,14 +258,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Kình — đội trưởng đội canh Vạch Đỏ",
+     "text": "Kình — đội trưởng canh Vạch Đỏ",
      "x": 50,
      "y": 2
     },
     {
      "who": "kinh",
      "type": "shout",
-     "text": "Đứng lại! Qua Vạch Đỏ là chết!",
+     "text": "Hến! Đứng lại! Qua Vạch Đỏ là chết!",
      "x": 50,
      "y": 47
     }
@@ -282,9 +298,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Vạch Đỏ cách bờ năm cây số. Qua khỏi đó thì chạy không kịp về.",
+     "text": "Đi quá Vạch Đỏ là chạy về không kịp, nước lên cuốn mất.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Kình đi rồi, Hến còn nán lại.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -313,11 +336,11 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "hen",
-     "type": "inner",
-     "text": "Dưới bùn lại có tiếng đập. Tôi gọi nó là tim biển.",
+     "who": "",
+     "type": "narr",
+     "text": "Hến hay áp tai xuống đáy biển nghe tiếng thình thịch. Cô gọi đó là tim biển.",
      "x": 50,
-     "y": 10
+     "y": 2
     }
    ],
    "sfx": [
@@ -349,7 +372,7 @@
      "expression": "eyes suddenly wide open, startled"
     }
    ],
-   "action_en": "HEN lies flat on her stomach on the wet mud, seen from the front, her face low over the ground, lit from below by soft lantern light, eyes wide open, ordinary dark brown irises, staring at something in the mud right in front of her hands, lips slightly open",
+   "action_en": "HEN lies flat on her stomach on the wet mud, seen from the front, her face low over the ground, lit from below by soft lantern light, eyes wide open, sea-green irises, staring at something in the mud right in front of her hands, lips slightly open",
    "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
    "technique": null,
    "dialogue": [],
@@ -399,23 +422,24 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ba năm trước, Hến vá giày cho anh Khơi.",
+     "text": "Ba năm trước, Hến vá đế giày cho anh trai tên Khơi.",
      "x": 50,
      "y": 2
     },
     {
      "who": "khoi",
      "type": "say",
-     "text": "Sao vá hình chữ X vậy?",
-     "x": 50,
-     "y": 13
+     "text": "Vá kiểu gì ra chữ X vậy em?",
+     "x": 30,
+     "y": 14,
+     "off": true
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Để anh đi đâu em cũng nhận ra dấu giày.",
-     "x": 62,
-     "y": 66
+     "text": "Cho dễ tìm. Thấy dấu chữ X là em biết anh đi đâu.",
+     "x": 80,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -446,7 +470,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đây là giày của anh Khơi!",
+     "text": "Dấu chữ X này… là giày của anh Khơi!",
      "x": 50,
      "y": 88
     }
@@ -479,14 +503,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi là anh của Hến. Ba năm trước anh bị nước cuốn, cả đảo tin anh đã chết.",
+     "text": "Nhưng Khơi bị nước cuốn từ ba năm trước. Cả đảo tin anh đã chết.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Dấu còn mới. Mà lại đi ra ngoài xa.",
+     "text": "Dấu còn mới. Mà đi thẳng ra ngoài Vạch Đỏ!",
      "x": 38,
      "y": 92
     }
@@ -519,7 +543,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Gót kéo lê… Anh đau chân hả?",
+     "text": "Gót giày kéo lê một vệt dài. Anh đau chân hả?",
      "x": 50,
      "y": 10
     }
@@ -552,7 +576,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tiếng tù và trên đảo: ba mươi phút nữa nước lên, ai cũng phải chạy về.",
+     "text": "Ông Đèn — giữ tháp, thổi tù và",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tù và lần hai: ba mươi phút nữa nước lên. Ai cũng phải chạy về!",
      "x": 50,
      "y": 98
     }
@@ -593,7 +624,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chạy liền thì vừa kịp. Nhưng Hến còn quỳ nhìn dấu giày thêm sáu phút.",
+     "text": "Vậy mà Hến còn quỳ nhìn dấu giày thêm sáu phút.",
      "x": 50,
      "y": 2
     }
@@ -626,7 +657,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Trễ rồi!",
+     "text": "Chết rồi, trễ rồi!",
      "x": 50,
      "y": 92
     }
@@ -771,8 +802,8 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Im.",
-     "x": 13,
+     "text": "Im. Cho chị thở cái đã.",
+     "x": 22,
      "y": 33
     }
    ],
@@ -810,23 +841,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Đèn — người giữ tháp và thổi tù và, nuôi Hến ba năm nay",
+     "text": "Nhà Hến, gần sáng. Từ ngày Khơi mất, sáng nào ông Đèn cũng đem cháo qua.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Đêm nào ông cũng đổ đầy dầu đèn cho con. Con cảm ơn ông.",
-     "x": 72,
-     "y": 18
+     "text": "Lạ ghê. Đêm nào con về, đèn cũng đầy dầu. Ông châm hả?",
+     "x": 74,
+     "y": 79
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Hả? Dầu nào? Ăn cháo đi con.",
-     "x": 26,
-     "y": 52
+     "text": "Hả? Ừ… Ăn cháo đi con, nguội bây giờ.",
+     "x": 28,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -869,21 +900,21 @@
    "shot": "straight top-down close-up of a table",
    "group_with": null,
    "cast": [],
-   "action_en": "a big letter X drawn with clear water on a dark wooden table, two crossing trails of transparent water with droplets; the right hand of a tan-skinned young woman in a grey sleeve, index finger touching the X; the edge of a white bowl at the top left",
+   "action_en": "a big letter X drawn with clear water on a dark wooden table, two crossing trails of transparent water with droplets; the right hand of a tan-skinned young woman in a cream linen sleeve, index finger touching the X; the edge of a white bowl at the top left",
    "background_en": "dark wooden table top",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "inner",
-     "text": "Dấu chưa bị nước xoá, vậy là mới in đêm qua. Anh Khơi còn sống!",
+     "text": "Vậy dấu giày đó mới có đêm qua. Anh Khơi còn sống!",
      "x": 50,
      "y": 9
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Tối nay tôi qua Vạch Đỏ tìm anh.",
+     "text": "Tối nay mình qua Vạch Đỏ tìm anh.",
      "x": 50,
      "y": 90
     }

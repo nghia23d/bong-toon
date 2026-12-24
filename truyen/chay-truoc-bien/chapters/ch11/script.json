@@ -23,11 +23,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Kình — vợ Nhâm",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "kinh",
      "type": "say",
-     "text": "Trục gãy tới nơi rồi! Đi mau!",
+     "text": "Hến, ra mau! Bánh xe gãy tới nơi rồi!",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [
@@ -59,7 +66,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Dưới đáy biển, nước bắt đầu phụt lên.",
+     "text": "Cả đảo còn dưới đáy biển. Nước bắt đầu phụt lên.",
      "x": 50,
      "y": 2
     }
@@ -98,11 +105,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Đèn — giữ tháp",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "den",
      "type": "say",
-     "text": "Mới mười hai rưỡi… Ông định một giờ mới thổi cho bà con về…",
+     "text": "Mới mười hai rưỡi mà nước phụt rồi… Ông định một giờ mới gọi về…",
      "x": 50,
-     "y": 88
+     "y": 89
     }
    ],
    "sfx": [],
@@ -132,29 +146,29 @@
      "expression": "helpless"
     }
    ],
-   "action_en": "HEN on the left, out of breath, holds the mustard-yellow sleeve of DEN with one hand; DEN on the right looks at her helplessly",
+   "action_en": "HEN on the left, out of breath, holds the ochre-yellow sleeve of DEN with one hand; DEN on the right looks at her helplessly",
    "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip; behind the rock only a wide plain of dry dark mud at night, no sea, no water",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "say",
-     "text": "Thổi đi ông!",
+     "text": "Thổi tù và gọi họ về đi ông!",
      "x": 24,
      "y": 9
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Nước sắp phụt thì đá rít. Tai ông hư rồi, nghe không ra.",
-     "x": 68,
+     "text": "Chạy trúng chỗ nước phụt là chết. Nước sắp phụt thì đá rít lên.",
+     "x": 66,
      "y": 78
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Thổi sai lúc là họ chạy đúng vào chỗ nước phụt.",
-     "x": 68,
+     "text": "Phải nghe đá rít mà ngừng thổi. Tai ông hư, nghe không ra.",
+     "x": 66,
      "y": 92
     }
    ],
@@ -186,16 +200,16 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Hồi đó ông chỉ hỏi ai chịu đi giữ biển.",
+     "text": "Hồi trưa không ai dám hỏi ông. Giờ con hỏi.",
      "x": 50,
-     "y": 9
+     "y": 75
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Ông giấu chuyện đi là không được về.",
+     "text": "Sao ông không nói thiệt với cả đảo?",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -226,16 +240,16 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Ông sợ nói ra mà cả đảo vẫn làm thinh…",
+     "text": "Ông sợ họ biết có người chết vì mình, mà vẫn xuống, vẫn ăn.",
      "x": 50,
-     "y": 9
+     "y": 76
     },
     {
      "who": "den",
      "type": "say",
-     "text": "…thì ông nhìn mặt họ sao nổi?",
+     "text": "Vậy thì ông nhìn mặt họ sao nổi?",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -252,16 +266,23 @@
    "shot": "close-up of hands",
    "group_with": null,
    "cast": [],
-   "action_en": "an old wrinkled hand in a mustard-yellow sleeve puts a small round tin box into a young hand with a big wristwatch",
+   "action_en": "an old wrinkled hand in an ochre-yellow sleeve puts a small round tin box into a young hand with a big wristwatch",
    "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip; behind the rock only a wide plain of dry dark mud at night, no sea, no water",
    "technique": null,
    "dialogue": [
     {
      "who": "den",
      "type": "say",
-     "text": "Con thổi thay ông đi.",
-     "x": 50,
-     "y": 88
+     "text": "Hến, con thổi thay ông đi.",
+     "x": 78,
+     "y": 9
+    },
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Sáp nè, nhét vô tai kẻo điếc.",
+     "x": 78,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -298,9 +319,9 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Kình, chở ông ra chỗ bánh xe.",
-     "x": 36,
-     "y": 9
+     "text": "Kình, chở ông ra vực. Ông chống bánh xe cho mấy đứa nó lên.",
+     "x": 28,
+     "y": 7
     }
    ],
    "sfx": [],
@@ -437,11 +458,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Tư Lưới — dân chài",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "tuluoi",
      "type": "shout",
-     "text": "Chạy đi con!!!",
-     "x": 40,
-     "y": 88
+     "text": "Chạy đi Mực!!!",
+     "x": 30,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -465,7 +493,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Tư Lưới không kịp chạy.",
+     "text": "Bé Mực thoát. Ông Tư Lưới bị nước cuốn mất.",
      "x": 50,
      "y": 2
     }
@@ -502,11 +530,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Tép — lái xe buồm",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "tep",
      "type": "yell",
-     "text": "HỌ CHẠY THẲNG VÔ CHỖ NƯỚC PHỤT KÌA!!!",
-     "x": 60,
-     "y": 10
+     "text": "BÀ CON CHẠY TRÚNG CHỖ NƯỚC PHỤT KÌA!!!",
+     "x": 34,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -543,16 +578,16 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Không bịt sáp là điếc đó bà!",
-     "x": 68,
-     "y": 9
+     "text": "Rút sáp ra là điếc đó bà!",
+     "x": 72,
+     "y": 78
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Bịt tai thì sao nghe đá rít? Họ chết hết!",
-     "x": 34,
-     "y": 88
+     "text": "Không rút thì sao nghe đá rít!",
+     "x": 28,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -583,7 +618,7 @@
     {
      "who": "muc",
      "type": "yell",
-     "text": "CHƠI TRÒ TÙ VÀ ĐI!!!",
+     "text": "BÀ CON ƠI! CHƠI TRÒ CON NÍT TỤI CON NÈ!!!",
      "x": 50,
      "y": 8
     },
@@ -625,7 +660,7 @@
      "type": "inner",
      "text": "Đá rít thì ngừng thổi. Hết rít thì thổi tiếp.",
      "x": 50,
-     "y": 90
+     "y": 91
     }
    ],
    "sfx": [
@@ -715,9 +750,9 @@
     {
      "who": "muc",
      "type": "say",
-     "text": "Đứng im, bà Sáu!!!",
-     "x": 70,
-     "y": 88
+     "text": "Im rồi! Nhúc nhích là thua đó bà Sáu!",
+     "x": 78,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -741,7 +776,7 @@
      "expression": "-"
     }
    ],
-   "action_en": "the ear, the short black hair at the back of the head and the neck of HEN fill the picture, seen from behind and slightly from the side, her mouth is outside the picture; a thin dark red line runs from her ear down her neck into the orange scarf; white circular sound waves vibrate behind her",
+   "action_en": "the ear, the dark brown hair pulled up into a high ponytail and the neck of HEN fill the picture, seen from behind and slightly from the side, her mouth is outside the picture; a thin dark red line runs from her ear down her neck into the orange scarf; white circular sound waves vibrate behind her",
    "background_en": "dark teal night",
    "technique": null,
    "dialogue": [],
@@ -779,9 +814,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Bà Cân — đếm người về",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "bacan",
      "type": "say",
-     "text": "Ba trăm mười… Ba trăm hai mươi…",
+     "text": "Còn thiếu ông Tư Lưới với bé Mực!",
      "x": 50,
      "y": 88
     }
@@ -876,7 +918,15 @@
    "action_en": "the image is almost completely blank white; only a faint thin grey pencil outline of the face of HEN in profile, eyes closed, mouth open, dissolving into the white",
    "background_en": "empty pure white",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Sao… không nghe gì hết?",
+     "x": 45,
+     "y": 88
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",

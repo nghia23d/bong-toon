@@ -1,7 +1,7 @@
 {
  "n": 12,
  "title": "Bảy phút",
- "hook": "Mười bốn chiếc xe. Mười cây số về bờ. Một ngọn gió.",
+ "hook": "Mười bốn xe, mười cây số về bờ, chỉ đón được gió một lần.",
  "panels": [
   {
    "id": "ch12-p01",
@@ -18,9 +18,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Một giờ sáng. Trục đã nứt đôi. Dưới đó người ta vẫn ráng đẩy cho Cửa đá khỏi sập.",
+     "text": "Một giờ sáng. Hến gọi cả đảo lên bờ rồi.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nhưng dưới vực còn người đẩy bánh xe giữ biển.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -44,7 +51,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Má của Út Lượm đi trước.",
+     "text": "Má Út Lượm đi đón con.",
      "x": 50,
      "y": 2
     }
@@ -81,17 +88,17 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "tep",
-     "type": "say",
-     "text": "Bà đi đâu đó?",
-     "x": 66,
-     "y": 9
+     "who": "",
+     "type": "narr",
+     "text": "Bà Cân — mất con trai",
+     "x": 50,
+     "y": 2
     },
     {
      "who": "bacan",
      "type": "say",
-     "text": "Ra đón họ về.",
-     "x": 34,
+     "text": "Tép, chở bà ra vực.",
+     "x": 28,
      "y": 88
     }
    ],
@@ -123,15 +130,15 @@
     {
      "who": "all",
      "type": "say",
-     "text": "Bà Cân ơi, con bà đâu có tên trong thư…",
+     "text": "Bà Cân ơi, thư đâu có tên con bà. Bà đi chi?",
      "x": 50,
-     "y": 9,
+     "y": 8,
      "off": true
     },
     {
      "who": "bacan",
      "type": "say",
-     "text": "Con tôi không có. Con người khác thì có.",
+     "text": "Con tôi mất rồi. Con nhà người ta thì chưa.",
      "x": 50,
      "y": 88
     }
@@ -161,6 +168,13 @@
    "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to dry dark mud, a few tilted fishing boats lying on the mud, red lanterns on tall poles, a slim white lighthouse on the rock above; no sea, no water",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tép — lái xe buồm",
+     "x": 50,
+     "y": 2
+    },
     {
      "who": "tep",
      "type": "say",
@@ -230,7 +244,15 @@
    "action_en": "a long line of small wooden sail sleds with triangular sails of many colours, each with one orange lantern, races across the dark seabed toward a cold blue glow on the horizon; seen from far behind, no people visible",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Rồi từng nhà đẩy xe ra theo. Tất cả mười bốn xe.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "VÙÙÙÙ",
@@ -270,6 +292,13 @@
      "text": "Khơi — anh của Hến",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Dưới vực, bánh xe sắp gãy.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [
@@ -314,22 +343,22 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nhâm — chồng Kình",
-     "x": 70,
+     "text": "Kình — vợ Nhâm",
+     "x": 50,
      "y": 2
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Kình? Em xuống đây làm gì?",
-     "x": 62,
-     "y": 11
+     "text": "Kình! Em xuống đây làm gì?",
+     "x": 66,
+     "y": 14
     },
     {
      "who": "kinh",
      "type": "say",
-     "text": "Đẩy.",
-     "x": 32,
+     "text": "Đẩy với anh.",
+     "x": 28,
      "y": 88
     }
    ],
@@ -354,14 +383,21 @@
      "expression": "only his hand, sleeve and part of his bowed face visible"
     }
    ],
-   "action_en": "a wrinkled old hand in a mustard-yellow sleeve lies flat on a bare smooth dark rock wall in the light of a small oil lamp; the wall is empty; no face",
+   "action_en": "a wrinkled old hand in an ochre-yellow sleeve lies flat on a bare smooth dark rock wall in the light of a small oil lamp; the wall is empty; no face",
    "background_en": "a low cave in smooth black rock with a few small oil lamps and straw sleeping mats, bare empty rock walls",
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Đèn — giữ tháp",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "den",
      "type": "say",
-     "text": "Cha xuống tới rồi nè, Sáng.",
+     "text": "Sáng ơi, cha xuống với con nè.",
      "x": 50,
      "y": 88
     }
@@ -400,23 +436,16 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Lên hết đi mấy đứa.",
-     "x": 66,
+     "text": "Mấy đứa lên đi. Để ông giữ bánh xe.",
+     "x": 70,
      "y": 9
     },
     {
      "who": "khoi",
      "type": "say",
-     "text": "Buông tay là Cửa sập liền.",
-     "x": 34,
-     "y": 80
-    },
-    {
-     "who": "khoi",
-     "type": "say",
-     "text": "Dốc cao vầy, ai leo kịp hả ông?",
-     "x": 34,
-     "y": 93
+     "text": "Buông là Cửa đá sập, nước ập. Leo sao kịp?",
+     "x": 32,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -483,7 +512,7 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Người trên đảo… quay lại hả?",
+     "text": "Bà con… ra cứu thiệt hả?",
      "x": 50,
      "y": 88
     }
@@ -549,14 +578,15 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Lên hết đi. Ông giữ cho.",
-     "x": 50,
-     "y": 9
+     "text": "Lên đi. Ông giữ cho bảy phút.",
+     "x": 40,
+     "y": 8,
+     "than": 24
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Ông nợ con Hến bảy phút.",
+     "text": "Ông nợ con Hến đúng bảy phút.",
      "x": 50,
      "y": 88
     }
@@ -638,7 +668,7 @@
     {
      "who": "khoi",
      "type": "say",
-     "text": "Một mình ông không nổi đâu.",
+     "text": "Để con phụ ông.",
      "x": 66,
      "y": 88
     }
@@ -677,16 +707,23 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Khơi. Hồi đó con hứa với con Hến dậm mấy cái?",
-     "x": 36,
-     "y": 9
+     "text": "Hồi đó con hẹn con Hến, về thì dậm mấy cái?",
+     "x": 34,
+     "y": 8
     },
     {
      "who": "khoi",
      "type": "say",
      "text": "…Ba cái.",
      "x": 66,
-     "y": 88
+     "y": 78
+    },
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Vậy về mà dậm. Nó đang chờ con.",
+     "x": 30,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -746,11 +783,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Chú Bảy — hàng xóm",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "den",
      "type": "say",
-     "text": "Khơi! Nhắc con Hến… ăn sáng nghen!",
+     "text": "Khơi! Nói con Hến: ông Đèn dặn nhớ ăn sáng nghen!",
      "x": 72,
-     "y": 88,
+     "y": 90,
      "off": true
     }
    ],

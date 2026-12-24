@@ -31,7 +31,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 3 đêm tới Hội Cạn. Nước lên lúc 4 giờ 15.",
+     "text": "Còn 3 đêm tới Hội Cạn, đêm cả đảo xuống biển. Hến tìm khắp đảo không thấy Khơi.",
      "x": 50,
      "y": 2
     },
@@ -40,14 +40,15 @@
      "type": "say",
      "text": "Tối nay lên tháp ngủ với ông cho ấm.",
      "x": 62,
-     "y": 9
+     "y": 23,
+     "than": 29
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Con ngủ nhà được mà.",
+     "text": "Con ngủ nhà, không lên đâu.",
      "x": 30,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -76,18 +77,18 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "den",
-     "type": "say",
-     "text": "Hả? Ừ, ông đốt lò rồi đó.",
-     "x": 50,
-     "y": 84
-    },
-    {
      "who": "",
      "type": "narr",
-     "text": "Dạo này ông Đèn hay nghe lộn.",
+     "text": "Ông Đèn — nuôi Hến, lãng tai",
      "x": 50,
-     "y": 98
+     "y": 2
+    },
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Hả? Đau đầu hả con gái? Lên tháp ông xức dầu cho.",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -260,7 +261,7 @@
      "expression": "holding her breath, wide eyes"
     }
    ],
-   "action_en": "HEN crouches right under the wooden planks and looks straight up, one hand pressed over her mouth; dust falls onto her black hair and face, one thin line of lantern light crosses her eyes; only one person in the picture",
+   "action_en": "HEN crouches right under the wooden planks and looks straight up, one hand pressed over her mouth; dust falls onto her hair and face, one thin line of lantern light crosses her eyes; only one person in the picture",
    "background_en": "the dark space under a wooden pier at night: wet round pillars, thin lines of lantern light falling through the gaps between the planks above",
    "technique": null,
    "dialogue": [],
@@ -285,9 +286,10 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Lính gác về làng rồi. Chạy thôi.",
-     "x": 50,
-     "y": 90
+     "text": "Chắc ông lính gác đó về ngủ. Mình chạy thôi!",
+     "x": 28,
+     "y": 9,
+     "off": true
     }
    ],
    "sfx": [],
@@ -318,16 +320,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Một giờ rưỡi sáng.",
+     "text": "1 giờ rưỡi sáng, Hến nhảy qua Vạch Đỏ, hàng phao cấm vượt. 4 giờ 15 nước lên.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Anh Khơi ơi, cả ngày nay em tìm khắp đảo không thấy. Vậy đêm nay em ra biển tìm.",
+     "text": "Khắp đảo không có anh. Vậy em ra biển kiếm!",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -358,9 +360,16 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Không còn dấu giày. Nhưng áp tai xuống vẫn nghe tim biển đập.",
+     "text": "Hết dấu giày anh rồi. Đi hướng nào đây?",
      "x": 50,
-     "y": 9
+     "y": 8
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Áp tai xuống đá, Hến nghe tiếng thình thịch: tim biển.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [
@@ -399,9 +408,16 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Tim biển đêm nay lạ lắm. Cứ ba nhịp lại có một nhịp yếu.",
+     "text": "Đi theo tiếng này, coi ở đâu ra.",
      "x": 50,
-     "y": 88
+     "y": 8
+    },
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Lạ ghê. Thình, thình… tiếng thứ ba lúc nào cũng yếu xìu.",
+     "x": 50,
+     "y": 90
     }
    ],
    "sfx": [
@@ -539,7 +555,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cả bầy sứa mắc cạn, sáng rực.",
+     "text": "Đồng sứa mắc cạn, sáng rực.",
      "x": 50,
      "y": 2
     }
@@ -572,9 +588,9 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Anh Khơi mà thấy đồng sứa này là nói cả đêm.",
+     "text": "Anh Khơi mà ở đây, thế nào cũng bắt một con làm đèn.",
      "x": 50,
-     "y": 9
+     "y": 90
     }
    ],
    "sfx": [],
@@ -605,14 +621,14 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đã 2 giờ 40. Nước lên 4 giờ 15, giờ chạy về là trễ mất một phút.",
+     "text": "Giờ quay về thì 4 giờ 16 mới tới bờ.",
      "x": 50,
-     "y": 9
+     "y": 7
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Hết đường về rồi.",
+     "text": "Mà 4 giờ 15 nước lên. Thiếu đúng một phút!",
      "x": 50,
      "y": 88
     }
@@ -645,9 +661,9 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đằng kia có ánh sáng lạ.",
+     "text": "Ủa? Cái gì sáng xanh đằng kia vậy?",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -671,14 +687,15 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Về không kịp thì chạy tới đó luôn.",
+     "text": "Có đèn là có người. Chắc có chỗ tránh nước.",
      "x": 50,
-     "y": 9
+     "y": 9,
+     "off": true
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Hến thả luôn phao cứu mạng xuống bùn, chạy cho nhẹ.",
+     "text": "Hết đường về. Hến quăng luôn cái phao cho nhẹ, chạy tới.",
      "x": 50,
      "y": 98
     }
@@ -752,7 +769,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Giữa đáy biển có một cái vực sáng rực. Hến bám mép đá, ngó xuống.",
+     "text": "Ánh sáng ở dưới một cái vực. Hến bám mép đá ngó xuống.",
      "x": 50,
      "y": 2
     }
@@ -876,11 +893,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Chú Bảy — hàng xóm, cả đảo tưởng đã chết",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "hen",
      "type": "shout",
      "text": "Chú Bảy?! Chú còn sống?!",
      "x": 50,
-     "y": 9,
+     "y": 88,
      "off": true
     }
    ],

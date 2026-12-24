@@ -94,3 +94,15 @@ Dễ hiểu / lời thoại tự nhiên / muốn đọc tiếp.
 - Người đọc lạ (dễ hiểu / thoại / tranh / muốn đọc tiếp): lượt 1 người thứ nhất 4.5 / 6 / 6.5 / 5. Sửa chữ xong, hai người mới: **7.5 / 8.5 / 6.5 / 4** · **6.5 / 7.5 / 6.5 / 5** (điểm cuối thấp vì truyện đã khép, web lúc đó còn báo có chương 15).
 - Đã sửa theo người đọc: bong bóng trống bị tưởng là web lỗi, giờ là chữ nhòe (`nhoe`); lời dẫn nói rõ xe mất là xe chị Kình, Khơi còn sống; câu "trả bảy phút" viết lại; câu hỏi của bác Nhơn nhắc lại nguyên văn từ chương 7 → đăng.
 - Còn yếu: khung 10 châm dầu vào hũ tròn chứ không phải cây đèn, khung 25 chỉ thấy bốn bàn tay chứ chưa thấy cả đảo, khung 27 Hến nhắm mắt. Đã nhờ Codex vẽ lại cả bốn khung 10, 25, 26, 27 (24/12).
+
+## Viết lại lời cả 14 chương · 24/12
+Bảy người đọc lạ (Sonnet), mỗi người hai chương liền nhau, cùng một lời giao việc trước và sau. Tranh lúc đọc vẫn là tranh cũ.
+
+| | Dễ hiểu | Thoại | Nhân vật đẹp | Tranh | Muốn đọc tiếp |
+| --- | --- | --- | --- | --- | --- |
+| Bản cũ | 6,57 | 7,11 | 5,07 | 6,46 | 7,25 |
+| Viết lại lần 1 (256 khung) | 7,00 | 7,46 | 6,86 | 7,43 | 8,14 |
+
+- Từng chương, dễ hiểu bản cũ → lần 1: 7→8, 7→7,5, 7→7,5, 7→7, 7,5→7,5, 6→6,5, 6,5→7, 7→7,5, 7→6,5, 6,5→6, 5,5→6, 6→6, 5,5→7,5, 6,5→7,5.
+- Sau đó sửa thêm 116 câu đúng chỗ người đọc còn khựng (chưa chấm lại; chấm lại cùng lúc với tranh mới).
+- Gần như chương nào cũng bị chê: Hến nhìn như con trai, dân làng giống nhau. Chữ không gỡ được chỗ này, phải vẽ lại.

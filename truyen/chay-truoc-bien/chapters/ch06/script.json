@@ -18,7 +18,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cùng đêm đó, trong nhà Hến.",
+     "text": "Cùng đêm đó, Hến ở ngoài vực mà nhà Hến lại có người.",
      "x": 50,
      "y": 2
     }
@@ -57,16 +57,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nhâm — người đếm nhịp đẩy",
+     "text": "Nhâm — người đếm nhịp đẩy bánh xe",
      "x": 50,
      "y": 2
     },
     {
      "who": "nham",
      "type": "shout",
-     "text": "Đẩy! Hai… đẩy! Ba…",
+     "text": "Hai… đẩy! Ba… đẩy!",
      "x": 62,
-     "y": 88
+     "y": 84
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Dưới vực, chú Bảy kiệt sức gục xuống.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -90,9 +97,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đẩy bánh xe thì cửa đá mở, biển mới rút. Thiếu một người là cửa sập.",
+     "text": "Đẩy bánh xe thì Cửa đá mở ra, nước biển rút hết vô trong.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Thiếu một người đẩy là Cửa sập, biển trào lên.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [
@@ -249,16 +263,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bác Nhơn — vừa đẩy xong hai phiên",
+     "text": "Bác Nhơn — già nhất, đẩy hai ca chưa nghỉ",
      "x": 50,
      "y": 2
     },
     {
      "who": "nhon",
      "type": "say",
-     "text": "Nghỉ đi Bảy. Để bác đẩy cho.",
+     "text": "Nghỉ đi Bảy. Bác đẩy thêm ca nữa.",
      "x": 30,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -282,7 +296,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trong nhà Hến, có người khắc thêm một vạch đo chiều cao lên khung cửa.",
+     "text": "Nhà Hến. Người lạ khắc một vạch lên cột, đoán Hến giờ cao cỡ nào.",
      "x": 50,
      "y": 2
     }
@@ -327,18 +341,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Út Lượm — cả đảo tưởng chết tuần trước",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "hen",
      "type": "say",
-     "text": "Út Lượm?! Cả đảo tưởng em chết, cúng cơm rồi mà!",
-     "x": 30,
-     "y": 9
+     "text": "Út Lượm?! Nhà cúng cơm cho em rồi mà!",
+     "x": 28,
+     "y": 78
     },
     {
      "who": "utluom",
      "type": "say",
      "text": "Cúng món gì vậy chị?",
-     "x": 66,
-     "y": 88
+     "x": 68,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -362,7 +383,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Rồi người đó ngồi đợi, mắt không rời cánh cửa.",
+     "text": "Người đó ngồi đợi, mắt không rời cửa.",
      "x": 50,
      "y": 2
     }
@@ -428,9 +449,16 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Khơi hả? Hai… đẩy.",
+     "text": "Thằng Khơi hả?",
      "x": 50,
-     "y": 9
+     "y": 6
+    },
+    {
+     "who": "nham",
+     "type": "shout",
+     "text": "Hai… đẩy!",
+     "x": 50,
+     "y": 19
     },
     {
      "who": "nham",
@@ -466,27 +494,26 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "nham",
+     "who": "hen",
      "type": "say",
-     "text": "Đêm nào nó cũng chạy về tìm cô.",
-     "x": 62,
-     "y": 9,
-     "off": true
-    },
-    {
-     "who": "nham",
-     "type": "say",
-     "text": "Mà đêm nào cô cũng không có nhà.",
-     "x": 64,
-     "y": 68,
-     "off": true
-    },
-    {
-     "who": "nham",
-     "type": "say",
-     "text": "Đêm nay tụi tôi đẩy thay, cho nó ở nhà chờ cô.",
+     "text": "Về… nhà tôi?",
      "x": 50,
-     "y": 90,
+     "y": 6
+    },
+    {
+     "who": "nham",
+     "type": "say",
+     "text": "Đêm nào nó cũng về kiếm cô. Mà đêm nào cô cũng đi vắng.",
+     "x": 62,
+     "y": 74,
+     "off": true
+    },
+    {
+     "who": "nham",
+     "type": "say",
+     "text": "Đêm nay tụi tôi đẩy giùm, cho nó chờ cô tới sáng.",
+     "x": 50,
+     "y": 91,
      "off": true
     }
    ],
@@ -510,10 +537,19 @@
    "dialogue": [
     {
      "who": "hen",
-     "type": "inner",
-     "text": "Dấu giày chỉ ra biển…",
-     "x": 74,
-     "y": 38
+     "type": "say",
+     "text": "Sao dấu giày anh tôi toàn đi ra biển?",
+     "x": 24,
+     "y": 11,
+     "off": true
+    },
+    {
+     "who": "nham",
+     "type": "say",
+     "text": "Nó đi giật lùi vô nhà. Nhìn dấu cứ tưởng là đi ra!",
+     "x": 80,
+     "y": 56,
+     "off": true
     }
    ],
    "sfx": [],
@@ -542,18 +578,19 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "hen",
-     "type": "inner",
-     "text": "…vì anh quay mặt ra biển, đi lùi về đảo.",
+     "who": "",
+     "type": "narr",
+     "text": "Khơi — anh trai Hến, đi giật lùi về nhà",
      "x": 50,
-     "y": 5
+     "y": 2
     },
     {
-     "who": "hen",
-     "type": "inner",
-     "text": "Để cả đảo không biết có người về.",
+     "who": "nham",
+     "type": "say",
+     "text": "Dấu giày chỉ ra biển thì lính canh đâu biết có người về.",
      "x": 50,
-     "y": 95
+     "y": 95,
+     "off": true
     }
    ],
    "sfx": [],
@@ -584,9 +621,10 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Người xách đèn ở Phố Chìm đêm đó… cũng là anh.",
+     "text": "Người xách đèn đi vô bờ ở Phố Chìm… cũng là anh.",
      "x": 50,
-     "y": 9
+     "y": 9,
+     "off": true
     }
    ],
    "sfx": [],
@@ -617,9 +655,9 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đêm em núp dưới gầm bến, người đi ngay trên đầu… cũng là anh.",
+     "text": "Người đi trên đầu em hồi nãy… cũng là anh.",
      "x": 50,
-     "y": 9
+     "y": 41
     }
    ],
    "sfx": [],
@@ -650,9 +688,10 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đèn trong nhà đêm nào cũng đầy dầu… là anh rót.",
+     "text": "Đèn nhà mình đêm nào cũng đầy dầu… cũng là anh châm.",
      "x": 50,
-     "y": 9
+     "y": 91,
+     "off": true
     }
    ],
    "sfx": [],
@@ -716,7 +755,7 @@
     {
      "who": "nham",
      "type": "yell",
-     "text": "BUÔNG!!!",
+     "text": "HẾT ĐÊM RỒI! BUÔNG!!!",
      "x": 50,
      "y": 86
     }
@@ -742,7 +781,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hết đêm, mọi người buông tay. Cửa đá sập xuống, nước biển trở lại.",
+     "text": "Mọi người chạy lên hang. Cửa sập, biển trào lên.",
      "x": 50,
      "y": 2
     }
@@ -801,23 +840,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nước đã lên. Hến kẹt lại trong hang.",
+     "text": "Hến kẹt trong hang tới đêm sau.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đêm duy nhất anh ở lại chờ…",
-     "x": 50,
-     "y": 9
+     "text": "Mấy đêm trước, em về tới nhà thì anh đi rồi.",
+     "x": 60,
+     "y": 18
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "…là đêm duy nhất em không về.",
+     "text": "Đêm duy nhất anh chờ tới sáng, em lại không về được.",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -848,7 +887,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Rạng sáng, trong nhà Hến. Cửa vừa mở.",
+     "text": "Rạng sáng, nhà Hến. Có người mở cửa.",
      "x": 50,
      "y": 2
     },
@@ -884,7 +923,15 @@
    "action_en": "DEN stands in the open doorway holding a steaming clay pot of porridge with both hands",
    "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, a fishing net on a hook, smooth blank plank walls",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Đèn — giữ tháp, nuôi Hến",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -952,14 +999,14 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Dấu chân nó đi ra biển.",
+     "text": "Dấu chân con Hến đi ra biển…",
      "x": 25,
      "y": 8
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Mà không thấy đi về.",
+     "text": "…mà không thấy đi về.",
      "x": 50,
      "y": 88
     }
