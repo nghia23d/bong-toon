@@ -1,4 +1,4 @@
-# (chạy bằng .may-ve/venv/bin/python) mắt Hến về đúng xanh lá: mau_mat.py ch:khung[:thứ tự mặt] …  (ghi thẳng out/, bản cũ ở .may-ve/ve-lai/truoc-mat)
+# (chạy bằng .may-ve/venv/bin/python) mắt Hến về đúng xanh lá: mau_mat.py ch:khung[:thứ tự mặt hoặc @trái,trên,rộng,cao] …  (ghi thẳng out/, bản cũ ở .may-ve/ve-lai/truoc-mat)
 import sys,os,shutil,hashlib; B=os.path.abspath(__file__).split('/tools/ve-anh/')[0]+'/'; sys.path.insert(0,B+'.may-ve/mat/cv4'); import cv2,numpy as np
 # cv4 = opencv 4 (bản 5 bỏ CascadeClassifier) cài bằng uv pip install --target; anime.xml = lbpcascade_animeface
 C=cv2.CascadeClassifier(B+'.may-ve/mat/anime.xml'); Z=[]
@@ -16,7 +16,9 @@ for t in sys.argv[1:]:
     c,k,*i=t.split(':'); c=int(c); f=f'{B}truyen/chay-truoc-bien/chapters/ch{c:02d}/out/{k}.png'; d=f'{B}.may-ve/ve-lai/truoc-mat/ch{c:02d}'; os.makedirs(d,exist_ok=True); g0=f'{d}/{k}.png'
     dau=g0+'.md5'; md=lambda p: hashlib.md5(open(p,'rb').read()).hexdigest()
     if not os.path.exists(g0) or not os.path.exists(dau) or open(dau).read()!=md(f): shutil.copy(f,g0) # khung vừa dựng lại thì lấy bản mới làm gốc
-    a=cv2.imread(g0); F=[m for m in mat(a) if m[2]>=60]; x,y,w,h=F[int(i[0]) if i else 0]; H,W=a.shape[:2]
+    a=cv2.imread(g0); H,W=a.shape[:2]
+    if i and i[0][0]=='@': x,y,w,h=map(float,i[0][1:].split(',')); y,h=y-.25*h/.43,h/.43 # mặt nghiêng, máy không nhận ra: @trái,trên,rộng,cao của vùng hai mắt
+    else: x,y,w,h=[m for m in mat(a) if m[2]>=60][int(i[0]) if i else 0]
     x0,x1,y0,y1=max(0,int(x)),min(W,int(x+w)),max(0,int(y+.25*h)),min(H,int(y+.68*h)); o=a[y0:y1,x0:x1].astype(np.float32); L=lab(o); l,A,b=L[...,0],L[...,1],L[...,2]
     m=((b-A>3.2)&(A<7)&(l>13)&(l<80)&(np.hypot(A,b)>3.5)).astype(np.uint8); r=max(1,int(w*.012)); m=cv2.morphologyEx(m,cv2.MORPH_OPEN,cv2.getStructuringElement(2,(r+1,r+1))); m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,cv2.getStructuringElement(2,(4*r+1,4*r+1)))
     n,lb,st,_=cv2.connectedComponentsWithStats(m); K=np.zeros_like(m); S=w*w
