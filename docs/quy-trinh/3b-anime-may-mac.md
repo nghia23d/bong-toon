@@ -118,6 +118,9 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 65. **Đám đông** chỉ ghi `villagers` thì ra một mặt nhân bản. Kể từng người: `a grey-haired old man with a beard, an old woman with a headscarf, a fat man with a mustache…`.
 66. **Lá thư** ghi `one unfolded sheet of paper` ở mọi khung trong chương; `paper`, `letter` ra khi thì cuốn sổ, khi thì mẩu giấy vò.
 67. **Vạch sơn đỏ** hay loang như vệt máu: sơn lại bằng code, màu gạch, mép thẳng (`ch09-va1.py`). Hai khung so sánh trước và sau thì giữ nguyên góc nhìn, chỉ đổi một thứ, và đổi cho thấy rõ.
+68. Lệnh có "wristwatch" thì đồng hồ hay mọc thêm trên đồ gỗ (búa, thùng, cửa). Lúc xem lưới phải soi đồ vật; dính trên gỗ thì vá bằng cách kéo thớ gỗ chạy dọc qua chỗ đó, đừng inpaint.
+69. Câu buộc tội, câu hỏi quan trọng để trong khung của chính người nói. Để ngoài khung (`off`) ngay trên đầu người nghe thì người đọc tưởng người nghe nói (chương 9, khung 12).
+70. Quần áo ra tối hơn bản mẫu thì tô lại bằng code: chỉ nâng phần tối (L dưới 46), chừa nét viền và mảng nắng, ngả nhẹ về màu mẫu.
 
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.
