@@ -235,3 +235,18 @@ Chương 7 (30 khung), tối 25/12, cùng cách chấm:
 - Vòng 3 chê: Hến chạy bằng quần đen bó, Khơi và chú Bảy như ngồi dưới giếng, lời ghi xuồng Kình mà không thấy Kình, vài câu dồn ý.
 - Đã sửa sau vòng 3, chưa chấm lại: quần nâu và hai chân rõ ở 27, trả 29 về bản ngồi trên miệng vực, viết lại câu ở 08, 09, 10, 11, 19, 21, 22, 24, 27.
 - Chưa sửa: dây hạt của Nhâm mỗi khung một cỡ, bác Nhơn râu rậm hơn bản mẫu, bánh xe ở 04 nhìn như giếng có nan, bàn tay ở 15 chưa rõ là buông.
+
+Chương 8 (27 khung), tối 25/12, cùng cách chấm:
+
+| Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
+| --- | --- | --- | --- |
+| 1 | 8 / 8,5 / 7 / 9 | 8 / 8,5 / 7,5 / 9 | 8,4 / 7,8 |
+| 2 | 7,5 / 8 / 7 / 8,5 | 8 / 8,5 / 7,5 / 9 | 8,8 / 8,1 |
+| 3 | 8,5 / 8,5 / 7,5 / 9 | 8 / 8,5 / 7 / 9 | 8,7 / 7,8 |
+
+- Vòng nào cả hai cũng kể lại đúng, câu cuối "Con đọc tới lá thứ mấy rồi?" được khen nhất.
+- Vòng 1 chê: ông Đèn đổi dáng ở cảnh ôm và trên tháp, tay không thấy vết phồng, thư thành cuộn, phao Vạch Đỏ như quả bóng. Trước vòng 2 đã vẽ lại 04, 06, 18, 19, 25, 26, nối dây hàng phao ở 23, sửa năm câu.
+- Vòng 2 chê: tưởng đồng hồ đeo tay át tiếng xích, chén cháo ở 05 và 06 khác nhau, mắt ông Đèn ở 07 vẽ kiểu khác, rừng thông ngoài cửa sổ. Trước vòng 3 đã ghi rõ "đồng hồ tháp", thêm hành ở 06, vẽ lại 07, 18, 20, 25, đổi rừng thông ở 19 và 27 thành trời đêm.
+- Vòng 3 chê: khăn chưa rõ đã đứt, chồng thư ở 25 dày như sách, vài câu cụt chủ ngữ.
+- Đã sửa sau vòng 3, chưa chấm lại: 18 khăn đứt hẳn làm hai, 25 còn vài lá thư, viết lại câu ở 01, 09, 11, 15.
+- Chưa sửa: nồi cháo ở 01 như không có tay đỡ, bếp ở 03 giống bếp hiện đại, ông Đèn ở 03 dang tay nhìn thẳng người đọc, vạch ở 10 cao hơn đầu Hến quá năm phân, khăn ở 11 thành khăn buộc nhỏ, tóc ông Đèn khung hói khung không.

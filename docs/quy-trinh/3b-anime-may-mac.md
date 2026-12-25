@@ -103,6 +103,11 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 50. **Nhịn không kêu** thì vẽ `covering own mouth, hand over own mouth`. Tả "sắp kêu" là máy vẽ há miệng, chìa tay, ngược với lời nghĩ.
 51. **Nước phụt từ đất:** `splashing geysers of blue sea water, spraying up from cracks in the mud, water drops, foam`. Chữ `columns` ra trụ đá trắng. **Quần rộng:** `very loose wide brown trousers, baggy pants`; chỉ ghi `long trousers` thì ra quần bó.
 52. **Đồ vật manh mối** (đèn dầu nhà Hến) thì vẽ cảnh với mặt bàn trống rồi dán đúng một cây đèn đã cắt sẵn: `den_dau.dat(ảnh, x, y, cao)` trong `tools/ve-anh/xuong/den_dau.py`, hình gốc ở `truyen/chay-truoc-bien/props/den-dau.png`. Nhờ máy tả lại thì mỗi khung ra một cây khác.
+53. **Cảnh ban đêm trong nhà** phải ghi `night, dark interior, dark background`, kèm thứ ở phía sau (`dark stone brick wall background`, `dark wooden wall background`). Chỉ ghi `warm lamplight` là ra nền trắng như ban ngày.
+54. **Khăn cam của Hến** hay rớt ở khung hai người trở lên: thêm `orange scarf` vào nhóm thẻ đầu tiên (ngay sau `1girl, 1boy`) và tả Hến trước người kia.
+55. **Ông Đèn đứng cạnh người khác** dễ thành ông cao gầy, tóc xù: sau `{den}` thêm `bald forehead, short, chubby`. Đừng vẽ ông quay hẳn lưng khi khung không cần, vì mất râu là người đọc tưởng nhân vật khác; cho ông nghiêng mặt.
+56. **Chén mẻ, chén không:** `one small empty white ceramic cup without any food in it`. Chữ `bowl` luôn ra chén cơm hoặc chén cháo.
+57. **Hàng phao Vạch Đỏ:** phao rời nằm trên cát thì người đọc tưởng quả bóng. Nối dây giữa các phao và sơn một đai trắng (`ch08-va6.py`).
 
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.

@@ -25,19 +25,27 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Đèn — người giữ tháp, nuôi Hến",
+     "text": "Ông Đèn — tưởng Hến chết rồi, sáng nay ông vẫn quen chân bưng cháo qua",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 1 đêm tới Hội Cạn, đêm cả đảo xuống biển. Nước lên lúc 3 giờ 30.",
+     "text": "Còn 1 đêm tới Hội Cạn. Nước lên lúc 3 giờ 30.",
      "x": 50,
      "y": 98
     }
    ],
-   "sfx": [],
+   "sfx": [
+    {
+     "text": "CẠCH!",
+     "size": "L",
+     "x": 80,
+     "y": 52,
+     "rotate": 8
+    }
+   ],
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
@@ -65,20 +73,12 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hến mới từ hang dưới biển chạy về. Ông Đèn tưởng cô chết rồi.",
+     "text": "Hến vừa từ hang dưới biển chạy về tới nhà.",
      "x": 50,
      "y": 2
     }
    ],
-   "sfx": [
-    {
-     "text": "CẠCH!",
-     "size": "L",
-     "x": 74,
-     "y": 88,
-     "rotate": -10
-    }
-   ],
+   "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
@@ -108,7 +108,7 @@
      "type": "say",
      "text": "Con… con còn sống…",
      "x": 50,
-     "y": 9
+     "y": 94
     }
    ],
    "sfx": [],
@@ -140,15 +140,15 @@
      "who": "hen",
      "type": "inner",
      "text": "Ông khóc thiệt kìa.",
-     "x": 50,
-     "y": 9
+     "x": 54,
+     "y": 6
     },
     {
      "who": "hen",
      "type": "inner",
      "text": "Ông thương mình thiệt, mà vẫn giấu chuyện anh Khơi. Vậy mới sợ.",
-     "x": 50,
-     "y": 88
+     "x": 54,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -186,15 +186,15 @@
      "who": "den",
      "type": "say",
      "text": "Hai bữa nay con ở đâu?",
-     "x": 32,
-     "y": 9
+     "x": 36,
+     "y": 5
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Con bám cột buồm trôi cả ngày, sáng nay mới vô bờ.",
-     "x": 70,
-     "y": 88
+     "text": "Con… bám cột buồm trôi cả ngày, sáng nay mới vô bờ.",
+     "x": 74,
+     "y": 14
     }
    ],
    "sfx": [],
@@ -218,16 +218,16 @@
      "expression": "only her blistered open palm visible"
     }
    ],
-   "action_en": "an old hand in an ochre-yellow sleeve gives a steaming bowl to a young open palm that is covered with fresh round blisters",
+   "action_en": "an old hand in an ochre-yellow sleeve gives a steaming bowl to a young open palm; the palm is red and raw, the skin scraped and swollen from rough work",
    "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, a fishing net on a hook, smooth blank plank walls",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "inner",
-     "text": "Thôi chết. Tay phồng rộp vì đẩy bánh xe đá, ông thấy rồi.",
+     "text": "Thôi lộ rồi. Ông thấy tay mình phồng rộp vì đẩy bánh xe.",
      "x": 50,
-     "y": 90
+     "y": 92
     }
    ],
    "sfx": [],
@@ -290,15 +290,15 @@
      "who": "hen",
      "type": "inner",
      "text": "Đêm Hội bánh xe gãy là chết hết. Mà nói miệng thì ai tin?",
-     "x": 74,
-     "y": 9
+     "x": 35,
+     "y": 7
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Phải lấy được thư tay của anh Khơi.",
-     "x": 74,
-     "y": 90
+     "text": "Thư anh Khơi, chắc ông giấu trên tháp. Phải lấy cho được.",
+     "x": 35,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -335,22 +335,22 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Đêm nào ông cũng châm dầu đèn cho con. Con cảm ơn ông.",
-     "x": 34,
-     "y": 9
+     "text": "Mấy đêm nay đèn đầy dầu, nhờ ông châm. Con cảm ơn ông.",
+     "x": 40,
+     "y": 5
     },
     {
      "who": "den",
      "type": "say",
      "text": "…",
-     "x": 68,
-     "y": 76
+     "x": 72,
+     "y": 16
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Mình gài đó. Anh Khơi mới là người châm dầu, ông biết mà nín thinh.",
-     "x": 34,
+     "text": "Mình gài đó. Dầu do anh Khơi châm. Ông không cãi, tức là ông biết anh có về.",
+     "x": 40,
      "y": 92
     }
    ],
@@ -382,16 +382,16 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Vạch đo chiều cao này mới khắc. Anh Khơi đoán mình cao cỡ này.",
+     "text": "Vạch này mới khắc. Anh Khơi đoán giờ mình cao cỡ này.",
      "x": 50,
-     "y": 9
+     "y": 5
     },
     {
      "who": "hen",
      "type": "inner",
      "text": "Anh đoán trật năm phân.",
      "x": 50,
-     "y": 88
+     "y": 94
     }
    ],
    "sfx": [],
@@ -428,7 +428,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tép — lái xe buồm, bạn Hến",
+     "text": "Tép — bạn Hến, vừa nghe Hến kể hết",
      "x": 50,
      "y": 2
     },
@@ -436,8 +436,8 @@
      "who": "hen",
      "type": "say",
      "text": "Tép, dụ lính gác giùm, để tôi lên tháp lấy thư.",
-     "x": 34,
-     "y": 88
+     "x": 32,
+     "y": 13
     }
    ],
    "sfx": [],
@@ -470,7 +470,7 @@
      "type": "say",
      "text": "Vụ này khỏi tính tiền.",
      "x": 50,
-     "y": 88
+     "y": 94
     }
    ],
    "sfx": [],
@@ -502,7 +502,7 @@
      "who": "tep",
      "type": "say",
      "text": "Mua gió không chú? Gió biển đóng hũ chính hiệu!",
-     "x": 27,
+     "x": 36,
      "y": 14
     },
     {
@@ -510,7 +510,7 @@
      "type": "narr",
      "text": "Tối đó, dưới chân tháp.",
      "x": 50,
-     "y": 98
+     "y": 2
     }
    ],
    "sfx": [],
@@ -550,8 +550,8 @@
     {
      "text": "TÍCH…",
      "size": "M",
-     "x": 70,
-     "y": 30,
+     "x": 78,
+     "y": 34,
      "rotate": 0
     }
    ],
@@ -582,17 +582,17 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đồng hồ tích một cái, mình leo một cái. Khỏi ai nghe tiếng xích.",
-     "x": 50,
-     "y": 9
+     "text": "Đồng hồ tháp gõ một tiếng, mình leo một nhịp, cho khỏi ai nghe tiếng xích.",
+     "x": 48,
+     "y": 6
     }
    ],
    "sfx": [
     {
      "text": "TẮC…",
      "size": "M",
-     "x": 68,
-     "y": 76,
+     "x": 22,
+     "y": 88,
      "rotate": 0
     }
    ],
@@ -624,8 +624,8 @@
     {
      "text": "CẠCH!",
      "size": "L",
-     "x": 24,
-     "y": 8,
+     "x": 20,
+     "y": 46,
      "rotate": -12
     }
    ],
@@ -665,8 +665,8 @@
     {
      "text": "KÉTTT",
      "size": "M",
-     "x": 66,
-     "y": 18,
+     "x": 80,
+     "y": 42,
      "rotate": -8
     }
    ],
@@ -698,8 +698,8 @@
     {
      "text": "XOẸT!",
      "size": "L",
-     "x": 32,
-     "y": 80,
+     "x": 80,
+     "y": 52,
      "rotate": -10
     }
    ],
@@ -769,7 +769,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đợi ông ra ngoài, Hến mở hộp thiếc.",
+     "text": "Đợi ông ra ngoài, Hến lục kệ, thấy một cái hộp thiếc.",
      "x": 50,
      "y": 2
     },
@@ -778,7 +778,7 @@
      "type": "inner",
      "text": "Chín lá thư của anh! Ông giấu mà không nỡ đốt.",
      "x": 50,
-     "y": 88
+     "y": 93
     }
    ],
    "sfx": [],
@@ -816,14 +816,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lá thứ nhất: “Anh chạy mười cây số về nhà, em đi mất tiêu.”",
+     "text": "Lá thứ nhất: “Anh chạy mười cây số từ vực về, em đi mất tiêu.”",
      "x": 50,
-     "y": 86
+     "y": 13
     },
     {
      "who": "",
      "type": "narr",
-     "text": "“Mai ở nhà chờ anh nghen.”",
+     "text": "Cuối thư: “Mai ở nhà chờ anh nghen.”",
      "x": 50,
      "y": 98
     }
@@ -863,7 +863,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "“Mai ở nhà chờ anh nghen.”",
+     "text": "Lá nào cũng dặn: “Mai ở nhà chờ anh nghen.”",
      "x": 50,
      "y": 98
     }
@@ -889,14 +889,14 @@
      "expression": "smug, sneaky"
     }
    ],
-   "action_en": "memory: FRONT VIEW, full body: KHOI faces the viewer and stands on tiptoe on smooth dark mud with a smug face, one finger on his lips, elbows raised like a sneaking thief in a comic; the whole lower third of the picture is empty smooth mud; far behind him a tiny white lighthouse; only one person in the picture",
+   "action_en": "memory: KHOI steps backwards across smooth dark mud, his chest and toes toward the viewer, and loses his balance: one leg up in the air, both arms waving, a funny startled face; in front of him a row of boot prints with toes pointing at the viewer, behind him a line of big round red buoys; only one person in the picture",
    "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "“Đi lùi qua Vạch Đỏ cho khỏi lộ. Té hai lần.”",
+     "text": "“Tới hàng phao Vạch Đỏ, anh đi lùi cho khỏi lộ dấu. Té hai lần.”",
      "x": 50,
      "y": 2
     },
@@ -936,7 +936,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lá thứ chín, viết ba đêm trước. Anh hết giỡn.",
+     "text": "Lá thứ chín, viết ba đêm trước. Khơi không giỡn nữa.",
      "x": 50,
      "y": 2
     },
@@ -969,10 +969,18 @@
      "expression": "crying quietly"
     }
    ],
-   "action_en": "HEN presses the letters against her chest with both hands, head down, tears falling",
+   "action_en": "HEN, her orange scarf cut short with a frayed edge, presses the letters against her chest with both hands, head down, tears falling",
    "background_en": "the round lamp room at the top of the lighthouse: a big old glass lantern with a small oil flame inside, a large brass wall clock with a long swinging pendulum, a wooden desk, shelves with round tin boxes, windows over the dark sea",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Ông đọc hết rồi mà vẫn để cả đảo xuống biển?!",
+     "x": 50,
+     "y": 6
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -1001,7 +1009,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tiếng tích tắc bỗng ngừng.",
+     "text": "Đồng hồ tháp bỗng im.",
      "x": 50,
      "y": 2
     }
@@ -1035,8 +1043,8 @@
      "who": "den",
      "type": "say",
      "text": "Con đọc tới lá thứ mấy rồi?",
-     "x": 50,
-     "y": 88
+     "x": 44,
+     "y": 93
     }
    ],
    "sfx": [],
