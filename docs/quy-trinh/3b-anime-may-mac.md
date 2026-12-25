@@ -165,3 +165,10 @@ Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ 
 100. **Ông Đèn hói đỉnh đầu, tóc trắng hai bên, một chỏm sau gáy.** Ghi `bald on top`; ghi `bald crown` thì máy vẽ vương miện. Tóc mọc kín đỉnh thì tô da theo đường viền đầu, rồi mọc một mảng tóc răng cưa liền, không viền từng sợi.
 101. **Đạo cụ lớn dùng một bản vẽ cho cả truyện.** Vỏ tù và ốc chỉ có một bản gốc, mọi khung thấy nó đều cắt người ra dán trước bản đó. Buồm của Tép: vải kem, đúng MỘT mảng cam.
 102. **`side by side` với cận mặt hay ra ảnh chia đôi.** Hai nửa khác nền thì kẻ hẳn một khe ở giữa cho thành khung đôi, hoặc ghi `one continuous background, no split screen`.
+103. **Mắt là thứ người ta nhìn đầu tiên.** Mắt Hến hay ngả nâu, xám. Sửa hết một lượt: `mau_mat.py 2:04 9:16 …` (tự tìm mặt, chỉ đổi màu tròng mắt, ghi thẳng vào `out/`, xuất tờ trước/sau `.may-ve/xuong-mat.jpg`). Nhiều người trong khung thì thêm số thứ tự mặt: `10:21:1`. Khung dựng lại bằng `dung.py` thì chạy lại.
+104. **Từ tiếng Anh hai nghĩa ra vật lạ:** `duck behind` ra con vịt, `crown` ra vương miện. Viết `crouch down behind`, `top of the head`.
+105. **Xoá vật, đổi nét mặt thì dùng klein** (`ve-may.py`, sửa ảnh): "Remove the duck… she is terrified, mouth wide open". Giữ nguyên cả tranh, chỉ mất màu mắt, chỉnh lại bằng Lab.
+106. **Người to so với thuyền thì thu nhỏ người:** cho klein xoá người ra khỏi khung, lấy hiệu hai ảnh làm mặt nạ, dán lại người cỡ 0,76 đúng mép thuyền.
+107. **Câu nói của người ngoài khung đừng đặt trên đầu người trong khung.** Người đọc gán ngay cho người đang thấy. Dời câu đó sang khung có chỗ người nói đang đứng, đuôi bong bóng chỉ ra mép ảnh.
+108. **Hô rồi mới làm:** khung hô "Căng buồm!" thì buồm còn cuộn, khung sau mới bung. Tranh đi trước lời là người đọc phải lật lại.
+109. **Đừng dán giọt nước rời lên ảnh đẹp.** Hai người chấm đều thấy giả. Muốn ướt thì vẽ lại từ đầu với `wet hair, wet clothes`.
