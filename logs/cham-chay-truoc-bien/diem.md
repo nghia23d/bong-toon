@@ -182,7 +182,9 @@ Chương 4 (28 khung), sáng 25/12, cùng cách chấm:
 | Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
 | --- | --- | --- | --- |
 | 1 | 8 / 8 / 7,5 / 8,5 | 8 / 8 / 7 / 8,5 | 8,3 / 7,7 |
+| 2 | 8 / 8,5 / 7 / 8 | 8 / 8 / 7,5 / 8,5 | 8,9 / 8,4 |
 
 - Cả hai kể lại đúng. Chữ và móc cuối chương từ 8 trở lên ngay vòng đầu.
 - Chê: câu của Hến ở khung 05 chỉ vào Kình, buồm Tép mỗi khung một mẫu, áo Tép ở khung 21 có mũ, khung 26 không thấy Hến đang nói, khung 16 mất miếng vải vá.
-- Sau vòng này đã sửa: chuyển câu ở khung 05 ra ngoài khung, buồm ở 21 và 22 về màu kem có một mảng cam, cổ áo Tép xanh, thuyền Kình ở 04 gỗ sẫm, mắt Hến xanh ở 03, mắt Tép vàng nâu ở 06, viết lại câu ở 05, 19, 27. Vẽ lại 1:23 cho mặt ông Đèn và Hến khớp các khung khác. Khung 01, 16, 18, 26, 27 đang vẽ lại, thêm khung 26b cho Hến. Chưa chấm lại.
+- Sau vòng này đã sửa: chuyển câu ở khung 05 ra ngoài khung, buồm ở 21 và 22 về màu kem có một mảng cam, cổ áo Tép xanh, thuyền Kình ở 04 gỗ sẫm, mắt Hến xanh ở 03, mắt Tép vàng nâu ở 06, viết lại câu ở 05, 19, 27. Vẽ lại 1:23 cho mặt ông Đèn và Hến khớp các khung khác. Vẽ lại 01, 16, 26, 27, thêm khung 26b cho Hến.
+- Vòng 2: cả hai kể lại đúng. Người đọc vẫn cho tranh 7 đến 7,5: dây buồm chưa đứt hẳn, Tép ở khung sóng tóc đen, hai đứa khô ráo sau khi lật xuồng. Đã tách hẳn hai đầu dây, đổi tóc Tép và quần Hến ở khung 21, viết lại ba câu dẫn ở 01, 06, 24. Chưa sửa: áo tóc khô ở khung 25, Tép có khung thiếu găng. Chưa chấm lại sau lần này.

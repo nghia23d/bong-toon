@@ -25,7 +25,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Kình nói dối chú Bảy bị nước cuốn. Đêm nay, Hến bám theo xuồng Kình.",
+     "text": "Kình báo chú Bảy bị nước cuốn. Hến không tin, đêm nay bám theo xuồng Kình.",
      "x": 50,
      "y": 98
     }
@@ -226,7 +226,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bị lộ, hai đứa gỡ xuồng bỏ chạy. Kình rượt theo.",
+     "text": "Bị lộ, hai đứa đẩy xuồng ra, bỏ chạy. Kình rượt theo.",
      "x": 50,
      "y": 2
     }
@@ -631,15 +631,15 @@
      "who": "tep",
      "type": "say",
      "text": "Bà nhớ gió nước không? Đón trúng gió đó, xuồng chạy lẹ hơn nước.",
-     "x": 50,
-     "y": 79
+     "x": 58,
+     "y": 83
     },
     {
      "who": "tep",
      "type": "say",
      "text": "Cha tui thử rồi không về. Giờ tới lượt tui.",
-     "x": 50,
-     "y": 93
+     "x": 58,
+     "y": 94
     }
    ],
    "sfx": [],
@@ -900,7 +900,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Gần tới bến, xuồng hụt gió. Sóng đuổi kịp, hất lật xuồng.",
+     "text": "Căng buồm sớm một nhịp, gần tới bến xuồng hụt gió. Sóng đuổi kịp, hất lật xuồng.",
      "x": 50,
      "y": 2
     }
@@ -996,29 +996,55 @@
      "type": "say",
      "text": "Hai đứa này vượt Vạch Đỏ. Từ nay cấm xuống biển!",
      "x": 56,
-     "y": 7
-    },
-    {
-     "who": "hen",
-     "type": "say",
-     "text": "Chú Bảy ngồi trên xuồng chị, tôi thấy mà!",
-     "x": 82,
-     "y": 66,
-     "off": true
-    },
-    {
-     "who": "kinh",
-     "type": "say",
-     "text": "Chú Bảy bị nước cuốn rồi.",
-     "x": 56,
      "y": 90
     }
    ],
    "sfx": [],
    "inset_portrait": null,
-   "gap_after": "long",
+   "gap_after": "short",
    "reuse": null,
    "image": "26"
+  },
+  {
+   "id": "ch04-p26b",
+   "mood": "A",
+   "place": "ben",
+   "scene_tint": "grey-blue dawn light",
+   "shot": "upper body, front",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "angry"
+    }
+   ],
+   "action_en": "HEN shouts back at the captain and points a finger at her",
+   "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Chú Bảy ngồi trên xuồng chị, tôi thấy mà!",
+     "x": 46,
+     "y": 83
+    },
+    {
+     "who": "kinh",
+     "type": "say",
+     "text": "Chú Bảy bị nước cuốn rồi.",
+     "x": 80,
+     "y": 94,
+     "off": true
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "26b",
+   "sfx": []
   },
   {
    "id": "ch04-p27",
