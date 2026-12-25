@@ -32,7 +32,8 @@ The girl pulls the boy forward by his wrist.
 2. Áo quần đơn giản, ít lớp, không hoa văn. Mỗi nhân vật một bộ cho cả truyện.
 3. Món nào quay lại nhiều lần (đèn, đồng hồ, thuyền, búa, nhà) thì viết **một cụm chữ cố định**, ghi vào `world.json → anime.soat`, và cắt sẵn một hình mẫu để dán.
 4. Vật khổng lồ hoặc manh mối của cốt truyện thì chốt **một bản vẽ gốc**, các khung sau cắt người dán vào bản đó.
-5. Ghi rõ vật nào đeo tay nào, sẹo bên nào, tóc rủ bên nào. Máy không nghe `left`, `right`; ai soát tranh phải nhìn bảng này.
+5. Vật lớn chỉ xuất hiện vài khung (mỏ neo, cây cầu, chiếc xe) vẫn phải ghi **màu và chất liệu**: `huge rusty dark brown iron anchor`. Thiếu màu thì ba khung ra ba màu.
+6. Ghi rõ vật nào đeo tay nào, sẹo bên nào, tóc rủ bên nào. Máy không nghe `left`, `right`; ai soát tranh phải nhìn bảng này.
 
 ## 3. Mẫu theo loại cảnh
 
@@ -78,6 +79,7 @@ Sửa một chỗ trong tranh đẹp (xoá vật thừa, thêm người ở xa, 
 1. Viết lời tả cả chương vào `ta-anh.json`.
 2. `python3 tools/ve-anh/xuong/soat-prompt.py <chương>` cho tới khi báo sạch. Máy soát bắt các lỗi ở mục 1 và 4; luật riêng của truyện nằm ở `world.json → anime.soat`.
 3. Đọc lời tả cạnh lời thoại: tranh có đủ thứ mà lời nhắc tới không, giờ và nơi có khớp khung trước không.
-4. Vẽ thử **ba khung khó nhất** của chương, mỗi khung hai hạt. Đạt mới vẽ cả chương.
-5. Hai hạt đều hỏng cùng một kiểu thì sửa lời tả hoặc đổi góc máy, đừng thử thêm hạt.
-6. Gặp lỗi mới: thêm một dòng vào mục 4 và một luật vào `soat-prompt.py`. Lỗi đã có luật thì không được lặp lại.
+4. Dò **trạng thái sau biến cố**. Ai vừa ngã bùn, ướt, rách áo, mất đèn thì chép cụm chữ đó vào mọi khung sau, tới khi truyện cho thay đồ: `her trousers and the lower half of her shirt are stained with wet dark brown mud`. Máy vẽ quên ngay ở khung kế tiếp.
+5. Vẽ thử **ba khung khó nhất** của chương, mỗi khung hai hạt. Đạt mới vẽ cả chương.
+6. Hai hạt đều hỏng cùng một kiểu thì sửa lời tả hoặc đổi góc máy, đừng thử thêm hạt.
+7. Gặp lỗi mới: thêm một dòng vào mục 4 và một luật vào `soat-prompt.py`. Lỗi đã có luật thì không được lặp lại.
