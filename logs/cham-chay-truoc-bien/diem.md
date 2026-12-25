@@ -250,3 +250,14 @@ Chương 8 (27 khung), tối 25/12, cùng cách chấm:
 - Vòng 3 chê: khăn chưa rõ đã đứt, chồng thư ở 25 dày như sách, vài câu cụt chủ ngữ.
 - Đã sửa sau vòng 3, chưa chấm lại: 18 khăn đứt hẳn làm hai, 25 còn vài lá thư, viết lại câu ở 01, 09, 11, 15.
 - Chưa sửa: nồi cháo ở 01 như không có tay đỡ, bếp ở 03 giống bếp hiện đại, ông Đèn ở 03 dang tay nhìn thẳng người đọc, vạch ở 10 cao hơn đầu Hến quá năm phân, khăn ở 11 thành khăn buộc nhỏ, tóc ông Đèn khung hói khung không.
+
+Chương 9 (26 khung), tối 25/12, cùng cách chấm:
+
+| Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
+| --- | --- | --- | --- |
+| 1 | 8 / 8 / 6,5 / 8,5 | 8 / 8 / 6,5 / 8,5 | 8,2 / 7,9 |
+| 2 | 8 / 7,5 / 6,5 / 8,5 | 8 / 8 / 7 / 8,5 | 8,5 / 8,2 |
+
+- Vòng nào cả hai cũng kể lại đúng, thế kẹt "tin mà sợ đói" được khen nhất.
+- Vòng 1 chê: ông Đèn quỳ khóc mà mặt như em bé, vạch sơn giống vệt máu, không thấy bóng cột chạm vạch, thư giống cuốn sổ. Trước vòng 2 đã vẽ lại 11, 12, 13, 14, 16, 19 (ông Đèn mặt tròn nhưng già, có nếp nhăn), sơn lại vạch màu gạch mép thẳng ở 06 và 07, viết lại sáu câu.
+- Vòng 2 chê: hai khung bóng cột còn giống nhau, dân làng quanh Hến trùng mặt, thư lúc tờ lớn lúc mẩu nhỏ, câu "đồng hồ này của anh Khơi" không nói lên bằng chứng gì, câu buộc tội không rõ ai nói.

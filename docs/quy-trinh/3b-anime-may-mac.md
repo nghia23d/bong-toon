@@ -114,6 +114,10 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 61. **Bóng cột, bóng người dùng làm manh mối** phải thẳng và rõ: vẽ nền trước, in bóng bằng code (nhân màu nền với tỉ lệ màu bóng).
 62. **Cửa sổ hải đăng** hay hiện cây thông: ghi `dark sea horizon outside window`, còn sót thì vá.
 63. **Người lớn tuổi** phải ghi nếp nhăn cụ thể (`wrinkles around eyes, crow's feet`), chỉ ghi tuổi thì ra thanh niên tóc bạc.
+64. **Ông Đèn ở cảnh nặng** (quỳ, khóc, đối chất, từ chương 9) dùng `{den-gia}`: vẫn mặt tròn, mũi to nhưng có nếp nhăn. `{den}` kèm `short, chubby` nhìn thẳng ra mặt em bé.
+65. **Đám đông** chỉ ghi `villagers` thì ra một mặt nhân bản. Kể từng người: `a grey-haired old man with a beard, an old woman with a headscarf, a fat man with a mustache…`.
+66. **Lá thư** ghi `one unfolded sheet of paper` ở mọi khung trong chương; `paper`, `letter` ra khi thì cuốn sổ, khi thì mẩu giấy vò.
+67. **Vạch sơn đỏ** hay loang như vệt máu: sơn lại bằng code, màu gạch, mép thẳng (`ch09-va1.py`). Hai khung so sánh trước và sau thì giữ nguyên góc nhìn, chỉ đổi một thứ, và đổi cho thấy rõ.
 
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.
