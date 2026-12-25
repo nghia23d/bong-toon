@@ -102,6 +102,7 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 49. **Người già ra mặt em bé gắn râu** (hay gặp ở cảnh ban ngày, nền sáng): bỏ thẻ mặt tròn, mắt to, ghi thẳng `old man, elderly, 70 years old, long wrinkled face, deep wrinkles on forehead and around eyes, hollow cheeks, narrow tired eyes`, giữ nguyên tóc, râu, áo.
 50. **Nhịn không kêu** thì vẽ `covering own mouth, hand over own mouth`. Tả "sắp kêu" là máy vẽ há miệng, chìa tay, ngược với lời nghĩ.
 51. **Nước phụt từ đất:** `splashing geysers of blue sea water, spraying up from cracks in the mud, water drops, foam`. Chữ `columns` ra trụ đá trắng. **Quần rộng:** `very loose wide brown trousers, baggy pants`; chỉ ghi `long trousers` thì ra quần bó.
+52. **Đồ vật manh mối** (đèn dầu nhà Hến) thì vẽ cảnh với mặt bàn trống rồi dán đúng một cây đèn đã cắt sẵn: `den_dau.dat(ảnh, x, y, cao)` trong `tools/ve-anh/xuong/den_dau.py`, hình gốc ở `truyen/chay-truoc-bien/props/den-dau.png`. Nhờ máy tả lại thì mỗi khung ra một cây khác.
 
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.
