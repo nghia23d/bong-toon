@@ -204,3 +204,19 @@ Chương 5 (26 khung), sáng 25/12, cùng cách chấm:
 - Vòng 3 chê: người trong khung bánh xe đứng chơi chứ không đẩy, mặt Hến ở khung vực trẻ con, chăn của ông Đèn mỗi khung một màu, giày ở 07 khác 09, đồng hồ của Hến lúc có lúc không, mỏ neo ở 14 khác 15.
 - Đã sửa sau vòng 3, chưa chấm lại: vẽ lại 22 (nằm ghé mép vực nhìn ngang), dựng lại 23 (năm người cùng đẩy), chăn nâu ở 01 và 02, giày nâu sẫm ở 07, câu ở khung 10.
 - Chưa sửa: đồng hồ ở 10, 11, 13, 14, 15, mỏ neo 14 và 15.
+
+Chương 6 (27 khung), chiều 25/12, cùng cách chấm:
+
+| Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
+| --- | --- | --- | --- |
+| 1 | 7 / 8 / 6 / 8,5 | 7 / 8 / 6,5 / 8,5 | 8,1 / 7,7 |
+| 2 | 7,5 / 8,5 / 7 / 8,5 | 8 / 8,5 / 7 / 8,5 | 8,7 / 8,2 |
+| 3 | 8 / 8,5 / 7,5 / 9 | 7,5 / 8,5 / 7,5 / 9 | 8,9 / 8,2 |
+
+- Vòng nào cả hai cũng kể lại đúng, đoạn anh em lỡ nhau đúng một đêm được khen nhất.
+- Vòng 1 chê: Nhâm, chú Bảy, bác Nhơn mỗi khung một mặt, không thấy Khơi đi lùi, đèn ở khung 01 khác 17, ông Đèn trợn mắt dù cuối chương nói không giật mình. Trước vòng 2 đã vẽ lại 02, 06, 07, 10, 12, 14a, 19, 21, 24, 26, sửa mắt ông Đèn ở 25.
+- Vòng 2 chê: giày Khơi lúc thấp lúc cao, bánh xe quay mà không ai đẩy, Cửa sập ở khung 20 không giống Cửa ở khung 03, chữ "nó" trong câu cuối dễ hiểu nhầm là Khơi.
+- Đã sửa trước vòng 3: dựng lại 03 (năm người đẩy) và 20 (cùng một cái Cửa), vẽ lại ủng cao ở 14 và 16, thêm đồng hồ cho Hến ở 06 và 09, áo và quần Hến ở 09 về đúng màu, viết lại câu ở 01, 03, 10, 13, 14a, 22, 26, thêm câu "Hến lao xuống vực." ở 04.
+- Vòng 3 chê: câu "thấy vậy" không rõ thấy gì, bong bóng của Hến và Nhâm chĩa cùng một phía, người đẩy bánh xe mặc giống nhau, vạch mới khắc nằm giữa vạch cũ, tóc Hến có khung ngả nâu.
+- Đã sửa sau vòng 3, chưa chấm lại: viết lại câu ở 14a, 20, 22, 23, đuôi bong bóng của Hến ở 14 quay sang trái, 03 có Nhâm đầu trọc, chú Bảy, Út Lượm, 08 xoá vạch phía trên dao, tóc Hến ở 16 sẫm lại, bếp ở 23 thành lửa than.
+- Chưa sửa: Hến đẩy thanh gỗ ngang miệng ở 18, mảnh tàu đắm ở 21 khó nhận ra, bác Nhơn râu rậm hơn bản mẫu ở 07.
