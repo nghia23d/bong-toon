@@ -108,6 +108,12 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 55. **Ông Đèn đứng cạnh người khác** dễ thành ông cao gầy, tóc xù: sau `{den}` thêm `bald forehead, short, chubby`. Đừng vẽ ông quay hẳn lưng khi khung không cần, vì mất râu là người đọc tưởng nhân vật khác; cho ông nghiêng mặt.
 56. **Chén mẻ, chén không:** `one small empty white ceramic cup without any food in it`. Chữ `bowl` luôn ra chén cơm hoặc chén cháo.
 57. **Hàng phao Vạch Đỏ:** phao rời nằm trên cát thì người đọc tưởng quả bóng. Nối dây giữa các phao và sơn một đai trắng (`ch08-va6.py`).
+58. **Khăn rách:** `short torn scarf` ra cái nơ. Ghi `thick dusty orange scarf wrapped around neck, frayed scarf edge`.
+59. **Cảnh ôm:** đừng ghi `from side, cheek against shoulder` với hai người chênh chiều cao, mặt người thấp rơi vào ngực người kia. Vẽ nhìn qua vai (`over the shoulder shot`), chỉ thấy lưng một người.
+60. **Vết phồng rộp** (`red blisters`) ra như quả mọng. Vẽ bàn tay thường rồi tô bằng code, màu gần màu da, hình không đều.
+61. **Bóng cột, bóng người dùng làm manh mối** phải thẳng và rõ: vẽ nền trước, in bóng bằng code (nhân màu nền với tỉ lệ màu bóng).
+62. **Cửa sổ hải đăng** hay hiện cây thông: ghi `dark sea horizon outside window`, còn sót thì vá.
+63. **Người lớn tuổi** phải ghi nếp nhăn cụ thể (`wrinkles around eyes, crow's feet`), chỉ ghi tuổi thì ra thanh niên tóc bạc.
 
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.
