@@ -188,3 +188,15 @@ Chương 4 (28 khung), sáng 25/12, cùng cách chấm:
 - Chê: câu của Hến ở khung 05 chỉ vào Kình, buồm Tép mỗi khung một mẫu, áo Tép ở khung 21 có mũ, khung 26 không thấy Hến đang nói, khung 16 mất miếng vải vá.
 - Sau vòng này đã sửa: chuyển câu ở khung 05 ra ngoài khung, buồm ở 21 và 22 về màu kem có một mảng cam, cổ áo Tép xanh, thuyền Kình ở 04 gỗ sẫm, mắt Hến xanh ở 03, mắt Tép vàng nâu ở 06, viết lại câu ở 05, 19, 27. Vẽ lại 1:23 cho mặt ông Đèn và Hến khớp các khung khác. Vẽ lại 01, 16, 26, 27, thêm khung 26b cho Hến.
 - Vòng 2: cả hai kể lại đúng. Người đọc vẫn cho tranh 7 đến 7,5: dây buồm chưa đứt hẳn, Tép ở khung sóng tóc đen, hai đứa khô ráo sau khi lật xuồng. Đã tách hẳn hai đầu dây, đổi tóc Tép và quần Hến ở khung 21, viết lại ba câu dẫn ở 01, 06, 24. Chưa sửa: áo tóc khô ở khung 25, Tép có khung thiếu găng. Chưa chấm lại sau lần này.
+
+Chương 5 (26 khung), sáng 25/12, cùng cách chấm:
+
+| Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
+| --- | --- | --- | --- |
+| 1 | 8,5 / 8 / 7,5 / 9 | 8,5 / 8 / 7 / 8,5 | 8,8 / 8,1 |
+| 2 | 8 / 8 / 7,5 / 9 | 8,5 / 8,5 / 7,5 / 9 | 8,7 / 8,3 |
+
+- Vòng nào cả hai cũng kể lại đúng, đoạn chú Bảy còn sống được khen nhất.
+- Vòng 1 chê: dấu giày trong khung nói không còn dấu giày, cú nhảy không ra nhảy, vực nhìn như cái giếng, chú Bảy thiếu ria. Đã vẽ lại hoặc vá trước vòng 2.
+- Vòng 2 chê: Hến có bàn tay thứ ba ở khung 14, người xách đèn không rõ là ai, câu "đập ba cái", bong bóng đè ngực chú Bảy, dây đồng hồ mỗi khung một màu. Đã xoá bàn tay, viết lại câu ở 09, 10, 12, 18, đưa tiếng gọi chú Bảy xuống nền tối, nhuộm dây đồng hồ nâu ở 08, 11, 21. Chưa chấm lại sau lần sửa này.
+- Chưa sửa: khung 11 nhìn hơi giống ngủ gục, khung 24 chân đứng yên, chăn của ông Đèn đổi màu ở 02.

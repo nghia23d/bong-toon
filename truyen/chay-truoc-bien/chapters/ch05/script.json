@@ -31,7 +31,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 3 đêm tới Hội Cạn, đêm cả đảo xuống biển. Hến tìm khắp đảo không thấy Khơi.",
+     "text": "Còn 3 đêm tới Hội Cạn. Hến tìm khắp đảo không thấy anh Khơi.",
      "x": 50,
      "y": 2
     },
@@ -39,16 +39,16 @@
      "who": "den",
      "type": "say",
      "text": "Tối nay lên tháp ngủ với ông cho ấm.",
-     "x": 62,
-     "y": 23,
-     "than": 29
+     "x": 72,
+     "y": 15,
+     "than": 54
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Con ngủ nhà, không lên đâu.",
      "x": 30,
-     "y": 90
+     "y": 91
     }
    ],
    "sfx": [],
@@ -209,7 +209,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bị cấm xuống biển, Hến trốn dưới gầm bến, chờ lính đổi gác.",
+     "text": "Bị cấm xuống biển, Hến trốn dưới gầm bến, chờ lính gác đi khỏi.",
      "x": 50,
      "y": 2
     }
@@ -284,12 +284,11 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "hen",
-     "type": "inner",
-     "text": "Chắc ông lính gác đó về ngủ. Mình chạy thôi!",
-     "x": 28,
-     "y": 9,
-     "off": true
+     "who": "",
+     "type": "narr",
+     "text": "Người xách đèn đi ngang trên đầu Hến, lên bậc đá rồi khuất hẳn.",
+     "x": 50,
+     "y": 2
     }
    ],
    "sfx": [],
@@ -320,16 +319,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "1 giờ rưỡi sáng, Hến nhảy qua Vạch Đỏ, hàng phao cấm vượt. 4 giờ 15 nước lên.",
+     "text": "1 giờ rưỡi sáng, Hến nhảy qua Vạch Đỏ. 4 giờ 15 nước lên.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Khắp đảo không có anh. Vậy em ra biển kiếm!",
+     "text": "Lính gác đi rồi! Khắp đảo không có anh, vậy em ra biển kiếm.",
      "x": 50,
-     "y": 90
+     "y": 92
     }
    ],
    "sfx": [],
@@ -343,7 +342,7 @@
    "mood": "A",
    "place": "day-bien",
    "scene_tint": "deep teal night, warm orange lantern light",
-   "shot": "extreme close-up of a face",
+   "shot": "medium close-up",
    "group_with": null,
    "cast": [
     {
@@ -353,16 +352,16 @@
      "expression": "concentrated"
     }
    ],
-   "action_en": "the face of HEN lying sideways, one ear pressed flat on wet black rock, eyes closed, a small lantern standing on the rock behind her head",
+   "action_en": "HEN bends down over a flat wet black rock and presses the side of her head against it, her ear flat on the stone, eyes closed, both hands flat on the rock beside her face, a small lantern standing on the rock behind her head",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "inner",
-     "text": "Hết dấu giày anh rồi. Đi hướng nào đây?",
+     "text": "Ngoài này không còn dấu giày nào. Đi hướng nào đây?",
      "x": 50,
-     "y": 8
+     "y": 9
     },
     {
      "who": "",
@@ -376,8 +375,8 @@
     {
      "text": "THÌNH…",
      "size": "M",
-     "x": 66,
-     "y": 80,
+     "x": 30,
+     "y": 87,
      "rotate": 0
     }
    ],
@@ -410,14 +409,14 @@
      "type": "inner",
      "text": "Đi theo tiếng này, coi ở đâu ra.",
      "x": 50,
-     "y": 8
+     "y": 9
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Lạ ghê. Thình, thình… tiếng thứ ba lúc nào cũng yếu xìu.",
+     "text": "Lạ ghê. Cứ tới nhịp thứ ba là yếu xìu.",
      "x": 50,
-     "y": 90
+     "y": 92
     }
    ],
    "sfx": [
@@ -425,7 +424,7 @@
      "text": "THÌNH… THÌNH…",
      "size": "M",
      "x": 50,
-     "y": 24,
+     "y": 84,
      "rotate": 0
     }
    ],
@@ -465,8 +464,8 @@
     {
      "text": "ỤP!",
      "size": "L",
-     "x": 70,
-     "y": 18,
+     "x": 25,
+     "y": 84,
      "rotate": 10
     }
    ],
@@ -621,9 +620,9 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Giờ quay về thì 4 giờ 16 mới tới bờ.",
+     "text": "3 giờ rồi. Chạy về nhanh mấy cũng 4 giờ 16 mới tới bờ.",
      "x": 50,
-     "y": 7
+     "y": 8
     },
     {
      "who": "hen",
@@ -654,7 +653,7 @@
      "expression": "seen from behind, still"
     }
    ],
-   "action_en": "HEN stands still in the middle of the picture, seen from the knees up, and looks back over her shoulder; far away on the left horizon one tiny orange spark of a lighthouse, far away on the right a faint blue glow rises from the ground; only one person in the picture",
+   "action_en": "HEN stands still on the left, seen from behind from the knees up, and looks toward the right; far away on the right a strong cold blue glow rises from the ground on the dark horizon and lights up the mist; only one person in the picture",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
@@ -680,7 +679,7 @@
    "shot": "close-up of the ground",
    "group_with": null,
    "cast": [],
-   "action_en": "a round brown cork float on a short rope drops into dark wet mud with a splash, right beside two black rubber boots and the lower legs of one standing person; no face visible",
+   "action_en": "close to the ground: two muddy black boots of one running person splash through a shallow puddle on the dark mud, seen from behind, running toward a strong cold blue glow on the horizon",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
@@ -695,14 +694,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hết đường về. Hến quăng luôn cái phao cho nhẹ, chạy tới.",
+     "text": "Hết đường về rồi. Hến chạy thẳng tới chỗ sáng xanh.",
      "x": 50,
      "y": 98
     }
    ],
    "sfx": [
     {
-     "text": "BỘP",
+     "text": "TÕM TÕM",
      "size": "M",
      "x": 64,
      "y": 82,
@@ -769,7 +768,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ánh sáng ở dưới một cái vực. Hến bám mép đá ngó xuống.",
+     "text": "Ánh xanh hắt lên từ dưới vực. Hến bám mép đá ngó xuống.",
      "x": 50,
      "y": 2
     }
@@ -830,8 +829,8 @@
     {
      "text": "THÌNH…",
      "size": "M",
-     "x": 50,
-     "y": 56,
+     "x": 30,
+     "y": 88,
      "rotate": 0
     }
    ],
@@ -855,7 +854,7 @@
      "expression": "realising"
     }
    ],
-   "action_en": "two wide dark brown eyes of HEN reflecting blue light and tiny walking figures",
+   "action_en": "two wide sea-green eyes of HEN reflecting blue light and tiny walking figures",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
    "dialogue": [
@@ -864,7 +863,7 @@
      "type": "inner",
      "text": "…là tiếng chân người đẩy bánh xe đá.",
      "x": 50,
-     "y": 88
+     "y": 91
     }
    ],
    "sfx": [],
@@ -903,8 +902,8 @@
      "who": "hen",
      "type": "shout",
      "text": "Chú Bảy?! Chú còn sống?!",
-     "x": 50,
-     "y": 88,
+     "x": 76,
+     "y": 92,
      "off": true
     }
    ],

@@ -77,6 +77,14 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 24. Mực: `oversized mint green t-shirt, loose dark navy knee-length shorts, barefoot`.
 25. Hai người nhỏ xíu trên xuồng hay bị tráo áo quần. Kéo gần lại: `sitting, cowboy shot, from front`, hai người ngồi trong xuồng, cánh buồm sau lưng.
 26. Máy hay vẽ nước quanh xuồng. Vũng nước lác đác thì giữ, còn nước tràn thì đổi thành bùn bằng mã, đừng vẽ lại.
+27. Lún bùn: `upper body, from front, partially submerged, waist-deep in water, water surface in front of her … the opaque mud surface hides everything below her ribs and fills the whole lower part of the picture`, xong đổi màu nước thành bùn. `cowboy shot` hay `wide shot` thì lòi chân.
+28. Nằm trên giường, trùm chăn quanh vai: áo quần hay biến mất. Tránh hẳn, hoặc chỉ lấy cận mặt có cổ áo.
+29. Nhảy: `from side, running, jumping, midair, both feet off the ground, one knee up, one leg stretched forward`.
+30. Ngó xuống vực: `from below, looking down at viewer, lying on stomach, leaning forward over a cliff edge, rough natural rocks`. Ghi `chasm walls` hay `ledge` một mình thì ra cái giếng.
+31. Không ví von trong câu tả (`as big as a tent` là máy vẽ cái lều).
+32. Bánh xe đá: `enormous horizontal stone wheel like a ship's capstan, with long thick wooden bars sticking out all around it`, sau lưng có `a massive round stone gate glows bright cold blue`.
+33. Chú Bảy luôn có `short grey hair, small black mustache` và `conical straw hat hanging on his back`. Đồng hồ của Hến: `old round silver wristwatch with white dial and brown leather strap`; dây ra màu khác thì nhuộm nâu lại bằng mã.
+34. Hai tay ôm một vật (mỏ neo, dây, cột) hay mọc bàn tay thứ ba. Đếm tay từng khung trước khi đưa chấm.
 
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.
