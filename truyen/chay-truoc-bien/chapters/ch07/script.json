@@ -10,15 +10,22 @@
    "scene_tint": "cold dark blue cave, tiny warm oil lamps",
    "shot": "medium shot from the side",
    "group_with": null,
-   "cast": [],
-   "action_en": "a row of three exhausted grown men with gaunt unshaven faces sleep side by side on straw mats on the rock floor, wrapped in old blankets up to their chests, seen close from the side; a tiny oil lamp stands on the ground in front of them",
-   "background_en": "a low cave in black rock with a few small oil lamps, straw sleeping mats, rows of Vietnamese names of dead people written on the rock wall (this text is intended)",
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
+    }
+   ],
+   "action_en": "HEN on the left sits awake against the rock wall, hugging her knees, her scarf around her; on the right two exhausted grown men with gaunt unshaven faces sleep side by side on straw mats under old blankets; a tiny oil lamp stands on the ground between them",
+   "background_en": "a low cave in black rock with a few small oil lamps, straw sleeping mats, rows of small carved scratches on the rock wall",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 2 đêm tới Hội Cạn, đêm cả đảo xuống biển. Nước lên lúc 3 giờ 55.",
+     "text": "Còn 2 đêm tới Hội Cạn. Nước lên lúc 3 giờ 55.",
      "x": 50,
      "y": 2
     },
@@ -58,13 +65,20 @@
     }
    ],
    "action_en": "HEN on the left holds up a small oil lamp to a rock wall covered with rows of short scratched lines; NHAM on the right sits on the ground and looks up at the wall",
-   "background_en": "a low cave in black rock with a few small oil lamps, straw sleeping mats, rows of Vietnamese names of dead people written on the rock wall (this text is intended)",
+   "background_en": "a low cave in black rock with a few small oil lamps, straw sleeping mats, rows of small carved scratches on the rock wall",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Vách hang khắc tên người chết vì đẩy bánh xe. Đầu tiên: Sáng, con trai ông Đèn.",
+     "text": "Vách hang khắc tên những người chết vì đẩy bánh xe.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tên trên cùng là Sáng, con trai ông Đèn.",
      "x": 50,
      "y": 98
     }
@@ -132,7 +146,7 @@
      "type": "narr",
      "text": "Ông tìm ra Cửa đá dưới đáy biển.",
      "x": 50,
-     "y": 14
+     "y": 13
     },
     {
      "who": "",
@@ -163,14 +177,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Muốn mở Cửa, đêm nào cũng phải đẩy bánh xe đá.",
+     "text": "Sáng — con trai ông Đèn, đi đầu",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Hai mươi bốn người xung phong. Đi đầu là Sáng.",
+     "text": "Phải có người đẩy bánh xe, Cửa mới mở. Hai mươi bốn người xung phong.",
      "x": 50,
      "y": 98
     }
@@ -211,8 +225,8 @@
      "who": "den",
      "type": "say",
      "text": "Có ai chịu đi giữ biển không?",
-     "x": 50,
-     "y": 88
+     "x": 52,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -237,7 +251,7 @@
     }
    ],
    "action_en": "NHAM speaks quietly, lamp light on his bearded face",
-   "background_en": "a low cave in black rock with a few small oil lamps, straw sleeping mats, rows of Vietnamese names of dead people written on the rock wall (this text is intended)",
+   "background_en": "a low cave in black rock with a few small oil lamps, straw sleeping mats, rows of small carved scratches on the rock wall",
    "technique": null,
    "dialogue": [
     {
@@ -251,15 +265,15 @@
      "who": "nham",
      "type": "say",
      "text": "Không ai giơ tay.",
-     "x": 72,
-     "y": 9
+     "x": 40,
+     "y": 13
     },
     {
      "who": "nham",
      "type": "say",
      "text": "Mà cũng không ai hỏi: “Giữ biển là làm gì?”",
      "x": 50,
-     "y": 88
+     "y": 92
     }
    ],
    "sfx": [],
@@ -290,28 +304,28 @@
     }
    ],
    "action_en": "HEN on the left and NHAM on the right sit on the ground facing each other, a small oil lamp on the ground between them",
-   "background_en": "a low cave in black rock with a few small oil lamps, straw sleeping mats, rows of Vietnamese names of dead people written on the rock wall (this text is intended)",
+   "background_en": "a low cave in black rock with a few small oil lamps, straw sleeping mats, rows of small carved scratches on the rock wall",
    "technique": null,
    "dialogue": [
     {
      "who": "nham",
      "type": "say",
-     "text": "Từ đó ông Đèn tự chọn người đem xuống, rồi nói là nước cuốn.",
-     "x": 66,
-     "y": 9
+     "text": "Từ đó ông Đèn tự chọn người đem xuống, rồi nói với đảo là nước cuốn.",
+     "x": 72,
+     "y": 5
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Ai chở xuống?",
-     "x": 30,
-     "y": 78
+     "x": 26,
+     "y": 14
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Đội trưởng Kình. Vợ tôi đó.",
-     "x": 66,
+     "text": "Đội trưởng Kình, vợ tôi. Bả sợ thiếu người đẩy thì tôi chết.",
+     "x": 60,
      "y": 92
     }
    ],
@@ -343,29 +357,29 @@
     }
    ],
    "action_en": "UTLUOM on the left lies propped up on one elbow on a straw mat and whispers; HEN on the right sits on the ground and turns her head to him",
-   "background_en": "a low cave in black rock with a few small oil lamps, straw sleeping mats, rows of Vietnamese names of dead people written on the rock wall (this text is intended)",
+   "background_en": "a low cave in black rock with a few small oil lamps, straw sleeping mats, rows of small carved scratches on the rock wall",
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Út Lượm — mới bị đưa xuống tuần trước",
-     "x": 50,
-     "y": 2
+     "who": "utluom",
+     "type": "say",
+     "text": "Anh Khơi tưởng chị chết rồi. Tới hồi em xuống đây, kể chị còn sống, ảnh mới chạy về.",
+     "x": 70,
+     "y": 5
     },
     {
      "who": "utluom",
      "type": "say",
-     "text": "Đêm nào anh Khơi cũng để thư dưới chân đèn cho chị. Chị không đọc hả?",
-     "x": 36,
-     "y": 18
+     "text": "Từ đó đêm nào ảnh cũng để thư dưới cây đèn nhà chị mà.",
+     "x": 68,
+     "y": 14
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Thư nào? Chị có thấy đâu.",
-     "x": 72,
-     "y": 90
+     "x": 26,
+     "y": 23
     }
    ],
    "sfx": [],
@@ -390,22 +404,22 @@
     }
    ],
    "action_en": "HEN stares into the small flame of an oil lamp, half her face in shadow",
-   "background_en": "a low cave in smooth black rock with a few small oil lamps and straw sleeping mats, Vietnamese names of dead people written on the rock walls (this text is intended)",
+   "background_en": "a low cave in smooth black rock with a few small oil lamps and straw sleeping mats, small carved scratches on the rock walls",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "inner",
-     "text": "Bữa nào mình về, ông Đèn cũng bưng cháo tới trước rồi…",
+     "text": "Ba năm anh không về… vì tưởng em chết rồi sao?",
      "x": 50,
-     "y": 9
+     "y": 6
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Vậy là ông lấy thư của anh.",
+     "text": "Vậy chắc ông Đèn lấy thư rồi. Sáng nào ông cũng ghé nhà trước khi mình về!",
      "x": 50,
-     "y": 88
+     "y": 92
     }
    ],
    "sfx": [],
@@ -442,23 +456,23 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Sao không ai trốn về?",
-     "x": 70,
-     "y": 9
+     "text": "Sao mọi người không trốn về luôn?",
+     "x": 72,
+     "y": 5
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Buông tay là nước ập về, mà bà con mình đang mò cá ngoài kia.",
-     "x": 34,
-     "y": 78
+     "text": "Ban ngày biển ngập, không đi được. Ban đêm bỏ đẩy là nước ập lên, cuốn hết bà con.",
+     "x": 30,
+     "y": 14
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Với lại Cửa đóng hai đêm là dưới này chết ngộp.",
-     "x": 34,
-     "y": 93
+     "text": "Đêm nào thằng Khơi cũng tranh thủ chạy về một lát, rồi lại xuống đẩy.",
+     "x": 40,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -488,14 +502,14 @@
      "expression": "counting aloud"
     }
    ],
-   "action_en": "HEN in front pushes a thick wooden bar with both hands; behind her NHAM pushes the next wooden bar and counts aloud; the enormous stone wheel fills the background",
+   "action_en": "HEN in front pushes a thick wooden bar with both hands; behind her NHAM pushes the next wooden bar and counts aloud, barefoot, his left foot wrapped in a dirty white cloth strip; the enormous stone wheel fills the background",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm xuống. Nghe tù và trên đảo, cả hang đẩy cho biển rút.",
+     "text": "Đêm xuống, tù và kêu. Cả hang đẩy cho biển rút.",
      "x": 50,
      "y": 2
     },
@@ -503,23 +517,23 @@
      "who": "hen",
      "type": "say",
      "text": "Sao tới nhịp thứ ba là yếu xìu vậy?",
-     "x": 26,
-     "y": 80
+     "x": 30,
+     "y": 11
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Tại tôi. Chân tôi cụt một ngón.",
+     "text": "Tại chân trái tôi. Cụt một ngón, đạp không nổi.",
      "x": 70,
-     "y": 93
+     "y": 19
     }
    ],
    "sfx": [
     {
      "text": "THÌNH…",
      "size": "M",
-     "x": 50,
-     "y": 24,
+     "x": 18,
+     "y": 62,
      "rotate": 0
     }
    ],
@@ -564,8 +578,15 @@
      "who": "nhon",
      "type": "say",
      "text": "Hoa muống biển trên đảo nở chưa con?",
-     "x": 30,
-     "y": 88
+     "x": 34,
+     "y": 13
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Dạ…",
+     "x": 64,
+     "y": 94
     }
    ],
    "sfx": [],
@@ -596,17 +617,9 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Dạ…",
-     "x": 84,
-     "y": 14,
-     "off": true
-    },
-    {
-     "who": "hen",
-     "type": "say",
      "text": "Bác Nhơn?",
-     "x": 84,
-     "y": 34,
+     "x": 72,
+     "y": 94,
      "off": true
     }
    ],
@@ -663,7 +676,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bác Nhơn mất rồi. Hến vẫn không được buông tay.",
+     "text": "Bác Nhơn kiệt sức mà mất. Hến phải đẩy luôn phần bác.",
      "x": 50,
      "y": 2
     },
@@ -672,7 +685,7 @@
      "type": "say",
      "text": "Nở rồi bác. Nở đầy bãi.",
      "x": 50,
-     "y": 90
+     "y": 14
     }
    ],
    "sfx": [],
@@ -689,7 +702,7 @@
    "shot": "low angle close shot",
    "group_with": null,
    "cast": [],
-   "action_en": "a bright jagged crack runs through the thick stone axle in the middle of the wheel, blue light and water spraying out",
+   "action_en": "a bright jagged blue crack runs up the thick round stone pillar that stands in the middle of the enormous flat stone wheel and holds it in place; water sprays out of the crack, small stones fall",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
    "dialogue": [],
@@ -697,8 +710,8 @@
     {
      "text": "RẮC…",
      "size": "L",
-     "x": 34,
-     "y": 22,
+     "x": 66,
+     "y": 24,
      "rotate": -12
     }
    ],
@@ -720,31 +733,26 @@
      "version": "default",
      "position": "fg",
      "expression": "grim"
-    },
-    {
-     "id": "hen",
-     "version": "default",
-     "position": "mid",
-     "expression": "alarmed"
     }
    ],
-   "action_en": "NHAM on the left looks at HEN with fear; HEN on the right looks alarmed; behind them a glowing blue crack runs across the top of the thick stone wheel",
+   "action_en": "NHAM on the left looks at HEN with fear and points back at the pillar behind him; HEN on the right looks alarmed; behind them the thick round stone pillar in the middle of the flat stone wheel, a glowing blue crack running up its side",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
    "dialogue": [
     {
      "who": "nham",
      "type": "say",
-     "text": "Trục bánh xe nứt cả tuần nay. Tới đêm Hội là gãy.",
-     "x": 36,
-     "y": 9
+     "text": "Trục bánh xe nứt rồi, nên đêm nào nước cũng lên sớm hơn. Tới Hội là gãy.",
+     "x": 66,
+     "y": 6
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Đêm Hội có ba trăm bốn mươi người dưới đáy biển!",
-     "x": 66,
-     "y": 88
+     "x": 26,
+     "y": 93,
+     "off": true
     }
    ],
    "sfx": [],
@@ -775,22 +783,22 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Cô chạy nhanh nhất đảo. Về báo đi!",
-     "x": 50,
-     "y": 9
+     "text": "Cô chạy nhanh nhất đảo. Về báo mọi người đừng xuống biển!",
+     "x": 42,
+     "y": 5
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Đừng cho Kình biết. Vợ tôi xót chồng, kéo tôi lên liền.",
+     "text": "Đừng cho Kình biết trục nứt. Bả mà kéo tôi lên là thiếu người đẩy.",
      "x": 50,
-     "y": 79
+     "y": 15
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Thiếu một người đẩy là chết hết.",
-     "x": 50,
+     "text": "Thiếu thêm một người là chết hết.",
+     "x": 52,
      "y": 93
     }
    ],
@@ -828,16 +836,16 @@
     {
      "who": "utluom",
      "type": "say",
-     "text": "Em đẩy thay cho! Chạy đi chị!",
-     "x": 34,
-     "y": 7
+     "text": "Phần chị để tụi em chia nhau! Chạy đi!",
+     "x": 32,
+     "y": 6
     },
     {
      "who": "utluom",
      "type": "say",
-     "text": "Nói má em khỏi cúng nữa! Có cúng thì cúng gà nghen!",
-     "x": 34,
-     "y": 88
+     "text": "Nói má khỏi cúng em nữa! Để dành con gà, em về ăn!",
+     "x": 36,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -861,14 +869,14 @@
      "expression": "hiding, alert"
     }
    ],
-   "action_en": "HEN crouches on a rock in the lower right of the picture, seen from behind, and watches; on the other side of the pit a large wooden sledge with a dark navy sail and one lantern stands at the rocky rim, and the dark silhouette of one man sits beside it",
+   "action_en": "HEN crouches behind a rock in the lower right of the picture, seen from behind, and watches; on the other side of the pit a large wooden sledge with a dark navy sail and one lantern stands at the rocky rim; beside the mast the dark silhouette of a tall woman with one long braid, and on the edge of the deck the dark silhouette of a man sitting",
    "background_en": "the rocky rim of a vast round chasm in the dry seabed at night, cold blue light rising from deep below",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Lên tới miệng vực, Hến núp vội: xe Kình vừa chở ai tới.",
+     "text": "Lên tới miệng vực, Hến núp vội: có chiếc xuồng vừa ghé vô.",
      "x": 50,
      "y": 2
     }
@@ -878,7 +886,7 @@
      "text": "KÍTTT",
      "size": "M",
      "x": 66,
-     "y": 26,
+     "y": 24,
      "rotate": -6
     }
    ],
@@ -895,16 +903,23 @@
    "shot": "close-up, low angle",
    "group_with": null,
    "cast": [],
-   "action_en": "extreme low angle close-up from behind: a man walks away from the viewer over wet mud, only one leg from the knee down is visible, dark rolled trousers and a big worn brown laced boot; the heel is lifted so that the whole sole faces the viewer, with a big X of thick orange thread stitched in the middle of the sole",
+   "action_en": "low angle close-up: the two big worn brown laced boots of a man who sits on the edge of a wooden sledge with his legs stretched out, both soles face the viewer, lantern light on them; a big X of thick orange thread is stitched in the middle of the right sole",
    "background_en": "dark night, orange lantern light",
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Người trên xuồng ngồi duỗi chân ra.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "hen",
      "type": "inner",
      "text": "Chữ X mình vá… Giày anh Khơi!",
-     "x": 50,
-     "y": 92,
+     "x": 26,
+     "y": 13,
      "off": true
     }
    ],
@@ -944,7 +959,7 @@
      "type": "narr",
      "text": "Ba năm đi tìm anh.",
      "x": 50,
-     "y": 2
+     "y": 98
     }
    ],
    "sfx": [],
@@ -981,7 +996,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi — anh của Hến",
+     "text": "Đêm qua Khơi về nhà chờ Hến tới sáng, nên kẹt lại đảo. Đêm nay anh mới ra được.",
      "x": 50,
      "y": 2
     },
@@ -1021,16 +1036,16 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Mình mà kêu, anh sẽ bỏ hết để đưa mình về.",
-     "x": 50,
-     "y": 9
+     "text": "Muốn kêu quá. Mà kêu thì anh sẽ bỏ đẩy để đưa mình về.",
+     "x": 44,
+     "y": 6
     },
     {
      "who": "hen",
      "type": "inner",
      "text": "Bác Nhơn mất rồi. Thiếu thêm anh là chết cả hang.",
      "x": 50,
-     "y": 88
+     "y": 92
     }
    ],
    "sfx": [],
@@ -1086,7 +1101,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trục nứt, nước phụt lên khắp nơi. Hến chạy thẳng về đảo.",
+     "text": "Trục nứt, nước phụt lên khắp đáy biển. Hến chạy thẳng về đảo.",
      "x": 50,
      "y": 2
     }
@@ -1095,8 +1110,8 @@
     {
      "text": "PHỤT!",
      "size": "L",
-     "x": 17,
-     "y": 66,
+     "x": 22,
+     "y": 30,
      "rotate": -8
     },
     {
@@ -1127,16 +1142,23 @@
      "expression": "stunned, touching a print"
     }
    ],
-   "action_en": "KHOI kneels on the mud beside a burning lantern and looks down at one row of small boot prints pressed in the mud; the prints lead away toward a small distant white lighthouse on the horizon; only one person in the picture",
-   "background_en": "a wide flat plain of smooth dark mud at night, a straight dark horizon",
+   "action_en": "at the rocky rim of a chasm, cold blue light rising on the left, KHOI kneels on the mud beside a burning lantern and looks down at one row of small boot prints pressed in the mud; the prints lead away from the rim to the right into the dark; only one person in the picture",
+   "background_en": "the rocky rim of a vast round chasm in the dry seabed at night, cold blue light rising from deep below",
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Cùng lúc đó, ở miệng vực.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "khoi",
      "type": "inner",
-     "text": "Dấu giày của Hến! Em vừa chạy về đảo…",
-     "x": 40,
-     "y": 8
+     "text": "Dấu giày của Hến! Em mới chạy về đảo…",
+     "x": 34,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -1166,14 +1188,14 @@
      "expression": "heartbroken half smile"
     }
    ],
-   "action_en": "BAY on the left sits on the ground wrapped in an old sack, no hat and speaks; KHOI on the right kneels on one knee and turns his head to look into the distance",
+   "action_en": "at the same rocky rim, cold blue light from the chasm behind them: BAY on the left sits on the ground wrapped in an old sack and speaks; KHOI on the right kneels on one knee and turns his head to look into the distance",
    "background_en": "the rocky rim of a vast round chasm in the dry seabed at night, cold blue light rising from deep below",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Chú Bảy — hàng xóm của Hến",
+     "text": "Chú Bảy — lên miệng vực gọi Khơi xuống đẩy",
      "x": 50,
      "y": 2
     },
@@ -1181,15 +1203,15 @@
      "who": "bay",
      "type": "say",
      "text": "Khơi! Hến nó xuống tận đây tìm con đó.",
-     "x": 38,
-     "y": 18
+     "x": 30,
+     "y": 13
     },
     {
      "who": "bay",
      "type": "say",
      "text": "Nó mới chạy về báo trục sắp gãy.",
-     "x": 38,
-     "y": 88
+     "x": 36,
+     "y": 93
     }
    ],
    "sfx": [],
@@ -1218,27 +1240,26 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "nham",
-     "type": "yell",
-     "text": "KHƠI ƠI!!!",
-     "x": 20,
-     "y": 9,
-     "off": true
+     "who": "",
+     "type": "narr",
+     "text": "Dưới vực, Nhâm kêu vọng lên.",
+     "x": 50,
+     "y": 2
     },
     {
      "who": "nham",
      "type": "yell",
-     "text": "THIẾU NGƯỜI ĐẨY!!!",
-     "x": 20,
-     "y": 21,
+     "text": "KHƠI ƠI!!! THIẾU NGƯỜI ĐẨY!!!",
+     "x": 32,
+     "y": 12,
      "off": true
     },
     {
      "who": "khoi",
      "type": "inner",
-     "text": "Mai anh về nghen, Hến.",
-     "x": 76,
-     "y": 31,
+     "text": "Anh phải xuống đẩy. Mai anh về nghen, Hến.",
+     "x": 56,
+     "y": 93,
      "off": true
     }
    ],

@@ -220,3 +220,18 @@ Chương 6 (27 khung), chiều 25/12, cùng cách chấm:
 - Vòng 3 chê: câu "thấy vậy" không rõ thấy gì, bong bóng của Hến và Nhâm chĩa cùng một phía, người đẩy bánh xe mặc giống nhau, vạch mới khắc nằm giữa vạch cũ, tóc Hến có khung ngả nâu.
 - Đã sửa sau vòng 3, chưa chấm lại: viết lại câu ở 14a, 20, 22, 23, đuôi bong bóng của Hến ở 14 quay sang trái, 03 có Nhâm đầu trọc, chú Bảy, Út Lượm, 08 xoá vạch phía trên dao, tóc Hến ở 16 sẫm lại, bếp ở 23 thành lửa than.
 - Chưa sửa: Hến đẩy thanh gỗ ngang miệng ở 18, mảnh tàu đắm ở 21 khó nhận ra, bác Nhơn râu rậm hơn bản mẫu ở 07.
+
+Chương 7 (30 khung), tối 25/12, cùng cách chấm:
+
+| Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
+| --- | --- | --- | --- |
+| 1 | 6 / 7,5 / 7 / 8 | 7 / 7,5 / 6,5 / 8,5 | 8,7 / 8,1 |
+| 2 | 8 / 8 / 6,5 / 8,5 | 7,5 / 8 / 7 / 8,5 | 8,5 / 8,1 |
+| 3 | 7,5 / 8,5 / 7 / 8,5 | 8 / 8,5 / 7 / 8,5 | 8,8 / 8,2 |
+
+- Vòng nào cả hai cũng kể lại đúng, cảnh đứng cách anh năm mét mà không kêu được khen nhất.
+- Vòng 1 chê: chuyện lá thư và ba năm Khơi không về khó hiểu, ông Đèn mặt em bé, Hến không núp, chữ khắc thiếu dấu. Trước vòng 2 đã viết lại câu ở 08, 09, 10, 11, 18, 20, 24, 25, 28, 29, 30, dựng lại 22, 23, 24, in lại tên trên vách.
+- Trước vòng 3 đã vẽ lại 06 (ông Đèn già thật), 12, 14, 25 (Hến bịt miệng), 27 (nước ra nước), làm tối 04, mắt Út Lượm về nâu ở 09, 20, dấu sắc của tên Sáng rõ trên điện thoại, sửa tám câu.
+- Vòng 3 chê: Hến chạy bằng quần đen bó, Khơi và chú Bảy như ngồi dưới giếng, lời ghi xuồng Kình mà không thấy Kình, vài câu dồn ý.
+- Đã sửa sau vòng 3, chưa chấm lại: quần nâu và hai chân rõ ở 27, trả 29 về bản ngồi trên miệng vực, viết lại câu ở 08, 09, 10, 11, 19, 21, 22, 24, 27.
+- Chưa sửa: dây hạt của Nhâm mỗi khung một cỡ, bác Nhơn râu rậm hơn bản mẫu, bánh xe ở 04 nhìn như giếng có nan, bàn tay ở 15 chưa rõ là buông.

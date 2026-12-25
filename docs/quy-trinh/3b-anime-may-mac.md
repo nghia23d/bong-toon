@@ -93,6 +93,15 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 40. Mặt người trong ánh xanh hay ra da xám như người chết. Nhuộm lại vùng da (a 11, b 12 trong Lab), giữ nguyên lòng trắng mắt và răng.
 41. Đi giật lùi, dấu giày: dấu nằm phía trước mũi giày, mũi dấu quay về người xem. In bằng `dau2.py`, tính bốn góc theo đường chân trời và cỡ giày trong tranh.
 42. Trước khi xoá một vật "thừa" trong tranh, tìm nó trong kịch bản các chương sau. Phong thư dưới cây đèn ở 6:17 là manh mối của 7:09.
+43. Khăn, vòng cổ hay nhảy sang người bên cạnh. Người không đeo khăn thì ghi `bare neck` ngay sau trang phục của họ, và tả người đeo khăn trước.
+44. Nhâm: viết `the slim bald man`. Chữ `big` làm Nhâm vạm vỡ.
+45. Hai người ở xa nhau trong cùng một khung mà máy cứ vẽ sát nhau: chỉ tả một người, người kia ngoài khung hoặc ghép tay. Cảnh đông người quanh bánh xe thì ghép thô rồi vẽ lại với `manh` 0.5–0.6.
+46. Bùn đêm: `dark brown matte soft mud ground`. Chữ `wet mud` ra mặt nước gợn sóng, không in dấu giày lên được.
+47. Chữ khắc trên đá (tên trên vách, chương 7 khung 02) in bằng mã theo điểm tụ của bức tường, đừng nhờ máy vẽ.
+48. Giày anh Khơi luôn là `tall brown laced leather boots with folded cuffs`. Chỉ ghi `brown leather boots` thì khung này ủng cao, khung kia giày thấp.
+49. **Người già ra mặt em bé gắn râu** (hay gặp ở cảnh ban ngày, nền sáng): bỏ thẻ mặt tròn, mắt to, ghi thẳng `old man, elderly, 70 years old, long wrinkled face, deep wrinkles on forehead and around eyes, hollow cheeks, narrow tired eyes`, giữ nguyên tóc, râu, áo.
+50. **Nhịn không kêu** thì vẽ `covering own mouth, hand over own mouth`. Tả "sắp kêu" là máy vẽ há miệng, chìa tay, ngược với lời nghĩ.
+51. **Nước phụt từ đất:** `splashing geysers of blue sea water, spraying up from cracks in the mud, water drops, foam`. Chữ `columns` ra trụ đá trắng. **Quần rộng:** `very loose wide brown trousers, baggy pants`; chỉ ghi `long trousers` thì ra quần bó.
 
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.
