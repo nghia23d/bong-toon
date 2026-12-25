@@ -311,7 +311,7 @@ Rà lại cả bộ, mục tiêu 9 (26/12, theo yêu cầu của Nghĩa: soát h
 - Trước vòng 2: đổi vỏ tù và cả truyện sang vỏ ốc của 2:09 (1:16b, 10:14, 11:10), nhuộm quần Hến một màu, sơn trắng mặt đồng hồ, gắn đèn đeo hông cho Mực ở 04, cắt đáy 13, viết lại hai lời dẫn.
 - Vòng 2 còn chê: 03 biển vẫn đầy nước dưới cầu, 04 và 22 Hến trông già hơn các khung khác. Ba khung này đang vẽ lại.
 - Vòng 3 (một người đọc): 8,5 / 8 / 7,5 / 8,5 · tranh 8,9 / 8,5, sau khi thay 03, 04, 22. Còn chê: đèn của Hến lúc vuông lúc tròn (06, 14, 18), 01 biển chưa cạn, 08 áo buông ngoài quần, 09 mắt mở, 21 nắm dây một tay. Bảy khung này đã vẽ lại.
-- Vòng 4 (một người đọc): 8,5 / 8 / 8 / 8,5 · tranh 8,8 / 8,5, kể lại đúng hết. Sau vòng 4: 15 dấu giày cùng chiều với 11, 24 đảo giống khung 1, 21 hai ủng cùng màu, 22 bỏ cụm hơi thở, viết lại câu ở 17 và 25. 02 đang vẽ lại cho dân đảo cầm đèn.
+- Vòng 4 (một người đọc): 8,5 / 8 / 8 / 8,5 · tranh 8,8 / 8,5, kể lại đúng hết. Sau vòng 4: 15 dấu giày cùng chiều với 11, 24 đảo giống khung 1, 21 hai ủng cùng màu, 22 bỏ cụm hơi thở, viết lại câu ở 17 và 25. 02 vẽ thử ba bản nữa nhưng giữ bản cũ (bùn cạn rõ và có tháp đèn hơn).
 
 Chương 2 (29 khung):
 
@@ -320,12 +320,14 @@ Chương 2 (29 khung):
 | 1 | 8 / 7,5 / 7,5 / 8,5 | 8 / 8 / 7,5 / 8,5 | 8,6 / 7,9 |
 | 2 | 8,5 / 8,5 / 7 / 8,5 | | 8,5 / 7,9 |
 | 3 | 8,5 / 8 / 7,5 / 8,5 | | 8,7 / 8,2 |
+| 4 | 8,5 / 8,5 / 7,5 / 8,5 | | 9,0 / 8,4 |
 
 - Trước vòng 1: vẽ lại 05, 07, 08, 17, ghép 10 trước đúng vỏ ốc của 09, đồng hồ tháp cùng mặt trắng vạch đen 10 giờ ở 05, 06, 07, 08.
 - Vòng 1 chê: 17 Kình ôm cây gậy thừa, 20 Khơi thừa bàn tay và tóc khác 21, 12 áo buông ngoài quần, 04 Hến trông già, hai câu về đồng hồ và nhét sáp khó hiểu.
 - Sau vòng 1: 17 quay về bản Kình chỉ tay, đeo găng đen; 23 đồng hồ bạc dây nâu; viết lại 05, 07, 10. 04, 12, 19, 20 vẽ lại.
 - Sau vòng 2: đèn của Mực một mẫu ở 02, 03, 04; bùn nâu ở 13, 24, 24b, 26, 26b; dấu giày lõm; sẹo của Kình ở 17, 24, 25.
 - Vòng 3 chê: 01 cậu bé thổi ốc dễ nhầm Mực, 26b còn nửa chữ X, 08 ông Đèn già kiểu thật, 22 lỗ ván tròn quá, 27 con mắt hơi rợn.
-- Sau vòng 3: 01 đổi áo đỏ gạch, 26b quệt mất chữ X, sửa câu ở 10. 08, 22, 27 đang vẽ lại.
+- Sau vòng 3: 01 đổi áo đỏ gạch, 26b quệt mất chữ X, sửa câu ở 10. Vẽ lại 08 (mắt tròn, vẻ mặt đang hỏi), 27 (Hến núp sau ván nhìn ra, thay con mắt trong lỗ), 22 làm miệng lỗ ván gãy lởm chởm.
+- Vòng 4 kể lại đúng hết. Còn chê: 22 đèn lơ lửng, 05 không thấy đồng hồ đeo tay trong khi hai người đang nói về nó, 14 tàu đắm như thùng gỗ, chữ "sạch" và "nằm" không khớp tranh. Đã bỏ đèn ở 22, sửa câu ở 21, 22, 23, 26; 05 và 14 đang vẽ lại.
 
 Chương 3 tới 10: soi lưới cả chương, chỉnh màu cho đồng bộ (tóc Tép 3:03, 3:09, 3:12; quần Hến 4:15, 8:08, 8:14, 8:16, 10:05; ủng 8:14, 8:16; đồng hồ 8:15, 8:17; khe quần ủng 5:20; giày Khơi 6:14a; áo Kình 10:21). Khung cần vẽ lại nằm trong hàng đợi, chấm sau khi thay.
