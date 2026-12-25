@@ -331,3 +331,7 @@ Chương 2 (29 khung):
 - Vòng 4 kể lại đúng hết. Còn chê: 22 đèn lơ lửng, 05 không thấy đồng hồ đeo tay trong khi hai người đang nói về nó, 14 tàu đắm như thùng gỗ, chữ "sạch" và "nằm" không khớp tranh. Đã bỏ đèn ở 22, sửa câu ở 21, 22, 23, 26; 05 và 14 đang vẽ lại.
 
 Chương 3 tới 10: soi lưới cả chương, chỉnh màu cho đồng bộ (tóc Tép 3:03, 3:09, 3:12; quần Hến 4:15, 8:08, 8:14, 8:16, 10:05; ủng 8:14, 8:16; đồng hồ 8:15, 8:17; khe quần ủng 5:20; giày Khơi 6:14a; áo Kình 10:21). Khung cần vẽ lại nằm trong hàng đợi, chấm sau khi thay.
+
+## Rà cả truyện, mục tiêu 9 · 26/12 (rạng sáng)
+- Soi từng khung cỡ lớn chương 1 đến 11, sửa cho khớp cả truyện: một vỏ tù và (11:15), buồm kem một mảng cam (3:05, 3:06, 3:20, 3:22b, 4:02 đến 4:24), đồng hồ ở tay trái (1:19, 6:04, 6:06, 6:09, 7:11, 7:26, 10:01), ông Đèn hói đỉnh (1:16, 1:16b, 1:23, 2:05, 2:07, 11:03, 11:04, 11:06), ủng đen (1:04, 1:22, 3:18), sẹo Kình (4:05, 4:26). Khung mới: 2:05, 2:14, 3:04, 4:25, 4:26, 7:04, 9:10.
+- Chương 3, người đọc lạ: 8 / 8 / 7 / 8,5, kể lại đúng cả chương. Tranh: nhất quán 9,1 / chung 8,5. Chê: 05 thuyền nhạt và Tép già, 12 tay xuyên cột, 21 và 22 chuông khác nhau, dây không nối chuông, 22b Hến không ngoái lại → vẽ lại năm khung này; sửa hai câu ở 22b, 23.
