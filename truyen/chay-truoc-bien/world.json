@@ -289,6 +289,70 @@
     "huge stranded jellyfish",
     "mudflat, giant stranded glowing jellyfish"
    ]
+  ],
+  "soat": [
+   {
+    "co": "\\{hen\\}",
+    "thieu": "scarf|focus|extreme close-up",
+    "nhac": "Hến thiếu khăn: ghi 'dusty orange scarf around neck'"
+   },
+   {
+    "co": "^(?=[^.]*(full body|wide shot|running|walking|kneeling|jumping|cowboy shot))(?![^.]*(upper body|close-up|focus)).*\\{hen\\}",
+    "thieu": "boots",
+    "nhac": "Hến thấy cả người mà thiếu 'loose brown trousers tucked into tall black knee boots'"
+   },
+   {
+    "co": "\\{hen\\}.*(trousers|pants)",
+    "thieu": "loose|baggy|wide brown",
+    "nhac": "quần Hến thiếu chữ 'loose/baggy': ra quần bó"
+   },
+   {
+    "co": "\\{tep\\}",
+    "thieu": "mustard yellow jacket.*teal collar",
+    "nhac": "Tép thiếu 'open mustard yellow jacket, teal collar, plain white t-shirt'"
+   },
+   {
+    "co": "\\{muc",
+    "thieu": "mint green",
+    "nhac": "Mực thiếu áo 'oversized mint green t-shirt': ra sơ mi trắng"
+   },
+   {
+    "co": "(?<!light )(?<!paper )(?<!paper-)(?<!glass )\\blantern\\b(?! light)(?!s on)",
+    "thieu": "hurricane lantern|paper lantern",
+    "nhac": "đèn cầm tay thiếu 'round black hurricane lantern with a glass globe'"
+   },
+   {
+    "co": "oil lamp",
+    "thieu": "chimney|cavern|cave|dim oil lamps",
+    "nhac": "đèn dầu thiếu 'round brass base, tall clear glass chimney'"
+   },
+   {
+    "co": "mallet",
+    "thieu": "no metal|wooden mallet",
+    "nhac": "búa thiếu 'plain wooden mallet, thick round log head, no metal'"
+   },
+   {
+    "co": "sailboat|rowboat",
+    "thieu": "mud|seabed|harbou?r|quay|sea |wave|water|beach|indoors",
+    "nhac": "xuồng thiếu nền: 'dried seabed, dark wet mud ground'"
+   },
+   {
+    "co": "\\{tep\\}.*\\bsail\\b(?! rope)",
+    "thieu": "one .{0,20}orange patch|navy|colorful",
+    "nhac": "buồm Tép thiếu 'one cream triangular sail with one small square orange patch'"
+   },
+   {
+    "co": "wristwatch.*wristwatch",
+    "nhac": "nhắc đồng hồ hai lần: mọc thêm đồng hồ trên đồ vật"
+   },
+   {
+    "co": "bald crown",
+    "nhac": "'bald crown' ra vương miện: 'bald on top of his head'"
+   },
+   {
+    "co": "motor|steering wheel",
+    "nhac": "truyện chỉ có xuồng gỗ, buồm, chèo"
+   }
   ]
  }
 }

@@ -1,0 +1,83 @@
+# 3a. Mẫu prompt: vẽ đúng ngay lần đầu
+
+Đọc khi: viết lời tả cho bất kỳ khung nào, truyện nào. Một trang này là đủ để viết; muốn biết vì sao có từng luật thì xem 109 điều ở `3b-anime-may-mac.md`.
+
+Rút ra từ 14 chương Chạy Trước Biển (hơn 380 khung, vẽ lại nhiều lượt). Phần lớn lỗi đến từ lời tả, không phải từ máy vẽ.
+
+## 1. Khung câu lệnh
+
+```
+<thẻ đếm người>, <món dễ mất: orange scarf>, <dáng>, <cỡ khung>, <góc máy>, <giờ>, <nơi chốn>, <nền phía sau>.
+The girl: {hen}, <áo quần đủ từ trên xuống>, <biểu cảm bằng thẻ>.
+The boy: {tep}, <áo quần>, <biểu cảm>.
+<Một câu thường: ai làm gì với ai, món đồ nối với cái gì.>
+```
+
+Ví dụ:
+
+```
+1girl, 1boy, orange scarf, standing, cowboy shot, from side, night, dark background, dried seabed, dark brown matte soft mud ground.
+The girl: {hen}, thick dusty orange scarf wrapped around neck, cream collared shirt, shirt tucked into trousers, loose baggy brown trousers, brown belt, tall black knee boots, shouting, wide open mouth.
+The boy: {tep}, open mustard yellow jacket, teal collar, plain white t-shirt, bare neck, loose baggy brown trousers, black boots, scared, wide eyes, sweat.
+The girl pulls the boy forward by his wrist.
+```
+
+- Chữ tả nét, mặt và tóc nhân vật tự chèn từ `world.json` và `bible.json`. Trong lời tả chỉ ghi `{hen}`, đừng tả lại mặt.
+- Một khung một hành động. Tối đa ba người thấy mặt, ba món đồ.
+- Áo quần chép y nguyên giữa các khung. Bỏ chữ nào là máy tự chế chữ đó.
+
+## 2. Trước khi viết khung đầu tiên của truyện mới
+
+1. Mỗi nhân vật khác nhau ở **ba thứ nhìn xa vẫn thấy**: kiểu tóc, màu áo, một món đeo. Màu áo hai người hay đi cùng nhau phải khác hẳn.
+2. Áo quần đơn giản, ít lớp, không hoa văn. Mỗi nhân vật một bộ cho cả truyện.
+3. Món nào quay lại nhiều lần (đèn, đồng hồ, thuyền, búa, nhà) thì viết **một cụm chữ cố định**, ghi vào `world.json → anime.soat`, và cắt sẵn một hình mẫu để dán.
+4. Vật khổng lồ hoặc manh mối của cốt truyện thì chốt **một bản vẽ gốc**, các khung sau cắt người dán vào bản đó.
+5. Ghi rõ vật nào đeo tay nào, sẹo bên nào, tóc rủ bên nào. Máy không nghe `left`, `right`; ai soát tranh phải nhìn bảng này.
+
+## 3. Mẫu theo loại cảnh
+
+| Cảnh | Chữ dùng |
+| --- | --- |
+| Cận mặt | `1girl, solo, portrait, face focus, <giờ>, blurry <nơi chốn> background` + `hands out of frame` |
+| Hai người nói chuyện | `upper body, from side, face to face, one continuous background` |
+| Chạy thoát thân | `running, leaning forward, speed lines, terrified, screaming, wide open mouth, sweat`; bỏ đồ cầm tay |
+| Nhảy | `from side, jumping, midair, both feet far above the ground, one knee up` |
+| Cả người nhìn từ sau | `from behind, full body`, chỉ tả tóc và áo, thêm `slim adult proportions, long legs` kẻo ra trẻ con |
+| Đám đông | `crowd, from behind, wide shot`, rồi kể từng kiểu người: `an old woman with a headscarf, a fat man with a mustache` |
+| Bàn tay, món đồ | `close-up, hands focus, head out of frame`, chỉ tả tay áo và món đồ |
+| Đêm ngoài trời | `night, starry sky, dark background` ngay câu đầu |
+| Đêm trong nhà | `indoors, night, dark interior, <vách gì> background` |
+| Người già | `old man, 70 years old, long wrinkled face, deep wrinkles, hollow cheeks`; bỏ thẻ mắt to, mặt tròn |
+| Khóc, sợ, giận | thẻ rõ: `crying, tears`, `gritted teeth, wide eyes`, `shouting, angry eyes`. Tả tâm trạng bằng câu văn là mặt tỉnh bơ |
+
+## 4. Chữ gây hoạ
+
+| Đừng viết | Máy vẽ ra | Viết thay |
+| --- | --- | --- |
+| `On the left the girl… On the right the boy…` | tranh cắt hai ô | `The girl: … The boy: …`, câu cuối nối hai người |
+| `without`, `not`, `never` | đúng thứ muốn bỏ | tả thứ thay vào đó |
+| `as big as a tent` | cái lều | `bigger than a house` hoặc cho nó làm nền |
+| `duck behind`, `bald crown` | con vịt, vương miện | `crouch down behind`, `bald on top of his head` |
+| `column of water` | cột đá | `geyser of foaming sea water with spray` |
+| `row of posts` | cả cánh đồng cọc | `three posts, far apart` |
+| `wet mud` ban đêm | mặt nước | `dark brown matte soft mud ground` |
+| `lantern`, `lamp`, `bowl` | mỗi khung một kiểu | cụm cố định của truyện |
+| `boots`, `trousers` | ủng thấp, quần bó | `tall black knee boots`, `loose baggy trousers` |
+| `big`, `muscular`, `tall` cho người phụ | mặt khác hẳn | chỉ dùng chữ trong `bible.json` |
+| `glowing blue light` khi cận mặt | lửa xanh | `dark, blue theme` |
+| tên nhân vật | chữ viết lên tranh | `{ten}` hoặc `the girl` |
+
+## 5. Việc không nhờ máy vẽ
+
+Vẽ khung chừa chỗ rồi làm bằng code: chữ khắc, giờ trên đồng hồ, dấu giày, vết sẹo, vệt máu, dây chăng ngang, bóng làm manh mối. Công cụ ở mục "In thêm" của `3b`.
+
+Sửa một chỗ trong tranh đẹp (xoá vật thừa, thêm người ở xa, đổi nét mặt, kéo người cao lên): klein, rồi `dan_sua.py` để chỉ lấy đúng chỗ đó, còn lại giữ nguyên tranh gốc.
+
+## 6. Thứ tự làm, đừng đảo
+
+1. Viết lời tả cả chương vào `ta-anh.json`.
+2. `python3 tools/ve-anh/xuong/soat-prompt.py <chương>` cho tới khi báo sạch. Máy soát bắt các lỗi ở mục 1 và 4; luật riêng của truyện nằm ở `world.json → anime.soat`.
+3. Đọc lời tả cạnh lời thoại: tranh có đủ thứ mà lời nhắc tới không, giờ và nơi có khớp khung trước không.
+4. Vẽ thử **ba khung khó nhất** của chương, mỗi khung hai hạt. Đạt mới vẽ cả chương.
+5. Hai hạt đều hỏng cùng một kiểu thì sửa lời tả hoặc đổi góc máy, đừng thử thêm hạt.
+6. Gặp lỗi mới: thêm một dòng vào mục 4 và một luật vào `soat-prompt.py`. Lỗi đã có luật thì không được lặp lại.

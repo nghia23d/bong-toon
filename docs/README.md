@@ -14,6 +14,7 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 | Viết **chương mới** cho truyện đang có | `docs/truyen/<slug>.md`, `<truyện>/story/outline.md` → `quy-trinh/2-kich-ban.md` | `<truyện>/chapters/chXX/script.json` | `npm run check`, rồi lần lượt các dòng Chấm, Vẽ, Người lạ đọc thử, Đăng thêm chương bên dưới |
 | Sửa **lời thoại, vị trí bong bóng, kịch bản** | `docs/truyen/<slug>.md` → `quy-trinh/2-kich-ban.md` | `<truyện>/chapters/chXX/script.json` (`text`, `x`, `y` tính theo % khung) | `npm run check`, xem bằng `npm run dev`, commit, `npm run deploy` |
 | **Vẽ, vẽ lại** khung bằng Codex | `quy-trinh/3-ve-anh.md` phần A | `<truyện>/chapters/`, `characters/` | `CHI=<slug> XEM=0 DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` |
+| **Viết prompt** cho khung tranh (mọi truyện) | `quy-trinh/3a-mau-prompt.md` | `truyen/<slug>/ta-anh.json`, luật riêng ở `world.json → anime.soat` | `python3 tools/ve-anh/xuong/soat-prompt.py <chương>` |
 | **Vẽ, vẽ lại** khung bằng máy Mac (Chạy Trước Biển) | `quy-trinh/3b-anime-may-mac.md` | `truyen/<slug>/ta-anh.json` | `python3 tools/ve-anh/xuong/ra-hang.py <chương>`, rồi các bước trong file đó |
 | **Chấm** ảnh, chữ, giao diện | `quy-trinh/5-cham-diem.md` | (chỉ đọc) | `TRUYEN=<slug> node tools/ve-anh/cham-anh.mjs <chương>` |
 | **Người lạ đọc thử** một chương (bắt buộc trước khi đăng) | `quy-trinh/5-cham-diem.md` mục ĐỌC THỬ | `<truyện>/story/da-ke.json` | `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs <chương>` |
@@ -42,7 +43,7 @@ Số khung còn thiếu của mọi truyện: `node tools/ve-anh/con-thieu.mjs`.
 ```
 AGENTS.md, CLAUDE.md     Luật cứng cho AI (CLAUDE.md chỉ nạp AGENTS.md).
 docs/
-  quy-trinh/             Cách làm chung cho mọi truyện: 0 phân vai, 1 truyện mới, 2 kịch bản, 3 vẽ ảnh, 3b vẽ cả chương bằng Anima, 4 web, 5 chấm điểm.
+  quy-trinh/             Cách làm chung cho mọi truyện: 0 phân vai, 1 truyện mới, 2 kịch bản, 3 vẽ ảnh, 3a mẫu prompt, 3b vẽ cả chương bằng Anima, 4 web, 5 chấm điểm.
   the-loai/              Gói văn phong + nét vẽ. Mỗi truyện chọn một gói.
   truyen/<slug>.md       Thẻ truyện: tóm tắt, nhân vật, thuật ngữ, luật, việc còn dở.
   y-tuong/               Ý tưởng truyện chưa làm.

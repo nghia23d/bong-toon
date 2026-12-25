@@ -8,7 +8,7 @@
 
 `PY=.may-ve/venv/bin/python`, `X=tools/ve-anh/xuong`, chương 3 làm ví dụ. Kịch bản mới để ở `.may-ve/ve-lai/kich-ban/ch03.json` tới khi đủ tranh.
 
-1. Soát lời tả trước khi vẽ, rẻ hơn vẽ lại: workflow `$X/soat-loi-ta.js`, `args: {goc, nhom:[[3,4],[5,6]]}`, mỗi nhóm một agent; đọc lại rồi chép chỗ sửa vào `ta-anh.json`. Sau đó `BAC=10 python3 $X/ra-hang.py 3` bỏ việc vào hàng vẽ (`hang-ve.sh`), tranh ra `.may-ve/ve-lai/an03/ch03-XX-h7.png`. Khoảng 72 giây một khung.
+1. Viết lời tả theo `3a-mau-prompt.md`, chạy `python3 $X/soat-prompt.py 3` tới khi sạch. Rồi soát ý, rẻ hơn vẽ lại: workflow `$X/soat-loi-ta.js`, `args: {goc, nhom:[[3,4],[5,6]]}`, mỗi nhóm một agent; đọc lại rồi chép chỗ sửa vào `ta-anh.json`. Sau đó `BAC=10 python3 $X/ra-hang.py 3` bỏ việc vào hàng vẽ (`hang-ve.sh`), tranh ra `.may-ve/ve-lai/an03/ch03-XX-h7.png`. Khoảng 72 giây một khung.
 2. `$PY $X/the.py 3` làm thẻ soát: tranh có lưới phần trăm, dưới là cảnh và thoại, để ở `.may-ve/ve-lai/the/ch03/`. Xem nhanh cả chương: `$PY $X/luoi.py 7 ".may-ve/ve-lai/an03/*.png"` ra `.may-ve/xem.jpg`.
 3. Giao một agent soát thẻ theo mục dưới (workflow `$X/soat-anh.js`, `args: {goc, ch:[{n:3}]}`), rồi `python3 $X/nhan.py <tệp kết quả>` ghi lời tả mới và in dòng bong bóng.
 4. Vẽ lại khung hỏng bằng **hạt mới** (tệp đã có thì máy bỏ qua): `BAC=09 python3 $X/ra-hang.py 3 05=22,33 11=22`. Hai hạt là đủ, sai cả hai thì đổi lời tả hoặc góc máy, đừng thử hạt thứ năm.
@@ -28,6 +28,8 @@ Máy vẽ ra chiếc giày thật, chữ X nổi, mặt đồng hồ có số l�
 | Chữ X khâu trên đế giày | `khau.py` | |
 | Đuôi khăn, tua khăn vẽ ra hình bàn tay | `tua_khan.py` | |
 | Ủng đen bị ánh đèn nhuộm nâu | `nhuom_den.py`: `den(a, [đa giác])` | Người đọc lạ để ý ủng, đồng hồ, khăn đổi màu giữa các khung hơn là mặt |
+| Quần Hến ngả vàng, xám | `quan_nau.py 5:20 "x,y x,y …"` | Khoanh sát quần, chừa ngón tay và da; `--lai` để làm lại từ bản cũ |
+| Sửa một chỗ bằng klein mà giữ nguyên tranh | `dan_sua.py <gốc> <bản sửa> <ra> "x,y x,y …"` | Tự canh lệch, khớp màu; khoanh rộng hơn cả hình cũ lẫn hình mới, không là sót tay áo cũ |
 | Hàng dấu giày đi xa dần | chiếu từng dấu lên mặt đất rồi gọi `in_dau`, dấu xa thì chỉ tô bóng | Hai chân lệch hai bên đường đi, bước cách đều |
 
 `sang.py` chạy đúng một lần mỗi ảnh. Từ 25/12/2026 nó tự nhìn ảnh: ảnh tối thì nâng, ảnh sáng thì gần như để nguyên, trắng hạ còn 91–96, màu gắt kéo về dịu (chủ web chê bản cũ "chói chói"). Đổi cách chỉnh thì tăng số `s2` trong `dung.py` để dựng lại hết. Ảnh in bằng tính toán vẫn dùng mức 0,05–0,25.

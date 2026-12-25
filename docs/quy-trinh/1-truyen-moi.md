@@ -34,7 +34,7 @@ Vai phản diện cũng phải đẹp: lạnh, nguy hiểm, có sức hút. Ngư
 | 3 | Thẻ truyện; mẫu đồ vật, nơi chốn lặp lại; quần áo khác của nhân vật | `docs/truyen/<slug>.md` (chép mẫu ở cuối file này), `props/<id>.json` + `.png`, `places/<id>.png`, `characters/<id>/<bộ đồ>.png` | Đủ mục, không mâu thuẫn với bước 1, 2. |
 | 4 | Kịch bản từng chương | `chapters/chXX/script.json` | Ba lượt rà chữ (`2-kich-ban.md`), chấm đạt (`5-cham-diem.md`). **Rà chữ trước khi vẽ**: sửa thoại miễn phí, sửa cảnh tốn ảnh. |
 | 5 | Vẽ chương 1, chọn ảnh chuẩn nét | `chapters/ch01/out/`, `style/anchor-A…E.png` | Chủ dự án xem chương 1 trước khi vẽ tiếp. |
-| 6 | Vẽ các chương còn lại | `3-ve-anh.md`: Codex (phần A) hoặc máy Mac (phần B) | Xem tờ tổng hợp mọi khung sau mỗi chương; khung lệch thì xóa và vẽ lại. |
+| 6 | Vẽ các chương còn lại | Viết lời tả theo `3a-mau-prompt.md` (mục 2 làm ngay từ bước 1), rồi `3-ve-anh.md`: Codex (phần A) hoặc máy Mac (phần B) | Xem tờ tổng hợp mọi khung sau mỗi chương; khung lệch thì xóa và vẽ lại. |
 | 7 | Đưa lên web | `src/data/<slug>.json` (`draft`, `ra`: xem `4-web.md`), bìa và chân dung (`ve-bia.mjs`), `story/da-ke.json` cho đọc thử, thêm dòng ở bảng "Truyện đang có" của `docs/README.md` và ở `README.md`; `npm run build`, `npm run deploy` | Xem `4-web.md`: chụp 390 và 1440, không tràn, không đè chữ. |
 | 8 | Chấm cuối + báo cáo | | Đạt theo bảng ngưỡng ở `5-cham-diem.md`; nhân vật và bối cảnh phải ổn mới duyệt vẽ. Chuẩn mẫu: Gió Ngược (Nghĩa đã ưng), truyện mới không được kém hơn. Cập nhật `docs/truyen/<slug>.md` và `bai-hoc.md`. |
 
