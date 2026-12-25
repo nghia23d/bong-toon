@@ -121,6 +121,13 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 68. Lệnh có "wristwatch" thì đồng hồ hay mọc thêm trên đồ gỗ (búa, thùng, cửa). Lúc xem lưới phải soi đồ vật; dính trên gỗ thì vá bằng cách kéo thớ gỗ chạy dọc qua chỗ đó, đừng inpaint.
 69. Câu buộc tội, câu hỏi quan trọng để trong khung của chính người nói. Để ngoài khung (`off`) ngay trên đầu người nghe thì người đọc tưởng người nghe nói (chương 9, khung 12).
 70. Quần áo ra tối hơn bản mẫu thì tô lại bằng code: chỉ nâng phần tối (L dưới 46), chừa nét viền và mảng nắng, ngả nhẹ về màu mẫu.
+71. **Tù và khổng lồ và hải đăng** nằm chung một lệnh thì dính thành một toà tháp vỏ ốc. Khung có tù và thì bỏ hải đăng, dùng đúng cụm: `an enormous white spiral conch shell, bigger than a house, lying on its side on the black rock, its pointed tip on the right ends in a short brass mouthpiece`.
+72. **Cột nước phụt** ghi `column of water` ra cái cột đá phẳng. Ghi `geyser of foaming sea water with spray and splashing drops bursts out of the cracked mud`.
+73. **Búa gỗ của Hến:** `plain wooden mallet, thick round log head, one straight wooden handle, no metal`. Khung nào cũng chép nguyên cụm này.
+74. **Người phía sau** hay chép lại mặt và áo của nhân vật chính (nhất là bé Mực): kể từng người lớn, hoặc cho họ quay lưng.
+75. **Vết sẹo ở chân mày Kình** ra hình chữ X hoặc ngôi sao: vẽ không sẹo rồi kẻ một nét mảnh bằng code.
+76. **Chữ, số lạ** hay mọc cạnh ngón tay chỉ lên (`pointing up`): tả bàn tay làm việc khác (che miệng gọi, nắm lan can).
+77. **Hộp tròn nhỏ** cạnh đồng hồ đeo tay sẽ thành cái đồng hồ thứ hai: tô lại mặt trong bằng code.
 
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.

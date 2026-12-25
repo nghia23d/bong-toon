@@ -266,3 +266,12 @@ Chương 9 (26 khung), tối 25/12, cùng cách chấm:
 - Vòng 3 chê: câu buộc tội ở 12 tưởng ông Đèn nói, quần Hến ở 15 và 23 gần như đen, câu "hỏi ra rồi" bí nghĩa, dân ở 23 mặc áo khoác kiểu phố, đám đông ở 15 giống nhau.
 - Đã sửa sau vòng 3, chưa chấm lại: dời câu buộc tội sang 11 cho Hến nói, để 12 im lặng, quần ở 15 và 23 về nâu kaki, bỏ vạch đỏ thừa ở 04, viết lại câu ở 05, 24.
 - Chưa sửa: dân ở 23 mặc áo khoác, đồng hồ ở 11 đeo tay phải, lưới của ông Tư Lưới mỗi khung một kiểu, bàn tay ở 09 cứng, chuông ở 10 như treo ngoài tháp. Đã xếp lịch vẽ lại 09, 11, 15, 22, 23, 24 sau chương 14.
+
+Chương 10 (26 khung), đêm 25/12, cùng cách chấm:
+
+| Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
+| --- | --- | --- | --- |
+| 1 | 7 / 8 / 7 / 8,5 | 6,5 / 8 / 6 / 8,5 | 8,4 / 8,0 |
+
+- Vòng nào cả hai cũng kể lại đúng, cú "RẮC" và tiếng chân anh Nhâm tắt ngang được khen nhất.
+- Vòng 1 chê: không hiểu vì sao đập tù và thì biển khỏi cạn, búa và vỏ tù và mỗi khung một kiểu, cá khô bay không ai giải thích, bé Mực cầm bó rơm thay sợi dây, bàn chân ở 25 méo, sẹo của Kình hình chữ X.
