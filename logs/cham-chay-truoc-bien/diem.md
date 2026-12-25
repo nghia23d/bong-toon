@@ -257,7 +257,12 @@ Chương 9 (26 khung), tối 25/12, cùng cách chấm:
 | --- | --- | --- | --- |
 | 1 | 8 / 8 / 6,5 / 8,5 | 8 / 8 / 6,5 / 8,5 | 8,2 / 7,9 |
 | 2 | 8 / 7,5 / 6,5 / 8,5 | 8 / 8 / 7 / 8,5 | 8,5 / 8,2 |
+| 3 | 8,5 / 8 / 7 / 8,5 | 8 / 8 / 7 / 8,5 | 8,8 / 8,2 |
 
 - Vòng nào cả hai cũng kể lại đúng, thế kẹt "tin mà sợ đói" được khen nhất.
 - Vòng 1 chê: ông Đèn quỳ khóc mà mặt như em bé, vạch sơn giống vệt máu, không thấy bóng cột chạm vạch, thư giống cuốn sổ. Trước vòng 2 đã vẽ lại 11, 12, 13, 14, 16, 19 (ông Đèn mặt tròn nhưng già, có nếp nhăn), sơn lại vạch màu gạch mép thẳng ở 06 và 07, viết lại sáu câu.
 - Vòng 2 chê: hai khung bóng cột còn giống nhau, dân làng quanh Hến trùng mặt, thư lúc tờ lớn lúc mẩu nhỏ, câu "đồng hồ này của anh Khơi" không nói lên bằng chứng gì, câu buộc tội không rõ ai nói.
+- Trước vòng 3 đã vẽ lại 03, 14, 15, 18, 23 (dân làng mỗi người một kiểu, thư là một tờ), dời bóng cột ở 06 ra xa vạch, viết lại năm câu.
+- Vòng 3 chê: câu buộc tội ở 12 tưởng ông Đèn nói, quần Hến ở 15 và 23 gần như đen, câu "hỏi ra rồi" bí nghĩa, dân ở 23 mặc áo khoác kiểu phố, đám đông ở 15 giống nhau.
+- Đã sửa sau vòng 3, chưa chấm lại: dời câu buộc tội sang 11 cho Hến nói, để 12 im lặng, quần ở 15 và 23 về nâu kaki, bỏ vạch đỏ thừa ở 04, viết lại câu ở 05, 24.
+- Chưa sửa: dân ở 23 mặc áo khoác, đồng hồ ở 11 đeo tay phải, lưới của ông Tư Lưới mỗi khung một kiểu, bàn tay ở 09 cứng, chuông ở 10 như treo ngoài tháp. Đã xếp lịch vẽ lại 09, 11, 15, 22, 23, 24 sau chương 14.

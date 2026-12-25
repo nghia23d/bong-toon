@@ -39,8 +39,8 @@
      "who": "hen",
      "type": "say",
      "text": "Đêm mai bánh xe dưới đáy biển gãy đó ông! Con phải báo cả đảo!",
-     "x": 72,
-     "y": 88
+     "x": 58,
+     "y": 12
     }
    ],
    "sfx": [],
@@ -85,14 +85,14 @@
      "who": "den",
      "type": "say",
      "text": "Cứ đem thư ra đọc đi con.",
-     "x": 27,
+     "x": 68,
      "y": 80
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Coi họ có muốn nghe không.",
-     "x": 27,
+     "text": "Coi bà con có muốn nghe không.",
+     "x": 68,
      "y": 92
     }
    ],
@@ -117,9 +117,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trưa hôm sau, ngày Hội Cạn. Tối nay cả đảo xuống biển gom đồ ăn mùa đông.",
+     "text": "Trưa hôm sau, ngày Hội Cạn. Tối nay cả đảo xuống biển.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cả đảo tin ông Đèn. Hến phải cho họ thấy ông từng nói dối.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -143,23 +150,16 @@
      "expression": "small, straight back"
     }
    ],
-   "action_en": "HEN stands alone in the middle of a sunny courtyard on a long straight line carved in the paving stones, seen from the knees up, back straight; behind her a half circle of grown adult villagers in simple fishing clothes, seen from the waist up",
-   "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight line carved across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
+   "action_en": "HEN stands alone in the middle of a sunny courtyard on a long straight red line painted on the paving stones, seen from the knees up, back straight, one arm pointing up at a tall wooden pole beside her; behind her a half circle of grown adult villagers in simple fishing clothes, seen from the waist up",
+   "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight red line painted across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
    "technique": null,
    "dialogue": [
     {
      "who": "hen",
      "type": "say",
      "text": "Bà con ơi, đồng hồ tháp chạy sai! Coi bóng cột thì biết!",
-     "x": 50,
-     "y": 10
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Muốn bà con tin thư, Hến phải cho thấy ông Đèn từng nói dối.",
-     "x": 50,
-     "y": 98
+     "x": 62,
+     "y": 8
     }
    ],
    "sfx": [],
@@ -199,14 +199,14 @@
      "type": "say",
      "text": "Ờ, bóng cột chạm vạch sơn là mười hai giờ. Chuông tháp phải kêu.",
      "x": 45,
-     "y": 78
+     "y": 76
     },
     {
      "who": "tuluoi",
      "type": "say",
-     "text": "Hội nào cũng so giờ vậy. Ba năm nay ông Đèn bỏ, mà không ai hỏi.",
+     "text": "Ba năm nay ông Đèn cấm so giờ kiểu này, mà đâu ai hỏi vì sao.",
      "x": 45,
-     "y": 93
+     "y": 92
     }
    ],
    "sfx": [],
@@ -223,14 +223,14 @@
    "shot": "close-up of the ground",
    "group_with": null,
    "cast": [],
-   "action_en": "the sharp shadow of a tall pole on sunlit paving stones, only a finger away from a long carved line",
-   "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight line carved across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
+   "action_en": "the long sharp shadow of a tall wooden pole on sunlit paving stones; a wide gap of bright stone lies between the shadow on the left and a long straight red painted line on the right; the bare feet of waiting villagers along the upper edge of the picture",
+   "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight red line painted across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Cả đảo đứng chờ.",
+     "text": "Cả đảo đứng chờ bóng cột bò tới vạch.",
      "x": 50,
      "y": 2
     }
@@ -249,8 +249,8 @@
    "shot": "close-up of the ground, silent",
    "group_with": null,
    "cast": [],
-   "action_en": "the sharp shadow of a tall pole lies exactly on a long line carved in sunlit paving stones",
-   "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight line carved across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
+   "action_en": "the long sharp shadow of a tall wooden pole lies exactly on top of a long straight red line painted on sunlit paving stones, shadow and red line are one",
+   "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight red line painted across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
    "technique": null,
    "dialogue": [
     {
@@ -291,7 +291,7 @@
      "type": "say",
      "text": "Ủa, đồng hồ ngủ quên hay sao ta?",
      "x": 70,
-     "y": 91
+     "y": 90
     }
    ],
    "sfx": [],
@@ -322,7 +322,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Một phút. Ba phút. Năm phút.",
+     "text": "Đồng hồ trên tay Hến chạy tiếp. Ba phút. Năm phút.",
      "x": 50,
      "y": 2
     }
@@ -331,8 +331,8 @@
     {
      "text": "TÍCH…",
      "size": "S",
-     "x": 72,
-     "y": 70,
+     "x": 80,
+     "y": 74,
      "rotate": 6
     }
    ],
@@ -349,7 +349,7 @@
    "shot": "wide low angle",
    "group_with": null,
    "cast": [],
-   "action_en": "the white lighthouse on the cliff with its bell ringing, white birds flying up into a blue sky",
+   "action_en": "a big bronze bell swings under the roof of the white lighthouse on the cliff, seen from below, white birds fly up into a blue sky",
    "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight line carved across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
    "technique": null,
    "dialogue": [
@@ -358,7 +358,7 @@
      "type": "narr",
      "text": "Bảy phút sau, chuông mới kêu.",
      "x": 50,
-     "y": 92
+     "y": 2
     }
    ],
    "sfx": [
@@ -366,7 +366,7 @@
      "text": "BOONG…",
      "size": "L",
      "x": 50,
-     "y": 22,
+     "y": 92,
      "rotate": -4
     }
    ],
@@ -398,21 +398,21 @@
      "who": "hen",
      "type": "say",
      "text": "Thấy chưa? Đồng hồ tháp chậm bảy phút!",
-     "x": 28,
-     "y": 11
+     "x": 62,
+     "y": 6
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Đêm anh Khơi mất, tù và gọi về cũng trễ đúng bảy phút!",
-     "x": 28,
-     "y": 78
+     "text": "Đêm anh Khơi mất tích, tù và cũng kêu trễ bảy phút!",
+     "x": 60,
+     "y": 79
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Ông Đèn thổi trễ, rồi vặn đồng hồ chậm lại cho khớp!",
-     "x": 28,
+     "text": "Ông thổi trễ rồi vặn chậm đồng hồ để giấu, phải không ông Đèn?",
+     "x": 60,
      "y": 92
     }
    ],
@@ -471,14 +471,14 @@
      "type": "say",
      "text": "Đêm đó ông ngủ quên bảy phút.",
      "x": 50,
-     "y": 9
+     "y": 6
     },
     {
      "who": "den",
      "type": "say",
      "text": "Thằng Khơi chết là tại ông.",
      "x": 50,
-     "y": 88
+     "y": 93
     }
    ],
    "sfx": [],
@@ -510,8 +510,8 @@
      "who": "all",
      "type": "say",
      "text": "Thôi ông ơi, già rồi, ai mà không ngủ quên.",
-     "x": 78,
-     "y": 10
+     "x": 64,
+     "y": 7
     }
    ],
    "sfx": [],
@@ -542,15 +542,15 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Ông nói dối! Đâu phải ngủ quên!",
+     "text": "Ông nói dối! Ông cố ý thổi trễ cho anh Khơi kẹt lại!",
      "x": 50,
-     "y": 9
+     "y": 7
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Anh Khơi còn sống! Ông thổi trễ để bắt anh ở lại dưới đáy biển!",
-     "x": 50,
+     "text": "Rồi giữ anh Khơi dưới đáy biển luôn. Ảnh còn sống!",
+     "x": 66,
      "y": 88
     }
    ],
@@ -583,22 +583,22 @@
      "who": "hen",
      "type": "say",
      "text": "Thư anh Khơi mới viết nè!",
-     "x": 50,
-     "y": 7
+     "x": 36,
+     "y": 5
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "“Còn sống dưới đáy biển: Khơi, Nhâm…”",
+     "text": "“Tụi anh còn sống dưới này. Có anh Nhâm…”",
      "x": 50,
-     "y": 78
+     "y": 82
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "“…với Út Lượm, mới bị ông Đèn đưa xuống.”",
+     "text": "“…với Út Lượm, nó vừa bị ông Đèn đưa xuống.”",
      "x": 50,
-     "y": 92
+     "y": 93
     }
    ],
    "sfx": [],
@@ -622,7 +622,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Má Út Lượm — tưởng con chết tuần trước",
+     "text": "Má Út Lượm — tưởng con đã chết",
      "x": 50,
      "y": 2
     },
@@ -631,14 +631,14 @@
      "type": "say",
      "text": "Lượm…? Thằng Lượm nhà tôi còn sống hả con?",
      "x": 50,
-     "y": 18
+     "y": 11
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Dạ còn! Con xuống đó, gặp nó rồi!",
      "x": 74,
-     "y": 91,
+     "y": 92,
      "off": true
     }
    ],
@@ -672,14 +672,14 @@
      "type": "say",
      "text": "Biển cạn được là nhờ họ đẩy một bánh xe đá dưới đó!",
      "x": 50,
-     "y": 8
+     "y": 6
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Đêm nay bánh xe gãy. Ai xuống là chết!",
      "x": 50,
-     "y": 91
+     "y": 92
     }
    ],
    "sfx": [],
@@ -719,14 +719,14 @@
      "type": "say",
      "text": "Bà con nghe rồi đó.",
      "x": 47,
-     "y": 80
+     "y": 81
     },
     {
      "who": "den",
      "type": "say",
      "text": "Ai muốn hỏi ông câu nào thì hỏi đi.",
      "x": 47,
-     "y": 92
+     "y": 93
     }
    ],
    "sfx": [],
@@ -742,8 +742,15 @@
    "scene_tint": "bright warm midday sunlight",
    "shot": "medium wide shot, silent",
    "group_with": null,
-   "cast": [],
-   "action_en": "a row of grown adult villagers in simple fishing clothes, seen from the waist up, stands completely still in a white-hot sunny courtyard, faces blank, eyes lowered, nobody moves",
+   "cast": [
+    {
+     "id": "den",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
+    }
+   ],
+   "action_en": "seen from behind DEN: his back in the ochre-yellow coat stands tall in the middle of the picture; facing him in the white-hot sunny courtyard a row of four very different villagers, an old bald man, a plump woman with a headscarf, a thin young man, a tall woman with a basket, all with their heads lowered",
    "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight line carved across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
    "technique": null,
    "dialogue": [],
@@ -761,7 +768,7 @@
    "shot": "close shot, silent",
    "group_with": null,
    "cast": [],
-   "action_en": "three adult villagers stand side by side and look away in three different directions, ashamed: an old man looks down, a woman looks left, a man looks right",
+   "action_en": "three very different villagers stand side by side, ashamed: on the left an old bald man with a white beard looks down, in the middle a plump woman with a blue headscarf looks to the left, on the right a thin young man with a conical leaf hat looks to the right",
    "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight line carved across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
    "technique": null,
    "dialogue": [
@@ -803,14 +810,14 @@
      "type": "say",
      "text": "Tui tin con Hến…",
      "x": 48,
-     "y": 7
+     "y": 6
     },
     {
      "who": "tuluoi",
      "type": "say",
      "text": "Mà không xuống biển thì mùa đông ăn gì?",
      "x": 48,
-     "y": 90
+     "y": 92
     }
    ],
    "sfx": [],
@@ -845,16 +852,23 @@
    "shot": "medium shot, silent",
    "group_with": null,
    "cast": [],
-   "action_en": "a crying middle-aged village woman in a faded pink blouse sits on the ground with both hands over her face; behind her two adult men in simple fishing clothes stand with bowed heads and look at the ground",
+   "action_en": "a crying middle-aged village woman in a faded pink blouse on the right takes a step forward and stretches one hand out, mouth open; on the left a thin older fisherman holds her other arm with both hands and pulls her back, his eyes on the ground",
    "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight line carved across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
    "technique": null,
    "dialogue": [
     {
      "who": "all",
      "type": "say",
-     "text": "Thôi chị ơi… Hỏi ra rồi mùa đông nhịn đói hả?",
-     "x": 28,
-     "y": 12
+     "text": "Ông Đèn… thằng Lượm nhà tôi…",
+     "x": 30,
+     "y": 5
+    },
+    {
+     "who": "all",
+     "type": "say",
+     "text": "Thôi chị ơi! Làm lớn chuyện rồi mùa đông lấy gì ăn?",
+     "x": 70,
+     "y": 14
     }
    ],
    "sfx": [],
@@ -887,7 +901,7 @@
      "type": "inner",
      "text": "Ai cũng tin mình. Mà ai cũng sợ đói.",
      "x": 50,
-     "y": 86
+     "y": 88
     }
    ],
    "sfx": [],
@@ -919,15 +933,15 @@
      "who": "hen",
      "type": "inner",
      "text": "Phải có tiếng tù và, người dưới đáy mới đẩy cho biển cạn.",
-     "x": 44,
-     "y": 10
+     "x": 50,
+     "y": 4
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Vậy mình đập tù và. Biển khỏi cạn, khỏi ai xuống!",
-     "x": 44,
-     "y": 90
+     "text": "Vậy mình đập bể tù và. Biển khỏi cạn, khỏi ai xuống!",
+     "x": 50,
+     "y": 15
     }
    ],
    "sfx": [],
