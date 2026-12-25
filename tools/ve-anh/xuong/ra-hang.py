@@ -9,7 +9,7 @@ def loi(c,k,t):
     dau=re.match(r'[^.]*',t)[0]
     bo=set(b for i in re.findall(r'\{([a-z]+)',t) for b in BI[i].get('bo',[]))
     if re.search(r'no humans|still life|(hands?|feet|boots?) focus|scenery',dau): bo|=MAT|({'fair glowing skin'} if 'no humans' in dau else set())
-    if re.search(r'indoors|cave|cavern|interior|inside|shed\b|kitchen|lamp room|stone tower',dau): net=W['trong']
+    if re.search(r'indoors|cave|cavern|interior|inside|flat light green|shed\b|kitchen|lamp room|stone tower',dau): net=W['trong']
     elif re.search(r'\bnight\b|\bdark\b|starry',dau) and not re.search(r'sepia|memory',dau): net=W['dem']
     else: net=W['dau']
     def the(m):

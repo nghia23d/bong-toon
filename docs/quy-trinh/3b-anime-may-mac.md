@@ -132,6 +132,15 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 79. **Dây chăng ngang đường** máy hay buộc vào người. Lấy chính sợi dây trong tranh, uốn lại bằng code cho nằm ngang ống chân.
 80. Lời nói về một vết thương thì bong bóng phải nằm cạnh đúng chỗ đó, đừng để cạnh bàn chân lành.
 
+81. **Tay bịt tai, nhổ sáp:** viết câu trơn "plugs her own ear with one index finger" rồi thử nhiều hạt, đừng thêm tay kia làm gì khác trong cùng câu.
+82. **Người đứng trên nền trơn để ghép** thì viết "flat light green background": `ra-hang.py` thấy chữ đó sẽ dùng bộ thẻ `trong`.
+83. **Cột nước phụt ban đêm** hay ra vụ nổ màu cam, đá tròn như thịt viên, hoặc lõi cọc đen. Viết "one tall straight column of white foaming sea water shoots up out of the wet mud", không nhắc "clumps", "explodes". Lỡ ra màu cam thì đổi màu bằng code.
+84. **Đám đông tí hon** ra hình thù lạ thì tô thành bóng đen có chấm đèn, cắt bớt mép.
+85. **Tóc một nhân vật** phải tả giống hệt bản mẫu ở mọi biến thể (`rieng`). "bald forehead" trong biến thể già làm ông Đèn hói từ chương 9, còn chương 2 thì đủ tóc.
+86. **Đồ đeo người** (đèn của Mực) phải tả đủ màu, chất liệu, cách đeo: "small lit black iron lantern with glass hanging at his hip on a brown strap". "small tin lantern" ra lúc đèn, lúc lon, lúc bình nước.
+87. **Khung mắt cận cảnh** đang thổi, đang hét: cắt ngay dưới mắt, đừng để lộ cái miệng đang ngậm.
+88. **Đọc lại logic cả bộ** một lượt sau khi xong lời: ai biết gì từ lúc nào, vì sao không làm cách dễ hơn, đồ nào phải có mặt, giờ nước có khớp không. Lần soát 26/12 ra 41 điểm trên 14 chương mà các vòng chấm từng chương không thấy.
+
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.
 - `x` = vị trí ngang của MIỆNG người nói trong tranh (đuôi bong bóng chỉ vào đó). y < 50: bong bóng nằm trên, đuôi chỉ xuống. y ≥ 50: nằm dưới, đuôi chỉ lên.

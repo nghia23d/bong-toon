@@ -25,7 +25,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Kình — vợ Nhâm",
+     "text": "Kình — phá cửa kho muối thả Hến ra",
      "x": 50,
      "y": 2
     },
@@ -41,8 +41,8 @@
     {
      "text": "RẦM!",
      "size": "L",
-     "x": 32,
-     "y": 18,
+     "x": 24,
+     "y": 82,
      "rotate": -10
     }
    ],
@@ -69,14 +69,21 @@
      "text": "Cả đảo còn dưới đáy biển. Nước bắt đầu phụt lên.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hến chạy thẳng tới chỗ tù và, dưới chân tháp.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [
     {
      "text": "PHỤTTT!",
      "size": "L",
-     "x": 50,
-     "y": 16,
+     "x": 22,
+     "y": 62,
      "rotate": -6
     }
    ],
@@ -114,9 +121,9 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Mới mười hai rưỡi mà nước phụt rồi… Ông định một giờ mới gọi về…",
+     "text": "Mới mười hai rưỡi… Ông tính một giờ gọi bà con về là kịp…",
      "x": 50,
-     "y": 89
+     "y": 90
     }
    ],
    "sfx": [],
@@ -154,21 +161,21 @@
      "who": "hen",
      "type": "say",
      "text": "Thổi tù và gọi họ về đi ông!",
-     "x": 24,
-     "y": 9
+     "x": 26,
+     "y": 7
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Chạy trúng chỗ nước phụt là chết. Nước sắp phụt thì đá rít lên.",
-     "x": 66,
-     "y": 78
+     "text": "Đá mà rít là nước sắp phụt. Lúc đó phải ngưng thổi cho bà con đứng lại.",
+     "x": 60,
+     "y": 79
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Phải nghe đá rít mà ngừng thổi. Tai ông hư, nghe không ra.",
-     "x": 66,
+     "text": "Mà tai ông hư rồi, đâu nghe đá rít được.",
+     "x": 60,
      "y": 92
     }
    ],
@@ -207,7 +214,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Sao ông không nói thiệt với cả đảo?",
+     "text": "Sao ông giấu cả đảo chuyện người đẩy bánh xe?",
      "x": 50,
      "y": 90
     }
@@ -240,16 +247,16 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Ông sợ họ biết có người chết vì mình, mà vẫn xuống, vẫn ăn.",
+     "text": "Ông sợ bà con biết có người chết mà vẫn xuống biển kiếm ăn.",
      "x": 50,
-     "y": 76
+     "y": 77
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Vậy thì ông nhìn mặt họ sao nổi?",
+     "text": "Lúc đó ông nhìn mặt bà con sao nổi.",
      "x": 50,
-     "y": 90
+     "y": 91
     }
    ],
    "sfx": [],
@@ -274,15 +281,15 @@
      "who": "den",
      "type": "say",
      "text": "Hến, con thổi thay ông đi.",
-     "x": 78,
-     "y": 9
+     "x": 72,
+     "y": 6
     },
     {
      "who": "den",
      "type": "say",
      "text": "Sáp nè, nhét vô tai kẻo điếc.",
-     "x": 78,
-     "y": 91
+     "x": 72,
+     "y": 17
     }
    ],
    "sfx": [],
@@ -312,16 +319,16 @@
      "expression": "silent, cold"
     }
    ],
-   "action_en": "DEN on the left stands with a long thick iron bar on his shoulder; KINH on the right holds the rope of a large wooden sledge with a dark navy sail and looks at him coldly",
-   "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip; behind the rock only a wide plain of dry dark mud at night, no sea, no water",
+   "action_en": "DEN on the left sits on the deck of a large wooden sledge with a dark navy sail, a long thick iron bar across his knees, and looks ahead; KINH on the right stands at the mast and pulls the sail rope with both hands; the sledge rushes down a wooden ramp toward the dark seabed",
+   "background_en": "a long wooden ramp at the island harbour at night going down to the dry muddy seabed, red lanterns on tall poles",
    "technique": null,
    "dialogue": [
     {
      "who": "den",
      "type": "say",
-     "text": "Kình, chở ông ra vực. Ông chống bánh xe cho mấy đứa nó lên.",
-     "x": 28,
-     "y": 7
+     "text": "Lẹ lên Kình! Ra vực, ông chống bánh xe cho mấy người dưới đó leo lên.",
+     "x": 50,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -378,7 +385,7 @@
     {
      "text": "TÙ………",
      "size": "L",
-     "x": 60,
+     "x": 64,
      "y": 20,
      "rotate": -6
     }
@@ -399,7 +406,15 @@
    "action_en": "hundreds of tiny orange lantern lights stream across the dark seabed toward a distant white lighthouse; only lights, no people visible",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nghe tù và, cả đảo bỏ hết đồ, chạy về bờ.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -417,13 +432,21 @@
    "action_en": "an adult village man seen from behind shields his face with one arm as a gigantic column of white water explodes right in front of him; lanterns and mud fly through the air",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Mà nước phụt lên ngay trên đường về.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "PHỤT!",
      "size": "L",
-     "x": 30,
-     "y": 20,
+     "x": 74,
+     "y": 30,
      "rotate": -10
     }
    ],
@@ -493,7 +516,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bé Mực thoát. Ông Tư Lưới bị nước cuốn mất.",
+     "text": "Ông Tư Lưới đẩy được Mực ra. Còn ông bị nước cuốn mất.",
      "x": 50,
      "y": 2
     }
@@ -532,7 +555,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tép — lái xe buồm",
+     "text": "Tép — lái xuồng buồm",
      "x": 50,
      "y": 2
     },
@@ -579,15 +602,15 @@
      "who": "tep",
      "type": "say",
      "text": "Rút sáp ra là điếc đó bà!",
-     "x": 72,
-     "y": 78
+     "x": 74,
+     "y": 80
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Không rút thì sao nghe đá rít!",
-     "x": 28,
-     "y": 91
+     "text": "Không rút thì sao nghe đá rít! Nhét ra nhét vô không kịp!",
+     "x": 30,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -611,23 +634,23 @@
      "expression": "crying, shouting"
     }
    ],
-   "action_en": "MUC stands covered in mud, crying, and shouts with both hands around his mouth, an orange scarf around his neck; behind him two adult villagers sit in the mud and look at him",
+   "action_en": "MUC stands in the middle covered in mud, crying, and shouts with both hands around his mouth, an orange scarf around his neck; behind him small blurred villagers with orange lanterns run in all directions in panic",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "muc",
      "type": "yell",
-     "text": "BÀ CON ƠI! CHƠI TRÒ CON NÍT TỤI CON NÈ!!!",
-     "x": 50,
-     "y": 8
+     "text": "BÀ CON ƠI! CHƠI NHƯ TỤI CON HAY CHƠI NÈ!!!",
+     "x": 53,
+     "y": 7
     },
     {
      "who": "muc",
      "type": "shout",
      "text": "Tù và kêu thì chạy! Tù và im thì đứng!",
-     "x": 50,
-     "y": 88
+     "x": 53,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -667,8 +690,8 @@
     {
      "text": "RÍÍÍT…",
      "size": "M",
-     "x": 66,
-     "y": 78,
+     "x": 24,
+     "y": 22,
      "rotate": -6
     }
    ],
@@ -685,10 +708,18 @@
    "shot": "medium shot from the side, silent",
    "group_with": null,
    "cast": [],
-   "action_en": "four grown adult villagers side by side, seen from the knees up, frozen like statues in the middle of a running step, lanterns in their hands, eyes wide; a gigantic column of white water rises right in front of them",
+   "action_en": "three grown adult villagers seen from the side, from the knees up, stop dead in the middle of a running step, leaning back with arms flung out and frightened faces, lanterns swinging in their hands; a gigantic column of white foaming water shoots up out of the ground right in front of them on the right",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tù và im. Ai nấy đứng khựng, nước phụt ngay trước mặt.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -713,13 +744,21 @@
    "action_en": "MUC runs straight at the viewer with his mouth wide open; behind him several adult villagers with lanterns run too, mud flying",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tù và kêu. Chạy tiếp!",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [
     {
      "text": "TÙ………",
      "size": "L",
-     "x": 50,
-     "y": 14,
+     "x": 32,
+     "y": 40,
      "rotate": -4
     }
    ],
@@ -743,7 +782,7 @@
      "expression": "very serious"
     }
    ],
-   "action_en": "on the left an old woman stands frozen on one leg, in the middle a fat man stands frozen with a basket upside down on his head, on the right MUC points at them with a very serious face; all three hold their breath",
+   "action_en": "on the left an old village woman stands frozen on one leg with both arms stretched out and holds her breath; on the right MUC holds one finger up at her with a very serious face; dark seabed behind them",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
@@ -751,8 +790,8 @@
      "who": "muc",
      "type": "say",
      "text": "Im rồi! Nhúc nhích là thua đó bà Sáu!",
-     "x": 78,
-     "y": 91
+     "x": 72,
+     "y": 7
     }
    ],
    "sfx": [],
@@ -779,13 +818,21 @@
    "action_en": "the ear, the dark brown hair pulled up into a high ponytail and the neck of HEN fill the picture, seen from behind and slightly from the side, her mouth is outside the picture; a thin dark red line runs from her ear down her neck into the orange scarf; white circular sound waves vibrate behind her",
    "background_en": "dark teal night",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Rút sáp rồi, Hến thổi hơi nào là tai chảy máu hơi đó.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "TÙ………",
      "size": "L",
-     "x": 50,
-     "y": 16,
+     "x": 66,
+     "y": 44,
      "rotate": -6
     }
    ],
@@ -825,7 +872,7 @@
      "type": "say",
      "text": "Còn thiếu ông Tư Lưới với bé Mực!",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -849,7 +896,7 @@
      "expression": "exhausted, not giving up"
     }
    ],
-   "action_en": "only the eyes, thick straight brows and forehead of HEN fill the picture, her nose and mouth are below the lower edge of the picture; her dark brown eyes are full of tears and wide open, a dark red line under each ear",
+   "action_en": "only the eyes, thick straight brows and forehead of HEN fill the picture, her nose and mouth are below the lower edge of the picture; her sea-green eyes are full of tears and wide open, a dark red line under each ear",
    "background_en": "dark teal night",
    "technique": null,
    "dialogue": [],
@@ -858,7 +905,7 @@
      "text": "TÙ………",
      "size": "L",
      "x": 50,
-     "y": 30,
+     "y": 14,
      "rotate": -3
     }
    ],
@@ -885,13 +932,21 @@
    "action_en": "MUC, soaked and crying, climbs the last stone step on his hands and knees; several adult hands reach out to him from above; water splashes behind him",
    "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to the bare seabed, red lanterns on tall poles, a slim white lighthouse on the rock above",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bé Mực là người cuối cùng lên tới bờ.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "TÙ………",
      "size": "L",
-     "x": 50,
-     "y": 60,
+     "x": 31,
+     "y": 24,
      "rotate": 0
     }
    ],
@@ -915,7 +970,7 @@
      "expression": "eyes closed"
     }
    ],
-   "action_en": "the image is almost completely blank white; only a faint thin grey pencil outline of the face of HEN in profile, eyes closed, mouth open, dissolving into the white",
+   "action_en": "a clear thin dark grey pencil line drawing of the face of HEN in profile on a pure white background, eyes closed, mouth open, long ponytail; the lines at the back of her head fade out into the white",
    "background_en": "empty pure white",
    "technique": null,
    "dialogue": [
