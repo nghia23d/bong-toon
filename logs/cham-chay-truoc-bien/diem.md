@@ -290,9 +290,12 @@ Chương 11 (26 khung), đêm 26/12, cùng cách chấm:
 | --- | --- | --- | --- |
 | 1 | 7,5 / 8 / 7 / 8,5 | 7,5 / 8 / 6,5 / 8 | 8,7 / 7,5 |
 | 2 | 7,5 / 8,5 / 7,5 / 8,5 | 8 / 7,5 / 7 / 8,5 | 9,1 / 7,8 |
+| 3 | 8 / 7,5 / 7 / 8,5 | 8 / 7,5 / 6,5 / 8,5 | 9,0 / 7,9 |
 
 - Cả hai kể lại đúng. Khung cuối đen trắng, đoàn đèn về bờ, trò "tù và kêu thì chạy" được khen.
 - Vòng 1 chê: câu giải thích đá rít dồn một chỗ, "trò tù và" chưa ai kể, Kình ở 08 khác mặt và ông Đèn bé tí, tóc ông Đèn hói, đèn của Mực lúc đèn lúc lon, máu nhỏ từ hoa tai, đất văng tròn như thịt viên, bà Sáu trẻ quá.
 - Trước vòng 2: viết lại năm câu, vẽ lại 03, 04, 06, 08, 12, 16, 17, 19, 21, 25, vẽ lại vết máu ở 22.
 - Vòng 2 chê: câu ông Đèn sợ gì chưa rõ, "nhét ra nhét vô", đồng hồ không đúng 12 giờ rưỡi, ông Đèn ở 08 trông hài, miệng tù và như rời khỏi vỏ ốc, chàng trai ở 12 tưởng là Mực, bà Cân trẻ quá, tai Hến ở 26 hết máu.
 - Trước vòng 3: chọn tranh khác cho 08, vẽ lại 12, 20, 23, vặn kim đồng hồ ở 03, gắn miệng thổi vào thân ốc ở 10, lật 13 cho băng má đúng bên, thêm vệt máu ở 26, viết lại sáu câu.
+- Vòng 3: cả hai kể lại đúng, dễ hiểu 8. Còn chê: lời ông Đèn dặn trước khi nhờ thổi, "chơi như tụi con hay chơi" chưa rõ trò gì, "nhét vô không kịp". Đã viết lại bảy câu rồi đăng.
+- Tranh còn yếu: 07 (tay chồng nhau, mặt đồng hồ số La Mã), 08 (ông Đèn lùn quá, Kình nắm dây một tay), 12, 16 (Tép mất găng, sáp cầm xa tai), 23. Năm khung này đang vẽ lại, xong thì thay và chấm lại.
