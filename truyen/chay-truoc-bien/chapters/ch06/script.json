@@ -18,7 +18,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cùng đêm đó, Hến ở ngoài vực mà nhà Hến lại có người.",
+     "text": "Cùng lúc đó, có người lạ vô nhà Hến châm dầu đèn.",
      "x": 50,
      "y": 2
     }
@@ -65,8 +65,8 @@
      "who": "nham",
      "type": "shout",
      "text": "Hai… đẩy! Ba… đẩy!",
-     "x": 62,
-     "y": 84
+     "x": 50,
+     "y": 14
     },
     {
      "who": "",
@@ -114,7 +114,7 @@
      "text": "ẦM ẦM ẦM",
      "size": "L",
      "x": 50,
-     "y": 18,
+     "y": 63,
      "rotate": -6
     }
    ],
@@ -146,8 +146,8 @@
     {
      "text": "RÀOOO",
      "size": "M",
-     "x": 70,
-     "y": 22,
+     "x": 76,
+     "y": 16,
      "rotate": 14
     }
    ],
@@ -179,8 +179,8 @@
     {
      "text": "BỘP!",
      "size": "L",
-     "x": 66,
-     "y": 22,
+     "x": 50,
+     "y": 8,
      "rotate": -10
     }
    ],
@@ -218,15 +218,15 @@
      "who": "nham",
      "type": "say",
      "text": "Đứa nào đó?!",
-     "x": 66,
-     "y": 9
+     "x": 60,
+     "y": 8
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Để tôi đẩy! Hỏi sau đi!",
-     "x": 24,
-     "y": 76
+     "x": 40,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -270,9 +270,9 @@
     {
      "who": "nhon",
      "type": "say",
-     "text": "Nghỉ đi Bảy. Bác đẩy thêm ca nữa.",
-     "x": 30,
-     "y": 90
+     "text": "Nghỉ đi Bảy. Ca sau để bác đẩy luôn cho.",
+     "x": 56,
+     "y": 15
     }
    ],
    "sfx": [],
@@ -296,7 +296,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nhà Hến. Người lạ khắc một vạch lên cột, đoán Hến giờ cao cỡ nào.",
+     "text": "Ở nhà Hến, người lạ khắc thêm một vạch lên cột đo chiều cao.",
      "x": 50,
      "y": 2
     }
@@ -305,8 +305,8 @@
     {
      "text": "XOẸT",
      "size": "S",
-     "x": 68,
-     "y": 30,
+     "x": 76,
+     "y": 40,
      "rotate": -8
     }
    ],
@@ -351,15 +351,15 @@
      "who": "hen",
      "type": "say",
      "text": "Út Lượm?! Nhà cúng cơm cho em rồi mà!",
-     "x": 28,
-     "y": 78
+     "x": 34,
+     "y": 82
     },
     {
      "who": "utluom",
      "type": "say",
      "text": "Cúng món gì vậy chị?",
-     "x": 68,
-     "y": 92
+     "x": 66,
+     "y": 93
     }
    ],
    "sfx": [],
@@ -418,7 +418,7 @@
      "type": "yell",
      "text": "ANH KHƠI ĐÂU?!",
      "x": 50,
-     "y": 86
+     "y": 92
     }
    ],
    "sfx": [],
@@ -458,14 +458,14 @@
      "type": "shout",
      "text": "Hai… đẩy!",
      "x": 50,
-     "y": 19
+     "y": 15
     },
     {
      "who": "nham",
      "type": "say",
      "text": "Nó về nhà rồi.",
      "x": 50,
-     "y": 88
+     "y": 93
     }
    ],
    "sfx": [],
@@ -503,17 +503,9 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Đêm nào nó cũng về kiếm cô. Mà đêm nào cô cũng đi vắng.",
-     "x": 62,
-     "y": 74,
-     "off": true
-    },
-    {
-     "who": "nham",
-     "type": "say",
-     "text": "Đêm nay tụi tôi đẩy giùm, cho nó chờ cô tới sáng.",
-     "x": 50,
-     "y": 91,
+     "text": "Chín đêm nay nó đều chạy về kiếm cô, rồi ra đẩy tiếp.",
+     "x": 78,
+     "y": 92,
      "off": true
     }
    ],
@@ -539,16 +531,16 @@
      "who": "hen",
      "type": "say",
      "text": "Sao dấu giày anh tôi toàn đi ra biển?",
-     "x": 24,
-     "y": 11,
+     "x": 74,
+     "y": 6,
      "off": true
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Nó đi giật lùi vô nhà. Nhìn dấu cứ tưởng là đi ra!",
-     "x": 80,
-     "y": 56,
+     "text": "Tới Vạch Đỏ là nó đi giật lùi. Nhìn dấu tưởng đi ra!",
+     "x": 74,
+     "y": 17,
      "off": true
     }
    ],
@@ -573,23 +565,23 @@
      "expression": "smiling to himself, careful"
     }
    ],
-   "action_en": "KHOI faces the viewer and walks BACKWARDS toward a small white lighthouse far behind him, lantern in one hand, smiling to himself; a row of boot sole prints with a big X in front of him, toes pointing at the viewer; only one person in the picture",
+   "action_en": "KHOI steps BACKWARDS across a strip of smooth raked mud: his chest and his toes point at the viewer, one foot reaches back behind him, his head is turned over his shoulder to look at the small white lighthouse on the island far behind him; lantern in one hand, the other arm held out for balance; in the smooth mud between him and the viewer a row of boot prints with a big X, toes pointing at the viewer; only one person in the picture",
    "background_en": "a wide strip of smooth raked mud with a line of big round red buoys lying on it, total darkness beyond",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi — anh trai Hến, đi giật lùi về nhà",
-     "x": 50,
+     "text": "Khơi — anh trai Hến, đi giật lùi qua Vạch Đỏ",
+     "x": 2,
      "y": 2
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Dấu giày chỉ ra biển thì lính canh đâu biết có người về.",
-     "x": 50,
-     "y": 95,
+     "text": "Vậy thì lính canh đâu biết có người trốn về.",
+     "x": 76,
+     "y": 12,
      "off": true
     }
    ],
@@ -621,9 +613,9 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Người xách đèn đi vô bờ ở Phố Chìm… cũng là anh.",
-     "x": 50,
-     "y": 9,
+     "text": "Người xách đèn đi vô bờ ở Phố Chìm… là anh.",
+     "x": 74,
+     "y": 6,
      "off": true
     }
    ],
@@ -655,9 +647,9 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Người đi trên đầu em hồi nãy… cũng là anh.",
+     "text": "Tiếng giày trên bến hồi khuya… cũng là anh.",
      "x": 50,
-     "y": 41
+     "y": 92
     }
    ],
    "sfx": [],
@@ -688,9 +680,9 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đèn nhà mình đêm nào cũng đầy dầu… cũng là anh châm.",
-     "x": 50,
-     "y": 91,
+     "text": "Đèn nhà mình mấy đêm nay đầy dầu… là anh châm.",
+     "x": 74,
+     "y": 6,
      "off": true
     }
    ],
@@ -720,11 +712,19 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "nham",
+     "type": "say",
+     "text": "Đêm nay tụi tôi đẩy thế, cho nó ở nhà chờ cô.",
+     "x": 74,
+     "y": 6,
+     "off": true
+    },
+    {
      "who": "hen",
      "type": "inner",
      "text": "Đêm nào anh cũng về.",
      "x": 50,
-     "y": 88
+     "y": 93
     }
    ],
    "sfx": [],
@@ -753,11 +753,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "4 giờ 15, tới giờ nước lên.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "nham",
      "type": "yell",
      "text": "HẾT ĐÊM RỒI! BUÔNG!!!",
-     "x": 50,
-     "y": 86
+     "x": 55,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -781,9 +788,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mọi người chạy lên hang. Cửa sập, biển trào lên.",
+     "text": "Mọi người chạy lên cái hang khô ngay phía trên Cửa.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cửa sập, biển trào lên.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [
@@ -791,7 +805,7 @@
      "text": "RẦM!!!",
      "size": "L",
      "x": 50,
-     "y": 24,
+     "y": 46,
      "rotate": -8
     }
    ],
@@ -808,10 +822,18 @@
    "shot": "extreme wide poster shot",
    "group_with": null,
    "cast": [],
-   "action_en": "a gigantic column of dark sea water bursts up out of a round chasm into the night sky and spreads over the dry seabed",
+   "action_en": "dark sea water pours out of a huge round chasm in all directions, a broad ring of high foaming waves rolls over the dry seabed and swallows tilted shipwrecks under the night sky",
    "background_en": "the rocky rim of a vast round chasm in the dry seabed at night, cold blue light rising from deep below",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Biển ngập lối về. Hến kẹt lại tới đêm sau.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -838,25 +860,18 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Hến kẹt trong hang tới đêm sau.",
-     "x": 50,
-     "y": 2
-    },
-    {
      "who": "hen",
      "type": "inner",
      "text": "Mấy đêm trước, em về tới nhà thì anh đi rồi.",
-     "x": 60,
-     "y": 18
+     "x": 46,
+     "y": 7
     },
     {
      "who": "hen",
      "type": "inner",
      "text": "Đêm duy nhất anh chờ tới sáng, em lại không về được.",
      "x": 50,
-     "y": 90
+     "y": 93
     }
    ],
    "sfx": [],
@@ -896,7 +911,7 @@
      "type": "shout",
      "text": "Hến!",
      "x": 50,
-     "y": 57
+     "y": 14
     }
    ],
    "sfx": [],
@@ -967,8 +982,8 @@
      "who": "den",
      "type": "say",
      "text": "Con Hến không có ở nhà đâu con.",
-     "x": 30,
-     "y": 9
+     "x": 34,
+     "y": 7
     }
    ],
    "sfx": [],
@@ -1000,15 +1015,15 @@
      "who": "den",
      "type": "say",
      "text": "Dấu chân con Hến đi ra biển…",
-     "x": 25,
-     "y": 8
+     "x": 50,
+     "y": 6
     },
     {
      "who": "den",
      "type": "say",
      "text": "…mà không thấy đi về.",
      "x": 50,
-     "y": 88
+     "y": 93
     }
    ],
    "sfx": [],
