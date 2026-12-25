@@ -299,3 +299,12 @@ Chương 11 (26 khung), đêm 26/12, cùng cách chấm:
 - Trước vòng 3: chọn tranh khác cho 08, vẽ lại 12, 20, 23, vặn kim đồng hồ ở 03, gắn miệng thổi vào thân ốc ở 10, lật 13 cho băng má đúng bên, thêm vệt máu ở 26, viết lại sáu câu.
 - Vòng 3: cả hai kể lại đúng, dễ hiểu 8. Còn chê: lời ông Đèn dặn trước khi nhờ thổi, "chơi như tụi con hay chơi" chưa rõ trò gì, "nhét vô không kịp". Đã viết lại bảy câu rồi đăng.
 - Tranh còn yếu: 07 (tay chồng nhau, mặt đồng hồ số La Mã), 08 (ông Đèn lùn quá, Kình nắm dây một tay), 12, 16 (Tép mất găng, sáp cầm xa tai), 23. Năm khung này đang vẽ lại, xong thì thay và chấm lại.
+
+Rà lại cả bộ, mục tiêu 9 (26/12, theo yêu cầu của Nghĩa: soát hết tranh, nhất quán, logic). Chương 1 (27 khung):
+
+| Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
+| --- | --- | --- | --- |
+| 1 | 8,5 / 8 / 8 / 8,5 | 9 / 8,5 / 7,5 / 8,5 | 8,5 / 8,1 |
+
+- Trước vòng 1: vẽ lại 04, 05, 23, ghép lại 16, 16b. Vòng 1 chê: vỏ tù và nhìn như đống kem, quần Hến lúc sẫm lúc nhạt (18 tới 21), mặt đồng hồ đen, đèn lơ lửng ở 13, ngón tay xám ở 15, hai lời dẫn khựng.
+- Trước vòng 2: đổi vỏ tù và cả truyện sang vỏ ốc của 2:09 (1:16b, 10:14, 11:10), nhuộm quần Hến một màu, sơn trắng mặt đồng hồ, gắn đèn đeo hông cho Mực ở 04, cắt đáy 13, viết lại hai lời dẫn.
