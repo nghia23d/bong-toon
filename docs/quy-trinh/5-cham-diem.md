@@ -28,6 +28,14 @@ Mọi lượt chấm ảnh đều làm y như sau, không tự chế lệnh khá
 4. Mỗi khung có **điểm nhất quán (NQ) riêng, mục tiêu 9, đạt từ 8.5** (Nghĩa chốt 17/12: lệch nhỏ đọc lướt không thấy thì được): nhân vật, đồ vật xuyên suốt (`props/`), bối cảnh lặp lại (`places/`) phải giống bản mẫu và giống nhau giữa các khung. NQ < 8.5 là vẽ lại dù điểm chung cao. Điểm chung (đúng đề bài, giải phẫu, không chữ, nét đồng đều) đạt ≥ 8.
 5. Khung NQ < 8.5 hoặc chung < 8 → vẽ lại bằng câu sửa trong bài chấm → chấm lại **chỉ các khung đó** bằng `cham-anh.mjs <chương> <tên khung>`; tối đa 3 vòng.
 
+## SOÁT MẠCH: trước khi chấm ảnh
+
+Người chấm từng khung không thấy lỗi nối giữa các khung (Hến lún bùn tới bụng, khung sau áo trắng tinh). Lần đầu soát 11 chương Chạy Trước Biển ra 16 lỗi thật mà mọi vòng chấm trước đều bỏ qua.
+
+1. `TRUYEN=<slug> .may-ve/venv/bin/python tools/ve-anh/xuong/soat-mach.py <chương…>` → `tools/ve-anh/out/mach/<slug>/`: lời từng khung, lưới tranh, `lenh.txt`. Một agent ôm tối đa 6 chương.
+2. Giao **agent Sonnet mới** đúng một câu: `Đọc <đường dẫn lenh.txt> và làm đúng từng bước. Không sửa file nào.` Thiếu dòng `ĐÃ XEM: …` thì bài không tính.
+3. Tự mở ảnh gốc xác nhận từng lỗi. Sửa theo giá: đổi một câu lời, vá bằng tính toán, nhờ klein sửa tranh cũ, cuối cùng mới vẽ lại.
+
 ## ĐỌC THỬ: bắt buộc trước khi đăng mỗi chương
 
 Người chấm đã biết truyện luôn thấy dễ hiểu, nên điểm của họ không tính (Nghĩa từng chê chương 1 Chạy Trước Biển khó hiểu trong khi người chấm cho 8,2).

@@ -72,7 +72,7 @@ The girl pulls the boy forward by his wrist.
 
 Vẽ khung chừa chỗ rồi làm bằng code: chữ khắc, giờ trên đồng hồ, dấu giày, vết sẹo, vệt máu, dây chăng ngang, bóng làm manh mối. Công cụ ở mục "In thêm" của `3b`.
 
-Sửa một chỗ trong tranh đẹp (xoá vật thừa, thêm người ở xa, đổi nét mặt, kéo người cao lên): klein, rồi `dan_sua.py` để chỉ lấy đúng chỗ đó, còn lại giữ nguyên tranh gốc.
+Sửa một chỗ trong tranh đẹp (xoá vật thừa, thêm người ở xa, đổi nét mặt, kéo người cao lên): klein, rồi `dan_sua.py` để chỉ lấy đúng chỗ đó, còn lại giữ nguyên tranh gốc. Chỗ sửa lớn, cắt dán lộ mép: `ca_buc.py` lấy cả bức klein và kéo màu về bản gốc.
 
 ## 6. Thứ tự làm, đừng đảo
 

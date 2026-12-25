@@ -15,7 +15,7 @@
 5. In thứ máy không vẽ được (mục "In thêm" bên dưới).
 6. `$PY $X/rap.py sang 3 05:33 11:22` nâng sáng và gom khung đã chọn vào `xong/ch03`; `$PY $X/rap.py dua 3` cất bản cũ, chép tranh và kịch bản vào chương. Cách nhanh hơn: ghi một bảng `.may-ve/ve-lai/dung/chNN.txt`, mỗi dòng một khung (`06 61 tren=200 duoi=170 | 1 60 8 | 2 40 92`: khung, hạt đã chọn, nền tối nối thêm, chỗ đặt từng bong bóng), rồi `$PY $X/dung.py N` làm hết: nâng sáng, nối nền, đặt chữ, chép sang chương. Chạy lại thì chỉ dựng khung nào đổi.
 7. Đặt bong bóng: `python3 $X/dat.py 3 <<< "05.1 70 12"` (khung.số bong bóng, x, y, chỗ đặt thân nếu lệch).
-8. `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs 3` và `cham-anh.mjs 3`, xem hai tờ `to-1.jpg`, `to-2.jpg`, rồi mới giao người lạ chấm (`$X/cham-doc.js`, `args: {goc, ch:[3], doc:2, tranh:1}`). Ghi điểm vào `logs/cham-<slug>/diem.md`.
+8. `$PY $X/soat-mach.py 3` rồi giao agent soát mạch (`5-cham-diem.md`, mục SOÁT MẠCH), sửa xong mới qua bước chấm: `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs 3` và `cham-anh.mjs 3`, xem hai tờ `to-1.jpg`, `to-2.jpg`, rồi mới giao người lạ chấm (`$X/cham-doc.js`, `args: {goc, ch:[3], doc:2, tranh:1}`). Ghi điểm vào `logs/cham-<slug>/diem.md`.
 
 ## In thêm bằng tính toán
 
@@ -30,6 +30,7 @@ Máy vẽ ra chiếc giày thật, chữ X nổi, mặt đồng hồ có số l�
 | Ủng đen bị ánh đèn nhuộm nâu | `nhuom_den.py`: `den(a, [đa giác])` | Người đọc lạ để ý ủng, đồng hồ, khăn đổi màu giữa các khung hơn là mặt |
 | Quần Hến ngả vàng, xám | `quan_nau.py 5:20 "x,y x,y …"` | Khoanh sát quần, chừa ngón tay và da; `--lai` để làm lại từ bản cũ |
 | Sửa một chỗ bằng klein mà giữ nguyên tranh | `dan_sua.py <gốc> <bản sửa> <ra> "x,y x,y …"` | Tự canh lệch, khớp màu; khoanh rộng hơn cả hình cũ lẫn hình mới, không là sót tay áo cũ |
+| Klein sửa quá nhiều chỗ, cắt dán lộ mép | `ca_buc.py <mẫu màu> <bản sửa> <ra> ["x0,y0,x1,y1"] [net]` | Lấy cả bức klein rồi kéo sáng tối, màu về đúng bản gốc. Thêm `net` khi hai bức cùng nội dung: nét của klein, màu của bản gốc |
 | Hàng dấu giày đi xa dần | chiếu từng dấu lên mặt đất rồi gọi `in_dau`, dấu xa thì chỉ tô bóng | Hai chân lệch hai bên đường đi, bước cách đều |
 
 `sang.py` chạy đúng một lần mỗi ảnh. Từ 25/12/2026 nó tự nhìn ảnh: ảnh tối thì nâng, ảnh sáng thì gần như để nguyên, trắng hạ còn 91–96, màu gắt kéo về dịu (chủ web chê bản cũ "chói chói"). Đổi cách chỉnh thì tăng số `s2` trong `dung.py` để dựng lại hết. Ảnh in bằng tính toán vẫn dùng mức 0,05–0,25.
