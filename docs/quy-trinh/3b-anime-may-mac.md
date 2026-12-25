@@ -151,3 +151,5 @@ Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ 
 - `narr` (lời dẫn, không có người nói): x 50, y 2 (mép trên) hoặc y 98 (mép dưới). Hai lời dẫn thì một trên một dưới.
 - Bong bóng ghi NGOÀI KHUNG: người nói không có trong tranh; x phải ở nửa phải (75–90).
 - Chỉ ghi dòng nào cần đổi so với vị trí hiện tại in trên thẻ; chỗ cũ đã đúng thì bỏ qua.
+89. **Vật khổng lồ phải giống nhau cả truyện** (vỏ tù và): chọn một khung đẹp làm gốc, bỏ người ra khỏi khung đó, rồi vẽ riêng nhân vật trên nền trơn xanh nhạt và dán vào: `tach`, `dat` trong `tools/ve-anh/xuong/cat_nguoi.py`. Cận cảnh thì lấy một mảng vỏ của khung gốc phóng to làm vách. Lòng loa đồng xoá đi cho vành loa áp vào vỏ, không thì nhìn như kèn rời.
+90. **Vệt máu** vẽ một nét dài đều nhìn như sợi dây tai nghe. Vẽ bằng `vet`: đầu nhỏ, cuối phình thành giọt, đứt quãng ở dái tai rồi tiếp ở cổ. Khung đen trắng thì để riêng vệt máu màu đỏ.
