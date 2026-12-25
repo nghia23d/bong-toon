@@ -25,24 +25,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm Hội Cạn. Hến báo bánh xe sắp gãy mà cả đảo vẫn đòi xuống biển.",
+     "text": "Đêm Hội Cạn. Bánh xe sắp gãy mà cả đảo vẫn đòi xuống biển.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Đập cái tù và này là biển hết cạn.",
-     "x": 46,
-     "y": 17,
-     "than": 24
+     "text": "Đập được cái tù và là đêm nay biển khỏi cạn.",
+     "x": 45,
+     "y": 15
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Không ai xuống được thì không ai chết.",
-     "x": 62,
-     "y": 89
+     "x": 60,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -86,16 +85,16 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Đập rồi lấy gì đền cả đảo? Còn mấy người dưới đáy thì sao?",
+     "text": "Đập rồi mùa đông cả đảo ăn gì? Còn mấy người dưới đáy?",
      "x": 68,
-     "y": 75
+     "y": 58
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Mai tính cách cứu họ. Mười phút nữa ông thổi rồi, đi!",
-     "x": 31,
-     "y": 91
+     "text": "Dưới đó đủ khí thở một đêm, mai mình cứu. Tép canh giùm tôi!",
+     "x": 30,
+     "y": 89
     }
    ],
    "sfx": [],
@@ -119,9 +118,9 @@
     {
      "who": "all",
      "type": "shout",
-     "text": "Con Hến kìa! Nó tính đập tù và!",
+     "text": "Con Hến vác búa kìa! Nó tính đập tù và!",
      "x": 50,
-     "y": 9
+     "y": 7
     }
    ],
    "sfx": [],
@@ -153,8 +152,8 @@
     {
      "text": "VÚT",
      "size": "M",
-     "x": 70,
-     "y": 20,
+     "x": 22,
+     "y": 11,
      "rotate": -12
     }
    ],
@@ -186,8 +185,8 @@
     {
      "text": "LOẢNG XOẢNG",
      "size": "M",
-     "x": 50,
-     "y": 16,
+     "x": 58,
+     "y": 93,
      "rotate": -6
     }
    ],
@@ -212,15 +211,15 @@
      "who": "all",
      "type": "shout",
      "text": "Đừng con! Đập là cả đảo đói đó!",
-     "x": 57,
-     "y": 10
+     "x": 50,
+     "y": 7
     },
     {
      "who": "all",
      "type": "say",
-     "text": "Dì nuôi cơm con ba năm nay. Nghe dì đi con!",
-     "x": 50,
-     "y": 91
+     "text": "Dì từng bưng cơm qua cho con mà. Nghe dì đi con!",
+     "x": 55,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -244,10 +243,18 @@
      "expression": "straining, looking down"
     }
    ],
-   "action_en": "HEN hangs by both hands from a thick rope stretched between two tall houses, her boots dangling in the air, teeth clenched; small orange lantern lights shine at both ends of the rope; only one person in the picture",
+   "action_en": "HEN hangs by both hands from a thick rope stretched across a village street between two tall houses, moving from the left roof to the right roof, her boots dangling in the air, teeth clenched; far below her the street is full of small orange lantern lights; only one person in the picture",
    "background_en": "the steep tiled rooftops of a cliffside fishing village at night, racks of drying fish, laundry lines, red lanterns, a white lighthouse on the rock above",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hến đu dây qua bên kia đường, về phía tháp.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -269,8 +276,8 @@
      "expression": "cheeky wide grin"
     }
    ],
-   "action_en": "MUC on the left pulls one end of a clothesline tight with both hands and laughs; on the right one big man trips over the rope and falls forward with waving arms, wet shirts fly through the air",
-   "background_en": "the steep tiled rooftops of a cliffside fishing village at night, racks of drying fish, laundry lines, red lanterns, a white lighthouse on the rock above",
+   "action_en": "in a narrow village street between two houses MUC on the left pulls one end of a clothesline tight with both hands and laughs; on the right one big man trips over the rope and falls forward with waving arms, his lantern flying; wet shirts fly through the air, tiled roofs above them",
+   "background_en": "a narrow village street between small wooden fishing houses at night, seen from ground level, laundry lines above, red lanterns",
    "technique": null,
    "dialogue": [
     {
@@ -284,8 +291,8 @@
      "who": "muc",
      "type": "shout",
      "text": "Em giăng dây cản mấy chú cho! Chạy đi chị!",
-     "x": 26,
-     "y": 91
+     "x": 40,
+     "y": 89
     }
    ],
    "sfx": [
@@ -293,7 +300,7 @@
      "text": "ĐÙNG",
      "size": "M",
      "x": 80,
-     "y": 88,
+     "y": 72,
      "rotate": 8
     }
    ],
@@ -342,16 +349,24 @@
      "expression": "caught in mid-stride"
     }
    ],
-   "action_en": "HEN has fallen on one knee on black rock; a big brown fishing net covers her whole body and she pushes against it with both hands; only one person in the picture",
+   "action_en": "HEN has fallen on one knee on black rock under a big brown fishing net that covers her whole body, she pushes against it with both hands; behind her two adult village men hold the ropes of the net and look away with sad faces",
    "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip; behind the rock only a wide plain of dry dark mud at night, no sea, no water",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Vừa giơ búa lên, Hến bị quăng lưới trùm kín.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "PHẬP!",
      "size": "L",
-     "x": 30,
-     "y": 20,
+     "x": 20,
+     "y": 14,
      "rotate": -12
     }
    ],
@@ -410,8 +425,8 @@
     {
      "text": "CỘC",
      "size": "S",
-     "x": 62,
-     "y": 30,
+     "x": 30,
+     "y": 93,
      "rotate": 8
     }
    ],
@@ -449,9 +464,9 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Bịt tai lại đi con. Ông thổi đây.",
-     "x": 35,
-     "y": 89
+     "text": "Bịt tai kẻo điếc nghen con. Ông thổi đây.",
+     "x": 50,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -483,8 +498,8 @@
     {
      "text": "TÙ………",
      "size": "L",
-     "x": 50,
-     "y": 22,
+     "x": 25,
+     "y": 14,
      "rotate": -4
     }
    ],
@@ -517,7 +532,7 @@
      "type": "yell",
      "text": "ĐỪNG XUỐNG BIỂN!!!",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -573,16 +588,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bà Cân — mất con trai bốn năm trước",
+     "text": "Bà Cân — lượm được lá thư Hến làm rớt",
      "x": 50,
      "y": 2
     },
     {
      "who": "bacan",
      "type": "say",
-     "text": "Thư không có tên con tôi… Nó chết thiệt rồi.",
-     "x": 45,
-     "y": 86
+     "text": "Thư ghi ai còn sống mà không có con trai tôi… Nó chết thiệt rồi.",
+     "x": 62,
+     "y": 87
     }
    ],
    "sfx": [],
@@ -627,23 +642,23 @@
      "who": "hen",
      "type": "say",
      "text": "Chị từng xoá dấu giày giùm anh Khơi mà. Sao giờ nhốt tôi?",
-     "x": 27,
-     "y": 79
+     "x": 28,
+     "y": 19
     },
     {
      "who": "kinh",
      "type": "say",
      "text": "Ngồi yên trong này.",
-     "x": 69,
-     "y": 92
+     "x": 72,
+     "y": 62
     }
    ],
    "sfx": [
     {
      "text": "RẦM",
      "size": "M",
-     "x": 30,
-     "y": 18,
+     "x": 28,
+     "y": 93,
      "rotate": -8
     }
    ],
@@ -700,7 +715,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bé Mực lần đầu đi Hội, quàng khăn giống chị Hến.",
+     "text": "Bé Mực cũng đi Hội, quàng khăn giống chị Hến.",
      "x": 50,
      "y": 2
     }
@@ -739,15 +754,15 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Bánh xe gãy là anh Nhâm chết đó. Chồng chị mà chị không sợ hả?",
-     "x": 24,
-     "y": 11
+     "text": "Bánh xe gãy là anh Nhâm chết đó! Chị không lo cho chồng hả?",
+     "x": 66,
+     "y": 7
     },
     {
      "who": "kinh",
      "type": "say",
      "text": "Ông Đèn hứa hết Hội là sửa bánh xe.",
-     "x": 74,
+     "x": 40,
      "y": 90
     }
    ],
@@ -781,7 +796,7 @@
      "type": "say",
      "text": "Muốn sửa phải đóng Cửa đá dưới vực. Đóng mấy đêm hả chị?",
      "x": 50,
-     "y": 88
+     "y": 89
     }
    ],
    "sfx": [],
@@ -814,14 +829,14 @@
      "type": "say",
      "text": "Ít nhất hai đêm…",
      "x": 50,
-     "y": 75
+     "y": 67
     },
     {
      "who": "kinh",
      "type": "say",
      "text": "Mà đóng Cửa hai đêm là người dưới đó chết ngộp hết!",
      "x": 50,
-     "y": 90
+     "y": 85
     }
    ],
    "sfx": [],
@@ -852,8 +867,8 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Ông hứa lèo đó chị! Áp tai xuống đất, nghe bánh xe đi!",
-     "x": 30,
+     "text": "Ông hứa lèo đó chị! Áp tai xuống đất mà nghe đi!",
+     "x": 32,
      "y": 8,
      "off": true
     }
@@ -862,8 +877,8 @@
     {
      "text": "THÌNH… THÌNH…",
      "size": "M",
-     "x": 62,
-     "y": 84,
+     "x": 40,
+     "y": 93,
      "rotate": 0
     }
    ],
@@ -880,30 +895,30 @@
    "shot": "close-up of feet",
    "group_with": null,
    "cast": [],
-   "action_en": "two bare feet of a heavy man push hard on wet black stone, seen from the side near the ground; the little toe of the left foot is missing; no face",
+   "action_en": "close to the ground: the two bare feet of a heavy man push hard on wet black stone, seen from the side, cold blue light; the left foot is wrapped in a dirty white cloth strip and drags a little; behind the feet the edge of an enormous flat stone wheel",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Kình nghe tiếng chân người đẩy bánh xe.",
+     "text": "Kình nghe tiếng chân người đẩy bánh xe dưới vực.",
      "x": 50,
      "y": 2
     },
     {
      "who": "kinh",
      "type": "inner",
-     "text": "Thình, thình… tiếng thứ ba yếu xìu.",
-     "x": 50,
+     "text": "Hai bước mạnh. Bước thứ ba yếu xìu…",
+     "x": 40,
      "y": 14
     },
     {
      "who": "kinh",
      "type": "inner",
-     "text": "Bước của người cụt ngón chân… Là anh Nhâm!",
+     "text": "Chân cụt ngón… là anh Nhâm!",
      "x": 50,
-     "y": 90
+     "y": 93
     }
    ],
    "sfx": [],
@@ -934,7 +949,7 @@
     {
      "who": "kinh",
      "type": "inner",
-     "text": "Tiếng chân anh… tắt ngang rồi!",
+     "text": "Tiếng đá nứt! Rồi tiếng chân anh… tắt ngang!",
      "x": 50,
      "y": 91
     }
@@ -944,7 +959,7 @@
      "text": "RẮC!!!",
      "size": "L",
      "x": 50,
-     "y": 24,
+     "y": 9,
      "rotate": -8
     }
    ],
