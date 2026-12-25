@@ -195,8 +195,12 @@ Chương 5 (26 khung), sáng 25/12, cùng cách chấm:
 | --- | --- | --- | --- |
 | 1 | 8,5 / 8 / 7,5 / 9 | 8,5 / 8 / 7 / 8,5 | 8,8 / 8,1 |
 | 2 | 8 / 8 / 7,5 / 9 | 8,5 / 8,5 / 7,5 / 9 | 8,7 / 8,3 |
+| 3 | 8,5 / 8 / 7,5 / 8,5 | 8,5 / 8 / 7,5 / 8,5 | 8,8 / 8,3 |
 
 - Vòng nào cả hai cũng kể lại đúng, đoạn chú Bảy còn sống được khen nhất.
 - Vòng 1 chê: dấu giày trong khung nói không còn dấu giày, cú nhảy không ra nhảy, vực nhìn như cái giếng, chú Bảy thiếu ria. Đã vẽ lại hoặc vá trước vòng 2.
 - Vòng 2 chê: Hến có bàn tay thứ ba ở khung 14, người xách đèn không rõ là ai, câu "đập ba cái", bong bóng đè ngực chú Bảy, dây đồng hồ mỗi khung một màu. Đã xoá bàn tay, viết lại câu ở 09, 10, 12, 18, đưa tiếng gọi chú Bảy xuống nền tối, nhuộm dây đồng hồ nâu ở 08, 11, 21. Chưa chấm lại sau lần sửa này.
-- Chưa sửa: khung 11 nhìn hơi giống ngủ gục, khung 24 chân đứng yên, chăn của ông Đèn đổi màu ở 02.
+- Trước vòng 3 đã vẽ lại khung 11 (mở mắt nghe đất), 24 (chân đang bước), 26 (chú Bảy mập, ria đen).
+- Vòng 3 chê: người trong khung bánh xe đứng chơi chứ không đẩy, mặt Hến ở khung vực trẻ con, chăn của ông Đèn mỗi khung một màu, giày ở 07 khác 09, đồng hồ của Hến lúc có lúc không, mỏ neo ở 14 khác 15.
+- Đã sửa sau vòng 3, chưa chấm lại: vẽ lại 22 (nằm ghé mép vực nhìn ngang), dựng lại 23 (năm người cùng đẩy), chăn nâu ở 01 và 02, giày nâu sẫm ở 07, câu ở khung 10.
+- Chưa sửa: đồng hồ ở 10, 11, 13, 14, 15, mỏ neo 14 và 15.
