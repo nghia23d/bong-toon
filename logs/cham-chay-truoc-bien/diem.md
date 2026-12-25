@@ -176,3 +176,13 @@ Chấm lại cả ba chương sáng 25/12 (mỗi chương một người đọc 
 
 - Chữ cả ba chương đã từ 8 trở lên, người đọc nào cũng kể lại đúng. Tranh theo người đọc vẫn 7 đến 7,5.
 - Chê nhiều nhất: Mực lúc quần đùi lúc quần dài, Khơi ở khung nhường phao trông già, tóc chú Bảy và dây chuông nhìn như cắt dán. Sau vòng này đã vẽ lại 1:22, 2:03, 2:20, 3:23, vẽ lại dây ở 3:21, sửa câu ở 1:05, 2:07, 3:21. Chưa chấm lại sau lần sửa này.
+
+Chương 4 (28 khung), sáng 25/12, cùng cách chấm:
+
+| Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
+| --- | --- | --- | --- |
+| 1 | 8 / 8 / 7,5 / 8,5 | 8 / 8 / 7 / 8,5 | 8,3 / 7,7 |
+
+- Cả hai kể lại đúng. Chữ và móc cuối chương từ 8 trở lên ngay vòng đầu.
+- Chê: câu của Hến ở khung 05 chỉ vào Kình, buồm Tép mỗi khung một mẫu, áo Tép ở khung 21 có mũ, khung 26 không thấy Hến đang nói, khung 16 mất miếng vải vá.
+- Sau vòng này đã sửa: chuyển câu ở khung 05 ra ngoài khung, buồm ở 21 và 22 về màu kem có một mảng cam, cổ áo Tép xanh, thuyền Kình ở 04 gỗ sẫm, mắt Hến xanh ở 03, mắt Tép vàng nâu ở 06, viết lại câu ở 05, 19, 27. Vẽ lại 1:23 cho mặt ông Đèn và Hến khớp các khung khác. Khung 01, 16, 18, 26, 27 đang vẽ lại, thêm khung 26b cho Hến. Chưa chấm lại.

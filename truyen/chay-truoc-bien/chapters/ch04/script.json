@@ -11,21 +11,21 @@
    "shot": "wide shot, night",
    "group_with": null,
    "cast": [],
-   "action_en": "a large wooden sledge with a dark navy sail with one lantern glides far ahead over the dark mud; well behind it a small wooden sail sled with a patched yellow and orange triangular sail follows in the dark without any light",
+   "action_en": "in the foreground a small wooden sail sled with a patched yellow and orange triangular sail glides away over the dark mud without any light, seen from behind, two adult people sit side by side on its deck with their backs to the viewer; far ahead a large wooden sledge with a dark navy sail and one burning lantern, the dark silhouette of a tall woman stands on it",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 4 đêm tới Hội Cạn, đêm cả đảo xuống biển. Nước lên lúc 4 giờ 28.",
+     "text": "Còn 4 đêm tới Hội Cạn. Nước lên lúc 4 giờ 28.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm qua, Kình chở chú Bảy đi, rồi nói dối là nước cuốn.",
+     "text": "Kình nói dối chú Bảy bị nước cuốn. Đêm nay, Hến bám theo xuồng Kình.",
      "x": 50,
      "y": 98
     }
@@ -64,23 +64,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tép — lái xe buồm cho Hến",
+     "text": "Tép — lái xuồng buồm cho Hến",
      "x": 50,
      "y": 2
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Bám theo xe Kình hả bà? Tiền công gấp đôi nha.",
-     "x": 70,
+     "text": "Bám theo xuồng Kình hả bà? Tiền công gấp đôi nha.",
+     "x": 72,
      "y": 78
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Gấp đôi thì gấp đôi. Miễn kiếm ra chú Bảy.",
-     "x": 30,
-     "y": 92
+     "x": 34,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -96,8 +96,15 @@
    "scene_tint": "deep teal night, pale moonlight",
    "shot": "extreme close-up from above",
    "group_with": null,
-   "cast": [],
-   "action_en": "one tan-skinned slender hand of a young woman with a rolled up cream linen sleeve points with its index finger at one long shoe sole mark pressed into dark wet mud; the mark is long like a big adult boot: a long rounded front part with small square tread blocks around its edge and a big X in the middle, and below it a separate round heel part with tread blocks; the whole mark is visible from toe to heel; the wooden edge of a sled on the right side; no toes, no animal tracks, no face",
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
+    }
+   ],
+   "action_en": "HEN lies on her stomach at the front edge of a moving wooden sled, leans far out on the left and points down with one straight arm at a line of big boot prints in the smooth dark mud right beside the sled, each print with a big X in the middle; she shouts over her shoulder, scarf flying; mud sprays up behind the sled",
    "background_en": "smooth dark wet mud with small shallow puddles",
    "technique": null,
    "dialogue": [
@@ -105,15 +112,15 @@
      "who": "hen",
      "type": "shout",
      "text": "Dừng! Dấu giày anh Khơi, còn mới!",
-     "x": 30,
-     "y": 10
+     "x": 42,
+     "y": 6
     },
     {
      "who": "tep",
      "type": "shout",
-     "text": "Xe này có thắng đâu mà dừng!",
-     "x": 72,
-     "y": 90,
+     "text": "Xuồng này có thắng đâu mà dừng!",
+     "x": 80,
+     "y": 17,
      "off": true
     }
    ],
@@ -131,21 +138,21 @@
    "shot": "wide shot",
    "group_with": null,
    "cast": [],
-   "action_en": "a large wooden sledge with a dark navy sail stands still between tall dead white corals; a small wooden sail sled with a patched yellow and orange triangular sail slides in slowly behind it",
+   "action_en": "a large wooden sledge with a dark navy sail stands still between tall dead white corals on the left; on the right, a short way behind it, a small wooden sail sled with a patched yellow and orange triangular sail is stuck in a thick bush of white coral, broken coral branches lie on its deck",
    "background_en": "a forest of tall dead white coral branching like bare trees on dark mud at night, narrow winding paths between",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Xe không dừng được, lướt luôn qua Vạch Đỏ, vô rừng san hô.",
+     "text": "Xuồng không có thắng, lướt luôn qua Vạch Đỏ, vô rừng san hô.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Kình dừng xe. Hai đứa núp phía sau.",
+     "text": "Kình dừng xuồng. Xuồng Tép mắc kẹt phía sau, hai đứa núp trong san hô.",
      "x": 50,
      "y": 98
     }
@@ -171,7 +178,7 @@
      "expression": "cold, threatening"
     }
    ],
-   "action_en": "KINH stands on the back of her large wooden sledge with a dark navy sail, turns only her head, and looks straight at the viewer, lantern light from below",
+   "action_en": "KINH stands on the back of her large wooden sledge with a dark navy sail, turns only her head, and looks straight at the viewer, lantern light from below; the wide wooden deck behind her is bare and empty",
    "background_en": "a forest of tall dead white coral branching like bare trees on dark mud at night, narrow winding paths between",
    "technique": null,
    "dialogue": [
@@ -183,11 +190,19 @@
      "y": 2
     },
     {
+     "who": "hen",
+     "type": "say",
+     "text": "Ủa, xuồng có mình chị Kình. Chú Bảy đâu rồi?",
+     "x": 80,
+     "y": 13,
+     "off": true
+    },
+    {
      "who": "kinh",
      "type": "say",
      "text": "Khỏi núp nữa. Tôi thấy hai người rồi.",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -204,16 +219,24 @@
    "shot": "dynamic high angle",
    "group_with": null,
    "cast": [],
-   "action_en": "a large wooden sledge with a dark navy sail and a small wooden sail sled with a patched yellow and orange triangular sail chase each other through a maze of dead white coral, coral branches exploding",
+   "action_en": "a large wooden sledge with a dark navy sail chases a small wooden sail sled with a patched yellow and orange triangular sail from left to right through a maze of dead white coral, coral branches exploding; on each deck the small dark silhouettes of adult people hold on to the mast",
    "background_en": "a forest of tall dead white coral branching like bare trees on dark mud at night, narrow winding paths between",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bị lộ, hai đứa gỡ xuồng bỏ chạy. Kình rượt theo.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "RẮC RẮC",
      "size": "L",
-     "x": 28,
-     "y": 20,
+     "x": 70,
+     "y": 88,
      "rotate": -12
     }
    ],
@@ -245,15 +268,16 @@
      "who": "kinh",
      "type": "shout",
      "text": "Đứng lại!",
-     "x": 60,
-     "y": 7
+     "x": 52,
+     "y": 6,
+     "than": 62
     },
     {
      "who": "tep",
      "type": "shout",
-     "text": "Chạy lẹ bà ơi! Bả nhảy qua kìa!",
-     "x": 70,
-     "y": 92,
+     "text": "Bả nhảy qua xuồng mình kìa bà ơi!",
+     "x": 74,
+     "y": 91,
      "off": true
     }
    ],
@@ -261,8 +285,8 @@
     {
      "text": "VÚT",
      "size": "L",
-     "x": 70,
-     "y": 20,
+     "x": 28,
+     "y": 62,
      "rotate": -14
     }
    ],
@@ -292,7 +316,7 @@
      "expression": "furious"
     }
    ],
-   "action_en": "KINH on the left and HEN on the right stand face to face, very close, almost nose to nose; both arms of KINH hang straight down with closed fists, her hands are empty; HEN glares back without fear",
+   "action_en": "KINH on the left and HEN on the right stand face to face, very close, almost nose to nose, on the wooden deck of a small moving sail sled, a patched yellow and orange sail behind them; both arms of KINH hang straight down with closed fists; HEN glares back without fear",
    "background_en": "a forest of tall dead white coral branching like bare trees on dark mud at night, narrow winding paths between",
    "technique": null,
    "dialogue": [
@@ -300,15 +324,16 @@
      "who": "hen",
      "type": "shout",
      "text": "Anh tôi đâu?! Chú Bảy đâu?!",
-     "x": 66,
-     "y": 7
+     "x": 70,
+     "y": 6,
+     "than": 60
     },
     {
      "who": "kinh",
      "type": "say",
      "text": "Còn theo nữa là anh của cô chết thiệt đó.",
-     "x": 36,
-     "y": 88
+     "x": 34,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -357,7 +382,7 @@
      "expression": "-"
     }
    ],
-   "action_en": "DEN stands on black rock beside the giant spiral conch shell, seen from the side; he bends over its upper tip, both hands on the shell, his lips on the short brass mouthpiece, cheeks puffed, blowing with his whole body; pale circular sound waves spread out of the wide opening of the shell",
+   "action_en": "DEN, seen from behind, leans over the top of the giant spiral conch shell, which is bigger than a man and set into the black rock, and hugs it with both arms, blowing into it with his whole body, his face hidden by the shell; pale circular sound waves spread out of the wide opening of the shell into the night",
    "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip; behind the rock only a wide plain of dry dark mud at night, no sea, no water",
    "technique": null,
    "dialogue": [
@@ -380,8 +405,8 @@
     {
      "text": "TÙ… TÙ…",
      "size": "L",
-     "x": 66,
-     "y": 16,
+     "x": 74,
+     "y": 74,
      "rotate": -6
     }
    ],
@@ -412,7 +437,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Kình lên xe bỏ đi. Tép rượt theo, bị Kình cắt đứt dây buồm.",
+     "text": "Xuồng đang chạy, Kình cắt đứt dây buồm rồi nhảy về xuồng mình.",
      "x": 50,
      "y": 98
     }
@@ -421,8 +446,8 @@
     {
      "text": "PHỰT!",
      "size": "L",
-     "x": 64,
-     "y": 24,
+     "x": 24,
+     "y": 30,
      "rotate": -10
     }
    ],
@@ -438,17 +463,38 @@
    "scene_tint": "deep teal night, warm orange lantern light",
    "shot": "wide shot",
    "group_with": null,
-   "cast": [],
-   "action_en": "a small wooden sail sled with a patched yellow and orange triangular sail crashes into a big dead white coral tree at night, the mast snapping, pieces of wood and coral flying, nobody on the sled",
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
+    },
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
+    }
+   ],
+   "action_en": "a small wooden sail sled crashes at full speed into a big dead white coral tree at night; its patched yellow and orange triangular sail rips open on the sharp coral branches, pieces of coral and wood fly; TEP on the left and HEN on the right hold on to the deck with both hands",
    "background_en": "a forest of tall dead white coral branching like bare trees on dark mud at night, narrow winding paths between",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Xuồng mất lái, đâm thẳng vô cây san hô.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "RẦM!",
      "size": "L",
-     "x": 30,
-     "y": 18,
+     "x": 70,
+     "y": 87,
      "rotate": -8
     }
    ],
@@ -552,8 +598,8 @@
      "who": "tep",
      "type": "say",
      "text": "Tui chạy dở lắm bà ơi. Để tui vá buồm.",
-     "x": 68,
-     "y": 88
+     "x": 70,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -584,23 +630,16 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Bà nhớ gió nước không? Nước lên là đẩy gió tới trước.",
+     "text": "Bà nhớ gió nước không? Đón trúng gió đó, xuồng chạy lẹ hơn nước.",
      "x": 50,
-     "y": 6
-    },
-    {
-     "who": "tep",
-     "type": "say",
-     "text": "Căng buồm đón gió đó, xe chạy lẹ hơn nước.",
-     "x": 50,
-     "y": 75
+     "y": 79
     },
     {
      "who": "tep",
      "type": "say",
      "text": "Cha tui thử rồi không về. Giờ tới lượt tui.",
      "x": 50,
-     "y": 90
+     "y": 93
     }
    ],
    "sfx": [],
@@ -638,15 +677,15 @@
      "who": "hen",
      "type": "say",
      "text": "Vá xong sao chưa đi? Ngồi chờ nước hả?!",
-     "x": 66,
+     "x": 30,
      "y": 9
     },
     {
      "who": "tep",
      "type": "say",
      "text": "Nước tới gần mới có gió. Im, để tui nghe.",
-     "x": 34,
-     "y": 90
+     "x": 72,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -703,9 +742,9 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Khoan… căng buồm sớm là lật đó…",
-     "x": 50,
-     "y": 10
+     "text": "Khoan… chưa tới. Căng buồm sớm là lật xuồng đó…",
+     "x": 60,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -737,8 +776,8 @@
      "who": "hen",
      "type": "say",
      "text": "Gió nước tới rồi!",
-     "x": 35,
-     "y": 90
+     "x": 45,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -763,16 +802,16 @@
      "who": "tep",
      "type": "yell",
      "text": "GIỜ!!!",
-     "x": 30,
-     "y": 90
+     "x": 32,
+     "y": 93
     }
    ],
    "sfx": [
     {
      "text": "ẦM ẦM ẦM!!!",
      "size": "L",
-     "x": 50,
-     "y": 13,
+     "x": 62,
+     "y": 8,
      "rotate": -4
     }
    ],
@@ -797,8 +836,8 @@
     {
      "text": "BUNG!!!",
      "size": "L",
-     "x": 50,
-     "y": 86,
+     "x": 52,
+     "y": 88,
      "rotate": -8
     }
    ],
@@ -836,8 +875,8 @@
      "who": "tep",
      "type": "yell",
      "text": "CHA ƠI! NHANH HƠN NƯỚC THIỆT NÈ!!!",
-     "x": 45,
-     "y": 88
+     "x": 36,
+     "y": 89
     }
    ],
    "sfx": [],
@@ -857,13 +896,21 @@
    "action_en": "a small wooden sail sled lies tipped over on its side in white foam and dark waves, its two wooden runners stick up into the air, its patched yellow and orange sail is torn and half under the water; nobody visible",
    "background_en": "exploding white foam and dark water at night",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Gần tới bến, xuồng hụt gió. Sóng đuổi kịp, hất lật xuồng.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "ẦM!!!",
      "size": "L",
-     "x": 34,
-     "y": 20,
+     "x": 28,
+     "y": 34,
      "rotate": -14
     }
    ],
@@ -900,7 +947,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Gần tới bến, xe lật. Sóng hất hai đứa lên bậc đá.",
+     "text": "Sóng đẩy hai đứa vô bến.",
      "x": 50,
      "y": 2
     },
@@ -908,15 +955,15 @@
      "who": "tep",
      "type": "say",
      "text": "Tại tui run tay, căng buồm sớm một nhịp. Chắc cha tui cũng vậy.",
-     "x": 32,
-     "y": 78
+     "x": 28,
+     "y": 72
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Mà cha của ông nói đúng đó Tép. Chạy lẹ hơn nước thiệt.",
-     "x": 68,
-     "y": 92
+     "x": 72,
+     "y": 89
     }
    ],
    "sfx": [],
@@ -947,16 +994,24 @@
     {
      "who": "kinh",
      "type": "say",
-     "text": "Hai đứa này vượt Vạch Đỏ.",
-     "x": 50,
-     "y": 4
+     "text": "Hai đứa này vượt Vạch Đỏ. Từ nay cấm xuống biển!",
+     "x": 56,
+     "y": 7
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Chú Bảy ngồi trên xuồng chị, tôi thấy mà!",
+     "x": 82,
+     "y": 66,
+     "off": true
     },
     {
      "who": "kinh",
      "type": "say",
-     "text": "Từ nay cấm xuống biển.",
-     "x": 50,
-     "y": 88
+     "text": "Chú Bảy bị nước cuốn rồi.",
+     "x": 56,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -973,23 +1028,23 @@
    "shot": "view straight down from above",
    "group_with": null,
    "cast": [],
-   "action_en": "light wooden floorboards seen straight from above; two long simple black charcoal arrows are drawn on the boards side by side, both arrows point the same way, to the top of the picture; a short stick of black charcoal and a small oil lamp stand at the edge; no people, no hands, no animal tracks",
+   "action_en": "light wooden floorboards seen straight from above: the right hand of a tan-skinned young woman with a rolled up cream linen sleeve draws with a short stick of black charcoal; on the boards one simple charcoal drawing of a shoe sole with a big X in the middle, and next to it a long charcoal arrow pointing to the top of the picture; a small oil lamp stands at the edge",
    "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, a fishing net on a hook, smooth blank plank walls",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Về nhà, Hến vẽ lại dấu giày anh Khơi.",
+     "text": "Cả bến nín thinh. Về nhà, Hến vẽ lại dấu giày anh Khơi.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Nước xoá dấu giày mỗi sáng. Vậy mà đêm nào cũng có dấu mới, từ đảo đi ra.",
-     "x": 50,
-     "y": 20,
+     "text": "Ba đêm liền đều có dấu mới. Đêm nào anh cũng từ đảo đi ra.",
+     "x": 74,
+     "y": 13,
      "off": true
     }
    ],
@@ -1023,14 +1078,14 @@
      "type": "inner",
      "text": "Vậy là ban ngày anh trốn ngay trên đảo này!",
      "x": 50,
-     "y": 8
+     "y": 7
     },
     {
      "who": "hen",
      "type": "inner",
      "text": "Ba năm trời, anh không ghé nhà lấy một lần.",
      "x": 50,
-     "y": 88
+     "y": 91
     }
    ],
    "sfx": [],
