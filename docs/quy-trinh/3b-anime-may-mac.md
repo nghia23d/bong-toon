@@ -13,7 +13,7 @@
 3. Giao một agent soát thẻ theo mục dưới (workflow `$X/soat-anh.js`, `args: {goc, ch:[{n:3}]}`), rồi `python3 $X/nhan.py <tệp kết quả>` ghi lời tả mới và in dòng bong bóng.
 4. Vẽ lại khung hỏng bằng **hạt mới** (tệp đã có thì máy bỏ qua): `BAC=09 python3 $X/ra-hang.py 3 05=22,33 11=22`. Hai hạt là đủ, sai cả hai thì đổi lời tả hoặc góc máy, đừng thử hạt thứ năm.
 5. In thứ máy không vẽ được (mục "In thêm" bên dưới).
-6. `$PY $X/rap.py sang 3 05:33 11:22` nâng sáng và gom khung đã chọn vào `xong/ch03`; `$PY $X/rap.py dua 3` cất bản cũ, chép tranh và kịch bản vào chương.
+6. `$PY $X/rap.py sang 3 05:33 11:22` nâng sáng và gom khung đã chọn vào `xong/ch03`; `$PY $X/rap.py dua 3` cất bản cũ, chép tranh và kịch bản vào chương. Cách nhanh hơn: ghi một bảng `.may-ve/ve-lai/dung/chNN.txt`, mỗi dòng một khung (`06 61 tren=200 duoi=170 | 1 60 8 | 2 40 92`: khung, hạt đã chọn, nền tối nối thêm, chỗ đặt từng bong bóng), rồi `$PY $X/dung.py N` làm hết: nâng sáng, nối nền, đặt chữ, chép sang chương. Chạy lại thì chỉ dựng khung nào đổi.
 7. Đặt bong bóng: `python3 $X/dat.py 3 <<< "05.1 70 12"` (khung.số bong bóng, x, y, chỗ đặt thân nếu lệch).
 8. `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs 3` và `cham-anh.mjs 3`, xem hai tờ `to-1.jpg`, `to-2.jpg`, rồi mới giao người lạ chấm (`$X/cham-doc.js`, `args: {goc, ch:[3], doc:2, tranh:1}`). Ghi điểm vào `logs/cham-<slug>/diem.md`.
 
@@ -85,6 +85,8 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 32. Bánh xe đá: `enormous horizontal stone wheel like a ship's capstan, with long thick wooden bars sticking out all around it`, sau lưng có `a massive round stone gate glows bright cold blue`.
 33. Chú Bảy luôn có `short grey hair, small black mustache` và `conical straw hat hanging on his back`. Đồng hồ của Hến: `old round silver wristwatch with white dial and brown leather strap`; dây ra màu khác thì nhuộm nâu lại bằng mã.
 34. Hai tay ôm một vật (mỏ neo, dây, cột) hay mọc bàn tay thứ ba. Đếm tay từng khung trước khi đưa chấm.
+35. Đèn dầu phải tả hình: `old oil lamp with a round brass base and a tall clear glass chimney with a small warm flame inside`. Chỉ ghi `oil lamp` thì ra tách trà.
+36. Trong hang mà nền ra trắng trơn: ghi `dark cavern, dark background, black rock wall behind her` ngay câu đầu, câu cuối nhắc lại `The whole background is dark black rock in deep shadow`. Đừng ghi `glowing blue light` ở khung cận mặt, máy vẽ ra lửa xanh.
 
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.
