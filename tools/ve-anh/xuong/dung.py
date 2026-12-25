@@ -15,7 +15,7 @@ for l in open(f'{M}dung/{c}.txt'):
     if len([b for b in bb if b and not b.startswith('fx')])!=len(P[k]['dialogue']): print('!! số bong bóng lệch',k,len(P[k]['dialogue']))
     f=f'{M}an{n:02d}/{c}-{k}-h{h}.png'
     if not os.path.exists(f): thieu.append(f'{k}:{h}'); continue
-    khoa=dau+f' {os.path.getmtime(f):.0f}'
+    khoa=dau+f' {os.path.getmtime(f):.0f} s2' # s2: đời của sang.py, đổi cách chỉnh sáng thì đổi số để dựng lại hết
     if cu.get(k)==khoa and os.path.exists(X+k+'.png'): continue
     o=dict(x.split('=') for x in o); muc=o.pop('sang',None) or ('0.7' if re.search(r'night|cold|dark|shadow',P[k]['scene_tint']) else '1.0')
     subprocess.run([B+'.may-ve/venv/bin/python',B+'tools/ve-anh/sang.py',f,X+k+'.png',muc],check=True)

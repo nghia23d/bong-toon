@@ -163,7 +163,7 @@ RA=<thư mục thử> HF_HUB_OFFLINE=1 .may-ve/venv/bin/python tools/ve-anh/ve-m
 | `cham-anh.mjs` | Tạo bộ chấm ảnh (`5-cham-diem.md`) |
 | `doc-thu.mjs` | Chụp trang đọc cỡ điện thoại, viết đề cho người đọc lạ (`5-cham-diem.md`) |
 | `ghep-cap.mjs`, `ve-cap.sh` | Codex: gợi ý ghép đôi · vẽ đúng các cặp đã chọn |
-| `sang.py` | Nâng sáng, làm mịn tranh Anima, chạy một lần mỗi ảnh |
+| `sang.py` | Chỉnh sáng, dịu màu, làm mịn tranh Anima, chạy một lần mỗi ảnh |
 | `xuong/` | Xưởng vẽ lại cả chương: ra hàng, thẻ soát, nhận kết quả, ráp, đặt bong bóng, in dấu giày, đồng hồ (`3b-anime-may-mac.md`) |
 | `ghep-sua.py` | Lấy một vùng từ bản máy Mac sửa ghép vào ảnh gốc, chỗ khác giữ nguyên |
 | `nen-png.py` | Nén lại PNG bản mẫu trước khi commit, không mất điểm ảnh nào |

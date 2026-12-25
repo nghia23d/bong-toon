@@ -30,7 +30,7 @@ Máy vẽ ra chiếc giày thật, chữ X nổi, mặt đồng hồ có số l�
 | Ủng đen bị ánh đèn nhuộm nâu | `nhuom_den.py`: `den(a, [đa giác])` | Người đọc lạ để ý ủng, đồng hồ, khăn đổi màu giữa các khung hơn là mặt |
 | Hàng dấu giày đi xa dần | chiếu từng dấu lên mặt đất rồi gọi `in_dau`, dấu xa thì chỉ tô bóng | Hai chân lệch hai bên đường đi, bước cách đều |
 
-`sang.py` chạy đúng một lần mỗi ảnh. Tranh đã sáng sẵn thì mức 0,3; ảnh in bằng tính toán 0,05–0,25.
+`sang.py` chạy đúng một lần mỗi ảnh. Từ 25/12/2026 nó tự nhìn ảnh: ảnh tối thì nâng, ảnh sáng thì gần như để nguyên, trắng hạ còn 91–96, màu gắt kéo về dịu (chủ web chê bản cũ "chói chói"). Đổi cách chỉnh thì tăng số `s2` trong `dung.py` để dựng lại hết. Ảnh in bằng tính toán vẫn dùng mức 0,05–0,25.
 
 ## Soát và viết lại lời tả
 
