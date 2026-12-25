@@ -87,6 +87,12 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 34. Hai tay ôm một vật (mỏ neo, dây, cột) hay mọc bàn tay thứ ba. Đếm tay từng khung trước khi đưa chấm.
 35. Đèn dầu phải tả hình: `old oil lamp with a round brass base and a tall clear glass chimney with a small warm flame inside`. Chỉ ghi `oil lamp` thì ra tách trà.
 36. Trong hang mà nền ra trắng trơn: ghi `dark cavern, dark background, black rock wall behind her` ngay câu đầu, câu cuối nhắc lại `The whole background is dark black rock in deep shadow`. Đừng ghi `glowing blue light` ở khung cận mặt, máy vẽ ra lửa xanh.
+37. Người phụ hay đổi mặt giữa các khung vì câu tả thêm chữ khác nhau. Dáng người chỉ ghi ở `bible.json`, trong `ta-anh.json` không thêm `muscular`, `mature male`, `tall`. Nhâm luôn mặt thon, chòm râu đen ở cằm; bác Nhơn tóc râu bạc dài, mặt nhăn; chú Bảy tròn mập, ria đen, tóc xám.
+38. Hai người đứng cạnh nhau hay lẫn đồ của nhau (khăn cam, vòng cổ, vải quấn tay). Vẽ 3 hạt rồi chọn, lẫn ít thì nhuộm lại.
+39. Cảnh nhiều người làm chung một việc: cắt người từ các ảnh đã vẽ, dán thô vào chỗ cần, rồi đưa ảnh dán cho Anima tô lại với `"anh"` và `"manh": 0.5`. Mức 0.4 chỉ đủ xoá vết vá.
+40. Mặt người trong ánh xanh hay ra da xám như người chết. Nhuộm lại vùng da (a 11, b 12 trong Lab), giữ nguyên lòng trắng mắt và răng.
+41. Đi giật lùi, dấu giày: dấu nằm phía trước mũi giày, mũi dấu quay về người xem. In bằng `dau2.py`, tính bốn góc theo đường chân trời và cỡ giày trong tranh.
+42. Trước khi xoá một vật "thừa" trong tranh, tìm nó trong kịch bản các chương sau. Phong thư dưới cây đèn ở 6:17 là manh mối của 7:09.
 
 ### B. Đặt bong bóng cho khung GIỮ
 Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ tự trong thẻ> x y [than]`; tiếng động `XX.fx x y`.
