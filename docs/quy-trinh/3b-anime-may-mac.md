@@ -158,3 +158,6 @@ Chỉ khung giữ và có thoại. Mỗi bong bóng một dòng `XX.<số thứ 
 93. **Người chỉ huy không cầm đồ của người khác.** Nói "chặt cột" mà Kình ôm cây gậy thì người đọc rối. Mỗi khung một người một việc: Kình chỉ tay, lính cầm rìu. Tay cầm nhầm búa thì sơn thêm lưỡi rìu bằng đa giác.
 94. **Biển đã cạn thì ghi `no sea, no waves`**, không là máy vẽ nước dưới chân cầu. Còn một dải nước nhỏ thì đổi sang màu bùn bằng Lab: a 6, b 7,5, độ sáng kéo về 24–40.
 95. **Chỉnh màu cho đồng bộ** (quần, ủng, tóc, vỏ đồng hồ) làm trong Lab: vẽ đa giác sát viền đen, đổi a và b, nén độ sáng, để nguyên nét đen. Xem phóng to trước rồi mới xem cỡ điện thoại.
+96. **Đạo cụ nhỏ hay đổi hình thì cắt một mẫu dán lại.** Đèn và dây đeo của Mực lấy từ khung 2:04; băng má luôn trắng ngà. Trẻ con đứng phía sau mặc áo khác màu Mực (không xanh bạc hà, không xanh dương nhạt), không là người đọc tưởng Mực.
+97. **Dấu giày phải lõm xuống:** ánh sáng từ trên, `sang=(-.12,-.95)` trong `dau2.in_dau`. Lời nói "xoá sạch" thì chữ X phải mất hẳn, chỉ chừa vành mũi giày.
+98. **Khung đứng xa phía sau lưng** hay bị quần be, phao hình thùng. Quần đổi về nâu đậm (a 5–11, b 4–17 theo độ sáng); phao sai hình thì chép phao đúng trong cùng khung, lật ngang cho đúng hướng đèn.

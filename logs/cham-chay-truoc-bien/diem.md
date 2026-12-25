@@ -317,9 +317,14 @@ Chương 2 (29 khung):
 | Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
 | --- | --- | --- | --- |
 | 1 | 8 / 7,5 / 7,5 / 8,5 | 8 / 8 / 7,5 / 8,5 | 8,6 / 7,9 |
+| 2 | 8,5 / 8,5 / 7 / 8,5 | | 8,5 / 7,9 |
+| 3 | 8,5 / 8 / 7,5 / 8,5 | | 8,7 / 8,2 |
 
 - Trước vòng 1: vẽ lại 05, 07, 08, 17, ghép 10 trước đúng vỏ ốc của 09, đồng hồ tháp cùng mặt trắng vạch đen 10 giờ ở 05, 06, 07, 08.
 - Vòng 1 chê: 17 Kình ôm cây gậy thừa, 20 Khơi thừa bàn tay và tóc khác 21, 12 áo buông ngoài quần, 04 Hến trông già, hai câu về đồng hồ và nhét sáp khó hiểu.
-- Sau vòng 1: 17 quay về bản Kình chỉ tay, đeo găng đen; 23 đồng hồ bạc dây nâu; viết lại 05, 07, 10. 04, 12, 19, 20 đang vẽ lại.
+- Sau vòng 1: 17 quay về bản Kình chỉ tay, đeo găng đen; 23 đồng hồ bạc dây nâu; viết lại 05, 07, 10. 04, 12, 19, 20 vẽ lại.
+- Sau vòng 2: đèn của Mực một mẫu ở 02, 03, 04; bùn nâu ở 13, 24, 24b, 26, 26b; dấu giày lõm; sẹo của Kình ở 17, 24, 25.
+- Vòng 3 chê: 01 cậu bé thổi ốc dễ nhầm Mực, 26b còn nửa chữ X, 08 ông Đèn già kiểu thật, 22 lỗ ván tròn quá, 27 con mắt hơi rợn.
+- Sau vòng 3: 01 đổi áo đỏ gạch, 26b quệt mất chữ X, sửa câu ở 10. 08, 22, 27 đang vẽ lại.
 
 Chương 3 tới 10: soi lưới cả chương, chỉnh màu cho đồng bộ (tóc Tép 3:03, 3:09, 3:12; quần Hến 4:15, 8:08, 8:14, 8:16, 10:05; ủng 8:14, 8:16; đồng hồ 8:15, 8:17; khe quần ủng 5:20; giày Khơi 6:14a; áo Kình 10:21). Khung cần vẽ lại nằm trong hàng đợi, chấm sau khi thay.
