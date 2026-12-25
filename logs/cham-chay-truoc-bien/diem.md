@@ -283,3 +283,16 @@ Chương 10 (26 khung), đêm 25/12, cùng cách chấm:
 - Vòng 3 chê: ống thổi vẫn trông rời khỏi vỏ ốc, khung 09 dư một chiếc ủng, quần Hến dưới lưới loang lổ, hai câu mở đầu còn vướng.
 - Đã sửa sau vòng 3, chưa chấm lại: 14 ống thổi cắm vào vành đồng gắn trên vỏ ốc, bỏ chiếc ủng thừa ở 09, tô lại quần ở 11, viết lại câu ở 01, 02, 25.
 - Chưa sửa: vỏ ốc ở 10 trơn hơn ở 09 và 14, cá khô ở 05 giống cá tươi, 22 chỉ có một thanh song, đèn ở 17 không thấy tay cầm, tóc ông Đèn khung hói khung không.
+
+Chương 11 (26 khung), đêm 26/12, cùng cách chấm:
+
+| Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
+| --- | --- | --- | --- |
+| 1 | 7,5 / 8 / 7 / 8,5 | 7,5 / 8 / 6,5 / 8 | 8,7 / 7,5 |
+| 2 | 7,5 / 8,5 / 7,5 / 8,5 | 8 / 7,5 / 7 / 8,5 | 9,1 / 7,8 |
+
+- Cả hai kể lại đúng. Khung cuối đen trắng, đoàn đèn về bờ, trò "tù và kêu thì chạy" được khen.
+- Vòng 1 chê: câu giải thích đá rít dồn một chỗ, "trò tù và" chưa ai kể, Kình ở 08 khác mặt và ông Đèn bé tí, tóc ông Đèn hói, đèn của Mực lúc đèn lúc lon, máu nhỏ từ hoa tai, đất văng tròn như thịt viên, bà Sáu trẻ quá.
+- Trước vòng 2: viết lại năm câu, vẽ lại 03, 04, 06, 08, 12, 16, 17, 19, 21, 25, vẽ lại vết máu ở 22.
+- Vòng 2 chê: câu ông Đèn sợ gì chưa rõ, "nhét ra nhét vô", đồng hồ không đúng 12 giờ rưỡi, ông Đèn ở 08 trông hài, miệng tù và như rời khỏi vỏ ốc, chàng trai ở 12 tưởng là Mực, bà Cân trẻ quá, tai Hến ở 26 hết máu.
+- Trước vòng 3: chọn tranh khác cho 08, vẽ lại 12, 20, 23, vặn kim đồng hồ ở 03, gắn miệng thổi vào thân ốc ở 10, lật 13 cho băng má đúng bên, thêm vệt máu ở 26, viết lại sáu câu.
