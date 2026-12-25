@@ -305,6 +305,8 @@ Rà lại cả bộ, mục tiêu 9 (26/12, theo yêu cầu của Nghĩa: soát h
 | Vòng | Người đọc A | Người đọc B | Giám khảo tranh (nhất quán / chung) |
 | --- | --- | --- | --- |
 | 1 | 8,5 / 8 / 8 / 8,5 | 9 / 8,5 / 7,5 / 8,5 | 8,5 / 8,1 |
+| 2 | 8,5 / 8 / 8 / 8,5 | (một người đọc) | 8,6 / 8,2 |
 
 - Trước vòng 1: vẽ lại 04, 05, 23, ghép lại 16, 16b. Vòng 1 chê: vỏ tù và nhìn như đống kem, quần Hến lúc sẫm lúc nhạt (18 tới 21), mặt đồng hồ đen, đèn lơ lửng ở 13, ngón tay xám ở 15, hai lời dẫn khựng.
 - Trước vòng 2: đổi vỏ tù và cả truyện sang vỏ ốc của 2:09 (1:16b, 10:14, 11:10), nhuộm quần Hến một màu, sơn trắng mặt đồng hồ, gắn đèn đeo hông cho Mực ở 04, cắt đáy 13, viết lại hai lời dẫn.
+- Vòng 2 còn chê: 03 biển vẫn đầy nước dưới cầu, 04 và 22 Hến trông già hơn các khung khác. Ba khung này đang vẽ lại.
