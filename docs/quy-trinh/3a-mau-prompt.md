@@ -74,12 +74,25 @@ Vẽ khung chừa chỗ rồi làm bằng code: chữ khắc, giờ trên đồn
 
 Sửa một chỗ trong tranh đẹp (xoá vật thừa, thêm người ở xa, đổi nét mặt, kéo người cao lên): klein, rồi `dan_sua.py` để chỉ lấy đúng chỗ đó, còn lại giữ nguyên tranh gốc. Chỗ sửa lớn, cắt dán lộ mép: `ca_buc.py` lấy cả bức klein và kéo màu về bản gốc.
 
+### Câu lệnh sửa tranh bằng klein
+
+```
+Change only <một thứ>: <thứ mới, tả đủ hình, màu, chỗ đứng>.
+Keep everything else exactly the same: <mặt, tay, áo của từng người, nền, ánh sáng>.
+```
+
+- Mỗi lần sửa **một thứ của một người**. Tranh có hai người mà bảo sửa áo cô gái, máy sửa luôn áo cậu bé (4:12).
+- Tả thứ mới cho đủ. `a simple wooden sailboat with one single tall mast and one huge plain dark navy triangular sail` ra đúng ngay; `change the ship` thì không.
+- Khác Anima, klein hiểu câu xoá: `Remove the two white drawstrings`.
+- Làm giỏi: thêm người, bỏ người, đổi thuyền, đổi buồm, thay món đồ, đổi dáng ngón tay. Làm dở: búa gỗ (ra cái chuỳ), dây thừng và bàn tay trong cùng một chỗ (mọc thêm tay), đổi màu (nhuộm cả áo). Mấy thứ đó làm bằng code.
+- Hai hạt một khung, khoảng 110 giây một hạt. Soát lại màu mắt, vạch lạc trên nền trời, số ngón tay.
+
 ## 6. Thứ tự làm, đừng đảo
 
 1. Viết lời tả cả chương vào `ta-anh.json`.
 2. `python3 tools/ve-anh/xuong/soat-prompt.py <chương>` cho tới khi báo sạch. Máy soát bắt các lỗi ở mục 1 và 4; luật riêng của truyện nằm ở `world.json → anime.soat`.
 3. Đọc lời tả cạnh lời thoại: tranh có đủ thứ mà lời nhắc tới không, giờ và nơi có khớp khung trước không.
-4. Dò **trạng thái sau biến cố**. Ai vừa ngã bùn, ướt, rách áo, mất đèn thì chép cụm chữ đó vào mọi khung sau, tới khi truyện cho thay đồ: `her trousers and the lower half of her shirt are stained with wet dark brown mud`. Máy vẽ quên ngay ở khung kế tiếp.
+4. Dò **trạng thái sau biến cố**. Ai vừa ngã bùn, ướt, rách áo, mất đèn thì chép cụm chữ đó vào mọi khung sau, tới khi truyện cho thay đồ: `her trousers and the lower half of her shirt are stained with wet dark brown mud`. Máy vẽ quên ngay ở khung kế tiếp. Dò cả chiều ngược lại: qua một mùa thì vết thương phải lành, băng phải tháo.
 5. Vẽ thử **ba khung khó nhất** của chương, mỗi khung hai hạt. Đạt mới vẽ cả chương.
 6. Hai hạt đều hỏng cùng một kiểu thì sửa lời tả hoặc đổi góc máy, đừng thử thêm hạt.
 7. Gặp lỗi mới: thêm một dòng vào mục 4 và một luật vào `soat-prompt.py`. Lỗi đã có luật thì không được lặp lại.
