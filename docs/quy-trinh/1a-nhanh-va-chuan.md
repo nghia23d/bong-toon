@@ -112,6 +112,7 @@ The girl pulls the boy toward a {@xuong-tep}.
 | Mọi khuôn mặt lớn | `$PY $X/bang_mat.py 1-3` |
 | **Sửa một chỗ trong tranh**: cắt ô, giao klein, dán lại đúng chỗ đúng màu | `$PY $X/sua_khung.py giao …` rồi `dan …` (cách gọi ở đầu file) |
 | Lấy trọn bản klein mà giữ màu tranh gốc | `$PY $X/khop_mau.py goc.png klein.png ra.png "x0,y0,x1,y1"` |
+| Biển ở nền đêm thành đáy biển khô | `$PY $X/can_bien.py tranh.png ra.png <y chân trời> "x,y/x,y/x,y" […]` (khoanh đúng mảng biển) |
 | In lời, sửa lời | `python3 $X/loi.py 3`, `sua_loi.py` (cách gọi ở đầu file) |
 | Chụp khung có bóng thoại cỡ điện thoại | `XAY=1 node $X/chup-khung.mjs <thư mục> "3:05,08"` |
 | Dò bóng thoại tràn | `node tools/ve-anh/soat-bong.mjs 3` |

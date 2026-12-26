@@ -26,6 +26,9 @@ def soat(t,luat,ten=()):
     if n and nv>n: o.append(f'thẻ đầu câu đếm {n} người mà tả {nv} nhân vật')
     if re.search(r'solo(?! focus)',dau) and n>1: o.append(f'"solo" mà đếm {n} người')
     if n==0 and nv and not re.search(r'multiple|crowd|\d\+',dau): o.append('có nhân vật mà câu đầu thiếu thẻ đếm (1girl, 1boy…)')
+    # thẻ đếm ghi 1girl trước thì phải tả người nữ trước, không là hai người đổi áo cho nhau (12:18)
+    nu=re.search(r'The [^.:{]{0,60}\b(girl|woman|captain|lady|mother)\b[^.:{]{0,60}:',t); na=re.search(r'The [^.:{]{0,60}\b(boy|man)\b[^.:{]{0,60}:',t)
+    if nu and na and re.search(r'girl.*boy',dau) and na.start()<nu.start(): o.append('tả người nam trước mà thẻ đếm ghi "1girl, 1boy": hai người đổi áo cho nhau. Tả người nữ trước')
     if n>3: o.append(f'{n} người có mặt rõ: dễ lẫn áo quần, nên chia khung hoặc cho quay lưng')
     if len(t)>1500: o.append(f'dài {len(t)} chữ cái: bớt còn một hành động chính, hai ba món đồ')
     o+=[f'có tên nhân vật "{x}": máy viết tên lên tranh' for x in ten if re.search(rf'(?<!\{{)\b{x}\b',t)]

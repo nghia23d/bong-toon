@@ -1,6 +1,6 @@
 # 3a. Mẫu prompt: vẽ đúng ngay lần đầu
 
-Đọc khi: viết lời tả cho bất kỳ khung nào, truyện nào. Một trang này là đủ để viết; muốn biết vì sao có từng luật thì xem 109 điều ở `3b-anime-may-mac.md`.
+Đọc khi: viết lời tả cho bất kỳ khung nào, truyện nào. Một trang này là đủ để viết; muốn biết vì sao có từng luật thì xem các điều ở `3b-anime-may-mac.md`.
 
 Rút ra từ 14 chương Chạy Trước Biển (hơn 380 khung, vẽ lại nhiều lượt). Phần lớn lỗi đến từ lời tả, không phải từ máy vẽ.
 
@@ -82,6 +82,13 @@ The girl pulls the boy forward by his wrist.
 | `villagers with orange lanterns` ở phía xa | dây đèn lồng đỏ, nhà cửa mọc lên giữa đáy biển | `adult villagers run across a wide empty plain of dark brown mud reaching to the horizon` (11:17, 11:20) |
 | `two villagers lean back` trước cột nước | hai đứa nhỏ đứng ngắm | kể năm người lớn, từng người một dáng, `frozen pose, one leg raised` (11:19) |
 | `from above` với cô gái trẻ | trẻ con | `eye level` |
+| `1girl, 1boy` mà tả người nam trước | hai người đổi áo cho nhau | thẻ đếm ghi ai trước thì **tả người đó trước** (12:18); `soat-prompt.py` tự bắt |
+| `slim bald man` | cậu bé trọc đầu | `the bald man, mature male, adult man, 42 years old, broad shoulders, black goatee` (12:10) |
+| cảnh cận mặt mà nhắc `small sailboat` ở nền | chiếc thuyền đồ chơi để trước ngực | bỏ thuyền khỏi lời tả, tả `blurry background` (12:05) |
+| `balcony of a white lighthouse` | mọc thêm một ngọn hải đăng ở xa | `high stone balcony with a white railing` (12:08b) |
+| cận bàn tay mà không tả nền | nền trắng tinh, có khi kèm chữ ký giả | `black rock wall fills the whole background` (12:22) |
+| ông già lùn, `from below`, cả người | em bé có râu | `eye level, upper body`, tay cầm đồ to ngang ngực (12:16, 12:24) |
+| `sea stands up like a wall` | bức tường gạch hoặc tấm lưới | `one gigantic dark wave with white foam crest curling high above` (12:26) |
 | người ngồi trong nhà mà không tả nguồn sáng | nắng ấm qua cửa sổ, dù truyện đang nửa đêm | `night outside the window, lit only by a small oil lamp` |
 
 ## 5. Việc không nhờ máy vẽ
@@ -118,6 +125,9 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
 - `dan_sua.py` kéo lệch vài điểm ảnh thì sát mép tranh có dải soi gương. Soi hai mép ở cỡ lớn; có thì cắt bỏ 10–20 điểm ảnh rồi phóng về cỡ cũ (7:05, 7:12).
 - **Tóc có vệt trắng:** klein nhuộm trắng cả đầu, lần nào cũng vậy (7:29, 7:30). Khung có Khơi thì chỉ lấy phần nền bằng `dan_sua.py`, đừng lấy nguyên bức.
 - Đổi chỗ nước thành đất khô: nói cả hai vế, `Remove the sea and all water reflections. … there is now a flat dry dark brown seabed`. Đổi mặt nước thành vực: `a huge deep dark round chasm with steep black rock walls, faint blue light glowing up from far below` ra đúng ngay (7:28).
+- Biển ở nền phải thành đáy biển khô cho cả chương: khỏi nhờ klein, `can_bien.py` nhuộm từng mảng trong vài giây. Chỉ khoanh đúng mảng biển, đừng quét cả bức vì áo xanh, tóc đen cũng bị nhuộm (12:01 tới 12:07).
+- Tay vẽ đẹp mà nền trắng: tách nền bằng màu, đặt vào đó một mảng nền cắt từ khung khác cùng cảnh rồi làm mờ. Nhanh hơn vẽ lại mà ra như ảnh chụp cận (12:22).
+- Hai khung cùng một chỗ, khác nhau một chi tiết (một ngọn đèn rồi mấy chục ngọn đèn): vẽ khung nhiều trước, khung ít làm bằng cách xoá bớt (12:13 từ 12:14).
 - Dây giày, đường may, hoa văn mảnh trên mảng màu phẳng: khỏi vẽ lại, `xoa_net.py` xoá trong vài giây (7:30).
 - Hai hạt một khung, khoảng 110 giây một hạt. Soát lại màu mắt, vạch lạc trên nền trời, số ngón tay.
 

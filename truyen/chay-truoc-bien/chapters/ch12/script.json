@@ -1,7 +1,7 @@
 {
  "n": 12,
  "title": "Bảy phút",
- "hook": "Mười bốn xe, mười cây số về bờ, chỉ đón được gió một lần.",
+ "hook": "Mười bốn xuồng, mười cây số mới tới bờ. Hụt gió là nước nuốt.",
  "panels": [
   {
    "id": "ch12-p01",
@@ -18,14 +18,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Một giờ sáng. Hến gọi cả đảo lên bờ rồi.",
+     "text": "Một giờ sáng, cả đảo lên bờ rồi. Hến kiệt sức, ở lại tháp.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Nhưng dưới vực còn người đẩy bánh xe giữ biển.",
+     "text": "Thấy nước phụt lên, giờ ai cũng tin: dưới vực còn người đẩy bánh xe.",
      "x": 50,
      "y": 98
     }
@@ -35,32 +35,6 @@
    "gap_after": "short",
    "reuse": null,
    "image": "01"
-  },
-  {
-   "id": "ch12-p02",
-   "mood": "A",
-   "place": "ben",
-   "scene_tint": "deep teal night, pale moonlight",
-   "shot": "medium shot from behind",
-   "group_with": null,
-   "cast": [],
-   "action_en": "a middle-aged woman in a faded pink blouse, seen from behind, stands alone at the edge of a stone quay and looks out at the dark seabed; only one person in the picture",
-   "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to dry dark mud, a few tilted fishing boats lying on the mud, red lanterns on tall poles, a slim white lighthouse on the rock above; no sea, no water",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Má Út Lượm đi đón con.",
-     "x": 50,
-     "y": 2
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "02"
   },
   {
    "id": "ch12-p03",
@@ -98,8 +72,8 @@
      "who": "bacan",
      "type": "say",
      "text": "Tép, chở bà ra vực.",
-     "x": 28,
-     "y": 88
+     "x": 50,
+     "y": 9
     }
    ],
    "sfx": [],
@@ -128,17 +102,17 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "all",
+     "who": "tep",
      "type": "say",
-     "text": "Bà Cân ơi, thư đâu có tên con bà. Bà đi chi?",
-     "x": 50,
-     "y": 8,
+     "text": "Bà Cân ơi, thư đâu có tên con bà. Bà ra đó chi?",
+     "x": 82,
+     "y": 9,
      "off": true
     },
     {
      "who": "bacan",
      "type": "say",
-     "text": "Con tôi mất rồi. Con nhà người ta thì chưa.",
+     "text": "Con bà mất rồi. Con nhà người ta thì chưa.",
      "x": 50,
      "y": 88
     }
@@ -171,7 +145,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tép — lái xe buồm",
+     "text": "Tép — lái xuồng buồm",
      "x": 50,
      "y": 2
     },
@@ -190,6 +164,32 @@
    "image": "05"
   },
   {
+   "id": "ch12-p02",
+   "mood": "A",
+   "place": "ben",
+   "scene_tint": "deep teal night, pale moonlight",
+   "shot": "medium shot from behind",
+   "group_with": null,
+   "cast": [],
+   "action_en": "a middle-aged woman in a faded pink blouse, seen from behind, stands alone at the edge of a stone quay and looks out at the dark seabed; only one person in the picture",
+   "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to dry dark mud, a few tilted fishing boats lying on the mud, red lanterns on tall poles, a slim white lighthouse on the rock above; no sea, no water",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Má Út Lượm không chịu đợi, đòi theo xuồng ra đón con.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "02"
+  },
+  {
    "id": "ch12-p06",
    "mood": "D",
    "place": "ben",
@@ -200,7 +200,22 @@
    "action_en": "four adult villagers push a small wooden sail sled with a triangular sail down a wooden ramp onto the dark seabed, seen from behind; more sleds with orange lanterns stand in front of them",
    "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to dry dark mud, a few tilted fishing boats lying on the mud, red lanterns on tall poles, a slim white lighthouse on the rock above; no sea, no water",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Thấy bà Cân đi, cả xóm lôi xuồng ra theo.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nhà nào cũng còn chiếc xuồng buồm cha Tép đóng, bỏ xó lâu rồi.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [
     {
      "text": "RÀO RÀO",
@@ -223,10 +238,18 @@
    "shot": "medium shot, silent",
    "group_with": null,
    "cast": [],
-   "action_en": "three adult villagers stand still side by side on a stone quay with their hands hanging down and look at the ground, ashamed; only three people in the picture",
+   "action_en": "three very different villagers stand still side by side on a stone quay with their hands hanging down and look at the ground, ashamed: on the left a fat man with a moustache, in the middle a thin old woman with a headscarf, on the right a young man with wet hair; only three people in the picture",
    "background_en": "the island harbour at night: a long wooden ramp and stone stairs going down from a cliffside fishing village to dry dark mud, a few tilted fishing boats lying on the mud, red lanterns on tall poles, a slim white lighthouse on the rock above; no sea, no water",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cũng có người ở lại, cúi mặt.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -241,14 +264,14 @@
    "shot": "extreme wide poster shot",
    "group_with": null,
    "cast": [],
-   "action_en": "a long line of small wooden sail sleds with triangular sails of many colours, each with one orange lantern, races across the dark seabed toward a cold blue glow on the horizon; seen from far behind, no people visible",
+   "action_en": "a long line of small wooden sail sleds with triangular sails of many colours, each with one orange lantern and one small dark silhouette of an adult person at the mast, races across the dark seabed toward a cold blue glow on the horizon; seen from far behind",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Rồi từng nhà đẩy xe ra theo. Tất cả mười bốn xe.",
+     "text": "Gió đêm thổi ra khơi. Mười ba xuồng buồm chạy ra vực.",
      "x": 50,
      "y": 2
     }
@@ -257,8 +280,8 @@
     {
      "text": "VÙÙÙÙ",
      "size": "L",
-     "x": 50,
-     "y": 20,
+     "x": 74,
+     "y": 26,
      "rotate": -6
     }
    ],
@@ -266,6 +289,39 @@
    "gap_after": "long",
    "reuse": null,
    "image": "08"
+  },
+  {
+   "id": "ch12-p08b",
+   "mood": "D",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "medium shot from the side",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "default",
+     "position": "fg",
+     "expression": "exhausted, worried"
+    }
+   ],
+   "action_en": "on the lighthouse balcony the exhausted HEN watches the line of lantern lights leave across the dry seabed",
+   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Mười ba xuồng ra đó. Thêm xuồng Kình là mười bốn.",
+     "x": 50,
+     "y": 4
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "08b"
   },
   {
    "id": "ch12-p09",
@@ -282,7 +338,7 @@
      "expression": "straining, sweat"
     }
    ],
-   "action_en": "KHOI pushes the wooden bar with his right shoulder, face twisted with effort; the stone axle beside him is covered with glowing cracks",
+   "action_en": "KHOI pushes a long wooden bar of an enormous flat stone wheel with his right shoulder, face twisted with effort; behind him the thick round stone pillar in the middle of the wheel is covered with glowing blue cracks",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
    "dialogue": [
@@ -305,8 +361,8 @@
     {
      "text": "KÉTTT",
      "size": "M",
-     "x": 70,
-     "y": 18,
+     "x": 78,
+     "y": 40,
      "rotate": -8
     }
    ],
@@ -343,7 +399,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Kình — vợ Nhâm",
+     "text": "Kình và Nhâm — hai vợ chồng",
      "x": 50,
      "y": 2
     },
@@ -351,14 +407,14 @@
      "who": "nham",
      "type": "say",
      "text": "Kình! Em xuống đây làm gì?",
-     "x": 66,
-     "y": 14
+     "x": 78,
+     "y": 7
     },
     {
      "who": "kinh",
      "type": "say",
      "text": "Đẩy với anh.",
-     "x": 28,
+     "x": 35,
      "y": 88
     }
    ],
@@ -383,14 +439,14 @@
      "expression": "only his hand, sleeve and part of his bowed face visible"
     }
    ],
-   "action_en": "a wrinkled old hand in an ochre-yellow sleeve lies flat on a bare smooth dark rock wall in the light of a small oil lamp; the wall is empty; no face",
-   "background_en": "a low cave in smooth black rock with a few small oil lamps and straw sleeping mats, bare empty rock walls",
+   "action_en": "a wrinkled old hand in an ochre-yellow sleeve lies flat on a dark rock wall next to rows of short scratched marks, in the light of a small oil lamp",
+   "background_en": "a low cave in smooth black rock with a few small oil lamps and straw sleeping mats",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Đèn — giữ tháp",
+     "text": "Ông Đèn — chạm tên con trai khắc trên vách",
      "x": 50,
      "y": 2
     },
@@ -437,14 +493,14 @@
      "who": "den",
      "type": "say",
      "text": "Mấy đứa lên đi. Để ông giữ bánh xe.",
-     "x": 70,
-     "y": 9
+     "x": 22,
+     "y": 14
     },
     {
      "who": "khoi",
      "type": "say",
      "text": "Buông là Cửa đá sập, nước ập. Leo sao kịp?",
-     "x": 32,
+     "x": 68,
      "y": 88
     }
    ],
@@ -483,7 +539,15 @@
    "action_en": "the whole rim of the chasm high above is lined with dozens of small orange lantern lights, long ropes hang down from the rim into the dark; only lights, no people visible",
    "background_en": "the rocky rim of a vast round chasm in the dry seabed at night, cold blue light rising from deep below",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "all",
+     "type": "say",
+     "text": "Thả dây xuống rồi! Nắm dây leo lên đi bà con ơi!",
+     "x": 50,
+     "y": 88
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -538,16 +602,24 @@
      "expression": "teeth clenched, strong"
     }
    ],
-   "action_en": "DEN pushes a long thick iron bar with both hands deep into the glowing blue crack of a thick stone axle, teeth clenched, sparks fly; only one person in the picture",
+   "action_en": "DEN wedges a long thick iron bar with both hands into the glowing blue crack of the thick round stone pillar in the middle of the enormous flat stone wheel, his shoulder against the bar, teeth clenched, sparks fly; only one person in the picture",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ông chèn cây sắt vô khe nứt. Chèn vậy, một người cũng ghì được vài phút.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "KENG!",
      "size": "L",
-     "x": 32,
-     "y": 18,
+     "x": 74,
+     "y": 21,
      "rotate": -10
     }
    ],
@@ -571,17 +643,16 @@
      "expression": "warm smile, straining"
     }
    ],
-   "action_en": "DEN carries a thick iron bar on his shoulder, bent forward by its weight, and smiles kindly at the viewer, sweat on his forehead",
+   "action_en": "DEN leans with his shoulder against a long thick iron bar that is jammed into a cracked stone pillar behind him, and smiles kindly at the viewer, sweat on his forehead, cold blue light",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
    "dialogue": [
     {
      "who": "den",
      "type": "say",
-     "text": "Lên đi. Ông giữ cho bảy phút.",
-     "x": 40,
-     "y": 8,
-     "than": 24
+     "text": "Lên đi. Ông ráng giữ bảy phút.",
+     "x": 27,
+     "y": 9
     },
     {
      "who": "den",
@@ -604,11 +675,32 @@
    "scene_tint": "cold blue light from below, warm orange lanterns above",
    "shot": "medium wide shot, high angle",
    "group_with": null,
-   "cast": [],
-   "action_en": "two thin adult people in ragged clothes climb a steep rocky slope and hold a thick rope; above them a village man with a lantern reaches one hand down to them",
+   "cast": [
+    {
+     "id": "kinh",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
+    },
+    {
+     "id": "nham",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
+    }
+   ],
+   "action_en": "NHAM on the left and KINH on the right climb a steep rocky slope side by side, both hold the same thick rope; above them a village man with a lantern reaches one hand down to them",
    "background_en": "the rocky rim of a vast round chasm in the dry seabed at night, cold blue light rising from deep below",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Vợ chồng Nhâm với mọi người nắm dây leo lên.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -633,7 +725,15 @@
    "action_en": "a middle-aged woman in a faded pink blouse hugs UTLUOM tightly with both arms, her eyes shut; UTLUOM cries on her shoulder",
    "background_en": "the rocky rim of a vast round chasm in the dry seabed at night, cold blue light rising from deep below",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Má Út Lượm ôm được con rồi.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -661,7 +761,7 @@
      "expression": "surprised"
     }
    ],
-   "action_en": "DEN on the left and KHOI on the right stand side by side, both carry the same long thick iron bar on their shoulders; DEN turns his head and looks at KHOI, surprised; KHOI looks straight ahead",
+   "action_en": "DEN on the left and KHOI on the right lean side by side with their shoulders against the same long thick iron bar, which is jammed into a cracked glowing stone pillar; DEN turns his head and looks at KHOI, surprised; KHOI looks straight ahead",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
    "dialogue": [
@@ -669,7 +769,7 @@
      "who": "khoi",
      "type": "say",
      "text": "Để con phụ ông.",
-     "x": 66,
+     "x": 30,
      "y": 88
     }
    ],
@@ -700,22 +800,22 @@
      "expression": "struck, silent"
     }
    ],
-   "action_en": "DEN on the left looks sideways at KHOI with a small gentle smile; KHOI on the right looks down, silent; both carry a thick iron bar on their shoulders",
+   "action_en": "DEN on the left looks sideways at KHOI with a small gentle smile; KHOI on the right looks down, silent; both lean with their shoulders against a thick iron bar that is jammed into a cracked stone pillar",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
    "dialogue": [
     {
      "who": "den",
      "type": "say",
-     "text": "Hồi đó con hẹn con Hến, về thì dậm mấy cái?",
-     "x": 34,
-     "y": 8
+     "text": "Hến kể hai anh em có hẹn dậm chân. Mấy cái, con?",
+     "x": 35,
+     "y": 7
     },
     {
      "who": "khoi",
      "type": "say",
      "text": "…Ba cái.",
-     "x": 66,
+     "x": 75,
      "y": 78
     },
     {
@@ -750,7 +850,15 @@
    "action_en": "the big scarred hand of KHOI slowly lets go of the iron bar",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khơi nghe lời ông, buông cây sắt.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -785,14 +893,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chú Bảy — hàng xóm",
+     "text": "Chú Bảy — hàng xóm, kiệt sức",
      "x": 50,
      "y": 2
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Khơi! Nói con Hến: ông Đèn dặn nhớ ăn sáng nghen!",
+     "text": "Khơi! Nói con Hến, ông dặn nhớ ăn sáng nghen!",
      "x": 72,
      "y": 90,
      "off": true
@@ -819,10 +927,17 @@
      "expression": "small, eyes closed"
     }
    ],
-   "action_en": "DEN stands bent under a long thick iron bar on his shoulder beside a giant cracked stone wheel, eyes closed; water pours down from the cracks in the dark cavern around him; only one person in the picture",
+   "action_en": "DEN stands alone with his shoulder pressed against a long thick iron bar that is jammed into the cracked stone pillar in the middle of a giant flat stone wheel, eyes closed; water pours down around him from the ceiling of the dark cavern; only one person in the picture",
    "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khơi lên tới miệng vực, người cuối cùng. Dưới đáy chỉ còn ông Đèn.",
+     "x": 50,
+     "y": 2
+    },
     {
      "who": "den",
      "type": "say",
@@ -878,10 +993,18 @@
    "shot": "extreme wide poster shot",
    "group_with": null,
    "cast": [],
-   "action_en": "out of a round chasm a colossal dark wall of water stands up against the night sky; in front of it a line of tiny sail sleds with orange lanterns; no people visible",
+   "action_en": "a colossal dark wall of water stands up out of a round chasm against the night sky; far in front of it a line of small sail sleds with rolled-up sails and orange lanterns stands on the dark seabed, small dark silhouettes of adult people crowded on every deck",
    "background_en": "the rocky rim of a vast round chasm in the dry seabed at night, cold blue light rising from deep below",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Đèn ở lại. Cửa đá sập, biển dựng đứng sau lưng đoàn xuồng.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
