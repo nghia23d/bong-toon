@@ -33,7 +33,8 @@ The girl pulls the boy forward by his wrist.
 3. Món nào quay lại nhiều lần (đèn, đồng hồ, thuyền, búa, nhà) thì viết **một cụm chữ cố định**, ghi vào `world.json → anime.soat`, và cắt sẵn một hình mẫu để dán.
 4. Vật khổng lồ hoặc manh mối của cốt truyện thì chốt **một bản vẽ gốc**, các khung sau cắt người dán vào bản đó.
 5. Vật lớn chỉ xuất hiện vài khung (mỏ neo, cây cầu, chiếc xe) vẫn phải ghi **màu và chất liệu**: `huge rusty dark brown iron anchor`. Thiếu màu thì ba khung ra ba màu.
-6. Ghi rõ vật nào đeo tay nào, sẹo bên nào, tóc rủ bên nào. Máy không nghe `left`, `right`; ai soát tranh phải nhìn bảng này.
+6. Người phụ có mặt từ hai khung trở lên cũng phải có **màu áo cố định** trong `bible.json`. Bác Nhơn hiện ba khung mà áo từ xanh két thành tím (7:13, 7:14).
+7. Ghi rõ vật nào đeo tay nào, sẹo bên nào, tóc rủ bên nào. Máy không nghe `left`, `right`; ai soát tranh phải nhìn bảng này.
 
 ## 3. Mẫu theo loại cảnh
 
@@ -86,6 +87,8 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
 - Khác Anima, klein hiểu câu xoá: `Remove the two white drawstrings`. Muốn đổi một vật thành trạng thái khác mà klein lờ đi (buồm căng thành buồm cuộn ở 4:21) thì ra lệnh xoá vật đó, đừng tả trạng thái mới.
 - Làm giỏi: thêm người, bỏ người, đổi thuyền, đổi buồm, thay món đồ, đổi dáng ngón tay. Làm dở: búa gỗ (ra cái chuỳ), dây thừng và bàn tay trong cùng một chỗ (mọc thêm tay), đổi màu (nhuộm cả áo). Mấy thứ đó làm bằng code.
 - Thêm người **ở xa** vào cả bức thì klein đặt người thật to ở tiền cảnh. Cách đúng: **cắt góc tranh có chỗ đứng, phóng lên 832 px, sửa trên góc đó**, rồi thu nhỏ dán lại; mép thuyền, bờ tường cũ giữ nguyên để che chân (4:04, hai đứa núp trong xuồng). Lỡ có người vẽ đẹp mà to quá thì cắt ra, thu nhỏ bằng `cat_nguoi.dat` (4:04, Kình trên boong).
+- Vật vắt qua mép (dây qua cửa sổ, áo trên lan can): klein cho đầu dây thõng về phía người xem. Lấy đoạn dây từ klein rồi cắt ở mép, phần sau mép giữ tranh gốc (5:05).
+- Va chạm thì phải thấy **vật bị đâm**. `boat smashes into white coral` chỉ ra vài nhánh vụn; thêm `one big thick white coral tree standing at the right side, taller than the boat` mới hiểu là đâm vô cây (4:12).
 - Hai hạt một khung, khoảng 110 giây một hạt. Soát lại màu mắt, vạch lạc trên nền trời, số ngón tay.
 
 ## 6. Thứ tự làm, đừng đảo
