@@ -70,6 +70,9 @@ The girl pulls the boy forward by his wrist.
 | tên nhân vật | chữ viết lên tranh | `{ten}` hoặc `the girl` |
 | `villagers`, `crowd`, `men` mà không tả áo | áo vét, sơ mi công sở, giày thể thao | `fishing village people in plain loose collarless cotton shirts, barefoot` |
 | `street`, `alley` ban đêm | cột điện, dây điện | thêm `old wooden houses, clean night sky with stars` |
+| `fishing shirt`, `fisherman shirt` | áo thun polo có cổ, có túi | `plain loose collarless off-white cotton shirt with wide sleeves` |
+| `a tiny lantern light far away` | cây đèn lồng khổng lồ trên tảng đá | `one tiny white round lighthouse tower on a small dark island on the horizon` |
+| mặt dây chuyền (`shark tooth necklace`) | mỗi khung một hình | để máy vẽ dây, mặt dây vẽ bằng `rang_ca.py` |
 | người ngồi trong nhà mà không tả nguồn sáng | nắng ấm qua cửa sổ, dù truyện đang nửa đêm | `night outside the window, lit only by a small oil lamp` |
 
 ## 5. Việc không nhờ máy vẽ

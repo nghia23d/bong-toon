@@ -372,6 +372,15 @@
     "co": "\\b(indoors|inside|room|kitchen|cabin)\\b",
     "thieu": "lamp|lantern|window|daylight|sunlight|night|morning|dawn|dark|cave|cavern",
     "nhac": "trong nhà mà không tả nguồn sáng, giờ giấc: ra nắng ấm"
+   },
+   {
+    "co": "\\b(fish(ing|erman'?s?)|polo) shirts?\\b",
+    "thieu": "collarless",
+    "nhac": "áo chài ra áo thun polo có túi: ghi 'plain loose collarless off-white cotton shirt with wide sleeves'"
+   },
+   {
+    "co": "(tiny|far|distant)[^.]{0,40}(lantern|lighthouse) light|lighthouse light",
+    "nhac": "đèn ở xa ra cái đèn lồng đứng trên đá: 'one tiny white round lighthouse tower on a small dark island on the horizon'"
    }
   ]
  }
