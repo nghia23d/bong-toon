@@ -41,7 +41,7 @@ Người chấm từng khung không thấy lỗi nối giữa các khung (Hến 
 Người chấm đã biết truyện luôn thấy dễ hiểu, nên điểm của họ không tính (Nghĩa từng chê chương 1 Chạy Trước Biển khó hiểu trong khi người chấm cho 8,2).
 
 1. Ghi tóm tắt chương vừa xong vào `<truyện>/story/da-ke.json` (`{"1": "...", "2": "..."}`), chỉ gồm điều người đọc đã biết, không lộ bí mật.
-2. `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs <chương>` → ảnh màn hình điện thoại, tờ ghép `to-*.jpg`, `lenh.txt`. Tự soát tờ ghép trước: bong bóng chỉ đúng người, không che mặt, lời khớp tranh.
+2. `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs <chương>` → ảnh màn hình điện thoại, tờ ghép `to-*.jpg`, `lenh.txt`. Tự soát tờ ghép trước: bong bóng chỉ đúng người, không che mặt, lời khớp tranh. Chữ tràn mép, bóng đè nhau thì để máy dò: `TRUYEN=<slug> DA_DUNG=1 node tools/ve-anh/soat-bong.mjs <chương>`.
 3. Giao **agent Sonnet mới** đúng một câu: `Đọc <đường dẫn lenh.txt> và làm đúng từng bước.` Thiếu dòng `ĐÃ ĐỌC: <đủ số ảnh>` thì bài không tính.
 4. Kể sai, hoặc dễ hiểu dưới 8: sửa chữ rồi giao agent mới khác. Tối đa 3 vòng; hết vòng mà kể lại đã đúng thì sửa nốt các câu bị chê rồi đăng, ghi điểm thật.
 

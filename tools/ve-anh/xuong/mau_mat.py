@@ -28,4 +28,4 @@ for t in sys.argv[1:]:
     L[...,1]+=(np.interp(l,[10,30,60,78],[-7,-15,-21,-14])-A)*q; L[...,2]+=(np.interp(l,[10,30,60,78],[4,9,16,14])-b)*q; z=a.astype(np.float32); z[y0:y1,x0:x1]=bgr(L); z=z.clip(0,255).round().astype(np.uint8); cv2.imwrite(f,z); open(dau,'w').write(md(f))
     u=np.hstack([cv2.resize(v[y0:y1,x0:x1],(420,int(420*(y1-y0)/(x1-x0)))) for v in (a,z)]); u=cv2.copyMakeBorder(u,0,max(0,190-u.shape[0]),0,8,cv2.BORDER_CONSTANT)[:190]; cv2.putText(u,t+f' {int(K.sum())}',(4,184),0,.55,(0,255,255),1,cv2.LINE_AA); Z.append(u)
 if len(Z)%2: Z.append(np.zeros_like(Z[0]))
-cv2.imwrite(B+'.may-ve/xuong-mat.jpg',np.vstack([np.hstack(Z[i:i+2]) for i in range(0,len(Z),2)]))
+if Z: cv2.imwrite(B+'.may-ve/xuong-mat.jpg',np.vstack([np.hstack(Z[i:i+2]) for i in range(0,len(Z),2)]))
