@@ -33,4 +33,16 @@ TRẢ LỜI bằng tiếng Việt, đúng mẫu:
 5) KHUNG THỪA hoặc THIẾU: chỗ nào nhảy quá nhanh cần thêm một câu, chỗ nào lặp.
 6) ĐIỂM từng chương (thang 10, lẻ 0,5, thẳng tay): Dễ hiểu / Lời tự nhiên / Cảm xúc / Muốn đọc tiếp. Mỗi điểm một câu lý do.
 """
-r=B+f'tools/ve-anh/out/doc/{TR}-chu-{cs[0]:02d}-{cs[-1]:02d}.txt'; os.makedirs(os.path.dirname(r),exist_ok=True); open(r,'w').write(o); print(r,len(o),'chữ cái')
+logic=bool(os.environ.get('LOGIC'))   # LOGIC=1 … 1 2 … 14: chấm logic cả truyện thay vì đọc từng chương
+if logic: o=f"""Bạn là biên tập viên truyện tranh khó tính, CHƯA TỪNG đọc truyện này, chuyên bắt lỗ hổng cốt truyện. Dưới đây là toàn bộ truyện, lời đã đăng. Mỗi khung có dòng THẤY (tiếng Anh, tả tranh) và lời. File dài, đọc cho HẾT bằng Read nhiều lượt (offset, limit). Không mở file khác, không sửa gì.
+{chr(10).join(L)}
+
+===== HẾT TRUYỆN =====
+TRẢ LỜI bằng tiếng Việt, đúng mẫu:
+ĐÃ ĐỌC: chương mấy tới chương mấy
+1) Kể cả truyện trong 10 câu: ai làm gì, vì sao, bí mật là gì, kết ra sao.
+2) LỖ HỔNG LOGIC, nặng trước nhẹ sau: [khung] chuyện gì, mâu thuẫn với [khung] nào (chép câu), vì sao người đọc sẽ hỏi, cách vá NHẸ NHẤT bằng một câu thoại hoặc lời dẫn (viết sẵn câu, ghi đặt ở khung nào). Trước khi ghi một lỗi, tìm lại trong truyện xem đã có câu trả lời chưa; có rồi thì bỏ. Xếp mỗi lỗi một mức: NẶNG (hỏng cú lật hay động cơ), VỪA (người đọc sẽ hỏi), NHẸ (ít ai để ý).
+3) Bảng: luật thế giới (nước rút, giờ giấc, tù và, tim biển), động cơ của từng người, ai biết gì từ lúc nào. Chỗ nào không khớp thì nói.
+4) ĐIỂM logic (thang 10, lẻ 0,5, thẳng tay): nhân quả / động cơ / thời gian / luật thế giới / TỔNG. Mỗi điểm một câu lý do, và nói rõ thiếu gì thì lên 9.
+"""
+r=B+f'tools/ve-anh/out/doc/{TR}-{'logic' if logic else 'chu'}-{cs[0]:02d}-{cs[-1]:02d}.txt'; os.makedirs(os.path.dirname(r),exist_ok=True); open(r,'w').write(o); print(r,len(o),'chữ cái')

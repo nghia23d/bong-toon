@@ -28,6 +28,7 @@ Máy vẽ ra chiếc giày thật, chữ X nổi, mặt đồng hồ có số l�
 | Chữ X khâu trên đế giày | `khau.py` | |
 | Đuôi khăn, tua khăn vẽ ra hình bàn tay | `tua_khan.py` | |
 | Ủng đen bị ánh đèn nhuộm nâu | `nhuom_den.py`: `den(a, [đa giác])` | Người đọc lạ để ý ủng, đồng hồ, khăn đổi màu giữa các khung hơn là mặt |
+| Áo cả đám giống hệt nhau, buồm lệch màu giữa các khung | `nhuom.py`: `nhuom(a, đa giác, VANG)`, `dam_dong(a, hộp, [(x, y, 'gach'), …], xanh)` | Giữ nguyên nét và bóng, khỏi vẽ lại |
 | Quần Hến ngả vàng, xám | `quan_nau.py 5:20 "x,y x,y …"` | Khoanh sát quần, chừa ngón tay và da; `--lai` để làm lại từ bản cũ |
 | Tóc Hến ngả nâu, khung kế bên lại đen | `toc_den.py 4:17 "x,y x,y …" "-x,y …"` | Khoanh rộng quanh tóc, tự bỏ da và khăn; đa giác có dấu `-` để chừa tai, cổ, vách gỗ nâu |
 | Khăn cam ngả vàng mù tạt | `khan_cam.py 9:25 x0,y0,x1,y1 …` | Ô chữ nhật quanh khăn; tự kéo về cùng góc màu, không đụng da, áo kem |

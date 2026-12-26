@@ -12,8 +12,11 @@
 | **Nhân vật** (trước khi viết truyện) | vai chính và phản diện ≥ 9,5, mọi người còn lại ≥ 9, đoán đúng nam nữ và tuổi khi chưa đọc hồ sơ (Nghĩa chốt 24/12/2026) |
 | Dàn ý, kịch bản | > 9. Hết 3 vòng chưa tới thì tự quyết: hay là làm tiếp, ghi điểm thật vào thẻ truyện (Nghĩa chốt 22/12) |
 | Từng khung tranh | nhất quán ≥ 8,5 và điểm chung ≥ 8 |
-| Một chương | mọi khung đạt, không khung nào thiếu, chữ không đè mặt; người lạ đọc thử kể lại đúng, dễ hiểu ≥ 8 |
+| Một chương | mọi khung đạt, không khung nào thiếu, chữ không đè mặt; người lạ kể lại đúng và **cả bốn cột (dễ hiểu, lời, tranh, đọc tiếp) ≥ 8** (Nghĩa chốt 27/12) |
+| Logic cả truyện | trên 8 ở mọi cột, nhắm 9: `LOGIC=1 python3 tools/ve-anh/doc-chu.py 1 2 …`, chấm **sau** lần sửa lời cuối cùng |
 | Giao diện web | > 9 |
+
+**Còn cột nào dưới 8 thì chưa đăng, chưa báo xong.** Hết 3 vòng vẫn thiếu thì sửa tiếp đúng chỗ bị chê, không hạ mốc. Báo điểm cho Nghĩa phải đủ mọi cột, kể cả cột thấp nhất.
 
 - Chỉ đưa cho người chấm đúng dữ liệu cần (bản in thoại gọn, ảnh chụp), không đưa cả repo: đỡ token.
 - Không nhận góp ý làm sai giọng nhân vật hoặc sai thuật ngữ đã chốt; ghi lý do bỏ.
@@ -43,7 +46,7 @@ Người chấm đã biết truyện luôn thấy dễ hiểu, nên điểm củ
 1. Ghi tóm tắt chương vừa xong vào `<truyện>/story/da-ke.json` (`{"1": "...", "2": "..."}`), chỉ gồm điều người đọc đã biết, không lộ bí mật.
 2. `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs <chương>` → ảnh màn hình điện thoại, tờ ghép `to-*.jpg`, `lenh.txt`. Tự soát tờ ghép trước: bong bóng chỉ đúng người, không che mặt, lời khớp tranh. Chữ tràn mép, bóng đè nhau thì để máy dò: `TRUYEN=<slug> DA_DUNG=1 node tools/ve-anh/soat-bong.mjs <chương>`.
 3. Giao **agent Sonnet mới** đúng một câu: `Đọc <đường dẫn lenh.txt> và làm đúng từng bước.` Thiếu dòng `ĐÃ ĐỌC: <đủ số ảnh>` thì bài không tính.
-4. Kể sai, hoặc dễ hiểu dưới 8: sửa chữ rồi giao agent mới khác. Tối đa 3 vòng; hết vòng mà kể lại đã đúng thì sửa nốt các câu bị chê rồi đăng, ghi điểm thật.
+4. Kể sai, hoặc dễ hiểu dưới 8: sửa chữ rồi giao agent mới khác. Cột nào dưới 8 cũng làm vậy. Sau 3 vòng vẫn kẹt ở một cột thì đổi cách (đổi cảnh, đổi khung), đừng đăng.
 
 Chỗ người đọc hay khựng: nhân vật phụ không được nhắc tên trong chương (thêm thẻ tên ở lần đầu xuất hiện), không nói ai làm gì và vì sao, tranh có chi tiết lạ mà không ai giải thích.
 

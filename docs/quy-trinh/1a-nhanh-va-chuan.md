@@ -38,7 +38,7 @@ Ba chương cuối khác các chương trước ở ba việc, đều làm **tr�
 | 4. Đồ vật, nơi chốn | Liệt kê mọi thứ hiện từ hai khung trở lên. Mỗi thứ một câu có đủ hình, chất liệu, màu, khai trong `anime.vat` | Vẽ thử ba đồ khó nhất, mỗi đồ hai lần, hai lần giống nhau |
 | 5. Lời và lời tả | Viết thoại, lời tả **cả truyện**, kèm bảng trạng thái và bảng giờ. Chạy `soat-prompt.py`. Người lạ đọc bản chữ (`doc-chu.py`) | Dễ hiểu từ 8, kể lại đúng, `soat-prompt.py` sạch |
 | 6. Vẽ | Ba khung khó nhất trước. Đạt thì vẽ cả chương, khung khó hai hạt. Rồi `gom.py`, `bang_mat.py`, `soat-mach.py` | Mọi khung đã xem ở cỡ điện thoại |
-| 7. Chấm, đăng | Người lạ đọc và giám khảo tranh. Sửa đúng chỗ bị chỉ | Điểm đạt `5-cham-diem.md`. Một lượt chấm, sửa lỗi ai cũng thấy rồi đăng, ghi điểm thật. Chấm lại chỉ khi người đọc kể sai chuyện |
+| 7. Chấm, đăng | Người lạ đọc và giám khảo tranh. Sửa đúng chỗ bị chỉ | Mọi cột từ 8 (`5-cham-diem.md`). Còn cột dưới 8 thì sửa đúng chỗ bị chê rồi chấm lại, chưa đăng |
 
 Cửa 1 tới 5 chỉ tốn chữ. Từ cửa 6 mới tốn giờ máy hoặc credit. Vẽ trước rồi sửa truyện là đường chậm nhất.
 
@@ -47,7 +47,7 @@ Cửa 1 tới 5 chỉ tốn chữ. Từ cửa 6 mới tốn giờ máy hoặc cr
 | | Chạy Trước Biển | Nhắm |
 | --- | --- | --- |
 | Bản vẽ một khung | 4,1 | dưới 1,5; hai chương cuối là 1,5 và 1,7 |
-| Lượt chấm một chương | 1 tới 7 | 1, sửa xong đăng luôn |
+| Lượt chấm một chương | 1 tới 7 | 1 tới 2, nhờ sửa hết ở bản chữ và bản phác trước khi vẽ. Dưới 8 là chưa đăng |
 | Khung sửa vì lệch nhân vật | hàng chục | dưới 2 mỗi chương |
 | Câu phải viết lại sau khi vẽ | 5 tới 10 mỗi lượt | dưới 3 mỗi chương |
 
@@ -107,7 +107,7 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Khung khó (hai người ôm nhau, đám đông, đồ vật lạ) viết lời tả theo khung gần, nửa người. Ba hạt chỉ dành cho loại này.
 - Hàng vẽ thấy tên ảnh đã có là bỏ qua, không báo. Mỗi lượt sửa đặt một tên mới.
 - Khung đã sửa tay thì cất bản gốc, viết script chạy lại được. Dựng lại chương là mất hết vết sửa tay.
-- Xong chương nào đăng chương đó bằng một lệnh.
+- Chương nào đủ mọi cột từ 8 thì đăng chương đó bằng một lệnh. Chương 13, 14 Chạy Trước Biển từng đăng khi cột tranh mới 6,5, Nghĩa không chịu, phải làm lại cả đêm: vội một lượt mà tốn thêm một đêm.
 
 ## 6. Bộ công cụ dùng lại cho mọi truyện
 

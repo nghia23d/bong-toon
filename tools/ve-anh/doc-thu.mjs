@@ -42,6 +42,7 @@ for (let k = 0; k < man.length; k += 18) {
   await sharp({ create: { width: 9 * 400, height: Math.ceil(g.length / 9) * 854, channels: 3, background: '#f0f' } }).composite(g.map((f, i) => ({ input: f, left: (i % 9) * 400, top: Math.floor(i / 9) * 854 }))).jpeg({ quality: 84 }).toFile(`${OUT}/to-${k / 18 + 1}.jpg`);
 }
 const T = JSON.parse(readFileSync(`src/data/${slug}.json`, 'utf8')), O = `${process.cwd()}/${OUT}`;
+const cuoi = !existsSync(`${R}/chapters/ch${pad(n + 1)}/script.json`) && n > 1; // chương kết không có móc sang chương sau, hỏi cái kết thay vào
 writeFileSync(`${OUT}/lenh.txt`, `Bạn là một độc giả Việt 18 tuổi, hay đọc truyện tranh trên điện thoại, CHƯA TỪNG đọc truyện này. Bạn khó tính, đọc nhanh, không đoán hộ tác giả: chỗ nào phải đọc lại mới hiểu thì coi là khó hiểu.
 
 Truyện: "${T.title}".${n > 1 ? ` Tóm tắt các chương trước (bạn được kể lại):\n${Array.from({ length: n - 1 }, (_, i) => `Chương ${i + 1}: ${ke[i + 1]}`).join('\n')}` : ' Đây là chương đầu tiên.'}
@@ -55,6 +56,6 @@ Trả lời bằng tiếng Việt, đúng mẫu:
 1) KỂ LẠI: 8–10 câu, chuyện gì xảy ra theo thứ tự. Chỗ nào bạn phải đoán thì ghi "(đoán)".
 2) CÂU KHÓ HIỂU: chép nguyên câu, nói vì sao khó hiểu, đề nghị câu thay (ngắn, đúng giọng người nói). Không có thì ghi "không có".
 3) LỖI TRANH: ảnh số mấy, lỗi gì (tay chân sai, nhân vật đổi áo/tóc, bong bóng chỉ sai người, vật bay lơ lửng, tranh không khớp lời). Chỉ ghi lỗi nhìn thấy thật, xếp nặng trước nhẹ sau.
-4) ĐIỂM (thang 10, cho lẻ 0,5, chấm thẳng tay): Dễ hiểu / Lời thoại tự nhiên / Tranh / Muốn đọc chương sau. Mỗi điểm một câu lý do.
+4) ĐIỂM (thang 10, cho lẻ 0,5, chấm thẳng tay): Dễ hiểu / Lời thoại tự nhiên / Tranh / ${cuoi ? 'Cái kết có trọn vẹn không (đây là chương cuối cùng của truyện)' : 'Muốn đọc chương sau'}. Mỗi điểm một câu lý do.
 `);
 console.log(`${O}/lenh.txt · ${man.length} màn · cao ${cao} · lỗi trang ${loi.length} ${loi[0] || ''}`);

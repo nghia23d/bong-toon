@@ -31,7 +31,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trên tháp, ông Đèn bắt gặp Hến đọc thư anh Khơi.",
+     "text": "Ông Đèn buông con lắc, đồng hồ mới đứng vài nhịp. Thư của Khơi còn mở trên bàn.",
      "x": 50,
      "y": 2
     },
@@ -84,7 +84,7 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Cứ đem thư ra đọc đi con. Coi bà con có muốn nghe không.",
+     "text": "Thư nè, cứ đem ra đọc cho bà con. Ông cá là không ai muốn nghe đâu.",
      "x": 68,
      "y": 13
     }
@@ -156,7 +156,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Bà con ơi, đồng hồ tháp chạy sai! Coi bóng cột thì biết!",
+     "text": "Bà con ơi, đồng hồ tháp chạy sai! Coi bóng cây cột này là biết!",
      "x": 62,
      "y": 8
     }
@@ -196,7 +196,7 @@
     {
      "who": "tuluoi",
      "type": "say",
-     "text": "Ờ, bóng cột chạm vạch sơn là mười hai giờ. Chuông tháp phải kêu.",
+     "text": "Ờ, bóng cột chạm vạch sơn là đúng trưa. Đồng hồ đúng thì chuông tháp phải đổ liền.",
      "x": 45,
      "y": 76
     },
@@ -396,14 +396,14 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Thấy chưa? Đồng hồ tháp chậm bảy phút!",
+     "text": "Thấy chưa? Chuông kêu trễ, đồng hồ tháp chậm bảy phút!",
      "x": 58,
      "y": 5
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Đêm anh Khơi bị cuốn, tù và thổi trễ đúng bảy phút. Đồng hồ của con chạy đúng nè!",
+     "text": "Đêm anh Khơi bị cuốn, theo đồng hồ của ảnh, tù và cũng kêu trễ đúng bảy phút!",
      "x": 50,
      "y": 83
     },
@@ -439,7 +439,15 @@
    "action_en": "DEN stands alone in the foreground under a wooden roof and looks down; behind him a crowd of adult villagers in simple fishing clothes all turn their heads and stare at him",
    "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight line carved across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Đèn nhận, nhưng chỉ nhận một nửa.",
+     "x": 50,
+     "y": 89
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -475,7 +483,7 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Thằng Khơi chết là tại ông.",
+     "text": "Từ đó ông phải canh giờ riêng mà thổi cho đúng. Thằng Khơi chết là tại ông.",
      "x": 50,
      "y": 93
     }
@@ -547,14 +555,14 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Ông nói dối! Anh Khơi còn sống!",
+     "text": "Ông không ngủ quên! Anh Khơi còn sống, ảnh viết thư kể hết rồi!",
      "x": 50,
      "y": 6
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Thư anh con viết đây: ông cố ý thổi trễ để giữ ảnh dưới đó!",
+     "text": "Ông cố ý thổi trễ cho ảnh kẹt ngoài biển, rồi bắt ảnh xuống đáy vực luôn!",
      "x": 42,
      "y": 93
     }
@@ -587,7 +595,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Đây là thư anh Khơi mới viết.",
+     "text": "Đây là thư anh Khơi viết cho con.",
      "x": 36,
      "y": 5
     },
@@ -637,14 +645,6 @@
      "text": "Lượm…? Thằng Lượm nhà tôi còn sống hả con?",
      "x": 50,
      "y": 11
-    },
-    {
-     "who": "hen",
-     "type": "say",
-     "text": "Dạ còn! Con xuống đó, gặp nó rồi!",
-     "x": 74,
-     "y": 92,
-     "off": true
     }
    ],
    "sfx": [],
@@ -675,14 +675,14 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Tù và kêu là tụi ảnh đẩy bánh xe dưới đó. Có đẩy, biển mới cạn!",
+     "text": "Dạ còn, con gặp nó rồi! Nghe tù và là tụi ảnh đẩy bánh xe, biển mới cạn!",
      "x": 50,
      "y": 6
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Đêm nay bánh xe gãy. Ai xuống là chết!",
+     "text": "Thư chót ảnh dặn: đêm nay bánh xe gãy, nước ập về. Đừng cho ai xuống biển!",
      "x": 50,
      "y": 92
     }
@@ -713,25 +713,25 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Ông Đèn đứng dậy, hết khóc.",
+     "who": "den",
+     "type": "say",
+     "text": "Nó viết hết rồi thì ông chối chi nữa. Ừ, ông cố ý. Dưới đó thiếu người khoẻ.",
      "x": 50,
-     "y": 2
+     "y": 3
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Bà con nghe rồi đó.",
+     "text": "Đêm đó bà con vô bờ hết, còn mỗi thằng Khơi. Ông thổi trễ, Kình chờ sẵn vớt nó.",
      "x": 47,
-     "y": 81
+     "y": 84
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Ai muốn hỏi ông câu nào thì hỏi đi.",
+     "text": "Ông đâu dè đêm đó con đi chung. Bà con nghe hết rồi, muốn hỏi gì thì hỏi đi.",
      "x": 47,
-     "y": 93
+     "y": 95
     }
    ],
    "sfx": [],
@@ -739,31 +739,6 @@
    "gap_after": "long",
    "reuse": null,
    "image": "19"
-  },
-  {
-   "id": "ch09-p20",
-   "mood": "D",
-   "place": "san-dinh",
-   "scene_tint": "bright warm midday sunlight",
-   "shot": "medium wide shot, silent",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "den",
-     "version": "default",
-     "position": "mid",
-     "expression": "-"
-    }
-   ],
-   "action_en": "seen from behind DEN: his back in the ochre-yellow coat stands tall in the middle of the picture; facing him in the white-hot sunny courtyard a row of four very different villagers, an old bald man, a plump woman with a headscarf, a thin young man, a tall woman with a basket, all with their heads lowered",
-   "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight line carved across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": null,
-   "image": "20"
   },
   {
    "id": "ch09-p21",
@@ -780,7 +755,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Không ai hỏi câu nào.",
+     "text": "Im re. Không ai dám hỏi.",
      "x": 50,
      "y": 2
     }
@@ -820,7 +795,7 @@
     {
      "who": "tuluoi",
      "type": "say",
-     "text": "Mà không xuống biển thì mùa đông ăn gì?",
+     "text": "Mà bỏ đêm Hội thì mùa đông ăn gì? Canh nước thổi tù và, có mình ổng biết.",
      "x": 50,
      "y": 93
     }
@@ -830,6 +805,46 @@
    "gap_after": "long",
    "reuse": null,
    "image": "22"
+  },
+  {
+   "id": "ch09-p20",
+   "mood": "D",
+   "place": "san-dinh",
+   "scene_tint": "bright warm midday sunlight",
+   "shot": "medium wide shot, silent",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "den",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
+    }
+   ],
+   "action_en": "seen from behind DEN: his back in the ochre-yellow coat stands tall in the middle of the picture; facing him in the white-hot sunny courtyard a row of four very different villagers, an old bald man, a plump woman with a headscarf, a thin young man, a tall woman with a basket, all with their heads lowered",
+   "background_en": "the wide sunlit stone courtyard of a Vietnamese village communal house with a curved red-tiled roof, one long straight line carved across the paving stones, a tall wooden sun pole, a white lighthouse on the cliff behind",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Bà con cứ xuống, bỏ Hội là đói.",
+     "x": 50,
+     "y": 74
+    },
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Bánh xe nứt cả tuần, đêm nào cũng trụ quá ba giờ sáng. Một giờ ông gọi về là kịp.",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "20"
   },
   {
    "id": "ch09-p23",
@@ -877,7 +892,7 @@
     {
      "who": "all",
      "type": "say",
-     "text": "Thôi chị ơi! Thằng nhỏ còn sống là mừng rồi, đừng hỏi nữa.",
+     "text": "Thôi chị ơi! Đem nó lên thì thiếu người đẩy, cả đảo đói. Qua Hội rồi tính.",
      "x": 70,
      "y": 14
     }
@@ -910,7 +925,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Ai cũng tin mình. Mà ai cũng sợ đói.",
+     "text": "Tin thì tin, mà ai cũng sợ đói. Tối nay bà con vẫn xuống biển.",
      "x": 50,
      "y": 88
     }

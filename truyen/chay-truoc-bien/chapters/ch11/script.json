@@ -173,16 +173,9 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Thổi thì bà con chạy. Đá rít là nước sắp phụt, phải ngưng cho bà con đứng lại!",
-     "x": 70,
-     "y": 78
-    },
-    {
-     "who": "den",
-     "type": "say",
-     "text": "Đá rít phải áp tai vô ốc mới nghe. Mà tai ông hư rồi.",
-     "x": 66,
-     "y": 92
+     "text": "Thổi thường là chết! Phải như trò con nít: kêu thì chạy, im thì đứng, né nước phụt!",
+     "x": 68,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -190,6 +183,39 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "04"
+  },
+  {
+   "id": "ch11-p07",
+   "mood": "A",
+   "place": "thap",
+   "scene_tint": "deep teal night, pale moonlight",
+   "shot": "close-up of hands",
+   "group_with": null,
+   "cast": [],
+   "action_en": "an old wrinkled hand in an ochre-yellow sleeve puts a small round tin box into a young hand with a big wristwatch",
+   "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip; behind the rock only a wide plain of dry dark mud at night, no sea, no water",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Đá dưới đáy rít là nước sắp phụt. Phải áp tai vô tù và mới nghe được.",
+     "x": 72,
+     "y": 5
+    },
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Tai ông hư rồi, con thổi đi! Sáp nè, thổi thì nhét, nghe thì gỡ, kẻo điếc.",
+     "x": 40,
+     "y": 14
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "07"
   },
   {
    "id": "ch11-p05",
@@ -213,7 +239,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Hồi trưa không ai dám hỏi ông. Giờ con hỏi.",
+     "text": "Con nhét sáp liền. Cho con hỏi một câu thôi, hồi trưa không ai dám hỏi.",
      "x": 50,
      "y": 75
     },
@@ -253,14 +279,14 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Ông sợ bà con biết dưới đó có người chết, mà vẫn ham của đòi xuống.",
+     "text": "Ông sợ bà con biết dưới đó chết người mà vẫn đòi xuống.",
      "x": 50,
      "y": 80
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Tới lúc đó, ông hết dám nhìn mặt xóm mình.",
+     "text": "Biết mà vẫn xuống thì ông hết dám nhìn mặt ai.",
      "x": 50,
      "y": 93
     }
@@ -276,39 +302,6 @@
     80,
     72
    ]
-  },
-  {
-   "id": "ch11-p07",
-   "mood": "A",
-   "place": "thap",
-   "scene_tint": "deep teal night, pale moonlight",
-   "shot": "close-up of hands",
-   "group_with": null,
-   "cast": [],
-   "action_en": "an old wrinkled hand in an ochre-yellow sleeve puts a small round tin box into a young hand with a big wristwatch",
-   "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip; behind the rock only a wide plain of dry dark mud at night, no sea, no water",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "den",
-     "type": "say",
-     "text": "Hến, con thổi thay ông đi.",
-     "x": 72,
-     "y": 5
-    },
-    {
-     "who": "den",
-     "type": "say",
-     "text": "Sáp nè, nhét vô tai kẻo điếc.",
-     "x": 40,
-     "y": 14
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "07"
   },
   {
    "id": "ch11-p08",
@@ -338,7 +331,7 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Lẹ lên Kình! Chở ông ra vực! Ông chống bánh xe cho tụi nó leo lên!",
+     "text": "Lẹ lên Kình! Chở ông ra vực! Ông chống bánh xe cho mấy đứa dưới đó leo lên!",
      "x": 74,
      "y": 92
     }
@@ -611,18 +604,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "hen",
+     "type": "say",
+     "text": "Có sáp là không nghe được đá rít. Bịt một bên cũng không xong, phải rút ra hết!",
+     "x": 30,
+     "y": 5
+    },
+    {
      "who": "tep",
      "type": "say",
-     "text": "Rút sáp ra là điếc đó bà!",
-     "x": 72,
-     "y": 5
+     "text": "Rút ra là điếc đó bà! Để tui nghe rồi báo cho!",
+     "x": 68,
+     "y": 14
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Không rút sao nghe đá rít! Rút ra nhét vô hoài đâu có kịp!",
-     "x": 34,
-     "y": 13
+     "text": "Đợi Tép báo là trễ mất. Phải một người vừa nghe vừa thổi!",
+     "x": 36,
+     "y": 94
     }
    ],
    "sfx": [],
@@ -630,46 +630,6 @@
    "gap_after": "long",
    "reuse": null,
    "image": "16"
-  },
-  {
-   "id": "ch11-p17",
-   "mood": "A",
-   "place": "day-bien",
-   "scene_tint": "deep teal night, warm orange lantern light",
-   "shot": "low angle",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "muc",
-     "version": "khan",
-     "position": "fg",
-     "expression": "crying, shouting"
-    }
-   ],
-   "action_en": "MUC stands in the middle covered in mud, crying, and shouts with both hands around his mouth, an orange scarf around his neck; behind him small blurred villagers with orange lanterns run in all directions in panic",
-   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "muc",
-     "type": "yell",
-     "text": "BÀ CON ƠI! LÀM Y NHƯ TRÒ TỤI CON CHƠI NÈ!!!",
-     "x": 50,
-     "y": 7
-    },
-    {
-     "who": "muc",
-     "type": "shout",
-     "text": "Tù và kêu thì chạy! Tù và im thì đứng!",
-     "x": 50,
-     "y": 91
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "17"
   },
   {
    "id": "ch11-p18",
@@ -727,7 +687,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tù và im. Ai nấy đứng khựng, nước phụt ngay trước mặt.",
+     "text": "Tù và bỗng im. Cả bãi ngơ ngác khựng lại. Nước phụt ngay trước mặt!",
      "x": 50,
      "y": 98
     }
@@ -737,6 +697,46 @@
    "gap_after": "long",
    "reuse": null,
    "image": "19"
+  },
+  {
+   "id": "ch11-p17",
+   "mood": "A",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "low angle",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "muc",
+     "version": "khan",
+     "position": "fg",
+     "expression": "crying, shouting"
+    }
+   ],
+   "action_en": "MUC stands in the middle covered in mud, crying, and shouts with both hands around his mouth, an orange scarf around his neck; behind him small blurred villagers with orange lanterns run in all directions in panic",
+   "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "muc",
+     "type": "yell",
+     "text": "BÀ CON ƠI! Y NHƯ TRÒ TỤI CON CHƠI NÈ!!!",
+     "x": 50,
+     "y": 7
+    },
+    {
+     "who": "muc",
+     "type": "shout",
+     "text": "Tù và kêu thì chạy! Tù và im thì đứng!",
+     "x": 50,
+     "y": 91
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "17"
   },
   {
    "id": "ch11-p20",

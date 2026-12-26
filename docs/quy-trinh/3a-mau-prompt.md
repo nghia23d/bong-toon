@@ -127,7 +127,9 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
 - **Hai cánh tay chụm vào một bàn tay:** xoá hẳn một cánh, `Remove the boy's second forearm behind the jar: only his one near hand holds the jar` (8:13). Đừng bảo klein vẽ lại cho đủ hai bàn.
 - **Người ở xa mặt non hoặc nhoè:** cắt ô vuông quanh người, phóng lên 832 px, tả lại đủ mặt, tóc, áo cổ cao, thắt lưng. Dán lại **chỉ phần người**; dán cả ô là lộ viền vì nền klein lệch màu (4:13, Kình trên thuyền).
 - Hai chiếc giày, hai bàn tay lệch nhau: cắt vùng đó, phóng gấp đôi, bảo klein vẽ lại **cả đôi** `two matching tall brown boots with wide folded cuffs`, thu nhỏ dán lại (5:09). Đừng sửa một chiếc theo chiếc kia.
-- Chất lỏng rót từ chỗ này sang chỗ kia (dầu vào đèn, nước vào ly): klein đẻ thêm cái chén. Vẽ khoảnh khắc **ngay sau đó**: bình nghiêng, một giọt cuối treo ở miệng (6:01), lời dẫn kể phần còn lại.
+- Chất lỏng rót từ chỗ này sang chỗ kia (dầu vào đèn, nước vào ly): klein đẻ thêm cái chén. Vẽ khoảnh khắc **ngay sau đó**: bình nghiêng, một giọt cuối treo ở miệng (6:01), lời dẫn kể phần còn lại. Khung đã có tay cầm bình thì xoá hẳn: `Remove the raised hand and the jug`, rồi cắt cái bình đẹp ở khung khác đặt lên bàn, thêm bóng đổ (6:01, 6:17).
+- **Cả đám mặc áo giống nhau, đoàn buồm khung thì nhiều màu khung thì toàn trắng:** đừng vẽ lại, nhuộm bằng mã trong nửa phút: `nhuom.py` (`nhuom` cho một vật, `dam_dong` cho cả đám). Màu phải dịu rồi mới nhận (5:23, 13:10, 13:12, 13:13).
+- **Bàn tay to, thô, vẽ lại vẫn vậy:** cắt khung xuống dưới bàn tay bằng `noi.py catdau=…`, giữ cái đồng hồ hay món đồ cần thấy (5:18).
 - Bàn tay đặt nhầm vào trong đồ vật: nói đồ vật đó **đựng gì** rồi mới nói tay ở đâu, `both hands hold the outside of the clay pot, the pot is full of white rice` (6:25).
 - Đồ vật phải theo chuyện: `the lantern leans over and is sinking, its lower half is already under the mud` ra đúng ngay (5:13). Đèn đứng ngay ngắn mà lời nói chìm mất là người đọc bắt lỗi.
 - Một vật xuất hiện ở hai khung thì khung sau **cắt từ khung trước** rồi sửa, đừng tả lại bằng chữ: cùng vật mà hai câu tả là hai vật khác nhau.

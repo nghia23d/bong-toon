@@ -198,7 +198,7 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Chỗ có dấu giày bị Kình canh rồi. Giờ đợi anh Khơi ở đâu?",
+     "text": "Kình canh chỗ dấu giày rồi. Giờ mình đợi anh Khơi ở đâu?",
      "x": 25,
      "y": 14,
      "than": 22
@@ -397,14 +397,6 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "hen",
-     "type": "say",
-     "text": "Rồi sao?",
-     "x": 40,
-     "y": 9,
-     "off": true
-    },
-    {
      "who": "tep",
      "type": "say",
      "text": "Rồi cha tui chạy thử. Không về nữa.",
@@ -586,7 +578,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Dấu giày anh Khơi đi ra biển mà. Người này chắc lính canh thôi.",
+     "text": "Anh Khơi đi ra biển mà, người này đi vô. Chắc lính canh thôi.",
      "x": 50,
      "y": 91
     }
@@ -619,7 +611,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Khoan! Trong đá có tiếng rít…",
+     "text": "Khoan! Dưới nền đá có tiếng rít…",
      "x": 40,
      "y": 90
     }
@@ -701,7 +693,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hai đứa tuột theo mái nhà xuống chỗ đậu xuồng.",
+     "text": "Mất dấu người xách đèn. Hai đứa nhảy qua mái nhà bên, tuột xuống, chạy về xuồng.",
      "x": 50,
      "y": 2
     },
@@ -769,7 +761,7 @@
     {
      "who": "tep",
      "type": "yell",
-     "text": "Buông xuồng tui ra!!!",
+     "text": "Nó đội xuồng tui lên rồi!!!",
      "x": 66,
      "y": 88,
      "off": true
@@ -811,14 +803,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đầu hẻm có cái chuông cũ, chỉ treo bằng một sợi dây.",
+     "text": "Đầu hẻm treo cái chuông cũ, chỉ giữ bằng một sợi dây.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "shout",
-     "text": "Né ra, Tép! Tôi cắt dây!",
+     "text": "Cắt dây, chuông rớt xuống là bít hẻm!",
      "x": 34,
      "y": 82,
      "than": 20
@@ -843,12 +835,11 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "tep",
-     "type": "yell",
-     "text": "Chuông bít hẻm, cua kẹt hết rồi!",
+     "who": "",
+     "type": "narr",
+     "text": "Chuông rền, con cua giật mình làm rớt xuồng. Cả bầy bị chuông chặn lại.",
      "x": 50,
-     "y": 93,
-     "off": true
+     "y": 94
     }
    ],
    "sfx": [
@@ -856,7 +847,7 @@
      "text": "BOONG!!!",
      "size": "L",
      "x": 50,
-     "y": 6,
+     "y": 8,
      "rotate": -6
     }
    ],
@@ -893,7 +884,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nghe tiếng chuông, con cua giật mình buông xuồng ra. Hai đứa chạy một mạch khỏi Phố Chìm.",
+     "text": "Hai đứa nhảy lên xuồng. Gió ngược, Tép lái chữ chi, lướt trên bùn chạy về.",
      "x": 50,
      "y": 2
     }
@@ -941,14 +932,14 @@
     {
      "who": "bay",
      "type": "say",
-     "text": "Ông Đèn chỉ chú chỗ này, nhiều đồ lắm!",
+     "text": "Ông Đèn chỉ cho chú chỗ này, nhiều đồ lắm!",
      "x": 46,
      "y": 70
     },
     {
      "who": "bay",
      "type": "say",
-     "text": "Xuồng con nhỏ, thêm chú với đống đồ là chìm. Về trước đi, chú lượm thêm!",
+     "text": "Xuồng tụi con nhỏ xíu, chở chú là lún. Hai đứa về trước đi!",
      "x": 54,
      "y": 91
     }
@@ -974,17 +965,9 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lát sau, hai đứa thấy xuồng Kình chở chú Bảy chạy ngang.",
+     "text": "Lát sau, hai đứa thấy xuồng Kình chở chú Bảy chạy ngang. Hến mừng, tưởng chú được chở về.",
      "x": 50,
      "y": 2
-    },
-    {
-     "who": "hen",
-     "type": "inner",
-     "text": "May quá, chị Kình chở chú Bảy về rồi.",
-     "x": 50,
-     "y": 91,
-     "off": true
     }
    ],
    "sfx": [],
@@ -1055,7 +1038,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Nước đã lên đâu mà cuốn?",
+     "text": "Chưa tới giờ nước lên, cuốn kiểu gì?",
      "x": 56,
      "y": 73
     },
