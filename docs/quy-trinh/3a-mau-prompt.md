@@ -89,6 +89,9 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
 - Thêm người **ở xa** vào cả bức thì klein đặt người thật to ở tiền cảnh. Cách đúng: **cắt góc tranh có chỗ đứng, phóng lên 832 px, sửa trên góc đó**, rồi thu nhỏ dán lại; mép thuyền, bờ tường cũ giữ nguyên để che chân (4:04, hai đứa núp trong xuồng). Lỡ có người vẽ đẹp mà to quá thì cắt ra, thu nhỏ bằng `cat_nguoi.dat` (4:04, Kình trên boong).
 - Vật vắt qua mép (dây qua cửa sổ, áo trên lan can): klein cho đầu dây thõng về phía người xem. Lấy đoạn dây từ klein rồi cắt ở mép, phần sau mép giữ tranh gốc (5:05).
 - Va chạm thì phải thấy **vật bị đâm**. `boat smashes into white coral` chỉ ra vài nhánh vụn; thêm `one big thick white coral tree standing at the right side, taller than the boat` mới hiểu là đâm vô cây (4:12).
+- Đổi ngày thành đêm: klein nhuộm xanh lè cả mặt. Lấy bản klein làm lớp tối rồi trộn vào tranh gốc, nền 90%, mặt người 45% (5:04).
+- **Dáng người xấu mà nền đẹp: đưa hai ảnh mẫu.** `refs: [tranh gốc, một khung khác có người đó vẽ đẹp]`, câu lệnh `Replace the girl in the first picture by the slender young woman of the second picture, seen from behind in the same place and the same size: <tả đủ tóc, áo, quần, giày>. Keep everything else exactly the same as in the first picture: <kể nền>`. Khung 5:16 ra ngay lần đầu; ba lần trước chỉ bảo "tóc cao hơn, dáng người lớn hơn" thì klein lờ đi. Xong nhuộm lại quần bằng `quan_nau.py`.
+- Hai chiếc giày, hai bàn tay lệch nhau: cắt vùng đó, phóng gấp đôi, bảo klein vẽ lại **cả đôi** `two matching tall brown boots with wide folded cuffs`, thu nhỏ dán lại (5:09). Đừng sửa một chiếc theo chiếc kia.
 - Hai hạt một khung, khoảng 110 giây một hạt. Soát lại màu mắt, vạch lạc trên nền trời, số ngón tay.
 
 ## 6. Thứ tự làm, đừng đảo
@@ -96,7 +99,7 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
 1. Viết lời tả cả chương vào `ta-anh.json`.
 2. `python3 tools/ve-anh/xuong/soat-prompt.py <chương>` cho tới khi báo sạch. Máy soát bắt các lỗi ở mục 1 và 4; luật riêng của truyện nằm ở `world.json → anime.soat`.
 3. Đọc lời tả cạnh lời thoại: tranh có đủ thứ mà lời nhắc tới không, giờ và nơi có khớp khung trước không.
-4. Dò **trạng thái sau biến cố**. Ai vừa ngã bùn, ướt, rách áo, mất đèn thì chép cụm chữ đó vào mọi khung sau, tới khi truyện cho thay đồ: `her trousers and the lower half of her shirt are stained with wet dark brown mud`. Máy vẽ quên ngay ở khung kế tiếp. Dò cả chiều ngược lại: qua một mùa thì vết thương phải lành, băng phải tháo.
+4. Dò **trạng thái sau biến cố**. Ai vừa ngã bùn, ướt, rách áo, mất đèn thì chép cụm chữ đó vào mọi khung sau, tới khi truyện cho thay đồ: `her trousers and the lower half of her shirt are stained with wet dark brown mud`. Máy vẽ quên ngay ở khung kế tiếp. Lời kể đừng hẹp hơn tranh: câu "khăn còn vừa đủ quấn cổ" (8:18) làm mười khung sau thành sai vì khăn vẫn có đuôi; đổi câu thành "khăn cụt một đầu" là khớp hết. Dò cả chiều ngược lại: qua một mùa thì vết thương phải lành, băng phải tháo.
 5. Vẽ thử **ba khung khó nhất** của chương, mỗi khung hai hạt. Đạt mới vẽ cả chương.
 6. Hai hạt đều hỏng cùng một kiểu thì sửa lời tả hoặc đổi góc máy, đừng thử thêm hạt.
 7. Gặp lỗi mới: thêm một dòng vào mục 4 và một luật vào `soat-prompt.py`. Lỗi đã có luật thì không được lặp lại.

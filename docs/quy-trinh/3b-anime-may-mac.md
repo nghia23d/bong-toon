@@ -30,6 +30,7 @@ Máy vẽ ra chiếc giày thật, chữ X nổi, mặt đồng hồ có số l�
 | Ủng đen bị ánh đèn nhuộm nâu | `nhuom_den.py`: `den(a, [đa giác])` | Người đọc lạ để ý ủng, đồng hồ, khăn đổi màu giữa các khung hơn là mặt |
 | Quần Hến ngả vàng, xám | `quan_nau.py 5:20 "x,y x,y …"` | Khoanh sát quần, chừa ngón tay và da; `--lai` để làm lại từ bản cũ |
 | Tóc Hến ngả nâu, khung kế bên lại đen | `toc_den.py 4:17 "x,y x,y …" "-x,y …"` | Khoanh rộng quanh tóc, tự bỏ da và khăn; đa giác có dấu `-` để chừa tai, cổ, vách gỗ nâu |
+| Khăn cam ngả vàng mù tạt | `khan_cam.py 9:25 x0,y0,x1,y1 …` | Ô chữ nhật quanh khăn; tự kéo về cùng góc màu, không đụng da, áo kem |
 | Sửa một chỗ bằng klein mà giữ nguyên tranh | `dan_sua.py <gốc> <bản sửa> <ra> "x,y x,y …"` | Tự canh lệch, khớp màu; khoanh rộng hơn cả hình cũ lẫn hình mới, không là sót tay áo cũ |
 | Áo quần lấm bùn sau khi té, lội (máy vẽ quên ngay khung sau) | `lam_bun.py`: `bun(o, vung=[đa giác vải], y=(bắt đầu lấm, lấm hết), mau=(L,a,b), tru=[tay, dây lưng…])` | Bùn phẳng nét anime, giống nhau ở mọi khung. Quần sẫm thì `bac=0` kẻo ra vải rằn ri; cảnh đêm xanh thì hạ b của bùn. Đừng nhờ klein vẽ bùn: sần và nhuộm luôn ủng |
 | Klein sửa quá nhiều chỗ, cắt dán lộ mép | `ca_buc.py <mẫu màu> <bản sửa> <ra> ["x0,y0,x1,y1"] [net]` | Lấy cả bức klein rồi kéo sáng tối, màu về đúng bản gốc. Thêm `net` khi hai bức cùng nội dung: nét của klein, màu của bản gốc |
