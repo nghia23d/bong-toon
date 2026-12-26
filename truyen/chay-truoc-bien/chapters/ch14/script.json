@@ -18,7 +18,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng hôm sau. Cửa đá sập rồi, biển không rút nữa.",
+     "text": "Sáng hôm sau. Sóng tới bờ thì xẹp. Cửa đá sập rồi, biển không rút nữa.",
      "x": 50,
      "y": 2
     }
@@ -57,7 +57,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hến — điếc vì thổi tù và",
+     "text": "Hến — điếc vì thổi tù và, ngồi trên tháp tới sáng",
      "x": 50,
      "y": 2
     },
@@ -65,8 +65,8 @@
      "who": "muc",
      "type": "say",
      "text": "Chị Hến ơi!",
-     "x": 76,
-     "y": 8,
+     "x": 66,
+     "y": 14,
      "nhoe": true
     },
     {
@@ -112,14 +112,15 @@
      "who": "muc",
      "type": "shout",
      "text": "Anh Khơi còn sống!",
-     "x": 55,
-     "y": 5,
-     "nhoe": true
+     "x": 64,
+     "y": 6,
+     "nhoe": true,
+     "than": 50
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Bé Mực la: anh Khơi còn sống! Mà Hến đâu nghe được.",
+     "text": "Hến không nghe được chữ nào.",
      "x": 50,
      "y": 98
     }
@@ -190,14 +191,14 @@
      "who": "muc",
      "type": "say",
      "text": "Anh Khơi ở dưới bến kìa!",
-     "x": 40,
-     "y": 9,
+     "x": 76,
+     "y": 7,
      "nhoe": true
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Bé Mực mừng phát khóc. Hến lại tưởng anh mình chết rồi.",
+     "text": "Mực khóc vì mừng. Hến tưởng nó khóc vì anh Khơi không về.",
      "x": 50,
      "y": 98
     }
@@ -236,14 +237,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi — anh của Hến",
+     "text": "Khơi — gãy vai, ngất tới sáng, giờ mới tỉnh",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Hến đâu biết: xe không về là xe Kình.",
+     "text": "Hến đâu biết: xuồng không về là xuồng Kình.",
      "x": 50,
      "y": 98
     }
@@ -275,7 +276,7 @@
      "expression": "crying, desperate"
     }
    ],
-   "action_en": "HEN on the left lays one hand on the head of MUC and smiles sadly; MUC on the right cries and looks up at her",
+   "action_en": "HEN on the left lays one hand on the head of MUC and tries to comfort him, her lips pressed together, her eyes full of tears; MUC on the right cries, shakes his head and looks up at her",
    "background_en": "the balcony of a lighthouse above a calm sea at dawn",
    "technique": null,
    "dialogue": [
@@ -283,15 +284,17 @@
      "who": "hen",
      "type": "say",
      "text": "Nín đi em. Chị biết rồi.",
-     "x": 32,
-     "y": 7
+     "x": 38,
+     "y": 5,
+     "than": 54
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Thiếu một xe. Anh Khơi không về nữa.",
-     "x": 34,
-     "y": 88
+     "text": "Thiếu một xuồng. Anh Khơi không về nữa.",
+     "x": 50,
+     "y": 17,
+     "than": 72
     }
    ],
    "sfx": [],
@@ -331,7 +334,7 @@
      "type": "inner",
      "text": "Đồng hồ hết chậm rồi đó, anh Khơi ơi.",
      "x": 28,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -355,7 +358,7 @@
      "expression": "walking, looking ahead"
     }
    ],
-   "action_en": "HEN walks up a village lane toward the viewer, looking straight ahead; on both sides adult villagers stand with bowed heads; one old woman on the right reaches out a hand",
+   "action_en": "HEN walks up a village lane toward the viewer, eyes lowered, looking at nobody; on the left a woman and on the right an old man smile with tears in their eyes, wave their arms and call out to her",
    "background_en": "a narrow stone lane between small fishing houses",
    "technique": null,
    "dialogue": [
@@ -363,22 +366,22 @@
      "who": "all",
      "type": "say",
      "text": "Hến ơi! Hến!",
-     "x": 22,
-     "y": 9,
+     "x": 26,
+     "y": 11,
      "nhoe": true
     },
     {
      "who": "all",
      "type": "say",
      "text": "Khơi về rồi!",
-     "x": 80,
-     "y": 15,
+     "x": 78,
+     "y": 11,
      "nhoe": true
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Cả xóm mừng, gọi theo. Hến không nghe được, cúi mặt đi thẳng về nhà.",
+     "text": "Cả xóm chưa biết Hến điếc. Cô đi thẳng về nhà, không nhìn ai.",
      "x": 50,
      "y": 98
     }
@@ -411,10 +414,10 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đêm nào anh cũng về châm dầu đèn cho em. Giờ tới em châm.",
+     "text": "Đêm nào anh cũng lén về châm đèn cho em. Giờ tới em châm.",
      "x": 50,
-     "y": 8,
-     "off": true
+     "y": 6,
+     "off": false
     }
    ],
    "sfx": [],
@@ -471,15 +474,15 @@
      "who": "hen",
      "type": "inner",
      "text": "Thư nào anh cũng dặn: “Mai ở nhà chờ anh nghen.”",
-     "x": 50,
-     "y": 9
+     "x": 38,
+     "y": 5
     },
     {
      "who": "hen",
      "type": "inner",
      "text": "Lần này em ở nhà nè, anh.",
-     "x": 50,
-     "y": 88
+     "x": 60,
+     "y": 14
     }
    ],
    "sfx": [],
@@ -542,8 +545,8 @@
      "who": "khoi",
      "type": "say",
      "text": "Hến ơi. Anh về rồi nè.",
-     "x": 81,
-     "y": 8,
+     "x": 50,
+     "y": 6,
      "nhoe": true
     }
    ],
@@ -601,8 +604,8 @@
      "who": "khoi",
      "type": "shout",
      "text": "Hến! Anh đây!",
-     "x": 81,
-     "y": 7,
+     "x": 40,
+     "y": 6,
      "nhoe": true
     }
    ],
@@ -712,7 +715,7 @@
      "expression": "only her hand and wristwatch visible"
     }
    ],
-   "action_en": "the left hand of HEN with the old wristwatch lies flat on the wooden floorboards, fine dust jumping up around her fingers",
+   "action_en": "the left hand of HEN with the old wristwatch lies flat on the bare wooden floorboards, seen from close to the floor; the boards tremble, small motion lines around her fingers; beside her hand a wooden spoon jumps up a little",
    "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, a fishing net on a hook, smooth blank plank walls",
    "technique": null,
    "dialogue": [
@@ -785,9 +788,9 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Anh về trễ ba năm, lẻ bảy phút lận đó!",
+     "text": "Anh về trễ ba năm lẻ bảy phút lận đó!",
      "x": 50,
-     "y": 88
+     "y": 6
     }
    ],
    "sfx": [],
@@ -828,6 +831,39 @@
    "image": "23"
   },
   {
+   "id": "ch14-p23b",
+   "mood": "C",
+   "place": "nha-hen",
+   "scene_tint": "pale quiet dawn light, soft blue and pink",
+   "shot": "close-up of hands",
+   "group_with": null,
+   "cast": [],
+   "action_en": "KHOI hands HEN a folded letter over a bowl of porridge on the low table",
+   "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, a fishing net on a hook, smooth blank plank walls",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Lá thư thứ mười, Khơi viết bằng tay trái, đưa tận tay em.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "“Ông dặn em nhớ ăn sáng nghen.”",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "23b"
+  },
+  {
    "id": "ch14-p24",
    "mood": "C",
    "place": "nha-hen",
@@ -835,7 +871,7 @@
    "shot": "close-up of the floor, silent",
    "group_with": null,
    "cast": [],
-   "action_en": "three wet shiny shoe sole marks, each with a heel block and a big X in the middle, one behind the other on a wooden floor, coming in over a wooden threshold INTO the house; no feet, no person, morning sun shining on the water",
+   "action_en": "wet shiny boot prints of one man on a wooden floor, left and right in one walking line, coming from the bright open doorway at the top of the picture toward the viewer, toes pointing at the viewer, a big X in the middle of one print; morning sun shining on the water",
    "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, a fishing net on a hook, smooth blank plank walls",
    "technique": null,
    "dialogue": [
@@ -844,7 +880,7 @@
      "type": "narr",
      "text": "Lần này, dấu giày đi vô nhà.",
      "x": 50,
-     "y": 2
+     "y": 98
     }
    ],
    "sfx": [],
@@ -887,9 +923,25 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mùa đông ăn gì? Thì góp gạo, cả đảo nấu chung một nồi.",
+     "text": "Mùa đông tới. Cả đảo góp gạo, nấu chung một nồi.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "utluom",
+     "text": "Má! Con nhắn má để dành con gà mà. Gà đâu rồi?",
+     "x": 76,
+     "y": 13,
+     "off": false,
+     "type": "say",
+     "than": 62
+    },
+    {
+     "who": "hen",
+     "text": "Mực, ăn xong chị dạy em chạy nghen.",
+     "x": 30,
+     "y": 95,
+     "type": "say"
     }
    ],
    "sfx": [],
@@ -919,17 +971,17 @@
      "expression": "sewing, a hidden smile"
     }
    ],
-   "action_en": "TEP on the left waves one arm and talks proudly; BACAN on the right sews a colourful patched sail on her lap and hides a small smile; a wooden boat on the sand behind them",
+   "action_en": "TEP on the left holds up one corner of a big colourful patched boat sail and talks proudly; BACAN on the right sits and sews the same big sail that spreads over her lap, hiding a small smile; a wooden fishing boat with a bare mast on the sand behind them",
    "background_en": "a sandy beach with wooden fishing boats",
    "technique": null,
    "dialogue": [
     {
      "who": "tep",
      "type": "say",
-     "text": "Bà Cân may buồm, tui bán! Hùn làm ăn đó nghen!",
-     "x": 44,
-     "y": 8,
-     "than": 64
+     "text": "Xuồng hết chạy bùn thì mình chạy nước! Bà may buồm đi, tui đem bán cho!",
+     "x": 66,
+     "y": 7,
+     "than": 50
     }
    ],
    "sfx": [],
@@ -966,9 +1018,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Qua mùa đông, cá về. Mẻ đầu tiên sau mười hai năm.",
+     "text": "Biển được nằm yên, qua mùa đông cá về lại. Mẻ lưới đầy đầu tiên sau mười hai năm.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tai Hến không nghe lại được. Khơi muốn gọi em thì dậm chân lên ván.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -985,14 +1044,14 @@
    "shot": "extreme wide poster shot",
    "group_with": null,
    "cast": [],
-   "action_en": "a whole beach covered with purple beach morning glory flowers in the sun, an old ochre-yellow coat and a navy blue leather coat hang side by side on a wooden pole among the flowers, a small white lighthouse far away",
+   "action_en": "a whole beach covered with purple beach morning glory flowers in the sun; on a wooden pole among the flowers three old pieces of clothing hang side by side: an ochre-yellow coat, a navy blue leather coat and a brown sleeveless tunic; a small white lighthouse far away",
    "background_en": "calm blue sea and clear sky",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Đèn và vợ chồng Kình không về. Cả đảo treo áo họ ở đây để nhớ.",
+     "text": "Ông Đèn, Kình, Nhâm, ông Tư Lưới không về. Cả đảo treo áo cũ với khăn của họ để nhớ.",
      "x": 50,
      "y": 2
     },

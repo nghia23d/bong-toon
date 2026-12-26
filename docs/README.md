@@ -39,7 +39,7 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 | Hương Cuối | `docs/truyen/huong-cuoi.md` | Codex, đủ | trọn bộ 10 chương |
 | Hổ Phải Thua | `docs/truyen/ho-phai-thua.md` | Codex, đủ | trọn bộ 10 chương |
 | Mười Ngày Hưu Thư | `docs/truyen/muoi-ngay-huu-thu.md` | Codex, đủ | trọn bộ 10 chương |
-| Chạy Trước Biển | `docs/truyen/chay-truoc-bien.md` | máy Mac; đang vẽ lại cả truyện bằng Anima (nhân vật đẹp hơn) | trọn bộ 14 chương |
+| Chạy Trước Biển | `docs/truyen/chay-truoc-bien.md` | máy Mac (Anima vẽ, klein sửa); đã vẽ lại đủ 14 chương 26/12 | trọn bộ 14 chương |
 | Thuê Anh Xin Lỗi Em | `docs/truyen/thue-anh-xin-loi-em.md` | Codex, đang vẽ | đang ra (`ra` trong `src/data`) |
 
 Số khung còn thiếu của mọi truyện: `node tools/ve-anh/con-thieu.mjs`. Đừng chép số này vào tài liệu.

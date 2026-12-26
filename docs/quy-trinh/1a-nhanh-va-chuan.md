@@ -2,13 +2,20 @@
 
 Đọc khi: sắp làm một truyện mới, đọc trước cả `1-truyen-moi.md`. File đó nói **làm gì**, trang này nói **chốt gì trước** để khỏi làm lại.
 
-Rút từ Chạy Trước Biển (14 chương, vẽ bằng máy Mac, 12/2026). Số liệu của chương 1 tới 11, sẽ chốt lại khi xong chương 14.
+Rút từ Chạy Trước Biển (14 chương, vẽ bằng máy Mac, 12/2026). Số liệu chốt khi xong cả 14 chương.
 
 ## 1. Tiền công đã mất ở đâu
 
-306 khung tốn 1.309 bản vẽ, trung bình 4,3 bản một khung, cộng gần 200 lượt sửa bằng klein. Có khung 22 bản. Chương 4 chấm 7 lượt.
+388 khung tốn 1.583 bản vẽ, trung bình 4,1 bản một khung, 31 giờ máy, cộng 317 lượt sửa bằng klein (10 giờ). Có khung 24 bản. Chương 4 chấm 7 lượt.
 
-Bằng chứng là chốt trước có tác dụng: chương 1 tốn 7,5 bản một khung, chương 11 tốn 5,6. Chương 12 đọc lại toàn bộ lời tả và chạy `soat-prompt.py` **trước khi vẽ** thì còn 2,4, từ lúc vẽ xong tới lúc lên web chưa đầy một tiếng.
+Bằng chứng là chốt trước có tác dụng:
+
+| | Chương 4 | Chương 11 | Chương 12 | Chương 13 | Chương 14 |
+| --- | --- | --- | --- | --- | --- |
+| Bản vẽ một khung | 4,1 | 5,6 | 2,4 | 1,5 | 1,6 |
+| Lượt chấm | 7 | 3 | 2 | 1 | 1 |
+
+Ba chương cuối khác các chương trước ở ba việc, đều làm **trước khi vẽ**: người lạ đọc bản chữ, đọc lại từng lời tả rồi chạy `soat-prompt.py`, dùng thẻ cố định cho người và đồ vật. Chương 13 lên web một tiếng sau chương 12, dù máy vẫn vẽ chen việc khác.
 
 | Chốt muộn cái gì | Hậu quả | Lần sau |
 | --- | --- | --- |
@@ -31,7 +38,7 @@ Bằng chứng là chốt trước có tác dụng: chương 1 tốn 7,5 bản m
 | 4. Đồ vật, nơi chốn | Liệt kê mọi thứ hiện từ hai khung trở lên. Mỗi thứ một câu có đủ hình, chất liệu, màu, khai trong `anime.vat` | Vẽ thử ba đồ khó nhất, mỗi đồ hai lần, hai lần giống nhau |
 | 5. Lời và lời tả | Viết thoại, lời tả **cả truyện**, kèm bảng trạng thái và bảng giờ. Chạy `soat-prompt.py`. Người lạ đọc bản chữ (`doc-chu.py`) | Dễ hiểu từ 8, kể lại đúng, `soat-prompt.py` sạch |
 | 6. Vẽ | Ba khung khó nhất trước. Đạt thì vẽ cả chương, khung khó hai hạt. Rồi `gom.py`, `bang_mat.py`, `soat-mach.py` | Mọi khung đã xem ở cỡ điện thoại |
-| 7. Chấm, đăng | Người lạ đọc và giám khảo tranh. Sửa đúng chỗ bị chỉ | Điểm đạt `5-cham-diem.md`. Tối đa ba lượt rồi đăng, ghi điểm thật |
+| 7. Chấm, đăng | Người lạ đọc và giám khảo tranh. Sửa đúng chỗ bị chỉ | Điểm đạt `5-cham-diem.md`. Một lượt chấm, sửa lỗi ai cũng thấy rồi đăng, ghi điểm thật. Chấm lại chỉ khi người đọc kể sai chuyện |
 
 Cửa 1 tới 5 chỉ tốn chữ. Từ cửa 6 mới tốn giờ máy hoặc credit. Vẽ trước rồi sửa truyện là đường chậm nhất.
 
@@ -39,8 +46,8 @@ Cửa 1 tới 5 chỉ tốn chữ. Từ cửa 6 mới tốn giờ máy hoặc cr
 
 | | Chạy Trước Biển | Nhắm |
 | --- | --- | --- |
-| Bản vẽ một khung | 4,3 | dưới 2,5 |
-| Lượt chấm một chương | 2 tới 7 | tối đa 2 |
+| Bản vẽ một khung | 4,1 | dưới 1,5, mức của hai chương cuối |
+| Lượt chấm một chương | 1 tới 7 | 1, sửa xong đăng luôn |
 | Khung sửa vì lệch nhân vật | hàng chục | dưới 2 mỗi chương |
 | Câu phải viết lại sau khi vẽ | 5 tới 10 mỗi lượt | dưới 3 mỗi chương |
 
@@ -84,15 +91,20 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Đồng hồ trong tranh phải theo bảng giờ, kể cả chỗ cố ý lệch. Truyện nói đồng hồ tháp chậm bảy phút thì khung có cả hai đồng hồ phải lệch đúng bảy phút (9:01).
 - Cảnh đêm thì soát ánh sáng riêng một lượt: nắng lọt vào cửa sổ, trời xanh sau lưng là lỗi hay sót nhất.
 - Sửa một chỗ thì dùng klein với hai ảnh mẫu, xem `3a-mau-prompt.md` mục 5.
+- Vẽ hạt đầu cho **cả chương** rồi mới chọn khung cần vẽ thêm. Xếp sẵn hai hạt cho mọi khung là phí: chương 14 chỉ 7 trong 29 khung cần vẽ lại.
+- Tranh đẹp mà thiếu điều lời dẫn nói thì cắt khung, sửa lời cho khớp. Nhanh hơn vẽ lại và người đọc không thấy thiếu.
+- Trước khi nhờ klein đổi mặt ai, mở ảnh người đó trong chương gần nhất. Nhớ nhầm Út Lượm là con gái thì mất một lượt sửa.
+- Bóng thoại của ai thì người đó phải có mặt và đứng gần bóng. Khung đông người, người đang cười dưới bóng sẽ bị hiểu là người nói (14:25).
 
 **Chấm**
 - Tự soát trước: soát mạch, gom nhân vật, bảng mặt, dò bóng thoại. Người chấm chỉ nên gặp lỗi về cảm xúc và mạch truyện.
-- Hai người chấm cùng một bản lệch nhau nửa tới một điểm. Sửa theo **câu họ chỉ ra**, đừng chạy theo con số.
+- Hai người chấm cùng một bản lệch nhau nửa tới một điểm. Sửa theo **câu họ chỉ ra**, đừng chạy theo con số. Chương 4 chấm bảy lượt mà điểm chỉ dao động quanh 7 tới 8.
+- Đánh bóng thêm cho chương đã đạt không bằng làm xong truyện. Chủ dự án chờ cả ngày thì điểm 8,5 hay 8,7 không ai để ý.
 - Mô tả tranh cho giám khảo (`ghep.json`) phải đúng tranh hiện tại, không thì bị trừ oan.
 
 **Máy và thời gian**
 - Máy vẽ chương này thì viết và soát lời tả chương sau. Hàng vẽ không bao giờ được trống.
-- Khung khó xếp hai, ba hạt ngay từ đầu, rẻ hơn quay lại vẽ thêm.
+- Khung khó (hai người ôm nhau, đám đông, đồ vật lạ) viết lời tả theo khung gần, nửa người. Ba hạt chỉ dành cho loại này.
 - Hàng vẽ thấy tên ảnh đã có là bỏ qua, không báo. Mỗi lượt sửa đặt một tên mới.
 - Khung đã sửa tay thì cất bản gốc, viết script chạy lại được. Dựng lại chương là mất hết vết sửa tay.
 - Xong chương nào đăng chương đó bằng một lệnh.

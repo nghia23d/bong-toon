@@ -94,6 +94,11 @@ The girl pulls the boy forward by his wrist.
 | `sail still rolled up` | buồm vẫn căng | `bare wooden mast, the sail rolled up into a thick bundle lying along the boom` (13:05) |
 | `ruined town` | nhà sáng đèn, dân đứng hai bên đường | `abandoned, broken black empty windows, collapsed roofs, empty street` (13:12) |
 | một người ném, một người bay, một người chụp trong cùng khung | sai người bay | nhìn bằng mắt người chụp: `pov, pov hands`, hai người còn lại nhìn thẳng về phía mình (13:22) |
+| `1girl, 1boy` với bà già và anh thanh niên | vẫn đổi áo cho nhau, bà hoá trẻ, dù đã tả đúng thứ tự | tách thành hai khung, mỗi khung `1boy, solo` hoặc `1girl, solo` (14:06) |
+| `wide view through open door`, `open window` trong nhà làng chài | nhà cao tầng ở chân trời | tả rõ thứ ở ngoài: `calm sea and pale sky outside` (14:13, 14:15) |
+| cậu bé đứng cạnh cô gái | cậu bé cao bằng hoặc hơn cô | `child, short, the top of his head reaches her shoulder` (14:02, 14:05) |
+| rót dầu, rót nước vào vật khác | dòng chảy ngược chiều | vẽ lúc vừa rót xong: hai tay đặt cạnh đèn, dầu đã đầy (14:10) |
+| `clay stove` | bếp ga có núm vặn, lửa xanh | klein cũng không đổi được bếp: cắt khung lên trên núm vặn, nhuộm lửa xanh thành cam bằng code (14:11) |
 
 ## 5. Việc không nhờ máy vẽ
 
@@ -130,6 +135,8 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
 - **Tóc có vệt trắng:** klein nhuộm trắng cả đầu, lần nào cũng vậy (7:29, 7:30). Khung có Khơi thì chỉ lấy phần nền bằng `dan_sua.py`, đừng lấy nguyên bức.
 - Đổi chỗ nước thành đất khô: nói cả hai vế, `Remove the sea and all water reflections. … there is now a flat dry dark brown seabed`. Đổi mặt nước thành vực: `a huge deep dark round chasm with steep black rock walls, faint blue light glowing up from far below` ra đúng ngay (7:28).
 - Biển ở nền phải thành đáy biển khô cho cả chương: khỏi nhờ klein, `can_bien.py` nhuộm từng mảng trong vài giây. Chỉ khoanh đúng mảng biển, đừng quét cả bức vì áo xanh, tóc đen cũng bị nhuộm (12:01 tới 12:07).
+- Klein làm chắc tay ngay hạt đầu: xoá **một** vật to (cánh buồm, đám đông hai bên đường), đổi nhà sáng đèn thành nhà hoang, nét mặt đau dữ dội `gritted teeth, one eye shut, sweat` (13:02, 13:05, 13:12, 13:19). Làm không nổi: xoá tám cánh buồm nhỏ cùng lúc, bẻ gãy cột buồm. Hai việc đó chép mảng nền bên cạnh đè lên bằng code, nhanh hơn (13:01, 13:14).
+- Khung không cho thấy điều lời dẫn nói (tay giữ dây nằm ngoài tranh) thì **cắt khung và sửa lời cho khớp tranh**, đừng vẽ lại (13:17).
 - Tay vẽ đẹp mà nền trắng: tách nền bằng màu, đặt vào đó một mảng nền cắt từ khung khác cùng cảnh rồi làm mờ. Nhanh hơn vẽ lại mà ra như ảnh chụp cận (12:22).
 - Hai khung cùng một chỗ, khác nhau một chi tiết (một ngọn đèn rồi mấy chục ngọn đèn): vẽ khung nhiều trước, khung ít làm bằng cách xoá bớt (12:13 từ 12:14).
 - Dây giày, đường may, hoa văn mảnh trên mảng màu phẳng: khỏi vẽ lại, `xoa_net.py` xoá trong vài giây (7:30).
