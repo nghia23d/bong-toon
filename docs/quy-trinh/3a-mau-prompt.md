@@ -34,7 +34,8 @@ The girl pulls the boy forward by his wrist.
 4. Vật khổng lồ hoặc manh mối của cốt truyện thì chốt **một bản vẽ gốc**, các khung sau cắt người dán vào bản đó.
 5. Vật lớn chỉ xuất hiện vài khung (mỏ neo, cây cầu, chiếc xe) vẫn phải ghi **màu và chất liệu**: `huge rusty dark brown iron anchor`. Thiếu màu thì ba khung ra ba màu.
 6. Người phụ có mặt từ hai khung trở lên cũng phải có **màu áo cố định** trong `bible.json`. Bác Nhơn hiện ba khung mà áo từ xanh két thành tím (7:13, 7:14).
-7. Ghi rõ vật nào đeo tay nào, sẹo bên nào, tóc rủ bên nào. Máy không nghe `left`, `right`; ai soát tranh phải nhìn bảng này.
+7. Tờ mẫu `characters/<id>/default.png` phải là **người đang có trong truyện**. Đổi dáng nhân vật thì thay luôn tờ mẫu, kẻo người chấm so với bản cũ (ông Đèn, bác Nhơn).
+8. Ghi rõ vật nào đeo tay nào, sẹo bên nào, tóc rủ bên nào. Máy không nghe `left`, `right`; ai soát tranh phải nhìn bảng này.
 
 ## 3. Mẫu theo loại cảnh
 
@@ -73,6 +74,9 @@ The girl pulls the boy forward by his wrist.
 | `fishing shirt`, `fisherman shirt` | áo thun polo có cổ, có túi | `plain loose collarless off-white cotton shirt with wide sleeves` |
 | `a tiny lantern light far away` | cây đèn lồng khổng lồ trên tảng đá | `one tiny white round lighthouse tower on a small dark island on the horizon` |
 | mặt dây chuyền (`shark tooth necklace`) | mỗi khung một hình | để máy vẽ dây, mặt dây vẽ bằng `rang_ca.py` |
+| `a thick round pillar in the middle of the wheel` (bộ phận máy móc tả rời) | cái ống khói đứng một mình | cắt đúng vật đó từ khung đã vẽ cả bánh xe, nhờ klein thêm vết nứt (7:17) |
+| người lớn 40 tuổi, dáng hơi gầy, đứng một mình | thiếu niên mắt to | `mature male, adult man, 42 years old, strong jaw, narrow eyes`, khung nửa người (7:18) |
+| `lighthouse`, `island`, `shore` trong cảnh biển đã cạn | mặt biển đầy nước có bóng đèn, sai chuyện | thêm `dry dark brown seabed reaching to the horizon` (7:21, 7:26, 11:05) |
 | người ngồi trong nhà mà không tả nguồn sáng | nắng ấm qua cửa sổ, dù truyện đang nửa đêm | `night outside the window, lit only by a small oil lamp` |
 
 ## 5. Việc không nhờ máy vẽ
@@ -102,6 +106,11 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
 - Chất lỏng rót từ chỗ này sang chỗ kia (dầu vào đèn, nước vào ly): klein đẻ thêm cái chén. Vẽ khoảnh khắc **ngay sau đó**: bình nghiêng, một giọt cuối treo ở miệng (6:01), lời dẫn kể phần còn lại.
 - Bàn tay đặt nhầm vào trong đồ vật: nói đồ vật đó **đựng gì** rồi mới nói tay ở đâu, `both hands hold the outside of the clay pot, the pot is full of white rice` (6:25).
 - Đồ vật phải theo chuyện: `the lantern leans over and is sinking, its lower half is already under the mud` ra đúng ngay (5:13). Đèn đứng ngay ngắn mà lời nói chìm mất là người đọc bắt lỗi.
+- Một vật xuất hiện ở hai khung thì khung sau **cắt từ khung trước** rồi sửa, đừng tả lại bằng chữ: cùng vật mà hai câu tả là hai vật khác nhau.
+- `dan_sua.py` kéo lệch vài điểm ảnh thì sát mép tranh có dải soi gương. Soi hai mép ở cỡ lớn; có thì cắt bỏ 10–20 điểm ảnh rồi phóng về cỡ cũ (7:05, 7:12).
+- **Tóc có vệt trắng:** klein nhuộm trắng cả đầu, lần nào cũng vậy (7:29, 7:30). Khung có Khơi thì chỉ lấy phần nền bằng `dan_sua.py`, đừng lấy nguyên bức.
+- Đổi chỗ nước thành đất khô: nói cả hai vế, `Remove the sea and all water reflections. … there is now a flat dry dark brown seabed`. Đổi mặt nước thành vực: `a huge deep dark round chasm with steep black rock walls, faint blue light glowing up from far below` ra đúng ngay (7:28).
+- Dây giày, đường may, hoa văn mảnh trên mảng màu phẳng: khỏi vẽ lại, `xoa_net.py` xoá trong vài giây (7:30).
 - Hai hạt một khung, khoảng 110 giây một hạt. Soát lại màu mắt, vạch lạc trên nền trời, số ngón tay.
 
 ## 6. Thứ tự làm, đừng đảo
@@ -113,4 +122,5 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
    Đồng hồ cũng là trạng thái: lập bảng giờ của chương theo lời kể (5:18 ba giờ, 6:05 ba giờ hai lăm, 6:18 ba giờ bốn lăm, 6:19 bốn giờ mười lăm) rồi vẽ kim bằng `matdh.py`. Máy vẽ luôn cho 10 giờ 10.
 5. Vẽ thử **ba khung khó nhất** của chương, mỗi khung hai hạt. Đạt mới vẽ cả chương.
 6. Hai hạt đều hỏng cùng một kiểu thì sửa lời tả hoặc đổi góc máy, đừng thử thêm hạt.
-7. Gặp lỗi mới: thêm một dòng vào mục 4 và một luật vào `soat-prompt.py`. Lỗi đã có luật thì không được lặp lại.
+7. Vẽ xong chương nào, chạy `gom.py <id nhân vật>`: mọi khung có người đó nằm cạnh nhau, ô đầu là tờ mẫu. Áo lệch màu, đầu lúc hói lúc nhiều tóc, giày lúc buộc dây lúc trơn, dây chuyền đổi hình lòi ra ngay; xem lần lượt từng khung thì không thấy.
+8. Gặp lỗi mới: thêm một dòng vào mục 4 và một luật vào `soat-prompt.py`. Lỗi đã có luật thì không được lặp lại.

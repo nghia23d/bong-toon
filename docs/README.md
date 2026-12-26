@@ -18,6 +18,7 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 | **Vẽ, vẽ lại** khung bằng máy Mac (Chạy Trước Biển) | `quy-trinh/3b-anime-may-mac.md` | `truyen/<slug>/ta-anh.json` | `python3 tools/ve-anh/xuong/ra-hang.py <chương>`, rồi các bước trong file đó |
 | **Chấm** ảnh, chữ, giao diện | `quy-trinh/5-cham-diem.md` | (chỉ đọc) | `TRUYEN=<slug> node tools/ve-anh/cham-anh.mjs <chương>` |
 | **Soát mạch**: bùn, ướt, rách, đồ đã mất có giữ đúng qua các khung không (trước khi chấm) | `quy-trinh/5-cham-diem.md` mục SOÁT MẠCH | `ta-anh.json` hoặc `script.json` | `TRUYEN=<slug> .may-ve/venv/bin/python tools/ve-anh/xuong/soat-mach.py <chương…>` |
+| **Gom theo nhân vật**: mọi khung có một người đứng cạnh nhau, soi áo, tóc, giày, dây chuyền có lệch không | `quy-trinh/3a-mau-prompt.md` mục 6 | `ta-anh.json` | `TRUYEN=<slug> .may-ve/venv/bin/python tools/ve-anh/xuong/gom.py <id nhân vật> [chương từ-đến]` |
 | **Người lạ đọc thử** một chương (bắt buộc trước khi đăng) | `quy-trinh/5-cham-diem.md` mục ĐỌC THỬ | `<truyện>/story/da-ke.json` | `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs <chương>` |
 | **Đăng thêm chương** của truyện đang ra | thẻ truyện, `quy-trinh/5-cham-diem.md` | `ra` và `updated` trong `src/data/<slug>.json`; đủ chương thì bỏ `ra`, `status` thành "Trọn bộ" | `TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs`, `npm run build`, commit, push, `npm run deploy` |
 | **Giao diện web**, ẩn / hiện truyện, chống copy | `quy-trinh/4-web.md` | `src/` | `npm run build`, `npm run deploy` |

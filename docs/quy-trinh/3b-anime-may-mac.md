@@ -15,7 +15,7 @@
 5. In thứ máy không vẽ được (mục "In thêm" bên dưới).
 6. `$PY $X/rap.py sang 3 05:33 11:22` nâng sáng và gom khung đã chọn vào `xong/ch03`; `$PY $X/rap.py dua 3` cất bản cũ, chép tranh và kịch bản vào chương. Cách nhanh hơn: ghi một bảng `.may-ve/ve-lai/dung/chNN.txt`, mỗi dòng một khung (`06 61 tren=200 duoi=170 | 1 60 8 | 2 40 92`: khung, hạt đã chọn, nền tối nối thêm, chỗ đặt từng bong bóng), rồi `$PY $X/dung.py N` làm hết: nâng sáng, nối nền, đặt chữ, chép sang chương. Chạy lại thì chỉ dựng khung nào đổi.
 7. Đặt bong bóng: `python3 $X/dat.py 3 <<< "05.1 70 12"` (khung.số bong bóng, x, y, chỗ đặt thân nếu lệch).
-8. `$PY $X/soat-mach.py 3` rồi giao agent soát mạch (`5-cham-diem.md`, mục SOÁT MẠCH), sửa xong mới qua bước chấm: `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs 3` và `cham-anh.mjs 3`, xem hai tờ `to-1.jpg`, `to-2.jpg`, rồi mới giao người lạ chấm (`$X/cham-doc.js`, `args: {goc, ch:[3], doc:2, tranh:1}`). Ghi điểm vào `logs/cham-<slug>/diem.md`.
+8. `$PY $X/gom.py <id>` cho từng nhân vật có trong chương, soi áo, tóc, giày; sau đó `$PY $X/soat-mach.py 3` rồi giao agent soát mạch (`5-cham-diem.md`, mục SOÁT MẠCH), sửa xong mới qua bước chấm: `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs 3` và `cham-anh.mjs 3`, xem hai tờ `to-1.jpg`, `to-2.jpg`, rồi mới giao người lạ chấm (`$X/cham-doc.js`, `args: {goc, ch:[3], doc:2, tranh:1}`). Ghi điểm vào `logs/cham-<slug>/diem.md`.
 
 ## In thêm bằng tính toán
 
@@ -93,7 +93,7 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 34. Hai tay ôm một vật (mỏ neo, dây, cột) hay mọc bàn tay thứ ba. Đếm tay từng khung trước khi đưa chấm.
 35. Đèn dầu phải tả hình: `old oil lamp with a round brass base and a tall clear glass chimney with a small warm flame inside`. Chỉ ghi `oil lamp` thì ra tách trà.
 36. Trong hang mà nền ra trắng trơn: ghi `dark cavern, dark background, black rock wall behind her` ngay câu đầu, câu cuối nhắc lại `The whole background is dark black rock in deep shadow`. Đừng ghi `glowing blue light` ở khung cận mặt, máy vẽ ra lửa xanh.
-37. Người phụ hay đổi mặt giữa các khung vì câu tả thêm chữ khác nhau. Dáng người chỉ ghi ở `bible.json`, trong `ta-anh.json` không thêm `muscular`, `mature male`, `tall`. Nhâm luôn mặt thon, chòm râu đen ở cằm; bác Nhơn tóc râu bạc dài, mặt nhăn; chú Bảy tròn mập, ria đen, tóc xám.
+37. Người phụ hay đổi mặt giữa các khung vì câu tả thêm chữ khác nhau. Dáng người chỉ ghi ở `bible.json`, trong `ta-anh.json` không thêm `muscular`, `mature male`, `tall` (trừ khung một mình mà ra thiếu niên, xem `3a` mục 4). Nhâm luôn mặt thon, chòm râu đen ở cằm; bác Nhơn tóc râu bạc dài, mặt nhăn; chú Bảy tròn mập, ria đen, tóc xám.
 38. Hai người đứng cạnh nhau hay lẫn đồ của nhau (khăn cam, vòng cổ, vải quấn tay). Vẽ 3 hạt rồi chọn, lẫn ít thì nhuộm lại.
 39. Cảnh nhiều người làm chung một việc: cắt người từ các ảnh đã vẽ, dán thô vào chỗ cần, rồi đưa ảnh dán cho Anima tô lại với `"anh"` và `"manh": 0.5`. Mức 0.4 chỉ đủ xoá vết vá.
 40. Mặt người trong ánh xanh hay ra da xám như người chết. Nhuộm lại vùng da (a 11, b 12 trong Lab), giữ nguyên lòng trắng mắt và răng.
