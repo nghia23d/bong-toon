@@ -22,7 +22,8 @@ const LG = (await sharp('tools/ve-anh/ref/logo.png').trim().resize({ width: 53 }
 const LOGO = await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="211" height="50" viewBox="0 0 168 40"><image href="data:image/png;base64,${LG}" width="40" height="40"/>
   <text x="46" y="28" font-family="Arial Rounded MT Bold, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#fff" stroke="#17203D" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Nghĩa Toon</text></svg>`))
   .ensureAlpha().composite([{ input: Buffer.from([255, 255, 255, Math.round(255 * 0.33)]), raw: { width: 1, height: 1, channels: 4 }, tile: true, blend: 'dest-in' }]).png().toBuffer();
-const dau = async (img, ten, ne) => { const buf = await img.png().toBuffer(), m = await sharp(buf).metadata(), l = await sharp(LOGO).metadata(), g = 16;
+const vungNe = (p) => [...(p.ne ? [[...p.ne, 1e6]] : []), ...(p.dialogue || []).map((t) => { const x = t.than ?? t.x ?? 50, y = t.y ?? 50; return y <= 6 ? [12, 0, 76, 11, 1e4] : y >= 94 ? [12, 89, 76, 11, 1e4] : [x - 24, y - 8, 48, 16, 1e4]; })];
+const dau = async (img, ten, ne = []) => { const buf = await img.png().toBuffer(), m = await sharp(buf).metadata(), l = await sharp(LOGO).metadata(), g = 16;
   let h = 2166136261; for (const ch of ten) h = Math.imul(h ^ ch.charCodeAt(0), 16777619) >>> 0; // FNV-1a: số giả ngẫu nhiên cố định theo tên ảnh
   const rnd = () => (h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0, h); // chuỗi số tiếp theo, vẫn cố định theo tên ảnh
   const thap = m.height < m.width; // cận mắt, dải ngang: một dấu, sát mép trên hoặc dưới để không đè lên mắt
@@ -30,7 +31,8 @@ const dau = async (img, ten, ne) => { const buf = await img.png().toBuffer(), m 
   // Né mặt nhân vật: trong 60 chỗ thử, lấy chỗ ít màu da và ít nét nhất (trời, tường, vải trơn; mặt trong bóng đêm không còn màu da nhưng vẫn nhiều nét); dấu thứ hai cách dấu đầu đủ xa (khung quá nhỏ thì lấy chỗ xa nhất)
   const { data, info } = await sharp(buf).removeAlpha().resize({ width: 100 }).raw().toBuffer({ resolveWithObject: true }), k = 100 / m.width;
   const da = (p) => { let c = 0; for (let y = p.top * k | 0; y < Math.min(info.height, (p.top + l.height) * k); y++) for (let x = p.left * k | 0; x < Math.min(100, (p.left + l.width) * k); x++) { const o = (y * 100 + x) * 3, r = data[o], g_ = data[o + 1], b_ = data[o + 2]; const o2 = o + (x < 99 ? 3 : 0), o3 = o + (y < info.height - 1 ? 300 : 0); if (r > 60 && r > g_ * 1.12 && g_ > b_ * 1.04 && r < b_ * 3) c++; if (Math.abs(g_ - data[o2 + 1]) + Math.abs(g_ - data[o3 + 1]) > 22) c++; } return c; };
-  const de = (p) => (ne && p.left < (ne[0] + ne[2]) / 100 * m.width && p.left + l.width > ne[0] / 100 * m.width && p.top < (ne[1] + ne[3]) / 100 * m.height && p.top + l.height > ne[1] / 100 * m.height ? 1e6 : 0); // khung có chi tiết quan trọng: script.json ghi "ne": [trái, trên, rộng, cao] theo %
+  // vùng phải né [trái, trên, rộng, cao, phạt] theo %: `ne` trong script.json (chi tiết quan trọng) nặng nhất, rồi tới chỗ có lời dẫn, bong bóng (dấu chìm nằm dưới chữ thì ló ra nửa chữ, nhìn dơ)
+  const de = (p) => ne.reduce((t, [x, y, w, h, phat]) => t + (p.left < (x + w) / 100 * m.width && p.left + l.width > x / 100 * m.width && p.top < (y + h) / 100 * m.height && p.top + l.height > y / 100 * m.height ? phat : 0), 0);
   const L = Array.from({ length: 60 }, pos).map((p) => ({ ...p, da: da(p) + de(p) })).sort((p, q) => p.da - q.da), a = L[0], xa = (p) => Math.hypot(p.left - a.left, p.top - a.top);
   const b = L.find((p) => xa(p) >= 0.55 * Math.min(m.width, m.height)) || L.reduce((p, q) => (xa(q) > xa(p) ? q : p));
   return sharp(buf).composite((thap ? [a] : [a, b]).map(({ left, top }) => ({ input: LOGO, left, top }))); };
@@ -50,7 +52,7 @@ for (const d of existsSync(`${P}chapters`) ? readdirSync(`${P}chapters`).filter(
       await save(await dau(await hauKy(await sharp(g).extract({ left: x, top: y, width: Math.min(w, m.width - x), height: Math.min(h, m.height - y) }).png().toBuffer(), p.mood), cd), cd); man[cd].push(key); n++; continue;
     }
     if (p.reuse || !existsSync(src) || (man[dst] && existsSync(`public${dst}`) && statSync(src).mtimeMs < statSync(`public${dst}`).mtimeMs && !LAI)) continue; // PNG vẽ lại (cùng tên) mới hơn webp thì làm lại
-    await save(await dau(await hauKy(src, p.mood), dst, p.ne), dst); n++;
+    await save(await dau(await hauKy(src, p.mood), dst, vungNe(p)), dst); n++;
   }
 }
 if (existsSync(`${REF}/bia.png`) && (LAI || !man[`/truyen/${SLUG}/bia.webp`] || statSync(`${REF}/bia.png`).mtimeMs > statSync(`public/truyen/${SLUG}/bia.webp`).mtimeMs)) {

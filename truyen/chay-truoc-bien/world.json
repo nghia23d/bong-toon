@@ -352,6 +352,26 @@
    {
     "co": "motor|steering wheel",
     "nhac": "truyện chỉ có xuồng gỗ, buồm, chèo"
+   },
+   {
+    "co": "\\b(villagers|crowd|townspeople|(many|several|a few|four|five|six) (men|women|people))\\b",
+    "thieu": "cotton|linen|collarless|straw hats?|raincoat|from behind|silhouette|tiny|far away|legs|feet",
+    "nhac": "dân làng thiếu áo: ghi 'plain loose collarless cotton shirts', không thì ra áo vét"
+   },
+   {
+    "co": "\\b(street|alley)\\b",
+    "thieu": "wooden houses|old (brick )?houses|clean .{0,12}sky|starry",
+    "nhac": "đường làng dễ mọc cột điện: thêm 'old wooden houses, clean night sky with stars'"
+   },
+   {
+    "co": "\\bboots\\b",
+    "thieu": "smooth|pull-on|folded cuffs|rubber",
+    "nhac": "ủng dễ ra buộc dây: thêm 'smooth pull-on'"
+   },
+   {
+    "co": "\\b(indoors|inside|room|kitchen|cabin)\\b",
+    "thieu": "lamp|lantern|window|daylight|sunlight|night|morning|dawn|dark|cave|cavern",
+    "nhac": "trong nhà mà không tả nguồn sáng, giờ giấc: ra nắng ấm"
    }
   ]
  }

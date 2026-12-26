@@ -17,8 +17,8 @@ Ví dụ:
 
 ```
 1girl, 1boy, orange scarf, standing, cowboy shot, from side, night, dark background, dried seabed, dark brown matte soft mud ground.
-The girl: {hen}, thick dusty orange scarf wrapped around neck, cream collared shirt, shirt tucked into trousers, loose baggy brown trousers, brown belt, tall black knee boots, shouting, wide open mouth.
-The boy: {tep}, open mustard yellow jacket, teal collar, plain white t-shirt, bare neck, loose baggy brown trousers, black boots, scared, wide eyes, sweat.
+The girl: {hen}, thick dusty orange scarf wrapped around neck, cream collared shirt, shirt tucked into trousers, loose baggy brown trousers, brown belt, tall smooth black pull-on knee boots, shouting, wide open mouth.
+The boy: {tep}, open mustard yellow jacket, teal collar, plain white t-shirt, bare neck, loose baggy brown trousers, smooth black pull-on boots, scared, wide eyes, sweat.
 The girl pulls the boy forward by his wrist.
 ```
 
@@ -64,10 +64,13 @@ The girl pulls the boy forward by his wrist.
 | `row of posts` | cả cánh đồng cọc | `three posts, far apart` |
 | `wet mud` ban đêm | mặt nước | `dark brown matte soft mud ground` |
 | `lantern`, `lamp`, `bowl` | mỗi khung một kiểu | cụm cố định của truyện |
-| `boots`, `trousers` | ủng thấp, quần bó | `tall black knee boots`, `loose baggy trousers` |
+| `boots`, `trousers` | ủng thấp, ủng buộc dây, quần bó | `tall smooth black pull-on knee boots`, `loose baggy trousers` |
 | `big`, `muscular`, `tall` cho người phụ | mặt khác hẳn | chỉ dùng chữ trong `bible.json` |
 | `glowing blue light` khi cận mặt | lửa xanh | `dark, blue theme` |
 | tên nhân vật | chữ viết lên tranh | `{ten}` hoặc `the girl` |
+| `villagers`, `crowd`, `men` mà không tả áo | áo vét, sơ mi công sở, giày thể thao | `fishing village people in plain loose collarless cotton shirts, barefoot` |
+| `street`, `alley` ban đêm | cột điện, dây điện | thêm `old wooden houses, clean night sky with stars` |
+| người ngồi trong nhà mà không tả nguồn sáng | nắng ấm qua cửa sổ, dù truyện đang nửa đêm | `night outside the window, lit only by a small oil lamp` |
 
 ## 5. Việc không nhờ máy vẽ
 
@@ -89,9 +92,11 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
 - Thêm người **ở xa** vào cả bức thì klein đặt người thật to ở tiền cảnh. Cách đúng: **cắt góc tranh có chỗ đứng, phóng lên 832 px, sửa trên góc đó**, rồi thu nhỏ dán lại; mép thuyền, bờ tường cũ giữ nguyên để che chân (4:04, hai đứa núp trong xuồng). Lỡ có người vẽ đẹp mà to quá thì cắt ra, thu nhỏ bằng `cat_nguoi.dat` (4:04, Kình trên boong).
 - Vật vắt qua mép (dây qua cửa sổ, áo trên lan can): klein cho đầu dây thõng về phía người xem. Lấy đoạn dây từ klein rồi cắt ở mép, phần sau mép giữ tranh gốc (5:05).
 - Va chạm thì phải thấy **vật bị đâm**. `boat smashes into white coral` chỉ ra vài nhánh vụn; thêm `one big thick white coral tree standing at the right side, taller than the boat` mới hiểu là đâm vô cây (4:12).
-- Đổi ngày thành đêm: klein nhuộm xanh lè cả mặt. Lấy bản klein làm lớp tối rồi trộn vào tranh gốc, nền 90%, mặt người 45% (5:04).
+- Đổi ngày thành đêm: klein nhuộm xanh lè cả mặt. Lấy bản klein làm lớp tối rồi trộn vào tranh gốc, nền 90%, mặt người 45% (5:04). Khung không có mặt nhìn thẳng thì gọn hơn: ghi thêm `a small oil lamp burning on the shelf`, lấy bản klein, kéo sáng `gamma 0,8` rồi cộng một quầng ấm quanh ngọn đèn (6:10).
 - **Dáng người xấu mà nền đẹp: đưa hai ảnh mẫu.** `refs: [tranh gốc, một khung khác có người đó vẽ đẹp]`, câu lệnh `Replace the girl in the first picture by the slender young woman of the second picture, seen from behind in the same place and the same size: <tả đủ tóc, áo, quần, giày>. Keep everything else exactly the same as in the first picture: <kể nền>`. Khung 5:16 ra ngay lần đầu; ba lần trước chỉ bảo "tóc cao hơn, dáng người lớn hơn" thì klein lờ đi. Xong nhuộm lại quần bằng `quan_nau.py`.
+- **Người ở xa mặt non hoặc nhoè:** cắt ô vuông quanh người, phóng lên 832 px, tả lại đủ mặt, tóc, áo cổ cao, thắt lưng. Dán lại **chỉ phần người**; dán cả ô là lộ viền vì nền klein lệch màu (4:13, Kình trên thuyền).
 - Hai chiếc giày, hai bàn tay lệch nhau: cắt vùng đó, phóng gấp đôi, bảo klein vẽ lại **cả đôi** `two matching tall brown boots with wide folded cuffs`, thu nhỏ dán lại (5:09). Đừng sửa một chiếc theo chiếc kia.
+- Đồ vật phải theo chuyện: `the lantern leans over and is sinking, its lower half is already under the mud` ra đúng ngay (5:13). Đèn đứng ngay ngắn mà lời nói chìm mất là người đọc bắt lỗi.
 - Hai hạt một khung, khoảng 110 giây một hạt. Soát lại màu mắt, vạch lạc trên nền trời, số ngón tay.
 
 ## 6. Thứ tự làm, đừng đảo
