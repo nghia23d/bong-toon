@@ -84,23 +84,22 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Cứ đem thư ra đọc đi con.",
+     "text": "Cứ đem thư ra đọc đi con. Coi bà con có muốn nghe không.",
      "x": 68,
-     "y": 80
-    },
-    {
-     "who": "den",
-     "type": "say",
-     "text": "Coi bà con có muốn nghe không.",
-     "x": 68,
-     "y": 92
+     "y": 13
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "02"
+   "image": "02",
+   "ne": [
+    48,
+    20,
+    52,
+    44
+   ]
   },
   {
    "id": "ch09-p03",
@@ -331,8 +330,8 @@
     {
      "text": "TÍCH…",
      "size": "S",
-     "x": 80,
-     "y": 74,
+     "x": 76,
+     "y": 82,
      "rotate": 6
     }
    ],
@@ -398,22 +397,22 @@
      "who": "hen",
      "type": "say",
      "text": "Thấy chưa? Đồng hồ tháp chậm bảy phút!",
-     "x": 62,
-     "y": 6
+     "x": 58,
+     "y": 5
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Đêm anh Khơi mất tích, tù và cũng kêu trễ bảy phút!",
-     "x": 60,
-     "y": 79
+     "text": "Đêm anh Khơi mất, con coi đồng hồ này. Tù và cũng trễ bảy phút!",
+     "x": 50,
+     "y": 83
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Ông thổi trễ rồi vặn chậm đồng hồ để giấu, phải không ông Đèn?",
-     "x": 60,
-     "y": 92
+     "x": 50,
+     "y": 95
     }
    ],
    "sfx": [],
@@ -469,7 +468,7 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Đêm đó ông ngủ quên bảy phút. Từ đó ông canh nước mà thổi, hết dám canh đồng hồ.",
+     "text": "Đêm đó ông ngủ quên, thổi trễ bảy phút. Ông sợ quá, vặn chậm đồng hồ để giấu.",
      "x": 50,
      "y": 6
     },
@@ -518,7 +517,13 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "14"
+   "image": "14",
+   "ne": [
+    4,
+    14,
+    52,
+    58
+   ]
   },
   {
    "id": "ch09-p15",
@@ -542,16 +547,16 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Ông nói dối! Ông cố ý thổi trễ cho anh Khơi kẹt lại!",
+     "text": "Ông nói dối! Anh Khơi còn sống!",
      "x": 50,
-     "y": 7
+     "y": 6
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Rồi giữ anh Khơi dưới đáy biển luôn. Ảnh còn sống!",
-     "x": 66,
-     "y": 88
+     "text": "Ông cố ý thổi trễ, giữ ảnh lại dưới đáy biển luôn!",
+     "x": 42,
+     "y": 93
     }
    ],
    "sfx": [],
@@ -670,7 +675,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Biển cạn được là nhờ họ đẩy một bánh xe khổng lồ dưới đó!",
+     "text": "Dưới đó có bánh xe khổng lồ. Nghe tù và là tụi ảnh đẩy, biển mới cạn!",
      "x": 50,
      "y": 6
     },
@@ -809,15 +814,15 @@
      "who": "tuluoi",
      "type": "say",
      "text": "Tui tin con Hến…",
-     "x": 48,
+     "x": 40,
      "y": 6
     },
     {
      "who": "tuluoi",
      "type": "say",
      "text": "Mà không xuống biển thì mùa đông ăn gì?",
-     "x": 48,
-     "y": 92
+     "x": 50,
+     "y": 93
     }
    ],
    "sfx": [],
@@ -842,7 +847,13 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "23"
+   "image": "23",
+   "ne": [
+    2,
+    8,
+    24,
+    20
+   ]
   },
   {
    "id": "ch09-p24",
@@ -866,7 +877,7 @@
     {
      "who": "all",
      "type": "say",
-     "text": "Thôi chị ơi! Làm lớn chuyện rồi mùa đông lấy gì ăn?",
+     "text": "Thôi chị ơi! Thằng nhỏ còn sống là mừng rồi. Nói nữa chi…",
      "x": 70,
      "y": 14
     }
@@ -932,14 +943,14 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Phải có tiếng tù và, người dưới đáy mới đẩy cho biển cạn.",
+     "text": "Tụi ảnh nghe tù và mới đẩy. Không ai đẩy thì biển khỏi cạn.",
      "x": 50,
      "y": 4
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Vậy mình đập bể tù và. Biển khỏi cạn, khỏi ai xuống!",
+     "text": "Vậy mình đập bể tù và. Khỏi ai phải xuống!",
      "x": 50,
      "y": 15
     }

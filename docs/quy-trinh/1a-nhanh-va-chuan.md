@@ -73,7 +73,8 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Khung hai người tốn 5,9 bản, khung một người 4,2. Hai người đứng yên nói chuyện thì tách thành hai khung một người.
 - Mặt già là chỗ máy hay trượt sang giống người thật. Dùng khung nửa người, đừng cận mặt.
 - Mỗi nhân vật có **góc hay hỏng**. Ông Đèn cứ nhìn ngang là ra mũi to với hai chùm tóc như cánh, thử bao nhiêu hạt cũng vậy. Ở cửa 3 vẽ thử cả chính diện, ba phần tư và nhìn ngang; góc nào hỏng thì khai luật cấm trong `world.json → anime.soat`.
-- Khung đẹp mà sai mỗi cái mặt thì thay đầu bằng klein với hai ảnh: khung đó và tờ mẫu chân dung. Một lượt là xong, rẻ hơn vẽ lại cả khung.
+- Khung đẹp mà sai mỗi cái mặt thì thay đầu bằng klein với hai ảnh: khung đó và tờ mẫu chân dung. Một lượt là xong, rẻ hơn vẽ lại cả khung. Vẽ xong chương thì gom hết mặt lệch vào một lượt chạy, đừng vá từng khung.
+- Đồng hồ trong tranh phải theo bảng giờ, kể cả chỗ cố ý lệch. Truyện nói đồng hồ tháp chậm bảy phút thì khung có cả hai đồng hồ phải lệch đúng bảy phút (9:01).
 - Cảnh đêm thì soát ánh sáng riêng một lượt: nắng lọt vào cửa sổ, trời xanh sau lưng là lỗi hay sót nhất.
 - Sửa một chỗ thì dùng klein với hai ảnh mẫu, xem `3a-mau-prompt.md` mục 5.
 
@@ -104,6 +105,8 @@ The girl pulls the boy toward a {@xuong-tep}.
 | Mọi khung của một người | `$PY $X/gom.py <id>` |
 | Đếm công vẽ, tìm chương và khung tốn nhất | `python3 $X/dem-ve.py [1-14]` |
 | Mọi khuôn mặt lớn | `$PY $X/bang_mat.py 1-3` |
+| **Sửa một chỗ trong tranh**: cắt ô, giao klein, dán lại đúng chỗ đúng màu | `$PY $X/sua_khung.py giao …` rồi `dan …` (cách gọi ở đầu file) |
+| Lấy trọn bản klein mà giữ màu tranh gốc | `$PY $X/khop_mau.py goc.png klein.png ra.png "x0,y0,x1,y1"` |
 | In lời, sửa lời | `python3 $X/loi.py 3`, `sua_loi.py` (cách gọi ở đầu file) |
 | Chụp khung có bóng thoại cỡ điện thoại | `XAY=1 node $X/chup-khung.mjs <thư mục> "3:05,08"` |
 | Dò bóng thoại tràn | `node tools/ve-anh/soat-bong.mjs 3` |
