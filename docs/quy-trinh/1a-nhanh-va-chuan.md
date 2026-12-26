@@ -1,0 +1,105 @@
+# 1a. Làm truyện nhanh và chuẩn
+
+Đọc khi: sắp làm một truyện mới, đọc trước cả `1-truyen-moi.md`. File đó nói **làm gì**, trang này nói **chốt gì trước** để khỏi làm lại.
+
+Rút từ Chạy Trước Biển (14 chương, vẽ bằng máy Mac, 12/2026). Số liệu của chương 1 tới 11, sẽ chốt lại khi xong chương 14.
+
+## 1. Tiền công đã mất ở đâu
+
+306 khung tốn 1.309 bản vẽ, trung bình 4,3 bản một khung, cộng gần 200 lượt sửa bằng klein. Có khung 22 bản. Chương 4 chấm 7 lượt.
+
+| Chốt muộn cái gì | Hậu quả | Lần sau |
+| --- | --- | --- |
+| **Lời tả gốc của nhân vật** không khớp tờ mẫu. Ông Đèn ghi "mũi to đỏ, má nhăn" trong khi tờ mẫu mũi nhỏ, má phẳng | Khung có ông tốn 6,5 bản, khung không có ông 4,0. Vá mặt từng khung suốt mười chương | Cửa 3: vẽ thử ba dáng **chỉ bằng lời**, đặt cạnh tờ mẫu |
+| **Nét vẽ**: đổi vì "dị dị", rồi "giảm texture", rồi "chói" | Vẽ lại từ chương 1 | Cửa 2: khoá nét, độ sáng, độ mịn trên năm khung thật |
+| **Đồ vật dùng lại** tả mỗi khung một câu: buồm, vỏ tù và, đồng hồ, đèn, bánh xe | Mỗi chương một kiểu, phải dán tay hàng chục khung | Cửa 4: thẻ `{@tên}`, một câu cho cả truyện |
+| **Trạng thái sau biến cố**: bùn, ướt, khăn rách, giờ trên đồng hồ | Vừa lún bùn tới bụng, khung sau áo sạch | Cửa 5: bảng trạng thái viết trước lời tả |
+| **Logic cả truyện** soát sau khi đã vẽ | 41 điểm phải sửa, kéo theo khung vẽ lại | Cửa 1 và 5: người lạ đọc liền mạch khi còn là chữ |
+| **Lời thoại** chỉ được người lạ đọc khi tranh đã xong | Lượt nào cũng có năm tới mười câu phải viết lại | Cửa 5: đọc thử bản chữ kèm lời tả tranh |
+
+Điều chung: lỗi nằm ở **đầu nguồn** mà tôi đi sửa ở cuối nguồn. Cùng một lỗi hiện ở khung thứ ba thì dừng, tìm dòng gốc sinh ra nó.
+
+## 2. Bảy cửa, qua cửa này mới mở cửa sau
+
+| Cửa | Làm gì | Qua cửa khi |
+| --- | --- | --- |
+| 1. Cốt truyện | Dàn ý cả truyện, cú lật, luật thế giới, bảng "ai biết gì từ chương nào", bảng giờ của các đêm chính | Một người lạ đọc liền dàn ý, kể lại đúng, không hỏi "sao họ không làm cách khác" |
+| 2. Nét vẽ | Bốn kiểu nét trên **chính nhân vật của truyện**, gửi chủ dự án chọn. Sau đó vẽ năm khung thật: cận mặt, hai người, đêm, trong nhà, đám đông | Chủ dự án gật với năm khung đó. Ghi nét, độ sáng (`sang.py`) vào `world.json` rồi **khoá** |
+| 3. Nhân vật | Tờ mẫu từ 9,5 điểm. Viết lời gốc `bible.json` từ tờ mẫu. Vẽ mỗi người ba dáng chỉ bằng lời | Che tên vẫn nhận ra. Mũi, tuổi, tóc, áo khớp tờ mẫu. Lệch thì sửa **lời gốc**, chưa vẽ khung nào vội |
+| 4. Đồ vật, nơi chốn | Liệt kê mọi thứ hiện từ hai khung trở lên. Mỗi thứ một câu có đủ hình, chất liệu, màu, khai trong `anime.vat` | Vẽ thử ba đồ khó nhất, mỗi đồ hai lần, hai lần giống nhau |
+| 5. Lời và lời tả | Viết thoại, lời tả **cả truyện**, kèm bảng trạng thái và bảng giờ. Chạy `soat-prompt.py`. Người lạ đọc bản chữ (`doc-chu.py`) | Dễ hiểu từ 8, kể lại đúng, `soat-prompt.py` sạch |
+| 6. Vẽ | Ba khung khó nhất trước. Đạt thì vẽ cả chương, khung khó hai hạt. Rồi `gom.py`, `bang_mat.py`, `soat-mach.py` | Mọi khung đã xem ở cỡ điện thoại |
+| 7. Chấm, đăng | Người lạ đọc và giám khảo tranh. Sửa đúng chỗ bị chỉ | Điểm đạt `5-cham-diem.md`. Tối đa ba lượt rồi đăng, ghi điểm thật |
+
+Cửa 1 tới 5 chỉ tốn chữ. Từ cửa 6 mới tốn giờ máy hoặc credit. Vẽ trước rồi sửa truyện là đường chậm nhất.
+
+## 3. Mức nhắm cho truyện sau
+
+| | Chạy Trước Biển | Nhắm |
+| --- | --- | --- |
+| Bản vẽ một khung | 4,3 | dưới 2,5 |
+| Lượt chấm một chương | 2 tới 7 | tối đa 2 |
+| Khung sửa vì lệch nhân vật | hàng chục | dưới 2 mỗi chương |
+| Câu phải viết lại sau khi vẽ | 5 tới 10 mỗi lượt | dưới 3 mỗi chương |
+
+Xong chương 1 thì so với bảng này. Vượt mức là có thứ chưa chốt, quay lại cửa 2 tới 5, đừng vẽ tiếp chương 2.
+
+## 4. Thẻ cố định trong lời tả
+
+```
+1girl, 1boy, orange scarf, standing, full body, night, starry sky, {@day-bien}.
+The girl: {hen.ca}, {@dong-ho}, shouting, wide open mouth.
+The boy: {tep.ca}, scared, wide eyes, sweat.
+The girl pulls the boy toward a {@xuong-tep}.
+```
+
+- `{hen}` là mặt, `{hen.nua}` thêm áo cho khung nửa người, `{hen.ca}` cả bộ cho khung thấy chân. Khai ở `bible.json → anime.do`. Đổi áo giữa truyện thì thêm một bộ có tên riêng, ví dụ `do.bun` cho lúc lấm bùn.
+- `{@xuong-tep}` là đồ vật, khai ở `world.json → anime.vat`.
+- Sửa một chỗ là mọi khung đổi theo. Ghi thẻ chưa khai thì `ra-hang.py` dừng và báo tên thẻ.
+- Xem thẻ mở ra chữ gì: `python3 tools/ve-anh/xuong/mo_the.py "{hen.ca}, {@dong-ho}"`.
+
+## 5. Bài học từng khâu
+
+**Lời thoại**
+- Cho người lạ đọc bản chữ trước khi vẽ (`doc-chu.py`). Thử với chương 12 tới 14: một lượt đọc, chưa tới hai phút, bắt được 12 câu khó và một lỗi lớn (Út Lượm vừa được má ôm mà chương sau lại ở khác xuồng). Sửa hết bằng chữ, chưa tốn bản vẽ nào.
+- Lời dặn, món đồ, câu hẹn đã gieo thì phải trả. Ông Đèn dặn "nhớ ăn sáng" mà không ai nhắn lại là người đọc hụt. Lập danh sách thứ đã gieo ở mỗi chương, dò lại ở chương cuối.
+- Người đọc lạ vấp nhiều nhất ở câu kể mẹo hay kỹ thuật ("căng buồm sớm một nhịp", "đi lùi cho khỏi lộ dấu"). Nói thẳng kết quả trước, cách làm sau.
+- Khung không lời giữa hai cảnh căng dễ bị hiểu là thiếu. Thêm một câu dẫn ngắn (8:07).
+- Lời phải khớp thứ đang thấy: nói "lật xuồng" thì xuồng phải nghiêng, nói "cái chén" thì đừng vẽ cái ly.
+- Lời dẫn đừng hẹp hơn tranh. Câu "khăn vừa đủ quấn cổ" làm mười khung sau thành sai.
+
+**Tranh**
+- Mỗi khung người đọc chỉ nhìn một hai giây: hành động phải đọc được từ xa. Cắt khăn mà chỉ thấy bàn tay thì không ai hiểu.
+- Khung hai người tốn 5,9 bản, khung một người 4,2. Hai người đứng yên nói chuyện thì tách thành hai khung một người.
+- Mặt già là chỗ máy hay trượt sang giống người thật. Dùng khung nửa người, đừng cận mặt.
+- Sửa một chỗ thì dùng klein với hai ảnh mẫu, xem `3a-mau-prompt.md` mục 5.
+
+**Chấm**
+- Tự soát trước: soát mạch, gom nhân vật, bảng mặt, dò bóng thoại. Người chấm chỉ nên gặp lỗi về cảm xúc và mạch truyện.
+- Hai người chấm cùng một bản lệch nhau nửa tới một điểm. Sửa theo **câu họ chỉ ra**, đừng chạy theo con số.
+- Mô tả tranh cho giám khảo (`ghep.json`) phải đúng tranh hiện tại, không thì bị trừ oan.
+
+**Máy và thời gian**
+- Máy vẽ chương này thì viết và soát lời tả chương sau. Hàng vẽ không bao giờ được trống.
+- Khung khó xếp hai, ba hạt ngay từ đầu, rẻ hơn quay lại vẽ thêm.
+- Khung đã sửa tay thì cất bản gốc, viết script chạy lại được. Dựng lại chương là mất hết vết sửa tay.
+- Xong chương nào đăng chương đó bằng một lệnh.
+
+## 6. Bộ công cụ dùng lại cho mọi truyện
+
+`X=tools/ve-anh/xuong`, `PY=.may-ve/venv/bin/python`, thêm `TRUYEN=<slug>` ở đầu lệnh.
+
+| Lúc | Lệnh |
+| --- | --- |
+| Soát lời tả | `python3 $X/soat-prompt.py 3` |
+| Người lạ đọc bản chữ, trước khi vẽ | `python3 tools/ve-anh/doc-chu.py 1 2 3` rồi giao agent mới |
+| Bỏ vào hàng vẽ | `python3 $X/ra-hang.py 3 05=22,33` |
+| Bảng ảnh để chọn | `$PY $X/to_anh.py ra.jpg 5 700 <ảnh…>` |
+| Phóng to có thước | `$PY $X/xem_goc.py ra.jpg 800 anh.png:0,0,400,400` |
+| Cả chương cỡ lớn | `zsh $X/soi.sh 03` |
+| Mọi khung của một người | `$PY $X/gom.py <id>` |
+| Mọi khuôn mặt lớn | `$PY $X/bang_mat.py 1-3` |
+| In lời, sửa lời | `python3 $X/loi.py 3`, `sua_loi.py` (cách gọi ở đầu file) |
+| Chụp khung có bóng thoại cỡ điện thoại | `XAY=1 node $X/chup-khung.mjs <thư mục> "3:05,08"` |
+| Dò bóng thoại tràn | `node tools/ve-anh/soat-bong.mjs 3` |
+| Đăng | `zsh tools/ve-anh/len.sh "lời ghi" deploy` |

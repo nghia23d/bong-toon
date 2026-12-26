@@ -24,14 +24,14 @@ The girl pulls the boy forward by his wrist.
 
 - Chữ tả nét, mặt và tóc nhân vật tự chèn từ `world.json` và `bible.json`. Trong lời tả chỉ ghi `{hen}`, đừng tả lại mặt.
 - Cùng một lỗi mặt lặp ở nhiều khung thì **đọc lời tả gốc trong `bible.json` trước**, đừng vá từng khung. Ông Đèn mũi to suốt mười chương vì lời gốc ghi `big round red nose, plump wrinkled cheeks`. Lời gốc phải tả đúng tờ mẫu `portrait.png`, sửa xong thay luôn trong các việc đang chờ ở hàng vẽ.
+- Áo quần và đồ vật dùng **thẻ cố định**: `{hen.nua}`, `{hen.ca}`, `{@xuong-tep}`, cách khai ở `1a-nhanh-va-chuan.md` mục 4. Đừng chép tay: bỏ sót chữ nào là máy tự chế chữ đó.
 - Một khung một hành động. Tối đa ba người thấy mặt, ba món đồ.
-- Áo quần chép y nguyên giữa các khung. Bỏ chữ nào là máy tự chế chữ đó.
 
 ## 2. Trước khi viết khung đầu tiên của truyện mới
 
 1. Mỗi nhân vật khác nhau ở **ba thứ nhìn xa vẫn thấy**: kiểu tóc, màu áo, một món đeo. Màu áo hai người hay đi cùng nhau phải khác hẳn.
 2. Áo quần đơn giản, ít lớp, không hoa văn. Mỗi nhân vật một bộ cho cả truyện.
-3. Món nào quay lại nhiều lần (đèn, đồng hồ, thuyền, búa, nhà) thì viết **một cụm chữ cố định**, ghi vào `world.json → anime.soat`, và cắt sẵn một hình mẫu để dán.
+3. Món nào quay lại nhiều lần (đèn, đồng hồ, thuyền, búa, nhà) thì viết **một cụm chữ cố định**, khai vào `world.json → anime.vat` để gọi bằng `{@tên}`, thêm luật soát ở `anime.soat`, và cắt sẵn một hình mẫu để dán.
 4. Vật khổng lồ hoặc manh mối của cốt truyện thì chốt **một bản vẽ gốc**, các khung sau cắt người dán vào bản đó.
 5. Vật lớn chỉ xuất hiện vài khung (mỏ neo, cây cầu, chiếc xe) vẫn phải ghi **màu và chất liệu**: `huge rusty dark brown iron anchor`. Thiếu màu thì ba khung ra ba màu.
 6. Người phụ có mặt từ hai khung trở lên cũng phải có **màu áo cố định** trong `bible.json`. Bác Nhơn hiện ba khung mà áo từ xanh két thành tím (7:13, 7:14).

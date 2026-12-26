@@ -10,7 +10,7 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 
 | Việc | Đọc | Sửa ở | Lệnh |
 | --- | --- | --- | --- |
-| Làm **truyện mới** | `quy-trinh/1-truyen-moi.md` (nhân vật đẹp, chấm đạt 9,5 rồi mới viết) → một gói trong `the-loai/` → `quy-trinh/2-kich-ban.md` | `docs/truyen/<slug>.md`, `truyen/<slug>/` | theo file 1 |
+| Làm **truyện mới** | `quy-trinh/1a-nhanh-va-chuan.md` (bảy cửa, chốt gì trước để khỏi làm lại) → `quy-trinh/1-truyen-moi.md` (nhân vật đẹp, chấm đạt 9,5 rồi mới viết) → một gói trong `the-loai/` → `quy-trinh/2-kich-ban.md` | `docs/truyen/<slug>.md`, `truyen/<slug>/` | theo file 1 |
 | Viết **chương mới** cho truyện đang có | `docs/truyen/<slug>.md`, `<truyện>/story/outline.md` → `quy-trinh/2-kich-ban.md` | `<truyện>/chapters/chXX/script.json` | `npm run check`, rồi lần lượt các dòng Chấm, Vẽ, Người lạ đọc thử, Đăng thêm chương bên dưới |
 | Sửa **lời thoại, vị trí bong bóng, kịch bản** | `docs/truyen/<slug>.md` → `quy-trinh/2-kich-ban.md` | `<truyện>/chapters/chXX/script.json` (`text`, `x`, `y` tính theo % khung) | `npm run check`, xem bằng `npm run dev`, commit, `npm run deploy` |
 | **Vẽ, vẽ lại** khung bằng Codex | `quy-trinh/3-ve-anh.md` phần A | `<truyện>/chapters/`, `characters/` | `CHI=<slug> XEM=0 DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` |
@@ -20,7 +20,9 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 | **Soát mạch**: bùn, ướt, rách, đồ đã mất có giữ đúng qua các khung không (trước khi chấm) | `quy-trinh/5-cham-diem.md` mục SOÁT MẠCH | `ta-anh.json` hoặc `script.json` | `TRUYEN=<slug> .may-ve/venv/bin/python tools/ve-anh/xuong/soat-mach.py <chương…>` |
 | **Gom theo nhân vật**: mọi khung có một người đứng cạnh nhau, soi áo, tóc, giày, dây chuyền có lệch không | `quy-trinh/3a-mau-prompt.md` mục 6 | `ta-anh.json` | `TRUYEN=<slug> .may-ve/venv/bin/python tools/ve-anh/xuong/gom.py <id nhân vật> [chương từ-đến]` |
 | **Bảng mặt lớn**: soi thứ nhỏ trên mặt (bông tai, sẹo, băng dán, tàn nhang, màu mắt) của cả truyện trong vài tấm | `quy-trinh/3a-mau-prompt.md` mục 6 | | `TRUYEN=<slug> .may-ve/venv/bin/python tools/ve-anh/xuong/bang_mat.py [chương từ-đến]` |
+| **Công cụ xem tranh, sửa lời, đăng web** dùng cho mọi truyện | `quy-trinh/1a-nhanh-va-chuan.md` mục 6 | | bảng lệnh ở mục đó |
 | **Dò bóng thoại hỏng**: chữ tràn mép, hai bóng đè nhau, đo trên trang thật ở ba cỡ màn hình | `quy-trinh/5-cham-diem.md` | | `TRUYEN=<slug> node tools/ve-anh/soat-bong.mjs [chương…]` |
+| **Người lạ đọc bản chữ** trước khi vẽ (thoại cạnh lời tả tranh) | `quy-trinh/1a-nhanh-va-chuan.md` cửa 5 | `script.json`, `ta-anh.json` | `TRUYEN=<slug> python3 tools/ve-anh/doc-chu.py <chương…>` |
 | **Người lạ đọc thử** một chương (bắt buộc trước khi đăng) | `quy-trinh/5-cham-diem.md` mục ĐỌC THỬ | `<truyện>/story/da-ke.json` | `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs <chương>` |
 | **Đăng thêm chương** của truyện đang ra | thẻ truyện, `quy-trinh/5-cham-diem.md` | `ra` và `updated` trong `src/data/<slug>.json`; đủ chương thì bỏ `ra`, `status` thành "Trọn bộ" | `TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs`, `npm run build`, commit, push, `npm run deploy` |
 | **Giao diện web**, ẩn / hiện truyện, chống copy | `quy-trinh/4-web.md` | `src/` | `npm run build`, `npm run deploy` |
@@ -47,7 +49,7 @@ Số khung còn thiếu của mọi truyện: `node tools/ve-anh/con-thieu.mjs`.
 ```
 AGENTS.md, CLAUDE.md     Luật cứng cho AI (CLAUDE.md chỉ nạp AGENTS.md).
 docs/
-  quy-trinh/             Cách làm chung cho mọi truyện: 0 phân vai, 1 truyện mới, 2 kịch bản, 3 vẽ ảnh, 3a mẫu prompt, 3b vẽ cả chương bằng Anima, 4 web, 5 chấm điểm.
+  quy-trinh/             Cách làm chung cho mọi truyện: 0 phân vai, 1a nhanh và chuẩn (đọc trước), 1 truyện mới, 2 kịch bản, 3 vẽ ảnh, 3a mẫu prompt, 3b vẽ cả chương bằng Anima, 4 web, 5 chấm điểm.
   the-loai/              Gói văn phong + nét vẽ. Mỗi truyện chọn một gói.
   truyen/<slug>.md       Thẻ truyện: tóm tắt, nhân vật, thuật ngữ, luật, việc còn dở.
   y-tuong/               Ý tưởng truyện chưa làm.

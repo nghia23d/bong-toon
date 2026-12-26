@@ -386,7 +386,32 @@
     "co": "lighthouse|\\bisland\\b|\\bshore\\b|\\bcliff\\b",
     "thieu": "seabed|dry|day\\b|daylight|noon|morning|sunset|dawn|\\bsea\\b|courtyard|rooftop|indoors",
     "nhac": "ban đêm biển đang cạn mà nhắc tháp, đảo, bờ là máy tự vẽ biển đầy nước: thêm 'dry dark brown seabed reaching to the horizon' (đêm nào nước chưa rút thì bỏ qua)"
+   },
+   {
+    "co": "stone wheel|capstan|stone pillar[^.]{0,40}(crack|wheel)",
+    "nhac": "bánh xe lớn là 'huge dark round wooden wheel' với một vết nứt xanh sáng, không phải bánh xe đá hay cột đá"
+   },
+   {
+    "co": "\\{den[^.]*raincoat[^.]*belt",
+    "nhac": "áo mưa ông Đèn không thắt lưng: bỏ 'belt'"
+   },
+   {
+    "co": "^(?=.*(extreme close-up|face focus)).*\\{den",
+    "nhac": "cận mặt ông Đèn ra mặt già giống người thật: dùng 'upper body, front view'"
    }
-  ]
+  ],
+  "vat": {
+   "den-bao": "round black hurricane lantern with a glass globe",
+   "den-nha": "old oil lamp with a round brass base and a tall clear glass chimney with a small warm flame",
+   "dong-ho": "old round silver wristwatch with white dial and brown leather strap",
+   "xuong-tep": "small open wooden sailboat with one plain cream canvas triangular sail with one small square orange patch",
+   "thuyen-kinh": "large open wooden sailboat with one tall mast and one huge plain dark navy triangular sail",
+   "banh-xe": "huge dark round wooden wheel with long wooden push bars",
+   "cua-da": "massive round stone gate glowing blue inside a wide ring of stone bricks",
+   "day-bien": "dried seabed, dark brown matte soft mud ground reaching to the horizon",
+   "thap-xa": "one tiny white round lighthouse tower on a small dark island on the horizon",
+   "dan-lang": "adult villagers in plain loose collarless cotton shirts and conical straw hats",
+   "bua": "plain wooden mallet with a thick round log head"
+  }
  }
 }

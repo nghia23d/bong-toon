@@ -2,7 +2,7 @@
 
 Đọc khi: vẽ hay vẽ lại một chương Chạy Trước Biển, hoặc truyện mới vẽ bằng Anima. Cách cài, luật nét, hàng vẽ nền: `3-ve-anh.md` phần B.
 
-**Nguồn sự thật của tranh là `truyen/<slug>/ta-anh.json`**, khoá `"<chương>:<khung>"`, mỗi khung một lời tả tiếng Anh. `{hen}`, `{hen-lon}`, `{den}`… tự thay bằng trường `anime` (`dau`, `rieng`) trong `characters/<id>/bible.json`. Khung nào sửa tay sau khi vẽ thì tả lại hình cuối cùng trong `ghep.json`, không thì người chấm tranh so với lời tả cũ và trừ oan.
+**Nguồn sự thật của tranh là `truyen/<slug>/ta-anh.json`**, khoá `"<chương>:<khung>"`, mỗi khung một lời tả tiếng Anh. `{hen}`, `{hen-lon}`, `{den}`… tự thay bằng trường `anime` (`dau`, `rieng`) trong `characters/<id>/bible.json`. Áo quần, đồ vật cố định dùng `{hen.ca}`, `{@xuong-tep}` (`1a-nhanh-va-chuan.md` mục 4). Khung nào sửa tay sau khi vẽ thì tả lại hình cuối cùng trong `ghep.json`, không thì người chấm tranh so với lời tả cũ và trừ oan.
 
 ## Một chương, từng bước
 

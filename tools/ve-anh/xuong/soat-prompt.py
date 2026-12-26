@@ -31,7 +31,9 @@ def soat(t,luat,ten=()):
 if __name__=='__main__':
     T=json.load(open(D+'ta-anh.json')); luat=CHUNG+json.load(open(D+'world.json')).get('anime',{}).get('soat',[]); n=0
     ten=[json.load(open(f'{D}characters/{i}/bible.json')).get('name','') for i in os.listdir(D+'characters') if os.path.exists(f'{D}characters/{i}/bible.json')]; ten=[x.split()[-1] for x in ten if x]
+    sys.path.insert(0,B+'tools/ve-anh/xuong'); from mo_the import do_vat,nap; the=nap(TR)
     for k,t in T.items():
+        t=do_vat(t,*the)
         if sys.argv[1:] and not (k in sys.argv[1:] or k.split(':')[0] in sys.argv[1:]): continue
         for m in soat(t,luat,ten): n+=1; print(f'{k}  {m}')
     print('✓ lời tả sạch' if not n else f'{n} chỗ cần xem'); sys.exit(1 if n else 0)

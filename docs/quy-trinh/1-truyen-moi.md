@@ -1,6 +1,6 @@
 # 1. Làm truyện mới
 
-Đọc khi: bắt đầu một truyện từ con số 0.
+Đọc khi: bắt đầu một truyện từ con số 0. Đọc `1a-nhanh-va-chuan.md` trước: bảy cửa phải qua, kèm lý do.
 
 **Mọi file của truyện mới nằm trong `truyen/<slug>/`.** Bộ file ở gốc repo là của Gió Ngược, ghi vào đó là đè mất.
 
