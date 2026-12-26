@@ -12,7 +12,7 @@ Bằng chứng là chốt trước có tác dụng:
 
 | | Chương 4 | Chương 11 | Chương 12 | Chương 13 | Chương 14 |
 | --- | --- | --- | --- | --- | --- |
-| Bản vẽ một khung | 4,1 | 5,6 | 2,4 | 1,5 | 1,6 |
+| Bản vẽ một khung | 4,1 | 5,6 | 2,4 | 1,5 | 1,7 |
 | Lượt chấm | 7 | 3 | 2 | 1 | 1 |
 
 Ba chương cuối khác các chương trước ở ba việc, đều làm **trước khi vẽ**: người lạ đọc bản chữ, đọc lại từng lời tả rồi chạy `soat-prompt.py`, dùng thẻ cố định cho người và đồ vật. Chương 13 lên web một tiếng sau chương 12, dù máy vẫn vẽ chen việc khác.
@@ -46,7 +46,7 @@ Cửa 1 tới 5 chỉ tốn chữ. Từ cửa 6 mới tốn giờ máy hoặc cr
 
 | | Chạy Trước Biển | Nhắm |
 | --- | --- | --- |
-| Bản vẽ một khung | 4,1 | dưới 1,5, mức của hai chương cuối |
+| Bản vẽ một khung | 4,1 | dưới 1,5; hai chương cuối là 1,5 và 1,7 |
 | Lượt chấm một chương | 1 tới 7 | 1, sửa xong đăng luôn |
 | Khung sửa vì lệch nhân vật | hàng chục | dưới 2 mỗi chương |
 | Câu phải viết lại sau khi vẽ | 5 tới 10 mỗi lượt | dưới 3 mỗi chương |
