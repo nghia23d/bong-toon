@@ -34,7 +34,8 @@ def dan(tm, ten, hat, ra, *os_):
     b = cv2.resize(cv2.imread(f'{tm}/{ten}-km.png'), (w, h), interpolation=cv2.INTER_AREA).astype(np.float32)
     goc = cv2.imread(ra if os.path.exists(ra) else d['tranh']); H, W = goc.shape[:2]; m = np.zeros((h, w), np.float32)
     for a0, b0, a1, b1 in O: m[b0:b1, a0:a1] = 1
-    r = 14; q = cv2.copyMakeBorder(m, r * 3, r * 3, r * 3, r * 3, cv2.BORDER_REPLICATE)          # mép tranh thì không làm mờ, mép trong thì tan dần
+    r = max(3, min(14, min(min(o[2] - o[0], o[3] - o[1]) for o in O) // 8))     # ô nhỏ (đồng hồ, cúc áo) thì mép tan hẹp, không là mất luôn chi tiết
+    q = cv2.copyMakeBorder(m, r * 3, r * 3, r * 3, r * 3, cv2.BORDER_REPLICATE)          # mép tranh thì không làm mờ, mép trong thì tan dần
     for s, c in ((np.s_[:r * 3], y0), (np.s_[-r * 3:], H - y1)):
         if c: q[s] = 0
     for s, c in ((np.s_[:, :r * 3], x0), (np.s_[:, -r * 3:], W - x1)):

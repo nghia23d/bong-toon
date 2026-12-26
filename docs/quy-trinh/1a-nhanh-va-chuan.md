@@ -66,10 +66,15 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Người đọc lạ vấp nhiều nhất ở câu kể mẹo hay kỹ thuật ("căng buồm sớm một nhịp", "đi lùi cho khỏi lộ dấu"). Nói thẳng kết quả trước, cách làm sau.
 - Khung không lời giữa hai cảnh căng dễ bị hiểu là thiếu. Thêm một câu dẫn ngắn (8:07).
 - Lời phải khớp thứ đang thấy: nói "lật xuồng" thì xuồng phải nghiêng, nói "cái chén" thì đừng vẽ cái ly.
+- Nhân vật buộc tội ai thì đưa bằng chứng trước, buộc tội sau. Người đọc phải thấy lá thư, cái đồng hồ rồi mới nghe câu "ông nói dối".
+- Luật thế giới dùng ở cao trào (tù và kêu, người đẩy bánh xe, biển mới cạn) thì nói gọn một câu ngay trước lúc dùng, dù chương trước đã kể.
 - Lời dẫn đừng hẹp hơn tranh. Câu "khăn vừa đủ quấn cổ" làm mười khung sau thành sai.
 
 **Tranh**
 - Mỗi khung người đọc chỉ nhìn một hai giây: hành động phải đọc được từ xa. Cắt khăn mà chỉ thấy bàn tay thì không ai hiểu.
+- **Cảnh chứng minh** (bóng cột chạm vạch, đồng hồ chậm) phải thấy trọn cơ chế trong một khung: cây cột, vạch sơn chạy từ chân cột, cái bóng. Hai khung trước và sau dùng cùng một góc máy, chỉ khác đúng thứ cần so. Cắt sát còn hai dải màu trên nền gạch thì ba người lạ đều không hiểu.
+- Đồ đang dùng phải thấy nó dính vào đâu. Ông Đèn thổi cái kèn rời thì không ai biết đó là tù và gắn trên vỏ ốc.
+- Trời ngoài cửa sổ, ngoài khung cửa cũng là một phần của giờ trong truyện. Kho muối lúc nửa đêm mà sau cửa sáng trưng là sai.
 - Khung hai người tốn 5,9 bản, khung một người 4,2. Hai người đứng yên nói chuyện thì tách thành hai khung một người.
 - Mặt già là chỗ máy hay trượt sang giống người thật. Dùng khung nửa người, đừng cận mặt.
 - Mỗi nhân vật có **góc hay hỏng**. Ông Đèn cứ nhìn ngang là ra mũi to với hai chùm tóc như cánh, thử bao nhiêu hạt cũng vậy. Ở cửa 3 vẽ thử cả chính diện, ba phần tư và nhìn ngang; góc nào hỏng thì khai luật cấm trong `world.json → anime.soat`.
