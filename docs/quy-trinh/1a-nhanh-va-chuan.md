@@ -25,7 +25,7 @@ Rút từ Chạy Trước Biển (14 chương, vẽ bằng máy Mac, 12/2026). S
 | --- | --- | --- |
 | 1. Cốt truyện | Dàn ý cả truyện, cú lật, luật thế giới, bảng "ai biết gì từ chương nào", bảng giờ của các đêm chính | Một người lạ đọc liền dàn ý, kể lại đúng, không hỏi "sao họ không làm cách khác" |
 | 2. Nét vẽ | Bốn kiểu nét trên **chính nhân vật của truyện**, gửi chủ dự án chọn. Sau đó vẽ năm khung thật: cận mặt, hai người, đêm, trong nhà, đám đông | Chủ dự án gật với năm khung đó. Ghi nét, độ sáng (`sang.py`) vào `world.json` rồi **khoá** |
-| 3. Nhân vật | Tờ mẫu từ 9,5 điểm. Viết lời gốc `bible.json` từ tờ mẫu. Vẽ mỗi người ba dáng chỉ bằng lời | Che tên vẫn nhận ra. Mũi, tuổi, tóc, áo khớp tờ mẫu. Lệch thì sửa **lời gốc**, chưa vẽ khung nào vội |
+| 3. Nhân vật | Tờ mẫu từ 9,5 điểm. Viết lời gốc `bible.json` từ tờ mẫu. Vẽ mỗi người ba góc (chính diện, ba phần tư, ngang) chỉ bằng lời | Che tên vẫn nhận ra. Mũi, tuổi, tóc, áo khớp tờ mẫu. Lệch thì sửa **lời gốc**, chưa vẽ khung nào vội |
 | 4. Đồ vật, nơi chốn | Liệt kê mọi thứ hiện từ hai khung trở lên. Mỗi thứ một câu có đủ hình, chất liệu, màu, khai trong `anime.vat` | Vẽ thử ba đồ khó nhất, mỗi đồ hai lần, hai lần giống nhau |
 | 5. Lời và lời tả | Viết thoại, lời tả **cả truyện**, kèm bảng trạng thái và bảng giờ. Chạy `soat-prompt.py`. Người lạ đọc bản chữ (`doc-chu.py`) | Dễ hiểu từ 8, kể lại đúng, `soat-prompt.py` sạch |
 | 6. Vẽ | Ba khung khó nhất trước. Đạt thì vẽ cả chương, khung khó hai hạt. Rồi `gom.py`, `bang_mat.py`, `soat-mach.py` | Mọi khung đã xem ở cỡ điện thoại |
@@ -72,6 +72,9 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Mỗi khung người đọc chỉ nhìn một hai giây: hành động phải đọc được từ xa. Cắt khăn mà chỉ thấy bàn tay thì không ai hiểu.
 - Khung hai người tốn 5,9 bản, khung một người 4,2. Hai người đứng yên nói chuyện thì tách thành hai khung một người.
 - Mặt già là chỗ máy hay trượt sang giống người thật. Dùng khung nửa người, đừng cận mặt.
+- Mỗi nhân vật có **góc hay hỏng**. Ông Đèn cứ nhìn ngang là ra mũi to với hai chùm tóc như cánh, thử bao nhiêu hạt cũng vậy. Ở cửa 3 vẽ thử cả chính diện, ba phần tư và nhìn ngang; góc nào hỏng thì khai luật cấm trong `world.json → anime.soat`.
+- Khung đẹp mà sai mỗi cái mặt thì thay đầu bằng klein với hai ảnh: khung đó và tờ mẫu chân dung. Một lượt là xong, rẻ hơn vẽ lại cả khung.
+- Cảnh đêm thì soát ánh sáng riêng một lượt: nắng lọt vào cửa sổ, trời xanh sau lưng là lỗi hay sót nhất.
 - Sửa một chỗ thì dùng klein với hai ảnh mẫu, xem `3a-mau-prompt.md` mục 5.
 
 **Chấm**
@@ -82,6 +85,7 @@ The girl pulls the boy toward a {@xuong-tep}.
 **Máy và thời gian**
 - Máy vẽ chương này thì viết và soát lời tả chương sau. Hàng vẽ không bao giờ được trống.
 - Khung khó xếp hai, ba hạt ngay từ đầu, rẻ hơn quay lại vẽ thêm.
+- Hàng vẽ thấy tên ảnh đã có là bỏ qua, không báo. Mỗi lượt sửa đặt một tên mới.
 - Khung đã sửa tay thì cất bản gốc, viết script chạy lại được. Dựng lại chương là mất hết vết sửa tay.
 - Xong chương nào đăng chương đó bằng một lệnh.
 
@@ -98,8 +102,10 @@ The girl pulls the boy toward a {@xuong-tep}.
 | Phóng to có thước | `$PY $X/xem_goc.py ra.jpg 800 anh.png:0,0,400,400` |
 | Cả chương cỡ lớn | `zsh $X/soi.sh 03` |
 | Mọi khung của một người | `$PY $X/gom.py <id>` |
+| Đếm công vẽ, tìm chương và khung tốn nhất | `python3 $X/dem-ve.py [1-14]` |
 | Mọi khuôn mặt lớn | `$PY $X/bang_mat.py 1-3` |
 | In lời, sửa lời | `python3 $X/loi.py 3`, `sua_loi.py` (cách gọi ở đầu file) |
 | Chụp khung có bóng thoại cỡ điện thoại | `XAY=1 node $X/chup-khung.mjs <thư mục> "3:05,08"` |
 | Dò bóng thoại tràn | `node tools/ve-anh/soat-bong.mjs 3` |
+| Dấu chìm né mặt (`len.sh` tự chạy; mặt nào sót thì thêm `"ne"` vào khung) | `$PY $X/ne_mat.py` |
 | Đăng | `zsh tools/ve-anh/len.sh "lời ghi" deploy` |

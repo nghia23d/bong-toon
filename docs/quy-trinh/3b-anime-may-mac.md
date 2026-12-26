@@ -111,7 +111,7 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 52. **Đồ vật manh mối** (đèn dầu nhà Hến) thì vẽ cảnh với mặt bàn trống rồi dán đúng một cây đèn đã cắt sẵn: `den_dau.dat(ảnh, x, y, cao)` trong `tools/ve-anh/xuong/den_dau.py`, hình gốc ở `truyen/chay-truoc-bien/props/den-dau.png`. Nhờ máy tả lại thì mỗi khung ra một cây khác.
 53. **Cảnh ban đêm trong nhà** phải ghi `night, dark interior, dark background`, kèm thứ ở phía sau (`dark stone brick wall background`, `dark wooden wall background`). Chỉ ghi `warm lamplight` là ra nền trắng như ban ngày.
 54. **Khăn cam của Hến** hay rớt ở khung hai người trở lên: thêm `orange scarf` vào nhóm thẻ đầu tiên (ngay sau `1girl, 1boy`) và tả Hến trước người kia.
-55. **Ông Đèn đứng cạnh người khác** dễ thành ông cao gầy, tóc xù: sau `{den}` thêm `bald forehead, short, chubby`. Đừng vẽ ông quay hẳn lưng khi khung không cần, vì mất râu là người đọc tưởng nhân vật khác; cho ông nghiêng mặt.
+55. **Ông Đèn đứng cạnh người khác** dễ thành ông cao gầy, tóc xù: sau `{den}` thêm `bald forehead, short, chubby`. Đừng vẽ ông quay hẳn lưng khi khung không cần, vì mất râu là người đọc tưởng nhân vật khác.
 56. **Chén mẻ, chén không:** `one small empty white ceramic cup without any food in it`. Chữ `bowl` luôn ra chén cơm hoặc chén cháo.
 57. **Hàng phao Vạch Đỏ:** phao rời nằm trên cát thì người đọc tưởng quả bóng. Nối dây giữa các phao và sơn một đai trắng (`ch08-va6.py`).
 58. **Khăn rách:** `short torn scarf` ra cái nơ. Ghi `thick dusty orange scarf wrapped around neck, frayed scarf edge`.
@@ -120,7 +120,7 @@ Khung phải vẽ lại: viết LỜI TẢ MỚI bằng tiếng Anh nếu lời 
 61. **Bóng cột, bóng người dùng làm manh mối** phải thẳng và rõ: vẽ nền trước, in bóng bằng code (nhân màu nền với tỉ lệ màu bóng).
 62. **Cửa sổ hải đăng** hay hiện cây thông: ghi `dark sea horizon outside window`, còn sót thì vá.
 63. **Người lớn tuổi** phải ghi nếp nhăn cụ thể (`wrinkles around eyes, crow's feet`), chỉ ghi tuổi thì ra thanh niên tóc bạc.
-64. **Ông Đèn ở cảnh nặng** (quỳ, khóc, đối chất, từ chương 9) dùng `{den-gia}`: vẫn mặt tròn, mũi to nhưng có nếp nhăn. `{den}` kèm `short, chubby` nhìn thẳng ra mặt em bé.
+64. **Ông Đèn ở cảnh nặng** (quỳ, khóc, đối chất, từ chương 9) dùng `{den-gia}`: mặt tròn, mũi nhỏ, vài nếp nhăn. Luôn cho ông quay mặt ra ngoài (`front view`, `facing viewer`): `from side`, `face to face` là ra mũi to và hai chòm tóc xoè (9:01, 9:02 vẽ ba bản đều vậy, phải thay đầu bằng klein).
 65. **Đám đông** chỉ ghi `villagers` thì ra một mặt nhân bản. Kể từng người: `a grey-haired old man with a beard, an old woman with a headscarf, a fat man with a mustache…`.
 66. **Lá thư** ghi `one unfolded sheet of paper` ở mọi khung trong chương; `paper`, `letter` ra khi thì cuốn sổ, khi thì mẩu giấy vò.
 67. **Vạch sơn đỏ** hay loang như vệt máu: sơn lại bằng code, màu gạch, mép thẳng (`ch09-va1.py`). Hai khung so sánh trước và sau thì giữ nguyên góc nhìn, chỉ đổi một thứ, và đổi cho thấy rõ.

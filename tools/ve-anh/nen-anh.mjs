@@ -22,7 +22,8 @@ const LG = (await sharp('tools/ve-anh/ref/logo.png').trim().resize({ width: 53 }
 const LOGO = await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="211" height="50" viewBox="0 0 168 40"><image href="data:image/png;base64,${LG}" width="40" height="40"/>
   <text x="46" y="28" font-family="Arial Rounded MT Bold, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#fff" stroke="#17203D" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Nghĩa Toon</text></svg>`))
   .ensureAlpha().composite([{ input: Buffer.from([255, 255, 255, Math.round(255 * 0.33)]), raw: { width: 1, height: 1, channels: 4 }, tile: true, blend: 'dest-in' }]).png().toBuffer();
-const vungNe = (p) => [...(p.ne ? [[...p.ne, 1e6]] : []), ...(p.dialogue || []).map((t) => { const x = t.than ?? t.x ?? 50, y = t.y ?? 50; return y <= 6 ? [12, 0, 76, 11, 1e4] : y >= 94 ? [12, 89, 76, 11, 1e4] : [x - 24, y - 8, 48, 16, 1e4]; })];
+const MAT = existsSync(`${P}mat.json`) ? JSON.parse(readFileSync(`${P}mat.json`, 'utf8')) : {}; // mặt nhân vật từng khung, do xuong/ne_mat.py dò
+const vungNe = (p, khung) => [...(p.ne ? [[...p.ne, 1e6]] : []), ...(MAT[khung] || []).map((m) => [...m, 3e4]), ...(p.dialogue || []).map((t) => { const x = t.than ?? t.x ?? 50, y = t.y ?? 50; return y <= 6 ? [12, 0, 76, 11, 1e4] : y >= 94 ? [12, 89, 76, 11, 1e4] : [x - 24, y - 8, 48, 16, 1e4]; }), ...(p.sfx || []).slice(0, 1).map((t) => [(t.x ?? 50) - 20, (t.y ?? 50) - 6, 40, 12, 1e4])];
 const dau = async (img, ten, ne = []) => { const buf = await img.png().toBuffer(), m = await sharp(buf).metadata(), l = await sharp(LOGO).metadata(), g = 16;
   let h = 2166136261; for (const ch of ten) h = Math.imul(h ^ ch.charCodeAt(0), 16777619) >>> 0; // FNV-1a: số giả ngẫu nhiên cố định theo tên ảnh
   const rnd = () => (h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0, h); // chuỗi số tiếp theo, vẫn cố định theo tên ảnh
@@ -52,7 +53,7 @@ for (const d of existsSync(`${P}chapters`) ? readdirSync(`${P}chapters`).filter(
       await save(await dau(await hauKy(await sharp(g).extract({ left: x, top: y, width: Math.min(w, m.width - x), height: Math.min(h, m.height - y) }).png().toBuffer(), p.mood), cd), cd); man[cd].push(key); n++; continue;
     }
     if (p.reuse || !existsSync(src) || (man[dst] && existsSync(`public${dst}`) && statSync(src).mtimeMs < statSync(`public${dst}`).mtimeMs && !LAI)) continue; // PNG vẽ lại (cùng tên) mới hơn webp thì làm lại
-    await save(await dau(await hauKy(src, p.mood), dst, vungNe(p)), dst); n++;
+    await save(await dau(await hauKy(src, p.mood), dst, vungNe(p, `${+d.slice(2)}:${im}`)), dst); n++;
   }
 }
 if (existsSync(`${REF}/bia.png`) && (LAI || !man[`/truyen/${SLUG}/bia.webp`] || statSync(`${REF}/bia.png`).mtimeMs > statSync(`public/truyen/${SLUG}/bia.webp`).mtimeMs)) {
