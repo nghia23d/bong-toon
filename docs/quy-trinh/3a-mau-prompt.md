@@ -85,6 +85,7 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
 - Tả thứ mới cho đủ. `a simple wooden sailboat with one single tall mast and one huge plain dark navy triangular sail` ra đúng ngay; `change the ship` thì không.
 - Khác Anima, klein hiểu câu xoá: `Remove the two white drawstrings`.
 - Làm giỏi: thêm người, bỏ người, đổi thuyền, đổi buồm, thay món đồ, đổi dáng ngón tay. Làm dở: búa gỗ (ra cái chuỳ), dây thừng và bàn tay trong cùng một chỗ (mọc thêm tay), đổi màu (nhuộm cả áo). Mấy thứ đó làm bằng code.
+- Thêm người **ở xa** thì klein hay đặt người thật to ở tiền cảnh. Đừng vẽ lại: cắt người đó ra, thu nhỏ rồi đặt đúng chỗ bằng `cat_nguoi.dat`, vật gần che chân (4:04, Kình trên boong xuồng).
 - Hai hạt một khung, khoảng 110 giây một hạt. Soát lại màu mắt, vạch lạc trên nền trời, số ngón tay.
 
 ## 6. Thứ tự làm, đừng đảo
