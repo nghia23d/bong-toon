@@ -8,6 +8,8 @@ Rút từ Chạy Trước Biển (14 chương, vẽ bằng máy Mac, 12/2026). S
 
 306 khung tốn 1.309 bản vẽ, trung bình 4,3 bản một khung, cộng gần 200 lượt sửa bằng klein. Có khung 22 bản. Chương 4 chấm 7 lượt.
 
+Bằng chứng là chốt trước có tác dụng: chương 1 tốn 7,5 bản một khung, chương 11 tốn 5,6. Chương 12 đọc lại toàn bộ lời tả và chạy `soat-prompt.py` **trước khi vẽ** thì còn 2,4, từ lúc vẽ xong tới lúc lên web chưa đầy một tiếng.
+
 | Chốt muộn cái gì | Hậu quả | Lần sau |
 | --- | --- | --- |
 | **Lời tả gốc của nhân vật** không khớp tờ mẫu. Ông Đèn ghi "mũi to đỏ, má nhăn" trong khi tờ mẫu mũi nhỏ, má phẳng | Khung có ông tốn 6,5 bản, khung không có ông 4,0. Vá mặt từng khung suốt mười chương | Cửa 3: vẽ thử ba dáng **chỉ bằng lời**, đặt cạnh tờ mẫu |

@@ -1,6 +1,6 @@
 # Đếm công vẽ của một truyện từ sổ máy vẽ, để biết khung nào, chương nào tốn nhất: python3 tools/ve-anh/xuong/dem-ve.py [chương từ-đến]
 import re,sys,collections as C,statistics as S
-a,b=(map(int,sys.argv[1].split('-')) if len(sys.argv)>1 else (1,99))
+a,b=((int(x) for x in (sys.argv[1].split('-')*2)[:2]) if len(sys.argv)>1 else (1,99))
 D=C.defaultdict(int); G=C.defaultdict(int); sua=giay=0
 for l in open('.may-ve/ve.log',errors='ignore'):
     m=re.search(r'/ch(\d+)-(\w+)-h\d+\.png (\d+) giây',l)

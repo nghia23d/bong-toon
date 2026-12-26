@@ -90,6 +90,10 @@ The girl pulls the boy forward by his wrist.
 | ông già lùn, `from below`, cả người | em bé có râu | `eye level, upper body`, tay cầm đồ to ngang ngực (12:16, 12:24) |
 | `sea stands up like a wall` | bức tường gạch hoặc tấm lưới | `one gigantic dark wave with white foam crest curling high above` (12:26) |
 | người ngồi trong nhà mà không tả nguồn sáng | nắng ấm qua cửa sổ, dù truyện đang nửa đêm | `night outside the window, lit only by a small oil lamp` |
+| `row of villagers in sailboats` | một người nhân thành cả dãy, đèn lồng nổi trên mặt nước | tả **một** xuồng ở gần với 4, 5 người khác tuổi, khác áo, kể từng người (13:07) |
+| `sail still rolled up` | buồm vẫn căng | `bare wooden mast, the sail rolled up into a thick bundle lying along the boom` (13:05) |
+| `ruined town` | nhà sáng đèn, dân đứng hai bên đường | `abandoned, broken black empty windows, collapsed roofs, empty street` (13:12) |
+| một người ném, một người bay, một người chụp trong cùng khung | sai người bay | nhìn bằng mắt người chụp: `pov, pov hands`, hai người còn lại nhìn thẳng về phía mình (13:22) |
 
 ## 5. Việc không nhờ máy vẽ
 

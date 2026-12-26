@@ -1,7 +1,7 @@
 {
  "n": 13,
  "title": "Chạy trước biển",
- "hook": "Thiếu một xe. Hến không biết anh mình ngồi xe nào.",
+ "hook": "Thiếu một xuồng. Hến không biết anh mình ngồi xuồng nào.",
  "panels": [
   {
    "id": "ch13-p01",
@@ -11,21 +11,21 @@
    "shot": "wide shot",
    "group_with": null,
    "cast": [],
-   "action_en": "a line of small wooden sail sleds with rolled-up sails and one orange lantern each stands on the dark seabed; far behind them a colossal dark wave with white foam fills the whole night sky; no people visible",
+   "action_en": "a line of small wooden sail sleds with rolled-up sails and one orange lantern each stands on the dark seabed, small dark silhouettes of adult people sit crowded on every deck; far behind them a colossal dark wave with white foam fills the whole night sky",
    "background_en": "a vast dried-out seabed at night: dark wet mud flats, shallow puddles, dead coral, tilted rusty shipwrecks under a teal sky",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Cửa đá sập, biển ập tới. Mười bốn xe còn cách bờ mười cây số.",
+     "text": "Biển ập tới. Mười bốn xuồng còn cách bờ mười cây số.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Chỉ có gió nước, luồng gió thổi trước con sóng, mới kéo xe chạy kịp.",
+     "text": "Gió đêm đang thổi ngược ra khơi. Chỉ có luồng gió đi trước con sóng mới đẩy được xuồng về.",
      "x": 50,
      "y": 98
     }
@@ -34,8 +34,8 @@
     {
      "text": "ẦM ẦM ẦM",
      "size": "L",
-     "x": 50,
-     "y": 26,
+     "x": 66,
+     "y": 34,
      "rotate": 0
     }
    ],
@@ -52,7 +52,7 @@
    "shot": "medium close shot",
    "group_with": null,
    "cast": [],
-   "action_en": "five frightened grown adult villagers, men and women, seen from the chest up, sit pressed close together and all stare at the viewer, mouths open, one lantern between them; dark night behind them",
+   "action_en": "five frightened grown adult villagers, men and women of different ages, sit pressed close together on the flat wooden deck of a sail sled and stare at the viewer, mouths open, one lantern between them; above them a rolled-up cream canvas sail with one orange patch on a mast; far behind them a dark wall of water",
    "background_en": "dark seabed at night",
    "technique": null,
    "dialogue": [
@@ -61,7 +61,7 @@
      "type": "shout",
      "text": "Căng buồm chưa, Tép ơi?!",
      "x": 50,
-     "y": 88
+     "y": 92
     }
    ],
    "sfx": [],
@@ -92,16 +92,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tép — lái xe buồm",
+     "text": "Tép — lái xuồng buồm",
      "x": 50,
      "y": 2
     },
     {
      "who": "tep",
      "type": "inner",
-     "text": "Chắc hồi đó cha mình cũng căng buồm sớm một nhịp mà chết.",
+     "text": "Chắc hồi đó cha mình cũng căng sớm một nhịp… nên không về.",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -117,16 +117,29 @@
    "scene_tint": "deep teal night, pale moonlight",
    "shot": "close-up of hands",
    "group_with": null,
-   "cast": [],
-   "action_en": "the small wrinkled hand of an old woman in a dark purple sleeve rests on two shaking young hands holding a rope",
+   "cast": [
+    {
+     "id": "bacan",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
+    },
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
+    }
+   ],
+   "action_en": "on the deck of a sail sled BACAN on the left sits close beside TEP on the right and lays her small wrinkled hand on his two shaking hands that hold a thick rope; she looks at him calmly, he looks ahead with wide frightened eyes",
    "background_en": "dark night, warm lantern light",
    "technique": null,
    "dialogue": [
     {
      "who": "bacan",
      "type": "say",
-     "text": "Bà ngồi đây với con. Cả đảo chờ con hô.",
-     "x": 50,
+     "text": "Có bà ngồi đây, Tép. Chừng nào con hô, cả đoàn mới căng.",
+     "x": 38,
      "y": 88
     }
    ],
@@ -151,7 +164,7 @@
      "expression": "shouting"
     }
    ],
-   "action_en": "TEP stands with one arm raised high and shouts; far behind him a colossal dark wave with white foam fills the whole night sky; only one person in the picture",
+   "action_en": "TEP stands on the wooden deck of his sail sled beside the mast with its rolled-up cream canvas sail with one orange patch, one arm raised high, the sail rope in his other hand, and shouts; far behind him a colossal dark wave with white foam fills the whole night sky; only one person in the picture",
    "background_en": "dark seabed at night",
    "technique": null,
    "dialogue": [
@@ -160,7 +173,7 @@
      "type": "shout",
      "text": "Chờ!",
      "x": 50,
-     "y": 88
+     "y": 19
     }
    ],
    "sfx": [],
@@ -184,7 +197,7 @@
      "expression": "shouting, eyes wide"
     }
    ],
-   "action_en": "TEP with one arm raised high, sweat on his face, shouting; right behind him a colossal dark wave with white foam towers over him, very near; only one person in the picture",
+   "action_en": "TEP on the deck of his sail sled, one arm raised high, the sail rope in his other hand, sweat on his face, shouting; right behind him a colossal dark wave with white foam towers over him, very near; only one person in the picture",
    "background_en": "dark seabed at night",
    "technique": null,
    "dialogue": [
@@ -192,8 +205,8 @@
      "who": "tep",
      "type": "shout",
      "text": "Chờ nữa!!",
-     "x": 50,
-     "y": 88
+     "x": 76,
+     "y": 10
     }
    ],
    "sfx": [],
@@ -210,7 +223,7 @@
    "shot": "wide shot from the side",
    "group_with": null,
    "cast": [],
-   "action_en": "a line of small sail sleds with orange lanterns lies in the black shadow of an enormous curling wave that is about to fall on them; no people visible",
+   "action_en": "a line of small sail sleds with rolled-up sails and orange lanterns lies in the black shadow of an enormous curling wave that is about to fall on them; small dark silhouettes of adult people sit crowded on every deck",
    "background_en": "dark seabed at night",
    "technique": null,
    "dialogue": [
@@ -219,7 +232,7 @@
      "type": "yell",
      "text": "TÉP ƠI!!!",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -252,7 +265,7 @@
      "type": "inner",
      "text": "Thêm một nhịp.",
      "x": 50,
-     "y": 88
+     "y": 90
     }
    ],
    "sfx": [],
@@ -285,7 +298,7 @@
      "type": "yell",
      "text": "GIỜ!!!",
      "x": 50,
-     "y": 86
+     "y": 92
     }
    ],
    "sfx": [],
@@ -302,7 +315,7 @@
    "shot": "extreme wide poster shot",
    "group_with": null,
    "cast": [],
-   "action_en": "many triangular sails of many colours burst open at the same moment and small wooden sleds shoot forward out of the white foam of a gigantic wave; no people visible",
+   "action_en": "many triangular sails of many colours burst open at the same moment and small wooden sleds shoot forward out of the white foam of a gigantic wave; small dark silhouettes of adult people hold on to each other on every deck",
    "background_en": "a colossal dark wave with white foam filling the whole sky at night",
    "technique": null,
    "dialogue": [],
@@ -328,16 +341,16 @@
    "shot": "dynamic wide shot",
    "group_with": null,
    "cast": [],
-   "action_en": "three small wooden sail sleds with full triangular sails race over a plain of glowing blue and violet jellyfish, a giant wave close behind them lit up in blue and violet; no people visible",
+   "action_en": "three small wooden sail sleds with full triangular sails, small dark silhouettes of adult people crowded on each deck, race over a plain of glowing blue and violet jellyfish, a giant wave close behind them lit up in blue and violet",
    "background_en": "a dark mud plain at night covered with huge stranded jellyfish glowing soft blue and violet",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Mười bốn xe chạy trước sóng, lao qua đồng sứa…",
+     "text": "Mười bốn xuồng chạy trước sóng, lao qua đồng sứa…",
      "x": 50,
-     "y": 2
+     "y": 98
     }
    ],
    "sfx": [
@@ -345,7 +358,7 @@
      "text": "VÙÙÙÙ",
      "size": "L",
      "x": 34,
-     "y": 18,
+     "y": 16,
      "rotate": -10
     }
    ],
@@ -362,7 +375,7 @@
    "shot": "dynamic front shot",
    "group_with": null,
    "cast": [],
-   "action_en": "three small wooden sail sleds race through the street of a drowned ruined town straight at the viewer; behind them a giant wave smashes a church bell tower; no people visible",
+   "action_en": "three small wooden sail sleds, small dark silhouettes of adult people crowded on each deck, race through the street of a drowned ruined town straight at the viewer; behind them a giant wave smashes a church bell tower",
    "background_en": "a drowned town on the dry seabed at night: ruined brick houses covered in coral and seaweed, a broken church bell tower, a wet cobbled street, thick teal fog",
    "technique": null,
    "dialogue": [
@@ -371,15 +384,15 @@
      "type": "narr",
      "text": "…qua Phố Chìm…",
      "x": 50,
-     "y": 2
+     "y": 98
     }
    ],
    "sfx": [
     {
      "text": "RẦM!!!",
      "size": "L",
-     "x": 66,
-     "y": 16,
+     "x": 34,
+     "y": 14,
      "rotate": 8
     }
    ],
@@ -396,7 +409,7 @@
    "shot": "dynamic low angle",
    "group_with": null,
    "cast": [],
-   "action_en": "a giant wave lifts huge rusty shipwrecks into the air behind three small racing sail sleds with triangular sails; no people visible",
+   "action_en": "a giant wave lifts huge rusty shipwrecks into the air behind three small racing sail sleds with triangular sails, small dark silhouettes of adult people crowded on each deck",
    "background_en": "many huge rusty shipwrecks lying tilted on dark wet mud at night, broken masts and torn rigging against a teal sky",
    "technique": null,
    "dialogue": [
@@ -405,7 +418,7 @@
      "type": "narr",
      "text": "…qua bãi tàu đắm.",
      "x": 50,
-     "y": 2
+     "y": 98
     }
    ],
    "sfx": [
@@ -413,7 +426,7 @@
      "text": "RẮC RẮC RẮC",
      "size": "L",
      "x": 40,
-     "y": 16,
+     "y": 12,
      "rotate": -8
     }
    ],
@@ -437,14 +450,14 @@
      "expression": "shocked, teeth clenched"
     }
    ],
-   "action_en": "KINH stands on a large wooden sledge and holds on to a broken wooden mast with both arms; the torn dark navy sail falls down beside her; a colossal wave behind her; only one person in the picture",
+   "action_en": "a large wooden sledge at night: its thick mast has snapped in half and the dark navy sail falls over the side; KINH stands at the broken mast and holds a rope with both hands; behind her several adult villagers and a teenage boy crouch on the deck and hold on; a colossal wave behind them",
    "background_en": "a colossal dark wave with white foam filling the whole sky at night",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Kình — xe gãy cột buồm",
+     "text": "Xuồng Kình gãy cột buồm. Trên đó có vợ chồng Kình với hai má con Út Lượm.",
      "x": 50,
      "y": 2
     }
@@ -453,8 +466,8 @@
     {
      "text": "RẮC!!!",
      "size": "L",
-     "x": 34,
-     "y": 18,
+     "x": 80,
+     "y": 38,
      "rotate": -12
     }
    ],
@@ -491,23 +504,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi — anh của Hến",
+     "text": "Khơi — đi chung xuồng với Tép",
      "x": 50,
      "y": 2
     },
     {
      "who": "khoi",
      "type": "shout",
-     "text": "Quay lại cứu xe Kình!",
-     "x": 30,
-     "y": 76
+     "text": "Hãm xuồng lại! Chờ xuồng Kình!",
+     "x": 72,
+     "y": 60
     },
     {
      "who": "tep",
      "type": "yell",
-     "text": "QUAY LẠI LÀ CHẾT ĐÓ!!!",
-     "x": 70,
-     "y": 90
+     "text": "CHỜ LÀ CHẾT ĐÓ!!!",
+     "x": 30,
+     "y": 93
     }
    ],
    "sfx": [],
@@ -537,23 +550,23 @@
      "expression": "gritting his teeth"
     }
    ],
-   "action_en": "KHOI on the left smiles over his shoulder at TEP, wind in his long hair; TEP on the right holds a sail rope and grits his teeth",
+   "action_en": "KHOI on the left lays one hand on the shoulder of TEP and looks him straight in the eyes with a brave small smile, wind in his long hair; TEP on the right holds a sail rope and grits his teeth; a giant wave behind them",
    "background_en": "a colossal dark wave with white foam filling the whole sky at night",
    "technique": null,
    "dialogue": [
     {
      "who": "khoi",
      "type": "say",
-     "text": "Anh mướn em quay lại. Tính tiền đi!",
+     "text": "Anh mướn em chờ đó. Nhiêu tiền cũng trả!",
      "x": 30,
-     "y": 76
+     "y": 9
     },
     {
      "who": "tep",
      "type": "shout",
      "text": "Trời ơi… KHỎI TÍNH TIỀN!!!",
-     "x": 70,
-     "y": 91
+     "x": 60,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -577,16 +590,23 @@
      "expression": "balancing, focused"
     }
    ],
-   "action_en": "KHOI stands upright with his legs spread wide, one boot on the deck of a small wooden sled on the left and the other boot on the deck of a second small wooden sled on the right, both arms open for balance; white foam and a giant wave behind him; only one person in the picture",
+   "action_en": "KHOI stands upright with his legs spread wide between two moving sleds: one boot on the deck of a small sled with a plain cream canvas sail with one orange patch on the left, the other boot on the deck of a large broken sledge with a torn dark navy sail on the right, both arms open for balance; white foam and a giant wave behind him; only one person in the picture",
    "background_en": "a colossal dark wave with white foam filling the whole sky at night",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi đứng một chân một xe, ghì hai xe sát nhau.",
+     "text": "Tép hãm xuồng, cho xuồng Kình trôi sát vô.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khơi đứng giữa, dang tay ghì cho hai xuồng sát nhau.",
+     "x": 50,
+     "y": 97
     }
    ],
    "sfx": [],
@@ -610,23 +630,23 @@
      "expression": "straining"
     }
    ],
-   "action_en": "KHOI carries a thin old man over his right shoulder and steps across from one wooden sled deck to another, face twisted with pain; only two people in the picture",
+   "action_en": "KHOI carries a thin old man over his right shoulder and steps from the deck of a large broken sledge on the right onto a small sled on the left, face twisted with pain; behind him two more people wait on the broken sledge",
    "background_en": "a colossal dark wave with white foam filling the whole sky at night",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi cõng từng người từ xe Kình qua xe Tép.",
+     "text": "Khơi cõng từng người qua xuồng Tép. Má Út Lượm xỉu rồi, phải qua trước.",
      "x": 50,
-     "y": 98
+     "y": 2
     }
    ],
    "sfx": [
     {
      "text": "HỰ!",
      "size": "M",
-     "x": 66,
+     "x": 78,
      "y": 22,
      "rotate": -8
     }
@@ -662,26 +682,33 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Sóng giật hai xuồng. Vai Khơi gãy.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "tep",
      "type": "shout",
-     "text": "Gãy vai rồi! Đừng cõng nữa!",
-     "x": 70,
-     "y": 78
+     "text": "Đừng cõng nữa!",
+     "x": 74,
+     "y": 60
     },
     {
      "who": "khoi",
      "type": "say",
      "text": "Bên kia còn ba người…",
-     "x": 28,
-     "y": 91
+     "x": 34,
+     "y": 92
     }
    ],
    "sfx": [
     {
      "text": "RẮC",
      "size": "L",
-     "x": 20,
-     "y": 47,
+     "x": 22,
+     "y": 40,
      "rotate": -12
     }
    ],
@@ -712,9 +739,9 @@
     {
      "who": "tep",
      "type": "yell",
-     "text": "XE TUI CÒN ĐÚNG MỘT CHỖ! THÊM LÀ CHÌM!!!",
+     "text": "MẤY XUỒNG KIA XA HẾT RỒI! TUI CHỞ THÊM ĐƯỢC ĐÚNG MỘT NGƯỜI!!!",
      "x": 50,
-     "y": 88
+     "y": 92
     }
    ],
    "sfx": [],
@@ -758,9 +785,10 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Cho thằng Lượm đi. Vợ chồng tôi ở lại.",
-     "x": 70,
-     "y": 90
+     "text": "Má nó bên đó rồi. Cho thằng nhỏ qua. Mình ở lại nghen em.",
+     "x": 84,
+     "y": 93,
+     "than": 62
     }
    ],
    "sfx": [],
@@ -788,25 +816,31 @@
      "version": "default",
      "position": "fg",
      "expression": "flying, terrified"
+    },
+    {
+     "id": "tep",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
     }
    ],
-   "action_en": "UTLUOM flies through the air toward the viewer with his arms stretched out, terrified; behind him KINH stands on a wooden sledge with both arms stretched forward after throwing him",
+   "action_en": "in the foreground TEP on the left catches UTLUOM, a freckled teenage boy, with both arms on the deck of a small sail sled; on the right, across a gap of white foam, KINH stands on a large broken wooden sledge with both arms still stretched out after throwing him",
    "background_en": "a colossal dark wave with white foam filling the whole sky at night",
    "technique": null,
    "dialogue": [
     {
      "who": "kinh",
      "type": "shout",
-     "text": "Tép, chụp lấy nó!",
-     "x": 64,
-     "y": 6
+     "text": "Tép, chụp thằng Lượm!",
+     "x": 28,
+     "y": 5
     },
     {
      "who": "kinh",
      "type": "shout",
-     "text": "Tôi chở nó xuống. Giờ tôi trả nó về!",
-     "x": 78,
-     "y": 91
+     "text": "Hồi đó tôi chở nó xuống. Giờ tôi trả nó về!",
+     "x": 54,
+     "y": 13
     }
    ],
    "sfx": [],
@@ -841,18 +875,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Út Lượm qua tới xuồng Tép rồi.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "nham",
      "type": "say",
      "text": "Mấy năm nay mỗi đêm gặp em có mười phút.",
-     "x": 62,
-     "y": 8
+     "x": 32,
+     "y": 80
     },
     {
      "who": "kinh",
      "type": "say",
-     "text": "Giờ thì trọn đêm. Ngồi sát vô em.",
-     "x": 34,
-     "y": 88
+     "text": "Giờ thì được trọn đêm rồi. Anh ngồi sát vô đây.",
+     "x": 66,
+     "y": 93
     }
    ],
    "sfx": [],
@@ -868,7 +909,14 @@
    "scene_tint": "deep teal night, pale moonlight",
    "shot": "extreme wide poster shot, silent",
    "group_with": null,
-   "cast": [],
+   "cast": [
+    {
+     "id": "kinh",
+     "version": "default",
+     "position": "mid",
+     "expression": "-"
+    }
+   ],
    "action_en": "the broken wooden sled of KINH with a snapped mast and a torn dark navy sail lies on the dark seabed; two tiny people sit close together on it beside one glowing orange lantern, seen from far behind, in front of an endless towering dark wave",
    "background_en": "a colossal dark wave with white foam filling the whole sky at night",
    "technique": null,
@@ -908,9 +956,9 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Mười một xe. Mười hai. Mười ba.",
+     "text": "Mười một xuồng. Mười hai. Mười ba.",
      "x": 50,
-     "y": 88
+     "y": 12
     }
    ],
    "sfx": [],
@@ -941,16 +989,16 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Đi mười bốn xe, về có mười ba.",
+     "text": "Đi mười bốn xuồng, về có mười ba.",
      "x": 50,
-     "y": 9
+     "y": 5
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Anh Khơi lúc nào cũng đi chót… Anh đâu rồi?",
+     "text": "Anh Khơi hay nhường người ta đi trước… Anh đâu rồi?",
      "x": 50,
-     "y": 88
+     "y": 93
     }
    ],
    "sfx": [],
