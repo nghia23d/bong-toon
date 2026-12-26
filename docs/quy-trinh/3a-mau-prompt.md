@@ -78,6 +78,10 @@ The girl pulls the boy forward by his wrist.
 | `a thick round pillar in the middle of the wheel` (bộ phận máy móc tả rời) | cái ống khói đứng một mình | cắt đúng vật đó từ khung đã vẽ cả bánh xe, nhờ klein thêm vết nứt (7:17) |
 | người lớn 40 tuổi, dáng hơi gầy, đứng một mình | thiếu niên mắt to | `mature male, adult man, 42 years old, strong jaw, narrow eyes`, khung nửa người (7:18) |
 | `lighthouse`, `island`, `shore` trong cảnh biển đã cạn | mặt biển đầy nước có bóng đèn, sai chuyện | thêm `dry dark brown seabed reaching to the horizon` (7:21, 7:26, 11:05) |
+| `both hands cupped around his mouth` | hai tay ngửa ra xin ăn, hoặc nắm khăn | `both arms raised high above his head, arms up, spread fingers`; đừng thêm `waving` vì mặt sẽ tươi cười, thêm `v-shaped eyebrows, serious, desperate` (11:17) |
+| `villagers with orange lanterns` ở phía xa | dây đèn lồng đỏ, nhà cửa mọc lên giữa đáy biển | `adult villagers run across a wide empty plain of dark brown mud reaching to the horizon` (11:17, 11:20) |
+| `two villagers lean back` trước cột nước | hai đứa nhỏ đứng ngắm | kể năm người lớn, từng người một dáng, `frozen pose, one leg raised` (11:19) |
+| `from above` với cô gái trẻ | trẻ con | `eye level` |
 | người ngồi trong nhà mà không tả nguồn sáng | nắng ấm qua cửa sổ, dù truyện đang nửa đêm | `night outside the window, lit only by a small oil lamp` |
 
 ## 5. Việc không nhờ máy vẽ
@@ -123,7 +127,7 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
 2. `python3 tools/ve-anh/xuong/soat-prompt.py <chương>` cho tới khi báo sạch. Máy soát bắt các lỗi ở mục 1 và 4; luật riêng của truyện nằm ở `world.json → anime.soat`.
 3. Đọc lời tả cạnh lời thoại: tranh có đủ thứ mà lời nhắc tới không, giờ và nơi có khớp khung trước không.
 4. Dò **trạng thái sau biến cố**. Ai vừa ngã bùn, ướt, rách áo, mất đèn thì chép cụm chữ đó vào mọi khung sau, tới khi truyện cho thay đồ: `her trousers and the lower half of her shirt are stained with wet dark brown mud`. Máy vẽ quên ngay ở khung kế tiếp. Lời kể đừng hẹp hơn tranh: câu "khăn còn vừa đủ quấn cổ" (8:18) làm mười khung sau thành sai vì khăn vẫn có đuôi; đổi câu thành "khăn ngắn đi một khúc, vẫn quấn được" là khớp hết. Dò cả chiều ngược lại: qua một mùa thì vết thương phải lành, băng phải tháo.
-   Đồng hồ cũng là trạng thái: lập bảng giờ của chương theo lời kể (5:18 ba giờ, 6:05 ba giờ hai lăm, 6:18 ba giờ bốn lăm, 6:19 bốn giờ mười lăm) rồi vẽ kim bằng `matdh.py`. Máy vẽ luôn cho 10 giờ 10.
+   Đồng hồ cũng là trạng thái: lập bảng giờ của chương theo lời kể (5:18 ba giờ, 6:05 ba giờ hai lăm, 6:18 ba giờ bốn lăm, 6:19 bốn giờ mười lăm) rồi vẽ kim bằng `matdh.py`. Máy vẽ luôn cho 10 giờ 10. Mặt đồng hồ nghiêng theo tay thì vẫn vẽ số 12 **gần thẳng đứng theo tranh** (`g12` từ -8 tới 8): nghiêng 12 độ là người đọc đã đọc 12:35 thành 1:38 (11:07).
 5. Vẽ thử **ba khung khó nhất** của chương, mỗi khung hai hạt. Đạt mới vẽ cả chương.
 6. Hai hạt đều hỏng cùng một kiểu thì sửa lời tả hoặc đổi góc máy, đừng thử thêm hạt.
 7. Vẽ xong chương nào, chạy `gom.py <id nhân vật>`: mọi khung có người đó nằm cạnh nhau, ô đầu là tờ mẫu. Áo lệch màu, đầu lúc hói lúc nhiều tóc, giày lúc buộc dây lúc trơn, dây chuyền đổi hình lòi ra ngay; xem lần lượt từng khung thì không thấy. Thứ nhỏ trên mặt (bông tai, sẹo, băng dán, tàn nhang) thì `bang_mat.py`: cắt mọi khuôn mặt lớn xếp thành bảng.

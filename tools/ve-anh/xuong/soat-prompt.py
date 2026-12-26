@@ -12,6 +12,8 @@ CHUNG=[
  dict(co=r'(columns?|pillars?) of (sea )?water',nhac='ra cột đá: ghi "geyser of foaming sea water with spray"'),
  dict(co=r'^(?!.*(sky|background|indoors|interior|inside|cave|cavern|seabed|room|night|day\b|dawn|morning|dusk|sepia|scenery|dark))',nhac='câu đầu thiếu nơi chốn, giờ, nền: ra nền trắng trơn',dau=1),
  dict(co=r'\bcolu?mns? of light|glowing blue light.*close-up|close-up.*glowing blue light',nhac='cận mặt + "glowing blue light" ra lửa xanh',dau=1),
+ dict(co=r'cupped (around|at the sides of|over) (his|her|their) mouth',nhac='"hands cupped around mouth": ra hai tay ngửa xin ăn. Đổi thành "both arms raised high above his head, arms up"'),
+ dict(co=r'(villagers|people|grown-ups|crowd)[^.]{0,40} with (orange |red )?lanterns',thieu=r'plain of dark|holding|carrying',nhac='đám đông "with lanterns": ra dây đèn lồng phố hội. Ghi "holding round black hurricane lanterns" và tả rõ mặt đất phía sau'),
  dict(co=r'realistic|photo|3d render',nhac='nét nửa giống thật: đã bị chê'),
 ]
 def soat(t,luat,ten=()):
