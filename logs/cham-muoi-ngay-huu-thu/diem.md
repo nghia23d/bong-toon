@@ -92,3 +92,10 @@ Mốc của Nghĩa: cột nào cũng từ 8. Mỗi vòng một người đọc l
 
 - Vẽ lại mặt Tiên ở khung 1, 4, 11, 22 cho dịu; cảnh hồi tưởng 3a ngả màu cũ; tranh từ đường thấy rõ vết rạch và có thêm khung cận (25); khung 14a thấy cuộn tranh chìa ra.
 - Sáu câu bị chê ở vòng cuối (mẹo "thư vừa viết", lão bán giấy, Phúc) đã viết lại, **chưa chấm lại**.
+
+### 28/12/2026: chương 9, sửa đoạn đối chất (dễ hiểu / thoại / tranh / muốn đọc tiếp)
+
+8 / 7,5 / 8 / 8,5 → 8 / 8 / 7,5 / 8,5 → 8 / 8 / 7,5 / 8,5 → 8 / 7,5 / 7,5 / 8,5 → 8 / 7,5 / 7,5 / 8,5 → 8 / 8 / 7,5 / 8,5 → **7,5 / 8 / 7,5 / 8,5**
+
+- Cột dễ hiểu 7,5 vì hai câu (mẹo "thư vừa viết xong", Phúc nói dối về lão bán giấy). Đã viết lại sau vòng cuối, **chưa chấm lại**.
+- Tranh vẫn 7,5: mỗi vòng người đọc chê một chỗ nhỏ khác nhau.

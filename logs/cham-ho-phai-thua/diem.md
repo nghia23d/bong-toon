@@ -75,3 +75,11 @@ Mốc của Nghĩa: cột nào cũng từ 8. Mỗi vòng một người đọc l
 
 - Cũi trong rừng đã đủ bốn mặt, có mái (23d). Dấu răng trên tay vua vẽ lại hai lần (20h), bỏ hạt sen trên tay Phụ chính lúc bắt người (19c). Hai chỗ này sửa sau vòng cuối, **chưa chấm lại**.
 - Còn yếu: kết hơi nhanh, vua chỉ thua bằng một câu; mắt đục của Mun khó thấy ở khung nhỏ.
+
+### 28/12/2026: chương 10, sửa đoạn vua lộ tội (dễ hiểu / thoại / tranh / cái kết)
+
+7,5 / 7,5 / 7,5 / 8 → 7,5 / 8 / 6,5 / 7,5 → 8 / 8 / 6,5 / 7,5 → 7,5 / 8 / 7,5 / 8 → 8,5 / 8 / 7,5 / 8 → 8 / 8 / 7,5 / 8 → **8,5 / 8 / 7,5 / 8**
+
+- Đoạn vua lộ tội giờ có cảnh nhớ lại từng bước: lẻn vào trộm dao, Mun cắn tay, vung dao, cha Cẩm cầm máu cho Mun. Kết không còn vội.
+- Khung Mun cắn vẽ rộng ra cho thấy rõ là hổ con và hai câu thoại sửa sau vòng cuối, **chưa chấm lại**.
+- Tranh vẫn 7,5: mỗi vòng người đọc chê một chỗ nhỏ khác nhau.

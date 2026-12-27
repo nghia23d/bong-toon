@@ -67,3 +67,10 @@ Còn yếu ở chương 1: mặt dây âm thoa khung 14, 26 trông như cái k�
 - Codex vẽ lại 11 khung: ch02-16, 24; ch03-12, 26; ch07-01, 03, 05, 13, 19; ch08-20, 24; thêm khung mới ch07-24b (tấm thẻ trên cửa tiệm). Máy Mac vá: bỏ cái ly ở túi áo (ch02-23b), thêm khăn vàng (ch07-19). Chữ con nít trên phong bì (ch07-28b) viết bằng máy, không phải AI vẽ.
 - Chương 2 còn cột dễ hiểu 7,5. Hai câu bị chê đã viết lại sau vòng cuối, **chưa chấm lại**.
 - Còn yếu: tấm thẻ khen trên bảng tiệm chỉ là nét ngoằn ngoèo; xích cổng có khung thấy khung không.
+
+### 28/12/2026: chương 2 (dễ hiểu / thoại / tranh / muốn đọc tiếp)
+
+7 / 8 / 7,5 / 8,5 → 8 / 8,5 / 7,5 / 8,5 → **8 / 8 / 7,5 / 8,5**
+
+- Codex vẽ lại hai khung: đàn piano phủ khăn (04b), cổng hé có xích (15b). Bảy câu viết lại, sáu câu trong đó sửa sau vòng cuối, **chưa chấm lại**.
+- Tranh vẫn 7,5: khe cổng và sợi xích chưa khớp hẳn giữa các khung.
