@@ -67,5 +67,11 @@ Mốc của Nghĩa: cột nào cũng từ 8. Mỗi vòng một người đọc l
 
 - Chữ: mỗi câu người đọc phải đọc lại đều viết lại cho nối thẳng câu trước. Chương 8 bỏ một mạch (vì sao không tố móng cũ) và gộp vào chuyện lá vông. Chương 10 nói rõ vì sao vua trộm dao và có khung cho thấy sẹo răng trên tay vua.
 - Tranh: vá bằng klein trên máy rồi dán đúng chỗ (gậy tự đứng, chuỗi hạt vua, cổng sân đấu cùng một kiểu, bỏ lầu và trống thừa phía đối diện, bỏ người thừa).
-- **Chương 10 chưa đạt**: cột tranh vòng cuối 7. Cần làm tiếp: cũi trong rừng (khung 23) mới thấy một tấm, mắt đục của Mun khó thấy ở khung 15, 23, 26.
 - Còn yếu: áo tối của vua lúc trơn lúc có hoa văn; mắt đục của Mun khó thấy ở khung nhỏ.
+
+### 27/12/2026: chương 10 chấm lại (dễ hiểu / thoại / tranh / cái kết)
+
+8,5 / 8 / 7 / 8 → 8 / 7,5 / 8 / 7,5 → 8,5 / 8 / 7,5 / 8 → **8 / 8 / 7,5 / 7,5**
+
+- Cũi trong rừng đã đủ bốn mặt, có mái (23d). Dấu răng trên tay vua vẽ lại hai lần (20h), bỏ hạt sen trên tay Phụ chính lúc bắt người (19c). Hai chỗ này sửa sau vòng cuối, **chưa chấm lại**.
+- Còn yếu: kết hơi nhanh, vua chỉ thua bằng một câu; mắt đục của Mun khó thấy ở khung nhỏ.

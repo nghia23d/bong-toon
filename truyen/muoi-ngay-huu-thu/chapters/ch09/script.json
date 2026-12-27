@@ -56,7 +56,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "01c"
+   "image": "01d"
   },
   {
    "id": "ch09-p02",
@@ -161,7 +161,14 @@
     {
      "who": "hac",
      "type": "narr",
-     "text": "“Đêm ta ngồi cạnh Diễn đệ, ta dặn lão bán giấy nói thư vừa viết xong. Nàng hết ngờ ta.”",
+     "text": "“Thư ta viết sẵn. Ta ngồi uống trà với Diễn đệ, dặn lão bán giấy bảo là thư vừa viết.”",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "hac",
+     "type": "narr",
+     "text": "“Nên nàng chẳng ngờ người viết thư là ta.”",
      "x": 50,
      "y": 98
     }
@@ -169,16 +176,8 @@
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
-   "reuse": {
-    "from": "ch03-p21",
-    "crop": [
-     40,
-     22,
-     60,
-     50
-    ]
-   },
-   "image": null
+   "reuse": null,
+   "image": "03b"
   },
   {
    "id": "ch09-p04",
@@ -233,7 +232,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "04"
+   "image": "04b"
   },
   {
    "id": "ch09-p05",
@@ -360,7 +359,16 @@
    "action_en": "THOI looks down at the rolled scroll in his hands (the brown water stain visible on the rolled edge of its border)",
    "background_en": "soft dark",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Bức này ta vẽ. Bức hôm tiệc ta chê giả mới là bức thật, còn treo ở từ đường.",
+     "x": 30,
+     "y": 90,
+     "than": 45
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -389,18 +397,17 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Bức này ta vẽ. Bức thật đang treo ở từ đường, chính bức ta phán giả hôm tiệc.",
+     "text": "Nàng nói ra cũng chẳng ai tin. Ta mới là giám họa.",
      "x": 60,
      "y": 62,
-     "than": 45
+     "than": 52
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Nàng nói ra cũng chẳng ai tin. Ta mới là giám họa.",
+     "text": "Còn tờ hưu thư kia... Bùi Diễn tính giỏi thật.",
      "x": 60,
-     "y": 86,
-     "than": 52
+     "y": 86
     }
    ],
    "sfx": [],
@@ -429,14 +436,6 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "hac",
-     "type": "say",
-     "text": "Còn tờ hưu thư kia... Bùi Diễn tính giỏi thật.",
-     "x": 82,
-     "y": 5,
-     "off": true
-    },
-    {
      "who": "tien",
      "type": "inner",
      "text": "Đêm tiệc, nhờ hưu thư mà ta không bị giải đi.",
@@ -455,7 +454,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "11b"
+   "image": "11c"
   },
   {
    "id": "ch09-p12",
@@ -556,25 +555,25 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Thôi bỏ lại cuộn tranh.",
+     "text": "Thôi chìa cuộn tranh ra trả.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Đệ thích thì cứ giữ lấy, Diễn đệ. Ta về.",
-     "x": 24,
-     "y": 17,
-     "off": true
+     "text": "Thích thì đệ cứ giữ. Ta về đây.",
+     "x": 28,
+     "y": 19,
+     "than": 58
     },
     {
      "who": "hac",
      "type": "say",
      "text": "Giờ Ngọ ngày thứ mười, tờ cầm đồ kia đủ buộc tội đệ.",
-     "x": 26,
-     "y": 31,
-     "off": true
+     "x": 28,
+     "y": 90,
+     "than": 60
     }
    ],
    "sfx": [],
@@ -583,10 +582,10 @@
    "reuse": {
     "from": "ch09-p14",
     "crop": [
-     45,
-     10,
-     50,
-     70
+     5,
+     36,
+     92,
+     54
     ]
    },
    "image": null
@@ -700,7 +699,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Chàng lấy thiếp làm mồi. Cả lão bán giấy nữa!",
+     "text": "Chàng đem thiếp làm mồi, còn để lão bán giấy chết oan!",
      "x": 30,
      "y": 13,
      "than": 26
@@ -749,14 +748,14 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Sáng đó lão đã chết, gia nhân Phúc lại báo lão về nhà rồi. Hắn nói dối.",
+     "text": "Lão chết từ trong đêm. Vậy mà sáng ra, Phúc còn báo ta lão đã về tới nhà.",
      "x": 60,
      "y": 67
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Chưa có chứng cứ. Ta chờ Phúc dẫn tới kẻ đứng sau.",
+     "text": "Khi ấy ta chưa có chứng cứ, đành để Phúc dẫn ta tới chủ của hắn.",
      "x": 60,
      "y": 88
     }
@@ -887,7 +886,7 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Tờ tự thú cũng để che cho nàng. Mất tranh vua ban, một mình ta nhận tội.",
+     "text": "Tờ tự thú cũng để che cho nàng. Lỡ mất tranh vua ban, một mình ta nhận tội.",
      "x": 76,
      "y": 84,
      "than": 78
@@ -948,7 +947,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Phúc đứng hầu trà, nghe không sót một lời.",
+     "text": "Phúc đứng rót trà bên cạnh, nghe không sót một lời.",
      "x": 50,
      "y": 98
     }
@@ -957,7 +956,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "22c"
+   "image": "22d"
   },
   {
    "id": "ch09-p22a",
@@ -1036,7 +1035,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Thiếp biết. Cả bát lê chưng nữa.",
+     "text": "Thiếp biết. Bát lê chưng cũng là chàng.",
      "x": 77,
      "y": 84
     }
@@ -1069,7 +1068,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khuya, ở từ đường, Bùi Diễn lén cất một thứ vào chiếc hộp.",
+     "text": "Khuya, ở từ đường. Bùi Diễn giấu một thứ vào chiếc hộp, không nói với ai.",
      "x": 50,
      "y": 2
     }
@@ -1118,7 +1117,33 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "24d"
+   "image": "24e"
+  },
+  {
+   "id": "ch09-p24b",
+   "mood": "A",
+   "place": "tu-duong",
+   "scene_tint": "cold grey dawn through incense smoke",
+   "shot": "close-up of the slashed scroll, no people",
+   "group_with": null,
+   "cast": [],
+   "action_en": "the hanging scroll seen close: three long diagonal knife cuts, torn silk strips hanging down, a brown water stain at the lower border",
+   "background_en": "a quiet ancestral hall: black ancestor tablets on a tiered altar, incense smoke, and on the side wall the hanging scroll painting of a spring river ferry inside a glass-less wooden display niche",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Lưỡi dao đã rạch nát mặt lụa.",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "25"
   }
  ]
 }

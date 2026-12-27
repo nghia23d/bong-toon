@@ -4,7 +4,7 @@
 # "05+16" = hai khung chung một ảnh ngang (nửa credit); "21" = vẽ riêng. Ghép hai khung dùng chung nhân vật, nơi chốn, đồ vật để ảnh mẫu không quá 5 (in thử: CAP="05+16" XEM=0 node tools/ve-anh/tao-prompt.mjs <chương> | grep Refs).
 # Khung đã có PNG trong out/ thì bỏ qua. Mở vài phiên song song được, mỗi phiên khoảng 3 ảnh.
 set -uo pipefail
-N=$1; export CAP="$2" XEM=0 LO=9 DOI=1; CH=$(printf '%02d' "$N"); R=${TRUYEN:+truyen/$TRUYEN}; OUT=${R:-.}/chapters/ch$CH/out; mkdir -p "$OUT" logs
+N=$1; export CAP="$2" XEM=0 LO=9 DOI=1; CH=$(printf '%02d' "$((10#$N))"); R=${TRUYEN:+truyen/$TRUYEN}; OUT=${R:-.}/chapters/ch$CH/out; mkdir -p "$OUT" logs
 node tools/ve-anh/kiem-ve.mjs "$N" > /dev/null || { node tools/ve-anh/kiem-ve.mjs "$N"; exit 1; }
 LOG=logs/ve-${TRUYEN:+$TRUYEN-}ch$CH-$(echo "$CAP" | tr ' +' '__' | cut -c1-40).txt
 F=(--disable multi_agent --disable plugins --disable apps --disable browser_use --disable computer_use --disable goals --disable skill_search --disable tool_suggest --disable in_app_browser)

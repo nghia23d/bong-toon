@@ -48,6 +48,22 @@ Người đọc lạ chấm: dễ hiểu / thoại / tranh / muốn đọc tiế
 
 Còn yếu ở chương 7 đến 9: nét mặt Tín cười ở vài khung đang buồn (ch07-01, 05; ch08-20, 24; ch09-02, 10), miếng vá khuỷu có khung lộ cả hai bên, bìa sổ của Tín lúc nâu lúc xanh rêu (ch08). Đáng vẽ lại trước khi đọc thử vòng mới.
 
-Còn yếu ở chương 2: khung 24 máy rơi ngửa mặt mà khung 25 đã nằm úp; tấm thẻ khen ở khung 08 chỉ là nét ngoằn ngoèo; dây xích có khung không thấy.
 
 Còn yếu ở chương 1: mặt dây âm thoa khung 14, 26 trông như cái kẹp; mặt trong cổng gắn xích bằng bản sắt, mặt ngoài móc vào vòng nên dễ tưởng vẽ lệch.
+
+### 27/12/2026: người lạ đọc lại chương 2 đến 9 (dễ hiểu / thoại / tranh / muốn đọc tiếp)
+
+| Chương | Bản cũ | Các vòng sửa | Vòng cuối |
+|---|---|---|---|
+| 2 | 7 / 7,5 / 7,5 / 8 | 7,5/8/8/8,5; 7/7,5/7/8,5 | **7,5 / 8 / 8 / 8,5** |
+| 3 | 8,5 / 8,5 / 7,5 / 9 | 7,5/8/7,5/9; 7,5/8/7,5/9 | **8 / 8,5 / 8 / 8,5** |
+| 4 | 8 / 8,5 / 8 / 9 | sửa một câu | |
+| 5 | 8,5 / 9 / 8 / 9 | sửa hai câu | |
+| 6 | 8 / 8 / 8 / 9 | sửa một câu | |
+| 7 | 6,5 / 8 / 7,5 / 8 | 7/7,5/8/8,5; 7,5/8/7,5/9 | **8 / 8,5 / 8,5 / 8,5** |
+| 8 | 7,5 / 8,5 / 8 / 9 | | **8 / 8 / 8,5 / 8,5** |
+| 9 | 8 / 8,5 / 8,5 / 9 | sửa hai câu | |
+
+- Codex vẽ lại 11 khung: ch02-16, 24; ch03-12, 26; ch07-01, 03, 05, 13, 19; ch08-20, 24; thêm khung mới ch07-24b (tấm thẻ trên cửa tiệm). Máy Mac vá: bỏ cái ly ở túi áo (ch02-23b), thêm khăn vàng (ch07-19). Chữ con nít trên phong bì (ch07-28b) viết bằng máy, không phải AI vẽ.
+- Chương 2 còn cột dễ hiểu 7,5. Hai câu bị chê đã viết lại sau vòng cuối, **chưa chấm lại**.
+- Còn yếu: tấm thẻ khen trên bảng tiệm chỉ là nét ngoằn ngoèo; xích cổng có khung thấy khung không.

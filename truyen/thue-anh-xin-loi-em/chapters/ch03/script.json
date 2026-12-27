@@ -1,7 +1,7 @@
 {
  "n": 3,
  "title": "Cái gì em cũng nghe ra.",
- "hook": "Câu làm Ngân đau nằm trong sổ của Tín. Anh gập sổ lại, không dò tên người mua.",
+ "hook": "Câu làm Ngân đau cũng có trong sổ của Tín. Anh gập sổ lại, không dò tên người mua.",
  "panels": [
   {
    "id": "ch03-p01",
@@ -164,7 +164,7 @@
     {
      "who": "khach",
      "type": "sms",
-     "text": "Cái bữa tôi có lỗi, cũng là thứ Năm.",
+     "text": "Hôm tôi làm sai cũng là thứ Năm.",
      "x": 34,
      "y": 14
     },
@@ -396,7 +396,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Ảnh còn chưa biết là ảnh có lỗi mà.",
+     "text": "Ảnh có biết mình sai chỗ nào đâu.",
      "x": 56,
      "y": 91,
      "than": 66
@@ -456,7 +456,7 @@
      "expression": "eyes on the torn elbow in her arms, says it lightly, as if about somebody else"
     }
    ],
-   "action_en": "in the narrow gap one vertical strip of NGAN standing inside: half of her lowered face under the cream hood with the beauty mark under her own LEFT eye, and just above the chain one hand holding the torn teal velvet elbow, its fingertip pushing a loose thread back in; fine rain falls in front of the gap",
+   "action_en": "in the gap one vertical strip of NGAN standing inside: her lowered face under the cream hood with the beauty mark under her own LEFT eye; she carries the empty, folded teal velvet blazer over her forearm, clearly nobody is wearing it, the limp empty sleeve hangs down over the chain, and her fingertips push a loose thread back into the torn elbow; behind the gap only rain and garden, nobody else in the picture",
    "background_en": "close view of the two tall solid plank gate leaves painted faded sky blue, worn to pale wood along the edges, open one hand-span (about 20 cm) in the middle with a thin steel chain across the gap at chest height; a rough grey stone post on the right with a small round white enamel lamp, lit; ochre-yellow plaster wall; fine drizzle, water drops on the chain, thin branches with tiny closed dark-pink buds from the upper left",
    "technique": null,
    "dialogue": [
@@ -505,7 +505,16 @@
    "action_en": "TIN from behind on the LEFT in his wet white T-shirt, his RIGHT arm bent behind his back; in the centre of the picture, large and sharp, that half-open RIGHT hand, palm toward us, clear violet ink on the thumb and the index fingertip; beyond him on the RIGHT, soft, the gap with one amber eye of NGAN",
    "background_en": "close view of the two tall solid plank gate leaves painted faded sky blue, worn to pale wood along the edges, open one hand-span (about 20 cm) in the middle with a thin steel chain across the gap at chest height; a rough grey stone post on the right with a small round white enamel lamp, lit; ochre-yellow plaster wall; fine drizzle, water drops on the chain, thin branches with tiny closed dark-pink buds from the upper left",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tin",
+     "type": "inner",
+     "text": "Câu đó nghe quen quá! Bữa nay quên đeo găng, tay còn dính mực gõ thẻ.",
+     "x": 50,
+     "y": 92,
+     "than": 74
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -640,7 +649,15 @@
    "action_en": "side view at ground level: on the LEFT TIN's two brown leather boots stand still side by side on the wet grey stone, toes pointing RIGHT, their tips a finger's width before the worn edge of the stone threshold in the middle of the picture; rain drops bounce on the stone around the boots; the RIGHT half of the picture is one smooth empty bed of wet green moss",
    "background_en": "wet grey stone and moss, blurred warm light far behind",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tin",
+     "type": "inner",
+     "text": "Cổng mở rồi. Mà chân tôi không dám bước vô.",
+     "x": 50,
+     "y": 90
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -748,7 +765,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Hết tháng Một. Xong lần thứ mười là cổ đi.",
+     "text": "Đủ mười thứ Năm là hết tháng Một. Lúc đó cổ đi rồi.",
      "x": 50,
      "y": 9
     }
@@ -881,7 +898,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Phủ khăn không?",
+     "text": "Đàn phủ khăn không?",
      "x": 52,
      "y": 93,
      "than": 66
@@ -969,7 +986,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Ai ôm giỏ trái cây lấp ló vậy? Chắc ông khách giấu tên.",
+     "text": "Ai ôm giỏ trái cây lấp ló dòm cổng vậy? Hay ông khách thuê mình?",
      "x": 30,
      "y": 91
     }
@@ -1000,11 +1017,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Tối đó, tiệm Nói Hộ.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "tin",
      "type": "inner",
      "text": "Gói chia tay, mười câu, tôi viết. Hồi đó bán chạy nhất tiệm.",
      "x": 50,
-     "y": 8
+     "y": 17
     },
     {
      "who": "",
@@ -1026,14 +1050,14 @@
    "mood": "A",
    "place": "tiem-noi-ho",
    "scene_tint": "warm green-gold desk lamp, dark blue rainy window",
-   "shot": "close-up from below the lamp, slightly low angle, half of his face in shadow",
+   "shot": "medium close-up, eye level, his whole face clearly lit by the desk lamp from the RIGHT",
    "group_with": null,
    "cast": [
     {
      "id": "tin",
      "version": "camel",
      "position": "fg",
-     "expression": "the colour has gone from his face, eyes fixed on the closed cover, he does not want to look further"
+     "expression": "worried and pale, brows drawn together, eyes on the closed cover; exactly the same face, light warm skin and brown curly hair as in his reference picture"
     }
    ],
    "action_en": "both of TIN's hands press the thick order ledger shut, violet ink only on his RIGHT thumb and index fingertip, fingers spread on its cover",

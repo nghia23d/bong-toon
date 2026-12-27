@@ -84,5 +84,11 @@ Mốc của Nghĩa: cột nào cũng từ 8. Mỗi vòng một người đọc l
 
 - Chữ: luật hưu thư nói gọn (đủ mười ngày mới có hiệu lực), chương 2 bỏ hai khung lạc mạch, chương 3 thêm khung chủ hiệu cầm đồ, chương 9 giải thích mẹo lão bán giấy.
 - Tranh: chữ viết tay ở chương 4 khung 7a vẽ lại thành hàng dọc (các lá thư khác chưa vẽ lại); vá chi tiết sai bằng klein trên máy.
-- **Chương 9 chưa chấm lại**: điểm trong bảng là của bản trước khi sửa lời và thêm khung giải thích mẹo lão bán giấy. Cần chấm lại; khung 14a vẫn dùng lại tranh cũ.
 - Còn yếu: vài tờ giấy xa vẫn chỉ là nét giả chữ; trâm của Tiên lúc một bên lúc hai bên.
+
+### 27/12/2026: chương 9 chấm lại (dễ hiểu / thoại / tranh / muốn đọc tiếp)
+
+8 / 8 / 7,5 / 9 → 7,5 / 7,5 / 7,5 / 9 → 7,5 / 8 / 7,5 / 9 → **7,5 / 7,5 / 8 / 8,5**
+
+- Vẽ lại mặt Tiên ở khung 1, 4, 11, 22 cho dịu; cảnh hồi tưởng 3a ngả màu cũ; tranh từ đường thấy rõ vết rạch và có thêm khung cận (25); khung 14a thấy cuộn tranh chìa ra.
+- Sáu câu bị chê ở vòng cuối (mẹo "thư vừa viết", lão bán giấy, Phúc) đã viết lại, **chưa chấm lại**.
