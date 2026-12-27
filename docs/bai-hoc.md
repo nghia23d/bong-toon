@@ -32,6 +32,7 @@ Chỉ ghi điều sẽ lặp lại ở truyện khác. Đã thành luật trong 
 - Chỉ mục Spotlight hỏng sau khi máy sập có thể ăn 40 GB trong vài phút (`mds_stores` chạy cao, `mdutil -s` báo lỗi) → `sudo mdutil -i off /System/Volumes/Data`, chủ máy phải tự gõ.
 - `/private/tmp` mất khi máy khởi động lại: file làm dở để trong repo hoặc `.may-ve/`, commit sớm.
 - Dò lỗi trong log Codex phải khớp `^ERROR:`; log chứa cả tài liệu Codex đọc.
+- **Khung cần chỉ một chỗ nhỏ đúng** (vết dao, dấu răng, vệt mực): lấy lại tranh chương trước hoặc ghép, tô bằng script nhanh và đúng hơn nhờ máy vẽ lại. Trước khi ghi PNG mới, xem tên đã có trong `out/` chưa. Hết lỗi cụ thể thì thôi chấm: cột tranh lệch nhau theo người đọc, không phải theo tranh.
 
 ## Gu của Nghĩa
 - **Thích:** nhất quán hơn hết; điện thoại trước rồi máy tính kỹ như nhau; menu hamburger; thanh tiến độ thẳng mảnh; trang chủ gọn; chương 20–25 khung; nhân vật nhìn là biết ai; làm tới đâu ra tới đó, thiếu vài khung bổ sung sau; chống copy nhưng không hại SEO.
