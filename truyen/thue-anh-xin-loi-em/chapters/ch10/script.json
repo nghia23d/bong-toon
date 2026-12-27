@@ -105,14 +105,14 @@
     {
      "who": "ngan",
      "type": "inner",
-     "text": "Tắt đèn. Khóa cổng. Lên xe. Y chang cái trò tôi tính rồi bỏ.",
+     "text": "Tắt đèn, khóa cổng, để anh đứng ngoài. Y như màn trả đũa tôi từng tính.",
      "x": 50,
      "y": 9
     },
     {
      "who": "ngan",
      "type": "inner",
-     "text": "Mà bữa nay… có người tới.",
+     "text": "Tôi bỏ kế đó rồi mà. Sao vẫn làm y vậy?",
      "x": 50,
      "y": 90
     }
@@ -143,16 +143,23 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Cô gọi cho nhà hát.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "ngan",
      "type": "say",
      "text": "Dạ, sáng mai con không kịp.",
      "x": 50,
-     "y": 9
+     "y": 13
     },
     {
      "who": "nhahat",
      "type": "say",
-     "text": "Vậy tôi mượn thợ khác. Cô vô trễ thì làm chân phụ, tới giao thừa. Chịu không?",
+     "text": "Vậy tôi kêu thợ khác làm chính. Cô vô sau, làm chân phụ tới giao thừa. Chịu không?",
      "x": 50,
      "y": 90,
      "off": true
@@ -226,7 +233,7 @@
     {
      "who": "ngan",
      "type": "inner",
-     "text": "Ba năm toàn ngồi đợi chữ. Lần này tôi tự đi tới.",
+     "text": "Ba năm toàn ngồi đợi người ta tới. Lần này tôi tự đi.",
      "x": 50,
      "y": 91
     }
@@ -266,7 +273,7 @@
     {
      "who": "ngan",
      "type": "inner",
-     "text": "Lần này tới phiên tôi trễ.",
+     "text": "Anh đợi rồi về mất. Lần này tới phiên tôi trễ.",
      "x": 50,
      "y": 90
     }
@@ -299,14 +306,14 @@
     {
      "who": "ngan",
      "type": "inner",
-     "text": "Không có chữ nào hết. …Cái này thì đúng.",
+     "text": "Tấm thẻ trắng của anh. Không chữ nào hết. …Cái này thì đúng.",
      "x": 50,
      "y": 9
     },
     {
      "who": "ngan",
      "type": "inner",
-     "text": "Vậy năm giờ chiều nay. Cho đúng giờ, đúng chỗ.",
+     "text": "Vậy năm giờ chiều nay. Đúng giờ hẹn, đúng cổng này.",
      "x": 50,
      "y": 91
     }
@@ -353,8 +360,8 @@
      "who": "dieu",
      "type": "say",
      "text": "Tín. Đèn bên dốc sáng kìa.",
-     "x": 66,
-     "y": 90
+     "x": 76,
+     "y": 18
     }
    ],
    "sfx": [],
@@ -456,7 +463,7 @@
      "type": "say",
      "text": "Lên rồi xuống. Tôi thấy có người đứng trước cổng.",
      "x": 66,
-     "y": 22
+     "y": 62
     },
     {
      "who": "tin",
@@ -541,8 +548,8 @@
      "who": "tin",
      "type": "say",
      "text": "“Đừng đi.”",
-     "x": 32,
-     "y": 24
+     "x": 34,
+     "y": 64
     },
     {
      "who": "ngan",
@@ -570,10 +577,10 @@
      "id": "tin",
      "version": "scarf",
      "position": "fg",
-     "expression": "quiet, no pose, it is simply so"
+     "expression": "quiet regret, NOT smiling: mouth closed, brows drawn up in the middle, eyes lowered and sorry, no pose"
     }
    ],
-   "action_en": "TIN looks at NGAN outside the picture on the RIGHT, his inky hand closed around the end of his scarf",
+   "action_en": "TIN looks down past NGAN outside the picture on the RIGHT, his RIGHT hand closed around the end of his scarf, violet ink stains on that thumb tip and index fingertip",
    "background_en": "sky-blue plank leaves and a cloud of pink cherry blossom, softly blurred",
    "technique": null,
    "dialogue": [
@@ -713,13 +720,13 @@
      "who": "tin",
      "type": "say",
      "text": "Ừ. Tôi cũng còn.",
-     "x": 32,
-     "y": 22
+     "x": 30,
+     "y": 62
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "Tám tấm đâu? Đưa tôi đọc.",
+     "text": "Mấy tấm thẻ hồi đó đâu? Đưa tôi đọc.",
      "x": 38,
      "y": 90
     }
@@ -811,7 +818,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "…Câu này đúng. Đốt luôn.",
+     "text": "…Câu này đúng. Mà cũng đốt luôn.",
      "x": 62,
      "y": 90
     }
@@ -932,10 +939,10 @@
      "id": "tin",
      "version": "scarf",
      "position": "fg",
-     "expression": "no text to hide behind, eyes wet, speaking to one single person"
+     "expression": "sincere apology, NOT smiling: eyes wet and shining, brows drawn up in the middle, lips just parted on a quiet word, no teeth, speaking to one single person"
     }
    ],
-   "action_en": "TIN has lowered the blank white card and looks straight at us",
+   "action_en": "TIN has lowered the blank white card to his chest, held in both hands at the bottom edge of the picture, violet ink stains on his RIGHT thumb tip and index fingertip, and looks straight at us",
    "background_en": "blue dusk, one round gold spot of the lamp on the RIGHT, softly blurred",
    "technique": null,
    "dialogue": [
@@ -949,7 +956,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Hồi đó anh không hỏi tên em.",
+     "text": "Hồi viết thẻ, anh không hỏi gửi cho ai. Ai dè người nhận là em.",
      "x": 50,
      "y": 90
     }
@@ -975,7 +982,7 @@
      "expression": "only her hand and the plum-red coat visible"
     }
    ],
-   "action_en": "NGAN's fingers have just let go of the old steel tuning fork; it swings back on its black cord against her coat, silent, untouched",
+   "action_en": "NGAN's fingers have just let go of the old steel tuning fork; it swings back on its black cord against her coat, silent, untouched; the fork hangs the right way round: the black cord is tied to the round ball at the end of the single stem at the TOP, the two straight prongs point DOWN, exactly as in the prop sheet",
    "background_en": "plum-red wool in firelight",
    "technique": null,
    "dialogue": [],
@@ -1006,7 +1013,7 @@
      "expression": "seen from behind, shoulders just softening"
     }
    ],
-   "action_en": "NGAN, one step higher on the RIGHT, hugs TIN tight around the neck, her face over his shoulder toward us, eyes closed, her two hands flat on the back of his blazer; TIN on the LEFT is seen from behind, both arms closed around her waist so that only his sleeves show, the red felt patch on his LEFT elbow clearly visible at the LEFT side of the picture; pink petals fall",
+   "action_en": "NGAN, one step higher on the RIGHT, hugs TIN tight around the neck, her face over his shoulder toward us, eyes closed, her two hands flat on the back of his blazer; TIN on the LEFT is seen from behind, both arms closed around her waist so that only his sleeves show, the red felt patch on his LEFT elbow large, upright, oval, bright red with cream stitches, clearly visible on the bent LEFT sleeve at the LEFT side of the picture; pink petals fall",
    "background_en": "wide open sky-blue gate, lit enamel lamp on the RIGHT, the whole cherry tree in full pink bloom",
    "technique": null,
    "dialogue": [
@@ -1121,46 +1128,46 @@
    "mood": "C",
    "place": "ben-xe-khuya",
    "scene_tint": "cold deep blue night, one pale yellow pool of light from the lamp post above the bench",
-   "shot": "close-up from above on the open page",
+   "shot": "medium close-up of the two of them side by side on a bench, both heads in the upper half, the open ledger on their knees in the lower half",
    "group_with": null,
    "cast": [
     {
      "id": "ngan",
      "version": "beret",
      "position": "fg",
-     "expression": "only her writing hand and plum-red coat cuff visible"
+     "expression": "looking down at the line she has just drawn, a small satisfied smile"
     },
     {
      "id": "tin",
      "version": "scarf",
      "position": "fg",
-     "expression": "only his inky fingers holding the edge of the book"
+     "expression": "looking down at the page, touched, a small closed-mouth smile"
     }
    ],
-   "action_en": "NGAN's hand with a small blue pen has just drawn one long straight blue line through the last row of the order ledger, the crossed-out row runs across the lower middle of the picture; above it neat rows of violet pen squiggles; TIN's inky fingertips hold the LEFT edge of the book",
-   "background_en": "dark green cloth cover on two knees, wet asphalt far below, out of focus",
+   "action_en": "TIN on the LEFT and NGAN on the RIGHT sit shoulder to shoulder, the open order ledger lies across their knees; NGAN's hand with a small blue pen has just drawn one long straight blue line right THROUGH the last written row, so that row is clearly crossed out; above it neat rows of violet pen squiggles only, no red marks anywhere on the page; TIN's RIGHT hand holds the LEFT edge of the book, small uneven violet ink smudges on the skin of that thumb and index fingertip, natural unpainted nails",
+   "background_en": "mountain bus station at night, wet asphalt with warm lamp reflections, the dark side of a parked coach, all softly out of focus",
    "technique": null,
    "dialogue": [
     {
      "who": "ngan",
      "type": "say",
-     "text": "Hết nợ rồi đó.",
+     "text": "Chuyến xe anh nợ, em gạch rồi đó.",
      "x": 60,
      "y": 8
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "Chưa. Còn nợ em một chuyến xe.",
-     "x": 30,
-     "y": 21
+     "text": "Chưa hết đâu. Anh còn phải đi một chuyến, tới chỗ em.",
+     "x": 28,
+     "y": 58
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "Vậy hăm tám Tết anh vô trả.",
+     "text": "Vậy hăm tám Tết, anh vô Sài Gòn nha.",
      "x": 68,
-     "y": 35
+     "y": 91
     }
    ],
    "sfx": [],
@@ -1191,14 +1198,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bốn mươi lá thư: người chửi, người cảm ơn, người im luôn.",
+     "text": "Bốn mươi lá thư xin lỗi gửi đi: người chửi, người cảm ơn. Rồi có ông khách ghé tiệm.",
      "x": 50,
      "y": 2
     },
     {
      "who": "khachong",
      "type": "say",
-     "text": "Tôi muốn tự viết cho bả. Bắt đầu sao đây?",
+     "text": "Tôi muốn tự viết cho bà xã. Bắt đầu sao đây?",
      "x": 34,
      "y": 16
     },
@@ -1250,7 +1257,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng hăm tám Tết.",
+     "text": "Sáng hăm tám Tết, trước giờ anh ra xe.",
      "x": 50,
      "y": 2
     },
@@ -1303,7 +1310,7 @@
     {
      "who": "lam",
      "type": "say",
-     "text": "Đường xa.",
+     "text": "Đường xa. Đem theo ăn.",
      "x": 68,
      "y": 9
     },
@@ -1356,7 +1363,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Thứ Năm thứ mười một. Sài Gòn.",
+     "text": "Chiều, nhà hát Sài Gòn. Thứ Năm thứ mười một. Ngân vừa làm vừa hát.",
      "x": 50,
      "y": 2
     },
@@ -1364,8 +1371,8 @@
      "who": "ngan",
      "type": "say",
      "text": "Là la lá… la…",
-     "x": 50,
-     "y": 34
+     "x": 60,
+     "y": 19
     },
     {
      "who": "bagac",
@@ -1402,14 +1409,14 @@
      "expression": "from behind at the LEFT edge, curls and shoulder, out of focus"
     }
    ],
-   "action_en": "NGAN has come out of the dim corridor into the sun of the open doorway, the tuning lever still in her hand, and leans against the door leaf on the RIGHT; TIN's shoulder at the LEFT edge",
+   "action_en": "NGAN has come out of the dim corridor into the sun of the open doorway, the tuning lever still in her hand, and leans against the door leaf on the RIGHT; TIN's shoulder at the LEFT edge; she wears the cream SILK blouse with the small round collar and elbow sleeves, smooth shiny silk, not a knitted sweater; clean cheeks, only her beauty mark",
    "background_en": "dark-brown wooden door leaf and pale-grey stucco, softly blurred",
    "technique": null,
    "dialogue": [
     {
      "who": "ngan",
      "type": "say",
-     "text": "Em cứ nghĩ: “Chắc xe trễ.”",
+     "text": "Đợi anh nãy giờ, em cứ nghĩ: “Chắc xe trễ.”",
      "x": 60,
      "y": 9
     },
@@ -1462,7 +1469,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Ra Giêng em xin thẳng chân thợ chính. Hết nhát rồi.",
+     "text": "Em xin làm thợ chính luôn rồi. Ra Giêng được lên. Hết nhát!",
      "x": 62,
      "y": 9
     },
@@ -1510,7 +1517,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "…Thôi, để anh tự nói.",
+     "text": "Thẻ anh viết sẵn nè. …Thôi, để anh tự nói.",
      "x": 46,
      "y": 90
     }
@@ -1589,7 +1596,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Ủa, bữa nay không nói giùm hả?",
+     "text": "Ủa, không nói giùm em luôn hả?",
      "x": 60,
      "y": 80
     },
@@ -1707,8 +1714,8 @@
      "expression": "on tiptoe, eyes closed, smiling into the kiss"
     }
    ],
-   "action_en": "NGAN on tiptoe on the RIGHT and TIN bending down on the LEFT kiss gently in the open doorway; her hand lies on his cheek, the low sun shines between them, white frangipani petals on the steps",
-   "background_en": "dark-brown wooden door leaf and pale-grey stucco, softly blurred",
+   "action_en": "NGAN on tiptoe on the RIGHT and TIN bending down on the LEFT kiss gently in the open doorway; her hand lies on his cheek, the low sun from the LEFT edges both faces with gold, white frangipani petals on the steps",
+   "background_en": "behind the open doorway the dim theatre corridor with ropes and stage flats, NO garden and no trees behind the door; dark-brown wooden door leaf and pale-grey stucco; the low sun comes from the street side, LEFT",
    "technique": null,
    "dialogue": [],
    "sfx": [],
@@ -1725,7 +1732,7 @@
    "shot": "wide shot, straight frontal view at adult eye level, the door exactly centred, exactly the same composition as the blue gate; calm closing picture",
    "group_with": null,
    "cast": [],
-   "action_en": "the wide open back door in the late sun, the round lamp glowing on the wall on the RIGHT; in the lower middle of the picture, large and clear, a terracotta pot of yellow chrysanthemums stands on the top step, and at its front between the stems sits one roasted sweet potato in an open twist of plain brown paper, its split golden-orange flesh showing; the steps and the doorway are quiet and empty",
+   "action_en": "the wide open back door in the late sun, the round lamp glowing on the wall on the RIGHT; in the lower middle of the picture, large and clear, a terracotta pot of yellow chrysanthemums stands on the top step, and at its front between the stems one roasted sweet potato in an open twist of plain brown paper rests ON THE SOIL INSIDE the pot, half leaning on the rim, nothing lies on the step, its split golden-orange flesh showing; the steps and the doorway are quiet and empty",
    "background_en": "the back door of an old city theatre, locked-off camera with the same composition as the gate picture: straight frontal view at adult eye level, about five metres back, the door exactly centred. Two tall plain dark-brown wooden door leaves in a wide pale-grey stucco wall with simple old mouldings, two wide worn stone steps in front, on the RIGHT a round white enamel wall lamp on a short curved black iron bracket, on the LEFT a tall potted frangipani, one loose worn red brick on the threshold at the foot of the RIGHT leaf; through the doorway a dim corridor with ropes and stage flats, a round wall clock with a blank face and a wooden stool. STATE: both leaves wide open, the red brick wedged under the RIGHT leaf, lamp lit, NOBODY in the picture; on the top step a terracotta pot of yellow chrysanthemums with one roasted sweet potato in brown paper resting on the soil",
    "technique": null,
    "dialogue": [

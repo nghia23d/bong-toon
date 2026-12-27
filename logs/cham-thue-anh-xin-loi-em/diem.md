@@ -42,6 +42,9 @@ Người đọc lạ chấm: dễ hiểu / thoại / tranh / muốn đọc tiế
 | 24/12/2026 | 8, đọc lượt 1, 2, 3 | 6,5/8/7/8,5 · 7/8/7,5/8,5 · **6,5/8/8/8,5** | kể lại đúng; hết ba vòng, sửa năm câu bị chê (máy chữ, chồng thẻ chị khách để lại, phong bì) rồi đăng |
 | 24/12/2026 | 9, tranh | nhất quán 9,2 · chung 8,8 | |
 | 24/12/2026 | 9, đọc lượt 1, 2, 3 | 7/8/8/8,5 · 7,5/8,5/8,5/9 · **7,5/8,5/7,5/8,5** | kể lại đúng; hết ba vòng, sửa sáu câu bị chê rồi đăng |
+| 27/12/2026 | 10, tranh | nhất quán 9,1 · chung 8,8 | 42 khung; vẽ lại 15, 25, 26, 27, 29, 33, 40, 41 |
+| 27/12/2026 | 10, tranh lượt 2 (8 khung vẽ lại) | 8,6 · 8,4 | sau đó sửa tay: âm thoa treo ngược ở 33, 37–40, chín ô gạch trên tờ lịch 22, mép ảnh 29 |
+| 27/12/2026 | 10, đọc lượt 1, 2, 3, 4 | 7/8/8,5/9 · 7,5/8/8,5/8,5 · 7,5/8/8/8,5 · **8/8,5/8,5/9** | cả bốn kể lại đúng; sửa thêm bốn câu bị chê ở lượt cuối rồi đăng |
 
 Còn yếu ở chương 7 đến 9: nét mặt Tín cười ở vài khung đang buồn (ch07-01, 05; ch08-20, 24; ch09-02, 10), miếng vá khuỷu có khung lộ cả hai bên, bìa sổ của Tín lúc nâu lúc xanh rêu (ch08). Đáng vẽ lại trước khi đọc thử vòng mới.
 
