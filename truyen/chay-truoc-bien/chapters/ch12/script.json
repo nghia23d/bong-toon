@@ -1,7 +1,7 @@
 {
  "n": 12,
  "title": "Bảy phút",
- "hook": "Mười bốn xuồng, mười cây số mới tới bờ. Hụt gió là nước nuốt.",
+ "hook": "Mười bốn xuồng, còn mười cây số nữa mới tới bờ. Hụt gió là nước nuốt.",
  "panels": [
   {
    "id": "ch12-p01",
@@ -18,14 +18,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Một giờ sáng. Trừ ông Tư Lưới, cả đảo lên được bờ, ai cũng còn run.",
+     "text": "Gần hai giờ sáng. Trừ ông Tư Lưới, cả đảo lên được bờ, ai cũng còn run.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Nước phụt đúng như Hến nói. Dưới vực còn người, hết ai làm ngơ được.",
+     "text": "Nước phụt đúng như Hến nói. Vậy dưới vực còn người là thiệt. Hết ai làm ngơ nổi.",
      "x": 50,
      "y": 98
     }
@@ -102,12 +102,11 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "tep",
-     "type": "say",
-     "text": "Bà Cân ơi, thư đâu có tên con bà. Bà ra đó chi?",
-     "x": 82,
-     "y": 9,
-     "off": true
+     "who": "",
+     "type": "narr",
+     "text": "Tép hỏi: “Bà Cân ơi, thư đâu có tên con bà. Bà ra đó chi?”",
+     "x": 50,
+     "y": 3
     },
     {
      "who": "bacan",
@@ -121,7 +120,13 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "04"
+   "image": "04",
+   "ne": [
+    35,
+    14,
+    97,
+    55
+   ]
   },
   {
    "id": "ch12-p05",
@@ -204,7 +209,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Thấy bà Cân đi, cả xóm lôi xuồng ra theo.",
+     "text": "Thấy bà Cân đi, cả xóm cũng soạn xuồng đi theo.",
      "x": 50,
      "y": 2
     },
@@ -319,7 +324,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Mười ba xuồng, thêm xuồng Kình là mười bốn. Phải về cho đủ.",
+     "text": "Mười ba xuồng đi, cộng xuồng Kình ngoài đó là mười bốn. Phải về cho đủ.",
      "x": 50,
      "y": 13
     }
@@ -359,7 +364,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Dưới vực, bánh xe sắp gãy.",
+     "text": "Dưới vực, họ vẫn đẩy từ đầu hôm tới giờ. Bánh xe sắp gãy.",
      "x": 50,
      "y": 98
     }
@@ -506,7 +511,7 @@
     {
      "who": "khoi",
      "type": "say",
-     "text": "Buông là Cửa đá sập, nước ập. Leo sao kịp?",
+     "text": "Buông ra là Cửa đá sập, nước ập vô. Vách cao vậy, không có dây sao leo kịp?",
      "x": 68,
      "y": 88
     }
@@ -548,11 +553,11 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "all",
-     "type": "say",
-     "text": "Thả dây xuống rồi! Nắm dây leo lên đi bà con ơi!",
+     "who": "",
+     "type": "narr",
+     "text": "Bà con đứng quanh miệng vực la xuống: “Thả dây rồi! Nắm dây leo lên đi!”",
      "x": 50,
-     "y": 88
+     "y": 2
     }
    ],
    "sfx": [],
@@ -585,7 +590,14 @@
      "type": "say",
      "text": "Bà con… ra cứu thiệt hả?",
      "x": 50,
-     "y": 88
+     "y": 80
+    },
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Vậy mà tui giấu bấy lâu… Cứ tưởng nói ra cũng không ai chịu xuống cứu.",
+     "x": 50,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -616,7 +628,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ông chèn cây sắt vô khe nứt. Chèn vậy thì một mình ông cũng ghì được vài phút.",
+     "text": "Ông chèn cây sắt vô khe nứt. Nhờ vậy, một mình ông cũng ghì nổi một lúc.",
      "x": 50,
      "y": 2
     }
@@ -657,7 +669,7 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Lên đi. Bánh xe gãy là Cửa sập luôn, hết mở. Ông ráng giữ bảy phút.",
+     "text": "Lên đi. Bánh xe mà gãy là Cửa sập luôn, hết đường lên. Ông ráng giữ bảy phút.",
      "x": 27,
      "y": 9
     },
@@ -776,8 +788,8 @@
      "who": "khoi",
      "type": "say",
      "text": "Để con phụ ông.",
-     "x": 30,
-     "y": 88
+     "x": 25,
+     "y": 57
     }
    ],
    "sfx": [],
@@ -814,7 +826,7 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Hến kể hai anh em có hẹn dậm chân. Mấy cái, con?",
+     "text": "Hồi nhỏ con Hến khoe ông, hai anh em có cái hẹn dậm chân. Mấy cái, con?",
      "x": 35,
      "y": 7
     },
@@ -838,39 +850,6 @@
    "gap_after": "long",
    "reuse": null,
    "image": "21"
-  },
-  {
-   "id": "ch12-p22",
-   "mood": "A",
-   "place": "cua",
-   "scene_tint": "cold blue light, black shadows",
-   "shot": "close-up of hands, silent",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "khoi",
-     "version": "default",
-     "position": "fg",
-     "expression": "only his arm and hand visible"
-    }
-   ],
-   "action_en": "the big scarred hand of KHOI slowly lets go of the iron bar",
-   "background_en": "a huge round cavern of wet black rock at the bottom of a chasm: an enormous flat stone wheel lying horizontally like a mill, with eight long wooden push bars, and a massive round stone gate glowing cold blue behind it",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Khơi nghe lời ông, buông cây sắt.",
-     "x": 50,
-     "y": 2
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "22"
   },
   {
    "id": "ch12-p23",
@@ -900,7 +879,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chú Bảy — hàng xóm, kiệt sức",
+     "text": "Khơi nghe lời ông, buông cây sắt, cõng chú Bảy đuối sức leo lên sau cùng.",
      "x": 50,
      "y": 2
     },
@@ -940,7 +919,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi lên tới miệng vực, người cuối cùng. Dưới đáy chỉ còn ông Đèn.",
+     "text": "Khơi lên tới miệng vực, người cuối cùng. Còn ông Đèn dang tay ghì bánh xe.",
      "x": 50,
      "y": 2
     },
@@ -1006,7 +985,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Đèn ở lại. Cửa đá sập, biển dựng đứng sau lưng đoàn xuồng.",
+     "text": "Ông Đèn ở lại. Cửa đá sập. Biển dựng cao như núi, ập tới sau lưng mười bốn chiếc xuồng.",
      "x": 50,
      "y": 2
     }

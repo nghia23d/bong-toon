@@ -25,7 +25,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Kình — phá cửa kho muối thả Hến ra",
+     "text": "Kình — quýnh quá, đạp luôn cửa kho muối thả Hến ra",
      "x": 50,
      "y": 2
     },
@@ -121,7 +121,7 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Mới mười hai rưỡi… Ông tính một giờ gọi bà con về là kịp…",
+     "text": "Mới mười hai rưỡi! Ông tính đúng một giờ mới gọi bà con về…",
      "x": 50,
      "y": 91
     }
@@ -173,9 +173,16 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Thổi thường là chết! Phải như trò con nít: kêu thì chạy, im thì đứng, né nước phụt!",
+     "text": "Đừng thổi một hơi dài! Bà con cắm đầu chạy là đâm vô chỗ nước phụt!",
      "x": 68,
-     "y": 88
+     "y": 76
+    },
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Tù và kêu thì chạy, im thì đứng. Vậy mới né được!",
+     "x": 68,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -199,16 +206,23 @@
     {
      "who": "den",
      "type": "say",
-     "text": "Đá dưới đáy rít là nước sắp phụt. Phải áp tai vô tù và mới nghe được.",
+     "text": "Áp tai vô tù và. Nghe đá rít là nước sắp phụt, ngừng thổi liền!",
      "x": 72,
      "y": 5
     },
     {
      "who": "den",
      "type": "say",
-     "text": "Tai ông hư rồi, con thổi đi! Sáp nè, thổi thì nhét, nghe thì gỡ, kẻo điếc.",
+     "text": "Tai ông hư rồi. Con nghe rồi thổi giùm ông!",
      "x": 40,
      "y": 14
+    },
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Lúc thổi nhớ nhét sáp, không là điếc. Lúc nghe mới gỡ ra.",
+     "x": 62,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -239,16 +253,9 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Con nhét sáp liền. Cho con hỏi một câu thôi, hồi trưa không ai dám hỏi.",
+     "text": "Dạ. Còn ông đi đâu?",
      "x": 50,
-     "y": 75
-    },
-    {
-     "who": "hen",
-     "type": "say",
-     "text": "Sao ông giấu cả đảo chuyện người đẩy bánh xe?",
-     "x": 50,
-     "y": 90
+     "y": 84
     }
    ],
    "sfx": [],
@@ -256,52 +263,6 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "05"
-  },
-  {
-   "id": "ch11-p06",
-   "mood": "A",
-   "place": "thap",
-   "scene_tint": "deep teal night, warm orange lantern light",
-   "shot": "close-up",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "den",
-     "version": "default",
-     "position": "fg",
-     "expression": "broken"
-    }
-   ],
-   "action_en": "DEN with his eyes closed under the light of the lighthouse",
-   "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip; behind the rock only a wide plain of dry dark mud at night, no sea, no water",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "den",
-     "type": "say",
-     "text": "Ông sợ bà con biết dưới đó chết người mà vẫn đòi xuống.",
-     "x": 50,
-     "y": 80
-    },
-    {
-     "who": "den",
-     "type": "say",
-     "text": "Biết mà vẫn xuống thì ông hết dám nhìn mặt ai.",
-     "x": 50,
-     "y": 93
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": null,
-   "image": "06",
-   "ne": [
-    10,
-    8,
-    80,
-    72
-   ]
   },
   {
    "id": "ch11-p08",
@@ -329,11 +290,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Đèn nhảy lên xuồng Kình.",
+     "x": 50,
+     "y": 3
+    },
+    {
      "who": "den",
      "type": "say",
-     "text": "Lẹ lên Kình! Chở ông ra vực! Ông chống bánh xe cho mấy đứa dưới đó leo lên!",
-     "x": 74,
-     "y": 92
+     "text": "Ông tính trật, suýt hại cả đảo. Người ông đem xuống, ông phải đem lên!",
+     "x": 70,
+     "y": 74
+    },
+    {
+     "who": "den",
+     "type": "say",
+     "text": "Chở ông ra vực! Ông chống bánh xe cho mấy đứa dưới đó leo lên!",
+     "x": 70,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -360,7 +335,15 @@
    "action_en": "HEN pushes a lump of yellow wax into her ear with one finger, eyes closed, taking a deep breath; the giant spiral conch shell behind her",
    "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip; behind the rock only a wide plain of dry dark mud at night, no sea, no water",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Dưới chân tháp chỉ còn mình Hến. Cô nhét sáp vô tai.",
+     "x": 50,
+     "y": 3
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -385,7 +368,15 @@
    "action_en": "HEN seen from BEHIND, her back to the viewer, feet planted wide apart, bends over the top of the giant shell and grips it with both arms, her face not visible, blowing into it with her whole body, scarf flying; big circular waves of air burst out of the shell and shake the night",
    "background_en": "the foot of a white stone lighthouse on black rock, a giant spiral conch shell as big as a room set into the bedrock, a short brass mouthpiece fixed to its upper tip; behind the rock only a wide plain of dry dark mud at night, no sea, no water",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cô thổi một hồi, gỡ sáp ra nghe, rồi nhét lại thổi tiếp.",
+     "x": 50,
+     "y": 95
+    }
+   ],
    "sfx": [
     {
      "text": "TÙ………",
@@ -560,7 +551,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tép — bạn của Hến",
+     "text": "Tép — vừa chạy tới phụ Hến",
      "x": 50,
      "y": 2
     },
@@ -606,21 +597,21 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Có sáp là không nghe được đá rít. Bịt một bên cũng không xong, phải rút ra hết!",
+     "text": "Bịt sáp thì đang thổi đâu nghe được đá rít. Bỏ sáp luôn!",
      "x": 30,
      "y": 5
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Rút ra là điếc đó bà! Để tui nghe rồi báo cho!",
+     "text": "Bỏ sáp là điếc đó bà! Để tui nghe rồi báo cho!",
      "x": 68,
      "y": 14
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Đợi Tép báo là trễ mất. Phải một người vừa nghe vừa thổi!",
+     "text": "Muốn nghe phải áp tai vô tù và, ông cũng điếc luôn. Một mình tôi điếc đủ rồi!",
      "x": 36,
      "y": 94
     }
@@ -720,7 +711,7 @@
     {
      "who": "muc",
      "type": "yell",
-     "text": "BÀ CON ƠI! Y NHƯ TRÒ TỤI CON CHƠI NÈ!!!",
+     "text": "ĐỨNG IM ĐI BÀ CON! Y NHƯ TRÒ TÙ VÀ TỤI CON CHƠI NÈ!!!",
      "x": 50,
      "y": 7
     },
@@ -801,7 +792,7 @@
     {
      "who": "muc",
      "type": "say",
-     "text": "Im rồi! Nhúc nhích là thua đó bà Sáu!",
+     "text": "Tù và im rồi! Nhúc nhích là thua đó bà Sáu!",
      "x": 72,
      "y": 7
     }
@@ -884,7 +875,7 @@
      "type": "say",
      "text": "Còn thiếu ông Tư Lưới với bé Mực!",
      "x": 50,
-     "y": 90
+     "y": 74
     }
    ],
    "sfx": [],

@@ -97,6 +97,8 @@ The girl pulls the boy forward by his wrist.
 | `1girl, 1boy` với bà già và anh thanh niên | vẫn đổi áo cho nhau, bà hoá trẻ, dù đã tả đúng thứ tự | tách thành hai khung, mỗi khung `1boy, solo` hoặc `1girl, solo` (14:06) |
 | `wide view through open door`, `open window` trong nhà làng chài | nhà cao tầng ở chân trời | tả rõ thứ ở ngoài: `calm sea and pale sky outside` (14:13, 14:15) |
 | cậu bé đứng cạnh cô gái | cậu bé cao bằng hoặc hơn cô | `child, short, the top of his head reaches her shoulder` (14:02, 14:05) |
+| hai chị em ngồi ngang nhau, cận | cậu bé vai rộng, cao hơn chị | `small child, 9 years old, tiny body, narrow shoulders, height difference, much shorter than her` (14:25b) |
+| cả làng quây quanh nồi, xuồng chở chục người | mặt giống nhau, nét khác cả truyện, bị chấm 5,5 | bỏ đám đông: hai khung cận, mỗi khung hai người, lời dẫn kể phần còn lại (13:20, 14:25, 14:25b) |
 | rót dầu, rót nước vào vật khác | dòng chảy ngược chiều | vẽ lúc vừa rót xong: hai tay đặt cạnh đèn, dầu đã đầy (14:10) |
 | `clay stove` | bếp ga có núm vặn, lửa xanh | klein cũng không đổi được bếp: cắt khung lên trên núm vặn, nhuộm lửa xanh thành cam bằng code (14:11) |
 
@@ -116,6 +118,7 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
 - Mỗi lần sửa **một thứ của một người**. Tranh có hai người mà bảo sửa áo cô gái, máy sửa luôn áo cậu bé (4:12).
 - Tả thứ mới cho đủ. `a simple wooden sailboat with one single tall mast and one huge plain dark navy triangular sail` ra đúng ngay; `change the ship` thì không.
 - Khác Anima, klein hiểu câu xoá: `Remove the two white drawstrings`. Muốn đổi một vật thành trạng thái khác mà klein lờ đi (buồm căng thành buồm cuộn ở 4:21) thì ra lệnh xoá vật đó, đừng tả trạng thái mới.
+- Cột buồm gãy: bảo `the mast is snapped off, only a stump is left` thì máy vẽ thêm khúc gãy mà vẫn giữ cột cũ. Làm hai bước: `Remove the sail, the tall mast and all the ropes completely. The boat becomes a simple open wooden rowing boat with a flat empty deck`, rồi cắt khúc gãy ở bản hỏng dán vào (13:24).
 - Làm giỏi: thêm người, bỏ người, đổi thuyền, đổi buồm, thay món đồ, đổi dáng ngón tay. Làm dở: búa gỗ (ra cái chuỳ), dây thừng và bàn tay trong cùng một chỗ (mọc thêm tay), đổi màu (nhuộm cả áo). Mấy thứ đó làm bằng code.
 - Thêm người **ở xa** vào cả bức thì klein đặt người thật to ở tiền cảnh. Cách đúng: **cắt góc tranh có chỗ đứng, phóng lên 832 px, sửa trên góc đó**, rồi thu nhỏ dán lại; mép thuyền, bờ tường cũ giữ nguyên để che chân (4:04, hai đứa núp trong xuồng). Lỡ có người vẽ đẹp mà to quá thì cắt ra, thu nhỏ bằng `cat_nguoi.dat` (4:04, Kình trên boong).
 - Vật vắt qua mép (dây qua cửa sổ, áo trên lan can): klein cho đầu dây thõng về phía người xem. Lấy đoạn dây từ klein rồi cắt ở mép, phần sau mép giữ tranh gốc (5:05).

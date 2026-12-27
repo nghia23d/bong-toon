@@ -72,7 +72,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cả đêm dưới bến lo cứu người. Hến ngồi một mình trên tháp tới sáng, đếm xuồng về.",
+     "text": "Cả đêm, bà con lo cứu người dưới bến. Hến ngồi một mình trên tháp. Sáng ra Mực mới lên.",
      "x": 50,
      "y": 98
     }
@@ -112,7 +112,7 @@
      "who": "muc",
      "type": "shout",
      "text": "Anh Khơi còn sống!",
-     "x": 64,
+     "x": 50,
      "y": 6,
      "nhoe": true,
      "than": 50
@@ -198,7 +198,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mực khóc vì mừng. Hến tưởng nó khóc vì anh Khơi không về.",
+     "text": "Mực khóc vì mừng anh Khơi còn sống. Hến không nghe được, tưởng anh mất rồi.",
      "x": 50,
      "y": 98
     }
@@ -237,7 +237,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi — gãy vai, được bà con băng bó, ngất tới sáng mới tỉnh",
+     "text": "Khơi — gãy vai, ngất cả đêm, giờ mới tỉnh, còn nằm dưới bến",
      "x": 50,
      "y": 2
     },
@@ -283,7 +283,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mực quýnh quá, chỉ biết la rồi kéo chị. Hến gỡ tay nó ra, không dám xuống coi.",
+     "text": "Mực mừng quá, quên là chị không nghe được, cứ vừa khóc vừa la. Hến không dám xuống bến coi.",
      "x": 50,
      "y": 98
     },
@@ -291,17 +291,17 @@
      "who": "hen",
      "type": "say",
      "text": "Nín đi em. Chị biết rồi.",
-     "x": 38,
+     "x": 46,
      "y": 5,
-     "than": 54
+     "than": 34
     },
     {
      "who": "hen",
      "type": "say",
      "text": "Thiếu một xuồng. Anh Khơi không về nữa.",
      "x": 50,
-     "y": 17,
-     "than": 72
+     "y": 14,
+     "than": 63
     }
    ],
    "sfx": [],
@@ -388,7 +388,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mực chạy đi kêu anh Khơi. Bà con chưa ai hay Hến điếc, cô đi thẳng về nhà.",
+     "text": "Bà con đâu biết Hến điếc đặc, cứ hỏi. Cô cúi mặt đi về. Mực chạy đi kiếm Khơi.",
      "x": 50,
      "y": 98
     }
@@ -487,7 +487,7 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Anh không về nữa, em cũng ở nhà chờ nè.",
+     "text": "Anh không về nữa, em vẫn ở nhà chờ nè.",
      "x": 60,
      "y": 14
     }
@@ -548,6 +548,13 @@
    "background_en": "a small wooden fishing-house kitchen: low table, clay stove, an oil lamp on the table, a fishing net on a hook, smooth blank plank walls",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khơi lết lên tháp trước, không thấy em, mới lần về nhà.",
+     "x": 50,
+     "y": 2
+    },
     {
      "who": "khoi",
      "type": "say",
@@ -901,54 +908,35 @@
    "mood": "D",
    "place": "ben",
    "scene_tint": "cold grey winter light, warm fire",
-   "shot": "wide shot slightly from above, silent",
+   "shot": "upper body, mother and son",
    "group_with": null,
    "cast": [
     {
-     "id": "bacan",
+     "id": "utluom",
      "version": "default",
-     "position": "mid",
-     "expression": "calm, serious, kind eyes"
-    },
-    {
-     "id": "hen",
-     "version": "khanngan",
-     "position": "fg",
-     "expression": "seen from behind"
-    },
-    {
-     "id": "khoi",
-     "version": "bang",
-     "position": "fg",
-     "expression": "seen from behind"
+     "position": "left",
+     "expression": "playful, open mouth"
     }
    ],
-   "action_en": "about twenty islanders, men, women, old people and children in patched grey and brown winter coats, sit close together in one big ring on the harbour square around ONE huge round black pot of white rice porridge that steams over a small fire; every person holds one small bowl; BACAN stands beside the pot and fills a bowl with a long ladle; at the front of the ring, seen from behind, a young woman with a very long dark brown ponytail and an orange scarf and a tall young man with black hair tied back sit shoulder to shoulder",
+   "action_en": "winter by the harbour: Ut Luom and his mother sit close together behind a big black pot of rice porridge, each holding a steaming white bowl; he looks up at her and teases her, she laughs gently",
    "background_en": "a stone harbour square by a calm grey winter sea, moored wooden boats, thin mist, wooden houses",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Không có đồ Hội, mùa đông đó thiếu ăn. Cả đảo nấu chung một nồi, khỏi ai phải xuống đáy.",
+     "text": "Mùa đông đó thiếu ăn. Cả đảo nấu cháo ăn chung, không ai phải xuống đáy nữa.",
      "x": 50,
      "y": 2
     },
     {
      "who": "utluom",
      "text": "Má! Con gà má hứa để dành cho con đâu?",
-     "x": 76,
-     "y": 13,
+     "x": 34,
+     "y": 14,
      "off": false,
      "type": "say",
-     "than": 62
-    },
-    {
-     "who": "hen",
-     "text": "Mực đâu rồi? Ăn xong chị dạy em chạy nghen!",
-     "x": 30,
-     "y": 95,
-     "type": "say"
+     "than": 30
     }
    ],
    "sfx": [],
@@ -956,6 +944,46 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "25"
+  },
+  {
+   "id": "ch14-p25b",
+   "mood": "D",
+   "place": "ben",
+   "scene_tint": "cold grey winter light, warm fire",
+   "shot": "upper body, two people",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hen",
+     "version": "khanngan",
+     "position": "left",
+     "expression": "happy smile"
+    },
+    {
+     "id": "muc",
+     "version": "khan",
+     "position": "right",
+     "expression": "excited"
+    }
+   ],
+   "action_en": "winter by the harbour: Hen and Muc sit side by side in matching orange scarves, each holding a bowl of rice porridge; she promises to teach him to run",
+   "background_en": "a stone harbour square by a calm grey winter sea, moored wooden boats, thin mist, wooden houses",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hen",
+     "text": "Ăn xong chị dạy em chạy nghen, Mực!",
+     "x": 42,
+     "y": 7,
+     "type": "say",
+     "than": 34
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "25b"
   },
   {
    "id": "ch14-p26",
@@ -985,7 +1013,7 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Hết chạy bùn thì mình chạy nước! Bà Cân may buồm, tui đi bán giùm!",
+     "text": "Hết chạy bùn thì mình chạy trên nước! Bà Cân may buồm, tui đi bán giùm!",
      "x": 66,
      "y": 7,
      "than": 50
@@ -1025,7 +1053,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm nào biển cũng cạn thì cá không kịp lớn. Giờ biển nằm yên, lưới đầy trở lại.",
+     "text": "Hồi biển còn cạn mỗi đêm, cá không kịp lớn. Giờ biển nằm yên, cá về đầy xuồng.",
      "x": 50,
      "y": 2
     },
@@ -1065,7 +1093,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bác Nhơn từng hỏi: “Hoa muống biển trên đảo nở chưa con?” Nở rồi, bác ơi.",
+     "text": "Hồi còn dưới vực, bác Nhơn hỏi: “Hoa muống biển trên đảo nở chưa con?” Nở rồi, bác ơi.",
      "x": 50,
      "y": 98
     }

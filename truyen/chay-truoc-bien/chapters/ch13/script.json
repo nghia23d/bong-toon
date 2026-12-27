@@ -1,7 +1,7 @@
 {
  "n": 13,
  "title": "Chạy trước biển",
- "hook": "Thiếu một xuồng. Hến không biết anh mình ngồi xuồng nào.",
+ "hook": "Thiếu một xuồng. Hến tin chắc anh mình ở trên đó.",
  "panels": [
   {
    "id": "ch13-p01",
@@ -25,7 +25,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Gió đêm đang thổi ra khơi. Phải đợi sóng tới sát, gió đi trước sóng mới đẩy xuồng về.",
+     "text": "Gió đêm đang thổi ngược ra khơi, nên cả đoàn phải hạ buồm.",
      "x": 50,
      "y": 98
     }
@@ -57,11 +57,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Sóng tới sát thì gió bị đẩy ngược vô bờ. Lúc đó mới căng buồm.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "all",
      "type": "shout",
      "text": "Căng buồm chưa, Tép ơi?!",
-     "x": 64,
-     "y": 92
+     "x": 73,
+     "y": 71
     }
    ],
    "sfx": [],
@@ -136,9 +143,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Bà Cân — ngồi chung xuồng với Tép",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "bacan",
      "type": "say",
-     "text": "Có bà ngồi đây, Tép. Chừng nào con hô, cả đoàn mới căng.",
+     "text": "Bà ngồi đây với con, Tép. Chừng nào con hô, cả đoàn mới căng.",
      "x": 38,
      "y": 88
     }
@@ -416,7 +430,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "…qua bãi tàu đắm.",
+     "text": "…qua bãi tàu đắm. Sóng nhấc bổng cả xác tàu.",
      "x": 50,
      "y": 98
     }
@@ -467,7 +481,7 @@
      "text": "RẮC!!!",
      "size": "L",
      "x": 80,
-     "y": 38,
+     "y": 20,
      "rotate": -12
     }
    ],
@@ -512,8 +526,8 @@
      "who": "khoi",
      "type": "shout",
      "text": "Hãm xuồng lại! Chờ xuồng Kình!",
-     "x": 72,
-     "y": 60
+     "x": 66,
+     "y": 50
     },
     {
      "who": "tep",
@@ -557,14 +571,14 @@
     {
      "who": "khoi",
      "type": "say",
-     "text": "Anh mướn em chờ đó. Nhiêu tiền cũng trả!",
+     "text": "Vậy anh mướn em chờ. Nhiêu tiền cũng trả!",
      "x": 30,
      "y": 9
     },
     {
      "who": "tep",
      "type": "shout",
-     "text": "Trời ơi… KHỎI TÍNH TIỀN!!!",
+     "text": "Trời ơi… Em chờ! KHỎI TÍNH TIỀN!!!",
      "x": 60,
      "y": 92
     }
@@ -604,7 +618,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi nhảy xuống bùn, dang tay ghì hai mạn xuồng sát nhau.",
+     "text": "Khơi nhảy xuống, ghì hai xuồng sát nhau.",
      "x": 50,
      "y": 97
     }
@@ -692,23 +706,23 @@
      "who": "tep",
      "type": "shout",
      "text": "Đừng cõng nữa!",
-     "x": 74,
-     "y": 60
+     "x": 76,
+     "y": 14
     },
     {
      "who": "khoi",
      "type": "say",
      "text": "Bên kia còn ba người…",
-     "x": 34,
-     "y": 92
+     "x": 30,
+     "y": 50
     }
    ],
    "sfx": [
     {
      "text": "RẮC",
-     "size": "L",
-     "x": 22,
-     "y": 40,
+     "size": "M",
+     "x": 17,
+     "y": 17,
      "rotate": -12
     }
    ],
@@ -739,7 +753,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Xuồng Kình gãy cột buồm, nước vô tới nửa xuồng. Buộc dây kéo theo là chìm cả hai.",
+     "text": "Xuồng Kình nước vô tới nửa rồi. Buộc dây kéo theo thì chìm luôn hai xuồng.",
      "x": 50,
      "y": 2
     },
@@ -801,7 +815,13 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "21"
+   "image": "21",
+   "ne": [
+    17,
+    20,
+    78,
+    64
+   ]
   },
   {
    "id": "ch13-p22",
@@ -837,16 +857,17 @@
     {
      "who": "kinh",
      "type": "shout",
-     "text": "Tép, chụp thằng Lượm!",
-     "x": 28,
-     "y": 5
+     "text": "Tôi ép thằng Khơi với thằng Lượm đi đẩy. Tôi bỏ Tép với Hến ngoài biển. Tôi sai rồi!",
+     "x": 54,
+     "y": 13
     },
     {
      "who": "kinh",
      "type": "shout",
-     "text": "Tôi chở Khơi, Lượm xuống vực. Sợ lộ nên bỏ mày với con Hến ngoài biển. Để tôi đền!",
-     "x": 54,
-     "y": 13
+     "text": "Giờ để tôi đền! Tép, chụp thằng Lượm!",
+     "x": 67,
+     "y": 51,
+     "than": 83
     }
    ],
    "sfx": [],
@@ -854,6 +875,39 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "22"
+  },
+  {
+   "id": "ch13-p22b",
+   "mood": "A",
+   "place": "day-bien",
+   "scene_tint": "deep teal night, warm orange lantern light",
+   "shot": "medium shot, quiet",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "khoi",
+     "version": "default",
+     "position": "fg",
+     "expression": "unconscious"
+    }
+   ],
+   "action_en": "KHOI lies unconscious on the deck of TEP's small sailboat",
+   "background_en": "a colossal dark wave with white foam filling the whole sky at night",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Út Lượm qua tới xuồng Tép. Khơi thì đau quá, ngất đi rồi.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "22b"
   },
   {
    "id": "ch13-p23",
@@ -883,7 +937,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Út Lượm qua tới xuồng Tép rồi.",
+     "text": "Sóng đẩy gió thốc tới. Tép căng buồm, kịp vọt đi.",
      "x": 50,
      "y": 2
     },
@@ -891,15 +945,15 @@
      "who": "nham",
      "type": "say",
      "text": "Mấy năm nay mỗi đêm gặp em có mười phút.",
-     "x": 32,
-     "y": 80
+     "x": 38,
+     "y": 78
     },
     {
      "who": "kinh",
      "type": "say",
      "text": "Giờ thì được trọn đêm rồi. Anh ngồi sát vô đây.",
      "x": 66,
-     "y": 93
+     "y": 92
     }
    ],
    "sfx": [],
@@ -926,7 +980,15 @@
    "action_en": "the broken wooden sled of KINH with a snapped mast and a torn dark navy sail lies on the dark seabed; two tiny people sit close together on it beside one glowing orange lantern, seen from far behind, in front of an endless towering dark wave",
    "background_en": "a colossal dark wave with white foam filling the whole sky at night",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Sóng trùm qua. Không ai thấy xuồng Kình nữa.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -955,7 +1017,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hến — trên tháp đèn",
+     "text": "Hến — trên tháp đèn, đếm xuồng vô bến",
      "x": 50,
      "y": 2
     },
@@ -1009,7 +1071,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi nằm bất động trong xuồng Tép, gọi hoài không tỉnh. Dưới bến kêu lên, Hến không nghe được.",
+     "text": "Khơi nằm ngất trong xuồng Tép. Dưới bến người ta la lên là Khơi còn sống, mà Hến điếc rồi.",
      "x": 50,
      "y": 98
     }
