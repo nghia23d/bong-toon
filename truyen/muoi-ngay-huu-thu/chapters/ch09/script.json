@@ -161,14 +161,14 @@
     {
      "who": "hac",
      "type": "narr",
-     "text": "“Thư ta viết từ trước, dặn lão bán giấy nói là vừa viết.”",
+     "text": "“Thư ta viết sẵn từ lâu, chỉ dặn lão bán giấy nói là vừa viết.”",
      "x": 50,
      "y": 2
     },
     {
      "who": "hac",
      "type": "narr",
-     "text": "“Lúc đó ta đang uống trà với Diễn đệ, nên nàng chẳng ngờ là ta.”",
+     "text": "“Lúc nàng nhận thư, ta ngồi ngay cạnh Diễn đệ. Nàng đâu ngờ là ta.”",
      "x": 50,
      "y": 98
     }
@@ -291,8 +291,7 @@
      "type": "say",
      "text": "Tranh giả nào ta cũng giấu dấu nhạn vào trong. Để còn có người nhớ tên nó.",
      "x": 50,
-     "y": 8,
-     "off": true
+     "y": 8
     },
     {
      "who": "",
@@ -306,7 +305,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "06a"
+   "image": "06b"
   },
   {
    "id": "ch09-p06",
@@ -328,16 +327,24 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "hac",
+     "who": "tien",
      "type": "say",
-     "text": "Văn tự giả là ta làm. Nó chết thay ta.",
-     "x": 58,
-     "y": 7
+     "text": "Vậy người làm giả là ngươi?",
+     "x": 50,
+     "y": 5,
+     "off": true
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Tranh giả nhìn lâu còn lộ. Ta giả làm người tốt, có ai nhận ra đâu.",
+     "text": "Là ta. Nó chết thay ta.",
+     "x": 58,
+     "y": 68
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Ta đóng vai người tốt bao năm nay, có ai nhận ra đâu.",
      "x": 60,
      "y": 88
     }
@@ -370,7 +377,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Bức này là ta vẽ. Bức thật vẫn treo ở từ đường. Hôm tiệc, ta chê bức thật là giả.",
+     "text": "Bức này là ta vẽ. Bức thật vẫn treo ở từ đường. Hôm tiệc, ta phán bức thật là giả.",
      "x": 30,
      "y": 90,
      "than": 45
@@ -625,7 +632,7 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Lời đó chỉ vợ chồng ta nghe. Ra công đường, hắn chối là xong.",
+     "text": "Ta nghe hết rồi. Nhưng chỉ vợ chồng ta nghe, ra công đường hắn chối là xong.",
      "x": 73,
      "y": 54,
      "than": 78
@@ -698,7 +705,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Chàng đem thiếp làm mồi, còn để lão bán giấy chết oan!",
+     "text": "Chàng để ngỏ cửa cho hắn vào... Vậy thiếp là mồi nhử? Cả lão bán giấy cũng thế sao?",
      "x": 30,
      "y": 13,
      "than": 26
@@ -747,7 +754,7 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Lão chết từ trong đêm. Sáng ra, Phúc còn báo ta lão về nhà bình an.",
+     "text": "Lão chết ngay đêm đó. Vậy mà sáng ra, Phúc báo ta lão đã về nhà bình an.",
      "x": 60,
      "y": 67
     },
@@ -780,7 +787,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng hôm lão chết, gấu áo Phúc dính bùn sông.",
+     "text": "Sáng đó, gấu áo Phúc còn dính bùn sông.",
      "x": 50,
      "y": 98
     }
@@ -885,7 +892,7 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Tờ tự thú cũng vậy. Lỡ mất tranh vua ban, một mình ta nhận tội.",
+     "text": "Tờ tự thú cũng để che cho nàng. Lỡ mất tranh vua ban, một mình ta chịu.",
      "x": 76,
      "y": 84,
      "than": 78
@@ -931,7 +938,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ chín. Phúc đang rót trà ngay bên cạnh.",
+     "text": "Ngày thứ chín, hai người soát lại thư Nhạn. Phúc rót trà ngay bên cạnh.",
      "x": 50,
      "y": 2
     }
@@ -940,7 +947,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "22f"
+   "image": "22g"
   },
   {
    "id": "ch09-p22b",
@@ -964,7 +971,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Diễn cố ý nói rõ to.",
+     "text": "Diễn cố ý nói to cho Phúc nghe.",
      "x": 50,
      "y": 2
     },
@@ -982,13 +989,46 @@
    "reuse": {
     "from": "ch09-p22",
     "crop": [
-     2,
+     3,
      12,
-     40,
+     56,
      58
     ]
    },
    "image": null
+  },
+  {
+   "id": "ch09-p22c",
+   "mood": "A",
+   "place": "thu-phong",
+   "scene_tint": "dim amber candlelight in dark wood",
+   "shot": "close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "phuc",
+     "version": "default",
+     "position": "fg",
+     "expression": "listening secretly, eyes sliding sideways"
+    }
+   ],
+   "action_en": "PHUC holds the teapot and listens",
+   "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Phúc dỏng tai nghe, không sót một lời.",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "22k"
   },
   {
    "id": "ch09-p22a",
@@ -1024,10 +1064,10 @@
    "reuse": {
     "from": "ch09-p22",
     "crop": [
-     33,
+     46,
      0,
-     31,
-     40
+     43,
+     32
     ]
    },
    "image": null
@@ -1058,11 +1098,19 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Tối hôm đó.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "dien",
      "type": "say",
      "text": "Kẹo ở cửa sổ mỗi đêm... là ta để.",
-     "x": 38,
-     "y": 6
+     "x": 30,
+     "y": 66,
+     "than": 27
     },
     {
      "who": "tien",
@@ -1100,7 +1148,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khuya, ở từ đường. Bùi Diễn giấu một thứ vào chiếc hộp, không nói với ai.",
+     "text": "Khuya, ở từ đường. Bùi Diễn đậy kín một chiếc hộp dài, không nói với ai.",
      "x": 50,
      "y": 2
     }
@@ -1150,7 +1198,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "24g"
+   "image": "24h"
   },
   {
    "id": "ch09-p24b",

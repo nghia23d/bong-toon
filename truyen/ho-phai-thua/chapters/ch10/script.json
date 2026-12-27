@@ -37,8 +37,8 @@
         },
         {
           "who": "cam",
-          "type": "inner",
-          "text": "Bỏ thịt Nha Lễ, ăn cá thôi. Mun phải tỉnh mới thấy ta ra hiệu.",
+          "type": "say",
+          "text": "Thịt Nha Lễ phát thì đừng đụng, ăn cá thôi. Phải tỉnh mới thấy tay ta ra hiệu.",
           "x": 33,
           "y": 66
         }
@@ -182,7 +182,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Bị cấm đứng ở cửa hổ, Cẩm leo lên bờ tường đối diện.",
+          "text": "Bị cấm đứng ở cửa hổ, Cẩm leo lên đoạn tường thấp phía đối diện.",
           "x": 50,
           "y": 2
         }
@@ -495,7 +495,7 @@
       "inset_portrait": null,
       "gap_after": "short",
       "reuse": null,
-      "image": "12f"
+      "image": "12g"
     },
     {
       "id": "ch10-p13",
@@ -680,7 +680,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "17d"
+      "image": "17e"
     },
     {
       "id": "ch10-p18",
@@ -844,7 +844,7 @@
         {
           "who": "cam",
           "type": "shout",
-          "text": "Kẻ trộm dao cha nô tì đã chém Mun. Mun cắn trúng tay hắn!",
+          "text": "Hôm qua Hoàng thượng nhắc tới vết dao ở cổ Mun. Chỉ kẻ chém nó mới biết!",
           "x": 44,
           "y": 90
         }
@@ -877,9 +877,17 @@
         {
           "who": "cam",
           "type": "shout",
-          "text": "Dấu răng hổ còn trên tay Hoàng thượng kìa!",
-          "x": 56,
+          "text": "Kẻ đó trộm dao, hại cha ta chết oan!",
+          "x": 62,
           "y": 8,
+          "off": true
+        },
+        {
+          "who": "cam",
+          "type": "shout",
+          "text": "Dấu răng Mun cắn còn trên tay ngài kìa!",
+          "x": 50,
+          "y": 92,
           "off": true
         }
       ],
@@ -887,7 +895,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "20w"
+      "image": "20xa"
     },
     {
       "id": "ch10-p20b",
@@ -913,7 +921,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "20f"
+      "image": "20ta"
     },
     {
       "id": "ch10-p20i",
@@ -930,16 +938,24 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Mun gầm lên, bị ngài chém vào cổ. Nó cắn lại.",
+          "text": "Mun lao ra, cắn phập vào tay ngài.",
           "x": 50,
           "y": 2
         }
       ],
-      "sfx": [],
+      "sfx": [
+        {
+          "text": "PHẬP",
+          "size": "L",
+          "x": 74,
+          "y": 78,
+          "rotate": -8
+        }
+      ],
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "20v"
+      "image": "20yb"
     },
     {
       "id": "ch10-p20c",
@@ -964,16 +980,55 @@
           "who": "vua",
           "type": "shout",
           "text": "Con súc sinh!",
-          "x": 36,
-          "y": 82,
-          "than": 30
+          "x": 24,
+          "y": 14,
+          "than": 22
+        }
+      ],
+      "sfx": [
+        {
+          "text": "XOẸT",
+          "size": "L",
+          "x": 26,
+          "y": 88,
+          "rotate": -10
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "image": "20rb"
+    },
+    {
+      "id": "ch10-p20j",
+      "mood": "C",
+      "place": "ho-truong",
+      "scene_tint": "fresh morning jade green and gold",
+      "shot": "medium shot, morning landing",
+      "group_with": null,
+      "cast": [],
+      "action_en": "Four years ago at night: Cam's father holds the young tiger Mun and presses a cloth to the wound on its neck.",
+      "background_en": "a stone river landing below the thick citadel wall in morning light, the wide calm river, a big bamboo raft at the steps",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Ngài chém vào cổ Mun, rồi bỏ chạy.",
+          "x": 50,
+          "y": 2
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Cha Cẩm ôm nó cầm máu suốt đêm.",
+          "x": 50,
+          "y": 98
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
-      "reuse": null,
-      "image": "20x"
+      "image": "20z"
     },
     {
       "id": "ch10-p20d",
@@ -1016,32 +1071,6 @@
       }
     },
     {
-      "id": "ch10-p20h",
-      "mood": "C",
-      "place": "ho-truong",
-      "scene_tint": "bright hard spring sunlight, cinnabar and gold",
-      "shot": "close-up",
-      "group_with": null,
-      "cast": [],
-      "action_en": "the king pulls his sleeve down over the bite scars",
-      "background_en": "the sandy arena floor in bright sunlight",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Cả Hổ Trường nhìn vào tay vua. Vua vội kéo tay áo che lại.",
-          "x": 50,
-          "y": 2
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "20s"
-    },
-    {
       "id": "ch10-p20e",
       "mood": "C",
       "place": "ho-truong",
@@ -1053,6 +1082,13 @@
       "background_en": "a stone river landing below the thick citadel wall in morning light, the wide calm river, a big bamboo raft at the steps",
       "technique": null,
       "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Vua giật mình, giấu vội bàn tay xuống dưới.",
+          "x": 50,
+          "y": 2
+        },
         {
           "who": "vua",
           "type": "say",
@@ -1093,11 +1129,48 @@
           "text": "Lão phu già từng này, chưa thấy con chó nào có hàm to cỡ đó.",
           "x": 50,
           "y": 80
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": {
+        "from": "ch10-p19",
+        "crop": [
+          0,
+          16,
+          44,
+          46
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch10-p20k",
+      "mood": "C",
+      "place": "ho-truong",
+      "scene_tint": "fresh morning jade green and gold",
+      "shot": "close view",
+      "group_with": null,
+      "cast": [
+        "vua"
+      ],
+      "action_en": "Close-up: the sweating king has no answer.",
+      "background_en": "a stone river landing below the thick citadel wall in morning light, the wide calm river, a big bamboo raft at the steps",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "vua",
+          "type": "say",
+          "text": "Trẫm... Trẫm...",
+          "x": 50,
+          "y": 78,
+          "than": 62
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Không ai tin vua nữa.",
+          "text": "Trăm quan im phăng phắc. Không ai lên tiếng bênh vua.",
           "x": 50,
           "y": 98
         }
@@ -1106,12 +1179,12 @@
       "inset_portrait": null,
       "gap_after": "long",
       "reuse": {
-        "from": "ch10-p19",
+        "from": "ch10-p20e",
         "crop": [
           0,
-          16,
-          44,
-          46
+          12,
+          58,
+          56
         ]
       },
       "image": null
@@ -1154,7 +1227,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "25d"
+      "image": "25e"
     },
     {
       "id": "ch10-p21",
@@ -1422,11 +1495,12 @@
           "y": 14
         },
         {
-          "who": "",
-          "type": "narr",
-          "text": "Cẩm gật đầu. Kinh thành chẳng còn gì giữ chân cô.",
-          "x": 50,
-          "y": 98
+          "who": "cam",
+          "type": "say",
+          "text": "Đi chứ. Kinh thành còn gì giữ chân tôi đâu.",
+          "x": 60,
+          "y": 90,
+          "off": true
         }
       ],
       "sfx": [],
@@ -1463,7 +1537,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Trong rừng, Cẩm mở cửa cũi.",
+          "text": "Trong rừng, cửa cũi mở toang. Mun bước ra.",
           "x": 50,
           "y": 2
         },
@@ -1504,7 +1578,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Cô ngó kìa, Mun còn đứng tiễn mình.",
+          "text": "Cô ngó kìa, Mun còn theo tiễn mình một đoạn.",
           "x": 72,
           "y": 12,
           "than": 62
@@ -1554,7 +1628,7 @@
       "inset_portrait": null,
       "gap_after": "long",
       "reuse": null,
-      "image": "24"
+      "image": "24b"
     }
   ]
 }
