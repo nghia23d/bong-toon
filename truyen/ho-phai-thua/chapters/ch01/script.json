@@ -123,8 +123,8 @@
         {
           "text": "phịch",
           "size": "S",
-          "x": 72,
-          "y": 70,
+          "x": 25,
+          "y": 24,
           "rotate": -8
         }
       ],
@@ -161,7 +161,7 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Mun chỉ ăn từ tay ta. Nên ta còn ở đây.",
+          "text": "Mun chỉ ăn từ tay ta. Nhờ vậy họ chưa đuổi ta.",
           "x": 62,
           "y": 88
         }
@@ -201,22 +201,23 @@
           "who": "",
           "type": "narr",
           "text": "Cai đội Mạnh — coi lính Hổ Viên",
-          "x": 50,
-          "y": 2
+          "x": 92,
+          "y": 98
         },
         {
           "who": "caidoi",
           "type": "say",
-          "text": "Lệ đấu xuân. Từ hôm nay, hổ ăn nửa phần.",
-          "x": 45,
-          "y": 14
+          "text": "Theo lệ đấu xuân, từ hôm nay hổ chỉ được ăn nửa phần.",
+          "x": 70,
+          "y": 8,
+          "than": 60
         },
         {
           "who": "caidoi",
           "type": "say",
-          "text": "Mười ngày cuối chỉ uống nước. Sáng ngày đấu cho một bữa.",
-          "x": 55,
-          "y": 86
+          "text": "Mười ngày cuối chỉ cho uống nước. Sáng ngày đấu cho ăn một bữa.",
+          "x": 70,
+          "y": 66
         }
       ],
       "sfx": [],
@@ -248,8 +249,8 @@
           "who": "cam",
           "type": "say",
           "text": "Bẩm, nó gầy sẵn rồi.",
-          "x": 45,
-          "y": 86
+          "x": 52,
+          "y": 52
         }
       ],
       "sfx": [],
@@ -281,15 +282,15 @@
           "who": "caidoi",
           "type": "say",
           "text": "Hổ phải thua. Gầy thì thua nhanh.",
-          "x": 50,
-          "y": 86
+          "x": 52,
+          "y": 62
         },
         {
           "who": "caidoi",
           "type": "say",
-          "text": "Còn mười hai ngày thì cắt vuốt.",
-          "x": 55,
-          "y": 86
+          "text": "Trước lễ mười hai ngày thì cắt vuốt.",
+          "x": 52,
+          "y": 88
         }
       ],
       "sfx": [],
@@ -366,21 +367,22 @@
           "who": "",
           "type": "narr",
           "text": "Thừa — quản tượng, 20 tuổi",
-          "x": 50,
-          "y": 2
+          "x": 10,
+          "y": 58
         },
         {
           "who": "thua",
           "type": "say",
-          "text": "Cô Cẩm! Thằng Mun gầy rứa, Bạch thổi một hơi là bay!",
-          "x": 62,
-          "y": 14
+          "text": "Cô Cẩm! Mun gầy rứa, con Bạch thổi một hơi là bay!",
+          "x": 30,
+          "y": 9,
+          "than": 36
         },
         {
           "who": "cam",
           "type": "say",
-          "text": "Kéo vòi em anh về. Mun đang ăn.",
-          "x": 35,
+          "text": "Kéo vòi con Bạch về giùm. Đừng có trêu Mun.",
+          "x": 60,
           "y": 88
         }
       ],
@@ -413,21 +415,21 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Lệ tổ: mỗi xuân voi đấu hổ, dài ba hồi trống. Khâm Thiên giám đọc điềm.",
+          "text": "Lệ tổ: mỗi mùa xuân, voi đấu với hổ trong ba hồi trống để hỏi ý trời.",
           "x": 50,
           "y": 2
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Voi thắng, trời thuận: Phụ chính giữ ấn thêm một năm.",
+          "text": "Voi thắng: quan Phụ chính được cầm quyền thêm một năm.",
           "x": 50,
-          "y": 2
+          "y": 82
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Voi chạy khỏi vòng là hổ thắng: trời không thuận, vua được thay cả triều.",
+          "text": "Voi bỏ chạy là hổ thắng: vua được thay hết quan trong triều.",
           "x": 50,
           "y": 98
         }
@@ -453,14 +455,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Bốn năm trước, hổ thắng. Ba trăm người chết. Con hổ ấy cũng bị chém.",
+          "text": "Bốn năm trước, hổ thắng. Vua thay triều, ba trăm quan cũ mất đầu.",
           "x": 50,
           "y": 2
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Ít lâu sau, tiên đế mất. Thái tử mười bảy tuổi lên ngôi.",
+          "text": "Con hổ ấy cũng bị chém, lệ là vậy. Ít lâu sau tiên đế mất, thái tử lên ngôi.",
           "x": 50,
           "y": 98
         }
@@ -493,7 +495,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Cha bị chém vì tội không cắt vuốt hổ.",
+          "text": "Con hổ ấy còn nguyên vuốt. Cha Cẩm bị chém vì tội đó.",
           "x": 50,
           "y": 98
         }
@@ -503,6 +505,37 @@
       "gap_after": "long",
       "reuse": null,
       "image": "13"
+    },
+    {
+      "id": "ch01-p17",
+      "mood": "C",
+      "place": "ho-vien-dem",
+      "scene_tint": "lacquer black and warm lamp gold",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "mun",
+          "version": "default",
+          "position": "fg",
+          "expression": "eyes half closed"
+        },
+        {
+          "id": "cam",
+          "version": "default",
+          "position": "fg",
+          "expression": "tired, tender"
+        }
+      ],
+      "action_en": "MUN turns his big head and licks CAM's wrist; she rests her cheek on top of his head, eyes closed",
+      "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
+      "technique": null,
+      "dialogue": [],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "17"
     },
     {
       "id": "ch01-p14",
@@ -563,16 +596,16 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Cha dặn: ai hỏi thì nói dây cũi cứa.",
-          "x": 50,
-          "y": 80
+          "text": "Cha dặn: ai hỏi vết dao này, cứ nói là dây cũi cứa.",
+          "x": 35,
+          "y": 74
         },
         {
           "who": "cam",
           "type": "inner",
-          "text": "Hổ có vết dao trước lễ, quản hổ tội chém.",
-          "x": 50,
-          "y": 92
+          "text": "Để lộ chuyện mất dao là mất đầu.",
+          "x": 40,
+          "y": 91
         }
       ],
       "sfx": [],
@@ -603,7 +636,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Đêm trước trận năm ấy, con dao cắt vuốt của cha biến mất.",
+          "text": "Bốn năm trước, ngay đêm trước trận, có kẻ lẻn vào trộm dao cắt vuốt của cha.",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Mun lúc ấy còn bé, bị hắn chém vào cổ.",
           "x": 50,
           "y": 98
         }
@@ -613,37 +653,6 @@
       "gap_after": "long",
       "reuse": null,
       "image": "16"
-    },
-    {
-      "id": "ch01-p17",
-      "mood": "C",
-      "place": "ho-vien-dem",
-      "scene_tint": "lacquer black and warm lamp gold",
-      "shot": "close-up",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "mun",
-          "version": "default",
-          "position": "fg",
-          "expression": "eyes half closed"
-        },
-        {
-          "id": "cam",
-          "version": "default",
-          "position": "fg",
-          "expression": "tired, tender"
-        }
-      ],
-      "action_en": "MUN turns his big head and licks CAM's wrist; she rests her cheek on top of his head, eyes closed",
-      "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "17"
     },
     {
       "id": "ch01-p18",
@@ -693,14 +702,15 @@
           "type": "narr",
           "text": "Lộc — thái giám hầu Hoàng thượng",
           "x": 50,
-          "y": 2
+          "y": 98
         },
         {
           "who": "loc",
           "type": "say",
           "text": "Quỳ xuống. Nghe mật lệnh.",
-          "x": 66,
-          "y": 86
+          "x": 24,
+          "y": 62,
+          "than": 34
         }
       ],
       "sfx": [],
@@ -738,8 +748,9 @@
           "who": "loc",
           "type": "say",
           "text": "Hoàng thượng phán: năm nay, hổ phải thắng.",
-          "x": 62,
-          "y": 12
+          "x": 33,
+          "y": 7,
+          "than": 42
         }
       ],
       "sfx": [],
@@ -770,9 +781,9 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Hổ thắng cũng bị chém. Nô tì không làm.",
-          "x": 45,
-          "y": 86
+          "text": "Hổ thắng rồi cũng bị chém. Nô tì không làm.",
+          "x": 50,
+          "y": 82
         }
       ],
       "sfx": [],
@@ -796,9 +807,10 @@
         {
           "who": "loc",
           "type": "say",
-          "text": "Ngài hứa: hổ thắng, ngài tha nó. Thả về núi.",
-          "x": 50,
-          "y": 86
+          "text": "Ngài hứa: hổ thắng thì tha cho nó, thả về núi.",
+          "x": 22,
+          "y": 9,
+          "than": 46
         }
       ],
       "sfx": [],
@@ -843,16 +855,18 @@
         {
           "who": "loc",
           "type": "say",
-          "text": "Kèm vật này. Lính của ngài tìm thấy trong nhà Phụ chính.",
-          "x": 62,
-          "y": 12
+          "text": "Còn vật này, lính của Hoàng thượng lục được ở nhà Phụ chính.",
+          "x": 34,
+          "y": 9,
+          "than": 42
         },
         {
           "who": "loc",
           "type": "say",
-          "text": "Năm ấy ông ta coi Bộ Hình. Dao nằm ở nhà ông ta bốn năm.",
-          "x": 62,
-          "y": 86
+          "text": "Năm cha ngươi bị xử, Phụ chính đứng đầu Bộ Hình.",
+          "x": 28,
+          "y": 58,
+          "than": 34
         }
       ],
       "sfx": [],
@@ -908,7 +922,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Dao của cha.",
+          "text": "Dao của cha!",
           "x": 50,
           "y": 88
         }

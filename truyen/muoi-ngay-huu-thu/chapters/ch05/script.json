@@ -58,23 +58,25 @@
     {
      "who": "linh",
      "type": "say",
-     "text": "Bẩm đại nhân, lão chết khoảng giờ Hợi đêm qua.",
-     "x": 70,
-     "y": 10
+     "text": "Bẩm, lão bán giấy chết khoảng giờ Hợi đêm qua.",
+     "x": 80,
+     "y": 9,
+     "than": 70
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Giỏ thư của lão đâu?",
-     "x": 35,
-     "y": 86
+     "text": "Giỏ của lão còn đây. Thư trong giỏ đâu?",
+     "x": 40,
+     "y": 60
     },
     {
      "who": "linh",
      "type": "say",
-     "text": "Không thấy, bẩm.",
-     "x": 50,
-     "y": 10
+     "text": "Bẩm, không thấy.",
+     "x": 82,
+     "y": 84,
+     "than": 78
     }
    ],
    "sfx": [],
@@ -109,11 +111,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Phúc — gia nhân nhà họ Bùi",
+     "x": 50,
+     "y": 98
+    },
+    {
      "who": "phuc",
      "type": "say",
-     "text": "Tối qua lão kêu đau chân, không tới am. Tiểu nhân thấy lão về nhà.",
-     "x": 50,
-     "y": 10
+     "text": "Bẩm, tối qua lão kêu đau chân, không đi giao thư. Tiểu nhân thấy lão về nhà.",
+     "x": 66,
+     "y": 62
     }
    ],
    "sfx": [],
@@ -151,15 +160,18 @@
      "who": "khach",
      "type": "say",
      "text": "Nghe nói lão đưa thư cho phu nhân nhà họ Bùi.",
-     "x": 25,
-     "y": 10
+     "x": 17,
+     "y": 8,
+     "than": 28
     },
     {
      "who": "khach",
      "type": "say",
-     "text": "Đêm qua Bùi đại nhân ra phủ từ giờ Hợi, chẳng ai biết đi đâu.",
-     "x": 75,
-     "y": 20
+     "text": "Giờ Hợi đêm qua, lính gác thấy Bùi đại nhân ra khỏi phủ một mình.",
+     "x": 90,
+     "y": 16,
+     "than": 73,
+     "off": true
     }
    ],
    "sfx": [],
@@ -202,16 +214,23 @@
     {
      "who": "kinhtrieu",
      "type": "say",
-     "text": "Phu nhân, lão không tự ngã. Vai áo có vết năm ngón tay.",
-     "x": 35,
-     "y": 10
+     "text": "Phu nhân, lão không tự ngã. Vai áo lão còn in năm ngón tay bùn.",
+     "x": 30,
+     "y": 54
     },
     {
      "who": "kinhtrieu",
      "type": "say",
      "text": "Đừng đi đâu một mình.",
-     "x": 35,
-     "y": 22
+     "x": 30,
+     "y": 77
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Lục Thiếu doãn — quan phủ Kinh Triệu",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -242,21 +261,14 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Thư ta viết. Người mang thư chết.",
-     "x": 50,
-     "y": 10
+     "text": "Lão chết ngay sau khi nhận thư của ta.",
+     "x": 52,
+     "y": 58
     },
     {
      "who": "tien",
      "type": "inner",
-     "text": "Thư ta niêm sáp. Chỉ hai người mở nó ra.",
-     "x": 50,
-     "y": 22
-    },
-    {
-     "who": "tien",
-     "type": "inner",
-     "text": "Chàng mở để chép. Nhạn mở để đọc.",
+     "text": "Có kẻ giết lão để cướp thư. Không lẽ là chàng?",
      "x": 50,
      "y": 86
     }
@@ -289,7 +301,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Không còn ai mang thư. Nhạn im lặng.",
+     "text": "Không còn ai mang thư. Nhạn cũng im lặng.",
      "x": 50,
      "y": 98
     }
@@ -326,11 +338,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Chiều muộn. Lão phu nhân gọi Tiên tới hỏi tội.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "lao",
      "type": "say",
-     "text": "Nhà này còn nợ ba nghìn lượng. Đúng lúc ấy ngự vật lại mất!",
-     "x": 40,
-     "y": 10
+     "text": "Nhà đang nợ ba nghìn lượng, tranh vua ban lại mất đúng lúc này!",
+     "x": 38,
+     "y": 70
     }
    ],
    "sfx": [
@@ -376,15 +395,17 @@
      "who": "tien",
      "type": "say",
      "text": "Nợ? Con chưa từng nghe.",
-     "x": 30,
-     "y": 86
+     "x": 24,
+     "y": 14,
+     "than": 28
     },
     {
      "who": "lao",
      "type": "say",
      "text": "Diễn bán gần hết ruộng rồi. Nó không nói với ai.",
-     "x": 70,
-     "y": 10
+     "x": 77,
+     "y": 54,
+     "than": 72
     }
    ],
    "sfx": [],
@@ -452,25 +473,34 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Chập tối, Thôi Vân Hạc ghé Tây viện.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "tien",
      "type": "say",
-     "text": "Đại nhân thức trắng sao?",
-     "x": 30,
-     "y": 10
+     "text": "Thôi đại nhân trông mệt quá.",
+     "x": 70,
+     "y": 20
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Ba giám họa giữ tại hạ chấm tranh tới canh ba.",
-     "x": 65,
-     "y": 22
+     "text": "Đêm qua tại hạ ngồi chấm tranh với ba vị giám họa tới canh ba.",
+     "x": 28,
+     "y": 62,
+     "than": 32
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Phu nhân đừng ở một mình. Tại hạ sẽ tới Vạn Bảo hỏi lại.",
-     "x": 50,
-     "y": 86
+     "text": "Phu nhân đừng ở một mình. Còn hiệu Vạn Bảo, để tại hạ đi hỏi lại.",
+     "x": 28,
+     "y": 88,
+     "than": 34
     }
    ],
    "sfx": [],
@@ -497,7 +527,22 @@
    "action_en": "alone at night, TIEN unfolds the crumpled cream divorce letter on her workbench next to a bowl of water and a wide brush",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm khuya, Tiên lại lấy tờ hưu thư ra xem.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Sao dày lạ vậy? Góc giấy tách ra... Có hai lớp!",
+     "x": 50,
+     "y": 90
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -525,17 +570,17 @@
    "dialogue": [],
    "sfx": [
     {
-     "text": "phì",
+     "text": "soạt",
      "size": "S",
-     "x": 75,
-     "y": 25,
+     "x": 20,
+     "y": 62,
      "rotate": 0
     }
    ],
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "12"
+   "image": "12b"
   },
   {
    "id": "ch05-p13",
@@ -553,7 +598,7 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "13"
+   "image": "13b"
   },
   {
    "id": "ch05-p14",
@@ -603,15 +648,15 @@
     {
      "text": "xoẹt",
      "size": "M",
-     "x": 70,
-     "y": 30,
+     "x": 26,
+     "y": 86,
      "rotate": -10
     }
    ],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "15"
+   "image": "15c"
   },
   {
    "id": "ch05-p16",
@@ -693,16 +738,17 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "“Ta tin nàng.” Nhạn cũng viết đúng câu ấy.",
+     "text": "“Ta tin nàng.” Nhạn cũng từng viết đúng câu ấy.",
      "x": 40,
-     "y": 10
+     "y": 10,
+     "than": 36
     },
     {
      "who": "tien",
      "type": "inner",
      "text": "Chàng là... Nhạn?",
-     "x": 50,
-     "y": 10
+     "x": 42,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -760,7 +806,15 @@
    "action_en": "THOI hurries in through the courtyard gate with a lantern and a folded paper, coughing into his handkerchief; TIEN stops short FIX: THOI has exactly two hands: one holds the lantern, the other presses a handkerchief to his mouth; no papers.",
    "background_en": "a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Giữa sân, Tiên vội giấu tờ giấy vào tay áo.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -795,9 +849,10 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Chủ hiệu Vạn Bảo khai rồi. Người cầm Bến Xuân để lại tờ này.",
-     "x": 35,
-     "y": 10
+     "text": "Chủ hiệu Vạn Bảo khai rồi. Kẻ đem cầm Bến Xuân để lại tờ này.",
+     "x": 38,
+     "y": 8,
+     "than": 36
     }
    ],
    "sfx": [],
@@ -837,11 +892,11 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "hac",
-     "type": "say",
-     "text": "Ấn riêng của Bùi Diễn.",
+     "who": "",
+     "type": "narr",
+     "text": "Ấn riêng của Bùi Diễn. Y hệt dấu trên hưu thư.",
      "x": 50,
-     "y": 86
+     "y": 98
     }
    ],
    "sfx": [

@@ -1,7 +1,7 @@
 {
   "n": 5,
   "title": "Voi sợ lửa",
-  "hook": "Để Mun sống, Cẩm phải làm Bạch chạy, và Thừa sẽ chết.",
+  "hook": "Mười ngày sau, chỉ còn 12 ngày tới trận đấu. Hôm nay, họ tới cắt vuốt của Mun.",
   "panels": [
     {
       "id": "ch05-p01",
@@ -31,30 +31,25 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Tôi nhặt trong cỏ Bạch.",
-          "x": 35,
-          "y": 10
+          "text": "Hạt này tôi nhặt trong cỏ của Bạch.",
+          "x": 76,
+          "y": 11,
+          "than": 70
         },
         {
           "who": "thua",
           "type": "say",
-          "text": "Rứa sao hạt lại nằm trước cửa cô?",
-          "x": 70,
-          "y": 22
-        },
-        {
-          "who": "cam",
-          "type": "say",
-          "text": "Có người gài tôi.",
-          "x": 35,
-          "y": 86
+          "text": "Rứa sao nó lại nằm trước cửa chuồng Mun?",
+          "x": 30,
+          "y": 90,
+          "than": 34
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "01"
+      "image": "01b"
     },
     {
       "id": "ch05-p02",
@@ -77,15 +72,15 @@
       "dialogue": [
         {
           "who": "cam",
-          "type": "inner",
-          "text": "Có người muốn Thừa ghét ta.",
+          "type": "say",
+          "text": "Có kẻ gài tôi, muốn anh nghi tôi.",
           "x": 50,
-          "y": 10
+          "y": 7
         },
         {
           "who": "cam",
           "type": "say",
-          "text": "Bạch còn thở thì tôi cứu được.",
+          "text": "Bạch còn thở là tôi còn cứu được!",
           "x": 50,
           "y": 88
         }
@@ -114,7 +109,15 @@
       "action_en": "night street: CAM holds up the bronze tiger tag on its yellow cord at the half-open door of a herb shop; a sleepy shopkeeper in a nightshirt bows low, jars and dried herbs behind him",
       "background_en": "a quiet street of the capital along the citadel moat: rows of low houses with curved Hue clay-tile roofs, areca and frangipani trees, a few paper lanterns, the thick brick citadel wall",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Cẩm chìa lệnh bài, mua thuốc giải độc.",
+          "x": 50,
+          "y": 98
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -155,7 +158,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Ba đêm liền.",
+          "text": "Ba đêm liền, hai người đổ thuốc cho Bạch.",
           "x": 50,
           "y": 2
         }
@@ -200,24 +203,25 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Còn 22 ngày.",
+          "text": "Còn 22 ngày nữa tới trận đấu.",
           "x": 50,
-          "y": 2
+          "y": 98
         },
         {
           "who": "thua",
           "type": "say",
-          "text": "Nó khỏe rồi! Nó cảm ơn cô đó!",
-          "x": 62,
-          "y": 86
+          "text": "Nó khỏe rồi! Nó phun nước cảm ơn cô đó!",
+          "x": 40,
+          "y": 8,
+          "than": 46
         }
       ],
       "sfx": [
         {
           "text": "PHỤT",
           "size": "L",
-          "x": 40,
-          "y": 30,
+          "x": 52,
+          "y": 46,
           "rotate": -12
         }
       ],
@@ -299,9 +303,10 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Hồi nhỏ Bạch kẹt trong cháy rừng. Tai còn sẹo đây.",
-          "x": 55,
-          "y": 12
+          "text": "Hồi nhỏ, Bạch kẹt trong cháy rừng. Tai nó còn sẹo đây.",
+          "x": 26,
+          "y": 27,
+          "than": 30
         }
       ],
       "sfx": [],
@@ -333,7 +338,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "08"
+      "image": "08b"
     },
     {
       "id": "ch05-p09",
@@ -369,9 +374,10 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Thấy lửa là nó chạy. Không ai giữ nổi.",
-          "x": 60,
-          "y": 12
+          "text": "Từ đó, thấy lửa là nó chạy. Không ai giữ nổi.",
+          "x": 24,
+          "y": 62,
+          "than": 30
         }
       ],
       "sfx": [],
@@ -402,9 +408,9 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Voi chạy khỏi vòng là hổ thắng. Nên tui sợ lửa hơn nó.",
-          "x": 55,
-          "y": 12
+          "text": "Mà voi chạy khỏi vòng là hổ thắng. Nên tui sợ lửa hơn cả nó.",
+          "x": 54,
+          "y": 62
         }
       ],
       "sfx": [],
@@ -412,39 +418,6 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "10"
-    },
-    {
-      "id": "ch05-p11",
-      "mood": "C",
-      "place": "tuong-vien",
-      "scene_tint": "warm afternoon ochre",
-      "shot": "crop of ch05-p09",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "cam",
-          "version": "dao",
-          "position": "fg",
-          "expression": "calculating, eyes lowered"
-        }
-      ],
-      "action_en": "reuse crop: CAM's face, eyes lowered and thinking",
-      "background_en": "the royal elephant yard: a huge open shed on thick dark ironwood posts under a sweeping clay-tiled Hue roof with gently curved ridge ends, piles of green sugarcane and banana trunks, a muddy bathing pool, a brass bell on a post; a high brick wall shared with the tiger yard",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "long",
-      "reuse": {
-        "from": "ch05-p09",
-        "crop": [
-          0,
-          35,
-          55,
-          55
-        ]
-      },
-      "image": null
     },
     {
       "id": "ch05-p12",
@@ -468,9 +441,9 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Mun muốn sống thì Bạch phải chạy. Phải biết chắc.",
+          "text": "Muốn Mun sống thì Bạch phải chạy. Bạch sợ lửa thật không?",
           "x": 50,
-          "y": 88
+          "y": 86
         }
       ],
       "sfx": [],
@@ -503,7 +476,15 @@
       "action_en": "on top of the high wall CAM holds a burning torch out over the elephant yard toward BACH's shed BACH stands inside his shed in the background, bare back, brass bell at the neck, looking toward the torch. FIX: The leather guard is on CAM's LEFT forearm, the torch-holding arm; her right forearm bare. BACH light pinkish-grey with cream freckles, torn burn-wrinkled LEFT ear.",
       "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Đêm đó, Cẩm lén cầm đuốc tới gần Bạch.",
+          "x": 50,
+          "y": 2
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -554,12 +535,20 @@
       "action_en": "beyond the open elephant yard gate a shadowy hooded figure stands watching in the dark, face unseen; in the near foreground, a close-up of the edge of a wide dark-blue sleeve hanging against the gatepost, the wrist hidden inside it",
       "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Ngoài cổng, có kẻ đứng nhìn.",
+          "x": 50,
+          "y": 98
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
       "reuse": null,
-      "image": "15b"
+      "image": "15c"
     },
     {
       "id": "ch05-p16",
@@ -585,7 +574,15 @@
       "action_en": "THUA runs in, scrambles up onto BACH's neck, whips off his long indigo head turban and throws it over the elephant's eyes",
       "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Thừa tháo khăn trên đầu, bịt mắt Bạch.",
+          "x": 50,
+          "y": 98
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -620,9 +617,9 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Không thấy lửa thì em đứng yên. Ngoan.",
-          "x": 60,
-          "y": 12
+          "text": "Không thấy lửa thì em hết sợ. Ngoan nào.",
+          "x": 40,
+          "y": 11
         }
       ],
       "sfx": [],
@@ -660,7 +657,7 @@
       "inset_portrait": null,
       "gap_after": "long",
       "reuse": null,
-      "image": "18"
+      "image": "18b"
     },
     {
       "id": "ch05-p19",
@@ -684,9 +681,9 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Cô thử voi tui.",
+          "text": "Cô đem lửa ra thử voi của tui?",
           "x": 50,
-          "y": 12
+          "y": 88
         }
       ],
       "sfx": [],
@@ -755,15 +752,15 @@
           "who": "thua",
           "type": "say",
           "text": "Voi chạy khỏi vòng thì quản tượng bị chém.",
-          "x": 55,
-          "y": 12
+          "x": 50,
+          "y": 82
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "21"
+      "image": "21c"
     },
     {
       "id": "ch05-p22",
@@ -780,7 +777,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Bốn năm trước, cha Thừa quỳ cạnh cha Cẩm.",
+          "text": "Bốn năm trước, voi bỏ chạy. Cha Thừa bị chém cùng ngày với cha Cẩm.",
           "x": 50,
           "y": 98
         }
@@ -789,7 +786,7 @@
       "inset_portrait": null,
       "gap_after": "long",
       "reuse": null,
-      "image": "22"
+      "image": "22b"
     },
     {
       "id": "ch05-p23",
@@ -820,15 +817,16 @@
           "who": "thua",
           "type": "say",
           "text": "Bạch chạy thì tui chết. Cô còn muốn thử nữa không?",
-          "x": 55,
-          "y": 12
+          "x": 42,
+          "y": 14,
+          "than": 36
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "23"
+      "image": "23b"
     },
     {
       "id": "ch05-p24",
@@ -861,7 +859,7 @@
       "inset_portrait": null,
       "gap_after": "long",
       "reuse": null,
-      "image": "24"
+      "image": "24b"
     },
     {
       "id": "ch05-p25",
@@ -885,9 +883,9 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Mun, hay Thừa.",
-          "x": 50,
-          "y": 88
+          "text": "Cứu Mun, hay cứu Thừa?",
+          "x": 34,
+          "y": 8
         }
       ],
       "sfx": [],

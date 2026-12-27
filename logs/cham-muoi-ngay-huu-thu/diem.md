@@ -65,3 +65,24 @@ Người đọc lạ (mỗi vòng người mới, chỉ xem trang trên điện 
 - Chữ: viết lại lời thoại theo từng câu người đọc phải đọc hai lần, giữ nguyên cốt truyện. Sau vòng 3 còn sửa thêm 22 câu, không chấm lại (đủ ba vòng). Điểm cuối của chương 10 ở vòng 1, 2 thấp vì web lúc đó còn báo có chương 11.
 - Tranh vá tay, không vẽ lại: ch7 khung 15 bỏ bàn tay thừa; ch8 khung 17 bỏ mẩu giấy trên búi tóc; ch9 khung 08b bỏ dấu ấn, khung cuối vẽ rõ ba vết rạch; ch10 khung 11 dấu son bên trái rõ, bên phải nhòe, khung 16 Thượng cung đúng tóc bạc áo xanh, khung 21 bỏ dấu son, khung 26 hưu thư rách đôi.
 - Còn yếu: trời trong sảnh ch10 lúc tím lúc xanh, trâm của Tiên lúc một bên lúc hai bên.
+
+## Kéo mọi cột lên từ 8 · 27/12
+Mốc của Nghĩa: cột nào cũng từ 8. Mỗi vòng một người đọc lạ mới, chỉ xem trang trên điện thoại. Điểm: dễ hiểu / thoại / tranh / muốn đọc tiếp (chương cuối: cái kết).
+
+| Chương | Vòng 1 | Các vòng giữa | Vòng cuối |
+| --- | --- | --- | --- |
+| 1 | 6,5 / 7 / 8 / 8 | 7/7,5/8/8; 7,5/7,5/8/8,5; 7/7,5/8/8; 7,5/8/8,5/8,5 | **8 / 8 / 8 / 8,5** |
+| 2 | 6 / 7 / 7 / 8 | 7,5/8,5/8,5/8,5; 7,5/8/8,5/8,5; 7,5/8/8,5/8,5; 7,5/8/8,5/8,5; 7,5/8/8/8,5; 7,5/8,5/8,5/8,5 | **8 / 8,5 / 8,5 / 8,5** |
+| 3 | 6 / 7,5 / 7,5 / 8 | 7/7,5/7,5/8,5; 7,5/8/8,5/8,5; 7/7,5/8/8,5 | **8 / 8 / 8 / 8,5** |
+| 4 | 7 / 8 / 7 / 8,5 | 7/8/7,5/9; 7,5/8/8/8,5; 8,5/8,5/7,5/9; 8,5/8,5/7,5/9 | **8,5 / 8,5 / 8,5 / 9** |
+| 5 | 6 / 7 / 7,5 / 8,5 | 7,5/8/7,5/9; 7/7,5/8/8,5 | **8,5 / 8 / 8 / 8,5** |
+| 6 | (24/12) | – | **8 / 8 / 8 / 8,5** |
+| 7 | (24/12) | – | **8 / 8,5 / 8 / 9** |
+| 8 | 6 / 7,5 / 8 / 8 | 7/7,5/8/8,5; 7,5/7,5/8/8,5; 7,5/7,5/8/8,5; 8/7,5/8/8,5 | **8 / 8 / 8 / 9** |
+| 9 | (24/12) | – | **7 / 7,5 / 8 / 8** |
+| 10 | 7,5 / 7,5 / 8 / 8 | 7,5/8/8/8 | **8 / 8,5 / 8 / 8,5** |
+
+- Chữ: luật hưu thư nói gọn (đủ mười ngày mới có hiệu lực), chương 2 bỏ hai khung lạc mạch, chương 3 thêm khung chủ hiệu cầm đồ, chương 9 giải thích mẹo lão bán giấy.
+- Tranh: chữ viết tay ở chương 4 khung 7a vẽ lại thành hàng dọc (các lá thư khác chưa vẽ lại); vá chi tiết sai bằng klein trên máy.
+- **Chương 9 chưa chấm lại**: điểm trong bảng là của bản trước khi sửa lời và thêm khung giải thích mẹo lão bán giấy. Cần chấm lại; khung 14a vẫn dùng lại tranh cũ.
+- Còn yếu: vài tờ giấy xa vẫn chỉ là nét giả chữ; trâm của Tiên lúc một bên lúc hai bên.

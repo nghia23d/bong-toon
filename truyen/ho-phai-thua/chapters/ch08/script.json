@@ -1,7 +1,7 @@
 {
   "n": 8,
   "title": "Hạt sen",
-  "hook": "Đêm ấy ai vào Hổ Viên, chỉ con hổ còn nhớ.",
+  "hook": "Bốn năm trước ai trộm dao, chỉ con hổ còn nhớ.",
   "panels": [
     {
       "id": "ch08-p01",
@@ -40,7 +40,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "01"
+      "image": "01b"
     },
     {
       "id": "ch08-p02",
@@ -64,7 +64,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Dao của cha nô tì. Vua nói tìm thấy trong nhà ngài.",
+          "text": "Dao của cha nô tì! Vua nói lục được trong nhà ngài.",
           "x": 50,
           "y": 90
         }
@@ -109,6 +109,91 @@
       "image": "03"
     },
     {
+      "id": "ch08-p06",
+      "mood": "A",
+      "place": "phu-phu-chinh",
+      "scene_tint": "warm lamp gold and deep Hue-purple shadows",
+      "shot": "two-shot",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "dao",
+          "position": "fg",
+          "expression": "distrustful"
+        },
+        {
+          "id": "phuchinh",
+          "version": "nha",
+          "position": "mid",
+          "expression": "calm"
+        }
+      ],
+      "action_en": "CAM keeps the knife up; PHU CHINH cracks the lotus seed",
+      "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "say",
+          "text": "Đêm mất dao, có kẻ cầm cây trúc buộc tua lẻn vào chuồng hổ. Là ngài!",
+          "x": 26,
+          "y": 7
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "06c"
+    },
+    {
+      "id": "ch08-p07",
+      "mood": "A",
+      "place": "phu-phu-chinh",
+      "scene_tint": "warm lamp gold and deep Hue-purple shadows",
+      "shot": "two-shot, closer",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "dao",
+          "position": "fg",
+          "expression": "pressing"
+        },
+        {
+          "id": "phuchinh",
+          "version": "nha",
+          "position": "mid",
+          "expression": "plain"
+        }
+      ],
+      "action_en": "CAM leans in over the table FIX: No purple bag. FIX: PHU CHINH in his house outfit: plain dark purple house tunic, NO crane badge, NO turban, white hair in a low knot. CAM: knife in brown sheath ONLY on her RIGHT hip, meat pouch ONLY on her LEFT hip (opposite sides), leather guard on her LEFT forearm only.",
+      "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "phuchinh",
+          "type": "say",
+          "text": "Gậy lão phu đâu có tua. Mà bốn năm trước, lão phu chưa phải chống gậy.",
+          "x": 77,
+          "y": 5
+        },
+        {
+          "who": "cam",
+          "type": "say",
+          "text": "Nhưng chính ngài ký án cha nô tì!",
+          "x": 26,
+          "y": 17
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "07"
+    },
+    {
       "id": "ch08-p04",
       "mood": "A",
       "place": "phu-phu-chinh",
@@ -130,7 +215,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Lời khai của Mạnh do Nha Lễ đưa lên. Lão phu đã tin.",
+          "text": "Phải. Mạnh khai cha ngươi không chịu cắt vuốt. Nha Lễ trình lên, lão phu đã tin.",
           "x": 50,
           "y": 8
         }
@@ -163,7 +248,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Lão phu ký án. Đó là lỗi của lão phu.",
+          "text": "Ký oan một người. Đó là lỗi của lão phu.",
           "x": 44,
           "y": 91
         }
@@ -173,132 +258,6 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "05b"
-    },
-    {
-      "id": "ch08-p06",
-      "mood": "A",
-      "place": "phu-phu-chinh",
-      "scene_tint": "warm lamp gold and deep Hue-purple shadows",
-      "shot": "two-shot",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "cam",
-          "version": "dao",
-          "position": "fg",
-          "expression": "distrustful"
-        },
-        {
-          "id": "phuchinh",
-          "version": "nha",
-          "position": "mid",
-          "expression": "calm"
-        }
-      ],
-      "action_en": "CAM keeps the knife up; PHU CHINH cracks the lotus seed",
-      "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "cam",
-          "type": "say",
-          "text": "Sao nô tì phải tin ngài?",
-          "x": 24,
-          "y": 7
-        },
-        {
-          "who": "phuchinh",
-          "type": "say",
-          "text": "Đừng tin. Tự ngươi xét xem ai nói dối.",
-          "x": 77,
-          "y": 16
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "06"
-    },
-    {
-      "id": "ch08-p07",
-      "mood": "A",
-      "place": "phu-phu-chinh",
-      "scene_tint": "warm lamp gold and deep Hue-purple shadows",
-      "shot": "two-shot, closer",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "cam",
-          "version": "dao",
-          "position": "fg",
-          "expression": "pressing"
-        },
-        {
-          "id": "phuchinh",
-          "version": "nha",
-          "position": "mid",
-          "expression": "plain"
-        }
-      ],
-      "action_en": "CAM leans in over the table FIX: No purple bag. FIX: PHU CHINH in his house outfit: plain dark purple house tunic, NO crane badge, NO turban, white hair in a low knot. CAM: knife in brown sheath ONLY on her RIGHT hip, meat pouch ONLY on her LEFT hip (opposite sides), leather guard on her LEFT forearm only.",
-      "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "cam",
-          "type": "say",
-          "text": "Sao ngài không tố vụ móng?",
-          "x": 31,
-          "y": 8
-        },
-        {
-          "who": "phuchinh",
-          "type": "say",
-          "text": "Tố ngươi thì vua sẽ cài người của vua vào nuôi hổ.",
-          "x": 77,
-          "y": 21
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "07"
-    },
-    {
-      "id": "ch08-p08",
-      "mood": "A",
-      "place": "phu-phu-chinh",
-      "scene_tint": "warm lamp gold and deep Hue-purple shadows",
-      "shot": "close-up",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "phuchinh",
-          "version": "nha",
-          "position": "fg",
-          "expression": "heavy"
-        }
-      ],
-      "action_en": "PHU CHINH holds up one finger FIX: PHU CHINH: plain dark purple house tunic, NO crane badge, NO turban, white hair in a low knot.",
-      "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "phuchinh",
-          "type": "say",
-          "text": "Danh sách ba trăm người sẽ bị chém cũng do Nha Lễ lập.",
-          "x": 54,
-          "y": 8,
-          "than": 74
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "08"
     },
     {
       "id": "ch08-p09",
@@ -320,17 +279,17 @@
       "technique": null,
       "dialogue": [
         {
-          "who": "phuchinh",
+          "who": "cam",
           "type": "say",
-          "text": "Mạnh khai là nhận lệnh từ Nha Lễ. Đâu phải từ lão phu.",
-          "x": 76,
+          "text": "Mạnh khai gian! Nha Lễ sai hắn!",
+          "x": 58,
           "y": 9,
-          "off": true
+          "than": 68
         },
         {
           "who": "cam",
           "type": "say",
-          "text": "Năm ấy ai giữ Nha Lễ?",
+          "text": "Năm đó, ai đứng đầu Nha Lễ?",
           "x": 50,
           "y": 88
         }
@@ -348,31 +307,6 @@
         ]
       },
       "image": null
-    },
-    {
-      "id": "ch08-p09a",
-      "mood": "E",
-      "place": "ho-vien-dem",
-      "scene_tint": "lacquer black and warm lamp gold",
-      "shot": "extreme close-up, memory flash, soft vignette",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "loc",
-          "version": "default",
-          "position": "mid",
-          "expression": "-"
-        }
-      ],
-      "action_en": "memory flash, close-up: the wide dark-blue sleeve of the eunuch LOC as he holds out a lantern at the tiger cage at night; at the edge of the sleeve the tip of a short yellow silk tassel and two small glossy black pea-sized beads just peek out; no face",
-      "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "09a"
     },
     {
       "id": "ch08-p10",
@@ -396,16 +330,108 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Lộc. Nay hắn hầu bên Hoàng thượng.",
-          "x": 48,
-          "y": 10
+          "text": "Thái giám Lộc. Nay hắn hầu bên Hoàng thượng.",
+          "x": 60,
+          "y": 8,
+          "off": true
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": {
+        "from": "ch01-p20",
+        "crop": [
+          2,
+          9,
+          58,
+          68
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch08-p09a",
+      "mood": "E",
+      "place": "ho-vien-dem",
+      "scene_tint": "lacquer black and warm lamp gold",
+      "shot": "extreme close-up, memory flash, soft vignette",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "loc",
+          "version": "default",
+          "position": "mid",
+          "expression": "-"
+        }
+      ],
+      "action_en": "memory flash, close-up: the wide dark-blue sleeve of the eunuch LOC as he holds out a lantern at the tiger cage at night; at the edge of the sleeve the tip of a short yellow silk tassel and two small glossy black pea-sized beads just peek out; no face",
+      "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Chuỗi hạt đen tua vàng! Kẻ bỏ độc vào cỏ của Bạch cũng là hắn!",
+          "x": 50,
+          "y": 8,
+          "off": true
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": {
+        "from": "ch03-p23",
+        "crop": [
+          0,
+          18,
+          100,
+          82
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch08-p08",
+      "mood": "A",
+      "place": "phu-phu-chinh",
+      "scene_tint": "warm lamp gold and deep Hue-purple shadows",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "phuchinh",
+          "version": "nha",
+          "position": "fg",
+          "expression": "heavy"
+        }
+      ],
+      "action_en": "PHU CHINH holds up one finger FIX: PHU CHINH: plain dark purple house tunic, NO crane badge, NO turban, white hair in a low knot.",
+      "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "phuchinh",
+          "type": "say",
+          "text": "Con dao này cũng do Lộc đưa cho ngươi, phải không?",
+          "x": 54,
+          "y": 8
+        },
+        {
+          "who": "phuchinh",
+          "type": "say",
+          "text": "Tự ngươi xét xem ai nói dối.",
+          "x": 52,
+          "y": 90,
+          "than": 74
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "10"
+      "image": "08"
     },
     {
       "id": "ch08-p11",
@@ -435,14 +461,14 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Vua hứa hổ thắng thì thả Mun.",
+          "text": "Nhưng vua hứa rồi. Hổ thắng thì thả Mun!",
           "x": 28,
           "y": 8
         },
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Không thả đâu. Muốn thay triều, vua phải tự tay chém con hổ thắng.",
+          "text": "Không thả đâu. Hổ thắng, vua phải tự tay chém nó mới thay được triều.",
           "x": 66,
           "y": 21,
           "than": 74
@@ -452,7 +478,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "11"
+      "image": "11b"
     },
     {
       "id": "ch08-p12",
@@ -476,7 +502,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Lá vông gây ngủ trong thịt của Mun, ngài sai trộn phải không?",
+          "text": "Còn lá vông này? Ngài sai người trộn vào thịt cho Mun ngủ gục!",
           "x": 46,
           "y": 8,
           "than": 28
@@ -510,7 +536,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Phải. Mất một con hổ, giữ ba trăm người.",
+          "text": "Phải. Lão phu biết ngươi nộp móng cũ. Hổ còn vuốt, không ngủ thì nó thắng mất.",
           "x": 45,
           "y": 6
         }
@@ -539,7 +565,16 @@
       "action_en": "CAM's hand holding the knife trembles and slowly lowers to the table FIX: Short CURVED blade with a V notch on the spine, not straight. CAM: curved knife in brown sheath on her RIGHT hip, meat pouch on LEFT hip, leather guard on LEFT forearm only. FIX: Only ONE knife: the curved one in her hand; its empty sheath on her RIGHT hip, meat pouch on her LEFT hip.",
       "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "phuchinh",
+          "type": "say",
+          "text": "Mất một con hổ mà cứu được ba trăm mạng người.",
+          "x": 60,
+          "y": 8,
+          "off": true
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",
@@ -568,7 +603,7 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Mun nằm, Bạch quỳ thì khỏi đánh nhau.",
+          "text": "Khoan. Anh Thừa từng kể, có lần voi với hổ không đánh nhau...",
           "x": 46,
           "y": 10,
           "than": 64
@@ -576,7 +611,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Lệ \"trời không nói\" còn không?",
+          "text": "Nô tì nghe có lệ thả cả voi lẫn hổ. Nay còn không?",
           "x": 46,
           "y": 90
         }
@@ -609,14 +644,14 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Còn. Hết ba hồi trống mà voi hổ không chạm nhau thì thả cả hai.",
+          "text": "Còn. Lệ “trời không nói”: ba hồi trống không chạm nhau thì thả cả hai.",
           "x": 55,
-          "y": 7
+          "y": 1
         },
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Khỏi ai chết. Mà hai trăm năm chưa ai làm được.",
+          "text": "Không ai phải chết. Nhưng hai trăm năm nay chưa ai làm được.",
           "x": 56,
           "y": 73
         }
@@ -647,9 +682,9 @@
       "technique": null,
       "dialogue": [
         {
-          "who": "phuchinh",
+          "who": "cam",
           "type": "say",
-          "text": "Lão phu đổi ý. Đừng cho Mun ăn thịt Nha Lễ phát nữa.",
+          "text": "Vậy nô tì sẽ làm. Mun sống, Bạch sống, ba trăm người cũng sống.",
           "x": 50,
           "y": 90
         }
@@ -658,12 +693,12 @@
       "inset_portrait": null,
       "gap_after": "short",
       "reuse": {
-        "from": "ch08-p10",
+        "from": "ch08-p15",
         "crop": [
+          14,
           12,
-          10,
-          74,
-          66
+          72,
+          48
         ]
       },
       "image": null
@@ -690,7 +725,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Còn 4 ngày.",
+          "text": "Còn 4 ngày. Cẩm không cho Mun ăn thịt Nha Lễ phát nữa.",
           "x": 50,
           "y": 2
         }
@@ -700,152 +735,6 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "17"
-    },
-    {
-      "id": "ch08-p18",
-      "mood": "A",
-      "place": "ho-vien",
-      "scene_tint": "pale morning gold with cinnabar shadows",
-      "shot": "medium shot",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "cam",
-          "version": "dao",
-          "position": "fg",
-          "expression": "intent"
-        },
-        {
-          "id": "mun",
-          "version": "default",
-          "position": "mid",
-          "expression": "lying"
-        }
-      ],
-      "action_en": "in the tiger yard CAM holds a burning stick of agarwood incense right at the cage bars, the smoke curling inside FIX: Knife hilt black horn wrapped in red cord. MUN's very dark coat exactly as on his sheet (black-brown base with wide dark rust-brown stripes, never orange), left eye milky white. Three vertical stripes on the forehead, notch in the RIGHT ear. FIX: CAM: knife in brown sheath ONLY on her RIGHT hip, meat pouch ONLY on her LEFT hip (opposite sides), leather guard on her LEFT forearm only. Dark ochre cage roof tiles, not yellow.",
-      "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "cam",
-          "type": "inner",
-          "text": "Đêm vua tới, Mun gầm. Tại mùi trầm thật sao?",
-          "x": 43,
-          "y": 15
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "18"
-    },
-    {
-      "id": "ch08-p19",
-      "mood": "A",
-      "place": "ho-vien",
-      "scene_tint": "pale morning gold with cinnabar shadows",
-      "shot": "close-up",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "mun",
-          "version": "default",
-          "position": "fg",
-          "expression": "huge lazy yawn"
-        }
-      ],
-      "action_en": "MUN sniffs the agarwood smoke, then yawns hugely and lays his head down, completely calm",
-      "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [
-        {
-          "text": "oáp",
-          "size": "M",
-          "x": 86,
-          "y": 36,
-          "rotate": -8
-        }
-      ],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "19"
-    },
-    {
-      "id": "ch08-p20",
-      "mood": "A",
-      "place": "ho-vien",
-      "scene_tint": "pale morning gold with cinnabar shadows",
-      "shot": "close-up",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "cam",
-          "version": "dao",
-          "position": "fg",
-          "expression": "realisation"
-        }
-      ],
-      "action_en": "CAM stares at the calm tiger, the incense stick burning down in her fingers FIX: A tiger (MUN) lies calmly in the frame and CAM looks at it. CAM: curved knife in brown sheath on her RIGHT hip, meat pouch on LEFT hip, leather guard on LEFT forearm only. FIX: CAM: knife in brown sheath ONLY on her RIGHT hip, meat pouch ONLY on her LEFT hip (opposite sides), leather guard on her LEFT forearm only.",
-      "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "cam",
-          "type": "inner",
-          "text": "Vậy không phải mùi trầm.",
-          "x": 25,
-          "y": 90
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "short",
-      "reuse": null,
-      "image": "20"
-    },
-    {
-      "id": "ch08-p21",
-      "mood": "E",
-      "place": "ho-vien-dem",
-      "scene_tint": "lacquer black and warm lamp gold",
-      "shot": "crop of ch04-p11",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "vua",
-          "version": "an",
-          "position": "fg",
-          "expression": "-"
-        }
-      ],
-      "action_en": "reuse crop, memory: the KING walking in at night, the end of the thin bamboo crop with its yellow tassel at his hip",
-      "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
-      "technique": null,
-      "dialogue": [
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Đêm Mun gầm, vua đứng ngay đây.",
-          "x": 50,
-          "y": 2
-        }
-      ],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": {
-        "from": "ch04-p11",
-        "crop": [
-          26,
-          9,
-          74,
-          76
-        ]
-      },
-      "image": null
     },
     {
       "id": "ch08-p22",
@@ -875,7 +764,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Cẩm gõ nồi, tập cho Mun quen tiếng ồn.",
+          "text": "Mun phải nằm yên đủ ba hồi trống. Cẩm gõ nồi, tập cho nó quen tiếng ồn.",
           "x": 50,
           "y": 2
         }
@@ -931,7 +820,210 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "23"
+      "image": "23b"
+    },
+    {
+      "id": "ch08-p18",
+      "mood": "A",
+      "place": "ho-vien",
+      "scene_tint": "pale morning gold with cinnabar shadows",
+      "shot": "medium shot",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "dao",
+          "position": "fg",
+          "expression": "intent"
+        },
+        {
+          "id": "mun",
+          "version": "default",
+          "position": "mid",
+          "expression": "lying"
+        }
+      ],
+      "action_en": "in the tiger yard CAM holds a burning stick of agarwood incense right at the cage bars, the smoke curling inside FIX: Knife hilt black horn wrapped in red cord. MUN's very dark coat exactly as on his sheet (black-brown base with wide dark rust-brown stripes, never orange), left eye milky white. Three vertical stripes on the forehead, notch in the RIGHT ear. FIX: CAM: knife in brown sheath ONLY on her RIGHT hip, meat pouch ONLY on her LEFT hip (opposite sides), leather guard on her LEFT forearm only. Dark ochre cage roof tiles, not yellow.",
+      "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Đêm vua tới, Mun gầm dữ. Có thật là tại mùi trầm?",
+          "x": 43,
+          "y": 15
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": null,
+      "image": "18"
+    },
+    {
+      "id": "ch08-p19",
+      "mood": "A",
+      "place": "ho-vien",
+      "scene_tint": "pale morning gold with cinnabar shadows",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "mun",
+          "version": "default",
+          "position": "fg",
+          "expression": "huge lazy yawn"
+        }
+      ],
+      "action_en": "MUN sniffs the agarwood smoke, then yawns hugely and lays his head down, completely calm",
+      "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Ngửi khói trầm, Mun chỉ ngáp.",
+          "x": 50,
+          "y": 2
+        }
+      ],
+      "sfx": [
+        {
+          "text": "oáp",
+          "size": "M",
+          "x": 86,
+          "y": 36,
+          "rotate": -8
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "19b"
+    },
+    {
+      "id": "ch08-p20",
+      "mood": "A",
+      "place": "ho-vien",
+      "scene_tint": "pale morning gold with cinnabar shadows",
+      "shot": "close-up",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "cam",
+          "version": "dao",
+          "position": "fg",
+          "expression": "realisation"
+        }
+      ],
+      "action_en": "CAM stares at the calm tiger, the incense stick burning down in her fingers FIX: A tiger (MUN) lies calmly in the frame and CAM looks at it. CAM: curved knife in brown sheath on her RIGHT hip, meat pouch on LEFT hip, leather guard on LEFT forearm only. FIX: CAM: knife in brown sheath ONLY on her RIGHT hip, meat pouch ONLY on her LEFT hip (opposite sides), leather guard on her LEFT forearm only.",
+      "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Vậy không phải tại mùi trầm.",
+          "x": 25,
+          "y": 90
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "short",
+      "reuse": null,
+      "image": "20"
+    },
+    {
+      "id": "ch08-p21",
+      "mood": "E",
+      "place": "ho-vien-dem",
+      "scene_tint": "lacquer black and warm lamp gold",
+      "shot": "crop of ch04-p11",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vua",
+          "version": "an",
+          "position": "fg",
+          "expression": "-"
+        }
+      ],
+      "action_en": "reuse crop, memory: the KING walking in at night, the end of the thin bamboo crop with its yellow tassel at his hip",
+      "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Vậy mà đêm vua tới, nó gầm như gặp lại kẻ thù.",
+          "x": 50,
+          "y": 2
+        }
+      ],
+      "sfx": [
+        {
+          "text": "GRÀO",
+          "size": "L",
+          "x": 30,
+          "y": 82,
+          "rotate": -12
+        }
+      ],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": {
+        "from": "ch04-p12",
+        "crop": [
+          0,
+          0,
+          100,
+          88
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "ch08-p24a",
+      "mood": "E",
+      "place": "ho-vien-dem",
+      "scene_tint": "lacquer black and warm lamp gold",
+      "shot": "crop of ch04-p11",
+      "group_with": null,
+      "cast": [
+        {
+          "id": "vua",
+          "version": "an",
+          "position": "fg",
+          "expression": "-"
+        }
+      ],
+      "action_en": "reuse crop, memory: the KING walking in at night, the end of the thin bamboo crop with its yellow tassel at his hip",
+      "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
+      "technique": null,
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Đêm Mun gầm, có hai người vừa tới: Lộc và vua.",
+          "x": 50,
+          "y": 98
+        }
+      ],
+      "sfx": [],
+      "inset_portrait": null,
+      "gap_after": "mid",
+      "reuse": {
+        "from": "ch04-p11",
+        "crop": [
+          0,
+          6,
+          86,
+          66
+        ]
+      },
+      "image": null
     },
     {
       "id": "ch08-p24",
@@ -955,7 +1047,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Đêm, Cẩm nghĩ mãi: Mun ghét mùi gì?",
+          "text": "Nó gầm vì ai?",
           "x": 50,
           "y": 2
         }

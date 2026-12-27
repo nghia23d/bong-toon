@@ -48,3 +48,24 @@ Người đọc lạ (mỗi vòng người mới, chỉ xem trang trên điện 
 - Chữ: viết lại lời thoại theo từng câu người đọc phải đọc hai lần, giữ nguyên cốt truyện. Sau vòng 3 còn sửa thêm 14 câu, không chấm lại (đủ ba vòng).
 - Tranh vá tay, không vẽ lại: áo vua ở ch9 khung 16, 20, 21 từ vàng về màu tối như 15; mắt trái đục của Mun ở ch4 khung 11; ch8 khung 21 lấy cả mặt vua để khỏi lẫn với Lộc; thêm khung `ch08-p17b` (cắt từ `ch08-p10`).
 - Còn yếu: ch10 khung 10 Bạch không có Thừa trên lưng, khung 18 Cẩm chỉ ngang chứ không chỉ lên lầu vua; ch9 khung 19 Mun ngồi ngoài song.
+
+## Kéo mọi cột lên từ 8 · 27/12
+Mốc của Nghĩa: cột nào cũng từ 8. Mỗi vòng một người đọc lạ mới, chỉ xem trang trên điện thoại. Điểm: dễ hiểu / thoại / tranh / muốn đọc tiếp (chương cuối: cái kết).
+
+| Chương | Vòng 1 | Các vòng giữa | Vòng cuối |
+| --- | --- | --- | --- |
+| 1 | 6,5 / 7,5 / 7,5 / 8 | 7,5/8/8,5/8,5; 7,5/8/8/8,5 | **8 / 8 / 8,5 / 8,5** |
+| 2 | 7,5 / 7,5 / 8 / 8 | 7,5/8/8/8; 7,5/8/8/8; 7,5/8/8/8 | **8,5 / 8 / 8 / 8** |
+| 3 | 6 / 7 / 7,5 / 8 | 7,5/8,5/7,5/8 | **8 / 8 / 8 / 8,5** |
+| 4 | 6,5 / 7 / 7 / 8 | 6,5/7,5/7,5/8; 7,5/8/7,5/8 | **8 / 8 / 8 / 8** |
+| 5 | 7 / 7,5 / 7 / 8,5 | 8/8/7/8 | **8 / 8 / 8 / 8,5** |
+| 6 | 6 / 6 / 7,5 / 8 | 7,5/7,5/7,5/8; 6,5/7,5/7,5/8,5 | **8,5 / 8 / 8 / 8,5** |
+| 7 | 7 / 7 / 7 / 8 | 7,5/7,5/7,5/8; 7,5/7/8/8,5; 7/7/8,5/8 | **8 / 8 / 8,5 / 8,5** |
+| 8 | 7 / 7,5 / 8 / 8 | 6,5/7,5/7/8; 7,5/8/8/8; 7,5/8/7,5/8; 7,5/7,5/7,5/8; 6,5/7/8/8 | **8 / 8 / 8 / 8,5** |
+| 9 | 7 / 7,5 / 8 / 8,5 | – | **8,5 / 8 / 8 / 9** |
+| 10 | 7 / 7,5 / 7 / 6,5 | 7,5/7,5/8/7,5; 7,5/8/7/7,5; 7,5/7,5/7,5/7; 7/8/7/7; 7,5/8/7,5/8; 7/7,5/7/7,5; 8/8/7,5/8,5 | **8,5 / 8 / 7 / 8** |
+
+- Chữ: mỗi câu người đọc phải đọc lại đều viết lại cho nối thẳng câu trước. Chương 8 bỏ một mạch (vì sao không tố móng cũ) và gộp vào chuyện lá vông. Chương 10 nói rõ vì sao vua trộm dao và có khung cho thấy sẹo răng trên tay vua.
+- Tranh: vá bằng klein trên máy rồi dán đúng chỗ (gậy tự đứng, chuỗi hạt vua, cổng sân đấu cùng một kiểu, bỏ lầu và trống thừa phía đối diện, bỏ người thừa).
+- **Chương 10 chưa đạt**: cột tranh vòng cuối 7. Cần làm tiếp: cũi trong rừng (khung 23) mới thấy một tấm, mắt đục của Mun khó thấy ở khung 15, 23, 26.
+- Còn yếu: áo tối của vua lúc trơn lúc có hoa văn; mắt đục của Mun khó thấy ở khung nhỏ.

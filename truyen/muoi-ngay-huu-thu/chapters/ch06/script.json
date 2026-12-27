@@ -1,7 +1,7 @@
 {
  "n": 6,
  "title": "Con dấu",
- "hook": "Chàng không cho nàng một lý do nào. Đêm thứ tám, Tiên phải chọn: nghe chồng ở lại, hay theo Thôi Vân Hạc tới Bến Tây.",
+ "hook": "Chàng không cho nàng một lý do nào. Đêm thứ tám, Tiên phải chọn: nghe lời chồng ở nhà, hay theo Thôi Vân Hạc tới Bến Tây.",
  "panels": [
   {
    "id": "ch06-p01",
@@ -60,13 +60,6 @@
      "text": "Hai dấu ấn giống hệt nhau.",
      "x": 50,
      "y": 2
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Nhưng son Tiên làm cho Diễn ngâm nước không phai. Son thường sẽ loang.",
-     "x": 50,
-     "y": 98
     }
    ],
    "sfx": [],
@@ -74,6 +67,53 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "02"
+  },
+  {
+   "id": "ch06-p02c",
+   "mood": "E",
+   "place": "tay-vien",
+   "scene_tint": "faded warm sepia with red candle glow",
+   "shot": "medium two-shot, wedding night memory",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tien",
+     "version": "tiec",
+     "position": "mid",
+     "expression": "shy, offering"
+    },
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "mid",
+     "expression": "surprised, still"
+    }
+   ],
+   "action_en": "wedding night by red candles: TIEN in red holds out a small round white porcelain box with an indigo lid to DIEN with both hands FIX: DIEN's thin scar is on his LEFT eyebrow (image right when he faces the viewer); only TIEN's RIGHT-hand fingertips are indigo-stained; both her hands lift the box.",
+   "background_en": "red wedding candles, red silk drapes",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Một năm trước, đêm thành thân.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Mực son này thiếp tự làm tặng chàng đóng ấn. Ngâm nước cũng không phai.",
+     "x": 26,
+     "y": 88,
+     "than": 36
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "02c"
   },
   {
    "id": "ch06-p02a",
@@ -103,7 +143,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Để ta nhỏ nước thử son. Một giọt thôi.",
+     "text": "Son loại thường gặp nước là loang. Để ta nhỏ thử một giọt.",
      "x": 80,
      "y": 8
     },
@@ -229,7 +269,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tiên tập bóc giấy, chờ được phép bóc bức giả.",
+     "text": "Chờ ngày được bóc bức giả, Tiên bóc thử cho chắc tay.",
      "x": 50,
      "y": 2
     }
@@ -543,7 +583,7 @@
     {
      "who": "lao",
      "type": "shout",
-     "text": "Câm miệng. Con ta không đời nào đem cầm tranh vua ban. Nó nói với ta rồi.",
+     "text": "Câm miệng. Con ta không đời nào đem cầm tranh vua ban. Chính nó thề với ta rồi.",
      "x": 74,
      "y": 80
     }
@@ -931,7 +971,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Cho thiếp một lý do để tin chàng. Một thôi.",
+     "text": "Cho thiếp một lý do để tin chàng. Một cái là đủ.",
      "x": 50,
      "y": 86
     }

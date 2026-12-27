@@ -36,11 +36,12 @@
      "y": 2
     },
     {
-     "who": "dongqua",
+     "who": "tien",
      "type": "say",
-     "text": "Ngoài chợ đồn: đồ quý ăn trộm, chỉ hiệu Vạn Bảo dám nhận!",
-     "x": 60,
-     "y": 86
+     "text": "Người ta bảo chỉ hiệu Vạn Bảo dám cầm đồ ăn trộm.",
+     "x": 62,
+     "y": 19,
+     "than": 58
     }
    ],
    "sfx": [],
@@ -60,16 +61,16 @@
    "action_en": "the young soldier in a grey tunic suddenly pretends to study a vendor's paper fans very seriously, holding one upside down",
    "background_en": "simple pastel market stall",
    "technique": null,
-   "dialogue": [],
-   "sfx": [
+   "dialogue": [
     {
-     "text": "giật mình",
-     "size": "S",
-     "x": 70,
-     "y": 20,
-     "rotate": 10
+     "who": "",
+     "type": "narr",
+     "text": "Một người lính của Bùi Diễn giả làm khách mua quạt, lén đi theo hai người.",
+     "x": 50,
+     "y": 98
     }
    ],
+   "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
@@ -106,6 +107,13 @@
      "text": "Hiệu cầm đồ Vạn Bảo.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Ai mang tranh Bến Xuân tới đây cầm?",
+     "x": 40,
+     "y": 76
     }
    ],
    "sfx": [],
@@ -136,9 +144,9 @@
     {
      "who": "chuhieu",
      "type": "say",
-     "text": "Tranh vua ban là ngự vật! Phu nhân muốn cả nhà tiểu nhân mất đầu à?",
-     "x": 50,
-     "y": 86
+     "text": "Cầm tranh vua ban là mất đầu! Tiểu nhân đâu dám!",
+     "x": 54,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -146,6 +154,32 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "04"
+  },
+  {
+   "id": "ch03-p06",
+   "mood": "A",
+   "place": "van-bao",
+   "scene_tint": "murky brown-yellow",
+   "shot": "extreme close-up on the counter",
+   "group_with": null,
+   "cast": [],
+   "action_en": "a tiny scrap of pale blue silk with a woven wave pattern is caught in a crack of the dark wooden counter",
+   "background_en": "dark wood grain, lamp light",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Mép quầy kẹt một mẩu lụa rách.",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "06"
   },
   {
    "id": "ch03-p05",
@@ -177,24 +211,6 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "05"
-  },
-  {
-   "id": "ch03-p06",
-   "mood": "A",
-   "place": "van-bao",
-   "scene_tint": "murky brown-yellow",
-   "shot": "extreme close-up on the counter",
-   "group_with": null,
-   "cast": [],
-   "action_en": "a tiny scrap of pale blue silk with a woven wave pattern is caught in a crack of the dark wooden counter",
-   "background_en": "dark wood grain, lamp light",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": null,
-   "image": "06"
   },
   {
    "id": "ch03-p07",
@@ -251,7 +267,7 @@
    ],
    "sfx": [],
    "inset_portrait": null,
-   "gap_after": "long",
+   "gap_after": "mid",
    "reuse": {
     "from": "ch03-p04",
     "crop": [
@@ -259,6 +275,47 @@
      10,
      80,
      60
+    ]
+   },
+   "image": null
+  },
+  {
+   "id": "ch03-p08a",
+   "mood": "B",
+   "place": "van-bao",
+   "scene_tint": "murky brown-yellow",
+   "shot": "crop of ch03-p07",
+   "group_with": null,
+   "cast": [],
+   "action_en": "reuse crop of ch03-p07: TIEN holding the scrap",
+   "background_en": "a dim pawnshop: a very tall dark counter with wooden bars, the shopkeeper's high window, shelves of pawned boxes and scroll cases behind, a hanging oil lamp",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Vậy là tranh đã qua tay ông.",
+     "x": 42,
+     "y": 74
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Chủ hiệu quay đi, không chịu nói thêm nửa lời.",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": {
+    "from": "ch03-p07",
+    "crop": [
+     8,
+     14,
+     84,
+     62
     ]
    },
    "image": null
@@ -291,16 +348,17 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chiều, chính sảnh.",
+     "text": "Chiều, chính sảnh. Lão phu nhân, mẹ của Diễn, gọi Tiên tới.",
      "x": 50,
      "y": 2
     },
     {
      "who": "lao",
      "type": "say",
-     "text": "Ra khỏi phủ hai ngày liền. Chép kinh cho tĩnh tâm.",
-     "x": 70,
-     "y": 10
+     "text": "Hai ngày liền ra khỏi phủ. Ngồi chép kinh cho tĩnh tâm.",
+     "x": 72,
+     "y": 51,
+     "than": 74
     }
    ],
    "sfx": [],
@@ -365,8 +423,8 @@
      "who": "tien",
      "type": "say",
      "text": "Một người bạn.",
-     "x": 50,
-     "y": 12
+     "x": 58,
+     "y": 58
     }
    ],
    "sfx": [],
@@ -397,9 +455,9 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Bạn? ...Chép cho xong. Ta chưa nghe thấy gì.",
-     "x": 65,
-     "y": 12
+     "text": "Gái có chồng mà nghe lời bạn ngoài à? Ta coi như chưa nghe. Chép tiếp đi.",
+     "x": 52,
+     "y": 50
     }
    ],
    "sfx": [
@@ -448,7 +506,15 @@
    "action_en": "TIEN stands in front of DIEN's desk piled with case files tied in red string; he looks up from a file",
    "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tối, thư phòng của Bùi Diễn.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -477,16 +543,16 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Cho thiếp bóc lớp trong của Bến Xuân.",
+     "text": "Cho thiếp bóc lớp giấy lót sau tranh Bến Xuân.",
      "x": 50,
-     "y": 10
+     "y": 58
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Tranh thật không sợ bóc.",
+     "text": "Thật hay giả, bóc ra là biết.",
      "x": 50,
-     "y": 86
+     "y": 90
     }
    ],
    "sfx": [],
@@ -517,7 +583,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Một nữ quan đứng xem. Cha dặn: chỉ con gái ông được bóc.",
+     "text": "Ông dặn bà Thượng cung họ Hạ, người giữ tranh: “Chỉ con gái tôi được bóc.”",
      "x": 50,
      "y": 98
     }
@@ -550,23 +616,25 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Chưa xét xong, nó vẫn là ngự vật. Bóc là tội chết.",
-     "x": 50,
-     "y": 86
+     "text": "Án chưa xử, tranh vẫn là đồ vua ban. Bóc là tội chết.",
+     "x": 54,
+     "y": 52
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Vậy xin Thượng cung cho phép.",
-     "x": 50,
-     "y": 10
+     "text": "Vậy xin bà Thượng cung họ Hạ cho phép!",
+     "x": 26,
+     "y": 69,
+     "than": 32,
+     "off": true
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Bà đi hộ giá. Ngày thứ mười mới về.",
-     "x": 50,
-     "y": 20
+     "text": "Bà theo vua đi xa. Đúng ngày thứ mười mới về.",
+     "x": 60,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -604,22 +672,24 @@
      "who": "dien",
      "type": "say",
      "text": "Người viết thư cho nàng, nàng đã gặp chưa?",
-     "x": 30,
-     "y": 10
+     "x": 27,
+     "y": 6,
+     "than": 36
     },
     {
      "who": "tien",
      "type": "say",
      "text": "Chưa.",
-     "x": 70,
-     "y": 80
+     "x": 82,
+     "y": 62
     },
     {
      "who": "dien",
      "type": "say",
      "text": "Vậy đừng tin.",
-     "x": 30,
-     "y": 92
+     "x": 22,
+     "y": 86,
+     "than": 30
     }
    ],
    "sfx": [],
@@ -651,15 +721,15 @@
      "who": "tien",
      "type": "say",
      "text": "Chàng ngồi cách thiếp ba thước suốt một năm. Thiếp tin chàng bằng cách nào?",
-     "x": 50,
+     "x": 62,
      "y": 10
     },
     {
      "who": "tien",
      "type": "say",
      "text": "Tranh còn bóc ra xem được. Chàng thì không.",
-     "x": 50,
-     "y": 86
+     "x": 62,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -699,7 +769,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "18"
+   "image": "18b"
   },
   {
    "id": "ch03-p18a",
@@ -724,7 +794,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "18a"
+   "image": "18c"
   },
   {
    "id": "ch03-p19",
@@ -748,7 +818,7 @@
     {
      "who": "tien",
      "type": "narr",
-     "text": "“Nhạn huynh, đêm nào ta cũng vuốt lại tờ hưu thư. Thấy giấy nhàu là ta phải vuốt.”",
+     "text": "“Nhạn huynh, đêm nào ta cũng lấy tờ hưu thư ra. Cứ thấy nó nhàu là tay ta tự vuốt.”",
      "x": 50,
      "y": 98
     }
@@ -800,9 +870,10 @@
     {
      "who": "laogiay",
      "type": "say",
-     "text": "Thư của Nhạn đây, phu nhân.",
-     "x": 50,
-     "y": 10
+     "text": "Thư của Nhạn đây, phu nhân. Người ta vừa viết xong, dặn tôi đi ngay.",
+     "x": 78,
+     "y": 84,
+     "than": 74
     }
    ],
    "sfx": [],
@@ -843,11 +914,19 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Cầm thư quay vào, Tiên gặp Diễn đang ngồi với Thôi Vân Hạc.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "dien",
      "type": "say",
-     "text": "Thôi huynh ngồi với ta từ chập tối.",
-     "x": 50,
-     "y": 10
+     "text": "Nàng chưa ngủ à? Thôi huynh ghé chơi từ chập tối, ta đang tiếp.",
+     "x": 88,
+     "y": 54,
+     "than": 74
     }
    ],
    "sfx": [
@@ -894,12 +973,20 @@
    "action_en": "TIEN at her lattice window opens the letter with the red goose seal; across the courtyard, through the lit hall doors, THOI and DIEN are still seated over tea",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Ta cứ ngờ Nhạn là một trong hai người này. Mà thư vừa viết xong, cả hai lại ngồi đây...",
+     "x": 40,
+     "y": 90
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "22b"
+   "image": "22c"
   },
   {
    "id": "ch03-p23",
@@ -923,7 +1010,7 @@
     {
      "who": "nhan",
      "type": "narr",
-     "text": "“Muốn biết ai lấy tranh, mở ngăn kéo thứ ba trong thư phòng chồng nàng.”",
+     "text": "Thư của Nhạn: “Muốn biết ai lấy tranh, mở ngăn kéo thứ ba trong thư phòng chồng nàng.”",
      "x": 50,
      "y": 98
     }
@@ -934,10 +1021,10 @@
    "reuse": {
     "from": "ch03-p22",
     "crop": [
-     0,
-     20,
-     70,
-     70
+     28,
+     37,
+     60,
+     36
     ]
    },
    "image": null

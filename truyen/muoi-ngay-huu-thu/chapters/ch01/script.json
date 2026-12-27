@@ -62,11 +62,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Khúc Tiên — thợ bồi dán tranh cũ, tay lúc nào cũng dính chàm",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "tien",
      "type": "inner",
-     "text": "Một năm thành thân. Chàng chưa từng ngồi gần ta hơn ba thước.",
-     "x": 60,
-     "y": 86
+     "text": "Thành thân một năm, chàng vẫn ngồi cách ta ba thước.",
+     "x": 53,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -93,7 +100,15 @@
    "action_en": "DIEN sits bolt upright at the end of the head table, untouched dishes in front of him, two fingers resting on the table edge, iron tally plaque at his belt",
    "background_en": "red lantern glow, dark lacquered pillar behind him",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bùi Diễn — Thiếu khanh Đại Lý Tự, quan xử án",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -120,26 +135,35 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dongqua",
-     "type": "say",
-     "text": "Ba thước hai tấc! Đệ đo rồi!",
-     "x": 40,
-     "y": 86
+     "who": "",
+     "type": "narr",
+     "text": "Đông Qua — học trò của cha Tiên",
+     "x": 50,
+     "y": 98
     },
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Thiếu khanh Đại Lý Tự xử án thì nhanh, ngồi gần vợ thì chậm rì!",
-     "x": 55,
-     "y": 10
+     "text": "Ba thước hai tấc, sư tỷ! Đệ đo rồi!",
+     "x": 64,
+     "y": 8,
+     "than": 46
+    },
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Đại nhân xử án thì nhanh, ngồi gần vợ thì chậm rì!",
+     "x": 66,
+     "y": 72,
+     "than": 44
     }
    ],
    "sfx": [
     {
      "text": "ực",
      "size": "S",
-     "x": 75,
-     "y": 30,
+     "x": 88,
+     "y": 44,
      "rotate": 10
     }
    ],
@@ -168,25 +192,25 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "lao",
-     "type": "say",
-     "text": "Chín ngày nữa, Thượng cung Hạ đích thân tới rước Bến Xuân mừng thọ Thái hậu.",
-     "x": 45,
-     "y": 82
-    },
-    {
-     "who": "lao",
-     "type": "say",
-     "text": "Năm xưa chính bà coi giữ bức này.",
-     "x": 55,
-     "y": 92
-    },
-    {
-     "who": "lao",
-     "type": "say",
-     "text": "Theo lệ, tranh vua ban phải qua giám họa xem trước. Mời Thôi đại nhân.",
+     "who": "",
+     "type": "narr",
+     "text": "Lão phu nhân — mẹ của Bùi Diễn",
      "x": 50,
-     "y": 10
+     "y": 98
+    },
+    {
+     "who": "lao",
+     "type": "say",
+     "text": "Đây là bức Bến Xuân, tranh vua ban. Chín ngày nữa, Thượng cung tới rước đi mừng thọ thái hậu.",
+     "x": 53,
+     "y": 52
+    },
+    {
+     "who": "lao",
+     "type": "say",
+     "text": "Theo lệ, phải có giám họa xem trước. Mời Thôi giám họa.",
+     "x": 53,
+     "y": 78
     }
    ],
    "sfx": [],
@@ -215,11 +239,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Thôi Vân Hạc — giám họa, người xét tranh thật giả",
+     "x": 50,
+     "y": 98
+    },
+    {
      "who": "hac",
      "type": "say",
-     "text": "Diễn đệ, tại hạ xin nhìn một lát. Mùa này, cái gì cũng dễ vỡ.",
-     "x": 50,
-     "y": 86
+     "text": "Cho tại hạ xem một lát. Tranh cũ dễ vỡ lắm.",
+     "x": 56,
+     "y": 62
     }
    ],
    "sfx": [],
@@ -307,8 +338,8 @@
      "who": "hac",
      "type": "say",
      "text": "Bức này là giả.",
-     "x": 50,
-     "y": 86
+     "x": 55,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -387,8 +418,8 @@
      "who": "lao",
      "type": "say",
      "text": "Hai tháng trước, ai bồi lại bức tranh này?",
-     "x": 50,
-     "y": 10
+     "x": 58,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -428,8 +459,8 @@
      "who": "tien",
      "type": "say",
      "text": "Con bồi. Nhưng con bồi bức thật.",
-     "x": 50,
-     "y": 86
+     "x": 52,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -460,16 +491,16 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Lụa viền sóng nước còn mới tinh. Lớp bồi cũng mới.",
-     "x": 35,
-     "y": 10
+     "text": "Tráo tranh thì phải bồi lại từ đầu.",
+     "x": 44,
+     "y": 11
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Nét hồ này tại hạ nhận ra. Tay nghề họ Khúc, đẹp lắm.",
-     "x": 45,
-     "y": 20
+     "text": "Lụa viền, lớp bồi này đều mới, lại đúng tay nghề họ Khúc. Đẹp lắm.",
+     "x": 36,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -533,23 +564,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lục Thiếu doãn, quan phủ Kinh Triệu",
+     "text": "Lục Thiếu doãn — quan phủ Kinh Triệu",
      "x": 50,
-     "y": 2
+     "y": 98
     },
     {
      "who": "kinhtrieu",
      "type": "say",
-     "text": "Giám họa nói lõi tranh bị tráo. Người bồi cuối cùng phải về phủ Kinh Triệu tra hỏi.",
-     "x": 50,
-     "y": 10
+     "text": "Tranh vua ban đã bị tráo. Người bồi sau cùng phải về phủ Kinh Triệu với ta.",
+     "x": 42,
+     "y": 50
     },
     {
      "who": "kinhtrieu",
      "type": "say",
      "text": "Người đâu, đưa Khúc thị đi.",
-     "x": 50,
-     "y": 20
+     "x": 42,
+     "y": 74
     }
    ],
    "sfx": [],
@@ -622,7 +653,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "17"
+   "image": "17b"
   },
   {
    "id": "ch01-p18",
@@ -659,29 +690,32 @@
      "who": "dien",
      "type": "say",
      "text": "Khúc thị, ta hưu nàng.",
-     "x": 40,
-     "y": 10
-    },
-    {
-     "who": "dien",
-     "type": "say",
-     "text": "Tội ngự vật, chủ nhà chịu.",
      "x": 45,
-     "y": 20
+     "y": 50,
+     "than": 34
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Giờ Dậu ngày thứ mười, nàng không còn là người họ Bùi.",
-     "x": 30,
-     "y": 84
+     "text": "Tranh vua ban bị tráo, cả nhà này phải chịu tội.",
+     "x": 45,
+     "y": 68,
+     "than": 34
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Theo luật, đủ mười ngày hưu thư mới có hiệu lực. Trong mười ngày đó, nàng vẫn là vợ ta.",
+     "x": 45,
+     "y": 89,
+     "than": 34
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "18"
+   "image": "18c"
   },
   {
    "id": "ch01-p18a",
@@ -712,14 +746,14 @@
      "who": "kinhtrieu",
      "type": "say",
      "text": "...Đúng luật.",
-     "x": 30,
-     "y": 10
+     "x": 34,
+     "y": 8
     },
     {
      "who": "kinhtrieu",
      "type": "say",
-     "text": "Vợ chờ hưu: chồng giữ.",
-     "x": 30,
+     "text": "Còn là vợ thì do chồng giữ. Mười ngày này, phủ Kinh Triệu không được bắt.",
+     "x": 34,
      "y": 84
     }
    ],
@@ -727,48 +761,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "18a"
-  },
-  {
-   "id": "ch01-p18b",
-   "mood": "A",
-   "place": "sanh-tiec",
-   "scene_tint": "warm red-gold lantern light",
-   "shot": "reuse crop",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "kinhtrieu",
-     "version": "default",
-     "position": "fg",
-     "expression": "stiff"
-    }
-   ],
-   "action_en": "reuse crop of ch01-p18a: LUC's raised sleeve close; his two attendants step back from TIEN",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "kinhtrieu",
-     "type": "say",
-     "text": "Quan không được bắt.",
-     "x": 50,
-     "y": 10
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": {
-    "from": "ch01-p18a",
-    "crop": [
-     0,
-     0,
-     60,
-     70
-    ]
-   },
-   "image": null
+   "image": "18d"
   },
   {
    "id": "ch01-p19",
@@ -796,18 +789,27 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Tiệc tan, khách về hết.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "dien",
      "type": "say",
      "text": "Mười ngày này, nàng ở Tây viện.",
-     "x": 28,
-     "y": 10
+     "x": 32,
+     "y": 52,
+     "than": 30
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Một năm. Chàng không hỏi thiếp lấy một câu?",
-     "x": 70,
-     "y": 10
+     "text": "Cưới nhau một năm, chàng không hỏi thiếp được một câu sao?",
+     "x": 80,
+     "y": 86,
+     "than": 70
     }
    ],
    "sfx": [],
@@ -839,8 +841,8 @@
      "who": "dien",
      "type": "say",
      "text": "Không cần hỏi.",
-     "x": 40,
-     "y": 86
+     "x": 62,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -877,23 +879,25 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm, Tây viện. Đông Qua, học trò của cha Tiên.",
+     "text": "Đêm, Tây viện.",
      "x": 50,
      "y": 2
     },
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Sư tỷ, có thư! Lại thơm mùi lê!",
-     "x": 78,
-     "y": 80
+     "text": "Sư tỷ, thư của Nhạn! Lại thơm mùi lê!",
+     "x": 24,
+     "y": 50,
+     "than": 28
     },
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Thơm như cây lê bên viện đại nhân.",
-     "x": 72,
-     "y": 91
+     "text": "Y như mùi cây lê bên viện đại nhân.",
+     "x": 24,
+     "y": 70,
+     "than": 28
     }
    ],
    "sfx": [],
@@ -924,7 +928,7 @@
     {
      "who": "nhan",
      "type": "narr",
-     "text": "“Ta đã nghe chuyện trong tiệc. Ta tin nàng.”",
+     "text": "Nhạn viết: “Ta đã nghe chuyện trong tiệc. Ta tin nàng.”",
      "x": 50,
      "y": 2
     },
@@ -970,7 +974,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Một năm viết thư, chưa từng gặp mặt. Vậy mà chỉ Nhạn chịu nghe ta kể.",
+     "text": "Nhạn với ta chỉ viết thư, chưa từng gặp. Vậy mà chỉ có Nhạn tin ta.",
      "x": 40,
      "y": 86
     }
@@ -1014,10 +1018,10 @@
    "reuse": {
     "from": "ch01-p23",
     "crop": [
-     10,
-     40,
-     80,
-     55
+     22,
+     26,
+     66,
+     40
     ]
    },
    "image": null

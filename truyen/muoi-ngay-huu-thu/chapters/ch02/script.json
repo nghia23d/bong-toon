@@ -31,7 +31,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ hai.",
+     "text": "Ngày thứ hai. Tiên với Đông Qua lẻn ra cửa sau.",
      "x": 50,
      "y": 2
     }
@@ -40,9 +40,9 @@
     {
      "text": "khò",
      "size": "M",
-     "x": 20,
-     "y": 40,
-     "rotate": -10
+     "x": 84,
+     "y": 38,
+     "rotate": 6
     }
    ],
    "inset_portrait": null,
@@ -66,8 +66,8 @@
     {
      "text": "khò khò",
      "size": "M",
-     "x": 70,
-     "y": 20,
+     "x": 24,
+     "y": 52,
      "rotate": 8
     }
    ],
@@ -104,7 +104,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Họa viện, nơi triều đình giám định tranh.",
+     "text": "Họa viện, nơi Thôi Vân Hạc xét tranh thật giả cho triều đình.",
      "x": 50,
      "y": 2
     }
@@ -150,15 +150,17 @@
      "who": "hac",
      "type": "say",
      "text": "Phu nhân tới tìm tại hạ, không sợ người ta dị nghị sao?",
-     "x": 30,
-     "y": 10
+     "x": 72,
+     "y": 8,
+     "than": 64
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Ta chỉ sợ mang tiếng trộm.",
-     "x": 70,
-     "y": 86
+     "text": "Ta sợ mang tiếng trộm tranh hơn.",
+     "x": 27,
+     "y": 72,
+     "than": 30
     }
    ],
    "sfx": [],
@@ -189,9 +191,9 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Lớp giấy ngoài ta bồi, đúng là mới. Còn tấm lụa vẽ bên trong, ông nhìn kỹ chưa?",
-     "x": 50,
-     "y": 86
+     "text": "Lớp giấy ngoài ta bồi, đúng là mới. Còn tấm lụa vẽ bên trong, đại nhân nhìn kỹ chưa?",
+     "x": 55,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -228,23 +230,25 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Lõi lụa cũng mới. Lụa ba mươi năm không trắng thế.",
-     "x": 35,
-     "y": 10
+     "text": "Lụa bên trong cũng mới. Tranh ba mươi năm không trắng thế.",
+     "x": 44,
+     "y": 7,
+     "than": 34
     },
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Đắng quá...",
-     "x": 80,
-     "y": 82
+     "text": "Hôi thuốc quá...",
+     "x": 86,
+     "y": 58,
+     "than": 80
     },
     {
      "who": "hac",
      "type": "say",
      "text": "Thuốc ho thôi, tiểu huynh đệ.",
-     "x": 40,
-     "y": 92
+     "x": 44,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -275,23 +279,23 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Phu nhân đừng phí công. Cả Họa viện đều là học trò tại hạ.",
-     "x": 50,
-     "y": 10
+     "text": "Phu nhân đừng phí công. Cả Họa viện là học trò tại hạ.",
+     "x": 48,
+     "y": 62
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Giám họa đã định, chẳng ai dám sửa.",
-     "x": 55,
-     "y": 20
+     "text": "Tại hạ đã nói là giả, chẳng ai dám cãi.",
+     "x": 48,
+     "y": 84
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "07b"
+   "image": "07c"
   },
   {
    "id": "ch02-p08",
@@ -354,9 +358,9 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Tại hạ quen Diễn đệ mười năm. Hắn không nghe ai đâu.",
-     "x": 30,
-     "y": 10
+     "text": "Tại hạ quen Bùi Diễn mười năm. Phu nhân kêu oan, hắn cũng chẳng tin đâu.",
+     "x": 35,
+     "y": 7
     }
    ],
    "sfx": [],
@@ -364,39 +368,6 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "09b"
-  },
-  {
-   "id": "ch02-p10",
-   "mood": "A",
-   "place": "hoa-vien",
-   "scene_tint": "cool celadon morning light",
-   "shot": "crop of ch02-p04",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "tien",
-     "version": "default",
-     "position": "fg",
-     "expression": "wary"
-    }
-   ],
-   "action_en": "reuse crop of ch02-p04: TIEN standing, not taking the handkerchief",
-   "background_en": "an elegant court academy room: tall racks of rolled scrolls, a celadon vase with a single branch, a bronze brazier, a desk with seal stones and vermilion paste, a small celadon cup of dark herbal cough medicine, round moon window",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": {
-    "from": "ch02-p04",
-    "crop": [
-     45,
-     10,
-     55,
-     80
-    ]
-   },
-   "image": null
   },
   {
    "id": "ch02-p11",
@@ -420,16 +391,16 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Phu nhân về đi. Diễn đệ hẳn đang đợi.",
-     "x": 50,
-     "y": 10
+     "text": "Phu nhân về đi. Bùi Diễn hẳn đang đợi.",
+     "x": 58,
+     "y": 88
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "11"
+   "image": "11c"
   },
   {
    "id": "ch02-p11b",
@@ -480,7 +451,23 @@
    "action_en": "DIEN sits on a low stool in TIEN's workshop room, far too tall for it, arms crossed, waiting in silence; the door slides open",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Chập tối, Tây viện.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "dien",
+     "type": "say",
+     "text": "Nàng tới Họa viện.",
+     "x": 62,
+     "y": 88,
+     "than": 50
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -513,18 +500,28 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "tien",
+     "type": "say",
+     "text": "Chàng theo dõi thiếp?",
+     "x": 76,
+     "y": 12,
+     "than": 74
+    },
+    {
      "who": "dien",
      "type": "say",
-     "text": "Nàng tới Họa viện.",
-     "x": 65,
-     "y": 10
+     "text": "Lần sau đừng lẻn cửa sau. Cứ đi cửa chính.",
+     "x": 38,
+     "y": 54,
+     "than": 36
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Chàng cho người theo thiếp?",
-     "x": 30,
-     "y": 86
+     "text": "Chàng sợ thiếp trốn?",
+     "x": 80,
+     "y": 90,
+     "than": 70
     }
    ],
    "sfx": [],
@@ -555,23 +552,9 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Từ nay ra ngoài, đi cửa chính.",
-     "x": 45,
-     "y": 10
-    },
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Chàng sợ thiếp trốn?",
-     "x": 75,
-     "y": 82
-    },
-    {
-     "who": "dien",
-     "type": "say",
      "text": "Sợ.",
-     "x": 40,
-     "y": 92
+     "x": 53,
+     "y": 58
     }
    ],
    "sfx": [],
@@ -607,7 +590,7 @@
    "dialogue": [],
    "sfx": [
     {
-     "text": "lộp cộp",
+     "text": "bộp",
      "size": "M",
      "x": 40,
      "y": 80,
@@ -617,7 +600,7 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "15"
+   "image": "15b"
   },
   {
    "id": "ch02-p16",
@@ -641,9 +624,10 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Của lính gác.",
-     "x": 45,
-     "y": 86
+     "text": "Lính gác nhờ ta đưa nàng. Không phải ta mua.",
+     "x": 86,
+     "y": 62,
+     "than": 66
     }
    ],
    "sfx": [],
@@ -688,9 +672,17 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hai tháng trước, đêm bồi Bến Xuân. Bùi Diễn cầm đèn suốt đêm, không nói một câu.",
-     "x": 50,
+     "text": "Tiên nhớ hai tháng trước, đêm nàng bồi Bến Xuân.",
+     "x": 10,
      "y": 2
+    },
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Chàng cứ soi đèn. Rách đâu thiếp vá đó.",
+     "x": 34,
+     "y": 22,
+     "than": 34
     }
    ],
    "sfx": [],
@@ -725,11 +717,11 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "tien",
-     "type": "say",
-     "text": "Rách thì vá.",
-     "x": 30,
-     "y": 10
+     "who": "",
+     "type": "narr",
+     "text": "Suốt đêm ấy, chàng cầm đèn cho nàng, không nói một câu.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -737,45 +729,6 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "18"
-  },
-  {
-   "id": "ch02-p19",
-   "mood": "E",
-   "place": "tay-vien",
-   "scene_tint": "faded warm sepia with red candle glow",
-   "shot": "medium two-shot, wedding night memory",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "tien",
-     "version": "tiec",
-     "position": "mid",
-     "expression": "shy, offering"
-    },
-    {
-     "id": "dien",
-     "version": "default",
-     "position": "mid",
-     "expression": "surprised, still"
-    }
-   ],
-   "action_en": "wedding night by red candles: TIEN in red holds out a small round white porcelain box with an indigo lid to DIEN with both hands FIX: DIEN's thin scar is on his LEFT eyebrow (image right when he faces the viewer); only TIEN's RIGHT-hand fingertips are indigo-stained; both her hands lift the box.",
-   "background_en": "red wedding candles, red silk drapes",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Son ấn thiếp tự làm, trộn dầu với ngải. Ngâm nước cũng không phai.",
-     "x": 60,
-     "y": 86
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": null,
-   "image": "19"
   },
   {
    "id": "ch02-p20",
@@ -801,12 +754,35 @@
    "action_en": "TIEN writes a few strokes on a tiny scrap of paper and tucks it into the knot of her low bun beside the bamboo spatula; DONG QUA grins at her",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm ngày thứ hai.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Thư mới của Nhạn cũng thơm mùi lê, y như cây lê bên viện Bùi đại nhân!",
+     "x": 22,
+     "y": 19,
+     "than": 30
+    },
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Mùi lê bên viện chàng... Nhạn là ai?",
+     "x": 62,
+     "y": 90
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "20"
+   "image": "20c"
   },
   {
    "id": "ch02-p21",
@@ -823,7 +799,7 @@
     {
      "who": "nhan",
      "type": "narr",
-     "text": "“Đêm trước tiệc, có người vào từ đường. Hỏi Đông Qua.”",
+     "text": "Thư của Nhạn: “Đêm trước tiệc, có người vào từ đường, nơi cất Bến Xuân. Hỏi Đông Qua.”",
      "x": 50,
      "y": 2
     }
@@ -852,17 +828,25 @@
    "action_en": "reuse crop of ch02-p20: TIEN turning to look at DONG QUA",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "say",
+     "text": "Đông Qua, đêm trước tiệc đệ thấy gì?",
+     "x": 46,
+     "y": 86
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": {
     "from": "ch02-p20",
     "crop": [
-     0,
-     15,
+     36,
+     13,
      60,
-     70
+     47
     ]
    },
    "image": null
@@ -889,9 +873,9 @@
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Đệ thấy... đại nhân ôm một cuộn tranh ra khỏi từ đường.",
-     "x": 50,
-     "y": 86
+     "text": "Đêm đó đệ thấy... Bùi đại nhân ôm một cuộn tranh ra khỏi từ đường.",
+     "x": 52,
+     "y": 90
     }
    ],
    "sfx": [

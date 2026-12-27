@@ -43,7 +43,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Còn 12 ngày. Ngày cắt vuốt.",
+          "text": "Ngày cắt vuốt. Còn 12 ngày tới đấu xuân.",
           "x": 50,
           "y": 2
         }
@@ -52,7 +52,7 @@
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "01"
+      "image": "01b"
     },
     {
       "id": "ch06-p02",
@@ -78,12 +78,20 @@
       "action_en": "MUN lies calmly on his side with loose ropes on his legs; CAM kneels at his front paw with her father's curved knife with the red-corded horn handle, her left palm resting on his shoulder",
       "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Cẩm chỉ gọt sơ đầu móng. Vuốt thật, cô giữ lại cho Mun.",
+          "x": 50,
+          "y": 98
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "02"
+      "image": "02b"
     },
     {
       "id": "ch06-p03",
@@ -111,11 +119,18 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Phụ chính ngồi coi, vừa nhai hạt sen.",
+          "x": 50,
+          "y": 2
+        },
+        {
           "who": "phuchinh",
           "type": "say",
-          "text": "Mười tám móng. Lão phu đếm.",
-          "x": 50,
-          "y": 12
+          "text": "Mười tám móng. Lão phu sẽ đếm.",
+          "x": 42,
+          "y": 62
         }
       ],
       "sfx": [],
@@ -183,17 +198,25 @@
         {
           "who": "loc",
           "type": "say",
-          "text": "Nhanh lên! Nó thở vào chân ta!",
-          "x": 55,
-          "y": 12
+          "text": "Nhanh lên! Nó phì vào mặt ta rồi!",
+          "x": 78,
+          "y": 26,
+          "than": 66
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Thái giám Lộc — đứng coi thay cho vua",
+          "x": 50,
+          "y": 98
         }
       ],
       "sfx": [
         {
           "text": "phì",
           "size": "M",
-          "x": 30,
-          "y": 50,
+          "x": 62,
+          "y": 56,
           "rotate": -10
         }
       ],
@@ -224,9 +247,16 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Móng cũ cha để dành. Trộn vào là đủ mười tám.",
+          "text": "Nộp mỗi mảnh vụn là lộ. Trộn thêm móng cũ cha để dành.",
+          "x": 62,
+          "y": 56
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Nhốt Mun xong, Cẩm lén đổ móng cũ vào khay.",
           "x": 50,
-          "y": 88
+          "y": 98
         }
       ],
       "sfx": [],
@@ -263,9 +293,10 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Bẩm, mười tám.",
-          "x": 40,
-          "y": 88
+          "text": "Bẩm, đủ mười tám móng.",
+          "x": 27,
+          "y": 28,
+          "than": 32
         }
       ],
       "sfx": [],
@@ -361,8 +392,8 @@
           "who": "phuchinh",
           "type": "say",
           "text": "Đủ mười tám.",
-          "x": 50,
-          "y": 12
+          "x": 48,
+          "y": 9
         }
       ],
       "sfx": [],
@@ -399,9 +430,9 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Móng này khô bốn năm rồi.",
-          "x": 55,
-          "y": 12
+          "text": "Nhưng móng này cắt từ bốn năm trước.",
+          "x": 40,
+          "y": 9
         }
       ],
       "sfx": [],
@@ -432,9 +463,9 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Ngươi để vuốt lại cho nó. Ai bảo ngươi?",
-          "x": 50,
-          "y": 12
+          "text": "Vuốt của nó còn nguyên. Ai bảo ngươi giữ lại?",
+          "x": 52,
+          "y": 62
         }
       ],
       "sfx": [],
@@ -465,9 +496,9 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Ngài ký án cha nô tì. Ngài hỏi làm chi?",
-          "x": 45,
-          "y": 88
+          "text": "Ngài đã chém cha nô tì. Nô tì không khai gì với ngài.",
+          "x": 47,
+          "y": 58
         }
       ],
       "sfx": [],
@@ -504,16 +535,18 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Hổ thắng, ba trăm cái đầu rơi.",
-          "x": 58,
-          "y": 12
+          "text": "Hổ mà thắng, vua thay cả triều. Ba trăm người mất đầu.",
+          "x": 48,
+          "y": 8,
+          "than": 70
         },
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Đầu ngươi cũng đếm vào.",
-          "x": 62,
-          "y": 86
+          "text": "Trong đó có cả ngươi.",
+          "x": 38,
+          "y": 58,
+          "than": 34
         }
       ],
       "sfx": [],
@@ -550,9 +583,10 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Đi chậm thì về được.",
-          "x": 55,
-          "y": 14
+          "text": "Móng đủ rồi. Lão phu về.",
+          "x": 80,
+          "y": 24,
+          "than": 70
         }
       ],
       "sfx": [],
@@ -583,9 +617,10 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Sao Phụ chính không tố ta?",
-          "x": 50,
-          "y": 88
+          "text": "Ông ta biết mà không tố ta. Vì sao?",
+          "x": 42,
+          "y": 8,
+          "than": 64
         }
       ],
       "sfx": [],
@@ -593,37 +628,6 @@
       "gap_after": "mid",
       "reuse": null,
       "image": "16"
-    },
-    {
-      "id": "ch06-p17",
-      "mood": "C",
-      "place": "ho-vien",
-      "scene_tint": "golden dusk over lacquer red",
-      "shot": "medium shot, dusk",
-      "group_with": null,
-      "cast": [
-        {
-          "id": "thua",
-          "version": "default",
-          "position": "mid",
-          "expression": "turning away"
-        },
-        {
-          "id": "cam",
-          "version": "dao",
-          "position": "fg",
-          "expression": "looking up"
-        }
-      ],
-      "action_en": "dusk: CAM looks up at the wall top; THUA, sitting there, sees her and turns his back, climbing down on the elephant side",
-      "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
-      "technique": null,
-      "dialogue": [],
-      "sfx": [],
-      "inset_portrait": null,
-      "gap_after": "mid",
-      "reuse": null,
-      "image": "17"
     },
     {
       "id": "ch06-p18",
@@ -651,11 +655,19 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Đêm. Thái giám Lộc quay lại.",
+          "x": 10,
+          "y": 2
+        },
+        {
           "who": "loc",
           "type": "say",
-          "text": "Hoàng thượng hỏi: vuốt còn không?",
-          "x": 60,
-          "y": 12
+          "text": "Hoàng thượng hỏi: vuốt hổ còn không?",
+          "x": 76,
+          "y": 16,
+          "than": 68
         }
       ],
       "sfx": [],
@@ -688,7 +700,15 @@
       "action_en": "CAM presses MUN's paw through the bars: long sharp curved claws slide out, intact",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "say",
+          "text": "Bẩm, còn nguyên.",
+          "x": 80,
+          "y": 58
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -723,9 +743,10 @@
         {
           "who": "loc",
           "type": "say",
-          "text": "Tốt. Voi uống thuốc xong vẫn khỏe. Phải cho nó chạy. Còn một việc.",
-          "x": 60,
-          "y": 12
+          "text": "Tốt. Nhưng con voi khỏe lại rồi. Phải làm cho nó chạy.",
+          "x": 76,
+          "y": 7,
+          "than": 58
         }
       ],
       "sfx": [],
@@ -745,7 +766,16 @@
       "action_en": "the pouch open in CAM's hands: a bundle of red paper firecrackers with fuses",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "loc",
+          "type": "say",
+          "text": "Lúc đấu, châm túi pháo này ném ra. Con Bạch hoảng là chạy.",
+          "x": 30,
+          "y": 10,
+          "off": true
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -780,23 +810,26 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Ném gì vào vòng lúc trống đánh là tội chém.",
-          "x": 35,
-          "y": 10
+          "text": "Ném gì vào vòng đấu là tội chém!",
+          "x": 78,
+          "y": 32,
+          "than": 68
         },
         {
           "who": "loc",
           "type": "say",
-          "text": "Pháo bay từ cửa hổ thì tội ở cửa hổ.",
-          "x": 70,
-          "y": 80
+          "text": "Ngươi đứng ngay cửa bên hổ, ném từ đó. Lộ ra thì một mình ngươi chịu.",
+          "x": 26,
+          "y": 56,
+          "than": 32
         },
         {
           "who": "loc",
           "type": "say",
-          "text": "Không ai nhìn lên lầu vua.",
-          "x": 70,
-          "y": 92
+          "text": "Sẽ không ai nghi tới Hoàng thượng.",
+          "x": 26,
+          "y": 82,
+          "than": 34
         }
       ],
       "sfx": [],
@@ -852,9 +885,9 @@
         {
           "who": "loc",
           "type": "say",
-          "text": "Bạch sợ lửa. Ngươi biết rõ nhất mà.",
-          "x": 50,
-          "y": 88
+          "text": "Bạch sợ lửa mà. Đêm đó ngươi thử rồi còn gì.",
+          "x": 55,
+          "y": 12
         }
       ],
       "sfx": [],

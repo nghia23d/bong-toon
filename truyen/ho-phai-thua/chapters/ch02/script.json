@@ -1,7 +1,7 @@
 {
   "n": 2,
   "title": "Nửa phần thịt",
-  "hook": "Phụ chính, người phát thịt có lá vông, tự tới Hổ Viên.",
+  "hook": "Người Cẩm nghi hạ thuốc Mun đã tới tận chuồng.",
   "panels": [
     {
       "id": "ch02-p01",
@@ -64,9 +64,10 @@
         {
           "who": "caidoi",
           "type": "say",
-          "text": "Nửa phần. Thịt do Nha Lễ của Phụ chính phát.",
-          "x": 45,
-          "y": 14
+          "text": "Nửa phần thôi. Bên Nha Lễ phát nhiêu, ta đưa nhiêu.",
+          "x": 30,
+          "y": 10,
+          "than": 40
         }
       ],
       "sfx": [],
@@ -134,9 +135,9 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Ăn xong là ngủ li bì. Ba hôm nay đều vậy.",
-          "x": 60,
-          "y": 88
+          "text": "Ba hôm nay, cứ ăn xong là nó ngủ li bì.",
+          "x": 56,
+          "y": 52
         }
       ],
       "sfx": [],
@@ -167,8 +168,8 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Lá vông giã nhỏ. Cha dùng cho hổ con ngủ.",
-          "x": 50,
+          "text": "Lá vông giã nhỏ! Cha từng cho hổ con ăn để dễ ngủ.",
+          "x": 64,
           "y": 88
         }
       ],
@@ -200,9 +201,16 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Thịt do Nha Lễ phát. Chỉ Nha Lễ trộn được.",
-          "x": 50,
-          "y": 12
+          "text": "Thịt do Nha Lễ phát. Nha Lễ là người của Phụ chính.",
+          "x": 55,
+          "y": 72
+        },
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Ông ta muốn Mun ngủ gục dưới chân voi!",
+          "x": 55,
+          "y": 91
         }
       ],
       "sfx": [],
@@ -231,11 +239,18 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Về chòi, Cẩm mở hộp đồ nghề của cha.",
+          "x": 50,
+          "y": 2
+        },
+        {
           "who": "cam",
           "type": "inner",
-          "text": "Phụ chính muốn Mun ngủ gục dưới chân voi.",
-          "x": 50,
-          "y": 88
+          "text": "Vỏ dao của cha. Cả túi móng cũ của Mun, cha cũng giữ lại.",
+          "x": 40,
+          "y": 60
         }
       ],
       "sfx": [],
@@ -262,10 +277,18 @@
       "action_en": "CAM slides her father's short curved knife with the red-corded horn handle into the old leather sheath: it fits perfectly",
       "background_en": "a tiny keeper's hut of bamboo and thatch beside the tiger cages: a woven mat bed, a small black lacquered box with a gold-leaf tiger on the lid, a clay oil lamp, leather straps and ropes hanging on bamboo pegs",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Dao của cha, về đúng vỏ rồi.",
+          "x": 40,
+          "y": 89
+        }
+      ],
       "sfx": [
         {
-          "text": "xoẹt",
+          "text": "cạch",
           "size": "S",
           "x": 70,
           "y": 40,
@@ -299,16 +322,16 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Thua thì Mun chết. Thắng thì Phụ chính mất ấn.",
-          "x": 50,
-          "y": 12
+          "text": "Mun thua thì chết. Mun thắng thì Phụ chính mất quyền.",
+          "x": 42,
+          "y": 8
         },
         {
           "who": "cam",
           "type": "inner",
-          "text": "Vua hứa thả Mun. Nhưng chỉ có lời ấy.",
-          "x": 50,
-          "y": 88
+          "text": "Vua hứa thả Mun. Nhưng mới chỉ hứa miệng.",
+          "x": 42,
+          "y": 90
         }
       ],
       "sfx": [],
@@ -339,7 +362,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Canh hai.",
+          "text": "Canh hai. Cẩm chui cống từ sân Hổ Viên ra sông, bắt cá cho Mun.",
           "x": 50,
           "y": 2
         }
@@ -449,15 +472,17 @@
           "who": "thua",
           "type": "say",
           "text": "Cô Cẩm? Nửa đêm đi bắt cá hả?",
-          "x": 62,
-          "y": 12
+          "x": 66,
+          "y": 7,
+          "than": 54
         },
         {
           "who": "cam",
           "type": "say",
-          "text": "Anh nửa đêm tắm voi thì nói ai.",
-          "x": 32,
-          "y": 88
+          "text": "Anh Thừa cũng nửa đêm tắm voi, còn nói ai?",
+          "x": 27,
+          "y": 90,
+          "than": 32
         }
       ],
       "sfx": [],
@@ -500,16 +525,17 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Bạch nóng, không ngủ được. Còn cô?",
-          "x": 62,
-          "y": 12
+          "text": "Con Bạch nóng, không chịu ngủ. Còn cô?",
+          "x": 36,
+          "y": 7,
+          "than": 42
         },
         {
           "who": "cam",
           "type": "say",
           "text": "Mun đói.",
-          "x": 35,
-          "y": 88
+          "x": 72,
+          "y": 92
         }
       ],
       "sfx": [],
@@ -546,9 +572,9 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Cá tui bắt để nướng. Cho thằng Mun đó.",
-          "x": 60,
-          "y": 12
+          "text": "Cá tui bắt hồi chiều, tính đem nướng. Thôi, cho thằng Mun đó.",
+          "x": 44,
+          "y": 8
         }
       ],
       "sfx": [],
@@ -580,8 +606,8 @@
           "who": "cam",
           "type": "say",
           "text": "Anh là người bên voi. Sao giúp hổ?",
-          "x": 45,
-          "y": 88
+          "x": 48,
+          "y": 7
         }
       ],
       "sfx": [],
@@ -614,7 +640,7 @@
           "type": "say",
           "text": "Thú đói thì tội. Voi hay hổ cũng rứa.",
           "x": 55,
-          "y": 12
+          "y": 62
         }
       ],
       "sfx": [],
@@ -647,7 +673,15 @@
       "action_en": "back in the dark cage: MUN eats a silver fish from CAM's hand, his good amber eye bright and awake The scratched leather guard is ONLY on CAM's LEFT forearm. MUN's very dark coat exactly as on his sheet (black-brown base with wide dark rust-brown stripes, never orange). FIX: MUN's very dark coat exactly as on his sheet (black-brown base with wide dark rust-brown stripes, never orange), left eye milky white. CAM: curved knife in brown sheath on her RIGHT hip, meat pouch on LEFT hip, leather guard on LEFT forearm only.",
       "background_en": "the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Cẩm mang cá về. Anh Thừa trèo tường ngó theo.",
+          "x": 50,
+          "y": 2
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -682,16 +716,16 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Nó nhìn tui như nhìn con cá.",
-          "x": 60,
-          "y": 12
+          "text": "Nó nhìn tui như nhìn con cá!",
+          "x": 44,
+          "y": 88
         }
       ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
       "reuse": null,
-      "image": "19"
+      "image": "19c"
     },
     {
       "id": "ch02-p20",
@@ -721,16 +755,17 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Cô tin con hổ hơn tin người hả?",
-          "x": 62,
-          "y": 12
+          "text": "Cô vẫn chưa tin tui hả?",
+          "x": 44,
+          "y": 9,
+          "than": 68
         },
         {
           "who": "cam",
           "type": "say",
-          "text": "Thú không nói dối.",
-          "x": 35,
-          "y": 88
+          "text": "Tôi chỉ tin Mun. Thú không nói dối.",
+          "x": 52,
+          "y": 80
         }
       ],
       "sfx": [],
@@ -806,16 +841,18 @@
         {
           "who": "caidoi",
           "type": "say",
-          "text": "Nửa phần mà khỏe ra?",
-          "x": 40,
-          "y": 12
+          "text": "Ăn nửa phần mà khỏe ra?",
+          "x": 84,
+          "y": 8,
+          "than": 74
         },
         {
           "who": "cam",
           "type": "say",
           "text": "Bẩm, nó tức nên đi tới đi lui.",
-          "x": 60,
-          "y": 88
+          "x": 18,
+          "y": 20,
+          "than": 30
         }
       ],
       "sfx": [],
@@ -842,7 +879,15 @@
       "action_en": "MANH, the stocky guard captain with a thick black moustache, red-brown soldier tunic, black turban's eyes drop: a line of wet bare footprints leads from the drain grate across the dry red earth",
       "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Đầu cống trong sân, sáng hôm sau.",
+          "x": 50,
+          "y": 2
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -877,9 +922,9 @@
         {
           "who": "caidoi",
           "type": "say",
-          "text": "Khóa cống. Đêm nay đặt hai lính.",
-          "x": 45,
-          "y": 14
+          "text": "Miệng cống có dấu chân ướt! Khóa lại, đặt hai lính canh.",
+          "x": 47,
+          "y": 8
         }
       ],
       "sfx": [
@@ -926,7 +971,15 @@
           "type": "shout",
           "text": "Quan Phụ chính tới xem hổ!",
           "x": 30,
-          "y": 12
+          "y": 8,
+          "off": true
+        },
+        {
+          "who": "cam",
+          "type": "inner",
+          "text": "Tới coi Mun ngấm lá vông chưa chứ gì!",
+          "x": 34,
+          "y": 86
         }
       ],
       "sfx": [],
