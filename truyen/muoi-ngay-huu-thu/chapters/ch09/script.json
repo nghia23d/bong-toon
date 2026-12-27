@@ -161,14 +161,14 @@
     {
      "who": "hac",
      "type": "narr",
-     "text": "“Thư ta viết sẵn. Ta ngồi uống trà với Diễn đệ, dặn lão bán giấy bảo là thư vừa viết.”",
+     "text": "“Thư ta viết từ trước, dặn lão bán giấy nói là vừa viết.”",
      "x": 50,
      "y": 2
     },
     {
      "who": "hac",
      "type": "narr",
-     "text": "“Nên nàng chẳng ngờ người viết thư là ta.”",
+     "text": "“Lúc đó ta đang uống trà với Diễn đệ, nên nàng chẳng ngờ là ta.”",
      "x": 50,
      "y": 98
     }
@@ -232,7 +232,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "04b"
+   "image": "04c"
   },
   {
    "id": "ch09-p05",
@@ -293,6 +293,13 @@
      "x": 50,
      "y": 8,
      "off": true
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ngón tay hắn còn đỏ màu son đóng dấu.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -330,7 +337,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Tranh giả nhìn lâu còn lộ. Ta giả làm người tốt, có ai thấy đâu.",
+     "text": "Tranh giả nhìn lâu còn lộ. Ta giả làm người tốt, có ai nhận ra đâu.",
      "x": 60,
      "y": 88
     }
@@ -363,7 +370,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Bức này ta vẽ. Bức hôm tiệc ta chê giả mới là bức thật, còn treo ở từ đường.",
+     "text": "Bức này là ta vẽ. Bức thật vẫn treo ở từ đường. Hôm tiệc, ta chê bức thật là giả.",
      "x": 30,
      "y": 90,
      "than": 45
@@ -538,7 +545,7 @@
    "mood": "A",
    "place": "thu-phong",
    "scene_tint": "dim amber candlelight in dark wood",
-   "shot": "reuse crop",
+   "shot": "medium shot",
    "group_with": null,
    "cast": [
     {
@@ -548,14 +555,14 @@
      "expression": "amused"
     }
    ],
-   "action_en": "reuse crop of ch09-p14: THOI setting the scroll down on the desk with a thin smile",
+   "action_en": "HAC holds the rolled scroll out to DIEN",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Thôi chìa cuộn tranh ra trả.",
+     "text": "Thôi chìa cuộn tranh ra trả. Diễn chưa vội cầm.",
      "x": 50,
      "y": 2
     },
@@ -563,32 +570,24 @@
      "who": "hac",
      "type": "say",
      "text": "Thích thì đệ cứ giữ. Ta về đây.",
-     "x": 28,
-     "y": 19,
-     "than": 58
+     "x": 30,
+     "y": 18,
+     "than": 44
     },
     {
      "who": "hac",
      "type": "say",
      "text": "Giờ Ngọ ngày thứ mười, tờ cầm đồ kia đủ buộc tội đệ.",
-     "x": 28,
-     "y": 90,
-     "than": 60
+     "x": 26,
+     "y": 88,
+     "than": 48
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
-   "reuse": {
-    "from": "ch09-p14",
-    "crop": [
-     5,
-     36,
-     92,
-     54
-    ]
-   },
-   "image": null
+   "reuse": null,
+   "image": "14g"
   },
   {
    "id": "ch09-p15",
@@ -626,7 +625,7 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Chỉ vợ chồng ta nghe. Ra công đường, hắn sẽ chối.",
+     "text": "Lời đó chỉ vợ chồng ta nghe. Ra công đường, hắn chối là xong.",
      "x": 73,
      "y": 54,
      "than": 78
@@ -748,14 +747,14 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Lão chết từ trong đêm. Vậy mà sáng ra, Phúc còn báo ta lão đã về tới nhà.",
+     "text": "Lão chết từ trong đêm. Sáng ra, Phúc còn báo ta lão về nhà bình an.",
      "x": 60,
      "y": 67
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Khi ấy ta chưa có chứng cứ, đành để Phúc dẫn ta tới chủ của hắn.",
+     "text": "Ta biết Phúc nói dối, nhưng chưa có chứng cứ. Ta giữ hắn lại để lần ra chủ hắn.",
      "x": 60,
      "y": 88
     }
@@ -870,7 +869,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Đã tin thiếp thì chàng xé hưu thư đi.",
+     "text": "Giờ thiếp biết cả rồi. Chàng xé hưu thư đi.",
      "x": 16,
      "y": 18,
      "than": 26
@@ -886,7 +885,7 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Tờ tự thú cũng để che cho nàng. Lỡ mất tranh vua ban, một mình ta nhận tội.",
+     "text": "Tờ tự thú cũng vậy. Lỡ mất tranh vua ban, một mình ta nhận tội.",
      "x": 76,
      "y": 84,
      "than": 78
@@ -932,7 +931,40 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ chín.",
+     "text": "Ngày thứ chín. Phúc đang rót trà ngay bên cạnh.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "22f"
+  },
+  {
+   "id": "ch09-p22b",
+   "mood": "A",
+   "place": "thu-phong",
+   "scene_tint": "dim amber candlelight in dark wood",
+   "shot": "close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "dien",
+     "version": "default",
+     "position": "mid",
+     "expression": "focused"
+    }
+   ],
+   "action_en": "DIEN reads the letter and speaks up",
+   "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Diễn cố ý nói rõ to.",
      "x": 50,
      "y": 2
     },
@@ -940,23 +972,23 @@
      "who": "dien",
      "type": "say",
      "text": "Mai Thượng cung về. Ta sẽ xin cho nàng bóc lớp trong cùng, chứng minh tranh thật.",
-     "x": 24,
-     "y": 11,
-     "than": 28
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Phúc đứng rót trà bên cạnh, nghe không sót một lời.",
      "x": 50,
-     "y": 98
+     "y": 82
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
-   "reuse": null,
-   "image": "22d"
+   "reuse": {
+    "from": "ch09-p22",
+    "crop": [
+     2,
+     12,
+     40,
+     58
+    ]
+   },
+   "image": null
   },
   {
    "id": "ch09-p22a",
@@ -992,10 +1024,10 @@
    "reuse": {
     "from": "ch09-p22",
     "crop": [
-     42,
+     33,
      0,
-     42,
-     46
+     31,
+     40
     ]
    },
    "image": null
@@ -1035,7 +1067,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Thiếp biết. Bát lê chưng cũng là chàng.",
+     "text": "Thiếp biết. Bát lê chưng cũng là chàng đưa.",
      "x": 77,
      "y": 84
     }
@@ -1077,7 +1109,7 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "23e"
+   "image": "23g"
   },
   {
    "id": "ch09-p24",
@@ -1101,7 +1133,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Rạng sáng ngày thứ mười.",
+     "text": "Rạng sáng ngày thứ mười. Đông Qua hét lên.",
      "x": 50,
      "y": 2
     },
@@ -1109,15 +1141,16 @@
      "who": "dongqua",
      "type": "shout",
      "text": "Sư tỷ! Bức tranh trong từ đường... bị rạch rồi!",
-     "x": 38,
-     "y": 27
+     "x": 9,
+     "y": 46,
+     "than": 36
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "24e"
+   "image": "24g"
   },
   {
    "id": "ch09-p24b",
