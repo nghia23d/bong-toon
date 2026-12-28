@@ -1,5 +1,5 @@
 # Hải Tặc Đi Xin (`hai-tac-di-xin`)
-Thể loại: phiêu lưu biển, hài, tình bạn · 13+ · 10 chương · Vẽ bằng máy Mac (Anima) · Trạng thái: đang chấm kịch bản (28/12/2026).
+Thể loại: phiêu lưu biển, hài, tình bạn · 13+ · 10 chương · Vẽ bằng máy Mac (Anima) · Trạng thái: xong kịch bản, chờ vẽ (28/12/2026).
 
 > Có lộ cốt truyện ở các file bên dưới. Đừng kể lại cho chủ dự án trong chat: chủ dự án muốn tự đọc.
 

@@ -10,7 +10,7 @@ Làm TRƯỚC khi viết lời tả tranh. Chủ web yêu cầu (28/12/2026): nh
 | Kẻ Mượn Bóng | viền đậm, tô mảng phẳng | đỏ son, mực đen, vàng nắng chiều | áo khoác mở, quấn chân, tóc xù |
 | Sói Không Thất Hứa | mực mảnh, bóng xám loãng, nền gần như không màu (thẻ `spot color`) | xám tuyết, đỏ sẫm, vàng bùa | lông thú, chần bông, nhiều lớp, thắt dây |
 | Hải Tặc Đi Xin | dày, tròn, màu phẳng tươi | xanh ngọc, vàng nắng, san hô | vải vá, tay xắn, chân đất, đồ quá khổ |
-| Truyện bạn có món đồ lạ | sách tranh, nét tròn đều | kem, bạc hà, hồng đào | học sinh, đầu tròn, đồ đơn giản |
+| Lạc Ơi, Tìm Giùm! (bạn có món đồ lạ) | sách tranh, nét tròn đều, viền nâu | kem, bạc hà, vàng bơ | học sinh, đầu tròn, đồ đơn giản |
 | Truyện săn báu vật, võ | nét gắt kiểu thập niên 90 | cam đất, xanh lục, trời vàng | đồ tập, băng tay, giày vải |
 
 Truyện mới thêm một dòng ở đây trước khi vẽ. Trùng hai trong ba cột với truyện cũ thì đổi.
@@ -39,6 +39,6 @@ Trước khi thiết kế, tra xem bộ đó dựng nhân vật bằng cách nà
 | InuYasha | Một mảng màu đơn đặt lên cả bộ áo; bộ áo là đồ cha để lại nên tự nó kể chuyện; nét thú nằm ở thói quen (chân trần, ngồi chồm hổm, đánh hơi) chứ không chỉ ở tai | Sói Không Thất Hứa: màu nhấn là khăn đỏ mẹ đan, cho đi rồi được trả lại; Rưỡi hay đánh hơi, ngồi chồm hổm, tai cụp tai vểnh theo tâm trạng. Tránh: áo đỏ, tóc trắng dài xoã, chân trần |
 | One Piece | Tô đen vẫn nhận ra, nhờ một món đồ và tỉ lệ người phóng đại, mỗi người một cỡ | Hải Tặc Đi Xin: thuyền trưởng thấp mà áo quá khổ, thợ may cao gầy như cây kim, đầu bếp vuông như cái tủ. Tránh: nón rơm, áo ba lỗ đỏ, ba thanh kiếm |
 | Dragon Ball (thời đầu) | Nét viền rõ, ít đổ bóng, khối hình đơn giản, hình con mắt nói tính người | Truyện săn báu vật: nét rõ, một lớp bóng, bụi và trời rộng; phân biệt người bằng hình con mắt và dáng đứng. Tránh: đồ tập cam, tóc chĩa nhọn, đuôi khỉ |
-| Doraemon | Vòng tròn và bầu dục, nhìn hình bé xíu vẫn ra, trẻ con vẽ lại được; mỗi đứa một kiểu đầu | Truyện bạn có món đồ lạ: mỗi nhân vật dựng từ một hình (tròn, vuông, tam giác), một màu áo cố định. Tránh: xanh dương trắng, chuông cổ, mèo máy |
+| Doraemon | Vòng tròn và bầu dục, nhìn hình bé xíu vẫn ra, trẻ con vẽ lại được; mỗi đứa một kiểu đầu | Lạc Ơi, Tìm Giùm!: mỗi nhân vật dựng từ một hình (tròn, vuông, tam giác), một màu áo cố định. Tránh: xanh dương trắng, chuông cổ, mèo máy |
 
 Nguồn đã đọc: [Wikipedia, InuYasha](https://www.wikipedia.org/wiki/Inuyasha), [The Filibuster, One Piece](https://thefilibusterblog.com/the-unconventional-character-designs-of-one-piece-explained/), [The Dao of Dragon Ball](https://thedaoofdragonball.com/questions-answers/why-is-dragon-ball-so-beautiful), [Made Good Designs, Fujiko F. Fujio](https://madegooddesigns.com/fujiko-f-fujio/). Phần "mình làm" là quyết định riêng, không phải lời của nguồn.
