@@ -29,3 +29,16 @@ Truyện mới thêm một dòng ở đây trước khi vẽ. Trùng hai trong b
 ## Thử
 
 Bốn kiểu nét × hai nhân vật chính, cả người, cùng một cảnh nền, cùng hạt giống. Xếp cạnh một khung của truyện gần nhất. Chọn kiểu đẹp và khác nhất, chép vào `world.json → anime.dau/dem/trong`, gửi chủ web xem.
+
+## Học gì từ bộ truyện gợi cảm hứng (tra mạng 28/12/2026)
+
+Trước khi thiết kế, tra xem bộ đó dựng nhân vật bằng cách nào. Lấy **cách làm**, không lấy hình: không trùng kiểu tóc, màu áo, món đồ nhận diện của nhân vật gốc.
+
+| Bộ | Cách họ làm | Mình làm |
+| --- | --- | --- |
+| InuYasha | Một mảng màu đơn đặt lên cả bộ áo; bộ áo là đồ cha để lại nên tự nó kể chuyện; nét thú nằm ở thói quen (chân trần, ngồi chồm hổm, đánh hơi) chứ không chỉ ở tai | Sói Không Thất Hứa: màu nhấn là khăn đỏ mẹ đan, cho đi rồi được trả lại; Rưỡi hay đánh hơi, ngồi chồm hổm, tai cụp tai vểnh theo tâm trạng. Tránh: áo đỏ, tóc trắng dài xoã, chân trần |
+| One Piece | Tô đen vẫn nhận ra, nhờ một món đồ và tỉ lệ người phóng đại, mỗi người một cỡ | Hải Tặc Đi Xin: thuyền trưởng thấp mà áo quá khổ, thợ may cao gầy như cây kim, đầu bếp vuông như cái tủ. Tránh: nón rơm, áo ba lỗ đỏ, ba thanh kiếm |
+| Dragon Ball (thời đầu) | Nét viền rõ, ít đổ bóng, khối hình đơn giản, hình con mắt nói tính người | Truyện săn báu vật: nét rõ, một lớp bóng, bụi và trời rộng; phân biệt người bằng hình con mắt và dáng đứng. Tránh: đồ tập cam, tóc chĩa nhọn, đuôi khỉ |
+| Doraemon | Vòng tròn và bầu dục, nhìn hình bé xíu vẫn ra, trẻ con vẽ lại được; mỗi đứa một kiểu đầu | Truyện bạn có món đồ lạ: mỗi nhân vật dựng từ một hình (tròn, vuông, tam giác), một màu áo cố định. Tránh: xanh dương trắng, chuông cổ, mèo máy |
+
+Nguồn đã đọc: [Wikipedia, InuYasha](https://www.wikipedia.org/wiki/Inuyasha), [The Filibuster, One Piece](https://thefilibusterblog.com/the-unconventional-character-designs-of-one-piece-explained/), [The Dao of Dragon Ball](https://thedaoofdragonball.com/questions-answers/why-is-dragon-ball-so-beautiful), [Made Good Designs, Fujiko F. Fujio](https://madegooddesigns.com/fujiko-f-fujio/). Phần "mình làm" là quyết định riêng, không phải lời của nguồn.
