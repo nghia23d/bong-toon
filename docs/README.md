@@ -42,14 +42,14 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 | Mười Ngày Hưu Thư | `docs/truyen/muoi-ngay-huu-thu.md` | Codex, đủ | trọn bộ 10 chương |
 | Chạy Trước Biển | `docs/truyen/chay-truoc-bien.md` | máy Mac (Anima vẽ, klein sửa); đã vẽ lại đủ 14 chương 26/12 | trọn bộ 14 chương |
 | Thuê Anh Xin Lỗi Em | `docs/truyen/thue-anh-xin-loi-em.md` | Codex, đủ | trọn bộ 10 chương |
-| Ngày Mai Có Án | `docs/truyen/ngay-mai-co-an.md` | Codex, đang vẽ | chương 1 (28/12/2026) |
-| Kẻ Mượn Bóng | `docs/truyen/ke-muon-bong.md` | máy Mac (Anima), đang vẽ | chương 1 (28/12/2026) |
+| Ngày Mai Có Án | `docs/truyen/ngay-mai-co-an.md` | Codex, đang vẽ | chương 1 tới 3 (29/12/2026) |
+| Kẻ Mượn Bóng | `docs/truyen/ke-muon-bong.md` | máy Mac (Anima), đang vẽ | chương 1, 2 (29/12/2026) |
 | Sói Không Thất Hứa | `docs/truyen/soi-khong-that-hua.md` | máy Mac (Anima), chờ vẽ | chưa đăng |
 | Hải Tặc Đi Xin | `docs/truyen/hai-tac-di-xin.md` | máy Mac (Anima), xong kịch bản, chờ vẽ | chưa đăng |
 | Lạc Ơi, Tìm Giùm! | `docs/truyen/lac-oi-tim-gium.md` | máy Mac (Anima), kịch bản đã khoá lời, chờ vẽ | chưa đăng |
-| Phái Té | `docs/truyen/phai-te.md` | máy Mac (Anima), kịch bản đã chốt, đang chọn nét | chưa đăng |
-| Trứng Không Chịu Nở | chưa có | máy Mac (Anima), xếp hàng, chưa viết | chưa đăng |
-| Hát Trúng Thì Về | chưa có | máy Mac (Anima), xếp hàng, chưa viết | chưa đăng |
+| Phái Té | `docs/truyen/phai-te.md` | máy Mac (Anima), kịch bản đã chốt, chờ vẽ | chưa đăng |
+| Trứng Không Chịu Nở | `docs/truyen/trung-khong-chiu-no.md` | máy Mac (Anima), kịch bản đã chốt, đang chọn nét | chưa đăng |
+| Hát Trúng Thì Về | `docs/truyen/hat-trung-thi-ve.md` | máy Mac (Anima), kịch bản đã chốt, đang chọn nét | chưa đăng |
 
 Số khung còn thiếu của mọi truyện: `node tools/ve-anh/con-thieu.mjs`. Đừng chép số này vào tài liệu.
 
