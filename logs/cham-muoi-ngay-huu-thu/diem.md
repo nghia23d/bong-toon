@@ -116,3 +116,11 @@ Cột: dễ hiểu / thoại / tranh / muốn đọc tiếp. Mỗi vòng một n
 - Chương 3–10: thay câu khó, bỏ 12 khung trùng ý, vá lỗ hổng (đêm trước tiệc Diễn ôm tranh đi đâu, món nợ từ đâu, vì sao dọa lão bán giấy, minh oan cho Thôi Nhạn).
 - Chương 3: 7,5 / 8 / 8 / 8,5 → **8,5 / 8 / 8,5 / 8,5** · Chương 6: **8,5 / 8 / 8,5 / 8** · Chương 10: **8 / 8 / 8 / 8,5**
 - Chương 9: 7,5 / 7,5 / 7,5 / 8,5 → 7,5 / 7,5 / 8 / 8,5 → 8 / 7,5 / 8 / 8,5 (đã sửa thêm sáu câu) · Chương 5: 7,5 / 7,5 / 8 / 8,5 (đã sửa thêm bốn câu)
+
+## 29/12, vòng cuối của lần viết lại (dễ hiểu / thoại / tranh / muốn đọc tiếp, người đọc mới mỗi lượt)
+- Chương 4: 8,5 / 8 / 8,5 / 9 (sửa thêm ba câu sau đó).
+- Chương 5: 8 / 7,5 / 7,5 / 8,5. Đã sửa hai câu; hai khung lệch đạo cụ (đèn của Thôi, Tiên đang quỳ thành đứng) chờ Codex vẽ lại rồi chấm lần nữa.
+- Chương 7: 8 / 8,5 / 8 / 9 (sau đó in bản đồ lên tờ giấy nhàu, thêm lời nhắc bản đồ để chương 8 có chỗ bám).
+- Chương 8: 7,5 / 7,5 / 8 / 8,5 → 8 / 8 / 7,5 / 8,5 → 8,5 / 8 / 8 / 8,5.
+- Chương 9: 8 / 7,5 / 8 / 8,5 → 8 / 8 / 8,5 / 9.
+- Bài học: chỗ người đọc khựng nhiều nhất là manh mối dùng ở chương sau mà chương trước chưa hề cho thấy, và câu gộp hai ý bằng "cũng vậy". Lông mày đậm xếch làm nữ chính trông dữ: sửa tại chỗ bằng cách xoá mày cũ, vẽ mày thon, khỏi vẽ lại cả khung.

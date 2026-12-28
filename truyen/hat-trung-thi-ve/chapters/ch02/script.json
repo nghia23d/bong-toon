@@ -1,0 +1,870 @@
+{
+ "n": 2,
+ "title": "Con Ầm",
+ "hook": "Đêm nào bà cũng gõ ba tiếng.",
+ "panels": [
+  {
+   "id": "ch02-p01",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, scenery, day, morning light, {@pho}. A tiled roof shakes and three tiles fly off, cats jump away.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "bay",
+     "type": "yell",
+     "text": "BÀ NÓ ƠI!!! ĂN SÁNG CHƯA!!!",
+     "x": 50,
+     "y": 60,
+     "off": true,
+     "ten": "Ông Bảy"
+    }
+   ],
+   "sfx": [
+    {
+     "text": "RẦM",
+     "size": "L",
+     "x": 50,
+     "y": 18,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "01",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p02",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, close-up, indoors, day, morning light. The girl: {ho.nua}, falling out of bed, hair messy, one hand over her ear.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ho",
+     "type": "say",
+     "text": "Mùng một Tết mà ổng la gì dữ vậy trời!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "02",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p03",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, creature focus, close-up, day. {@co}, a flat ink drawing moving on white paper cloth, one wing pointing.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "co",
+     "type": "say",
+     "text": "Có lá bài trong bụng ổng đó. Con Ầm.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "co",
+     "type": "say",
+     "text": "Bài chui vô ai thì điều người đó giấu phình to ra.",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "03",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p04",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1boy, solo, from front, dynamic, upper body, day, bicycle repair shop, detailed background. {@bay}, mouth huge open, shouting, the glass of a window cracks.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "bay",
+     "type": "yell",
+     "text": "MUA GÌ!!! NÓI LỚN LÊN!!!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [
+    {
+     "text": "XOẢNG",
+     "size": "M",
+     "x": 74,
+     "y": 60,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "04",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p05",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, upper body, day, street, detailed background. The girl: {ho.nua}, hair blown back by the shout, holding a broken umbrella, dizzy.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ho",
+     "type": "say",
+     "text": "Dạ con ____ mua...",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "co",
+     "type": "say",
+     "text": "Hù chút thôi. Chữ “không” về rồi mà.",
+     "x": 50,
+     "y": 90,
+     "off": true,
+     "ten": "Con Cò"
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "05",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p06",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, close-up, day, street, detailed background. The girl: {ho.nua}, red face, holding her throat, unable to make a sound.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ho",
+     "type": "inner",
+     "text": "Hễ có người nghe là cổ mình cứng ngắc.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "06",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p07",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, from front, upper body, day, street, detailed background. The girl: {ho.nua}, eyes shut, singing stiffly, shaking knees.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ho",
+     "type": "say",
+     "text": "♪ Ai la mà ngói bay tung, chắc đang giận vợ nên hung với đời...",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "07",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p08",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, creature focus, close-up, day, dark background. {@am}, laughing with a wide mouth, biting a small glowing white paper letter.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Trật.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [
+    {
+     "text": "CỘP",
+     "size": "L",
+     "x": 60,
+     "y": 30,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "08",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p09",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, close-up, day, street, detailed background. The girl: {ho.nua}, looking at the sky in despair, mouth open.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ho",
+     "type": "say",
+     "text": "____ ơi là ____!",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "vang",
+     "type": "say",
+     "text": "Mất chữ “trời” rồi hả? Chữ bà xài nhiều nhất luôn.",
+     "x": 50,
+     "y": 90,
+     "off": true,
+     "ten": "Vang"
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "09",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p10",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "vang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, upper body, day, street, detailed background. The boy: {vang.nua}, sitting on a big red drum, laughing, tapping the drum with his palm.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "vang",
+     "type": "say",
+     "text": "Ổng la vậy mà tui ngủ ngon ghê.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "10",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p11",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, upper body, day, street, detailed background. The girl: {ho.nua}, suspicious, leaning closer.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ho",
+     "type": "say",
+     "text": "Cả phố bể kính, mà ông ngủ được?",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "11",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p12",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "vang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, close-up, day, soft light, detailed background. The boy: {vang.nua}, pointing at his own ear, easy smile.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "vang",
+     "type": "say",
+     "text": "Tui có nghe đâu. Từ năm mười một tuổi lận.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "vang",
+     "type": "say",
+     "text": "Nói chuyện với tui thì đừng quay mặt đi là được.",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "12",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p13",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, close-up, day, detailed background. The girl: {ho.nua}, eyes wide, one hand over her mouth.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ho",
+     "type": "say",
+     "text": "Vậy... tui hát, ông cũng...",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "13",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p14",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "vang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, from front, upper body, day, bright sky, detailed background. The boy: {vang.nua}, spreading both arms, proud silly grin.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "vang",
+     "type": "say",
+     "text": "Hát đi! Tui là khán giả dễ nhất phố này.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "14",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p15",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1boy, solo, from side, upper body, day, bicycle repair shop, detailed background. {@bay}, alone, holding a small bell next to his ear, ringing it, sad puzzled face.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Vang chỉ. Hò nhìn qua khe cửa.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "15",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p16",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1girl, solo, from side, upper body, day, bicycle repair shop, detailed background. A small grey haired woman of 60 in a brown blouse talks softly behind an old man, he does not turn around.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "vang",
+     "type": "say",
+     "text": "Bả kêu ba lần rồi. Ổng không quay lại.",
+     "x": 50,
+     "y": 90,
+     "off": true,
+     "ten": "Vang"
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "16",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p17",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, close-up, day, detailed background. The girl: {ho.nua}, understanding, eyes soft.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ho",
+     "type": "inner",
+     "text": "Ổng đâu có giận. Ổng...",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "17",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p18",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, from front, upper body, day, soft light, detailed background. The girl: {ho.nua}, looking only at the viewer, singing clearly for the first time, wind in her hair.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ho",
+     "type": "say",
+     "text": "♪ Ai la vỡ ngói rung nhà, để dò coi thử tai mà còn nghe...",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "18",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p19",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "vang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, upper body, day, bicycle repair shop, detailed background. The boy: {vang.nua}, serious, moving both hands in the air like telling a story with his fingers.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Vang đọc câu hát trên môi Hò, rồi kể lại bằng tay cho ông Bảy.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "19",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p20",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1boy, solo, close-up, day, detailed background. {@bay}, his mouth slowly closes, eyes red, looking down.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "bay",
+     "type": "say",
+     "text": "Tui sợ bả biết... rồi bả lo.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "20",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p21",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "hands focus, close-up, day. A thick oily hand of an old man knocks on a wooden workbench with a wrench.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "CỐC CỐC CỐC",
+     "size": "M",
+     "x": 50,
+     "y": 30,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "21",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p22",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1girl, solo, from front, close-up, day, detailed background. A small grey haired woman of 60 in a brown blouse stands in front of the viewer, speaking slowly, smiling with tears.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "“Ông già ơi. Tui biết lâu rồi. Tui chờ ông nói.”",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "22",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p23",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "vang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, upper body, day, street, detailed background. The boy: {vang.nua}, showing one simple hand sign, patient teacher face.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "vang",
+     "type": "say",
+     "text": "Bài một: “Ăn cơm chưa”. Khỏi la, khỏi bể kính.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "23",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p24",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, upper body, evening, golden light, detailed background. The girl: {ho.nua}, {@am} and {@co} as ink drawings on her white paper jacket, laughing at the sky.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ho",
+     "type": "say",
+     "text": "Trời ơi! Trời! Trời! Trời! Đã ghê!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "24",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p25",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, upper body, night, indoors, oil lamp, bed. The girl: {ho.nua}, lying in bed facing the wall, eyes open.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tối. Sau vách, bà Sáu lại gõ mõ.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [
+    {
+     "text": "CỐC CỐC CỐC",
+     "size": "S",
+     "x": 72,
+     "y": 40,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "25",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p26",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, close-up, night, indoors, dark. The girl: {ho.nua}, pulling the blanket over her head, one tear.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ho",
+     "type": "inner",
+     "text": "Bà lại mơ thấy hồi còn hô bài. Tại con hết.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "26",
+   "inset_portrait": null,
+   "group_with": null
+  }
+ ]
+}
