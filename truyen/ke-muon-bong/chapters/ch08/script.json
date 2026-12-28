@@ -63,9 +63,16 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Trưa mai trời tắt. Muốn bóng con nhỏ thì đem mày ra đổi.",
+     "text": "Mày phải tự chịu về thì mới dính lại được.",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "lang",
+     "type": "say",
+     "text": "Trưa mai trời tắt, tao tới. Mày chịu về, tao trả bóng con nhỏ.",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -193,7 +200,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ban ngày Mun yếu, đi một đoạn nghỉ một đoạn. Về tới thì trời vừa tối.",
+     "text": "Mun lạc đường, đi một đoạn nghỉ một đoạn. Thấy cổng thì trời vừa tối.",
      "x": 50,
      "y": 2
     }
@@ -498,7 +505,7 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Tao nghe mười sáu năm rồi. Đủ rồi.",
+     "text": "Tôi nghe mười sáu năm rồi. Đủ rồi.",
      "x": 50,
      "y": 8
     }
@@ -559,7 +566,15 @@
    "action_en": "hands focus, close-up, head out of frame, night, dark background, warm lantern light. Many hands of old and young people in plain cream, brown and grey sleeves pull a thick wooden bar together.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cả làng xách đèn ra một lượt. Bóng hoang không dám bước tới.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "KẸT…",
@@ -775,7 +790,14 @@
      "type": "say",
      "text": "Có bao nhiêu nến, đem ra hết sân.",
      "x": 50,
-     "y": 88
+     "y": 18
+    },
+    {
+     "who": "du",
+     "type": "say",
+     "text": "Còn thằng Tí… nó đợi anh Hai nó gọi trước.",
+     "x": 50,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -919,9 +941,16 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Con không dính chân ai hết. Trời tắt là con tan.",
+     "text": "Đêm thường thì không sao. Nhưng Ngày Trời Tắt, bóng nào không có chân để bám là tan.",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "du",
+     "type": "say",
+     "text": "Mà con… đâu có dính chân ai.",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],

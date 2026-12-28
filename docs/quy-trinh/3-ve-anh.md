@@ -166,7 +166,9 @@ RA=<thư mục thử> HF_HUB_OFFLINE=1 .may-ve/venv/bin/python tools/ve-anh/ve-m
 | `doc-thu.mjs` | Chụp trang đọc cỡ điện thoại, viết đề cho người đọc lạ (`5-cham-diem.md`) |
 | `ghep-cap.mjs`, `ve-cap.sh` | Codex: gợi ý ghép đôi · vẽ đúng các cặp đã chọn |
 | `hang-cap.sh`, `han-muc.py` | Codex: hàng đợi nhiều chương, tự ngủ khi hết cửa sổ 5 giờ, dừng khi chạm mức tuần · đọc hạn mức còn lại |
-| `ghep-kim.py` | đặt kim và số lên mặt đồng hồ vẽ trống, theo `truyen/<slug>/kim.json` |
+| `ghep-kim.py` | đặt kim và số lên mặt đồng hồ vẽ trống, theo `truyen/<slug>/kim.json`. Thêm `"tay": true` ra chữ viết tay, khoá `"lich"` in cả tờ lịch tháng lên tờ giấy trong tranh (có khoanh ngày, ghi chú); cách khai ở đầu tệp |
+| `so-tay.mjs` | dựng trang "sổ tay" ghi manh mối hoặc sơ đồ, khỏi tốn lượt vẽ, theo `truyen/<slug>/so-tay.json`. Dùng khi người đọc thử kêu manh mối dồn nhanh |
+| `xuong/rap-gon.py` | ráp một chương vẽ bằng máy Mac từ một bảng chữ: chọn hạt, nâng sáng, đặt bóng thoại (`3b-anime-may-mac.md`, bước 6) |
 | `sang.py` | Chỉnh sáng, dịu màu, làm mịn tranh Anima, chạy một lần mỗi ảnh |
 | `xuong/` | Xưởng vẽ lại cả chương: ra hàng, thẻ soát, nhận kết quả, ráp, đặt bong bóng, in dấu giày, đồng hồ (`3b-anime-may-mac.md`) |
 | `ghep-sua.py` | Lấy một vùng từ bản máy Mac sửa ghép vào ảnh gốc, chỗ khác giữ nguyên |

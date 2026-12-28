@@ -439,7 +439,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hạc — con trưởng làng, giỏi nhất lớp võ bóng",
+     "text": "Hạc — con trưởng làng, giỏi nhất lớp võ bóng, môn đánh bằng cái bóng của mình",
      "x": 50.0,
      "y": 97.0
     }
@@ -473,7 +473,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Đi mượn bóng con mèo để ăn vụng. Vậy mà cậu cũng đòi thi?",
+     "text": "Lo ăn vụng đi. Cả lớp đang tập để thi kìa.",
      "x": 50.0,
      "y": 78.0
     },
@@ -529,7 +529,7 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Đèn Mẹ mà tắt là mất hết.",
+     "text": "Lúc đó chỉ có Đèn Mẹ níu bóng lại. Đèn tắt là mất hết.",
      "x": 50.0,
      "y": 86.0
     },
@@ -597,14 +597,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, face focus, dusk, warm golden light on face, dark background. The boy: {mun.nua}, eyes wide open, golden flame reflected in his amber eyes, parted lips.",
+   "action_en": "1boy, solo, close-up, face focus, late afternoon, soft even light on face, blurry orange paper lanterns background. The boy: {mun.nua}, looking up, big sparkling amber eyes wide open, eyebrows raised, parted lips, hopeful, moved.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "mun",
      "type": "inner",
-     "text": "Cả làng… gọi tên mình.",
+     "text": "Cả làng gọi tên mình… Vậy là mình có bóng!",
      "x": 50.0,
      "y": 92.0
     }
@@ -767,16 +767,23 @@
      "who": "mun",
      "type": "say",
      "text": "Mà cả làng gọi một lượt, đông vậy, biết đâu cũng được hén?",
-     "x": 50.0,
-     "y": 8.0,
+     "x": 50,
+     "y": 8,
      "off": true
     },
     {
      "who": "du",
      "type": "say",
      "text": "…Chắc mai mưa.",
-     "x": 28.0,
-     "y": 88.0
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "mun",
+     "type": "say",
+     "text": "Hễ bí là thầy nói chuyện mưa.",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -784,8 +791,7 @@
    "reuse": null,
    "image": "21",
    "inset_portrait": null,
-   "group_with": null,
-   "dat": 1
+   "group_with": null
   },
   {
    "id": "ch01-p22",
@@ -917,11 +923,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Bác Tư gác cổng ngủ gục mất rồi.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "mun",
      "type": "say",
      "text": "Ai đó?",
-     "x": 22.0,
-     "y": 42.0
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -929,8 +942,7 @@
    "reuse": null,
    "image": "25",
    "inset_portrait": null,
-   "group_with": null,
-   "dat": 1
+   "group_with": null
   },
   {
    "id": "ch01-p26",

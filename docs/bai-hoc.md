@@ -34,6 +34,15 @@ Chỉ ghi điều sẽ lặp lại ở truyện khác. Đã thành luật trong 
 - Dò lỗi trong log Codex phải khớp `^ERROR:`; log chứa cả tài liệu Codex đọc.
 - **Khung cần chỉ một chỗ nhỏ đúng** (vết dao, dấu răng, vệt mực): lấy lại tranh chương trước hoặc ghép, tô bằng script nhanh và đúng hơn nhờ máy vẽ lại. Trước khi ghi PNG mới, xem tên đã có trong `out/` chưa. Hết lỗi cụ thể thì thôi chấm: cột tranh lệch nhau theo người đọc, không phải theo tranh.
 
+## Truyện phá án (Ngày Mai Có Án, 12/2026)
+- Bản chữ được 8,1 trở lên mà ghép tranh xong người đọc chỉ cho "dễ hiểu" 6,5 tới 7,5. Đọc trên điện thoại là lướt, không ai lật lại. Phải cho đọc thử **có tranh** từ chương 1.
+- Câu suy luận cụt là lỗi số một. Nói thẳng chỗ mâu thuẫn: "Anh về quê từ trưa thứ Năm. Tối đó bác mới đổi kính. Sao anh biết?" thay cho hai câu bỏ lửng.
+- Người nói ở ngoài khung thì câu phải tự lộ ra là ai: "chị anh" chứ không "chị ấy". Đuôi bóng thoại không đủ.
+- Vật chứng nào lời thoại nhắc thì phải có hình to, rõ: đôi giày trầy mũi, tờ lịch có ngày tháng. Lịch, đồng hồ, vé in bằng code (`ghep-kim.py`), đừng để ô trống.
+- Trang sổ tay gom manh mối (`so-tay.mjs`) nâng điểm dễ hiểu rõ nhất, nhưng chỉ ghi thứ người đọc **đã thấy**, đừng ghi trước.
+- Chèn thêm khung thì đổi tên PNG xong phải `touch`: `nen-anh.mjs` nhìn giờ sửa, không touch là tranh cũ nằm dưới khung mới.
+- Codex vẽ từng cặp khung một lượt; khung lẻ cũng ghép cặp, không là nó trả hai tranh dính nhau.
+
 ## Gu của Nghĩa
 - **Thích:** nhất quán hơn hết; điện thoại trước rồi máy tính kỹ như nhau; menu hamburger; thanh tiến độ thẳng mảnh; trang chủ gọn; chương 20–25 khung; nhân vật nhìn là biết ai; làm tới đâu ra tới đó, thiếu vài khung bổ sung sau; chống copy nhưng không hại SEO.
 - **Không thích:** nhân vật xấu hoặc nhìn không ra nam nữ ("nhân vật xấu, tao không muốn đọc luôn": bản mẫu phải đạt 9,5 rồi mới viết, `quy-trinh/1-truyen-moi.md`), cốt truyện làng nhàng, điều hướng dưới đáy, % tiến độ, họa tiết riêng của một truyện dùng cho cả web, slogan sáo, liệt kê tính năng cơ bản, ảnh rối, nhân vật "AI" chung chung, bong bóng to, ảnh lặp hoặc cắt lại nhiều lần, ảnh gai, nền chấm bi, nhiều hiệu ứng.

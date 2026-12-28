@@ -14,6 +14,7 @@
 4. Vẽ lại khung hỏng bằng **hạt mới** (tệp đã có thì máy bỏ qua): `BAC=09 python3 $X/ra-hang.py 3 05=22,33 11=22`. Hai hạt là đủ, sai cả hai thì đổi lời tả hoặc góc máy, đừng thử hạt thứ năm.
 5. In thứ máy không vẽ được (mục "In thêm" bên dưới).
 6. `$PY $X/rap.py sang 3 05:33 11:22` nâng sáng và gom khung đã chọn vào `xong/ch03`; `$PY $X/rap.py dua 3` cất bản cũ, chép tranh và kịch bản vào chương. Cách nhanh hơn: ghi một bảng `.may-ve/ve-lai/dung/chNN.txt`, mỗi dòng một khung (`06 61 tren=200 duoi=170 | 1 60 8 | 2 40 92`: khung, hạt đã chọn, nền tối nối thêm, chỗ đặt từng bong bóng), rồi `$PY $X/dung.py N` làm hết: nâng sáng, nối nền, đặt chữ, chép sang chương. Chạy lại thì chỉ dựng khung nào đổi.
+   Truyện mới thì dùng `TRUYEN=<slug> $PY $X/rap-gon.py 3`: một bảng `.may-ve/ve-lai/dat/<slug>-ch03.txt` (khung, hạt, mức sáng, chỗ đặt từng bóng thoại) làm luôn cả bước 6 và 7, không lẫn sang truyện khác. Ảnh sửa tay để ở `.may-ve/ve-lai/va/`, ghi hạt là `va`. Ảnh gốc còn nguyên nên chạy lại bao nhiêu lần cũng được.
 7. Đặt bong bóng: `python3 $X/dat.py 3 <<< "05.1 70 12"` (khung.số bong bóng, x, y, chỗ đặt thân nếu lệch).
 8. `$PY $X/gom.py <id>` cho từng nhân vật có trong chương, soi áo, tóc, giày; sau đó `$PY $X/soat-mach.py 3` rồi giao agent soát mạch (`5-cham-diem.md`, mục SOÁT MẠCH), sửa xong mới qua bước chấm: `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs 3` và `cham-anh.mjs 3`, xem hai tờ `to-1.jpg`, `to-2.jpg`, rồi mới giao người lạ chấm (`$X/cham-doc.js`, `args: {goc, ch:[3], doc:2, tranh:1}`). Ghi điểm vào `logs/cham-<slug>/diem.md`.
 

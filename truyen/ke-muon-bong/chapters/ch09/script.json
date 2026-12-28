@@ -39,7 +39,15 @@
    "action_en": "crowd, multiple boys, multiple girls, from above, wide shot, day, dim noon light, eclipse, {@san}. Hundreds of small lit white candles cover the stone floor in circles, villagers in plain loose shirts stand between them, a big round bronze brazier bowl burns on a stone pillar in the middle.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cộc ngồi nép dưới chân Đèn Mẹ, cứ ngó ra cổng.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
@@ -190,9 +198,16 @@
     {
      "who": "mun",
      "type": "say",
+     "text": "Đổi con thì chỉ có Hạc tỉnh. Giựt được cái đèn kia, ai cũng tỉnh.",
+     "x": 50,
+     "y": 86
+    },
+    {
+     "who": "mun",
+     "type": "say",
      "text": "Con thi đậu mà thầy. Con canh đèn.",
      "x": 50,
-     "y": 8
+     "y": 97
     }
    ],
    "sfx": [],
@@ -400,6 +415,14 @@
      "text": "Trưa mà. Bóng ai cũng ngắn.",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "truong",
+     "type": "say",
+     "text": "Còn nửa cái… ta vẫn đứng đây.",
+     "x": 50,
+     "y": 92,
+     "off": true
     }
    ],
    "sfx": [],
@@ -428,11 +451,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Con ếch với cây diều, Mun giấu sẵn sau Đèn Mẹ từ sáng.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "mun",
      "type": "shout",
      "text": "Ếch! Giúp tui lần nữa!",
      "x": 50,
-     "y": 8
+     "y": 88
     }
    ],
    "sfx": [
