@@ -25,3 +25,8 @@ Vòng 2 theo chương (Vui / Logic / Dễ hiểu / Câu kết): 1: 8,8/8,2/8,2/9
 Người đọc lạ vòng 2 (Dễ hiểu / Thoại / Vui / Muốn đọc): 1: 8,7/8,8/8,6/9,2 · 2: 8,8/8,7/9/8,4 · 3: 8,6/8,9/9,3/8,8 · 4: 7,8/8,2/8,1/8,5 · 5: 8,5/8,7/8,9/9,4 · 6: 7,6/8,1/8,5/8,7 · 7: 8,9/9,2/7,9/9,5 · 8: 8,1/8,5/8,2/9,4 · 9: 8,3/8,6/8,4/9,3 · 10: 7,9/8,7/8/9
 
 Đã vá sau vòng 2: luật đồng hồ, ai cầm mới nhúc nhích; tủ khoá cả năm nên chia tay mới đau; tủ thả mình đúng chỗ món mình kiếm; bà Út có mặt từ chương 6; đường tới tháp nước.
+
+Vòng 3 (biên tập mới, bản đã vá): cả truyện Ý tưởng 9,2 · Logic 8,0 · Cảm xúc 9,2 · Hài 8,5 · Dễ hiểu 8,3 · Lời thoại 8,8. Theo chương (Logic / Dễ hiểu / Vui): 1: 7,8/8,3/8,6 · 2: 8,8/9/8,7 · 3: 8,7/8,9/9 · 4: 8,3/8,5/8,3 · 5: 8,2/8,7/8,8 · 6: 7,2/7,7/8,5 · 7: 8,4/8,4/7,9 · 8: 8,8/8,3/7,8 · 9: 7,9/8,1/8 · 10: 8,2/8,3/8,3
+
+Mười lỗi còn lại đã vá xong, khoá lời. Chương 1, 6, 9 chấm lại khi có tranh.
+
