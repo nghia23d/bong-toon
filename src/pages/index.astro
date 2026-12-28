@@ -53,7 +53,7 @@ const genreUrl = (g) => `/truyen/?the-loai=${encodeURIComponent(g)}`;
       <div class="row-head"><h2 id="truyen-h">Tất cả truyện</h2><a class="row-more" href="/truyen/">Tìm và lọc truyện</a></div>
       {genres.length > 0 && <ul class="hero-genres" aria-label="Thể loại" data-fade>{genres.slice(0, 10).map(({ g }) => <li><a href={genreUrl(g)}>{g}</a></li>)}</ul>}
       <ul class="stories ke">
-        {stories.slice(0, 12).map((s) => <li><StoryCard s={s} sizes="136px" /></li>)}
+        {stories.slice(0, 12).map((s) => <li><StoryCard s={s} sizes="(max-width:700px) 112px, 136px" /></li>)}
       </ul>
     </div>
   </section>
