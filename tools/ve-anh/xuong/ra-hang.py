@@ -1,4 +1,4 @@
-# ra-hang.py [chương…] [khung=hạt,hạt …]: ta-anh.json + bible + thẻ nét → .may-ve/viec/<bậc>-chNN.anime-turbo.jsonl
+# ra-hang.py <chương…|het> [khung=hạt,hạt …]: ta-anh.json + bible + thẻ nét → .may-ve/viec/<bậc>-chNN.anime-turbo.jsonl
 # BAC=00-a40 đổi bậc trong hàng; HAT="7" hạt mặc định
 import json,re,sys,os
 B=os.path.abspath(__file__).split('/tools/ve-anh/')[0]+'/'; TR=os.environ.get('TRUYEN','chay-truoc-bien')
@@ -16,7 +16,7 @@ def loi(c,k,t):
     else: net=W['dau']
     return ', '.join(x for x in net.split(', ') if x not in bo)+', '+mo(t,W,BI)
 if __name__=='__main__':
-    cs=[int(a) for a in sys.argv[1:] if a.isdigit()] or sorted({int(k.split(':')[0]) for k in T}); chon=dict(a.split('=') for a in sys.argv[1:] if '=' in a)
+    cs=[int(a) for a in sys.argv[1:] if a.isdigit()] or (sorted({int(k.split(':')[0]) for k in T}) if 'het' in sys.argv else sys.exit('thiếu số chương (hoặc "het")')); chon=dict(a.split('=') for a in sys.argv[1:] if '=' in a)
     H=os.environ.get('HAT','7').split()
     for c in cs:
         L=[]; os.makedirs(f'{B}.may-ve/ve-lai/{THU}an{c:02d}',exist_ok=True)

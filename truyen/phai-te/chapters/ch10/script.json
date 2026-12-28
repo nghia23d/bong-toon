@@ -364,7 +364,7 @@
     {
      "who": "megi",
      "type": "say",
-     "text": "“Trụ té. Để chụp đứa nhỏ. Lần thứ hai.”",
+     "text": "“Trụ té. Để đỡ đứa nhỏ. Lần thứ hai.”",
      "x": 50,
      "y": 8
     }
@@ -534,6 +534,13 @@
      "text": "Ha… Ha ha… HA HA HA HA!",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "tru",
+     "type": "yell",
+     "text": "LỲ! TA PHỤC MÀY!",
+     "x": 50,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -557,7 +564,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cái thứ bảy. Mười một năm, nó chờ Trụ phục một cú té.",
+     "text": "Cái thứ bảy. Mười một năm, nó chờ Trụ phục một người.",
      "x": 50,
      "y": 97
     }
@@ -610,7 +617,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, scenery, very wide shot, from below, evening, one gigantic white cloud slowly bends down over the green hills like an old giant bowing his head, golden light.",
+   "action_en": "no humans, scenery, very wide shot, from below, evening, one gigantic white cloud shaped like a kind old giant with a round head, closed eyes and wide shoulders bows down over the green hills, golden light.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -962,7 +969,16 @@
    "action_en": "1boy, solo, standing up barefoot on a white cloud, from below, full body, first stars, evening light, detailed background. The man: {tru.ca}, long hair in the wind, peaceful face.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "ly",
+     "type": "say",
+     "text": "Nghe hông? Thầy thấy đó.",
+     "x": 50,
+     "y": 94,
+     "off": true
+    }
+   ],
    "sfx": [
     {
      "text": "LENG KENG",

@@ -671,7 +671,7 @@
     {
      "who": "mam",
      "type": "say",
-     "text": "Ba nói cú té đẹp nhất đời là của người thua ba.",
+     "text": "Ba nói cú té đẹp nhất đời là của một người đánh với ba.",
      "x": 50,
      "y": 8
     }
@@ -711,7 +711,7 @@
     {
      "who": "mam",
      "type": "say",
-     "text": "Ba nói để người ta tự kể. Rồi ba cười.",
+     "text": "Không nói. Hồi đó ba kể, ai cũng kêu ba xạo.",
      "x": 50,
      "y": 92,
      "off": true
@@ -857,7 +857,7 @@
     {
      "who": "mam",
      "type": "say",
-     "text": "Tui cho mượn thôi nha.",
+     "text": "Anh là Trụ hả? …Ba tui dặn, anh thì cho mượn.",
      "x": 50,
      "y": 8,
      "off": true
@@ -865,7 +865,7 @@
     {
      "who": "mam",
      "type": "say",
-     "text": "Bữa Hội tui lên lấy lại.",
+     "text": "Bữa Hội tui lên lấy lại!",
      "x": 50,
      "y": 92,
      "off": true
@@ -917,6 +917,47 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
+   "cast": [
+    {
+     "id": "tru",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, from front, upper body, evening, orange sky background. The man: {tru.nua}, studying the viewer carefully, eyes narrowed.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "tru",
+     "type": "say",
+     "text": "Ba cái chuông của ta kêu vì mày. Mày đánh kiểu gì?",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "ly",
+     "type": "say",
+     "text": "Đánh đâu. Tui té không à.",
+     "x": 50,
+     "y": 92,
+     "off": true
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "29",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p30",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
    "cast": [],
    "action_en": "no humans, wide shot, evening, long stone stairs above the market, orange sky, sea of clouds. Two small figures sit far apart on the same step, one straight, one slouching.",
    "background_en": "",
@@ -942,12 +983,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "29",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p30",
+   "id": "ch05-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -982,12 +1023,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "30",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p31",
+   "id": "ch05-p32",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1015,12 +1056,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "31",
+   "image": "32",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p32",
+   "id": "ch05-p33",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1048,12 +1089,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "32",
+   "image": "33",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p33",
+   "id": "ch05-p34",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1083,12 +1124,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "33",
+   "image": "34",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p34",
+   "id": "ch05-p35",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1124,12 +1165,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "34",
+   "image": "35",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p35",
+   "id": "ch05-p36",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1157,12 +1198,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "35",
+   "image": "36",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p36",
+   "id": "ch05-p37",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1190,7 +1231,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "36",
+   "image": "37",
    "inset_portrait": null,
    "group_with": null
   }

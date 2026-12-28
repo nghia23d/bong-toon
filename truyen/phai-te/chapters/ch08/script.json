@@ -168,7 +168,16 @@
    "action_en": "hands focus, extreme close-up, from front, sunset. One finger of a pale hand strikes straight toward the viewer, shock wave ring.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tru",
+     "type": "say",
+     "text": "Chuyện hôm đó, cấm nhắc.",
+     "x": 50,
+     "y": 8,
+     "off": true
+    }
+   ],
    "sfx": [
     {
      "text": "CỐC!",
@@ -198,7 +207,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, dynamic, sliding on his back on a stone floor, from side, full body, sunset, detailed background. The boy: {ly.ca}, arms open, dust line. In the foreground, at the edge of the frame, the outstretched arm of a man in a long dark sleeve points one finger at him.",
+   "action_en": "2boys, wide shot, from side, full body, dynamic, sunset, huge round stone platform, detailed background. On the left a tall man with very long straight black hair in a long dark robe stands still with one arm stretched out, pointing one finger. On the right a slim boy in a loose cream shirt slides away on his back in a long line of dust.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -231,7 +240,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, dynamic, bouncing in the air, from below, full body, sunset, orange sky background. The boy: {ly.ca}, curled up like a ball, calm.",
+   "action_en": "1boy, solo, dynamic, bouncing in the air, from below, full body, sunset, orange sky background. The boy: {ly.ca}, curled up like a ball, calm. Far below him a tall man with long black hair in a dark robe stands on the platform and looks up.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -273,39 +282,6 @@
    "shot": "",
    "cast": [
     {
-     "id": "ly",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "1boy, solo, dynamic, hanging upside down on a flag pole, full body, sunset, detailed background. The boy: {ly.ca}, legs around a pole, colorful flags.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Lần thứ sáu: Té Phơi Đồ.",
-     "x": 50,
-     "y": 2
-    }
-   ],
-   "sfx": [],
-   "gap_after": "short",
-   "reuse": null,
-   "image": "08",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch08-p09",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [
-    {
      "id": "ghi",
      "version": "default",
      "position": "fg",
@@ -324,17 +300,17 @@
      "y": 8
     },
     {
-     "who": "ly",
+     "who": "chao",
      "type": "say",
-     "text": "Khỏi! Dưới sân la, ổng tưởng người ta cười.",
+     "text": "Đừng! Dưới sân la, nó tưởng người ta cười nữa.",
      "x": 50,
      "y": 82,
      "off": true
     },
     {
-     "who": "chao",
+     "who": "cai",
      "type": "say",
-     "text": "Nó có né đâu. Nó canh lúc mở miệng.",
+     "text": "Mà thằng nhỏ có né đâu. Nó canh lúc mở miệng.",
      "x": 50,
      "y": 95,
      "off": true
@@ -343,12 +319,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "09",
+   "image": "08",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p10",
+   "id": "ch08-p09",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -384,12 +360,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "10",
+   "image": "09",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p11",
+   "id": "ch08-p10",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -425,12 +401,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "11",
+   "image": "10",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p12",
+   "id": "ch08-p11",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -458,12 +434,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "12",
+   "image": "11",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p13",
+   "id": "ch08-p12",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -493,12 +469,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "13",
+   "image": "12",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p14",
+   "id": "ch08-p13",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -519,12 +495,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "14",
+   "image": "13",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p15",
+   "id": "ch08-p14",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -544,7 +520,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười. Té Suýt Hết Đường Té.",
+     "text": "Lần thứ mười: Té Suýt Rớt Khỏi Đài.",
      "x": 50,
      "y": 2
     }
@@ -552,12 +528,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "15",
+   "image": "14",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p16",
+   "id": "ch08-p15",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -593,12 +569,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "16",
+   "image": "15",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p17",
+   "id": "ch08-p16",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -634,12 +610,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "17",
+   "image": "16",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p18",
+   "id": "ch08-p17",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -667,12 +643,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "18",
+   "image": "17",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p19",
+   "id": "ch08-p18",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -694,12 +670,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "19",
+   "image": "18",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p20",
+   "id": "ch08-p19",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -727,12 +703,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "20",
+   "image": "19",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p21",
+   "id": "ch08-p20",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -752,7 +728,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười ba.",
+     "text": "Lần thứ mười ba.",
      "x": 50,
      "y": 2
     },
@@ -767,12 +743,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "21",
+   "image": "20",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p22",
+   "id": "ch08-p21",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -800,12 +776,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "22",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p23",
+   "id": "ch08-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -841,12 +817,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "23",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p24",
+   "id": "ch08-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -882,12 +858,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "24",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p25",
+   "id": "ch08-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -910,17 +886,24 @@
      "text": "Im.",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "tru",
+     "type": "inner",
+     "text": "Chuông kêu… cho nó. Không phải cho ta.",
+     "x": 50,
+     "y": 92
     }
    ],
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "25",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p26",
+   "id": "ch08-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -956,12 +939,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "26",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p27",
+   "id": "ch08-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -981,7 +964,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười bảy.",
+     "text": "Lần thứ mười bảy.",
      "x": 50,
      "y": 2
     },
@@ -996,12 +979,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "27",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p28",
+   "id": "ch08-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1029,12 +1012,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "28",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p29",
+   "id": "ch08-p28",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1070,12 +1053,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "29",
+   "image": "28",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p30",
+   "id": "ch08-p29",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1113,12 +1096,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "30",
+   "image": "29",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p31",
+   "id": "ch08-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1146,12 +1129,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "31",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p32",
+   "id": "ch08-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1171,7 +1154,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hai mươi.",
+     "text": "Lần thứ hai mươi.",
      "x": 50,
      "y": 2
     },
@@ -1186,12 +1169,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "32",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p33",
+   "id": "ch08-p32",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1211,7 +1194,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cú thứ hai mươi mốt.",
+     "text": "Lần thứ hai mươi mốt.",
      "x": 50,
      "y": 2
     }
@@ -1219,12 +1202,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "33",
+   "image": "32",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p34",
+   "id": "ch08-p33",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1245,12 +1228,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "34",
+   "image": "33",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p35",
+   "id": "ch08-p34",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1278,12 +1261,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "35",
+   "image": "34",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p36",
+   "id": "ch08-p35",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1305,12 +1288,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "36",
+   "image": "35",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p37",
+   "id": "ch08-p36",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1338,12 +1321,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "37",
+   "image": "36",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p38",
+   "id": "ch08-p37",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1371,12 +1354,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "38",
+   "image": "37",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p39",
+   "id": "ch08-p38",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1396,12 +1379,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "39",
+   "image": "38",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p40",
+   "id": "ch08-p39",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1421,7 +1404,7 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Trời ơi. Vậy mà tui tưởng nó hư.",
+     "text": "Trời ơi. Vậy là… lần nào thầy cũng phục tui hả?",
      "x": 50,
      "y": 8
     }
@@ -1429,12 +1412,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "40",
+   "image": "39",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p41",
+   "id": "ch08-p40",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1470,12 +1453,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "41",
+   "image": "40",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p42",
+   "id": "ch08-p41",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1503,12 +1486,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "42",
+   "image": "41",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p43",
+   "id": "ch08-p42",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1529,7 +1512,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "43",
+   "image": "42",
    "inset_portrait": null,
    "group_with": null
   }
