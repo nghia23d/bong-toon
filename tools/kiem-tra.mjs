@@ -1,6 +1,6 @@
 // Kiểm tra nhất quán chữ trước khi build/deploy. Chạy: node tools/kiem-tra.mjs  (lỗi thì thoát mã 1)
 // 1) từ cấm trong glossary._cam ở lời thoại + src/data/<truyện>.json · 2) người nói có trong characters/ hoặc danh sách vai phụ
-// 3) bong bóng ≤ 20 chữ, khung ≤ 3 bong bóng · 4) cast trên web (src/data/<slug>.json) có characters/<id>/bible.json
+// 3) bong bóng ≤ 20 chữ, khung ≤ 3 bong bóng · 4) cast trên web (src/data/<slug>.json) có characters/<id>/bible.json và chân dung nv/<id>.webp
 // 5) script.json đúng khuôn (sửa bằng Pages CMS có thể làm hỏng: thiếu mảng, reuse rỗng, loại bong bóng lạ)
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 const loi = [], CAMS = {};
@@ -43,6 +43,7 @@ for (const f of readdirSync('src/data').filter((f) => f.endsWith('.json') && f !
   const t = readFileSync(`src/data/${f}`, 'utf8'), d = JSON.parse(t); CAMS[d.slug]?.(`src/data/${f}`, t);
   const ids = (d.cast || []).map((c) => c.id);
   for (const id of ids) if (!NV_ALL.has(id)) loi.push(`src/data/${f}: CAST "${id}" không có characters/${id}/bible.json`);
+  if (!d.draft) for (const id of ids) if (!existsSync(`public/truyen/${d.slug}/nv/${id}.webp`)) loi.push(`src/data/${f}: "${id}" thiếu chân dung nv/${id}.webp, hồ sơ nhân vật sẽ hiện chữ cái (cắt bằng cat-chan-dung.py rồi chạy nen-anh.mjs)`);
 }
 console.log(loi.length ? loi.join('\n') + `\n✗ ${loi.length} lỗi nhất quán` : '✓ chữ nhất quán');
 process.exit(loi.length ? 1 : 0);
