@@ -324,7 +324,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Vải không còn ở với ai, kêu tên ai cũng im.",
+     "text": "Vải bay tứ tán. Kêu ai thì gió cũng nổi tuốt trên trời, không xuống tới bè.",
      "x": 50,
      "y": 2
     }
@@ -665,7 +665,7 @@
      "expression": ""
     }
    ],
-   "action_en": "no humans, dynamic, day, sky and sea background. A broken wooden mast is sewn together with a shining silver thread and stands up again, two halves of a raft are pulled together by silver stitches.",
+   "action_en": "no humans, dynamic, day, sky and sea background. A broken wooden mast is sewn together with a shining silver thread and stands up again on a small raft, silver stitches.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -823,7 +823,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Buồm của họ vá bằng vải của nhau. Họ kêu tên nhau.",
+     "text": "Thấy trăm tàu Hãng kéo đi, cả cảng đi theo. Buồm vá bằng vải của nhau, họ kêu tên nhau.",
      "x": 50,
      "y": 2
     }
@@ -979,10 +979,19 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, wide shot, day, turquoise sea. One hundred huge white sails hang down empty one after another, turning pale grey, silence.",
+   "action_en": "no humans, wide shot, day, turquoise sea. One hundred huge white sails hang down empty one after another, silence, one ash grey cloth patch on the corner of the nearest sail.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "linh",
+     "type": "say",
+     "text": "Buồm… tắt hết rồi…",
+     "x": 50,
+     "y": 92,
+     "off": true
+    }
+   ],
    "sfx": [
     {
      "text": "IM",
@@ -1152,7 +1161,16 @@
    "action_en": "no humans, wide shot, day, calm turquoise sea. The last white mast slowly sinks into the water, bubbles, one white glove floats.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "beo",
+     "type": "yell",
+     "text": "ÔNG LỤA!",
+     "x": 50,
+     "y": 92,
+     "off": true
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
