@@ -8,7 +8,7 @@ Làm TRƯỚC khi viết lời tả tranh. Chủ web yêu cầu (28/12/2026): nh
 | --- | --- | --- | --- |
 | Chạy Trước Biển | gọn, tô phẳng, nhiều đêm | kem, cam đất, xanh đêm biển | áo rộng, ủng, khăn quàng bay |
 | Kẻ Mượn Bóng | viền đậm, tô mảng phẳng | đỏ son, mực đen, vàng nắng chiều | áo khoác mở, quấn chân, tóc xù |
-| Sói Không Thất Hứa | mảnh, chuyển màu mềm | trắng tuyết, xanh băng, một chấm đỏ sẫm | lông thú, chần bông, nhiều lớp, thắt dây |
+| Sói Không Thất Hứa | mực mảnh, bóng xám loãng, nền gần như không màu (thẻ `spot color`) | xám tuyết, đỏ sẫm, vàng bùa | lông thú, chần bông, nhiều lớp, thắt dây |
 | Hải Tặc Đi Xin | dày, tròn, màu phẳng tươi | xanh ngọc, vàng nắng, san hô | vải vá, tay xắn, chân đất, đồ quá khổ |
 | Truyện bạn có món đồ lạ | sách tranh, nét tròn đều | kem, bạc hà, hồng đào | học sinh, đầu tròn, đồ đơn giản |
 | Truyện săn báu vật, võ | nét gắt kiểu thập niên 90 | cam đất, xanh lục, trời vàng | đồ tập, băng tay, giày vải |
@@ -28,7 +28,7 @@ Truyện mới thêm một dòng ở đây trước khi vẽ. Trùng hai trong b
 
 ## Thử
 
-Bốn kiểu nét × hai nhân vật chính, cả người, cùng một cảnh nền, cùng hạt giống. Xếp cạnh một khung của truyện gần nhất. Chọn kiểu đẹp và khác nhất, chép vào `world.json → anime.dau/dem/trong`, gửi chủ web xem.
+Bốn kiểu nét × hai nhân vật chính, cả người, cùng một cảnh nền, cùng hạt giống. Xếp cạnh một khung của truyện gần nhất. Thẻ nhẹ (watercolor, storybook) gần như không đổi được nét; thẻ đổi hẳn là `spot color`, `limited palette`, `traditional media`, `thick outlines`. Chọn kiểu đẹp và khác nhất, chép vào `world.json → anime.dau/dem/trong`, gửi chủ web xem.
 
 ## Học gì từ bộ truyện gợi cảm hứng (tra mạng 28/12/2026)
 
