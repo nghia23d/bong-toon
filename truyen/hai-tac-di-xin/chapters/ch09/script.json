@@ -22,12 +22,11 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "lua",
-     "type": "say",
-     "text": "Hô đi.",
+     "who": "",
+     "type": "narr",
+     "text": "Hai đứa tuột xuống tới bè thì hết đường chạy.",
      "x": 50,
-     "y": 8,
-     "off": true
+     "y": 2
     },
     {
      "who": "linh",
@@ -325,7 +324,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Vải bay khỏi tay rồi, kêu tên ai cũng im.",
+     "text": "Vải không còn ở với ai, kêu tên ai cũng im.",
      "x": 50,
      "y": 2
     }
@@ -696,7 +695,16 @@
    "action_en": "no humans, from below, day, bright sky, sun light. A big {@co} with a navy blue cloth behind all the pieces flies proudly on a wooden mast, silver stitches, one empty hole with a curved edge shows the navy blue cloth.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "beo",
+     "type": "yell",
+     "text": "CHỈỈỈ! Áo ông đỡ hết cả lá cờ kìa!",
+     "x": 50,
+     "y": 92,
+     "off": true
+    }
+   ],
    "sfx": [
     {
      "text": "PHẦN PHẬT",

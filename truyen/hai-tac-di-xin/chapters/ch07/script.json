@@ -696,16 +696,17 @@
    "action_en": "no humans, night, moonlight, dark water. A chubby white pelican with a wooden clothespin on its bill swells up round like a balloon and floats a little above a raft.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
-   "sfx": [
+   "dialogue": [
     {
-     "text": "…",
-     "size": "M",
+     "who": "chi",
+     "type": "inner",
+     "text": "Nó nuốt ngược cục nấc vô rồi.",
      "x": 50,
-     "y": 20,
-     "rotate": -8
+     "y": 92,
+     "off": true
     }
    ],
+   "sfx": [],
    "gap_after": "mid",
    "reuse": null,
    "image": "20",
@@ -889,7 +890,16 @@
    "action_en": "no humans, close-up, dawn, {@bun}. A chubby white pelican spits out one wet thick ivory book onto a wooden table, funny disgusted face.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "chi",
+     "type": "say",
+     "text": "Cuốn sổ tên của Hãng!",
+     "x": 50,
+     "y": 92,
+     "off": true
+    }
+   ],
    "sfx": [
     {
      "text": "ỌE",
@@ -959,7 +969,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Cái buồm tui thuê mấy năm nay… là áo tui hả?",
+     "text": "Hèn chi lính hô hoài! Tui cứ tưởng trùng tên!",
      "x": 50,
      "y": 88
     }
