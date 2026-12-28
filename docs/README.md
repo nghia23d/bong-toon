@@ -45,6 +45,7 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 | Ngày Mai Có Án | `docs/truyen/ngay-mai-co-an.md` | Codex, đang vẽ | chương 1 (28/12/2026) |
 | Kẻ Mượn Bóng | `docs/truyen/ke-muon-bong.md` | máy Mac (Anima), đang vẽ | chưa đăng |
 | Sói Không Thất Hứa | `docs/truyen/soi-khong-that-hua.md` | máy Mac (Anima), chờ vẽ | chưa đăng |
+| Hải Tặc Đi Xin | `docs/truyen/hai-tac-di-xin.md` | máy Mac (Anima), đang chấm kịch bản | chưa đăng |
 
 Số khung còn thiếu của mọi truyện: `node tools/ve-anh/con-thieu.mjs`. Đừng chép số này vào tài liệu.
 
