@@ -18,6 +18,20 @@
 7. Đặt bong bóng: `python3 $X/dat.py 3 <<< "05.1 70 12"` (khung.số bong bóng, x, y, chỗ đặt thân nếu lệch).
 8. `$PY $X/gom.py <id>` cho từng nhân vật có trong chương, soi áo, tóc, giày; sau đó `$PY $X/soat-mach.py 3` rồi giao agent soát mạch (`5-cham-diem.md`, mục SOÁT MẠCH), sửa xong mới qua bước chấm: `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs 3` và `cham-anh.mjs 3`, xem hai tờ `to-1.jpg`, `to-2.jpg`, rồi mới giao người lạ chấm (`$X/cham-doc.js`, `args: {goc, ch:[3], doc:2, tranh:1}`). Ghi điểm vào `logs/cham-<slug>/diem.md`.
 
+## Rút ra từ Kẻ Mượn Bóng (28/12/2026), truyện mới làm theo ngay từ đầu
+
+Nét chủ web khen là nét của truyện này: chép nguyên ba dòng `dau`, `dem`, `trong` trong `truyen/ke-muon-bong/world.json`, chỉ đổi đoạn nền trời.
+
+1. **Một khung một người** là chắc nhất. Người thứ hai thì để lời ở ngoài khung (`off`) hoặc chỉ ló một bàn tay.
+2. Áo quần gọi bằng thẻ `{x.nua}` (nửa người), `{x.ca}` (cả người), đừng viết tắt "red jacket": khung **nhìn từ sau lưng** mà tả áo ngắn là máy đổi áo.
+3. Mặt sáng: viết `soft even light on face`. Viết `warm orange light on her face` là mặt chia hai màu, da cam.
+4. Đêm phải nằm ở **câu đầu** (`night, dark blue sky`), vì thẻ nét chọn theo câu đầu. Câu đầu cũng phải có nền, thiếu là trắng trơn.
+5. Đừng ghi `comic`, `manga`: mắt thành hai chấm. Muốn hài thì tả mặt: `sweatdrop, puffed cheeks`.
+6. Mỗi truyện một thư mục ảnh nháp: đặt `"thu": "<tên ngắn>/"` trong `world.json → anime`, không thì `ch01` của hai truyện đè lên nhau.
+7. `ra-hang.py 1 03=9,10`: số khung phải đủ hai chữ số, `3=9,10` bị bỏ qua mà không báo.
+8. Đồ vật, vai phụ lặp lại từ hai khung trở lên thì đưa vào `anime.vat` và gọi `{@ten}`, để khung nào cũng tả y một câu.
+9. Nhân vật cắt nền cho banner: `tools/ve-anh/xuong/cat-nen-muc.py`, vẽ trên nền trơn sáng, `full head in frame, wide empty space above the head`.
+
 ## In thêm bằng tính toán
 
 Máy vẽ ra chiếc giày thật, chữ X nổi, mặt đồng hồ có số lạ. Vẽ khung chừa chỗ trống rồi in vào:
