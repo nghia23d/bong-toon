@@ -109,7 +109,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Hồi hôm tui rút tay sớm quá. Giữ lâu chút coi.",
+     "text": "Hồi hôm tui coi có khúc cuối. Đè lâu, nó chiếu lại từ đầu.",
      "x": 50,
      "y": 8,
      "off": true
@@ -324,7 +324,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Bà Út đó. Giờ còn khoẻ re, bán bánh bèo ngoài chợ.",
+     "text": "Đứa nhỏ đó là bà Út bánh bèo ngoài chợ. Giờ còn khoẻ re.",
      "x": 50,
      "y": 8
     },
@@ -695,7 +695,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Buông ra là Lạc về kho. Mà tui không muốn buông.",
+     "text": "Buông ra là tủ khoá cả năm. Tui không muốn buông.",
      "x": 50,
      "y": 8
     },
@@ -865,14 +865,14 @@
     {
      "who": "mit",
      "type": "say",
-     "text": "Anh Lạc về rồi hả? Vậy là tìm ông không được hả anh Hai?",
+     "text": "Anh Lạc trả tiền em hả? Ảnh kiếm hết sức rồi ha, anh Hai.",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "Không. Mà anh có đem về cái này.",
+     "text": "Ừ. Mà anh có đem về cái này.",
      "x": 50,
      "y": 92,
      "off": true
@@ -1036,7 +1036,7 @@
     {
      "who": "banoi",
      "type": "say",
-     "text": "Cả đời ổng có kêu ai là Tròn đâu. Có mình con.",
+     "text": "Tròn là cái ổng thương nhất hồi nhỏ. Quên hết tên rồi, ổng lấy tên đó kêu con.",
      "x": 50,
      "y": 8
     }
@@ -1192,7 +1192,15 @@
    "action_en": "no humans, from below, {@kho}. One wooden shelf rises higher than all the others, up to the ceiling, warm golden light on the top, a thin red string hangs down.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ngày nào cũng có người tìm.",
+     "x": 50,
+     "y": 96
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,

@@ -561,7 +561,15 @@
      "type": "yell",
      "text": "Dép tui! Mất từ hồi đám cưới!",
      "x": 50,
-     "y": 8
+     "y": 6
+    },
+    {
+     "who": "nho",
+     "type": "say",
+     "text": "Bà Út bánh bèo kìa! Bà đó là em ruột ông nội tui.",
+     "x": 50,
+     "y": 94,
+     "off": true
     }
    ],
    "sfx": [
@@ -679,7 +687,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, jumping, dynamic, from above, sunset, market street background. The boy: {nho.ca}, jumping up and catching a thin red string with one hand, shocked eyes.",
+   "action_en": "1boy, solo, jumping, dynamic, from above, sunset, market street background. The boy: {nho.ca}, jumping up and catching a thin red string that hangs down from two floating rubber boots above him, shocked eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -786,7 +794,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Hũ cúp điện!",
+     "text": "Chết! Lỡ mở cái hũ cúp điện!",
      "x": 50,
      "y": 8,
      "off": true
@@ -922,14 +930,14 @@
     {
      "who": "thukho",
      "type": "say",
-     "text": "Được tìm lâu quá thì đồ mọc chân, đi tìm lại. Nó ở kệ cao nhất sáu chục năm.",
+     "text": "Được tìm lâu quá, đồ mọc chân, tự đi tìm chủ. Thằng Lạc ở kệ cao nhất, sáu chục năm.",
      "x": 50,
      "y": 8
     },
     {
      "who": "thukho",
      "type": "say",
-     "text": "Trong kho thì không già. Ở ngoài này lâu, nó nhỏ dần tới lúc không còn gì.",
+     "text": "Trong kho thì không sao. Ở ngoài này lâu, nó nhỏ dần tới lúc không còn gì.",
      "x": 50,
      "y": 90
     }
@@ -958,7 +966,16 @@
    "action_en": "1boy, solo, close-up, night, cold flashlight light. The boy: {nho.nua}, shocked, lips trembling, unable to speak.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "thukho",
+     "type": "say",
+     "text": "Chủ nó là ai thì tôi chịu. Thẻ nhoè rồi.",
+     "x": 50,
+     "y": 8,
+     "off": true
+    }
+   ],
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
@@ -980,9 +997,16 @@
     {
      "who": "thukho",
      "type": "say",
+     "text": "Nó về kho luôn thì tủ khoá tới mùa mưa năm sau.",
+     "x": 50,
+     "y": 6
+    },
+    {
+     "who": "thukho",
+     "type": "say",
      "text": "Nội quy cấm tôi nói với nó. Không cấm cậu.",
      "x": 50,
-     "y": 8
+     "y": 20
     },
     {
      "who": "thukho",
