@@ -63,3 +63,11 @@ Từng chương, vòng 6 (Logic / Dễ hiểu / Thoại / Cảm xúc / Nhịp / 
 | 10 | 8,1 | 8,4 | 9,0 | 9,4 | 8,3 | 9,0 |
 
 Sau vòng 6 vá thêm 18 chỗ (đủ 11 lỗi logic người chấm nêu), chưa chấm lại. Từ đây khoá bản chữ, chỉ chấm lại khi đã có tranh.
+
+## Chấm có tranh
+
+| Chương | Vòng | Dễ hiểu | Thoại | Tranh | Muốn đọc sau | Nhất quán | Tranh (người chấm tranh) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 8 | 8,5 | 6,5 | 8,5 | 8,3 | 7,8 |
+
+Vòng 1: áo Mun đổi ở khung 20, 25; bong bóng gắn nhầm người 13, 21, 24; ngón tay 26. Vẽ lại 12 khung.

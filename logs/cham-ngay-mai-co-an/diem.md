@@ -47,3 +47,16 @@ Sau vòng 5 vá thêm 9 chỗ bằng lời (chưa chấm lại).
 | 2 (vẽ lại 5 khung) | 8 | 8 | 8 | 8,5 | 9,05 | 8,87 |
 
 Sau vòng 2 sửa thêm năm câu người đọc thấy vướng (con Loa học câu nào, lớp giấy trong, tháo chỉ, hai cặp y vậy, dặn bác Bách) và in chữ lên cuống phiếu; chưa chấm lại. Còn nợ: khung 02 gậy đầu tròn, khung 03–04 cán cong.
+
+## Chương 2 đến 6, chấm có tranh, 28/12
+
+| Chương | Vòng | Dễ hiểu | Thoại | Tranh | Muốn đọc sau | Nhất quán | Tranh (người chấm tranh) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 | 1 | 7,5 | 8 | 8 | 8,5 | 9,3 | 8,9 |
+| 2 | 2 | 7,5 | 8,5 | 7,5 | 8,5 |  |  |
+| 3 | 1 | 6,5 | 7 | 6,5 | 8 | 9,0 | 8,3 |
+| 4 | 1 | 6,5 | 7,5 | 7,5 | 8 | 8,3 | 8,1 |
+| 5 | 1 | 6,5 | 8 | 7 | 8 | 8,3 | 7,9 |
+| 6 | 1 | 6,5 | 7,5 | 7,5 | 8 | 9,3 | 8,7 |
+
+Chưa chương nào trong năm chương này đăng. Lời thoại đã sửa cho dễ hiểu, chờ Codex vẽ lại các khung yếu rồi chấm vòng sau.
