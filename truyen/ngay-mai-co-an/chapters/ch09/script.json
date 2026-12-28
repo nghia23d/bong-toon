@@ -94,7 +94,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Tên người mất, ai mượn cũng được. Còn anh Khải thì chưa tỉnh.",
+     "text": "Tên người mất, ai mượn chẳng được. Mà anh Khải thì chưa tỉnh để làm chứng.",
      "x": 46,
      "y": 92
     }
@@ -127,14 +127,14 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Dây điện thoại cũ. Từ kho nhà hát tới buồng sau quầy anh.",
+     "text": "Đường dây điện thoại cũ này nối kho nhà hát với buồng sau quầy anh.",
      "x": 50,
      "y": 7
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Người ở ga ai cũng xài được. Loa thì rè, không ai dám chắc giọng.",
+     "text": "Buồng đó người ở ga ai cũng vô được. Loa lại rè, khó nhận ra giọng.",
      "x": 50,
      "y": 90
     }
@@ -262,7 +262,7 @@
    "mood": "A",
    "place": "buong-sau",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
-   "shot": "close-up, he holds his breath",
+   "shot": "close-up from above, looking down into the open drawer",
    "group_with": null,
    "cast": [
     {
@@ -272,21 +272,21 @@
      "expression": "only his bare hand visible"
     }
    ],
-   "action_en": "AN's bare hand hovers over the glove-shaped clean outline in the dust without touching it; his hand is bigger than the shape",
-   "background_en": "dark wood",
+   "action_en": "AN's bare hand (sleeve of his dark teal uniform and white cuff, coming from the upper RIGHT) hovers just above the glove-shaped clean mark in the dust on the BOTTOM of the same open wooden drawer as in the reference scene picture; the mark is the outline of one small glove, a little shorter than his own hand; the wooden sides of the drawer and its front with the brass handle are clearly visible around the mark",
+   "background_en": "inside of the open dark walnut drawer, grey dust, one soft beam of lamp light; no table top, no lamp in the picture",
    "technique": null,
    "dialogue": [
     {
      "who": "an",
      "type": "inner",
-     "text": "Nhỏ bằng tay chị.",
+     "text": "Nhỏ bằng tay chị. Ông mang nó theo người rồi.",
      "x": 50,
      "y": 8
     },
     {
      "who": "an",
      "type": "inner",
-     "text": "Ông mang nó theo người rồi.",
+     "text": "Có lục ra, ông nói lượm được là xong. Phải để ông tự kể.",
      "x": 50,
      "y": 91
     }
@@ -295,7 +295,10 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "07"
+   "image": "07",
+   "mau": [
+    "ch09/out/06.png"
+   ]
   },
   {
    "id": "ch09-p08",
@@ -332,16 +335,18 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Lục ra găng, ông nói lượm được là xong. Phải để ông tự kể. Có công an, ông không kể.",
-     "x": 68,
-     "y": 18
+     "text": "Ông thuộc từng góc ga. Thấy có người nấp là ông không nói gì đâu.",
+     "x": 80,
+     "y": 77,
+     "than": 64
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Chỉ có một chỗ ông không nhìn vô được.",
-     "x": 68,
-     "y": 90
+     "text": "Chỉ có ngồi trên tàu là ông không thấy.",
+     "x": 80,
+     "y": 92,
+     "than": 64
     }
    ],
    "sfx": [],
@@ -378,7 +383,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Mười một giờ bốn mươi có chuyến chạy suốt.",
+     "text": "Mười một giờ bốn mươi có chuyến tàu chạy suốt.",
      "x": 46,
      "y": 7
     },
@@ -392,7 +397,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Tối nay thì có.",
+     "text": "Cô ngồi trên đó. Tối nay bắt nó dừng.",
      "x": 40,
      "y": 93
     }
@@ -431,14 +436,14 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Dù thất lạc. Trả rồi đó.",
+     "text": "Cây dù mượn bữa trước, tôi trả nè.",
      "x": 30,
      "y": 8
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Mai tôi tới ký tên. Anh phải ngồi đây.",
+     "text": "Còn chữ ký thì mai tôi tới ký. Anh phải ngồi đây đó.",
      "x": 30,
      "y": 90
     }
@@ -556,15 +561,26 @@
      "expression": "sitting on the RIGHT, cap off"
     }
    ],
-   "action_en": "the two sit opposite each other at the round tea table under the green lamp, two cups, steam between them, the rain window behind; neither drinks",
+   "action_en": "exactly the same picture as the reference scene picture (same small room, same two rattan chairs, same tea table, same clothes, same poses), only one thing changes: THO wears his dark teal station master cap with the round gold badge",
    "background_en": "a small warm back room: round tea table with a white porcelain tea set and two cane chairs in the middle, an old black wall telephone on the LEFT wall, a tall dark cabinet of drawers on the RIGHT whose lowest wide drawer has a brass keyhole, one green-shaded ceiling lamp, a coat stand",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "say",
+     "text": "Năm năm rồi, ông chưa kể con nghe về con gái ông.",
+     "x": 30,
+     "y": 8
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "13"
+   "image": "13",
+   "mau": [
+    "ch09/out/13.cu.png"
+   ]
   },
   {
    "id": "ch09-p14",
@@ -588,7 +604,7 @@
     {
      "who": "tho",
      "type": "say",
-     "text": "Mười hai năm rồi. Con gái ông hồi đó cỡ tuổi con. Nó đang lội bộ qua đường thôi.",
+     "text": "Nó mất mười hai năm rồi, hồi đó cỡ tuổi con. Nó chỉ lội bộ qua đường thôi.",
      "x": 50,
      "y": 7
     },
@@ -696,18 +712,19 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "an",
-     "type": "say",
-     "text": "Mắt xích này khác màu.",
-     "x": 30,
-     "y": 7
-    },
-    {
      "who": "tho",
      "type": "say",
-     "text": "Đứt một lần. Lâu rồi con.",
-     "x": 70,
-     "y": 91
+     "text": "Nhẹ tay nghe con. Sợi dây này đứt một lần rồi.",
+     "x": 22,
+     "y": 7,
+     "than": 40
+    },
+    {
+     "who": "an",
+     "type": "say",
+     "text": "Dạ. Mắt xích thay vô khác màu ha ông.",
+     "x": 60,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -765,7 +782,15 @@
    "action_en": "under a soft cleaning cloth AN's fingertips turn the small crown of the gold pocket watch by the smallest bit; the watch is seen from its plain golden back",
    "background_en": "dark table",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Lùi lại bốn phút. Về đúng giờ.",
+     "x": 50,
+     "y": 91
+    }
+   ],
    "sfx": [
     {
      "text": "TÍCH",
@@ -881,7 +906,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Ông giữ thang chắc lắm. Hồi nào tới giờ vẫn vậy.",
+     "text": "Năm năm nay, lần nào ông cũng giữ thang thiệt chắc cho mình.",
      "x": 50,
      "y": 7
     }
@@ -910,10 +935,10 @@
      "id": "an",
      "version": "default",
      "position": "mg",
-     "expression": "folding the ladder behind him, not looking"
+     "expression": "one gloved hand resting on a rung of the long wooden ladder, eyes turned up, not smiling"
     }
    ],
-   "action_en": "THO holds the open gold pocket watch in his palm on the LEFT and looks up at the big clock; AN behind him on the RIGHT",
+   "action_en": "the same picture as the first reference scene picture (same framing, THO on the LEFT holds the open gold pocket watch in his palm and looks up, the big round wall clock top LEFT, AN behind him on the RIGHT), only the ladder changes: instead of a folding step ladder it is ONE long straight single wooden ladder like in the second reference scene picture, leaning upward behind AN and leaving the picture at the top; both clock faces are plain with dash marks",
    "background_en": "dark vaulted hall",
    "technique": null,
    "dialogue": [
@@ -929,7 +954,11 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "23"
+   "image": "23",
+   "mau": [
+    "ch09/out/23.cu.png",
+    "ch09/out/20.png"
+   ]
   },
   {
    "id": "ch09-p24",
@@ -943,7 +972,7 @@
      "id": "tho",
      "version": "default",
      "position": "fg",
-     "expression": "cap on, coat over his waistcoat, a hand held out"
+     "expression": "cap on, charcoal waistcoat, ivory shirt sleeves, NO coat; a hand held out, gentle"
     },
     {
      "id": "an",
@@ -952,7 +981,7 @@
      "expression": "rising from his chair"
     }
    ],
-   "action_en": "THO stands at the end of the counter, dressed to go out, an unlit lantern in one hand; AN gets up behind the counter, a faint glow of a phone screen shining through the cloth of his chest pocket",
+   "action_en": "the same picture as the first reference scene picture (same framing, same counter, AN rising behind it with a faint glow of a phone in his chest pocket, THO at the end of the counter with one hand held out and a lantern in the other), only THO's clothes change: NO long coat, he wears only his charcoal waistcoat with the gold watch chain, ivory shirt with rolled sleeves and brass-buckled sleeve garters, dark teal tie and dark trousers, exactly as in the second reference scene picture; the lantern in his hand is a small square BRASS lantern with a warm light",
    "background_en": "dark station hall, only the brass lamp is lit",
    "technique": null,
    "dialogue": [
@@ -960,15 +989,27 @@
      "who": "tho",
      "type": "say",
      "text": "Đi dạo với ông một vòng sân ga đi con.",
+     "x": 72,
+     "y": 8,
+     "than": 56
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Trong túi áo An, điện thoại vẫn đang mở cuộc gọi.",
      "x": 50,
-     "y": 8
+     "y": 96
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "24"
+   "image": "24",
+   "mau": [
+    "ch09/out/24.cu.png",
+    "ch10/out/01.png"
+   ]
   },
   {
    "id": "ch09-p25",

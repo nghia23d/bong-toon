@@ -64,7 +64,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Dây trong gói mảnh hơn dây đèn chùm, vậy là của đèn khác. Tôi thấy mà bỏ qua.",
+     "text": "Dây trong gói mảnh hơn dây đèn chùm. Tôi thấy mà bỏ qua, nên anh Khải mới bị thương.",
      "x": 50,
      "y": 7
     },
@@ -189,7 +189,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Anh Khải gửi đồ cho anh. Anh nghỉ thì ai đọc?",
+     "text": "Đồ anh Khải gửi là để cứu người. Anh nghỉ thì ai đọc ra?",
      "x": 66,
      "y": 90
     }
@@ -241,7 +241,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Hồi hôm tôi chỉ lo coi tay anh Khải có đeo đồng hồ không.",
+     "text": "Hồi hôm tôi chỉ coi tay anh Khải. Quên coi tay người khác.",
      "x": 26,
      "y": 9
     },
@@ -275,17 +275,17 @@
    "mood": "A",
    "place": "nha-hat",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
-   "shot": "close-up, the mask of politeness drops",
+   "shot": "close-up, the mask of politeness is gone",
    "group_with": null,
    "cast": [
     {
      "id": "loc",
      "version": "default",
      "position": "fg",
-     "expression": "a thin smile, eyes like glass"
+     "expression": "caught and bitter: NOT smiling, corners of the mouth pulled down, jaw tight, tired cold eyes, one drop of sweat on the temple"
     }
    ],
-   "action_en": "almost the same picture as the reference scene picture: LOC in the middle, seen to the waist, looks straight at us with a thin cold smile, his hands EMPTY and held down behind him; two policemen in dark navy uniforms stand left and right and hold his cream sleeves; the policeman on the RIGHT holds up a small folding knife with beige rope fibres on the blade in his own raised free hand, at the far RIGHT edge beside his own shoulder, far away from LOC's body, like a piece of evidence; NO extra hand from outside the picture, NO blade near LOC's chest",
+   "action_en": "the same picture as the reference scene picture (same framing, same cream suit, same two policemen, same theatre), only two things change: LOC's face is no longer smiling, he is caught, bitter and tense, head slightly lowered; and the small folding knife held up by the policeman on the RIGHT has only three or four thin short BROWN rope fibres stuck on its blade, no golden tuft",
    "background_en": "old small theatre softly out of focus: wine-red velvet curtains, worn red seats",
    "technique": null,
    "dialogue": [
@@ -299,7 +299,7 @@
     {
      "who": "loc",
      "type": "say",
-     "text": "Tôi viết thư cho Hộp thư 44 đăng trên báo. Ít bữa sau, có người gửi cho tôi cái loa.",
+     "text": "Báo rao Hộp thư 44, tôi viết tới đó. Ít bữa sau, có người gửi cho tôi cái loa.",
      "x": 50,
      "y": 84
     },
@@ -363,11 +363,11 @@
     {
      "who": "loc",
      "type": "say",
-     "text": "Tối thứ Năm nó đổi ý, biểu tôi giết thằng Khải.",
-     "x": 70,
+     "text": "Tối thứ Năm cái loa đổi ý, biểu tôi giết thằng Khải.",
+     "x": 78,
      "y": 90,
-     "off": true,
-     "ten": "Lộc"
+     "ten": "Lộc",
+     "than": 66
     }
    ],
    "sfx": [],
@@ -448,14 +448,14 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Anh Khải đứng làm mồi, tính đúng chín giờ mới lùi ra. Ai dè đèn rơi sớm bốn phút.",
+     "text": "Ông Lộc canh theo đồng hồ này. Đèn rơi sớm, anh Khải lùi không kịp.",
      "x": 30,
      "y": 7
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Ba cái đồng hồ do một người chỉnh. Cái nào cũng sớm, như sợ họ trễ.",
+     "text": "Một người chỉnh cả ba. Vặn sớm, như sợ tụi nó làm trễ.",
      "x": 70,
      "y": 90
     }
@@ -557,10 +557,10 @@
      "id": "tho",
      "version": "default",
      "position": "fg",
-     "expression": "only his hands and ivory sleeves visible"
+     "expression": "only his one forearm with ivory rolled sleeve and one hand visible"
     }
    ],
-   "action_en": "THO's steady hands pour a thin perfect stream of golden tea from the white porcelain pot into a cup; not one drop beside it; steam in the lamp light",
+   "action_en": "almost the same picture as the reference scene picture (same porcelain pot and cup with blue leaf pattern and gold rim, same lamp on the RIGHT, same rainy window), but THO has only ONE arm in the picture: one single forearm in an ivory rolled sleeve with a brass-buckled garter comes in from the upper LEFT and its hand holds the handle of the pot and pours a thin stream of golden tea into the cup; NO second hand, NO hand near the cup, nobody touches the cup, the dark counter around the cup and saucer is empty; soft steam in the lamp light",
    "background_en": "dark walnut counter, brass lamp",
    "technique": null,
    "dialogue": [
@@ -576,7 +576,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "13"
+   "image": "13",
+   "mau": [
+    "ch08/out/13.cu.png"
+   ]
   },
   {
    "id": "ch08-p14",
@@ -854,7 +857,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Cả thành phố chỉ có cái này sớm bốn phút. Người chỉnh ba cái kia ở ngay đây.",
+     "text": "Đồng hồ ga cũng sớm đúng bốn phút. Người chỉnh ba cái kia ở ngay đây.",
      "x": 50,
      "y": 90
     }

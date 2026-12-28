@@ -10,7 +10,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "crowd, multiple boys, multiple girls, night, {@san}, warm lantern light. Frightened villagers of different ages in ancient asian linen robes with cloth belts in cream, brown and grey, fair skin hold paper lanterns close to their feet and huddle together, an old woman with a headscarf, a fat man with a mustache, children hiding behind a tall thin man.",
+   "action_en": "1boy, 1girl, old, upper body, night, {@san}, warm lantern light, dark background. A frightened fat old man with short grey hair and a mustache in a cream linen shirt and an open brown linen robe holds up one glowing paper lantern and looks around, scared, wide eyes, sweat, frown. Beside him a frightened old woman with a white headscarf covers her mouth with one hand, wide eyes, sweat.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -125,14 +125,14 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Tối kia cậu mở. Trưa nay cổng mở sẵn, ai vô chẳng được.",
+     "text": "Cậu mở cổng là chuyện hôm kia. Trưa nay cổng mở toang, ai vô chẳng được.",
      "x": 50.0,
      "y": 5.0
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Lỗi đâu phải của cậu mà giành. Tôi đếm loạn hết.",
+     "text": "Lỗi đâu phải của cậu mà giành.",
      "x": 50.0,
      "y": 91.0
     }
@@ -159,7 +159,7 @@
     {
      "who": "hac",
      "type": "narr",
-     "text": "Mẹ tôi. Tám năm nay bà ngồi vậy đó.",
+     "text": "Mẹ tôi. Tám năm trước bị cắt bóng. Bóng giữ hết thương nhớ, mất bóng là quên hết.",
      "x": 50.0,
      "y": 94.0
     }
@@ -186,7 +186,7 @@
     {
      "who": "hac",
      "type": "narr",
-     "text": "Bóng giữ hết buồn vui, thương nhớ của mình. Bị cắt mất là quên hết.",
+     "text": "Tôi vẽ hai mẹ con, đưa mẹ coi. Mẹ hỏi: “Con nhà ai đây?”",
      "x": 50.0,
      "y": 2.0
     }
@@ -236,7 +236,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Tôi học võ để bắt hắn. Chỉ vậy thôi.",
+     "text": "Tôi học võ chỉ để bắt hắn.",
      "x": 50.0,
      "y": 93.0
     }
@@ -259,7 +259,15 @@
    "action_en": "no humans, scenery, night, very dark, moonlight, empty village street, thick low mist, old wooden houses with dark windows. All the paper lanterns along the street are unlit, grey and dark, thin smoke rises from them. Only one tiny lantern still glows orange very far away at the end of the street.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cả dãy đèn lồng tắt cùng lúc.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "PHỤT",
@@ -273,8 +281,7 @@
    "reuse": null,
    "image": "08",
    "inset_portrait": null,
-   "group_with": null,
-   "dat": 1
+   "group_with": null
   },
   {
    "id": "ch04-p09",
@@ -348,15 +355,9 @@
      "version": "default",
      "position": "fg",
      "expression": ""
-    },
-    {
-     "id": "mun",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
     }
    ],
-   "action_en": "1girl, 1boy, upper body, night, dark background. The girl: {hac.nua}, furious, shaking. The boy: {mun.nua}, scared, holding her back by the arm.",
+   "action_en": "1girl, solo, upper body, dynamic angle, from side, night, dark blue background, moonlight, bright face, speed lines. The girl: {hac.nua}, screaming in anger, wide open mouth, tears in her eyes, leaning far forward, running at the enemy, one clenched fist in front.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -369,10 +370,12 @@
     },
     {
      "who": "mun",
-     "type": "say",
+     "type": "shout",
      "text": "Khoan! Hạc!",
      "x": 62.0,
-     "y": 92.0
+     "y": 92.0,
+     "off": true,
+     "ten": "Mun"
     }
    ],
    "sfx": [],
@@ -397,7 +400,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, dynamic pose, action shot, from below, night, dark background. The white-haired man: {lang.ca}, swinging {@liem} in a wide arc, white hair flying, a sharp white crescent slash of light.",
+   "action_en": "1boy, solo, male focus, broad shoulders, flat chest, upper body, action shot, from front, night, dark background. The white-haired man: {lang.nua}, swinging {@liem} toward the viewer with one hand, long white hair flying, one sharp white crescent slash of light in front of him, speed lines.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -527,7 +530,7 @@
     {
      "who": "mun",
      "type": "inner",
-     "text": "Vọng? Sao hắn biết tên thật của thầy?",
+     "text": "Vọng? Tên thật của thầy Dù mà. Sao hắn biết?",
      "x": 50.0,
      "y": 92.0
     }
@@ -642,7 +645,7 @@
     {
      "who": "hac",
      "type": "inner",
-     "text": "Hắn nhắm bóng mình!",
+     "text": "Lưỡi liềm sượt sát chân. Hắn nhắm bóng của tôi!",
      "x": 60.0,
      "y": 5.0
     }
@@ -860,7 +863,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Cho mượn rồi, mà bóng vẫn dính gót con nhỏ một sợi.",
+     "text": "Cho mượn rồi mà gót con nhỏ vẫn còn dính một sợi bóng.",
      "x": 50.0,
      "y": 82.0
     },
@@ -901,7 +904,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Mày giấu nó cái gì dưới cây dù đó?",
+     "text": "Dưới cây dù đó, mày giấu thằng nhỏ chuyện gì?",
      "x": 50.0,
      "y": 8.0
     }

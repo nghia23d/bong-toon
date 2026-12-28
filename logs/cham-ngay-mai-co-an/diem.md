@@ -86,6 +86,9 @@ Sau vòng 2 sửa thêm năm câu người đọc thấy vướng (con Loa học
 | 8 | 3 | 7,5 | 8 | 8 | 9 |  |  |
 | 8 | 4 | 7 | 7,5 | 8 | 9 |  |  |
 | 8 | 5 | 7 | 8 | 8 | 9 |  |  |
+| 8 | 6 | 7,5 | 8 | 8,5 | 9 |  |  |
+| 8 | 7 | 8 | 8 | 8,5 | 9,5 |  |  |
+| 9 | 1 | 6 | 7 | 8 | 8,5 |  |  |
 
 Chương 2 đăng 28/12 lúc 23:40 (sau vòng 4 chỉ sửa hai câu: "Kính nứt này", "Lúc đó banh còn chưa đá mà"). Chương 4 vòng 2 rớt vì áo mũ, chỗ ngồi và cái tách vẽ không khớp nhau giữa các khung: đã vẽ lại 9 khung.
 
@@ -94,3 +97,5 @@ Chương 3 đăng 29/12 rạng sáng sau vòng 5 (sau khi chấm chỉ sửa ba 
 Chương 4, 5, 6 đăng 29/12 rạng sáng. Chương 4 vướng lâu nhất vì cảnh cần chính xác (ai ngồi đâu, mấy cái tách): vẽ lại khung 5, 7, 25 lấy chính khung 23 làm ảnh mẫu (trường `mau` trong script.json) thì bàn, chỗ ngồi và bốn tách khớp hẳn. Câu dẫn nói rõ chuyện vừa xảy ra ("Bốn mươi giây sau, đèn sáng lại") giúp điểm dễ hiểu hơn mọi chỉnh sửa tranh.
 
 Chương 7 đăng 29/12. Điểm dễ hiểu đứng ở 7 suốt bốn vòng dù sửa lời, chỉ lên 8,5 khi vẽ lại bốn khung cao trào cho thấy đủ ba việc: ai bị giữ, ai được cứu, vật gì rơi trúng ai. Cảnh hành động mà tranh chỉ gợi ý thì lời dẫn không cứu được: vẽ thẳng khoảnh khắc va chạm.
+
+Chương 8 đăng 29/12. Bảy vòng, cột dễ hiểu chỉ qua 8 khi mỗi manh mối nói luôn hậu quả ("nên anh Khải mới bị thương", "đèn rơi sớm, lùi không kịp"), không để người đọc tự nối. Khung rót trà có ba cánh tay: đếm tay ở mọi khung cận đồ vật.
