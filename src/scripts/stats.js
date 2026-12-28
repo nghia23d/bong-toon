@@ -13,12 +13,13 @@ const call = (path, body) => fetch(api + path, { method: body ? 'POST' : 'GET', 
 const AB = 'https://abacus.jasoncameron.dev', NS = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? 'nghiatoon-dev' : 'nghiatoon'; // chạy thử ở máy không cộng vào số thật
 // Abacus giới hạn 30 yêu cầu / 10 giây mỗi máy: nhớ tạm số đã lấy 2 phút trong phiên, bị từ chối (429) thì đợi rồi thử lại một lần
 const memo = (k, v) => { try { if (v === undefined) { const x = JSON.parse(sessionStorage.getItem('bt:ab:' + k)); return x && Date.now() - x.t < 120000 ? x.v : undefined; } sessionStorage.setItem('bt:ab:' + k, JSON.stringify({ v, t: Date.now() })); } catch (e) {} return v; };
-const abFetch = (url, opt, again = true) => fetch(url, opt).then((r) => (r.status === 429 && again ? new Promise((ok) => setTimeout(ok, 2500)).then(() => abFetch(url, opt, false)) : r));
+let dem = 0; const nhip = () => { const t = Math.floor(dem++ / 28) * 10500; return t ? new Promise((ok) => setTimeout(ok, t)) : Promise.resolve(); }; // trang hỏi nhiều số: 28 yêu cầu đầu đi ngay, phần sau chờ lượt kế
+const abFetch = (url, opt, again = true) => nhip().then(() => fetch(url, opt)).then((r) => (r.status === 429 && again ? new Promise((ok) => setTimeout(ok, 2500)).then(() => abFetch(url, opt, false)) : r));
 const abGet = (k) => { const c = memo(k); if (c !== undefined) return Promise.resolve(c); return abFetch(`${AB}/get/${NS}/${k}`, {}).then((r) => (r.ok ? r.json() : r.status === 404 ? { value: 0 } : Promise.reject(r.status))).then((j) => memo(k, j.value || 0)).catch(() => 0); };
 const abHit = (k) => abFetch(`${AB}/hit/${NS}/${k}`, { keepalive: true }).then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((j) => memo(k, j.value || 0));
 // Số sao tốn 5 yêu cầu mỗi truyện: chỉ lấy ở trang có ô đánh giá, trang Khám phá (sắp xếp theo sao) và /admin/; trang chủ chỉ lấy lượt xem
-const canSao = !!$('[data-rate]:not([data-ask]),[data-stat-slug],option[value=sao]');
-const abStory = async (slug, chs, sao = canSao) => {
+const canSao = (slug) => !!$(`[data-rate="${slug}"]:not([data-ask]),[data-stat-slug],option[value=sao]`); // trang truyện: chỉ lấy sao của truyện đó, không lấy cho hàng "Truyện khác"
+const abStory = async (slug, chs, sao = canSao(slug)) => {
   const [views, stars, chv] = await Promise.all([abGet(`v-${slug}`), Promise.all(sao ? [1, 2, 3, 4, 5].map((n) => abGet(`r-${slug}-${n}`)) : []), Promise.all(chs.map((n) => abGet(`v-${slug}-${n}`)))]);
   const count = stars.reduce((a, b) => a + b, 0), sum = stars.reduce((a, b, i) => a + b * (i + 1), 0);
   return { views, rating_count: count, rating_avg: count ? sum / count : 0, chapters: Object.fromEntries(chs.map((n, i) => [n, chv[i]])) };

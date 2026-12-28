@@ -7,8 +7,8 @@ import { SITE, FILTERS } from '../../config.mjs';
 import { STORIES, haystack } from '../../data/index.js';
 const stories = STORIES;
 const genres = [...new Set(stories.flatMap((s) => s.genres))].sort((a, b) => a.localeCompare(b, 'vi'));
-const opts = (k) => [...new Set([...FILTERS[k], ...stories.map((s) => s[k]).filter(Boolean)])];
-const SEL = [['tinh-trang', 'status', 'Tình trạng'], ['xuat-xu', 'origin', 'Xuất xứ'], ['tuoi', 'age', 'Độ tuổi']];
+const opts = (k) => { const co = [...new Set(stories.map((s) => s[k]).filter(Boolean))], thu = [...FILTERS[k], ...co]; return co.sort((a, b) => thu.indexOf(a) - thu.indexOf(b)); }; // chỉ giá trị đang có truyện
+const SEL = [['tinh-trang', 'status', 'Tình trạng'], ['xuat-xu', 'origin', 'Xuất xứ'], ['tuoi', 'age', 'Độ tuổi']].filter(([, k]) => opts(k).length > 1); // mọi truyện giống nhau thì ô lọc đó vô ích: không hiện
 ---
 <Base page="kham-pha" title="Khám phá truyện tranh: tìm theo tên, thể loại, nhân vật" description={`Mọi truyện trên ${SITE.name}: tìm theo tên, tác giả, thể loại hoặc tên nhân vật, lọc theo tình trạng, xuất xứ, độ tuổi.`} crumbs={[{ name: 'Khám phá', url: '/truyen/' }]}>
   <section class="sec kp" id="kham-pha">

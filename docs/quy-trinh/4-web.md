@@ -21,7 +21,7 @@ src/data/index.js              STORIES (tự gom các <slug>.json, đọc chươ
 src/data/anh.json              Do nen-anh.mjs ghi: [rộng, cao, màu chủ đạo] từng ảnh. Không sửa tay.
 src/layouts/Base.astro         Khung trang + SEO. Prop style = màu / kiểu chữ riêng của truyện (chỉ trang truyện và trang đọc).
 src/components/                Header (menu + nút tìm + hộp tìm nhanh), Footer, StoryCard, Rail (hàng vuốt ngang), ChapterList, CharProfiles…
-src/pages/index.astro                    Trang chủ: lời chào + ô tìm, Đọc tiếp, Đề cử, Đọc thử (truyện khác với đề cử), Tất cả truyện.
+src/pages/index.astro                    Trang chủ: khẩu hiệu, dải khung truyện cắt chéo (`components/Banner.astro`), Đọc tiếp, Đọc thử (truyện khác với đề cử), Tất cả truyện kèm 10 thể loại đông nhất.
 src/pages/truyen/index.astro             Khám phá: tìm + lọc (thể loại, tình trạng, xuất xứ, độ tuổi) + sắp xếp.
 src/pages/truyen/[slug]/index.astro      Trang truyện (có ô đánh giá khi bật SITE.api).
 src/pages/truyen/[slug]/[chap].astro     Trang đọc.
@@ -50,20 +50,23 @@ astro.config.mjs               Gắn base path, sitemap (bỏ /404, /tu-truyen, 
 | `status` | `Đang ra` / `Trọn bộ` / `Sắp ra`. |
 | `origin` | Xuất xứ: `Việt Nam` cho truyện gốc; `Hàn Quốc`, `Trung Quốc`, `Nhật Bản`. |
 | `author`, `art`, `published`, `updated` | Tác giả, ghi chú tranh, ngày ra mắt, ngày cập nhật (`YYYY-MM-DD`, sắp xếp "Mới cập nhật"). |
-| `featured` | `true` = Đề cử ở trang chủ (lấy truyện đầu tiên có cờ này, nên bật ở truyện mới thì tắt ở truyện cũ). |
+| `featured` | `true` = truyện đứng đầu banner trang chủ (lấy truyện đầu tiên có cờ này, nên bật ở truyện mới thì tắt ở truyện cũ). |
+| `banner` | Banner trang chủ: `x`, `y` = tâm mặt nhân vật theo % bề ngang, bề dọc tranh (web tự đưa mặt vào đúng chỗ trong khung rộng, khung hẹp, dải ngang), `xd` = tâm khi khung hẹp nếu cần khác `x` (tranh hai nhân vật), `bui` = mảnh bay: `giay`, `lua`, `nuoc`, `hoa`, `khoi`. Không có trường này thì truyện không lên banner. |
 | `note` | (tùy chọn) một câu báo cho người đọc, hiện cạnh số chương ở mục "Danh sách chương" của trang truyện (ví dụ đang vẽ lại tranh). Hết việc thì xoá dòng này. |
 | `docThu` | (tùy chọn) số thứ tự khung ở chương 1 dùng cho khối "Đọc thử" trang chủ (khối này tự lấy truyện mới cập nhật nhất không phải Đề cử; trường này chỉ chọn khung): khung đẹp, có đúng một câu thoại dài ở nửa trên. Không ghi thì web tự chọn khung gần giữa chương. |
 | `draft` | `true` = chưa hiện lên web. Chỉ ẩn trang: ảnh trong `public/truyen/<slug>/` vẫn được đẩy lên. |
 | `ra` | `N` = chỉ hiện chương 1..N, cuối chương N báo "đang vẽ". Dùng cho truyện đang vẽ dở. Xem các chương sau N: `DRAFT=1 npm run dev`. |
 | `khe` | (tùy chọn) màu `#RRGGBB` tô khe giữa các khung trên trang đọc, cho truyện toàn cảnh đêm (khe trắng làm chói mắt). Đầu và cuối chương vẫn theo giao diện sáng / tối. |
-| `accent`, `font` | Màu riêng `#RRGGBB` và kiểu chữ tên truyện (`""` mặc định, `"serif"` có chân). Chỉ dùng trong trang truyện và trang đọc. |
+| `accent`, `font` | Màu riêng `#RRGGBB` và kiểu chữ tên truyện (`""` mặc định; `"serif"` có chân, nhưng để mặc định cho khớp tên truyện ở banner và thẻ truyện). Chỉ dùng trong trang truyện và trang đọc. |
 | `cast[]` | `id` (trùng `characters/<id>`), `name`, `role` ("vai, NN tuổi"), `color`, `tags`, `look`, `about`, `story`, `voice`. `look` viết từ `bible.json`. |
 
 Lựa chọn của `status`, `origin`, `age` nằm trong `FILTERS` (`src/config.mjs`) và `.pages.yml`; thêm giá trị mới thì sửa cả hai.
 
-## Trang chủ: bức tường tranh, bìa bay
+## Trang chủ: banner, bìa bay
 
-- Bức tường tranh: ảnh đại diện từng chương (`chapThumb`, ảnh nhỏ), xen kẽ các truyện, tối đa 18 khung chia 3 cột; mỗi cột in hai lần để trôi lặp liền mạch (bản sao `aria-hidden`, `tabindex=-1`). Bấm khung là mở trang giới thiệu truyện (Nghĩa chốt 22/12, không vào thẳng chương). Trôi dọc ở PC, thành hai băng ngang ở ≤ 900px. Không có nút dừng (Nghĩa bỏ 22/12); dừng khi rê chuột, khi Tab vào, khi cuộn khỏi màn hình; giảm chuyển động thì đứng yên và cuộn được.
+- Banner (`src/components/Banner.astro`, 28/12/2026, chọn từ ba kiểu bằng chấm mù): mỗi truyện một khung truyện cắt chéo, một khung mở rộng, các khung còn lại hé mặt nhân vật và tên. Máy tính: rê chuột hoặc bấm là mở. Màn ≤ 860px: khung nằm chồng nhau, chạm là mở. Không tự chạy. Mỗi khung hai lớp tranh rời, nền (`bn-nen.webp`) và nhân vật nền trong suốt (`bn-nv.webp`) nhô khỏi mép trên khi mở; mảnh nhỏ bay chen giữa hai lớp. Bản `-s` nhỏ hơn dành cho điện thoại. Tối đa 6 truyện, truyện `featured` đứng đầu.
+- Thêm banner cho truyện mới: vẽ `<R>/ref/banner-nen.png` và `<R>/ref/banner-nv.png` (lời vẽ mẫu ở `3a-mau-prompt.md`, mục "Banner trang chủ"), thêm trường `banner` vào `src/data/<slug>.json`, chạy `TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs`. Soát ở 1440 và 390, cả nền sáng lẫn tối: bấm mở từng khung; mặt không bị chữ hay bong bóng chào che, khung hẹp vẫn nhận ra nhân vật, đỉnh tóc không bị cắt phẳng.
+- Bìa: truyện công khai phải có `ref/bia.png` (`kiem-tra.mjs` báo lỗi nếu thiếu; trước 28/12 thiếu thì web lấy tạm một khung trong chương, nhìn rất yếu). Có hai lớp banner rồi thì ghép bìa bằng `tools/ve-anh/ghep-bia.py`, không tốn lượt vẽ.
 - Bìa bay (View Transitions giữa hai trang): link có `data-vt="<slug>"`, ảnh bìa trong thẻ có `data-vt-cover` (hoặc nằm trong khối `data-vt-box`). app.js chỉ gắn `view-transition-name: bia` cho đúng ảnh vừa bấm, vì tên phải là duy nhất trên trang; trang truyện có sẵn tên đó ở `.story-cover` và `<link rel="expect" href="#bia" blocking="render">`. Thêm thẻ truyện mới thì dùng `StoryCard.astro` là có sẵn.
 - Tránh: đặt thuộc tính `data-chaps` lên phần tử khác ngoài danh sách chương (stats.js coi đó là danh sách chương và gửi yêu cầu đếm thừa).
 
@@ -101,7 +104,7 @@ Vào https://app.pagescms.org, đăng nhập GitHub, chọn repo. Sửa được
 - Giao diện là của **nền tảng Nghĩa Toon**, hợp mọi thể loại. Màu / họa tiết riêng của truyện chỉ dùng trong trang của truyện đó, lấy từ `accent` / `font` trong dữ liệu truyện.
 - Vui, sáng, sạch; đẹp cả sáng lẫn tối, cả PC lẫn mobile. Menu hamburger, không thanh điều hướng dưới. Thanh tiến độ thẳng, mảnh, không hiện %.
 - Ngôn ngữ thiết kế "Mực in và đèn ngủ" (22/12/2026): tranh là màu, giao diện chỉ có mực (`--ink`), giấy (`--bg`), đỏ bong bóng của logo (`--main`) và vàng đèn ngủ (`--lamp`). Dùng chính ngữ pháp truyện tranh: khung viền mực góc nhỏ (`--frame`, `--r`), bóng đổ lệch khi rê chuột (`--pop`, hoặc màu riêng của truyện `--acc`/`--story`), bong bóng thoại, hộp lời dẫn, gạch mực dưới tiêu đề. Chữ tựa là font **Phudu** (in hoa sẵn, nhà thiết kế Việt), chữ đọc là Be Vietnam Pro. Không thêm màu pastel, nền chấm bi hay lớp hạt (Nghĩa đã chê).
-- Chuyển động ít thôi (Nghĩa 22/12: "anim hơi nhiều, giảm lại"): chỉ còn bức tường tranh trôi rất chậm, bìa bay khi chuyển trang (0,4 giây), phần đầu trang hiện dần 0,5 giây một lần, thẻ nổi lên khi rê chuột. Không thêm hiệu ứng bật nảy, dâng từng dòng, hiện dần khi cuộn, phóng ảnh khi rê; hiệu ứng mới (nếu cần) chỉ là phản hồi khi người đọc bấm / rê.
+- Chuyển động ít thôi (Nghĩa 22/12: "anim hơi nhiều, giảm lại"): ở trang chủ chỉ banner chuyển động (nền phóng tới rất chậm, mảnh nhỏ bay, nền và nhân vật lệch nhau vài px theo chuột), bìa bay khi chuyển trang (0,4 giây), phần đầu trang hiện dần 0,5 giây một lần, thẻ nổi lên khi rê chuột. Không thêm hiệu ứng bật nảy, dâng từng dòng, hiện dần khi cuộn, phóng ảnh khi rê; hiệu ứng mới (nếu cần) chỉ là phản hồi khi người đọc bấm / rê.
 - Hàng vuốt ngang: thẻ sau phải ló ra một phần và có thanh vị trí bên dưới.
 - Hiệu ứng vừa phải, tôn trọng `prefers-reduced-motion`. Vùng chạm ≥ 44px. Ảnh luôn có width/height. Chữ phụ (`--ink2`) đạt tương phản ≥ 4.5:1 ở cả sáng và tối.
 - Không bao giờ hiện số liệu giả (lượt xem, sao, xếp hạng); không có số thật thì không hiện.

@@ -1,9 +1,9 @@
 ---
 // Thẻ truyện dùng chung (trang chủ, Khám phá): bìa 2:3 có độ tuổi và tình trạng, tên, thể loại, số chương; thẻ nằm ngang ở trang chủ điện thoại có thêm câu một dòng.
 // Lượt xem / đánh giá chỉ hiện khi bật SITE.api (stats.js điền vào [data-stat]); không bật thì không có số nào.
-import { storyUrl } from '../data/index.js';
+import { STORIES, storyUrl } from '../data/index.js';
 const { s, eager = false } = Astro.props;
-const n = s.chapters.length;
+const n = s.chapters.length, nuoc = new Set(STORIES.map((x) => x.origin)).size > 1 && s.origin; // mọi truyện cùng xuất xứ thì khỏi ghi
 ---
 <a class="story-card" href={storyUrl(s.slug)} data-vt={s.slug} style={/^#[0-9a-f]{6}$/i.test(s.accent || '') ? `--acc:${s.accent}` : undefined}>
   <span class="story-card-cover">
@@ -15,7 +15,7 @@ const n = s.chapters.length;
     <strong>{s.title}</strong>
     <em>{s.tagline}</em>
     <small>{s.genres.map((g) => g.replaceAll(' ', '\u00a0')).join(', ')}</small>
-    <small>{n ? `${n} chương` : 'Chưa có chương'}{s.origin && `, ${s.origin}`}</small>
+    <small>{n ? `${n} chương` : 'Chưa có chương'}{nuoc && `, ${nuoc}`}</small>
     <small class="stat" data-stat={s.slug} hidden></small>
   </span>
 </a>

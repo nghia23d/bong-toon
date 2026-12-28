@@ -158,3 +158,15 @@ Keep everything else exactly the same: <mặt, tay, áo của từng người, n
 6. Hai hạt đều hỏng cùng một kiểu thì sửa lời tả hoặc đổi góc máy, đừng thử thêm hạt.
 7. Vẽ xong chương nào, chạy `gom.py <id nhân vật>`: mọi khung có người đó nằm cạnh nhau, ô đầu là tờ mẫu. Áo lệch màu, đầu lúc hói lúc nhiều tóc, giày lúc buộc dây lúc trơn, dây chuyền đổi hình lòi ra ngay; xem lần lượt từng khung thì không thấy. Thứ nhỏ trên mặt (bông tai, sẹo, băng dán, tàn nhang) thì `bang_mat.py`: cắt mọi khuôn mặt lớn xếp thành bảng.
 8. Gặp lỗi mới: thêm một dòng vào mục 4 và một luật vào `soat-prompt.py`. Lỗi đã có luật thì không được lặp lại.
+
+## 7. Banner trang chủ (Codex, mỗi truyện hai ảnh ngang 3:2)
+
+Kiểu áp phích mực in, dựng theo trang mẫu Nghĩa khen "ngầu" (28/12/2026). Luôn vẽ rời **nền** và **nhân vật nền trong suốt** (`transparent_background: true`), web tự ghép và cho mảnh bay chen giữa. Đoạn mở đầu dùng chung cho cả hai ảnh:
+
+```
+Graphic key art for a webtoon site banner, in the look of a bold hand-inked poster print: heavy confident black brush outlines of varying width, large solid black shadow shapes, flat colour areas in a strictly limited palette, crisp ink hatching only in a few places, clean and sharp, very little paper grain. Palette: <ba bốn màu của truyện>, warm cream, pure black.
+```
+
+- **Nhân vật** (kèm `default.png` làm ảnh mẫu): tả lại mặt, tóc, đồ theo `bible.json`; `three-quarter bust, chin low, eyes straight at the viewer`; một tay cầm **đồ vật của chính truyện** ngang mặt (lá thư, đèn bão, âm thoa, que thử hương), tóc và khăn bay về bên trái. Chốt câu: `The FIGURE layer: only the figure on a fully transparent background, from the chest up, the head about half of the picture height, only the bottom edge cuts the figure, nothing touches the left, right or top border, exactly five fingers on each visible hand.`
+- **Nền**: `scenery only, no people, no animals. The left 55 percent is calm and dark enough for large white text; the big shape (moon, sun, wave, round window) sits right of the centre.` Hai lớp này còn ghép được thành bìa đứng (`ghep-bia.py`). Mỗi truyện một hình khối và một màu khác nhau.
+- Nhìn lại trước khi dùng: màu lông, mốc nhận dạng có đúng bản mẫu không (hổ Mun lần đầu bị vẽ đỏ cam, phải ghi rõ mã màu nâu sẫm rồi vẽ lại); tóc, khăn có bị mép tranh cắt thẳng không.

@@ -43,6 +43,7 @@ for (const f of readdirSync('src/data').filter((f) => f.endsWith('.json') && f !
   const t = readFileSync(`src/data/${f}`, 'utf8'), d = JSON.parse(t); CAMS[d.slug]?.(`src/data/${f}`, t);
   const ids = (d.cast || []).map((c) => c.id);
   for (const id of ids) if (!NV_ALL.has(id)) loi.push(`src/data/${f}: CAST "${id}" không có characters/${id}/bible.json`);
+  if (!d.draft && !existsSync(`public/truyen/${d.slug}/bia.webp`)) loi.push(`src/data/${f}: thiếu bìa bia.webp, web sẽ lấy tạm một khung trong chương (vẽ ref/bia.png, hoặc ghép bằng ghep-bia.py, rồi chạy nen-anh.mjs)`);
   if (!d.draft) for (const id of ids) if (!existsSync(`public/truyen/${d.slug}/nv/${id}.webp`)) loi.push(`src/data/${f}: "${id}" thiếu chân dung nv/${id}.webp, hồ sơ nhân vật sẽ hiện chữ cái (cắt bằng cat-chan-dung.py rồi chạy nen-anh.mjs)`);
 }
 console.log(loi.length ? loi.join('\n') + `\n✗ ${loi.length} lỗi nhất quán` : '✓ chữ nhất quán');

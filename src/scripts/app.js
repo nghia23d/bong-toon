@@ -71,12 +71,15 @@ $$('[data-chaps]').forEach((ol) => { const r = R[ol.dataset.chaps]; if (!r) retu
 
 // Trang chủ: hàng "Đọc tiếp" từ lịch sử đọc trên máy (chỗ đã giữ sẵn nhờ <html data-reads>, xem Base.astro)
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+// Đọc tới đâu: đang ở chương 2 thì nói "Đang đọc chương 2/10", không nói "đã đọc 0 chương" (chương chỉ tính là xong khi đọc hết)
+const toi = (s, r) => { const xong = r?.done?.length || 0, ch = r?.ch || 0, het = s.total && xong >= s.total; return { pt: s.total ? Math.round((het ? 1 : Math.max(xong, ch ? ch - .5 : 0) / s.total) * 100) : 0, chu: het ? `Đã đọc hết ${s.total} chương` : ch ? `Đang đọc chương ${ch}/${s.total}` : `Chưa đọc, ${s.total} chương` }; };
+const thanh = (t) => `<span class="shelf-bar" role="img" aria-label="${t.chu}"><i style="width:${t.pt}%"></i></span>`;
 const dt = $('#doc-tiep');
 if (dt) {
   const S = JSON.parse(dt.dataset.stories), list = Object.entries(R).map(([slug, r]) => ({ s: S.find((x) => x.slug === slug), r })).filter((x) => x.s && x.s.total).sort((a, b) => (b.r.at || 0) - (a.r.at || 0));
   $('#doc-tiep-list').innerHTML = list.map(({ s, r }) => {
-    const c = s.chaps.find((x) => x.n === r.ch) || s.chaps[0], done = r.done?.length || 0;
-    return `<li><a class="cont-card" href="${B + c.url}"><span class="cont-cover">${s.cover ? `<img src="${B + s.cover}" alt="" width="800" height="1200" loading="lazy" decoding="async">` : ''}</span><span class="cont-txt"><small>${esc(s.title)}</small><strong>Chương ${c.n}: ${esc(c.title)}</strong><span class="shelf-bar" role="img" aria-label="Đã đọc ${done} trên ${s.total} chương"><i style="width:${Math.round(done / s.total * 100)}%"></i></span><small>Đã đọc ${done}/${s.total} chương</small></span></a></li>`;
+    const c = s.chaps.find((x) => x.n === r.ch) || s.chaps[0], t = toi(s, r);
+    return `<li><a class="cont-card" href="${B + c.url}"><span class="cont-cover">${s.cover ? `<img src="${B + s.cover}" alt="" width="800" height="1200" loading="lazy" decoding="async">` : ''}</span><span class="cont-txt"><small>${esc(s.title)}</small><strong>Chương ${c.n}: ${esc(c.title)}</strong>${thanh(t)}<small>${t.chu}</small></span></a></li>`;
   }).join('');
   dt.classList.toggle('is-on', list.length > 0);
   if (!list.length) d.removeAttribute('data-reads');
@@ -96,29 +99,31 @@ addEventListener('click', (e) => {
 });
 addEventListener('pageshow', vtOff);
 
-// Bức tường tranh (trang chủ): tự dừng khi cuộn khỏi màn hình cho đỡ tốn pin (rê chuột / Tab vào cũng dừng, xem global.css)
-const wall = $('[data-wall]');
-if (wall) {
-  new IntersectionObserver(([en]) => wall.classList.toggle('is-off', !en.isIntersecting)).observe(wall);
-  // Dùng phím Tab: khung đang chọn có thể nằm ngoài vùng nhìn, kéo cột tới cho thấy rõ; rời tường thì cột trôi lại như cũ
-  const cols = $$('.wall-col', wall), box = $('.wall-in', wall);
-  wall.addEventListener('focusin', (e) => {
-    const a = e.target.closest('.wall-col a'); if (!a || !a.matches(':focus-visible')) return; // chỉ khi dùng phím, bấm chuột thì để yên
-    if (calm()) return a.scrollIntoView({ block: 'nearest', inline: 'nearest' }); // giảm chuyển động: tường đứng yên và cuộn được, chỉ cần cuộn cho thấy trọn khung
-    const col = a.closest('.wall-col'), li = a.parentElement, ngang = getComputedStyle(col).display === 'flex'; // điện thoại: băng ngang
-    const off = ngang ? li.offsetLeft - (box.clientWidth - li.offsetWidth) / 2 : li.offsetTop - (box.clientHeight - li.offsetHeight) / 2;
-    col.style.animation = 'none'; col.style.transform = `translate${ngang ? 'X' : 'Y'}(${-Math.max(0, Math.round(off))}px)`;
-  });
-  // rời tường: cột trôi tiếp từ đúng chỗ đang đứng (animation-delay âm theo vị trí), không nhảy về đầu
-  wall.addEventListener('focusout', (e) => {
-    if (wall.contains(e.relatedTarget)) return;
-    cols.forEach((c, i) => {
-      if (!c.style.transform) return;
-      const ngang = getComputedStyle(c).display === 'flex', half = (ngang ? c.offsetWidth : c.offsetHeight) / 2, dur = parseFloat(getComputedStyle(c).getPropertyValue('--d')) || 60;
-      const f = Math.min(1, Math.abs(parseFloat(c.style.transform.replace(/^[^(]*\(/, ''))) / half), t = i === 1 ? 1 - f : f; // cột 2 trôi ngược chiều
-      c.style.transform = ''; c.style.animation = ''; c.style.animationDelay = `${(-t * dur).toFixed(2)}s`;
+// Banner trang chủ (Banner.astro): bấm khung nào khung đó mở ra; máy tính thì rê chuột vào cũng mở. Không tự chạy. Cuộn khỏi màn hình thì dừng mọi chuyển động.
+const bn = $('[data-bn]');
+if (bn) {
+  new IntersectionObserver(([en]) => bn.classList.toggle('is-off', !en.isIntersecting)).observe(bn);
+  const khung = $$('.bn-o', bn), re = matchMedia('(hover:hover) and (min-width:861px)');
+  let lan = 0;
+  const mo = async (k) => {
+    const l = ++lan; if (k.classList.contains('on')) return;
+    await Promise.race([Promise.all($$('img', k).map((im) => { im.loading = 'eager'; return im.decode().catch(() => {}); })), new Promise((r) => setTimeout(r, 1500))]); // tranh tải xong rồi mới mở, khỏi lộ khung trống
+    if (l !== lan) return; // trong lúc chờ đã chọn khung khác
+    khung.forEach((x) => { const on = x === k; x.classList.toggle('on', on); $('.bn-mo', x).setAttribute('aria-expanded', on); });
+  };
+  khung.forEach((k) => {
+    let cho = 0;
+    $('.bn-mo', k).addEventListener('click', async (e) => {
+      await mo(k);
+      if (!e.detail) $('h2 a', k).focus({ preventScroll: true }); // mở bằng bàn phím: nút vừa ẩn đi, chuyển tiêu điểm vào tên truyện
+      if (!re.matches) setTimeout(() => k.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' }), 520); // điện thoại: khung trên vừa thu lại
     });
+    // Phải nhúc nhích chuột trong khung mới tính là muốn xem; cuộn trang ngang qua thì thôi
+    k.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse' && re.matches && !cho && !k.classList.contains('on')) cho = setTimeout(() => { cho = 0; mo(k); }, 130); }, { passive: true });
+    k.addEventListener('pointerleave', () => { clearTimeout(cho); cho = 0; });
   });
+  // Chuột: nền và nhân vật lệch nhau vài px cho có chiều sâu
+  if (re.matches && !calm()) bn.addEventListener('pointermove', (e) => { const r = bn.getBoundingClientRect(); bn.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 2 - 1).toFixed(2)); bn.style.setProperty('--my', ((e.clientY - r.top) / r.height * 2 - 1).toFixed(2)); }, { passive: true });
 }
 // Hàng chip cuộn ngang ([data-fade]): mờ mép phải chỉ khi còn chip phía sau
 $$('[data-fade]').forEach((el) => { const upd = () => el.classList.toggle('at-end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4); el.addEventListener('scroll', upd, { passive: true }); new ResizeObserver(upd).observe(el); upd(); });
@@ -131,9 +136,9 @@ const box = $('#shelf');
 if (box) {
   const S = JSON.parse(box.dataset.stories), saved = shelf(), list = S.filter((s) => saved.includes(s.slug) || R[s.slug]);
   box.innerHTML = list.length ? list.map((s) => {
-    const r = R[s.slug], done = r?.done?.length || 0, cur = r?.ch && s.chaps.find((c) => c.n === r.ch);
+    const r = R[s.slug], t = toi(s, r), cur = r?.ch && s.chaps.find((c) => c.n === r.ch);
     return `<article class="shelf-card">${s.cover ? `<img src="${B + s.cover}" alt="" width="110" height="165" loading="lazy">` : '<span class="ph"></span>'}<div><h2><a href="${B + s.url}" style="text-decoration:none">${esc(s.title)}</a></h2><p>${esc(s.tagline)}</p>
-      <div class="shelf-bar" role="img" aria-label="Đã đọc ${done} trên ${s.total} chương"><i style="width:${s.total ? Math.round(done / s.total * 100) : 0}%"></i></div><p>Đã đọc ${done}/${s.total} chương${cur ? `, đang ở chương ${cur.n}: ${esc(cur.title)}` : ''}</p>
+      ${thanh(t)}<p>${t.chu}${cur && t.pt < 100 ? `: ${esc(cur.title)}` : ''}</p>
       <div class="cta">${s.total ? `<a class="btn btn-main" href="${B + (cur ? cur.url : s.chaps[0].url)}">${cur ? `Đọc tiếp chương ${cur.n}` : 'Đọc từ chương 1'}</a>` : `<a class="btn btn-line" href="${B + s.url}">Xem trang truyện</a>`}</div></div></article>`;
   }).join('') : `<p class="prose">Tủ còn trống. Mở một truyện rồi bấm “Lưu vào tủ truyện”, hoặc cứ đọc, web sẽ tự nhớ.</p><div class="cta"><a class="btn btn-main" href="${B}/truyen/">Khám phá truyện</a></div>`;
 }

@@ -5,7 +5,7 @@ import { STORIES, brief } from '../data/index.js';
 const data = STORIES.map(brief);
 ---
 <Base page="tu" title="Tủ truyện của bạn" description="Truyện bạn đã lưu và chương đang đọc dở trên Nghĩa Toon. Lưu ngay trên máy, không cần tài khoản." noindex>
-  <section class="sec"><div class="wrap narrow">
+  <section class="sec"><div class="wrap">
     <h1 class="h-page">Tủ truyện</h1>
     <p class="prose">Truyện bạn lưu và chỗ đang đọc dở nằm ngay trên máy này. Đổi máy hoặc xóa dữ liệu trình duyệt thì tủ sẽ trống lại.</p>
     <div id="shelf" data-stories={JSON.stringify(data)}><p class="note">Đang mở tủ…</p></div>

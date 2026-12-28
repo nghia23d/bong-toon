@@ -65,6 +65,11 @@ for (const id of readdirSync(`${P}characters`).filter((x) => existsSync(`${P}cha
   const dst = `/truyen/${SLUG}/nv/${id}-sheet.webp`; if (man[dst] && !LAI) continue;
   await save(sharp(`${P}characters/${id}/default.png`).resize({ width: 1400 }), dst, 82);
 }
+// Banner trang chủ: <REF>/banner-nen.png (nền) + banner-nv.png (nhân vật, nền trong suốt) → bn-nen, bn-nv và bản nhỏ -s cho điện thoại
+const bnMoi = (f, d) => LAI || !man[d] || !existsSync(`public${d}`) || statSync(f).mtimeMs > statSync(`public${d}`).mtimeMs;
+if (existsSync(`${REF}/banner-nv.png`) && existsSync(`${REF}/banner-nen.png`)) for (const [ten, w, q] of [['nen', 1536, 80], ['nen-s', 900, 76], ['nv', 1536, 84], ['nv-s', 1080, 80]]) {
+  const src = `${REF}/banner-${ten.replace('-s', '')}.png`, dst = `/truyen/${SLUG}/bn-${ten}.webp`; if (bnMoi(src, dst)) await save(sharp(src).resize({ width: w }), dst, q);
+}
 // Chân dung nhân vật (characters/<id>/portrait.png, vẽ bằng ve-bia.mjs) → nv/<id>.webp dùng cho thẻ và hồ sơ nhân vật
 for (const id of readdirSync(`${P}characters`).filter((x) => existsSync(`${P}characters/${x}/portrait.png`))) {
   const dst = `/truyen/${SLUG}/nv/${id}.webp`, src = `${P}characters/${id}/portrait.png`;

@@ -159,6 +159,7 @@ RA=<thư mục thử> HF_HUB_OFFLINE=1 .may-ve/venv/bin/python tools/ve-anh/ve-m
 | `kiem-ve.mjs` | Soát lỗi trước khi vẽ (`ve.sh` tự chạy) |
 | `ve-sheet.mjs`, `ve-vat.mjs`, `ve-vat.sh`, `ve-bia.mjs` | Codex: bản mẫu nhân vật · mẫu đồ vật, nơi chốn · bìa và chân dung |
 | `cat-chan-dung.py` | Cắt chân dung từ khung truyện đã duyệt theo `characters/chan-dung.json`, khỏi vẽ riêng; xong chạy `nen-anh.mjs`. Thiếu chân dung thì `npm run check` báo lỗi |
+| `ghep-bia.py` | Ghép bìa đứng từ hai lớp banner, khỏi vẽ thêm. Thiếu bìa thì `npm run check` báo lỗi |
 | `tach-doi.mjs` | Cắt ảnh đôi (`ve.sh` tự chạy) |
 | `nen-anh.mjs` | Chỉnh màu, dấu chìm, WebP 800px vào `public/truyen/<slug>/`, ghi `src/data/anh.json`. Ảnh PNG mới hơn thì làm lại; `--lai` làm lại hết |
 | `cham-anh.mjs` | Tạo bộ chấm ảnh (`5-cham-diem.md`) |
