@@ -58,7 +58,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Cậu muốn tôi thả thiệt hả?",
+     "text": "Cậu muốn tôi thả thật sao?",
      "x": 50,
      "y": 90,
      "off": true
@@ -219,6 +219,14 @@
      "text": "Cha mà lùi là con đấm hai cái đó!",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Ông ấy kẹt trong băng, có đáp lời cậu được đâu.",
+     "x": 50,
+     "y": 92,
+     "off": true
     }
    ],
    "sfx": [],
@@ -239,6 +247,13 @@
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Dốc lở. Con heo ủi tuyết cả ngày mới lên tới.",
+     "x": 50,
+     "y": 2
+    },
     {
      "who": "heo",
      "type": "yell",
@@ -628,7 +643,16 @@
    "action_en": "2boys, night, dark blue light, from side, full body, silhouettes. A tall man frozen in dark ice stands at the edge of a cliff. Right behind him a boy with grey wolf ears climbs over the edge, the top of the boy's head is exactly as high as the man's shoulder, a thin pale blue line connects them.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "khe",
+     "type": "inner",
+     "text": "“…tới khi con tao đứng ngang vai tao.”",
+     "x": 50,
+     "y": 8,
+     "off": true
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
@@ -657,7 +681,7 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Á! Tụi nó kéo tui xuống lại!",
+     "text": "Á! Chưa kịp đứng, tụi nó kéo tui xuống lại!",
      "x": 50,
      "y": 8,
      "off": true
@@ -685,6 +709,39 @@
    "shot": "",
    "cast": [
     {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, action shot, dynamic pose, night, dark blue sky, snowy cliff edge. The girl: {mo.ca}, throwing a long rope down over the edge of a cliff, leaning forward, shouting.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "shout",
+     "text": "Quấn vô tay! Nắm chặt đó!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "21",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch09-p22",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
      "id": "khe",
      "version": "default",
      "position": "fg",
@@ -698,7 +755,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Ngang vai rồi?! Cô nói còn thiếu cả gang mà!",
+     "text": "Cô… Hồi tối cô nói khác mà!",
      "x": 50,
      "y": 8
     },
@@ -714,12 +771,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "21",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p22",
+   "id": "ch09-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -754,12 +811,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "22",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p23",
+   "id": "ch09-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -788,12 +845,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "23",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p24",
+   "id": "ch09-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -829,12 +886,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "24",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p25",
+   "id": "ch09-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -847,7 +904,7 @@
     {
      "who": "khe",
      "type": "inner",
-     "text": "Nói ra là ông ấy biết con mình đủ cao rồi. Mất hết. Nín thôi.",
+     "text": "Không nói thôi mà. Mình đâu có nói sai chữ nào. Luật sao bắt được mình…",
      "x": 50,
      "y": 10
     }
@@ -863,12 +920,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "25",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p26",
+   "id": "ch09-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -896,12 +953,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "26",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p27",
+   "id": "ch09-p28",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -936,12 +993,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "27",
+   "image": "28",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p28",
+   "id": "ch09-p29",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -954,12 +1011,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "28",
+   "image": "29",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p29",
+   "id": "ch09-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -994,12 +1051,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "29",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p30",
+   "id": "ch09-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1040,12 +1097,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "30",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p31",
+   "id": "ch09-p32",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1071,12 +1128,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "31",
+   "image": "32",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p32",
+   "id": "ch09-p33",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1111,12 +1168,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "32",
+   "image": "33",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p33",
+   "id": "ch09-p34",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1137,12 +1194,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "33",
+   "image": "34",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p34",
+   "id": "ch09-p35",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1176,12 +1233,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "34",
+   "image": "35",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p35",
+   "id": "ch09-p36",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1210,7 +1267,7 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "35",
+   "image": "36",
    "inset_portrait": null,
    "group_with": null
   }
