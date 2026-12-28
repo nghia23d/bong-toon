@@ -3,6 +3,7 @@
 import json,re,sys,os
 B=os.path.abspath(__file__).split('/tools/ve-anh/')[0]+'/'; TR=os.environ.get('TRUYEN','chay-truoc-bien')
 W=json.load(open(B+f'truyen/{TR}/world.json'))['anime']; T=json.load(open(B+f'truyen/{TR}/ta-anh.json'))
+THU=W.get('thu','')   # thư mục ảnh nháp riêng của truyện (world.json → anime.thu, vd "soi/"), để không đè ảnh truyện khác
 sys.path.insert(0,B+'tools/ve-anh/xuong'); from mo_the import do_vat,mo,nap; BI=nap(TR)[1]
 MAT={'beautiful eyes','long eyelashes','small nose','light blush','soft light on face','glossy hair','smooth hair'}
 def loi(c,k,t):
@@ -18,11 +19,11 @@ if __name__=='__main__':
     cs=[int(a) for a in sys.argv[1:] if a.isdigit()] or sorted({int(k.split(':')[0]) for k in T}); chon=dict(a.split('=') for a in sys.argv[1:] if '=' in a)
     H=os.environ.get('HAT','7').split()
     for c in cs:
-        L=[]
+        L=[]; os.makedirs(f'{B}.may-ve/ve-lai/{THU}an{c:02d}',exist_ok=True)
         for kk,t in T.items():
             cc,k=kk.split(':')
             if int(cc)!=c or (chon and k not in chon): continue
             for i,h in enumerate(chon[k].split(',') if chon else H):
-                L.append((i,{'out':f'{B}.may-ve/ve-lai/an{c:02d}/ch{c:02d}-{k}-h{h}.png','prompt':loi(c,k,t),'rong':832,'cao':1248,'hat':int(h),'may':W['may']}))
+                L.append((i,{'out':f'{B}.may-ve/ve-lai/{THU}an{c:02d}/ch{c:02d}-{k}-h{h}.png','prompt':loi(c,k,t),'rong':832,'cao':1248,'hat':int(h),'may':W['may']}))
         L=[v for _,v in sorted(L,key=lambda a:a[0])]   # hạt đầu của mọi khung đi trước: sớm có đủ một bộ để xem
         f=f"{B}.may-ve/viec/{os.environ.get('BAC','04')}-ch{c:02d}{'-lai' if chon else ''}.anime-turbo.jsonl"; open(f,'w').write(''.join(json.dumps(v,ensure_ascii=False)+'\n' for v in L)); print(os.path.basename(f),len(L))

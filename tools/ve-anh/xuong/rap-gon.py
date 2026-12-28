@@ -8,13 +8,14 @@ sys.path.insert(0,os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import cv2
 from sang import sang
 B=os.path.abspath(__file__).split('/tools/ve-anh/')[0]+'/'; T=os.environ['TRUYEN']; n=int(sys.argv[1]); c=f'ch{n:02d}'; M=B+'.may-ve/ve-lai/'
+THU=json.load(open(B+f'truyen/{T}/world.json'))['anime'].get('thu','')
 D=B+f'truyen/{T}/chapters/{c}/'; O=D+'out/'; os.makedirs(O,exist_ok=True); S=json.load(open(D+'script.json')); P={p['image']:p for p in S['panels']}
 fs=f'{M}dat/{T}-{c}.json'; cu=json.load(open(fs)) if os.path.exists(fs) else {}; moi=[]; thieu=[]; con=set(P)
 for l in open(f'{M}dat/{T}-{c}.txt'):
     l=l.split('#')[0].strip()
     if not l: continue
     dau,*bb=[x.strip() for x in l.split('|')]; k,h,*o=dau.split(); p=P[k]; con.discard(k)
-    f=f'{M}va/{c}-{k}.png' if h=='va' else f'{M}an{n:02d}/{c}-{k}-h{h}.png'
+    f=f'{M}{THU}va/{c}-{k}.png' if h=='va' else f'{M}{THU}an{n:02d}/{c}-{k}-h{h}.png'
     if not os.path.exists(f): thieu.append(f'{k}:{h}'); continue
     khoa=f'{dau} {os.path.getmtime(f):.0f}'
     if cu.get(k)!=khoa or not os.path.exists(O+k+'.png'): cv2.imwrite(O+k+'.png',sang(cv2.imread(f),float(o[0]) if o else 1.)); cu[k]=khoa; moi.append(k)
