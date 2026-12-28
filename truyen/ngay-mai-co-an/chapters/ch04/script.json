@@ -38,7 +38,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Hộp thư trống trơn. Người đứng tên chết mười hai năm rồi, tôi đang tra người nhà.",
+     "text": "Hộp thư trống trơn. Người đứng tên thuê hộp chết mười hai năm rồi.",
      "x": 30,
      "y": 80
     },
@@ -156,7 +156,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Ông này ngồi ghế 17. Mình xin được ghế đối diện.",
+     "text": "Ông này ngồi ghế 17. Mình vừa đổi được ghế đối diện.",
      "x": 74,
      "y": 88
     }
@@ -198,7 +198,7 @@
      "type": "shout",
      "text": "Đi đêm buồn lắm! Cả toa này uống gì tôi mời!",
      "x": 54,
-     "y": 13
+     "y": 89
     }
    ],
    "sfx": [],
@@ -212,7 +212,7 @@
    "mood": "D",
    "place": "toa-5",
    "scene_tint": "soft rainy daylight mixed with cosy lamps",
-   "shot": "close-up two-shot across the table",
+   "shot": "medium two-shot from the aisle, the small table exactly between the two people",
    "group_with": null,
    "cast": [
     {
@@ -228,7 +228,7 @@
      "expression": "listening"
     }
    ],
-   "action_en": "VINH on the LEFT knocks on the wooden wall panel with one knuckle, ear close to the wood; AN on the RIGHT watches him; VINH wears ONLY his olive three-piece suit: NO overcoat on his body, NO overcoat on his shoulders, NO hat in his hands; VINH's camel overcoat and brown fedora hang on the brass hook beside the LEFT window seat behind him",
+   "action_en": "VINH and AN sit on two OPPOSITE benches, FACING EACH OTHER, the small table is between them and the night window is behind the table; VINH on the LEFT bench in three-quarter view turned to the right, he leans his head to the wooden wall panel on the left of the window and knocks on it with one knuckle, listening to the wood; AN on the RIGHT bench turned to the left watches him politely, white-gloved hands on his side of the table; they never sit side by side; VINH wears ONLY his olive three-piece suit: NO overcoat on his body, NO hat; the camel overcoat and brown fedora hang on the brass hook on the LEFT wall; AN wears his navy pea coat and cream scarf",
    "background_en": "old night-train carriage softly out of focus: warm wood panelling, teal seats, brass wall lamps, night window with rain streaks",
    "technique": null,
    "dialogue": [
@@ -242,7 +242,7 @@
     {
      "who": "vinh",
      "type": "say",
-     "text": "Gỗ này còn tốt. Cậu đi đâu vậy?",
+     "text": "Toa này đóng gỗ tốt thiệt. Cậu đi đâu vậy?",
      "x": 32,
      "y": 13
     },
@@ -288,7 +288,7 @@
     {
      "who": "thu",
      "type": "say",
-     "text": "Thuốc tim của ông nhà, uống dư là nguy đó, cô Hạnh.",
+     "text": "Cô Hạnh làm đổ hết thuốc tim của ông nhà rồi! Uống dư là nguy đó.",
      "x": 28,
      "y": 7
     },
@@ -328,14 +328,14 @@
    "shot": "two object close-ups side by side in one picture, one beam of light each",
    "group_with": null,
    "cast": [],
-   "action_en": "two close details next to each other: on the LEFT a small white pill box in a woman's hands, two of its small dents empty; on the RIGHT the toe of a brand-new brown loafer already scratched, with a little pale plank dust on it",
+   "action_en": "two close details next to each other: on the LEFT a small white pill box in a woman's hands (mustard yellow coat cuffs), six small dents, four of them hold one small flat ROUND white tablet each, the other two dents are empty; on the RIGHT the toe of a brand-new brown loafer already scratched, with a little pale plank dust on it",
    "background_en": "deep ink teal",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Hộp thuốc tim Hạnh giữ thiếu hai viên.",
+     "text": "Nhặt lên hết rồi, hộp thuốc tim vẫn thiếu hai viên.",
      "x": 50,
      "y": 3
     },
@@ -415,7 +415,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Bấm lỗ xong, giống hệt cái vé trong gói.",
+     "text": "Vé ông Vinh bấm xong, y chang vé trong gói.",
      "x": 50,
      "y": 92
     }
@@ -454,7 +454,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Vé trong gói bấm lỗ từ hôm qua. Vậy là họ tập cả trên tàu hả?",
+     "text": "Vé trong gói bấm lỗ từ hôm qua. Vậy họ lên tàu này tập rồi hả?",
      "x": 70,
      "y": 7
     },
@@ -633,8 +633,9 @@
      "who": "an",
      "type": "say",
      "text": "Bác qua ghế con đi, bên này khô.",
-     "x": 32,
-     "y": 7
+     "x": 68,
+     "y": 3,
+     "than": 60
     },
     {
      "who": "thu",
@@ -690,9 +691,16 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Tôi cố ý nới chốt cửa sổ cho dột. Giờ người ngồi ghế 17 là tôi.",
+     "text": "Mình cố ý nới chốt cửa sổ cho dột. Giờ người ngồi ghế 17 là mình.",
      "x": 30,
      "y": 5
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Người phục vụ bưng trà Phúc gọi tới, mỗi người một tách.",
+     "x": 50,
+     "y": 97
     }
    ],
    "sfx": [],
@@ -741,7 +749,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Mực đóng dấu. Ai đụng vô tách của tôi sẽ dính tay.",
+     "text": "Mực đóng dấu. Ai đụng vô tách của mình sẽ dính tay.",
      "x": 50,
      "y": 6
     }
@@ -774,7 +782,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Tách để ngay mắt gỗ. Quai quay ra cửa sổ. Phải nhớ kỹ.",
+     "text": "Tách để sát mắt gỗ. Quai quay ra cửa sổ. Phải nhớ kỹ.",
      "x": 50,
      "y": 91
     }
@@ -875,19 +883,13 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "vinh",
-     "type": "say",
-     "text": "Gì vậy?",
-     "x": 72,
-     "y": 10
-    },
-    {
      "who": "hanh",
      "type": "say",
      "text": "Á! Ai đạp chân em vậy?",
-     "x": 74,
-     "y": 27,
-     "than": 92
+     "x": 88,
+     "y": 12,
+     "than": 71,
+     "ten": "Hạnh"
     },
     {
      "who": "uyen",
@@ -971,7 +973,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bốn mươi giây.",
+     "text": "Bốn mươi giây sau, đèn sáng lại.",
      "x": 50,
      "y": 2
     },
@@ -979,8 +981,8 @@
      "who": "vinh",
      "type": "say",
      "text": "Qua cầu là đèn tắt vậy đó. Tôi đi hoài, đêm nào cũng vậy mà!",
-     "x": 66,
-     "y": 90
+     "x": 71,
+     "y": 13
     }
    ],
    "sfx": [],
@@ -1020,7 +1022,7 @@
    "mood": "B",
    "place": "toa-5",
    "scene_tint": "warm even lamp light",
-   "shot": "medium shot, sudden sharp movement",
+   "shot": "the same camera as the reference scene picture, sudden sharp movement",
    "group_with": null,
    "cast": [
     {
@@ -1034,9 +1036,21 @@
      "version": "default",
      "position": "fg",
      "expression": "startled, cup just lifted"
+    },
+    {
+     "id": "thu",
+     "version": "default",
+     "position": "mg",
+     "expression": "startled, one hand at her pearls"
+    },
+    {
+     "id": "hanh",
+     "version": "default",
+     "position": "mg",
+     "expression": "frightened, hugging her bag"
     }
    ],
-   "action_en": "AN and VINH sit on OPPOSITE benches FACING EACH OTHER across the small table, the rainy window in the middle between them: AN on the LEFT bench turned to the right, VINH on the RIGHT bench turned to the left; AN has leaned far over the table and presses his gloved palm down on top of the small white PORCELAIN tea cup with a rounded bowl with a teal rim that VINH was just lifting to drink; AN wears his navy pea coat and cream scarf, no teal jacket, no tie; VINH wears ONLY his olive three-piece suit: NO overcoat on his body, NO overcoat on his shoulders, NO hat in his hands",
+   "action_en": "THE SAME moment, camera, carriage, table and seats as the first reference picture (the scene picture with four people around the table), only the poses change: AN on the LEFT bench by the window has jumped half up, leans far across the table with one arm stretched out and presses his white-gloved palm flat on top of VINH's tea cup; VINH on the RIGHT bench by the window was just reaching for that cup and pulls back, eyes wide; THU (LEFT, closest to us) and HANH (RIGHT, closest to us) both stare at AN, their hands away from their cups; on the table exactly four identical small white porcelain tea cups with a teal rim on saucers, one in front of each person, and nothing else: NO vase, NO flowers, NO teapot, NO lamp on the table; AN wears his navy pea coat and cream scarf; VINH wears ONLY his olive three-piece suit",
    "background_en": "old night-train carriage softly out of focus: warm wood panelling, teal seats, brass wall lamps, night window with rain streaks",
    "technique": null,
    "dialogue": [
@@ -1044,7 +1058,7 @@
      "who": "an",
      "type": "shout",
      "text": "Khoan! Đừng ai uống gì hết.",
-     "x": 32,
+     "x": 44,
      "y": 8
     }
    ],
@@ -1052,7 +1066,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "25"
+   "image": "25",
+   "mau": [
+    "ch04/out/23.png"
+   ]
   },
   {
    "id": "ch04-p26",
@@ -1076,7 +1093,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Có người vừa bỏ thuốc vào tách của tôi. May mà tôi chưa uống.",
+     "text": "Trong trà có cặn trắng. Có người vừa bỏ thuốc vào tách của tôi.",
      "x": 50,
      "y": 90
     }

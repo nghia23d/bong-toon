@@ -69,11 +69,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Quầy pha trà, cuối toa ăn.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "phuc",
      "type": "say",
      "text": "Lúc tắt đèn tôi đứng đây. Cậu này làm chứng nha.",
      "x": 70,
-     "y": 8
+     "y": 12
     },
     {
      "who": "phucvu",
@@ -159,7 +166,15 @@
    "action_en": "AN pulls the white cotton glove off one hand, one finger at a time; the other bare hand rests beside the white enamel tea cup with a teal rim",
    "background_en": "small train table, deep shadow",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Coi lại từ đầu. Ai ngồi đâu, ai uống gì?",
+     "x": 62,
+     "y": 91
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -246,7 +261,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Bà Thu, cô Hạnh đều thấy tụi tôi đổi chỗ. Hai người đó sao lộn được.",
+     "text": "Bà Thu, cô Hạnh đều thấy tụi tôi đổi chỗ. Hai người đó đâu thể bỏ lộn tách.",
      "x": 50,
      "y": 7
     },
@@ -475,14 +490,15 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Mười hai bước tới, mười hai bước về. Khỏi cần nhìn.",
+     "text": "Anh đếm bước. Mười hai tới, mười hai về, khỏi cần nhìn.",
      "x": 50,
-     "y": 5
+     "y": 5,
+     "ten": "An"
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Anh đâu có làm nổi. Anh tập nhiều đêm nên mới nổi.",
+     "text": "Người thường thì chịu. Anh tập nhiều đêm nên mới làm nổi.",
      "x": 50,
      "y": 92
     }
@@ -521,9 +537,10 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "An quẹt mực tím lên quai tách từ trước. Giờ mực dính đầy tay anh.",
+     "text": "Cậu An quẹt mực tím lên quai tách từ trước. Giờ mực dính đầy tay anh.",
      "x": 50,
-     "y": 7
+     "y": 7,
+     "ten": "Uyên"
     },
     {
      "who": "uyen",
@@ -653,7 +670,7 @@
     {
      "who": "vinh",
      "type": "say",
-     "text": "Hồi nhỏ em sợ tối lắm mà, Phúc.",
+     "text": "Hồi nhỏ em sợ tối lắm mà. Vậy mà em tập đi trong tối hả, Phúc?",
      "x": 50,
      "y": 91,
      "off": true,
@@ -694,7 +711,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng hôm sau, ga cuối.",
+     "text": "Gần sáng, ga cuối.",
      "x": 50,
      "y": 2
     },
@@ -710,7 +727,7 @@
      "type": "say",
      "text": "Dạ, cái vé này. Của bác.",
      "x": 30,
-     "y": 21
+     "y": 74
     },
     {
      "who": "an",
@@ -1015,11 +1032,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Khuya, ở phòng làm việc của Uyên.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "uyen",
      "type": "say",
-     "text": "Bảy vụ tai nạn cũ. Vụ nào trong nhà cũng có người đeo đồng hồ dây đen.",
-     "x": 62,
-     "y": 7
+     "text": "Trước vụ chị anh còn bảy vụ nữa. Nhà nào cũng có người đeo đồng hồ dây đen.",
+     "x": 60,
+     "y": 12
     },
     {
      "who": "uyen",
@@ -1057,7 +1081,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Vụ thứ tám là chị anh. Sau đó im năm năm, rồi mới tới bác Bách.",
+     "text": "Chị anh là vụ thứ tám. Sau đó im năm năm, rồi mới tới bác Bách.",
      "x": 50,
      "y": 6,
      "off": true,

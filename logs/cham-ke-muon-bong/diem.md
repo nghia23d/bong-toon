@@ -105,7 +105,13 @@ Vòng 5: mọi cột ≥ 8 → đăng. Sau đó sửa thêm hai câu người đ
 |---|---|---|---|---|---|---|---|
 | 3 | 1 | 8 | 8 | 7 | 8,5 | 8,7 | 8,3 |
 | 3 | 2 | 8,5 | 8,5 | 7,5 | 8,5 | 8,7 | 8,1 |
+| 3 | 3 | 7,5 | 8,5 | 7,5 | 8,5 | | |
+| 3 | 4 | 8,5 | 8,5 | 7 | 8,5 | | |
+| 3 | 5 | 8 | 8,5 | 7 | 8,5 | | |
+| 3 | 6 | 8,5 | 8,5 | 7 | 9 | | |
 
 Vòng 1: vẽ lại sáu khung (03 11 16 20 23 24), tô lại cổ áo Mun khung 9, xoá bóng đổ sau lưng bác gác cổng khung 23 vì đúng lúc đó bác không được có bóng.
 
 Vòng 2: cảnh che lửa thành chắp tay lạy (máy hay hiểu "hai tay khép trước ngực" thành cầu nguyện → tả "khum tròn như trái banh, giấu ngọn lửa bên trong"), nến khung 14 nằm trên sàn trong khi lời nói không dám đặt xuống, giày bác gác cổng khác nhau giữa 23 và 25.
+
+Vòng 3–6: chữ đạt từ vòng 4, cột tranh đứng ở 7. Ba nguyên nhân lặp lại: da Mun lúc sáng lúc tối giữa hai khung liền nhau, cây nến đổi đồ đựng, áo khoác đổi kiểu cổ. Làm sáng da bằng cách khoanh vùng thì phải khoanh sát da, vùng rộng làm loang cả áo và tường.

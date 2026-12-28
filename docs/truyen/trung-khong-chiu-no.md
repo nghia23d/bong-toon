@@ -1,10 +1,10 @@
 # Trứng Không Chịu Nở (`trung-khong-chiu-no`)
-Thể loại: phiêu lưu, thú lạ, hài · 12+ · 10 chương · Vẽ bằng máy Mac (Anima) · Trạng thái: kịch bản xong ba vòng chấm, đang thử nét (29/12/2026).
+Thể loại: phiêu lưu, thú lạ, hài · 10+ · 10 chương · Vẽ bằng máy Mac (Anima) · Trạng thái: kịch bản xong ba vòng chấm, nét đã chốt, chờ máy vẽ bìa và chương 1 (29/12/2026).
 
 > Các file bên dưới có lộ cốt truyện. Đừng kể lại cho chủ dự án trong chat: chủ dự án muốn tự đọc.
 
 ## Nguồn duy nhất
-Lời thoại: `truyen/trung-khong-chiu-no/chapters/chNN/script.json`. Tả tranh: `ta-anh.json`. Từ riêng, luật xưng hô: `glossary.json`. Điểm: `logs/cham-trung-khong-chiu-no/diem.md`.
+Dàn ý, luật, chi tiết cài trước: `truyen/trung-khong-chiu-no/story/outline.md`. Lời thoại: `truyen/trung-khong-chiu-no/chapters/chNN/script.json`. Tả tranh: `ta-anh.json`. Từ riêng, luật xưng hô: `glossary.json`. Điểm: `logs/cham-trung-khong-chiu-no/diem.md`.
 
 ## Nhân vật (thiết kế theo `docs/quy-trinh/2b-stylist.md`)
 Mỗi người một khối: Đậu là cái gối biết đi, Diều là cánh diều căng dây, Ông Tư là chiếc xe đạp cũ, Cô Ánh là cây đèn đêm. Hồ sơ: `characters/*/bible.json`. Người phụ và con vật: `world.json → anime.vat`.

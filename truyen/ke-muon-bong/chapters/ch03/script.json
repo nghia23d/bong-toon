@@ -26,7 +26,9 @@
      "type": "say",
      "text": "Đi theo cặp. Mang nến từ suối lên đền trên đỉnh. Tắt nến là rớt.",
      "x": 50.0,
-     "y": 14.0
+     "y": 14.0,
+     "off": true,
+     "ten": "Trưởng làng"
     }
    ],
    "sfx": [],
@@ -128,10 +130,9 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Tụi nó sợ tôi bắt lỗi.",
-     "x": 72.0,
-     "y": 44.0,
-     "than": 52.0
+     "text": "Tụi nó sợ tôi. Tôi hay bắt lỗi.",
+     "x": 34.0,
+     "y": 62.0
     }
    ],
    "sfx": [],
@@ -211,8 +212,8 @@
      "who": "hac",
      "type": "say",
      "text": "Nhanh lên. Mới trưa mà cậu lừ đừ vậy?",
-     "x": 25.0,
-     "y": 7.0,
+     "x": 50.0,
+     "y": 80.0,
      "off": true,
      "ten": "Hạc"
     },
@@ -316,8 +317,8 @@
      "who": "mun",
      "type": "say",
      "text": "Có ai… đang thở sau lưng tui không?",
-     "x": 62.0,
-     "y": 92.0
+     "x": 76.0,
+     "y": 56.0
     }
    ],
    "sfx": [],
@@ -375,8 +376,8 @@
    "dialogue": [
     {
      "who": "hac",
-     "type": "inner",
-     "text": "Muốn bóng dài phải để nến sát đất. Mà để xuống là gió thổi tắt!",
+     "type": "say",
+     "text": "Phải để nến sát đất thì bóng mình mới dài. Mà đặt xuống là gió thổi tắt!",
      "x": 58.0,
      "y": 92.0
     }
@@ -471,16 +472,16 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, still life, close-up, dark cave, black background. {@nen}, strong wind lines, the very small flame lies flat sideways, almost blown out, long thin white smoke.",
+   "action_en": "hands focus, close-up, head out of frame, dark cave, black background, strong wind, curved white wind lines. Two hands of a girl in white sleeves with navy blue cuffs hold one straight thin white candle standing in a shallow flat round brown wooden dish, the small orange flame is blown flat sideways by the wind, almost out, long thin white smoke.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
    "sfx": [
     {
-     "text": "PHÙ",
+     "text": "VÙ...",
      "size": "L",
-     "x": 26.0,
-     "y": 24.0,
+     "x": 30.0,
+     "y": 16.0,
      "rotate": -8
     }
    ],
@@ -505,16 +506,16 @@
      "expression": ""
     }
    ],
-   "action_en": "hands focus, close-up, head out of frame, dark cave, black background. Two bare hands in rolled up dusty red sleeves close tightly around the small flame of a white candle, warm orange light glows between the fingers.",
+   "action_en": "hands focus, close-up, from side, head out of frame, dark cave, black background. Two young hands of a boy in dusty red sleeves curve around the flame of one straight thin white candle standing in a shallow flat round brown wooden dish, shielding it from the wind like a wall, warm orange light on the palms, thin straight candle.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "mun",
      "type": "say",
-     "text": "Vậy thì tui che.",
+     "text": "Đưa nến đây. Tui che!",
      "x": 50.0,
-     "y": 92.0
+     "y": 12.0
     }
    ],
    "sfx": [],
@@ -539,23 +540,23 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, running, from front, dynamic, foreshortening, cowboy shot, dark cave, black rock wall, speed lines. The boy: {mun.nua}, open jacket without buttons, running toward the viewer with clenched teeth and determined eyes, both fists closed together in front of his chest, bright warm orange light shines out between his closed fingers. Tall black shadow ghosts with round white eyes far behind him.",
+   "action_en": "1boy, solo, running, from front, dynamic, foreshortening, cowboy shot, dark cave, black rock wall, speed lines. The boy: {mun.nua}, open jacket without buttons, running toward the viewer with clenched teeth and determined eyes, loose dark grey trousers, both hands cupped together like a round ball close to his chest, hiding a small flame inside, bright warm orange light shines out between his curled fingers. Tall black shadow ghosts with round white eyes far behind him.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "hac",
      "type": "shout",
-     "text": "Phỏng tay đó! Bỏ ra!",
+     "text": "Phỏng tay đó! Buông nến ra!",
      "x": 50.0,
-     "y": 5.0,
+     "y": 76.0,
      "off": true,
      "ten": "Hạc"
     },
     {
      "who": "mun",
      "type": "shout",
-     "text": "Bỏ ra là tắt! Chạy đi!",
+     "text": "Buông là tắt! Chạy đi!",
      "x": 50.0,
      "y": 92.0
     }
@@ -609,14 +610,14 @@
      "expression": ""
     }
    ],
-   "action_en": "hands focus, close-up, late afternoon, warm sunlight, blurry stone stairs background. Two open palms in rolled up dusty red sleeves hold a white candle in a small wooden holder with one tiny dot of flame, the palms are smeared with black soot.",
+   "action_en": "hands focus, close-up, late afternoon, warm sunlight, blurry stone stairs background. Two open young palms of a boy in dusty red sleeves hold a shallow flat round brown wooden dish with one very short melted white candle stub and one tiny flame, soft smudged grey charcoal soot on the palms and fingertips.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "truong",
      "type": "say",
-     "text": "Mấy cặp kia tắt hết. Còn mỗi đốm lửa này. Đậu.",
+     "text": "Mấy cặp kia tắt hết. Còn mỗi đốm lửa này. Hai đứa đậu.",
      "x": 50.0,
      "y": 7.0,
      "off": true,
@@ -679,7 +680,7 @@
      "expression": ""
     }
    ],
-   "action_en": "hands focus, close-up, head out of frame, late afternoon, golden light, blurry stone stairs background. Two gentle hands of a girl in white sleeves with navy blue cuffs wrap a long white cloth bandage around the open hand of a boy in a dusty red sleeve, his fingers and palm are stained black like charcoal soot.",
+   "action_en": "hand focus, close-up, head out of frame, late afternoon, bright golden light, blurry stone stairs and sunset sky background. One single open right hand of a young boy, clean bright fair skin, palm facing the viewer, five spread fingers, wide dusty red sleeve, clean simple shading.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -687,8 +688,8 @@
      "who": "hac",
      "type": "say",
      "text": "Phỏng vầy phải đỏ chứ. Sao tay cậu lem như than?",
-     "x": 70.0,
-     "y": 78.0,
+     "x": 50.0,
+     "y": 82.0,
      "off": true,
      "ten": "Hạc"
     },
@@ -696,8 +697,8 @@
      "who": "mun",
      "type": "say",
      "text": "Chắc tui… ở dơ.",
-     "x": 28.0,
-     "y": 93.0,
+     "x": 50.0,
+     "y": 95.0,
      "off": true,
      "ten": "Mun"
     }
@@ -724,16 +725,16 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, close-up, late afternoon, golden light, blurry sky background. The girl: {hac.nua}, looking down at the white cloth in her hand, small soft smile.",
+   "action_en": "1girl, solo, close-up, late afternoon, golden light, blurry sky background. The girl: {hac.nua}, small soft smile, gentle eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "hac",
      "type": "say",
-     "text": "Hôm nay cậu không phạm lỗi nào.",
+     "text": "Hôm nay tôi không bắt được lỗi nào của cậu.",
      "x": 50.0,
-     "y": 60.0
+     "y": 74.0
     }
    ],
    "sfx": [],
@@ -758,23 +759,23 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, walking, from front, cowboy shot, dusk, purple sky, forest path, detailed background. The boy: {mun.nua}, walking proudly toward the viewer with both bandaged hands behind his head, huge happy grin, eyes closed.",
+   "action_en": "1boy, solo, from front, upper body, dusk, purple sky, bright face, detailed background. The boy: {mun.nua}, big happy grin with closed eyes, one bare fist raised high in the air, bare wrists, green bushes behind him.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "mun",
      "type": "say",
-     "text": "Thầy ơi, cả làng gọi thì con đứng chỗ nào cho đẹp?",
+     "text": "Thầy ơi, lúc cả làng gọi tên, con đứng đâu cho oai?",
      "x": 50.0,
-     "y": 74.0
+     "y": 77.0
     },
     {
      "who": "du",
      "type": "say",
-     "text": "Đứng đâu cũng được. Đứng thẳng là được.",
+     "text": "Đứng đâu cũng được con. Miễn đứng cho thẳng.",
      "x": 50.0,
-     "y": 91.0,
+     "y": 92.0,
      "off": true,
      "ten": "Thầy Dù"
     }
@@ -802,10 +803,17 @@
      "who": "mun",
      "type": "say",
      "text": "Bác Tư! Con đậu rồi nè!",
-     "x": 40.0,
-     "y": 7.0,
+     "x": 50.0,
+     "y": 8.0,
      "off": true,
      "ten": "Mun"
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bác Tư gác cổng, sáng nào cũng dúi cho Mun củ khoai.",
+     "x": 50.0,
+     "y": 96.0
     }
    ],
    "sfx": [],
@@ -836,7 +844,7 @@
     }
    ],
    "sfx": [],
-   "gap_after": "long",
+   "gap_after": "mid",
    "reuse": null,
    "image": "24",
    "inset_portrait": null,
@@ -850,16 +858,16 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "feet focus, close-up, head out of frame, night, dark blue background, one warm square lantern on the ground between his feet. The legs of an old man in brown trousers and straw sandals sitting on a small wooden stool, bright bare stone floor lit by lantern light, no shadow.",
+   "action_en": "feet focus, close-up, head out of frame, night, dark blue background. The legs of a sitting old man in a long dark brown linen robe and grey cloth shoes, he sits on a small wooden stool, one warm square wooden lantern with white paper sides stands on the ground next to his shoes, bright bare stone floor lit by lantern light, no shadow.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Đèn để ngay dưới chân. Vậy mà bác Tư không có bóng.",
+     "text": "Cái ghế có bóng. Dưới chân Bác Tư thì trống trơn.",
      "x": 50.0,
-     "y": 96.0
+     "y": 97.0
     }
    ],
    "sfx": [],

@@ -18,15 +18,15 @@
      "who": "",
      "type": "narr",
      "text": "Tối đó đếm lại: ba người mất bóng.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 4.0
     },
     {
      "who": "dan",
      "type": "say",
      "text": "Hắn về rồi. Kẻ cắt bóng tám năm trước!",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -34,7 +34,8 @@
    "reuse": null,
    "image": "01",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p02",
@@ -51,8 +52,8 @@
      "who": "dan",
      "type": "shout",
      "text": "Tại nó mở cổng! Nó rước hắn vô!",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 91.0
     }
    ],
    "sfx": [],
@@ -60,7 +61,8 @@
    "reuse": null,
    "image": "02",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p03",
@@ -84,8 +86,8 @@
      "who": "mun",
      "type": "inner",
      "text": "Tại mình?",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -93,7 +95,8 @@
    "reuse": null,
    "image": "03",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p04",
@@ -115,7 +118,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, 1boy, walking, from side, cowboy shot, night, dark background, village street. The girl: {hac.nua}, pulling the boy by his sleeve, looking ahead, serious. The boy: {mun.nua}, surprised.",
+   "action_en": "1girl, 1boy, side by side, from front, upper body, night, dark background, village street. The girl: {hac.nua}, talking, looking sideways at the boy, serious, arms at her sides. The boy: {mun.nua}, surprised, looking at her, arms at his sides.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -123,15 +126,15 @@
      "who": "hac",
      "type": "say",
      "text": "Tối kia cậu mở. Trưa nay cổng mở sẵn, ai vô chẳng được.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 5.0
     },
     {
      "who": "hac",
      "type": "say",
      "text": "Lỗi đâu phải của cậu mà giành. Tôi đếm loạn hết.",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 91.0
     }
    ],
    "sfx": [],
@@ -139,7 +142,8 @@
    "reuse": null,
    "image": "04",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p05",
@@ -156,8 +160,8 @@
      "who": "hac",
      "type": "narr",
      "text": "Mẹ tôi. Tám năm nay bà ngồi vậy đó.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -165,7 +169,8 @@
    "reuse": null,
    "image": "05",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p06",
@@ -174,7 +179,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1girl, 1girl child, indoors, evening, dark wooden wall background. A small girl: {hac-be}, {hac.be}, holds up a drawing sheet with both hands and smiles with tears, in front of a sitting woman with long loose dark blue hair and a pale blue robe seen from behind.",
+   "action_en": "1girl, child, solo, standing, indoors, evening, dark wooden wall background, warm lamp light. A small girl: {hac-be}, {hac.be}, holds up one plain blank sheet of old yellowish paper with both hands in front of her chest, small brave smile, tears in her eyes, looking up.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -182,8 +187,8 @@
      "who": "hac",
      "type": "narr",
      "text": "Bóng giữ hết buồn vui, thương nhớ của mình. Bị cắt mất là quên hết.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 2.0
     }
    ],
    "sfx": [],
@@ -191,7 +196,8 @@
    "reuse": null,
    "image": "06",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p07",
@@ -215,22 +221,24 @@
      "who": "mun",
      "type": "say",
      "text": "Tui cũng đâu có bóng. Sao tui vẫn biết buồn?",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 66.0,
+     "off": true,
+     "ten": "Mun"
     },
     {
      "who": "hac",
      "type": "say",
      "text": "Ai biết. Cậu có bị cắt đâu.",
-     "x": 50,
-     "y": 18
+     "x": 50.0,
+     "y": 80.0
     },
     {
      "who": "hac",
      "type": "say",
      "text": "Tôi học võ để bắt hắn. Chỉ vậy thôi.",
-     "x": 50,
-     "y": 90
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -238,7 +246,8 @@
    "reuse": null,
    "image": "07",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p08",
@@ -247,7 +256,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, night, dark background, empty village street, thick low mist, old wooden houses. All the paper lanterns along the street go out one by one, only the farthest one still glows.",
+   "action_en": "no humans, scenery, night, very dark, moonlight, empty village street, thick low mist, old wooden houses with dark windows. All the paper lanterns along the street are unlit, grey and dark, thin smoke rises from them. Only one tiny lantern still glows orange very far away at the end of the street.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -264,7 +273,8 @@
    "reuse": null,
    "image": "08",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p09",
@@ -289,7 +299,8 @@
    "reuse": null,
    "image": "09",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p10",
@@ -313,8 +324,8 @@
      "who": "lang",
      "type": "say",
      "text": "Đèn sáng quá. Phiền ghê.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -322,7 +333,8 @@
    "reuse": null,
    "image": "10",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p11",
@@ -352,15 +364,15 @@
      "who": "hac",
      "type": "shout",
      "text": "Trả bóng cho mẹ tôi!",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 5.0
     },
     {
      "who": "mun",
      "type": "say",
      "text": "Khoan! Hạc!",
-     "x": 50,
-     "y": 88
+     "x": 62.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -368,7 +380,8 @@
    "reuse": null,
    "image": "11",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p12",
@@ -392,8 +405,8 @@
     {
      "text": "XOẸT",
      "size": "XL",
-     "x": 34,
-     "y": 30,
+     "x": 28.0,
+     "y": 86.0,
      "rotate": -8
     }
    ],
@@ -401,7 +414,8 @@
    "reuse": null,
    "image": "12",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p13",
@@ -425,16 +439,16 @@
      "who": "du",
      "type": "say",
      "text": "Lùi lại, hai đứa.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [
     {
      "text": "KENG",
      "size": "XL",
-     "x": 70,
-     "y": 64,
+     "x": 74.0,
+     "y": 74.0,
      "rotate": -8
     }
    ],
@@ -442,7 +456,8 @@
    "reuse": null,
    "image": "13",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p14",
@@ -472,15 +487,15 @@
      "who": "lang",
      "type": "say",
      "text": "Lâu quá không gặp, Vọng.",
-     "x": 50,
-     "y": 8
+     "x": 66.0,
+     "y": 70.0
     },
     {
      "who": "du",
      "type": "say",
      "text": "Tao không có gì để nói với mày.",
-     "x": 50,
-     "y": 88
+     "x": 40.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -488,7 +503,8 @@
    "reuse": null,
    "image": "14",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p15",
@@ -504,7 +520,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, night, dark background, moonlight. The boy: {mun.nua}, confused, looking up.",
+   "action_en": "1boy, solo, close-up, portrait, night, dark background, soft moonlight, bright face. The boy: {mun.nua}, messy hair falling over his forehead, confused, eyebrows raised, looking to the side.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -512,8 +528,8 @@
      "who": "mun",
      "type": "inner",
      "text": "Vọng? Sao hắn biết tên thật của thầy?",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -521,7 +537,8 @@
    "reuse": null,
    "image": "15",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p16",
@@ -545,15 +562,15 @@
      "who": "",
      "type": "narr",
      "text": "Người đeo mặt nạ thấy mặt Mun. Hắn đứng khựng lại.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 5.0
     },
     {
      "who": "lang",
      "type": "say",
      "text": "…Ra vậy.",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -561,7 +578,8 @@
    "reuse": null,
    "image": "16",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p17",
@@ -583,7 +601,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, night, dark background, dim light. {@coc} hides inside the open dusty red jacket of a boy, only two big round white eyes visible, trembling, one tiny arm stretched out.",
+   "action_en": "1boy, solo, chest focus, head out of frame, night, dark background, dim light. The boy wears an open dusty red cloth haori jacket over a black turtleneck. {@coc} hides inside the open jacket on his chest, only two big round white eyes and one tiny black arm visible, trembling.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -591,8 +609,8 @@
      "who": "",
      "type": "narr",
      "text": "Trong áo Mun, Cộc run bần bật. Nó cứ đòi chui ra.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 2.0
     }
    ],
    "sfx": [],
@@ -600,7 +618,8 @@
    "reuse": null,
    "image": "17",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p18",
@@ -616,7 +635,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, from above, full body, night, dark background, stone ground. The girl: {hac.ca}, fallen on the ground, terrified, looking up. Her own long dark shadow lies on the pale stone in front of her, a black crescent sickle blade comes down toward that shadow.",
+   "action_en": "1girl, solo, sitting on the ground, from side, full body, night, dark background, moonlight, pale stone ground. The girl: {hac.ca}, leaning back on her hands, terrified. Her long black shadow stretches across the pale stone ground in front of her, the giant curved blade of a sickle comes down from above and touches the shadow.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -624,8 +643,8 @@
      "who": "hac",
      "type": "inner",
      "text": "Hắn nhắm bóng mình!",
-     "x": 50,
-     "y": 8
+     "x": 36.0,
+     "y": 6.0
     }
    ],
    "sfx": [],
@@ -633,7 +652,8 @@
    "reuse": null,
    "image": "18",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p19",
@@ -657,8 +677,8 @@
      "who": "hac",
      "type": "yell",
      "text": "MUN! LẤY BÓNG TÔI ĐI!",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -666,7 +686,8 @@
    "reuse": null,
    "image": "19",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p20",
@@ -690,8 +711,8 @@
      "who": "",
      "type": "narr",
      "text": "Lần đầu tiên, Mun mượn bóng của một con người.",
-     "x": 50,
-     "y": 97
+     "x": 50.0,
+     "y": 97.0
     }
    ],
    "sfx": [],
@@ -699,7 +720,8 @@
    "reuse": null,
    "image": "20",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p21",
@@ -721,7 +743,7 @@
      "expression": ""
     }
    ],
-   "action_en": "2boys, action shot, dynamic, from side, night, dark background. The boy: {mun.nua}, with two big black feathered bird wings made of ink-like shadow, strikes forward with one wing. The white-haired man: {lang.nua}, blocks with {@liem}, pushed back, white hair flying, sparks.",
+   "action_en": "1boy, solo, action shot, dynamic angle, from side, night, dark blue background, moonlight, speed lines. The boy: {mun.nua}, shouting angrily, leaning far forward, two huge black feathered bird wings made of ink-like shadow grow from his back, one wing sweeps forward in front of him like a blade, white sparks at the tip of the wing, flying black feathers.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -729,16 +751,16 @@
      "who": "mun",
      "type": "shout",
      "text": "Cút khỏi làng tui!",
-     "x": 50,
-     "y": 8
+     "x": 36.0,
+     "y": 90.0
     }
    ],
    "sfx": [
     {
      "text": "RẦM",
      "size": "XL",
-     "x": 50,
-     "y": 66,
+     "x": 74.0,
+     "y": 74.0,
      "rotate": -8
     }
    ],
@@ -746,7 +768,8 @@
    "reuse": null,
    "image": "21",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p22",
@@ -762,7 +785,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, night, dark background. The boy: {mun.nua}, with black feathered bird wings made of ink-like shadow, looks at his own shoulder in surprise, a thin cut in the jacket with black soot smoke rising from it.",
+   "action_en": "1boy, solo, upper body, night, dark blue background, moonlight, bright face. The boy: {mun.nua}, mouth closed, head turned to the side, looking down at the shoulder of his red jacket in surprise, one long slash tear across the shoulder of the red jacket, black cloth visible inside the tear, tiny black ink drops float up from the tear, falling black feathers.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -803,8 +826,8 @@
      "who": "",
      "type": "narr",
      "text": "Lưỡi liềm chém trúng bóng của Hạc. Nên người đau là Hạc.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -812,7 +835,8 @@
    "reuse": null,
    "image": "23",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p24",
@@ -836,15 +860,15 @@
      "who": "lang",
      "type": "say",
      "text": "Cho mượn rồi, mà bóng vẫn dính gót con nhỏ một sợi.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 82.0
     },
     {
      "who": "lang",
      "type": "say",
      "text": "Nó chưa biết gì hết hả, Vọng?",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -852,7 +876,8 @@
    "reuse": null,
    "image": "24",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p25",
@@ -868,7 +893,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, from behind, over the shoulder, night, dark background, moonlight. The white-haired man: very long straight white hair, long black high-collar robe, turning his head, only the edge of the smooth blank white mask visible.",
+   "action_en": "solo, from behind, back of head, facing away, no face, upper body, night, dark blue sky, big moon. A tall person with very long straight white hair flowing over the back of a long black high-collar robe stands on a dark roof and looks at the moon, black gloves.",
    "background_en": "",
    "technique": null,
    "dialogue": [

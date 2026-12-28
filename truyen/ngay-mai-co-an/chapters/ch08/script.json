@@ -64,14 +64,14 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Tôi thấy sợi dây nhỏ hơn. Tôi thấy mà lo canh anh Khải, bỏ qua luôn.",
+     "text": "Khúc dây trong gói nhỏ hơn dây đèn chùm. Tôi thấy rồi, mà lo canh anh Khải nên bỏ qua.",
      "x": 50,
      "y": 7
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Còng ảnh là tôi mà.",
+     "text": "Người còng ảnh là tôi mà.",
      "x": 72,
      "y": 90,
      "off": true,
@@ -241,23 +241,23 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Hồi hôm tôi chỉ lo canh cổ tay anh Khải.",
-     "x": 30,
-     "y": 13
+     "text": "Hồi hôm tôi chỉ lo coi tay anh Khải có đeo đồng hồ không.",
+     "x": 26,
+     "y": 9
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Hung thủ nào cũng được phát cái này. Trong rạp còn ai có?",
-     "x": 30,
-     "y": 24
+     "text": "Đồng hồ này, hung thủ nào cũng được phát. Trong rạp còn ai đeo?",
+     "x": 24,
+     "y": 74
     },
     {
      "who": "nha",
      "type": "say",
      "text": "Ông Lộc kìa. Đồ xịn không đeo, đeo cái đó, quê thấy ghê.",
-     "x": 56,
-     "y": 89
+     "x": 58,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -288,16 +288,23 @@
     {
      "who": "loc",
      "type": "say",
-     "text": "Đoàn hát thuê rạp tôi còn tám năm. Có người chết mới đóng cửa, bán đất được.",
+     "text": "Hợp đồng thuê rạp còn tám năm. Phải có người chết, rạp đóng cửa, tôi mới bán đất được.",
      "x": 50,
      "y": 7
     },
     {
      "who": "loc",
      "type": "say",
-     "text": "Tôi viết thư, nói đoàn hát chiếm rạp nhà tôi.",
+     "text": "Tôi viết cho Hộp thư 44, than đoàn hát chiếm rạp nhà tôi.",
      "x": 50,
-     "y": 91
+     "y": 84
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Con dao trong túi ông Lộc còn dính sợi dây.",
+     "x": 50,
+     "y": 97
     }
    ],
    "sfx": [],
@@ -334,23 +341,18 @@
     {
      "who": "loc",
      "type": "say",
-     "text": "Lúc đầu tính cô Nhã kìa. Tối thứ Năm, cái loa đổi ý.",
+     "text": "Lúc đầu cái loa tính giết cô Nhã kìa.",
      "x": 66,
      "y": 8
     },
     {
      "who": "loc",
      "type": "say",
-     "text": "Nó biểu thả đèn ngay chỗ thằng Khải hay đứng.",
-     "x": 66,
-     "y": 80
-    },
-    {
-     "who": "loc",
-     "type": "say",
-     "text": "Dặn xong, nó kêu tôi gỡ luôn cái loa.",
-     "x": 66,
-     "y": 92
+     "text": "Tối thứ Năm nó đổi ý, biểu tôi thả đèn trúng thằng Khải. Dặn xong, nó kêu gỡ loa.",
+     "x": 70,
+     "y": 90,
+     "off": true,
+     "ten": "Lộc"
     }
    ],
    "sfx": [],
@@ -381,14 +383,14 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Hai cái trước tôi tưởng hàng dỏm, không đo.",
+     "text": "Đồng hồ của hai vụ trước, tôi tưởng hàng dỏm nên không đo.",
      "x": 64,
      "y": 80
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Giờ đo mới thấy sai y như nhau. Sớm đúng bốn phút.",
+     "text": "Giờ đo mới thấy sai y như nhau: sớm đúng bốn phút.",
      "x": 64,
      "y": 92
     }

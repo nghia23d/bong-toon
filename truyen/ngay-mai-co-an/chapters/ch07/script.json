@@ -65,8 +65,8 @@
      "who": "loc",
      "type": "say",
      "text": "Vé bán hết rồi. Dây thì hồi chiều cô soát đủ rồi mà.",
-     "x": 70,
-     "y": 18
+     "x": 72,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -258,7 +258,15 @@
    "action_en": "KHAI stands in the LEFT wing beside the iron ladder, golden stage light on his face; in the RIGHT foreground the dark profile of AN hidden behind a black curtain, slowly pulling the white glove off one hand",
    "background_en": "the dim LEFT wing of the stage: black side curtains, ropes on iron pegs, brick wall, an iron ladder fixed to the wall",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Tháo găng ra. Lát nữa còn bắt người.",
+     "x": 74,
+     "y": 91
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -391,8 +399,9 @@
      "who": "an",
      "type": "say",
      "text": "Hết vở rồi, anh Khải.",
-     "x": 70,
-     "y": 8
+     "x": 84,
+     "y": 8,
+     "than": 68
     },
     {
      "who": "khai",
@@ -596,7 +605,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Đèn nào hồi chiều cũng soát rồi. Anh đừng diễn nữa.",
+     "text": "Đèn soát hết hồi chiều rồi. Anh đừng diễn nữa.",
      "x": 72,
      "y": 7,
      "off": true,
@@ -659,7 +668,7 @@
     {
      "who": "khai",
      "type": "say",
-     "text": "Còn bốn phút. Cô tháo còng đi. Còn cậu, trả lời tôi:",
+     "text": "Chín giờ là đèn rơi xuống chỗ này. Tháo còng đi! Còn cậu, trả lời tôi:",
      "x": 34,
      "y": 7
     },
@@ -667,8 +676,9 @@
      "who": "khai",
      "type": "say",
      "text": "Mỗi tối, cậu kể chuyện này cho ai nghe?",
-     "x": 34,
-     "y": 90
+     "x": 16,
+     "y": 90,
+     "than": 36
     }
    ],
    "sfx": [],
@@ -710,7 +720,7 @@
    "shot": "extreme close-up looking up",
    "group_with": null,
    "cast": [],
-   "action_en": "high above, the thin beige rope, sliced two thirds through, tears apart; the lantern below it tilts; far behind, at the edge of a black backdrop, a hand in a cream sleeve has just pulled the rope",
+   "action_en": "high above the wings of the theatre, one thin beige rope comes straight down from the dark ceiling and it has just torn apart in the middle, loose fibres in the air; directly below the torn end the big brass stage lantern has started to fall, tilted, with a short piece of torn rope still tied to its ring; the lantern hung ONLY on this rope: NO wall bracket, NO iron arm, NO hook on the wall; far behind, at the edge of a black backdrop, a hand in a cream sleeve holds the upper rope; no other person visible",
    "background_en": "dark theatre ceiling, dust in golden light",
    "technique": null,
    "dialogue": [],
@@ -749,7 +759,7 @@
      "expression": "flying backwards, shocked"
     }
    ],
-   "action_en": "KHAI, still chained by one wrist to the iron ladder on the RIGHT, pushes UYEN away to the LEFT with his free arm; a huge shadow falls over him",
+   "action_en": "KHAI, still locked by one wrist with a steel handcuff to a rung of the iron ladder on the RIGHT, pushes UYEN away to the LEFT with his free arm; above him the big lit brass stage lantern is falling straight down out of the dark, tilted, a torn piece of rope trailing behind it, white motion lines; NO wall bracket, NO iron arm, the lantern is not attached to anything; a huge shadow falls over him",
    "background_en": "speed and golden dust, brick wall",
    "technique": null,
    "dialogue": [],
@@ -840,15 +850,17 @@
      "who": "khai",
      "type": "say",
      "text": "Cậu giống Yên quá.",
-     "x": 50,
-     "y": 7
+     "x": 32,
+     "y": 80,
+     "than": 30
     },
     {
      "who": "khai",
      "type": "say",
      "text": "Nhìn đồ giỏi… hơn nhìn người.",
-     "x": 50,
-     "y": 90
+     "x": 36,
+     "y": 92,
+     "than": 62
     }
    ],
    "sfx": [],
@@ -949,16 +961,16 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Người tôi vừa bắt…",
-     "x": 50,
-     "y": 6
+     "text": "Người tụi mình vừa bắt…",
+     "x": 30,
+     "y": 5
     },
     {
      "who": "an",
      "type": "inner",
      "text": "là người duy nhất muốn cứu họ.",
-     "x": 50,
-     "y": 92
+     "x": 30,
+     "y": 16
     }
    ],
    "sfx": [],
