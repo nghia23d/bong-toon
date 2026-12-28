@@ -99,7 +99,7 @@
     {
      "who": "mun",
      "type": "shout",
-     "text": "Ai cho mấy người vô hết đâu! Tôi mời có một đứa!",
+     "text": "Ai cho mấy người vô hết đâu! Tui mời có một đứa!",
      "x": 50.0,
      "y": 90.0
     }
@@ -175,8 +175,8 @@
     {
      "text": "XOẸT",
      "size": "XL",
-     "x": 46.0,
-     "y": 88.0,
+     "x": 70.0,
+     "y": 84.0,
      "rotate": -8
     }
    ],
@@ -210,7 +210,7 @@
      "type": "inner",
      "text": "Bóng cây chổi có chút xíu. Hết xài rồi.",
      "x": 50.0,
-     "y": 94.0
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -327,9 +327,9 @@
     {
      "who": "hac",
      "type": "inner",
-     "text": "Bóng hạc ngắn quá, với không tới tụi nó!",
-     "x": 50.0,
-     "y": 91.0
+     "text": "Bóng mình ngắn quá, với không tới tụi nó!",
+     "x": 66.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -423,17 +423,17 @@
      "who": "mun",
      "type": "shout",
      "text": "Hạc! Đứng yên đó!",
-     "x": 76.0,
-     "y": 6.0,
-     "than": 66.0
+     "x": 27.0,
+     "y": 92.0,
+     "than": 40.0
     }
    ],
    "sfx": [
     {
      "text": "RẮC",
      "size": "XL",
-     "x": 24.0,
-     "y": 80.0,
+     "x": 22.0,
+     "y": 58.0,
      "rotate": -8
     }
    ],
@@ -492,7 +492,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, dynamic pose, from below, cowboy shot, night, dark background. The girl: {hac.nua}, fierce brave eyes, shouting, long sleeves with navy cuffs, one arm stretched forward, open hand. Two gigantic black bird wings made of ink spread wide behind her, black feathers flying, soft warm light.",
+   "action_en": "1girl, solo, dynamic pose, from below, cowboy shot, night, dark background, village street. The girl: {hac.nua}, standing with fierce brave eyes, shouting, one arm stretched forward, open hand, plain back without wings. High above her head flies one gigantic pitch black crane bird made of flat black ink, long thin neck, long beak, one round white eye, wings spread over the whole sky, black feathers falling, soft warm light from below.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -520,6 +520,40 @@
    "inset_portrait": null,
    "group_with": null,
    "dat": 1
+  },
+  {
+   "id": "ch02-p14b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, dynamic, from behind, night, dark background, village street, old wooden houses. {@hoang} tumble and fly backwards in panic through a tall dark brown wooden double gate with diagonal braces out into the misty forest, blown away by a strong wind, black feathers in the air, warm light on the ground.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bóng hoang chạy sạch ra rừng.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [
+    {
+     "text": "ẦM",
+     "size": "XL",
+     "x": 30,
+     "y": 60,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "14b",
+   "inset_portrait": null,
+   "group_with": null
   },
   {
    "id": "ch02-p15",
@@ -623,7 +657,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng hôm sau. Còn sáu ngày.",
+     "text": "Sáng hôm sau. Còn sáu ngày tới Ngày Trời Tắt.",
      "x": 50.0,
      "y": 4.0
     }
@@ -729,6 +763,13 @@
      "x": 38.0,
      "y": 74.0,
      "than": 50.0
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Trưởng làng — người giữ luật",
+     "x": 50.0,
+     "y": 96.0
     }
    ],
    "sfx": [],
@@ -764,6 +805,13 @@
      "x": 26.0,
      "y": 6.0,
      "than": 52.0
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Thầy Dù — thầy của Mun",
+     "x": 50.0,
+     "y": 96.0
     }
    ],
    "sfx": [],
@@ -795,7 +843,7 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Mai có cuộc thi Giữ Lửa. Đậu thì ở lại.",
+     "text": "Mai thi Giữ Lửa. Đậu thì ở lại.",
      "x": 38.0,
      "y": 73.0
     },
@@ -842,24 +890,31 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Có ai tới thì chui vô áo tui nha. Tên gì? Thôi, tui kêu là Cộc.",
-     "x": 50.0,
-     "y": 78.0
+     "text": "Nhóc tên gì? Không nói được hả? Vậy kêu là Cộc nha.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "mun",
+     "type": "say",
+     "text": "Có ai tới thì chui vô áo tui.",
+     "x": 50,
+     "y": 18
     },
     {
      "who": "",
      "type": "narr",
      "text": "Một tiếng gõ là ừ. Hai tiếng là không.",
-     "x": 50.0,
-     "y": 96.0
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [
     {
      "text": "CỐC",
      "size": "S",
-     "x": 80.0,
-     "y": 60.0,
+     "x": 72,
+     "y": 62,
      "rotate": -8
     }
    ],
@@ -867,8 +922,7 @@
    "reuse": null,
    "image": "23",
    "inset_portrait": null,
-   "group_with": null,
-   "dat": 1
+   "group_with": null
   },
   {
    "id": "ch02-p24",
@@ -891,7 +945,7 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Nể cậu, ta cho nó thi. Nó tự rớt thì khỏi ai mang tiếng.",
+     "text": "Dù, ta nể cậu lần này thôi. Nó rớt thì đừng trách ta.",
      "x": 66.0,
      "y": 56.0,
      "than": 50.0
