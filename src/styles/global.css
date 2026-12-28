@@ -605,6 +605,8 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .bb-off::after{display:none} /* người nói ở ngoài khung (off: true): không chỉ vào ai trong tranh; câu nói thường thì đuôi quay ra mép trái hoặc phải */
 .bb-say.bb-off::after{display:block;inset:50% -.47em auto auto;transform:translateY(-50%) rotate(-45deg) skew(12deg,12deg)}
 .bb-say.bb-off.bb-l::after{inset:50% auto auto -.47em;transform:translateY(-50%) rotate(135deg) skew(12deg,12deg)}
+/* ten: "An" trong kịch bản = tên người nói nhỏ trên đầu câu, dùng khi người đó đứng ngoài khung */
+.bb-ten{display:block;margin:-.25em 0 .1em;font-family:var(--f);font-weight:800;font-size:max(11px,.72em);line-height:1.2;letter-spacing:.02em;text-transform:none;color:#A8281F}
 .bb-shout.bb-t::after{bottom:-1.55em}.bb-shout.bb-b::after{top:-1.55em;clip-path:polygon(50% 0,100% 100%,0 100%)}
 
 .bb-shout{background:#fff;border-width:3px;border-radius:.4em;-webkit-text-stroke:0;font-family:var(--sfx);font-size:clamp(17px,3.15cqw,26px);letter-spacing:.04em;padding:.45em .9em;transform:translate(-50%,-50%) rotate(-2deg);box-shadow:5px 5px 0 #15171F}

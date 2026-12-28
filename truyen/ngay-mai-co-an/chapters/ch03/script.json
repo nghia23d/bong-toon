@@ -49,7 +49,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng Chủ Nhật.",
+     "text": "Sáng Chủ Nhật. An gọi mọi người tới tiệm đèn.",
      "x": 50,
      "y": 2
     },
@@ -86,7 +86,15 @@
    "action_en": "AN pulls the white cotton glove off his LEFT hand, one finger at a time; his RIGHT hand is already bare, the other glove lies on the workbench",
    "background_en": "dark workbench, deep teal shadow",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Mỗi lần sắp chỉ mặt ai, An lại tháo găng.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -265,7 +273,8 @@
      "text": "Anh Hưng về quê từ trưa thứ Năm. Tối đó bác mới đổi kính.",
      "x": 30,
      "y": 7,
-     "off": true
+     "off": true,
+     "ten": "An"
     },
     {
      "who": "an",
@@ -273,7 +282,8 @@
      "text": "Từ đó anh đâu gặp bác nữa. Sao biết bác đeo cặp cũ?",
      "x": 30,
      "y": 90,
-     "off": true
+     "off": true,
+     "ten": "An"
     }
    ],
    "sfx": [],
@@ -323,10 +333,11 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Lúc đó dưới đất chỉ có kính tròn thôi.",
+     "text": "Lúc anh chạy vô, dưới đất chỉ có kính tròn.",
      "x": 26,
      "y": 77,
-     "off": true
+     "off": true,
+     "ten": "An"
     },
     {
      "who": "hung",
@@ -365,13 +376,13 @@
      "who": "an",
      "type": "say",
      "text": "Hung thủ đẩy bác từ trên gác xuống lúc mưa lớn nhất, nên không ai nghe.",
-     "x": 50,
+     "x": 72,
      "y": 6
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Xong mới treo cây đèn bằng sợi chỉ. Đầu chỉ bên kia cột vô giữa cây nhang.",
+     "text": "Rồi treo đèn lên bằng chỉ. Đầu kia cột ngang cây nhang.",
      "x": 56,
      "y": 92
     }
@@ -405,15 +416,15 @@
      "who": "an",
      "type": "say",
      "text": "Nhang cháy tới chỗ cột là chỉ đứt, đèn rớt.",
-     "x": 50,
-     "y": 6
+     "x": 34,
+     "y": 25
     },
     {
      "who": "an",
      "type": "say",
      "text": "Cái rầm đó là cây đèn. Lúc đó hung thủ đang ngồi uống nước bên kia đường.",
      "x": 30,
-     "y": 46
+     "y": 49
     }
    ],
    "sfx": [
@@ -476,7 +487,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Anh chạy vô trước tiên, gạt hết tro nhang. Mà mùi thì gạt không hết.",
+     "text": "Anh chạy vô trước tiên, gạt hết tro nhang. Mà mùi nhang trên gác vẫn còn.",
      "x": 30,
      "y": 8
     },
@@ -741,23 +752,23 @@
     {
      "who": "hung",
      "type": "say",
-     "text": "Hồi tập, thang để sẵn trong nhà, bác thì đeo kính tròn. Bữa đó trật hết trơn.",
+     "text": "Lúc tập, thang để sẵn trong nhà, bác đeo kính tròn. Tới bữa thiệt thì trật hết trơn.",
      "x": 50,
      "y": 7
     },
     {
      "who": "hung",
      "type": "say",
-     "text": "Tôi có lén giữ một cặp kính tập. Hoảng quá, móc ra bỏ dưới người bác.",
-     "x": 50,
+     "text": "Không thấy bác đeo kính tròn, tôi hoảng, móc đại cặp kính tập ra bỏ xuống.",
+     "x": 34,
      "y": 80
     },
     {
      "who": "hung",
      "type": "say",
-     "text": "Kính tập cặp nào cũng nứt sẵn y chang vậy đó.",
-     "x": 50,
-     "y": 92
+     "text": "Kính để tập, cặp nào cũng nứt sẵn y vậy.",
+     "x": 34,
+     "y": 91
     }
    ],
    "sfx": [],
@@ -907,22 +918,22 @@
      "who": "",
      "type": "narr",
      "text": "Khải — đạo diễn Nhà hát Đèn Dầu, khách quen của quầy",
-     "x": 26,
-     "y": 9
+     "x": 28,
+     "y": 77
     },
     {
      "who": "khai",
      "type": "say",
      "text": "Dạo này quầy có nhận món gì lạ không cậu?",
      "x": 30,
-     "y": 20
+     "y": 10
     },
     {
      "who": "an",
      "type": "say",
      "text": "Ở đây món nào cũng lạ.",
      "x": 70,
-     "y": 89
+     "y": 92
     }
    ],
    "sfx": [],
@@ -984,7 +995,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tối thứ Ba.",
+     "text": "Tối thứ Ba. Ông Thọ pha trà.",
      "x": 50,
      "y": 2
     },
