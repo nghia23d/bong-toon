@@ -9,9 +9,11 @@ Làm TRƯỚC khi viết lời tả tranh. Chủ web yêu cầu (28/12/2026): nh
 | Chạy Trước Biển | gọn, tô phẳng, nhiều đêm | kem, cam đất, xanh đêm biển | áo rộng, ủng, khăn quàng bay |
 | Kẻ Mượn Bóng | viền đậm, tô mảng phẳng | đỏ son, mực đen, vàng nắng chiều | áo khoác mở, quấn chân, tóc xù |
 | Sói Không Thất Hứa | mực mảnh, bóng xám loãng, nền gần như không màu (thẻ `spot color`) | xám tuyết, đỏ sẫm, vàng bùa | lông thú, chần bông, nhiều lớp, thắt dây |
-| Hải Tặc Đi Xin | dày, tròn, màu phẳng tươi | xanh ngọc, vàng nắng, san hô | vải vá, tay xắn, chân đất, đồ quá khổ |
+| Hải Tặc Đi Xin | viền đen dày sạch, màu phẳng, mây trắng to (đã chốt) | xanh ngọc, san hô, tím nhạt | vải vá, tay xắn, chân đất, đồ quá khổ |
 | Lạc Ơi, Tìm Giùm! (bạn có món đồ lạ) | sách tranh, nét tròn đều, viền nâu | kem, bạc hà, vàng bơ | học sinh, đầu tròn, đồ đơn giản |
 | Phái Té | nét gắt kiểu thập niên 90 | cam đất, xanh lục, trời vàng | đồ tập vá, cuộn chiếu, giày vải; mỗi người một khối: cuộn, vuông, cột, tròn |
+
+Mọi nhân vật chính da trắng sáng (`pale fair skin` trong bible): chủ web chê da nâu. Vẽ thử thấy da sậm thì sửa bible, đừng đợi vẽ xong cả chương.
 
 Truyện mới thêm một dòng ở đây trước khi vẽ. Trùng hai trong ba cột với truyện cũ thì đổi.
 
