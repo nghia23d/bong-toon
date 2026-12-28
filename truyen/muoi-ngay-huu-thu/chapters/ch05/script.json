@@ -120,7 +120,7 @@
     {
      "who": "phuc",
      "type": "say",
-     "text": "Bẩm, tối qua lão kêu đau chân, nên chưa đưa thư cho ai. Tiểu nhân thấy lão về nhà.",
+     "text": "Bẩm, tối qua lão kêu đau chân, nói mai mới đưa thư. Tiểu nhân thấy lão đi về nhà.",
      "x": 66,
      "y": 62
     }
@@ -312,7 +312,7 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Nhà đang gánh món nợ ba nghìn lượng cha nó để lại. Cô còn để mất tranh vua ban!",
+     "text": "Nhà này mới gỡ xong món nợ ba nghìn lượng. Giờ cô lại làm mất tranh vua ban!",
      "x": 38,
      "y": 70
     }
@@ -367,7 +367,7 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Diễn bán gần hết ruộng để trả rồi. Ta cũng mới biết.",
+     "text": "Nợ cha nó để lại. Diễn bán gần hết ruộng mới trả xong, ta cũng mới biết.",
      "x": 77,
      "y": 54,
      "than": 72
@@ -429,7 +429,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Nghe nói phu nhân tới hiệu Vạn Bảo. Để tại hạ đi hỏi thêm cho.",
+     "text": "Nghe nói phu nhân tới hiệu Vạn Bảo. Để tại hạ hỏi giúp cho.",
      "x": 28,
      "y": 88,
      "than": 34
@@ -550,7 +550,15 @@
    "action_en": "TIEN pulls the long flat bamboo spatula out of her bun in one smooth motion, a strand of hair falling loose",
    "background_en": "dark room, lamp rim light",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "inner",
+     "text": "Chàng giấu gì ở lớp trong?",
+     "x": 70,
+     "y": 90
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -670,7 +678,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Hưu thư viết sẵn từ trước tiệc. Câu này cũng vậy.",
+     "text": "Câu này nằm trong hưu thư viết sẵn. Vậy chàng tin ta từ trước tiệc rồi.",
      "x": 40,
      "y": 10,
      "than": 36
@@ -678,7 +686,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Đã tin ta, sao chàng không nói một lời?",
+     "text": "Sao chàng không nói một lời?",
      "x": 42,
      "y": 90
     }
@@ -754,6 +762,34 @@
    "image": "20"
   },
   {
+   "id": "ch05-p22",
+   "mood": "A",
+   "place": "le-vien",
+   "scene_tint": "lantern light",
+   "shot": "extreme close-up",
+   "group_with": null,
+   "cast": [],
+   "action_en": "a narrow yellowish pawn ticket with illegible brush strokes unfolds in THOI's pale fingers; a square red seal impression at the bottom",
+   "background_en": "blurred lantern",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Chủ hiệu Vạn Bảo khai rồi. Kẻ đem cầm Bến Xuân để lại tờ này.",
+     "x": 34,
+     "y": 88,
+     "off": true,
+     "ten": "Thôi Vân Hạc"
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "22"
+  },
+  {
    "id": "ch05-p21",
    "mood": "A",
    "place": "le-vien",
@@ -781,7 +817,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Chủ hiệu Vạn Bảo khai rồi. Kẻ đem cầm Bến Xuân để lại tờ này.",
+     "text": "Phu nhân xem kỹ con dấu đi.",
      "x": 38,
      "y": 8,
      "than": 36
@@ -792,24 +828,6 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "21"
-  },
-  {
-   "id": "ch05-p22",
-   "mood": "A",
-   "place": "le-vien",
-   "scene_tint": "lantern light",
-   "shot": "extreme close-up",
-   "group_with": null,
-   "cast": [],
-   "action_en": "a narrow yellowish pawn ticket with illegible brush strokes unfolds in THOI's pale fingers; a square red seal impression at the bottom",
-   "background_en": "blurred lantern",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": null,
-   "image": "22"
   },
   {
    "id": "ch05-p23",
