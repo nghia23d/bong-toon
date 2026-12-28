@@ -15,7 +15,7 @@ const SAU = bui(14, 1), TRUOC = bui(6, 2);
   {list.map((s, i) => { const b = `/truyen/${s.slug}/bn-`, tai = { alt: '', width: 1536, height: 1024, decoding: 'async', sizes: '(max-width:860px) 360px, 900px', ...(i > 2 ? { loading: 'lazy' } : i ? {} : { fetchpriority: 'high' }) }; return (
     <article class={`bn-o${i ? '' : ' on'}`} data-bui={s.banner.bui} style={`--x:${s.banner.x};--y:${s.banner.y}${s.banner.xd ? `;--xd:${s.banner.xd}` : ''}`}>
       <div class="bn-khung" aria-hidden="true">
-        <img class="bn-nen" src={`${b}nen.webp`} srcset={`${b}nen-s.webp 900w, ${b}nen.webp 1536w`} {...tai}>
+        <img class="bn-nen" src={`${b}nen.webp`} srcset={`${b}nen-s.webp 900w, ${b}nen.webp 1536w`} {...tai} sizes="(max-width:860px) 300px, 900px">
         <span class="bn-bui">{SAU.map((x) => <i style={x}></i>)}</span>
       </div>
       <div class="bn-nguoi" aria-hidden="true"><img class="bn-nv" src={`${b}nv.webp`} srcset={`${b}nv-s.webp 1080w, ${b}nv.webp 1536w`} {...tai}></div>
