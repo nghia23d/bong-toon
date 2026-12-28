@@ -78,7 +78,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1girl, solo, upper body, late afternoon, warm light, blurry crowd background. A gentle young mother, 25 years old, long black braid, plain cream shirt, smiles with tears in her eyes at the small baby wrapped in white cloth in her arms.",
+   "action_en": "1girl, solo, upper body, late afternoon, warm light, blurry crowd background. A gentle young mother, 25 years old, long black braid, plain cream shirt, smiles with tears in her eyes at the tiny newborn baby in her arms, the baby is bald, eyes closed, wrapped in white cloth.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -241,7 +241,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, multiple boys, children, golden hour, warm sunlight, detailed village alley background, old wooden houses. The boy: {mun.ca}, crouching, happy grin, holding out both hands toward the viewer. In the foreground three small village children in plain shirts seen from behind, one child holds a round woven rattan ball.",
+   "action_en": "1boy, multiple boys, children, golden hour, warm sunlight, detailed village alley background, old wooden houses. The boy: {mun.ca}, crouching, happy grin, holding out both hands toward the viewer. Three small village children stand in front of him, seen from behind, plain loose shirts, the middle child holds a round woven rattan ball.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -268,7 +268,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "multiple boys, children, running, from behind, dust, late afternoon, warm sunlight, village street background, old wooden houses. Three small village children in plain shirts run away down the alley in panic, arms up, a round woven rattan ball rolls on the ground behind them.",
+   "action_en": "2boys, 1girl, children, running toward viewer, from front, dust, late afternoon, warm sunlight, village street background, old wooden houses. Three small village children run toward the viewer in panic, arms up, crying mouths: a chubby boy in a brown shirt, a small girl with pigtails in a cream shirt, a thin boy in a grey shirt.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -302,7 +302,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, comic, late afternoon, empty village alley background. The boy: {mun.nua}, holding a round woven rattan ball in both hands, awkward smile, sweatdrop.",
+   "action_en": "1boy, solo, upper body, late afternoon, blurry old wooden houses with tiled roofs and green trees background. The boy: {mun.nua}, holding a round woven rattan ball in both hands, awkward crooked smile, raised eyebrows, one sweatdrop.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -418,7 +418,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, 1girl, from front, upper body, comic, late afternoon, village alley background, old wooden houses. The boy in front: {mun.nua}, facing the viewer, a round white rice cake held in his teeth, caught, guilty wide eyes looking sideways, sweatdrop, shoulders raised. The girl standing behind him: {hac.nua}, one hand gripping the back of his jacket collar, looking down at him, cold half-closed eyes.",
+   "action_en": "1boy, solo, upper body, from front, late afternoon, blurry old wooden houses background. The boy: {mun.nua}, a round white rice cake held in his teeth, caught, guilty wide eyes looking sideways, sweatdrop, shoulders raised, a slender hand in a white sleeve reaches in from the side and grips his jacket collar.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -426,22 +426,16 @@
      "who": "hac",
      "type": "say",
      "text": "Bánh cúng. Lỗi thứ ba trong tuần.",
-     "x": 72.0,
-     "y": 9.0
+     "x": 50,
+     "y": 8,
+     "off": true
     },
     {
      "who": "mun",
      "type": "say",
      "text": "Tui đếm có hai à.",
-     "x": 66.0,
-     "y": 88.0
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Hạc — con trưởng làng, giỏi nhất lớp võ bóng, môn đánh bằng cái bóng của mình",
-     "x": 20.0,
-     "y": 70.0
+     "x": 50,
+     "y": 8
     }
    ],
    "sfx": [],
@@ -449,8 +443,7 @@
    "reuse": null,
    "image": "13",
    "inset_portrait": null,
-   "group_with": null,
-   "dat": 1
+   "group_with": null
   },
   {
    "id": "ch01-p14",
@@ -473,17 +466,24 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Lo ăn vụng đi. Cả lớp đang tập để thi kìa.",
-     "x": 50.0,
-     "y": 78.0
+     "text": "Còn ăn vụng nữa. Cả lớp đang tập để thi kìa.",
+     "x": 50,
+     "y": 8
     },
     {
      "who": "mun",
      "type": "say",
      "text": "Thi gì?",
-     "x": 30.0,
-     "y": 93.0,
+     "x": 50,
+     "y": 80,
      "off": true
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hạc — con trưởng làng, giỏi nhất lớp võ bóng, môn đánh bằng cái bóng của mình",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -491,8 +491,7 @@
    "reuse": null,
    "image": "14",
    "inset_portrait": null,
-   "group_with": null,
-   "dat": 1
+   "group_with": null
   },
   {
    "id": "ch01-p15",
@@ -529,7 +528,7 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Lúc đó chỉ có Đèn Mẹ níu bóng lại. Đèn tắt là mất hết.",
+     "text": "Lúc đó chỉ còn lửa Đèn Mẹ giữ được bóng. Lửa tắt là mất hết.",
      "x": 50.0,
      "y": 80.0
     },
@@ -671,7 +670,7 @@
      "expression": ""
     }
    ],
-   "action_en": "2boys, upper body, dusk, purple sky, wooden houses background. The man: {du.nua}, lazy gentle smile, holding a {@du} over both of them. The boy: {mun.nua}, looking up at the umbrella, surprised.",
+   "action_en": "2boys, upper body, dusk, purple sky, wooden houses background. The man: {du.nua}, lazy gentle smile, holding a {@du} over both of them. The boy: {mun.nua}, arms down, looking up, surprised. Only the man holds the umbrella.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -718,7 +717,7 @@
      "expression": ""
     }
    ],
-   "action_en": "2boys, walking, from behind, full body, dusk, purple and orange sky, narrow village street, old wooden houses, paper lanterns, detailed background. The man: long loose sage green robe, shoulder-length wavy medium brown hair, holding a {@du} over both of them. The boy: messy short black hair, dusty red short jacket, loose dark grey trousers, hands behind his head.",
+   "action_en": "2boys, walking, from front, full body, dusk, purple and orange sky, narrow village street, old wooden houses, paper lanterns, detailed background. The man: {du.ca}, walking, holding a {@du} over both of them, looking down at the boy. The boy: {mun.ca}, walking next to him, both hands behind his head, looking up at the man.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -783,7 +782,8 @@
      "type": "say",
      "text": "Hễ bí là thầy nói chuyện mưa.",
      "x": 60.0,
-     "y": 95.0
+     "y": 95.0,
+     "off": true
     }
    ],
    "sfx": [],
@@ -801,7 +801,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, night, dark blue night sky, stars, {@cong}. The gate is closed with a thick wooden bar, warm lantern light on the old wood, seen from inside the village.",
+   "action_en": "no humans, night, dark blue night sky, stars, {@cong}. The two huge dark brown wooden doors are closed and locked with one long thick horizontal wooden beam, warm lantern light on the old wood, high stone wall on both sides.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -870,14 +870,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, lying on back, upper body, indoors, night, dark interior, {@nha}. The boy: {mun.den}, lying on a straw mat under a grey blanket, eyes open, one hand on his own chest, a small oil lamp with a warm flame beside his pillow.",
+   "action_en": "1boy, solo, lying on back, upper body, indoors, night, dark interior, {@nha}. The boy: {mun.den}, lying on a straw mat under a grey blanket, eyes open, one hand on his own chest, his other arm hidden under the blanket, a small oil lamp with a warm flame beside his pillow.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "du",
      "type": "say",
-     "text": "Gió thôi. Ngủ đi. Nhớ đừng để tắt đèn.",
+     "text": "Gió thôi, Mun. Ngủ đi. Nhớ lời thầy, đừng để tắt đèn.",
      "x": 50.0,
      "y": 7.0,
      "off": true
@@ -892,7 +892,7 @@
     {
      "who": "mun",
      "type": "inner",
-     "text": "Mà sao nghe là đau ngay chỗ này?",
+     "text": "Mà sao nghe tiếng đó, chỗ này lại đau?",
      "x": 50.0,
      "y": 92.0
     }
@@ -919,7 +919,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, from behind, cowboy shot, night, dark background, {@cong}. A boy with messy short black hair and a dusty red short jacket stands in front of the huge closed wooden gate, one ear and one hand pressed against the wood.",
+   "action_en": "1boy, solo, from side, cowboy shot, night, dark background, {@cong}. The boy: {mun.ca}, one ear and one hand pressed against the huge closed wooden gate, listening, serious.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -960,7 +960,7 @@
      "expression": ""
     }
    ],
-   "action_en": "hands focus, close-up, head out of frame, night, dark background. Two hands in rolled up dusty red sleeves lift a thick heavy wooden bar from an old wooden gate, thin cold blue light in the gap between the two gate doors.",
+   "action_en": "hands focus, close-up, head out of frame, night, dark background. Two hands in wide dusty red sleeves hold one long thick heavy wooden beam from below, fingers wrapped around the beam, dark brown wooden gate doors behind, a thin line of cold blue light between the two doors.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1008,7 +1008,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, crouching, from side, night, dark background, stone ground. The boy: {mun.nua}, looking down in surprise at {@coc} that hugs his leg.",
+   "action_en": "1boy, solo, crouching, from side, full body, night, dark background, stone ground. The boy: {mun.ca}, crouching, hands resting on his knees, looking down in surprise at {@coc} that stands on the ground in front of his feet.",
    "background_en": "",
    "technique": null,
    "dialogue": [
