@@ -1,7 +1,7 @@
 {
  "n": 5,
  "title": "Lớp giấy thứ hai",
- "hook": "Tờ cầm đồ Bến Xuân ở hiệu Vạn Bảo mang ấn riêng của Bùi Diễn.",
+ "hook": "Ấn này là thật, hay có người làm giả?",
  "panels": [
   {
    "id": "ch05-p01",
@@ -214,7 +214,7 @@
     {
      "who": "kinhtrieu",
      "type": "say",
-     "text": "Phu nhân, lão không tự ngã. Vai áo lão còn in năm ngón tay bùn.",
+     "text": "Phu nhân, lão không tự ngã. Cổ tay lão bầm năm dấu ngón tay.",
      "x": 30,
      "y": 54
     },
@@ -280,39 +280,6 @@
    "image": "04"
   },
   {
-   "id": "ch05-p06",
-   "mood": "A",
-   "place": "tay-vien",
-   "scene_tint": "grey afternoon light",
-   "shot": "medium shot at the window, afternoon",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "tien",
-     "version": "default",
-     "position": "mid",
-     "expression": "lonely, waiting"
-    }
-   ],
-   "action_en": "TIEN sits by the open lattice window looking at the empty windowsill where letters used to be left",
-   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Không còn ai mang thư. Nhạn cũng im lặng.",
-     "x": 50,
-     "y": 98
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "06"
-  },
-  {
    "id": "ch05-p07",
    "mood": "A",
    "place": "sanh-tiec",
@@ -347,7 +314,7 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Nhà đang nợ ba nghìn lượng, tranh vua ban lại mất đúng lúc này!",
+     "text": "Cha Diễn để lại món nợ ba nghìn lượng, tranh vua ban lại mất đúng lúc này!",
      "x": 38,
      "y": 70
     }
@@ -402,7 +369,7 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Diễn bán gần hết ruộng rồi. Nó không nói với ai.",
+     "text": "Diễn bán gần hết ruộng để trả rồi. Ta cũng mới biết.",
      "x": 77,
      "y": 54,
      "than": 72
@@ -413,39 +380,6 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "08"
-  },
-  {
-   "id": "ch05-p09",
-   "mood": "A",
-   "place": "sanh-tiec",
-   "scene_tint": "pale afternoon light through lattice doors",
-   "shot": "crop of ch05-p08",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "tien",
-     "version": "default",
-     "position": "fg",
-     "expression": "doubt creeping in"
-    }
-   ],
-   "action_en": "reuse crop of ch05-p08: TIEN's face, doubt",
-   "background_en": "the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": {
-    "from": "ch05-p08",
-    "crop": [
-     0,
-     10,
-     55,
-     70
-    ]
-   },
-   "image": null
   },
   {
    "id": "ch05-p10",
@@ -497,7 +431,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Phu nhân đừng ở một mình. Còn hiệu Vạn Bảo, để tại hạ đi hỏi lại.",
+     "text": "Nghe nói phu nhân tới hiệu Vạn Bảo. Để tại hạ đi hỏi thêm cho.",
      "x": 28,
      "y": 88,
      "than": 34
@@ -738,7 +672,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "“Ta tin nàng.” Nhạn cũng từng viết đúng câu ấy.",
+     "text": "Chàng viết câu này từ trước tiệc.",
      "x": 40,
      "y": 10,
      "than": 36
@@ -746,7 +680,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Chàng là... Nhạn?",
+     "text": "Đã tin ta, sao chàng không nói một lời?",
      "x": 42,
      "y": 90
     }

@@ -1,7 +1,7 @@
 {
  "n": 6,
  "title": "Con dấu",
- "hook": "Chàng không cho nàng một lý do nào. Đêm thứ tám, Tiên phải chọn: nghe lời chồng ở nhà, hay theo Thôi Vân Hạc tới Bến Tây.",
+ "hook": "Còn hai đêm nữa là tới hẹn ở Bến Tây.",
  "panels": [
   {
    "id": "ch06-p01",
@@ -31,7 +31,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ sáu. Thôi Vân Hạc đem tờ cầm đồ tới. Tiên so với ấn trên hưu thư.",
+     "text": "Ngày thứ sáu. Tiên đặt tờ cầm đồ Thôi Vân Hạc đem tới cạnh hưu thư.",
      "x": 50,
      "y": 2
     }
@@ -162,39 +162,6 @@
    "image": "02a"
   },
   {
-   "id": "ch06-p02b",
-   "mood": "A",
-   "place": "tay-vien",
-   "scene_tint": "soft lavender dusk with a warm oil lamp",
-   "shot": "crop of ch06-p02a",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "tien",
-     "version": "default",
-     "position": "fg",
-     "expression": "biting her lower lip"
-    }
-   ],
-   "action_en": "reuse crop of ch06-p02a: TIEN biting her lower lip, her half-raised hand slowly closing",
-   "background_en": "workbench and lattice window, soft blur",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": {
-    "from": "ch06-p02a",
-    "crop": [
-     50,
-     10,
-     50,
-     80
-    ]
-   },
-   "image": null
-  },
-  {
    "id": "ch06-p03",
    "mood": "A",
    "place": "van-bao",
@@ -246,39 +213,6 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "03a"
-  },
-  {
-   "id": "ch06-p03b",
-   "mood": "A",
-   "place": "tay-vien",
-   "scene_tint": "soft lavender dusk with a warm oil lamp",
-   "shot": "close-up, night",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "tien",
-     "version": "default",
-     "position": "fg",
-     "expression": "grim focus"
-    }
-   ],
-   "action_en": "night: alone at her workbench, TIEN practises with the bamboo spatula on a torn scrap of old mounted paper, splitting the layers again and again, a pile of failed scraps beside the lamp",
-   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Chờ ngày được bóc bức giả, Tiên bóc thử cho chắc tay.",
-     "x": 50,
-     "y": 2
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": null,
-   "image": "03c"
   },
   {
    "id": "ch06-p04",
@@ -402,7 +336,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Chữ cũng giả được. Lòng người cũng vậy.",
+     "text": "Chữ cũng giả được. Lòng người thì càng dễ.",
      "x": 26,
      "y": 90
     }
@@ -482,7 +416,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Còn câu “Ta tin nàng”? Chàng tin thiếp thật sao?",
+     "text": "Còn câu “Ta tin nàng”? Sao chàng không nói thẳng với thiếp?",
      "x": 28,
      "y": 14
     },
@@ -499,47 +433,6 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "08"
-  },
-  {
-   "id": "ch06-p09",
-   "mood": "A",
-   "place": "thu-phong",
-   "scene_tint": "dim amber candlelight in dark wood",
-   "shot": "crop of ch06-p06",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "dien",
-     "version": "default",
-     "position": "fg",
-     "expression": "pained, silent"
-    }
-   ],
-   "action_en": "reuse crop of ch06-p06: DIEN, lips pressed, unable to answer",
-   "background_en": "a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "say",
-     "text": "Thiếp hỏi một câu, chàng chỉ bảo đợi.",
-     "x": 52,
-     "y": 12
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "long",
-   "reuse": {
-    "from": "ch06-p06",
-    "crop": [
-     0,
-     10,
-     55,
-     70
-    ]
-   },
-   "image": null
   },
   {
    "id": "ch06-p09a",
@@ -1035,7 +928,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Tin chồng... hay tin Thôi Vân Hạc?",
+     "text": "Không có lý do nào cả. Vậy đêm thứ tám, ta vẫn đi.",
      "x": 52,
      "y": 84
     }

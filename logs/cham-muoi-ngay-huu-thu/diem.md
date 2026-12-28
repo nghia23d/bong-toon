@@ -99,3 +99,18 @@ Mốc của Nghĩa: cột nào cũng từ 8. Mỗi vòng một người đọc l
 
 - Cột dễ hiểu 7,5 vì hai câu (mẹo "thư vừa viết xong", Phúc nói dối về lão bán giấy). Đã viết lại sau vòng cuối, **chưa chấm lại**.
 - Tranh vẫn 7,5: mỗi vòng người đọc chê một chỗ nhỏ khác nhau.
+
+### 29/12/2026: người đọc thật chê chương 1, 2 chán, khó hiểu, chân vẽ sai
+
+Cột: dễ hiểu / thoại / tranh / muốn đọc tiếp. Mỗi vòng một người đọc mới.
+
+- Chương 1: bản cũ 6,5 / 7 / 7 / 7,5 → 6 / 6,5 / 7,5 / 6,5 → 7 / 7,5 / 8 / 8 → **8,5 / 8 / 8 / 8,5**
+- Chương 2: bản cũ 7 / 7,5 / 7 / 8 → 6 / 6,5 / 6,5 / 7,5 → 6,5 / 7,5 / 8 / 7,5 → **8 / 8,5 / 8 / 8,5**
+
+Đã sửa:
+- Mở đầu bằng Tiên, ai vào cảnh mới hiện thẻ tên người đó. Bỏ chữ nghề khó ("bồi", "thư thành"), giải thích "hưu thư" ngay khung đóng dấu.
+- Tiên biết cãi lại ở mọi cảnh. Bỏ khung thừa: chương 1 còn 22, chương 2 còn 19.
+- Dáng Bùi Diễn kéo dài 9–10 đầu, hai bàn chân chỉ hai hướng: nén phần dưới thắt lưng, cắt ngang trên bàn chân (chương 1 khung 18, chương 2 khung 11, 12, 14).
+- Tờ hưu thư ở cảnh đêm chương 1 trước là giấy trắng, nay có chữ và dấu đỏ.
+- Câu cuối chương trên web không lặp lại câu vừa đọc.
+- Chương 3–10: thay câu khó, bỏ 12 khung trùng ý, vá lỗ hổng (đêm trước tiệc Diễn ôm tranh đi đâu, món nợ từ đâu, vì sao dọa lão bán giấy, minh oan cho Thôi Nhạn).

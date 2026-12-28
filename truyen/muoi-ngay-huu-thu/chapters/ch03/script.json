@@ -1,7 +1,7 @@
 {
  "n": 3,
  "title": "Hiệu cầm đồ Vạn Bảo",
- "hook": "Thư Nhạn: \"Muốn biết ai lấy tranh, mở ngăn kéo thứ ba trong thư phòng chồng nàng.\"",
+ "hook": "Trong ngăn kéo thứ ba, chàng giấu thứ gì?",
  "panels": [
   {
    "id": "ch03-p01",
@@ -38,7 +38,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Người ta bảo chỉ hiệu Vạn Bảo dám cầm đồ ăn trộm.",
+     "text": "Nghe nói chỉ hiệu Vạn Bảo dám nhận đồ trộm cắp.",
      "x": 62,
      "y": 19,
      "than": 58
@@ -180,37 +180,6 @@
    "gap_after": "short",
    "reuse": null,
    "image": "06"
-  },
-  {
-   "id": "ch03-p05",
-   "mood": "A",
-   "place": "van-bao",
-   "scene_tint": "murky brown-yellow",
-   "shot": "medium two-shot, she below, he above behind bars",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "tien",
-     "version": "default",
-     "position": "fg",
-     "expression": "steady"
-    },
-    {
-     "id": "chutiem",
-     "version": "default",
-     "position": "mid",
-     "expression": "-"
-    }
-   ],
-   "action_en": "TIEN looks straight up at the PAWNSHOP OWNER (fat man in a brown silk cap) behind the bars FIX: The pawnshop owner shows his gold front tooth; the same dim shelf window as the pawnshop place reference, no moon.",
-   "background_en": "a dim pawnshop: a very tall dark counter with wooden bars, the shopkeeper's high window, shelves of pawned boxes and scroll cases behind, a hanging oil lamp",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "05"
   },
   {
    "id": "ch03-p07",
@@ -355,7 +324,7 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Hai ngày liền ra khỏi phủ. Ngồi chép kinh cho tĩnh tâm.",
+     "text": "Cô ra khỏi phủ hai ngày liền. Ngồi chép kinh cho tĩnh tâm.",
      "x": 72,
      "y": 51,
      "than": 74
@@ -389,7 +358,7 @@
     {
      "who": "lao",
      "type": "say",
-     "text": "Chính cô xin bồi bức tranh đó. Ai xui cô?",
+     "text": "Chính cô xin sửa bức tranh đó. Ai xui cô?",
      "x": 50,
      "y": 86
     }
@@ -550,7 +519,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Thật hay giả, bóc ra là biết.",
+     "text": "Cha thiếp giấu một mảnh giấy trong đó. Bóc ra là biết thật giả.",
      "x": 50,
      "y": 90
     }
@@ -576,14 +545,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười lăm năm trước, cha Tiên bồi Bến Xuân trong cung, giấu một mảnh giấy ở lớp trong cùng.",
+     "text": "Mười lăm năm trước, ông giấu nó trước mặt bà Thượng cung họ Hạ, người giữ tranh trong cung.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Ông dặn bà Thượng cung họ Hạ, người giữ tranh: “Chỉ con gái tôi được bóc.”",
+     "text": "Ông dặn: “Sau này, chỉ con gái tôi được bóc.”",
      "x": 50,
      "y": 98
     }
@@ -625,9 +594,10 @@
      "type": "say",
      "text": "Vậy xin bà Thượng cung họ Hạ cho phép!",
      "x": 26,
-     "y": 69,
+     "y": 71,
      "than": 32,
-     "off": true
+     "off": true,
+     "ten": "Tiên"
     },
     {
      "who": "dien",
@@ -789,45 +759,20 @@
    "action_en": "night: TIEN kneels at her workbench under the oil lamp, smoothing the crumpled cream divorce letter flat with both palms again, the red seal in its corner",
    "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tien",
+     "type": "narr",
+     "text": "Tiên viết cho Nhạn: “Đêm nào ta cũng lấy hưu thư ra. Thấy nó nhàu, tay ta lại vuốt.”",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
    "image": "18c"
-  },
-  {
-   "id": "ch03-p19",
-   "mood": "C",
-   "place": "tay-vien",
-   "scene_tint": "indigo night with a warm oil lamp",
-   "shot": "close-up, night",
-   "group_with": null,
-   "cast": [
-    {
-     "id": "tien",
-     "version": "default",
-     "position": "fg",
-     "expression": "wistful"
-    }
-   ],
-   "action_en": "TIEN writes a letter by lamplight at her workbench, her cheek resting on her other hand",
-   "background_en": "a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "tien",
-     "type": "narr",
-     "text": "“Nhạn huynh, đêm nào ta cũng lấy tờ hưu thư ra. Cứ thấy nó nhàu là tay ta tự vuốt.”",
-     "x": 50,
-     "y": 98
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "19"
   },
   {
    "id": "ch03-p20",
@@ -870,7 +815,7 @@
     {
      "who": "laogiay",
      "type": "say",
-     "text": "Thư của Nhạn đây, phu nhân. Người ta vừa viết xong, dặn tôi đi ngay.",
+     "text": "Thư của Nhạn đây, phu nhân. Người ta nhắn là vừa viết xong, phải đưa ngay.",
      "x": 78,
      "y": 84,
      "than": 74
@@ -977,7 +922,7 @@
     {
      "who": "tien",
      "type": "inner",
-     "text": "Ta cứ ngờ Nhạn là một trong hai người này. Mà thư vừa viết xong, cả hai lại ngồi đây...",
+     "text": "Ta cứ ngờ Nhạn là chàng. Nhưng thư vừa viết xong, mà chàng ngồi đây từ tối...",
      "x": 40,
      "y": 90
     }
