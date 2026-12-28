@@ -113,8 +113,8 @@
      "who": "all",
      "type": "yell",
      "text": "NA!",
-     "x": 78.0,
-     "y": 7.0
+     "x": 66.0,
+     "y": 9.0
     }
    ],
    "sfx": [],
@@ -249,7 +249,7 @@
      "who": "mun",
      "type": "shout",
      "text": "Ê! Mấy đứa rớt trái banh nè!",
-     "x": 80.0,
+     "x": 74.0,
      "y": 10.0
     }
    ],
@@ -425,7 +425,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Ăn vụng bánh cúng! Lỗi thứ ba trong tuần.",
+     "text": "Mun! Ăn vụng bánh cúng! Lỗi thứ ba trong tuần.",
      "x": 76.0,
      "y": 62.0,
      "off": true
@@ -467,7 +467,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Thêm cái đang ngậm là ba. Cả lớp đang tập để thi kìa.",
+     "text": "Cái đang ngậm là ba. Cả lớp lo tập thi, cậu lo ăn!",
      "x": 46.0,
      "y": 64.0
     },
@@ -482,7 +482,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hạc — con trưởng làng, giỏi nhất lớp võ bóng, môn đánh bằng cái bóng của mình",
+     "text": "Hạc — con trưởng làng, giỏi nhất lớp võ bóng (đánh bằng bóng của mình)",
      "x": 50.0,
      "y": 98.0
     }
@@ -573,7 +573,7 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Xong việc, cả làng sẽ gọi tên người đó.",
+     "text": "Canh xong, cả làng sẽ gọi tên người đó.",
      "x": 50.0,
      "y": 94.0,
      "off": true
@@ -667,12 +667,6 @@
      "version": "default",
      "position": "fg",
      "expression": ""
-    },
-    {
-     "id": "mun",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
     }
    ],
    "action_en": "2boys, upper body, dusk, purple sky, wooden houses background. The man: {du.nua}, lazy gentle smile, holding a {@du} over both of them. The boy: {mun.nua}, arms down, looking up, surprised. Only the man holds the umbrella.",
@@ -730,22 +724,22 @@
      "who": "mun",
      "type": "say",
      "text": "Thầy gọi tên con cả trăm lần rồi. Sao bóng không ra vậy?",
-     "x": 72.0,
-     "y": 6.0
+     "x": 56.0,
+     "y": 42.0
     },
     {
      "who": "du",
      "type": "say",
      "text": "Phải ruột thịt gọi trước. Thầy đâu có phải.",
-     "x": 26.0,
-     "y": 36.0,
+     "x": 32.0,
+     "y": 63.0,
      "off": true
     },
     {
      "who": "mun",
      "type": "say",
      "text": "Mà cả làng gọi một lượt, đông vậy, biết đâu cũng được hén?",
-     "x": 70.0,
+     "x": 60.0,
      "y": 92.0
     }
    ],
@@ -882,7 +876,7 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Gió thôi, Mun. Ngủ đi. Nhớ lời thầy, đừng để tắt đèn.",
+     "text": "Gió thôi, thầy nói rồi. Ngủ đi Mun, đừng để tắt đèn.",
      "x": 68.0,
      "y": 9.0,
      "off": true
@@ -925,8 +919,8 @@
      "who": "",
      "type": "narr",
      "text": "Nửa đêm, Mun mò ra cổng. Bác Tư gác cổng ngủ mất tiêu.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 2.0
     }
    ],
    "sfx": [],
@@ -934,7 +928,8 @@
    "reuse": null,
    "image": "25",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p26",
@@ -967,8 +962,8 @@
     {
      "text": "KẸT…",
      "size": "M",
-     "x": 70.0,
-     "y": 66.0,
+     "x": 24.0,
+     "y": 70.0,
      "rotate": -8
     }
    ],

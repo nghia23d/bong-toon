@@ -10,3 +10,11 @@
 Vòng 1: nhiều người phải biết mà không biết, hội đấu chỉ có một trận ba giây, khung quen của Kung Fu Panda. Bản 2 đổi quan hệ hai nhân vật chính, đổi mục tiêu trận cuối, thêm bốn trận có lối đánh riêng, một chương kể từ phía đối thủ.
 
 Vòng 2: luật chuông còn vướng ("ở xa vẫn kêu" thì thầy phục Lỳ lúc nào cũng được), câu tám chữ có cách nói dễ hơn, mục tiêu của Lỳ chưa rõ. Bản 3 thêm "mắt thấy, lòng phục", mười một lá thư chưa mở, lệ xin một điều, chuông kêu lác đác ở chương 8.
+
+## Kịch bản 10 chương
+
+Người đọc lạ, bản đầu (Dễ hiểu / Thoại / Vui / Muốn đọc): 1: 7,8/8,6/8,7/9 · 2: 8,8/8,5/8,6/8,4 · 3: 8,3/8,2/8,8/7,4 · 4: 8,1/8,3/8,4/8,7 · 5: 8,5/8,4/7,9/9,3 · 6: 8/8,1/6,4/9,1 · 7: 8,4/8,7/5,2/9,4 · 8: 7/8,2/7,3/8,9 · 9: 7,4/8,3/5,6/9,5 · 10: 8,2/8,8/9,2/8
+
+Biên tập, bản đầu: ý tưởng 8,8 · logic 6,9 · bất ngờ 8,8 · cảm xúc 8,6 · hài 8,7 · hành động 7,8 · đáng nhớ 8,9 · dễ hiểu 7,6 · thoại 8,5 · khác biệt 8,5. Logic theo chương: 7,9 8,3 8,6 8,2 7,0 6,7 6,7 7,2 7,2 8,1.
+
+Bản 2: gỡ các câu tự cãi nhau quanh trận chung kết cũ (ai thua ai, ai còn nhớ, vì sao thầy im, vì sao trang sổ mất nửa), chia luật chuông ra hai chương, nói rõ vì sao trận cuối không tính thua, thêm tiếng cười ở chương 6, 7, 9, thêm người đánh vào cùng khung với người bị đánh.

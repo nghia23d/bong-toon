@@ -559,7 +559,15 @@
      "type": "say",
      "text": "Trời mà cũng biết cúi hả?",
      "x": 50,
-     "y": 92,
+     "y": 82,
+     "off": true
+    },
+    {
+     "who": "ghi",
+     "type": "say",
+     "text": "Cúi thiệt đó! Sổ xưa có vẽ.",
+     "x": 50,
+     "y": 95,
      "off": true
     }
    ],
@@ -591,7 +599,7 @@
     {
      "who": "chao",
      "type": "say",
-     "text": "Thắng thì thắng. Có gì đâu mà phục!",
+     "text": "Mắt bà thấy, lòng bà phục, nó mới kêu. Thắng không, phục cái gì!",
      "x": 50,
      "y": 90
     }
@@ -1054,36 +1062,19 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [
-    {
-     "id": "tru",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "1boy, solo, sitting perfectly straight, from side, upper body, night, moonlight, white room background. The man: {tru.nua}, drinking tea alone, eyes closed.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "31",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch02-p32",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
    "cast": [],
    "action_en": "no humans, extreme close-up, night, dark cabinet inside, soft golden light. One {@chuong} trembles alone on a dark shelf next to two still bells.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cái chuông của Bà Chảo.",
+     "x": 50,
+     "y": 97
+    }
+   ],
    "sfx": [
     {
      "text": "KENGGG",
@@ -1095,12 +1086,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "32",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch02-p33",
+   "id": "ch02-p32",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1129,7 +1120,7 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "33",
+   "image": "32",
    "inset_portrait": null,
    "group_with": null
   }
