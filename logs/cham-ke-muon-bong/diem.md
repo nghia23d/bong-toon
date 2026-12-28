@@ -71,3 +71,7 @@ Sau vòng 6 vá thêm 18 chỗ (đủ 11 lỗi logic người chấm nêu), chư
 | 1 | 1 | 8 | 8,5 | 6,5 | 8,5 | 8,3 | 7,8 |
 
 Vòng 1: áo Mun đổi ở khung 20, 25; bong bóng gắn nhầm người 13, 21, 24; ngón tay 26. Vẽ lại 12 khung.
+| 1 | 2 | 8 | 8,5 | 7,5 | 8,5 | 8,5 | 8,1 |
+| 1 | 3 | 7,5 | 8 | 7 | 8,5 | 8,4 | 8,1 |
+
+Vòng 3 (người đọc mới, khắt hơn): cổng làng mỗi khung một kiểu, trái banh giống cái giỏ, khung hô tên lệch nét, Mun ở khung 20 trông nhỏ tuổi, trưởng làng giảng luật một hơi. Đã sửa: cổng mở ghép từ đúng cái cổng đóng, viết lại 6 câu, vẽ lại 10 khung (04 08 09 13 15 16 20 24 25 27), bác gác cổng có mặt trong tranh.
