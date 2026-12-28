@@ -1,7 +1,7 @@
 {
  "n": 9,
  "title": "Ngày Trời Tắt",
- "hook": "Ngọn nến cuối cùng tắt. Trong bóng tối, có tiếng gõ.",
+ "hook": "Nến tắt hết. Giữa sân tối đen, có tiếng gõ.",
  "panels": [
   {
    "id": "ch09-p01",
@@ -198,7 +198,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Đổi con thì chỉ có Hạc tỉnh. Giựt được cái đèn kia, ai cũng tỉnh.",
+     "text": "Con theo hắn thì chỉ mình Hạc tỉnh. Giựt được cái đèn kia, ai cũng tỉnh.",
      "x": 50,
      "y": 86
     },
@@ -308,7 +308,15 @@
    "action_en": "no humans, dim dark light, {@san}. {@hoang} rush over many small white candles in one big black wave, flames bend and go out, thin smoke.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Mặt trời bị che gần hết. Bóng hoang tràn qua cổng.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [
     {
      "text": "ÀO ÀO",
