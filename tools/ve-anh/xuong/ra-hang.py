@@ -5,7 +5,7 @@ B=os.path.abspath(__file__).split('/tools/ve-anh/')[0]+'/'; TR=os.environ.get('T
 W=json.load(open(B+f'truyen/{TR}/world.json'))['anime']; T=json.load(open(B+f'truyen/{TR}/ta-anh.json'))
 THU=W.get('thu','')   # thư mục ảnh nháp riêng của truyện (world.json → anime.thu, vd "soi/"), để không đè ảnh truyện khác
 sys.path.insert(0,B+'tools/ve-anh/xuong'); from mo_the import do_vat,mo,nap; BI=nap(TR)[1]
-MAT={'beautiful eyes','long eyelashes','small nose','light blush','soft light on face','glossy hair','smooth hair'}
+MAT={'beautiful eyes','long eyelashes','small nose','light blush','soft light on face','glossy hair','smooth hair','large expressive anime eyes','beautiful detailed eyes','big sparkling eyes','big round sparkling eyes','bright evenly lit face','pale fair skin'}   # khung không người mà còn thẻ mặt, mắt thì đồ vật mọc mặt
 def loi(c,k,t):
     t=do_vat(t,W,BI)
     dau=re.match(r'[^.]*',t)[0]
