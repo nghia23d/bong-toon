@@ -89,6 +89,15 @@ Sau vòng 2 sửa thêm năm câu người đọc thấy vướng (con Loa học
 | 8 | 6 | 7,5 | 8 | 8,5 | 9 |  |  |
 | 8 | 7 | 8 | 8 | 8,5 | 9,5 |  |  |
 | 9 | 1 | 6 | 7 | 8 | 8,5 |  |  |
+| 9 | 2 | 7,5 | 8 | 8,5 | 9 |  |  |
+| 9 | 3 | 6,5 | 8 | 8,5 | 9 |  |  |
+| 9 | 4 | 6,5 | 8 | 8,5 | 9 |  |  |
+| 9 | 5 | 6,5 | 8,5 | 8,5 | 9 |  |  |
+| 9 | 6 | 7 | 8,5 | 8,5 | 9 |  |  |
+| 9 | 7 | 8 | 8,5 | 8,5 | 9 |  |  |
+| 10 | 1 | 7 | 7,5 | 7,5 | 7 |  |  |
+| 10 | 2 | 7,5 | 8 | 8 | 8 |  |  |
+| 10 | 3 | 8 | 8 | 8 | 8,5 |  |  |
 
 Chương 2 đăng 28/12 lúc 23:40 (sau vòng 4 chỉ sửa hai câu: "Kính nứt này", "Lúc đó banh còn chưa đá mà"). Chương 4 vòng 2 rớt vì áo mũ, chỗ ngồi và cái tách vẽ không khớp nhau giữa các khung: đã vẽ lại 9 khung.
 
@@ -99,3 +108,5 @@ Chương 4, 5, 6 đăng 29/12 rạng sáng. Chương 4 vướng lâu nhất vì 
 Chương 7 đăng 29/12. Điểm dễ hiểu đứng ở 7 suốt bốn vòng dù sửa lời, chỉ lên 8,5 khi vẽ lại bốn khung cao trào cho thấy đủ ba việc: ai bị giữ, ai được cứu, vật gì rơi trúng ai. Cảnh hành động mà tranh chỉ gợi ý thì lời dẫn không cứu được: vẽ thẳng khoảnh khắc va chạm.
 
 Chương 8 đăng 29/12. Bảy vòng, cột dễ hiểu chỉ qua 8 khi mỗi manh mối nói luôn hậu quả ("nên anh Khải mới bị thương", "đèn rơi sớm, lùi không kịp"), không để người đọc tự nối. Khung rót trà có ba cánh tay: đếm tay ở mọi khung cận đồ vật.
+
+Chương 9 và 10 đăng 29/12, trọn bộ. Cột cuối của chương 10 là "cái kết có trọn vẹn không". Chương 9 kẹt ở 6,5 bốn vòng vì một cái mẹo giờ giấc: càng giải thích bằng phép tính càng rối, chỉ qua 8 khi nói ai tưởng gì và chuyện gì xảy ra. Đồ vật quan trọng nằm trong túi thì vẽ cho thấy rõ là vật gì.

@@ -85,7 +85,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Hồ sơ cũ thất lạc, sáng nay mới ra: hộp thư 44 đứng tên con gái ông ta!",
+     "text": "Sáng nay tra ra rồi: mấy cái loa gửi đi từ hộp thư 44, đứng tên con gái ông ta!",
      "x": 70,
      "y": 80,
      "off": true,
@@ -94,7 +94,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Tên người mất, ai mượn chẳng được. Mà anh Khải thì chưa tỉnh để làm chứng.",
+     "text": "Con gái ông mất rồi, ai mượn tên chẳng được. Anh Khải lại chưa tỉnh để làm chứng.",
      "x": 46,
      "y": 92
     }
@@ -129,14 +129,16 @@
      "type": "say",
      "text": "Đường dây điện thoại cũ này nối kho nhà hát với buồng sau quầy anh.",
      "x": 50,
-     "y": 7
+     "y": 7,
+     "ten": "Uyên"
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Buồng đó người ở ga ai cũng vô được. Loa lại rè, khó nhận ra giọng.",
+     "text": "Buồng đó ai ở ga cũng vô được. Giọng trong loa thì rè, nhận sao ra.",
      "x": 50,
-     "y": 90
+     "y": 90,
+     "ten": "An"
     }
    ],
    "sfx": [],
@@ -250,7 +252,15 @@
    "action_en": "an open empty wide wooden drawer; its bottom is grey with fine dust, except for one clean dark shape in the middle: the outline of one small woman's glove with five fingers; key visual",
    "background_en": "dark wood",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Trống trơn. Trong lớp bụi còn in dấu một chiếc găng.",
+     "x": 50,
+     "y": 93
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -279,16 +289,16 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Nhỏ bằng tay chị. Ông mang nó theo người rồi.",
-     "x": 50,
+     "text": "Găng đỏ của chị, chiếc còn thiếu. Chắc ông giấu trong người rồi.",
+     "x": 34,
      "y": 8
     },
     {
      "who": "an",
      "type": "inner",
-     "text": "Có lục ra, ông nói lượm được là xong. Phải để ông tự kể.",
+     "text": "Có lục ra chiếc găng, ông cũng nói là lượm được. Phải để ông tự khai.",
      "x": 50,
-     "y": 91
+     "y": 93
     }
    ],
    "sfx": [],
@@ -328,25 +338,27 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Tôi cho người nấp khắp ga.",
+     "text": "Vậy tôi cho người nấp khắp ga.",
      "x": 28,
      "y": 7
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Ông thuộc từng góc ga. Thấy có người nấp là ông không nói gì đâu.",
+     "text": "Ông thuộc từng góc ga. Thấy có người nấp, ông sẽ không hé nửa lời.",
      "x": 80,
      "y": 77,
-     "than": 64
+     "than": 64,
+     "ten": "An"
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Chỉ có ngồi trên tàu là ông không thấy.",
+     "text": "Nấp trên tàu thì ông không thấy.",
      "x": 80,
      "y": 92,
-     "than": 64
+     "than": 64,
+     "ten": "An"
     }
    ],
    "sfx": [],
@@ -383,7 +395,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Mười một giờ bốn mươi có chuyến tàu chạy suốt.",
+     "text": "Mười một giờ bốn mươi có chuyến chạy suốt. Chị tôi mất vì đúng chuyến đó.",
      "x": 46,
      "y": 7
     },
@@ -391,15 +403,16 @@
      "who": "uyen",
      "type": "say",
      "text": "Chuyến đó đâu có dừng ở đây.",
-     "x": 70,
-     "y": 82
+     "x": 88,
+     "y": 85,
+     "than": 72
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Cô ngồi trên đó. Tối nay bắt nó dừng.",
+     "text": "Cô lên tàu từ ga trước. Tới đây thì bảo họ dừng.",
      "x": 40,
-     "y": 93
+     "y": 95
     }
    ],
    "sfx": [],
@@ -434,16 +447,23 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "uyen",
-     "type": "say",
-     "text": "Cây dù mượn bữa trước, tôi trả nè.",
-     "x": 30,
-     "y": 8
+     "who": "",
+     "type": "narr",
+     "text": "Buổi chiều. Uyên ghé quầy, nói thiệt lớn cho cả ga nghe.",
+     "x": 50,
+     "y": 2
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Còn chữ ký thì mai tôi tới ký. Anh phải ngồi đây đó.",
+     "text": "Cây dù mượn bữa trước, tôi trả nè.",
+     "x": 30,
+     "y": 13
+    },
+    {
+     "who": "uyen",
+     "type": "say",
+     "text": "Mai tôi ghé nữa. Anh phải còn ngồi đây đó.",
      "x": 30,
      "y": 90
     }
@@ -476,7 +496,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười giờ tối. Chuyến cuối dừng ở Ga Vân.",
+     "text": "Mười giờ tối. Chuyến tàu ghi trong vé chạy mất. An ở lại.",
      "x": 50,
      "y": 2
     }
@@ -522,7 +542,7 @@
     {
      "who": "tho",
      "type": "say",
-     "text": "Đồng hồ chạy sớm vậy mà con cũng trễ được à? Cô công an không tiễn con hả?",
+     "text": "Đồng hồ ga chạy sớm, vậy mà con còn trễ được hả? Cô công an không tiễn con à?",
      "x": 70,
      "y": 19
     },
@@ -604,14 +624,14 @@
     {
      "who": "tho",
      "type": "say",
-     "text": "Nó mất mười hai năm rồi, hồi đó cỡ tuổi con. Nó chỉ lội bộ qua đường thôi.",
+     "text": "Nó mất mười hai năm rồi, hồi đó cỡ tuổi con. Nó chỉ đi bộ ven đường thôi.",
      "x": 50,
      "y": 7
     },
     {
      "who": "tho",
      "type": "say",
-     "text": "Người lái xe được trắng án. Ra cửa còn cười.",
+     "text": "Người lái xe được trắng án. Ra khỏi tòa còn cười.",
      "x": 50,
      "y": 90
     }
@@ -757,7 +777,15 @@
    "action_en": "the picture is split by one straight horizontal line: above only AN's eyes, below only THO's eyes, both looking at each other, both kind, both know",
    "background_en": "black",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Đứt một lần… Phải đêm chị mất không?",
+     "x": 50,
+     "y": 5
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -786,7 +814,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Lùi lại bốn phút. Về đúng giờ.",
+     "text": "Ông cho đồng hồ chạy sớm bốn phút. Mình vặn lại đúng giờ, không nói ông hay.",
      "x": 50,
      "y": 91
     }
@@ -873,9 +901,16 @@
     {
      "who": "an",
      "type": "inner",
+     "text": "Đồng hồ sảnh cũng vặn luôn. Ông tưởng bốn phút nữa tàu mới tới, thì nó tới rồi.",
+     "x": 50,
+     "y": 77
+    },
+    {
+     "who": "an",
+     "type": "inner",
      "text": "Xin lỗi ông.",
      "x": 50,
-     "y": 90
+     "y": 93
     }
    ],
    "sfx": [],
@@ -945,7 +980,7 @@
     {
      "who": "tho",
      "type": "say",
-     "text": "Khớp rồi. Con vặn khéo lắm.",
+     "text": "Hai cái chạy khớp nhau rồi. Giỏi lắm con.",
      "x": 40,
      "y": 90
     }
@@ -996,7 +1031,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trong túi áo An, điện thoại vẫn đang mở cuộc gọi.",
+     "text": "Trong túi áo An, điện thoại vẫn mở. Đầu dây bên kia là Uyên.",
      "x": 50,
      "y": 96
     }
@@ -1039,7 +1074,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đúng năm năm, từ đêm đó.",
+     "text": "Tròn năm năm, từ đêm chị mất.",
      "x": 50,
      "y": 2
     }
@@ -1079,9 +1114,9 @@
      "who": "tho",
      "type": "say",
      "text": "Sao con chưa đi?",
-     "x": 30,
-     "y": 88,
-     "off": true
+     "x": 12,
+     "y": 90,
+     "than": 36
     }
    ],
    "sfx": [],

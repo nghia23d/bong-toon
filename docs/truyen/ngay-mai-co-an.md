@@ -1,5 +1,5 @@
 # Ngày Mai Có Án (`ngay-mai-co-an`)
-Thể loại: trinh thám hiện đại Việt · Gói văn phong: `docs/the-loai/trinh-tham-ga-dem.md` · 16+ · 10 chương, kịch bản đủ · Trạng thái: đang vẽ (`draft`, `ra` trong `src/data/ngay-mai-co-an.json` = số chương đã mở).
+Thể loại: trinh thám hiện đại Việt · Gói văn phong: `docs/the-loai/trinh-tham-ga-dem.md` · 16+ · 10 chương, kịch bản đủ · Trạng thái: trọn bộ, đăng đủ 29/12/2026.
 
 > Thẻ này lộ hết cốt truyện. **Đừng kể nội dung trong chat với Nghĩa**: Nghĩa muốn tự đọc.
 

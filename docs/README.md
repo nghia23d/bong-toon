@@ -42,7 +42,7 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 | Mười Ngày Hưu Thư | `docs/truyen/muoi-ngay-huu-thu.md` | Codex, đủ | trọn bộ 10 chương |
 | Chạy Trước Biển | `docs/truyen/chay-truoc-bien.md` | máy Mac (Anima vẽ, klein sửa); đã vẽ lại đủ 14 chương 26/12 | trọn bộ 14 chương |
 | Thuê Anh Xin Lỗi Em | `docs/truyen/thue-anh-xin-loi-em.md` | Codex, đủ | trọn bộ 10 chương |
-| Ngày Mai Có Án | `docs/truyen/ngay-mai-co-an.md` | Codex, vẽ đủ 10 chương | chương 1 tới 8 (29/12/2026) |
+| Ngày Mai Có Án | `docs/truyen/ngay-mai-co-an.md` | Codex, vẽ đủ 10 chương | trọn bộ 10 chương (29/12/2026) |
 | Kẻ Mượn Bóng | `docs/truyen/ke-muon-bong.md` | máy Mac (Anima), đang vẽ | chương 1, 2 (29/12/2026) |
 | Sói Không Thất Hứa | `docs/truyen/soi-khong-that-hua.md` | máy Mac (Anima), chờ vẽ | chưa đăng |
 | Hải Tặc Đi Xin | `docs/truyen/hai-tac-di-xin.md` | máy Mac (Anima), xong kịch bản, chờ vẽ | chưa đăng |

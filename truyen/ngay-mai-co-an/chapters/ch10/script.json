@@ -103,18 +103,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "tho",
+     "type": "narr",
+     "text": "“Năm năm trước, con Yên hỏi ông.”",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "yen",
      "type": "say",
-     "text": "Bác là người trong cái loa, phải không? Câu “từ tốn thôi” đó.",
-     "x": 50,
-     "y": 8
+     "text": "Ông là người trong cái loa, phải không? Câu “từ tốn thôi” đó.",
+     "x": 46,
+     "y": 74
     },
     {
      "who": "tho",
      "type": "narr",
-     "text": "“Từ bữa đó, vô loa ông không nói câu ấy nữa.”",
+     "text": "“Từ bữa đó, hễ nói vô loa là ông chừa câu ‘từ tốn thôi’.”",
      "x": 50,
-     "y": 93
+     "y": 94
     }
    ],
    "sfx": [],
@@ -180,14 +187,14 @@
      "expression": "seen from behind, alone, one arm still stretched out"
     }
    ],
-   "action_en": "the empty platform edge in the rain; THO stands alone with his back to us, in his outstretched hand one bright red knitted glove, pulled half inside out; the light of a passing train far away; key visual",
+   "action_en": "almost the same picture as the reference scene picture (THO seen from behind on the wet night platform in the rain, waistcoat and rolled sleeves, a far train light), only his outstretched hand changes: he pinches ONE empty limp red knitted glove by its cuff between thumb and fingers, the glove hangs straight DOWN from his bare hand, clearly empty",
    "background_en": "wet night platform softly out of focus: teal iron columns, glazed canopy, warm round lamps, heavy rain, dark rails",
    "technique": null,
    "dialogue": [
     {
      "who": "tho",
      "type": "narr",
-     "text": "“Nó kêu ông. Ông đứng im, chờ tàu tới.”",
+     "text": "“Nó kêu ông cứu. Ông đứng im, chờ tàu tới.”",
      "x": 50,
      "y": 86
     },
@@ -203,7 +210,10 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "05"
+   "image": "05",
+   "mau": [
+    "ch10/out/05.cu.png"
+   ]
   },
   {
    "id": "ch10-p06",
@@ -227,14 +237,14 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Còn bác Bách, ông?",
+     "text": "Còn bác Bách? Bác đâu có làm gì ông.",
      "x": 50,
      "y": 7
     },
     {
      "who": "tho",
      "type": "say",
-     "text": "Thằng Hưng viết thư, nói bác ấy lấy hết của nó.",
+     "text": "Thằng Hưng viết thư nhờ ông, nói bác ấy lấy hết của nó.",
      "x": 50,
      "y": 81,
      "off": true,
@@ -243,7 +253,7 @@
     {
      "who": "tho",
      "type": "say",
-     "text": "Năm năm rồi ông không làm. Năm nay lại tới ba lá thư, mà cuối tháng ông về hưu.",
+     "text": "Ông nghỉ tay năm năm rồi. Vậy mà giờ lại tới ba lá thư. Làm nốt rồi ông về hưu.",
      "x": 50,
      "y": 93,
      "off": true,
@@ -284,7 +294,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Đâu ai lấy gì của họ, ông. Họ muốn lấy thêm thôi.",
+     "text": "Đâu ai lấy gì của họ đâu ông. Họ tham thêm thôi.",
      "x": 68,
      "y": 7
     },
@@ -402,7 +412,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Ông đâu có vứt món nào bao giờ.",
+     "text": "Con biết, ông đâu vứt món nào bao giờ.",
      "x": 68,
      "y": 90
     }
@@ -474,7 +484,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Đôi này con trả ông.",
+     "text": "Ông cầm giùm con đôi găng. Món này con muốn cầm tay không.",
      "x": 50,
      "y": 8
     },
@@ -514,7 +524,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Găng bị lột ngược. Trong này… có cái gì.",
+     "text": "Trong lòng găng… có cái gì cưng cứng.",
      "x": 50,
      "y": 90
     }
@@ -555,14 +565,16 @@
      "type": "say",
      "text": "Mắt xích của ông. Chị con nắm nó tới cuối cùng.",
      "x": 50,
-     "y": 7
+     "y": 7,
+     "ten": "An"
     },
     {
      "who": "tho",
      "type": "say",
      "text": "Ông tìm dưới ray… cả tháng trời.",
      "x": 50,
-     "y": 91
+     "y": 91,
+     "ten": "Ông Thọ"
     }
    ],
    "sfx": [],
@@ -592,7 +604,7 @@
      "expression": "one hand slowly rising to his chest"
     }
    ],
-   "action_en": "side view of the platform edge: AN on the RIGHT has turned around, the rails behind his back; THO on the LEFT has let the lantern sink and lays one flat hand on AN's chest",
+   "action_en": "the same picture as the reference scene picture (same framing, THO on the LEFT with one hand on AN's chest, AN on the RIGHT), only one thing changes: AN's hands are BARE: natural fair skin, NO gloves, arms hanging down",
    "background_en": "wet night platform softly out of focus: teal iron columns, glazed canopy, warm round lamps, heavy rain, dark rails",
    "technique": null,
    "dialogue": [
@@ -615,7 +627,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "15"
+   "image": "15",
+   "mau": [
+    "ch10/out/15.cu.png"
+   ]
   },
   {
    "id": "ch10-p16",
@@ -704,7 +719,7 @@
      "expression": "soft voice, white light on his wet face"
     }
    ],
-   "action_en": "AN looks at the pocket watch that hangs open on its chain between them, white dial with dash marks and no hands",
+   "action_en": "the same picture as the reference scene picture (same framing, AN holds up the open gold pocket watch with its chain, the dial is plain white with dash marks and has NO hands), only one thing changes: AN's hands are BARE: natural fair skin, NO gloves",
    "background_en": "white light, rain",
    "technique": null,
    "dialogue": [
@@ -728,7 +743,10 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "18",
-   "kim": "đồng hồ quả quýt chỉ 23:40"
+   "kim": "đồng hồ quả quýt chỉ 23:40",
+   "mau": [
+    "ch10/out/18.cu.png"
+   ]
   },
   {
    "id": "ch10-p19",
@@ -867,7 +885,7 @@
      "expression": "crying openly"
     }
    ],
-   "action_en": "THO on the LEFT, steel handcuffs on his wrists, straightens the crooked luggage tag on AN's chest with two careful fingers; UYEN waits behind them",
+   "action_en": "the same picture as the reference scene picture (THO on the LEFT in steel handcuffs straightens the paper tag on AN's chest, UYEN stands behind them), only two things change: AN's hands are BARE: natural fair skin, NO gloves; UYEN is NOT smiling, she looks down quietly, sad and respectful; all three are quiet and serious",
    "background_en": "wet night platform softly out of focus: teal iron columns, glazed canopy, warm round lamps, heavy rain, dark rails",
    "technique": null,
    "dialogue": [
@@ -883,7 +901,10 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "22"
+   "image": "22",
+   "mau": [
+    "ch10/out/22.cu.png"
+   ]
   },
   {
    "id": "ch10-p23",
@@ -920,7 +941,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hồ sơ Kỳ Yên được mở lại. Hai chữ “tai nạn” bị gạch đi.",
+     "text": "Ông Thọ nhận hết tội. Hồ sơ Kỳ Yên gạch đi hai chữ “tai nạn”.",
      "x": 50,
      "y": 97
     }
@@ -966,14 +987,14 @@
     {
      "who": "khai",
      "type": "say",
-     "text": "Nó chỉ báo ngày giờ, để tôi dọn phòng tập. Nó nói tối nào nó cũng thấy cậu.",
+     "text": "Cái loa chỉ báo ngày giờ để tôi dọn phòng tập. Ông ta khoe tối nào cũng ngồi với cậu.",
      "x": 68,
      "y": 81
     },
     {
      "who": "khai",
      "type": "say",
-     "text": "Tôi ghi ra, hay bỏ dựng, là tới lượt cậu.",
+     "text": "Tôi mà viết thẳng ra, hay thôi dựng cảnh, người chết tiếp theo là cậu.",
      "x": 68,
      "y": 93
     }
@@ -1009,7 +1030,7 @@
     {
      "who": "khai",
      "type": "say",
-     "text": "Khúc dây thì tôi lượm trong kho. Loại đó chỉ treo cây đèn chỗ tôi đứng.",
+     "text": "Còn khúc dây, tôi lượm trong kho. Loại đó chỉ treo cây đèn chỗ tôi đứng.",
      "x": 50,
      "y": 7
     },
@@ -1140,18 +1161,18 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "uyen",
-     "type": "say",
-     "text": "Đang đúng giờ mà. Sao lại vặn sớm nữa?",
-     "x": 34,
-     "y": 88
-    },
-    {
      "who": "an",
      "type": "say",
-     "text": "Cho người đi trễ còn kịp.",
+     "text": "Tôi để nó sớm bốn phút như cũ.",
      "x": 66,
      "y": 8
+    },
+    {
+     "who": "uyen",
+     "type": "say",
+     "text": "Cho người đi trễ còn kịp hả?",
+     "x": 34,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -1184,15 +1205,15 @@
      "who": "khach",
      "type": "shout",
      "text": "Trời ơi, lại trễ nữa rồi!",
-     "x": 30,
-     "y": 58
+     "x": 74,
+     "y": 24
     },
     {
      "who": "an",
      "type": "say",
      "text": "Từ tốn thôi. Cô còn kịp.",
-     "x": 62,
-     "y": 80
+     "x": 30,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -1242,7 +1263,7 @@
     {
      "who": "khai",
      "type": "say",
-     "text": "Vậy là hết việc đêm rồi hả cậu?",
+     "text": "Vậy là hết gói lạ lúc nửa đêm rồi hả cậu?",
      "x": 28,
      "y": 8
     }
@@ -1251,8 +1272,8 @@
     {
      "text": "TÁCH",
      "size": "M",
-     "x": 14,
-     "y": 60,
+     "x": 62,
+     "y": 84,
      "rotate": -6
     }
    ],
@@ -1344,10 +1365,17 @@
     },
     {
      "who": "an",
-     "type": "inner",
+     "type": "narr",
      "text": "Ngày mai có án.",
      "x": 50,
-     "y": 93
+     "y": 87
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hết. Còn chuyện của ngày mai, để ngày mai kể.",
+     "x": 50,
+     "y": 97
     }
    ],
    "sfx": [],
