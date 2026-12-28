@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -61,7 +61,7 @@ Background: open sky.
 
 When all panels are saved, list chapters/ch08/out/ and stop.
 
-2026-12-16T01:22:44.990593Z ERROR codex_rollout::recorder: rollout writer failed for /Users/nghialt1/.codex/sessions/2026/12/16/rollout-2026-12-16T08-22-40-01a27c71-c5f8-7763-bb8e-6c4bf9fa344b.jsonl; buffered rollout items will be retried: No space left on device (os error 28); error_kind=StorageFull; raw_os_error=Some(28)
+2026-12-16T01:22:44.990593Z ERROR codex_rollout::recorder: rollout writer failed for ~/.codex/sessions/2026/12/16/rollout-2026-12-16T08-22-40-01a27c71-c5f8-7763-bb8e-6c4bf9fa344b.jsonl; buffered rollout items will be retried: No space left on device (os error 28); error_kind=StorageFull; raw_os_error=Some(28)
 2026-12-16T01:22:45.028445Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
 2026-12-16T01:22:45.098086Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
 2026-12-16T01:23:04.888230Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
@@ -71,7 +71,7 @@ Tôi sẽ dùng skill imagegen để vẽ lần lượt năm khung, giữ các �
 2026-12-16T01:23:05.771826Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
 2026-12-16T01:23:05.821610Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
 exec
-/bin/zsh -lc 'cat docs/README.md && cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md && cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
 2026-12-16T01:23:05.956276Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
  succeeded in 0ms:
 

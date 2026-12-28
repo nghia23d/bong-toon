@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -53,7 +53,7 @@ Expression and action: NGAN stands frozen just inside the gate, her own LEFT che
 Lighting: follow the mood. Scene tint over everything: cold pale fog light, the warmth drained out.
 Background: the mossy paved front yard seen from inside: the inner side of the two tall sky-blue plank gate leaves between grey stone posts, the gap still only a hand's width, white fog above the wall, bare cherry branches at the upper right, small lit enamel lamp on the left post.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THE SOY MILK GLASS is a tall plain clear drinking glass, about 14 cm high, with a thick flat base, filled with creamy-white hot soy milk, open at the top, steam curling up; when it is empty a thin milky film stays inside. Must show: tall clear glass; thick flat base; creamy-white soy milk; open top with steam. NINE OLD CARDS are identical stiff paper cards, postcard size (10 x 15 cm), square corners, cream stock yellowed at the edges. FRONT: four short centred rows of tiny violet typed dashes, in every row one or two dashes are RED and sit slightly below the line. BACK: completely blank. Lying face down, only the blank yellowed back shows. The fifth card alone has a soft bent lower RIGHT corner. Must show: postcard-size yellowed cream cards; rows of tiny violet dashes with one or two red dashes sunk below the line; blank back; only the fifth card has a bent lower right corner.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/cardigan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/san-trong-cong-tro.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/lysua.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/thecu.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/style/anchor-A.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/cardigan.png, truyen/thue-anh-xin-loi-em/places/san-trong-cong-tro.png, truyen/thue-anh-xin-loi-em/props/lysua.png, truyen/thue-anh-xin-loi-em/props/thecu.png, truyen/thue-anh-xin-loi-em/style/anchor-A.png
 
 ### TWO PANELS → truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-24-25.png
 LEFT half = Panel 24 · MOOD A
@@ -71,61 +71,61 @@ Expression and action: in the big foreground NGAN's phone lies face down on the 
 Lighting: follow the mood. Scene tint over everything: cool fog, thin cold light leaking from under the phone.
 Background: close view of the two tall solid plank gate leaves painted faded sky blue, worn to pale wood along the edges, open one hand-span (about 20 cm) in the middle, wider than before, with a thin steel chain across the gap at chest height; a rough grey stone post on the right with a small round white enamel lamp, lit, a soft halo in the fog; ochre-yellow plaster wall fading into white mist; bare thin branches from the upper left.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): NGAN'S PHONE is a slim smartphone with a plain matte plum-red back and one round camera lens in the upper corner of the back; the screen shows only soft blank bubbles, never readable. When the panel calls it the cracked phone, the glass has one small star-shaped crack in the upper LEFT corner of the screen with three short lines, always the same. Must show: matte plum-red back; single round camera lens; soft blank bubbles on the screen.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/cardigan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/tin/striped.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/cong-xanh-tro.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/dtngan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/style/anchor-A.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/cardigan.png, truyen/thue-anh-xin-loi-em/characters/tin/striped.png, truyen/thue-anh-xin-loi-em/places/cong-xanh-tro.png, truyen/thue-anh-xin-loi-em/props/dtngan.png, truyen/thue-anh-xin-loi-em/style/anchor-A.png
 
 When all panels are saved, list truyen/thue-anh-xin-loi-em/chapters/ch02/out/ and stop.
 
 codex
 Tôi sẽ tạo hai ảnh đôi theo đúng các ảnh tham chiếu và lưu vào thư mục đầu ra.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a521-7e3e-7c13-86ba-659d00d35dc0/exec-904eb7e9-6dac-4e1e-ba14-de90b205ec17.png' 'truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-16-18.png' && printf '%s\\n' '16-18 ok' >> 'truyen/thue-anh-xin-loi-em/chapters/ch02/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a521-7e3e-7c13-86ba-659d00d35dc0/exec-904eb7e9-6dac-4e1e-ba14-de90b205ec17.png' 'truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-16-18.png' && printf '%s\\n' '16-18 ok' >> 'truyen/thue-anh-xin-loi-em/chapters/ch02/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a521-7e3e-7c13-86ba-659d00d35dc0/exec-14b96f9f-42b5-4533-be2c-b7279076ee25.png' 'truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-24-25.png' && printf '%s\\n' '24-25 ok' >> 'truyen/thue-anh-xin-loi-em/chapters/ch02/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a521-7e3e-7c13-86ba-659d00d35dc0/exec-14b96f9f-42b5-4533-be2c-b7279076ee25.png' 'truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-24-25.png' && printf '%s\\n' '24-25 ok' >> 'truyen/thue-anh-xin-loi-em/chapters/ch02/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls -la truyen/thue-anh-xin-loi-em/chapters/ch02/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls -la truyen/thue-anh-xin-loi-em/chapters/ch02/out/' in ~/bong-toon
  succeeded in 0ms:
 total 139464
-drwxr-xr-x@ 26 nghialt1  staff      832 Dec 24 06:01 .
-drwxr-xr-x@  4 nghialt1  staff      128 Dec 24 05:55 ..
--rw-r--r--@  1 nghialt1  staff  3421294 Dec 24 05:59 01.png
--rw-r--r--@  1 nghialt1  staff  3356238 Dec 24 05:59 02.png
--rw-r--r--@  1 nghialt1  staff  3334076 Dec 24 05:59 03.png
--rw-r--r--@  1 nghialt1  staff  3005389 Dec 24 05:59 04.png
--rw-r--r--@  1 nghialt1  staff  3011301 Dec 24 05:59 05.png
--rw-r--r--@  1 nghialt1  staff  2566371 Dec 24 05:59 06.png
--rw-r--r--@  1 nghialt1  staff  3085191 Dec 24 06:01 07.png
--rw-r--r--@  1 nghialt1  staff  2302241 Dec 24 06:01 08.png
--rw-r--r--@  1 nghialt1  staff  3336191 Dec 24 05:59 09.png
--rw-r--r--@  1 nghialt1  staff  3457289 Dec 24 06:01 10.png
--rw-r--r--@  1 nghialt1  staff  3175722 Dec 24 06:01 11.png
--rw-r--r--@  1 nghialt1  staff  2201850 Dec 24 06:01 12.png
--rw-r--r--@  1 nghialt1  staff  3550090 Dec 24 06:01 13.png
--rw-r--r--@  1 nghialt1  staff  3307114 Dec 24 05:59 14.png
--rw-r--r--@  1 nghialt1  staff  2992685 Dec 24 06:01 15.png
--rw-r--r--@  1 nghialt1  staff  3300790 Dec 24 05:59 17.png
--rw-r--r--@  1 nghialt1  staff  2985702 Dec 24 06:01 19.png
--rw-r--r--@  1 nghialt1  staff  3377807 Dec 24 05:59 20.png
--rw-r--r--@  1 nghialt1  staff  3487515 Dec 24 05:59 21.png
--rw-r--r--@  1 nghialt1  staff  3587364 Dec 24 05:59 22.png
--rw-r--r--@  1 nghialt1  staff  3489918 Dec 24 05:59 23.png
--rw-r--r--@  1 nghialt1  staff  2276015 Dec 24 06:01 _doi-16-18.png
--rw-r--r--@  1 nghialt1  staff  2744877 Dec 24 06:01 _doi-24-25.png
--rw-r--r--@  1 nghialt1  staff      132 Dec 24 06:01 done.txt
+drwxr-xr-x@ 26 toi  staff      832 Dec 24 06:01 .
+drwxr-xr-x@  4 toi  staff      128 Dec 24 05:55 ..
+-rw-r--r--@  1 toi  staff  3421294 Dec 24 05:59 01.png
+-rw-r--r--@  1 toi  staff  3356238 Dec 24 05:59 02.png
+-rw-r--r--@  1 toi  staff  3334076 Dec 24 05:59 03.png
+-rw-r--r--@  1 toi  staff  3005389 Dec 24 05:59 04.png
+-rw-r--r--@  1 toi  staff  3011301 Dec 24 05:59 05.png
+-rw-r--r--@  1 toi  staff  2566371 Dec 24 05:59 06.png
+-rw-r--r--@  1 toi  staff  3085191 Dec 24 06:01 07.png
+-rw-r--r--@  1 toi  staff  2302241 Dec 24 06:01 08.png
+-rw-r--r--@  1 toi  staff  3336191 Dec 24 05:59 09.png
+-rw-r--r--@  1 toi  staff  3457289 Dec 24 06:01 10.png
+-rw-r--r--@  1 toi  staff  3175722 Dec 24 06:01 11.png
+-rw-r--r--@  1 toi  staff  2201850 Dec 24 06:01 12.png
+-rw-r--r--@  1 toi  staff  3550090 Dec 24 06:01 13.png
+-rw-r--r--@  1 toi  staff  3307114 Dec 24 05:59 14.png
+-rw-r--r--@  1 toi  staff  2992685 Dec 24 06:01 15.png
+-rw-r--r--@  1 toi  staff  3300790 Dec 24 05:59 17.png
+-rw-r--r--@  1 toi  staff  2985702 Dec 24 06:01 19.png
+-rw-r--r--@  1 toi  staff  3377807 Dec 24 05:59 20.png
+-rw-r--r--@  1 toi  staff  3487515 Dec 24 05:59 21.png
+-rw-r--r--@  1 toi  staff  3587364 Dec 24 05:59 22.png
+-rw-r--r--@  1 toi  staff  3489918 Dec 24 05:59 23.png
+-rw-r--r--@  1 toi  staff  2276015 Dec 24 06:01 _doi-16-18.png
+-rw-r--r--@  1 toi  staff  2744877 Dec 24 06:01 _doi-24-25.png
+-rw-r--r--@  1 toi  staff      132 Dec 24 06:01 done.txt
 
 codex
 Đã lưu hai ảnh đôi:
 
-- [_doi-16-18.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-16-18.png)
-- [_doi-24-25.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-24-25.png)
+- [_doi-16-18.png](truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-16-18.png)
+- [_doi-24-25.png](truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-24-25.png)
 
-Đã ghi trạng thái vào [done.txt](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch02/out/done.txt).
+Đã ghi trạng thái vào [done.txt](truyen/thue-anh-xin-loi-em/chapters/ch02/out/done.txt).
 tokens used
 27,040
 Đã lưu hai ảnh đôi:
 
-- [_doi-16-18.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-16-18.png)
-- [_doi-24-25.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-24-25.png)
+- [_doi-16-18.png](truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-16-18.png)
+- [_doi-24-25.png](truyen/thue-anh-xin-loi-em/chapters/ch02/out/_doi-24-25.png)
 
-Đã ghi trạng thái vào [done.txt](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch02/out/done.txt).
+Đã ghi trạng thái vào [done.txt](truyen/thue-anh-xin-loi-em/chapters/ch02/out/done.txt).

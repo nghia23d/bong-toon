@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -51,7 +51,7 @@ Expression and action: THOI smiles, hand warmer in his lap.
 Lighting: follow the mood. Scene tint over everything: deep night blue with one orange lantern.
 Background: dark.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THOI'S HAND WARMER is a small round bronze hand warmer that fits in two hands, with a pierced lid, held against the chest or lying in his lap. Must show: small round bronze; pierced lid; held against chest or in lap.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/dem.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/thuxanh.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/tranhgia.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/lososuoi.png
+Refs: truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/characters/tien/dem.png, truyen/muoi-ngay-huu-thu/props/thuxanh.png, truyen/muoi-ngay-huu-thu/props/tranhgia.png, truyen/muoi-ngay-huu-thu/props/lososuoi.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-04-05.png
 LEFT half = Panel 04 · MOOD A
@@ -67,7 +67,7 @@ Characters: background, small: BUI DIEN is a MAN, 28, a high judicial official. 
 Expression and action: a public execution square two years ago seen from behind the crowd: a young man in a white prisoner robe kneels with his back to us, head bowed; DIEN in crimson official robe sits on the high judge platform; no violence shown.
 Lighting: follow the mood. Scene tint over everything: fresh spring daylight.
 Background: a stone square, crowd silhouettes, banners without writing.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/dem.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/quan.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/thu-phong.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/dem.png, truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/characters/dien/quan.png, truyen/muoi-ngay-huu-thu/places/thu-phong.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-06a-06.png
 LEFT half = Panel 06 · MOOD A
@@ -83,7 +83,7 @@ Characters: foreground: THOI VAN HAC is a MAN, 32, a court painting appraiser. T
 Expression and action: THOI's smile cracks; his eyes shine in the lantern light.
 Lighting: follow the mood. Scene tint over everything: deep night blue with one orange lantern.
 Background: dark.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png
+Refs: truyen/muoi-ngay-huu-thu/characters/hac/default.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch09/out/ and stop.
 
@@ -92,36 +92,36 @@ I’ll generate the three two-panel images as one batch and save them to the req
 codex
 The three image requests are still processing.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2856b-2eb7-77d3-a564-80a83487946c/exec-9ebb0ad2-5067-426c-9047-c3217d68b238.png' '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-01c-03.png' && printf '%s\\n' '01c-03 ok' >> '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2856b-2eb7-77d3-a564-80a83487946c/exec-9ebb0ad2-5067-426c-9047-c3217d68b238.png' 'truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-01c-03.png' && printf '%s\\n' '01c-03 ok' >> 'truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2856b-2eb7-77d3-a564-80a83487946c/exec-9b5a1ccc-14e2-49f9-ba70-233f845b113d.png' '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-04-05.png' && printf '%s\\n' '04-05 ok' >> '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2856b-2eb7-77d3-a564-80a83487946c/exec-9b5a1ccc-14e2-49f9-ba70-233f845b113d.png' 'truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-04-05.png' && printf '%s\\n' '04-05 ok' >> 'truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2856b-2eb7-77d3-a564-80a83487946c/exec-575b9d58-f466-4812-b95a-b90c69264db6.png' '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-06a-06.png' && printf '%s\\n' '06a-06 ok' >> '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2856b-2eb7-77d3-a564-80a83487946c/exec-575b9d58-f466-4812-b95a-b90c69264db6.png' 'truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-06a-06.png' && printf '%s\\n' '06a-06 ok' >> 'truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls -la truyen/muoi-ngay-huu-thu/chapters/ch09/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls -la truyen/muoi-ngay-huu-thu/chapters/ch09/out/' in ~/bong-toon
  succeeded in 0ms:
 total 15080
-drwxr-xr-x@ 7 nghialt1  staff      224 Dec 18 02:17 .
-drwxr-xr-x@ 4 nghialt1  staff      128 Dec 18 02:12 ..
-drwxr-xr-x@ 3 nghialt1  staff       96 Dec 18 02:12 .dang-ve
--rw-r--r--@ 1 nghialt1  staff  2776781 Dec 18 02:17 _doi-01c-03.png
--rw-r--r--@ 1 nghialt1  staff  2392581 Dec 18 02:17 _doi-04-05.png
--rw-r--r--@ 1 nghialt1  staff  2541297 Dec 18 02:17 _doi-06a-06.png
--rw-r--r--@ 1 nghialt1  staff       29 Dec 18 02:17 done.txt
+drwxr-xr-x@ 7 toi  staff      224 Dec 18 02:17 .
+drwxr-xr-x@ 4 toi  staff      128 Dec 18 02:12 ..
+drwxr-xr-x@ 3 toi  staff       96 Dec 18 02:12 .dang-ve
+-rw-r--r--@ 1 toi  staff  2776781 Dec 18 02:17 _doi-01c-03.png
+-rw-r--r--@ 1 toi  staff  2392581 Dec 18 02:17 _doi-04-05.png
+-rw-r--r--@ 1 toi  staff  2541297 Dec 18 02:17 _doi-06a-06.png
+-rw-r--r--@ 1 toi  staff       29 Dec 18 02:17 done.txt
 
 codex
 Saved all three two-panel images and updated `done.txt`:
 
-- [_doi-01c-03.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-01c-03.png)
-- [_doi-04-05.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-04-05.png)
-- [_doi-06a-06.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-06a-06.png)
+- [_doi-01c-03.png](truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-01c-03.png)
+- [_doi-04-05.png](truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-04-05.png)
+- [_doi-06a-06.png](truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-06a-06.png)
 tokens used
 11,331
 Saved all three two-panel images and updated `done.txt`:
 
-- [_doi-01c-03.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-01c-03.png)
-- [_doi-04-05.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-04-05.png)
-- [_doi-06a-06.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-06a-06.png)
+- [_doi-01c-03.png](truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-01c-03.png)
+- [_doi-04-05.png](truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-04-05.png)
+- [_doi-06a-06.png](truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-06a-06.png)

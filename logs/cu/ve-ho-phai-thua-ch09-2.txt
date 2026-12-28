@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -40,7 +40,7 @@ Characters: foreground: THE KING is a MAN, 21, the young ruler. Tall and very th
 Expression and action: the KING slowly lowers the scarred LEFT hand and slides it back into his sleeve, his smile gone, eyes on the tiger; MUN, collar off, snarls at the bars a hand's width from him; CAM kneels inside the cage, palm on Mun's shoulder.
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/vua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/mun/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/vua/default.png, truyen/ho-phai-thua/characters/mun/default.png, truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/places/ho-vien.png
 
 RIGHT half = Panel 22 · MOOD A
 Shot: close-up, low angle.
@@ -48,7 +48,7 @@ Characters: foreground: THE KING is a MAN, 21, the young ruler. Tall and very th
 Expression and action: the KING smiles again, eyes dead.
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/vua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/vua/default.png, truyen/ho-phai-thua/places/ho-vien.png
 
 ### Panel 24 → truyen/ho-phai-thua/chapters/ch09/out/24.png · MOOD A
 Shot: medium shot, lantern.
@@ -56,20 +56,20 @@ Characters: foreground: CAM is a WOMAN, a 17-year-old girl, the tiger keeper's d
 Expression and action: LOC, the plump beardless eunuch in a dark blue tunic with long sleeves, black turban comes back with two guards and stops at the cage.
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/loc/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/characters/loc/default.png, truyen/ho-phai-thua/places/ho-vien.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch09/out/ and stop.
 
 codex
 Tôi sẽ tạo hai ảnh theo đúng bộ tham chiếu và lưu chúng vào thư mục đầu ra của chương 9.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a28237-d195-7cf3-a2fd-a7c775b610bb/exec-a94a90ce-77ff-4a0b-adbb-11d74ec1cf5d.png" "/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch09/out/_doi-21b-22.png" && echo "21b-22 ok" >> "/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch09/out/done.txt"' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a28237-d195-7cf3-a2fd-a7c775b610bb/exec-a94a90ce-77ff-4a0b-adbb-11d74ec1cf5d.png" "truyen/ho-phai-thua/chapters/ch09/out/_doi-21b-22.png" && echo "21b-22 ok" >> "truyen/ho-phai-thua/chapters/ch09/out/done.txt"' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a28237-d195-7cf3-a2fd-a7c775b610bb/exec-b9513276-43c3-4001-8afb-88007fbd8296.png" "/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch09/out/24.png" && echo "24 ok" >> "/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch09/out/done.txt"' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a28237-d195-7cf3-a2fd-a7c775b610bb/exec-b9513276-43c3-4001-8afb-88007fbd8296.png" "truyen/ho-phai-thua/chapters/ch09/out/24.png" && echo "24 ok" >> "truyen/ho-phai-thua/chapters/ch09/out/done.txt"' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls "/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch09/out/"' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls "truyen/ho-phai-thua/chapters/ch09/out/"' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -97,11 +97,11 @@ done.txt
 codex
 Đã lưu hai ảnh và ghi trạng thái vào `done.txt`:
 
-- [_doi-21b-22.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch09/out/_doi-21b-22.png)
-- [24.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch09/out/24.png)
+- [_doi-21b-22.png](truyen/ho-phai-thua/chapters/ch09/out/_doi-21b-22.png)
+- [24.png](truyen/ho-phai-thua/chapters/ch09/out/24.png)
 tokens used
 9,502
 Đã lưu hai ảnh và ghi trạng thái vào `done.txt`:
 
-- [_doi-21b-22.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch09/out/_doi-21b-22.png)
-- [24.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch09/out/24.png)
+- [_doi-21b-22.png](truyen/ho-phai-thua/chapters/ch09/out/_doi-21b-22.png)
+- [24.png](truyen/ho-phai-thua/chapters/ch09/out/24.png)

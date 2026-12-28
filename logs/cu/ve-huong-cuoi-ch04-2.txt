@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -45,7 +45,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch04/out/ and stop.
 codex
 Tôi sẽ dùng kỹ năng imagegen để vẽ ảnh đôi, kiểm tra từng nửa theo mô tả rồi lưu kết quả và ghi tiến độ.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -366,18 +366,18 @@ If installation is not possible in this environment, tell the user which depende
 2026-12-16T11:17:44.998542Z ERROR codex_core::tools::router: error=`num_last_images_to_include` must be between 1 and 5
 2026-12-16T11:18:11.545378Z ERROR codex_core::tools::router: error=AbsolutePathBuf deserialized without a base path at line 1 column 74
 exec
-/bin/zsh -lc 'ls -lt /Users/nghialt1/.codex/generated_images/*/* | head -5' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls -lt ~/.codex/generated_images/*/* | head -5' in ~/bong-toon
  succeeded in 0ms:
--rw-r--r--@ 1 nghialt1  staff  2333008 Dec 16 18:19 /Users/nghialt1/.codex/generated_images/01a27e91-f6ad-74d1-90d0-a65fe0d032e8/exec-3fd07d37-9f2a-420b-9dcc-7cde9419aacd.png
--rw-r--r--@ 1 nghialt1  staff  1926981 Dec 16 18:19 /Users/nghialt1/.codex/generated_images/01a27e8d-da9f-7663-b23d-1db8c09e3ea3/exec-ebc5d043-ad39-4326-be4a-221e762ba49d.png
--rw-r--r--@ 1 nghialt1  staff  1877987 Dec 16 18:19 /Users/nghialt1/.codex/generated_images/01a27e8e-46ea-7263-8d2e-efb3ddf7b933/exec-e68f3f3c-be36-485c-b3a0-44bf70ae042a.png
--rw-r--r--@ 1 nghialt1  staff  2289981 Dec 16 18:19 /Users/nghialt1/.codex/generated_images/01a27e8e-775f-7731-af9b-4275ae985339/exec-9fa4d0a1-fadd-4e84-ab50-f5da10c193b5.png
--rw-r--r--@ 1 nghialt1  staff  2520489 Dec 16 18:19 /Users/nghialt1/.codex/generated_images/01a27e8c-3dca-7372-890c-d4a371f02522/exec-18a0198f-cc0b-46d1-82a0-151e5a3f21b3.png
+-rw-r--r--@ 1 toi  staff  2333008 Dec 16 18:19 ~/.codex/generated_images/01a27e91-f6ad-74d1-90d0-a65fe0d032e8/exec-3fd07d37-9f2a-420b-9dcc-7cde9419aacd.png
+-rw-r--r--@ 1 toi  staff  1926981 Dec 16 18:19 ~/.codex/generated_images/01a27e8d-da9f-7663-b23d-1db8c09e3ea3/exec-ebc5d043-ad39-4326-be4a-221e762ba49d.png
+-rw-r--r--@ 1 toi  staff  1877987 Dec 16 18:19 ~/.codex/generated_images/01a27e8e-46ea-7263-8d2e-efb3ddf7b933/exec-e68f3f3c-be36-485c-b3a0-44bf70ae042a.png
+-rw-r--r--@ 1 toi  staff  2289981 Dec 16 18:19 ~/.codex/generated_images/01a27e8e-775f-7731-af9b-4275ae985339/exec-9fa4d0a1-fadd-4e84-ab50-f5da10c193b5.png
+-rw-r--r--@ 1 toi  staff  2520489 Dec 16 18:19 ~/.codex/generated_images/01a27e8c-3dca-7372-890c-d4a371f02522/exec-18a0198f-cc0b-46d1-82a0-151e5a3f21b3.png
 
 codex
 Ảnh đầu chưa đạt: màn hình điện thoại ở khung trái quay đi và tay chưa đúng động tác. Tôi sẽ tạo lại một lần theo yêu cầu.
 exec
-/bin/zsh -lc 'ls -1 truyen/huong-cuoi/chapters/ch04/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls -1 truyen/huong-cuoi/chapters/ch04/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02b.png

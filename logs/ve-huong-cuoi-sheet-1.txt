@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -28,7 +28,7 @@ When done, list truyen/huong-cuoi/characters/*/default.png and stop.
 codex
 Tôi sẽ kiểm tra hướng dẫn của dự án, tạo và soát kỹ tấm nhân vật Tô Vân trước khi lưu vào đúng vị trí yêu cầu.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -98,7 +98,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 codex
 Tôi dùng kỹ năng tạo ảnh để dựng sheet theo mô tả và kiểm tra hình trước khi ghi nhận hoàn tất.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -417,9 +417,9 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/zsh -lc 'df -h /' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'df -h /' in ~/bong-toon
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
  succeeded in 0ms:
 Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
 /dev/disk3s1s1   228Gi    10Gi    11Gi    49%    410k  114M    0%   /
@@ -484,7 +484,7 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 `logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
 
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27e98-b271-7ce0-9990-28ed1b57af24/exec-95235c9c-9e44-47da-b2bf-e88e4e07197c.png truyen/huong-cuoi/characters/van/default.png && printf 'van ok\\n' >> truyen/huong-cuoi/characters/done.txt && ls truyen/huong-cuoi/characters/*/default.png" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27e98-b271-7ce0-9990-28ed1b57af24/exec-95235c9c-9e44-47da-b2bf-e88e4e07197c.png truyen/huong-cuoi/characters/van/default.png && printf 'van ok\\n' >> truyen/huong-cuoi/characters/done.txt && ls truyen/huong-cuoi/characters/*/default.png" in ~/bong-toon
  succeeded in 0ms:
 truyen/huong-cuoi/characters/giang/default.png
 truyen/huong-cuoi/characters/luc/default.png
@@ -492,13 +492,13 @@ truyen/huong-cuoi/characters/man/default.png
 truyen/huong-cuoi/characters/van/default.png
 
 codex
-- [giang/default.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/characters/giang/default.png)
-- [luc/default.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/characters/luc/default.png)
-- [man/default.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/characters/man/default.png)
-- [van/default.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/characters/van/default.png)
+- [giang/default.png](truyen/huong-cuoi/characters/giang/default.png)
+- [luc/default.png](truyen/huong-cuoi/characters/luc/default.png)
+- [man/default.png](truyen/huong-cuoi/characters/man/default.png)
+- [van/default.png](truyen/huong-cuoi/characters/van/default.png)
 tokens used
 14,104
-- [giang/default.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/characters/giang/default.png)
-- [luc/default.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/characters/luc/default.png)
-- [man/default.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/characters/man/default.png)
-- [van/default.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/characters/van/default.png)
+- [giang/default.png](truyen/huong-cuoi/characters/giang/default.png)
+- [luc/default.png](truyen/huong-cuoi/characters/luc/default.png)
+- [man/default.png](truyen/huong-cuoi/characters/man/default.png)
+- [van/default.png](truyen/huong-cuoi/characters/van/default.png)

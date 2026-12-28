@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -48,7 +48,7 @@ Characters: foreground: THOI VAN HAC is a MAN, 32, a court painting appraiser. T
 Expression and action: THOI's pale vermilion-tipped hand smooths a crumpled scrap of paper flat on the workbench before sliding it to her; edge of his celadon sleeve and white fur FIX: THOI's hair half tied with a jade-green ribbon, the rest loose over his shoulders; his RIGHT fingertips clearly vermilion..
 Lighting: follow the mood. Scene tint over everything: grey-blue rain light.
 Background: workbench.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/lao/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png
+Refs: truyen/muoi-ngay-huu-thu/characters/lao/default.png, truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/characters/hac/default.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-14-20c.png
 LEFT half = Panel 15 · MOOD A
@@ -64,7 +64,7 @@ Characters: foreground: DONG QUA is a BOY, 15, a mounting apprentice and errand 
 Expression and action: through the half-open door of DIEN's study, DONG QUA hiding behind a pillar of the walkway watches DIEN hand a thick folded document sealed across the fold with a red seal strip to a messenger of the capital prefecture (Kinh Trieu) in a dark blue tunic; two large bold brush characters are written on its face FIX: No readable characters anywhere: only messy brush strokes on the file; bare walls, one candle..
 Lighting: follow the mood. Scene tint over everything: dim amber candlelight in dark wood.
 Background: a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dongqua/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/tay-vien.png
+Refs: truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/characters/dongqua/default.png, truyen/muoi-ngay-huu-thu/characters/dien/default.png, truyen/muoi-ngay-huu-thu/places/tay-vien.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch07/out/ and stop.
 
@@ -75,13 +75,13 @@ Hai ảnh đang được tạo; sau khi hoàn tất, tôi sẽ lưu kết quả 
 codex
 Công cụ tạo ảnh vẫn đang xử lý cả hai ảnh đôi.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28567-5382-70b3-8d4a-acf8f35bfc45/exec-5fa386e5-d7ec-4f77-9e2a-116e3afe485c.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-07-12.png\" && printf '%s ok\\n%s ok\\n' '08' '13' >> truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a28567-5382-70b3-8d4a-acf8f35bfc45/exec-5fa386e5-d7ec-4f77-9e2a-116e3afe485c.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-07-12.png\" && printf '%s ok\\n%s ok\\n' '08' '13' >> truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28567-5382-70b3-8d4a-acf8f35bfc45/exec-1c63f470-2f08-4755-8dd6-eee2b794b1f0.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-14-20c.png\" && printf '%s ok\\n%s ok\\n' '15' '22' >> truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a28567-5382-70b3-8d4a-acf8f35bfc45/exec-1c63f470-2f08-4755-8dd6-eee2b794b1f0.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-14-20c.png\" && printf '%s ok\\n%s ok\\n' '15' '22' >> truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch07/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch07/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -105,15 +105,15 @@ done.txt
 codex
 Đã tạo và lưu hai ảnh đôi cho bốn khung:
 
-- [Khung 08 và 13](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-07-12.png)
-- [Khung 15 và 22](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-14-20c.png)
+- [Khung 08 và 13](truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-07-12.png)
+- [Khung 15 và 22](truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-14-20c.png)
 
 Đã ghi các khung hoàn tất vào `done.txt`.
 tokens used
 10,999
 Đã tạo và lưu hai ảnh đôi cho bốn khung:
 
-- [Khung 08 và 13](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-07-12.png)
-- [Khung 15 và 22](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-14-20c.png)
+- [Khung 08 và 13](truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-07-12.png)
+- [Khung 15 và 22](truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-14-20c.png)
 
 Đã ghi các khung hoàn tất vào `done.txt`.

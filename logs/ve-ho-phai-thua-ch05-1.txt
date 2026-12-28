@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -41,17 +41,17 @@ Expression and action: THUA slides down from BACH and walks toward the wall, the
 Lighting: follow the mood. Scene tint over everything: deep indigo night with one lantern.
 Background: the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): CAM'S FATHER'S KNIFE is a short curved claw-cutting knife, about the length of a hand, with a dark horn handle wrapped in faded red cord and a small V-notch on the back of the blade, kept in an old brown leather sheath and worn at Cam's right hip. Must show: short curved blade; dark horn handle wrapped in faded red cord; V-notch on back of blade; old brown leather sheath. THUA'S INDIGO TURBAN CLOTH is a long indigo-blue cloth normally wound round his head as a turban; when taken off it is thrown over the elephant's eyes to calm it. Must show: long indigo-blue cloth; thrown over elephant's eyes.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/dao.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/bach/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/dao.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/khanchan.png
+Refs: truyen/ho-phai-thua/characters/thua/default.png, truyen/ho-phai-thua/characters/cam/dao.png, truyen/ho-phai-thua/characters/bach/default.png, truyen/ho-phai-thua/props/dao.png, truyen/ho-phai-thua/props/khanchan.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch05/out/ and stop.
 
 codex
 Tôi sẽ tạo và lưu khung 21 theo bộ tham chiếu đã cung cấp, rồi liệt kê thư mục đầu ra.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2866c-c377-78f2-9a8d-ce265cf77603/exec-98b1ea7d-0fbf-45f0-b959-104b3ffa9dbc.png" "truyen/ho-phai-thua/chapters/ch05/out/21.png" && echo "21 ok" >> truyen/ho-phai-thua/chapters/ch05/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2866c-c377-78f2-9a8d-ce265cf77603/exec-98b1ea7d-0fbf-45f0-b959-104b3ffa9dbc.png" "truyen/ho-phai-thua/chapters/ch05/out/21.png" && echo "21 ok" >> truyen/ho-phai-thua/chapters/ch05/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch05/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch05/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -79,11 +79,11 @@ exec
 done.txt
 
 codex
-Đã lưu [khung 21]( /Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/21.png) và ghi `21 ok` vào `done.txt`.
+Đã lưu [khung 21]( truyen/ho-phai-thua/chapters/ch05/out/21.png) và ghi `21 ok` vào `done.txt`.
 
 Thư mục đầu ra: `01.png`, `02.png`, `03.png`, `04.png`, `05.png`, `07.png`, `08.png`, `09.png`, `10.png`, `12.png`, `13.png`, `14.png`, `15b.png`, `16.png`, `17.png`, `18.png`, `19.png`, `20.png`, `21.png`, `22.png`, `23.png`, `24.png`, `25.png`, `done.txt`.
 tokens used
 8,064
-Đã lưu [khung 21]( /Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/21.png) và ghi `21 ok` vào `done.txt`.
+Đã lưu [khung 21]( truyen/ho-phai-thua/chapters/ch05/out/21.png) và ghi `21 ok` vào `done.txt`.
 
 Thư mục đầu ra: `01.png`, `02.png`, `03.png`, `04.png`, `05.png`, `07.png`, `08.png`, `09.png`, `10.png`, `12.png`, `13.png`, `14.png`, `15b.png`, `16.png`, `17.png`, `18.png`, `19.png`, `20.png`, `21.png`, `22.png`, `23.png`, `24.png`, `25.png`, `done.txt`.

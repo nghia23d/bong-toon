@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -115,7 +115,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch01/out/ and stop.
 codex
 Tôi sẽ tạo lần lượt 12 khung hình theo các ảnh nhân vật và ghi nhận từng khung đã lưu vào `done.txt`.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -179,7 +179,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
  succeeded in 0ms:
 # 3. Vẽ ảnh
 
@@ -238,15 +238,15 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 `logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
 
 exec
-/bin/zsh -lc "mkdir -p truyen/huong-cuoi/chapters/ch01/out && cp /Users/nghialt1/.codex/generated_images/01a27b4c-4068-78a3-8b66-4e876dca025f/exec-13eaa97c-1598-44f8-9e74-284614819e22.png truyen/huong-cuoi/chapters/ch01/out/06.png && printf '06 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "mkdir -p truyen/huong-cuoi/chapters/ch01/out && cp ~/.codex/generated_images/01a27b4c-4068-78a3-8b66-4e876dca025f/exec-13eaa97c-1598-44f8-9e74-284614819e22.png truyen/huong-cuoi/chapters/ch01/out/06.png && printf '06 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 06 đã được lưu. Tôi đang tiếp tục với các khung bệnh viện theo thứ tự yêu cầu.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27b4c-4068-78a3-8b66-4e876dca025f/exec-bd61b31d-2dc3-4f52-a649-802aa2d27e3f.png truyen/huong-cuoi/chapters/ch01/out/08.png && printf '08 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27b4c-4068-78a3-8b66-4e876dca025f/exec-bd61b31d-2dc3-4f52-a649-802aa2d27e3f.png truyen/huong-cuoi/chapters/ch01/out/08.png && printf '08 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/huong-cuoi/chapters/ch01/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/huong-cuoi/chapters/ch01/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -258,7 +258,7 @@ exec
 done.txt
 
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27b4c-4068-78a3-8b66-4e876dca025f/exec-8988b2e8-7627-4e2a-bc08-b9aaf7687603.png truyen/huong-cuoi/chapters/ch01/out/10.png && printf '10 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt && ls truyen/huong-cuoi/chapters/ch01/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27b4c-4068-78a3-8b66-4e876dca025f/exec-8988b2e8-7627-4e2a-bc08-b9aaf7687603.png truyen/huong-cuoi/chapters/ch01/out/10.png && printf '10 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt && ls truyen/huong-cuoi/chapters/ch01/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png

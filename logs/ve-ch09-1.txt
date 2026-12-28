@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -56,7 +56,7 @@ When all panels are saved, list chapters/ch09/out/ and stop.
 codex
 Tôi sẽ tạo lần lượt bốn khung theo ảnh nhân vật và phong cách đã cung cấp, lưu đúng đường dẫn và ghi tiến độ sau mỗi khung thành công.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -120,7 +120,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
  succeeded in 0ms:
 # 3. Vẽ ảnh
 
@@ -181,22 +181,22 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 
 2026-12-16T01:23:04.492825Z ERROR codex_core::tools::router: error=`referenced_image_paths` must contain at most 5 paths
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c71-5180-7951-9a6f-db1ff45af1c0/exec-15ac2093-7fdb-4ab7-8375-e80401f0c2d7.png chapters/ch09/out/03a.png && printf '06 ok\\n' >> chapters/ch09/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c71-5180-7951-9a6f-db1ff45af1c0/exec-15ac2093-7fdb-4ab7-8375-e80401f0c2d7.png chapters/ch09/out/03a.png && printf '06 ok\\n' >> chapters/ch09/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 06 đã được lưu. Tôi tiếp tục với cảnh Vy nhìn lại Sấm.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c71-5180-7951-9a6f-db1ff45af1c0/exec-0a338df1-8d45-4021-86c7-85f811cb8b81.png chapters/ch09/out/04a.png && printf '08 ok\\n' >> chapters/ch09/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c71-5180-7951-9a6f-db1ff45af1c0/exec-0a338df1-8d45-4021-86c7-85f811cb8b81.png chapters/ch09/out/04a.png && printf '08 ok\\n' >> chapters/ch09/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 08 đã được lưu; tiếp theo là Lốc trong ống kính.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c71-5180-7951-9a6f-db1ff45af1c0/exec-ca8b16a7-f57b-4030-adc1-9e36f091c339.png chapters/ch09/out/05a.png && printf '10 ok\\n' >> chapters/ch09/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c71-5180-7951-9a6f-db1ff45af1c0/exec-ca8b16a7-f57b-4030-adc1-9e36f091c339.png chapters/ch09/out/05a.png && printf '10 ok\\n' >> chapters/ch09/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 10 đã được lưu. Tôi đang tạo khung cuối, cảnh Vy đối diện ngọn trượng của Trần.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c71-5180-7951-9a6f-db1ff45af1c0/exec-8fe778d3-3913-4350-ae85-c997a0eee700.png chapters/ch09/out/07a.png && printf '15 ok\\n' >> chapters/ch09/out/done.txt && ls -1 chapters/ch09/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c71-5180-7951-9a6f-db1ff45af1c0/exec-8fe778d3-3913-4350-ae85-c997a0eee700.png chapters/ch09/out/07a.png && printf '15 ok\\n' >> chapters/ch09/out/done.txt && ls -1 chapters/ch09/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png

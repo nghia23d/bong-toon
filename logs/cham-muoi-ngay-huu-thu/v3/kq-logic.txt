@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+workdir: logs/cham-muoi-ngay-huu-thu/v3
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -15,20 +15,20 @@ user
 codex
 Tôi sẽ đọc mục lục hướng dẫn trước, rồi đối chiếu ba bản truyện và chấm theo đúng các tiêu chí bạn đưa ra. Tôi sẽ chỉ nhận xét, không sửa file.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc 'cat docs/README.md' in logs/cham-muoi-ngay-huu-thu/v3
  exited 1 in 0ms:
 cat: docs/README.md: No such file or directory
 
 exec
-/bin/zsh -lc "pwd && rg --files -g 'outline.md' -g 'world.json' -g 'kichban.txt' -g 'README.md' -g 'AGENTS.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc "pwd && rg --files -g 'outline.md' -g 'world.json' -g 'kichban.txt' -g 'README.md' -g 'AGENTS.md'" in logs/cham-muoi-ngay-huu-thu/v3
  succeeded in 0ms:
-/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+logs/cham-muoi-ngay-huu-thu/v3
 world.json
 kichban.txt
 outline.md
 
 exec
-/bin/zsh -lc 'wc -l outline.md world.json kichban.txt && cat outline.md world.json kichban.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc 'wc -l outline.md world.json kichban.txt && cat outline.md world.json kichban.txt' in logs/cham-muoi-ngay-huu-thu/v3
  succeeded in 0ms:
      118 outline.md
      162 world.json
@@ -898,7 +898,7 @@ Góc tranh bị rạch thiếu mảnh dấu nhạn: đó là bức của Thôi; 
 [10.25] (reuse crop of ch10-p24: the palace letter with its yellow silk seal, close)
   thuongcung/narr: “Cha con dặn ta: trong cung còn một bức ông bồi. Chỉ con gái ông được bóc.”
 exec
-/bin/zsh -lc 'cat world.json' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc 'cat world.json' in logs/cham-muoi-ngay-huu-thu/v3
  succeeded in 0ms:
 {
   "title": "Mười Ngày Hưu Thư",

@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -50,7 +50,7 @@ Expression and action: THOI stands and tucks the forged scroll under his arm, ca
 Lighting: follow the mood. Scene tint over everything: deep night blue with one orange lantern.
 Background: a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): FORGED BEN XUAN SCROLL is a rolled hanging landscape identical to the real Ben Xuan (misty spring river, wooden ferry, white pear trees, pale mountains, pale blue wave-pattern silk border) except for ONE brown water stain along the lower edge of the pale blue border, as if from a damp warehouse. A tiny red goose seal is hidden between its backing layers near the bottom corner; later it hangs slashed with silk strips hanging from three long cuts. Must show: looks exactly like Ben Xuan; brown water stain on lower edge of pale blue border; tiny hidden goose seal between backing layers; later slashed with three long cuts.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/tranhgia.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/thu-phong.png
+Refs: truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/props/tranhgia.png, truyen/muoi-ngay-huu-thu/places/thu-phong.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-11b-12b.png
 LEFT half = Panel 10 · MOOD A
@@ -67,7 +67,7 @@ Characters: mid-ground: THOI VAN HAC is a MAN, 32, a court painting appraiser. T
 Expression and action: THOI walks past TIEN toward the door with the scroll, his fur stole brushing her shoulder; she does not move (the brown water stain visible on the rolled edge of its border).
 Lighting: follow the mood. Scene tint over everything: deep night blue with one orange lantern.
 Background: a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/dem.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/huuthu.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/thu-phong.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/dem.png, truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/props/huuthu.png, truyen/muoi-ngay-huu-thu/places/thu-phong.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-14c-15.png
 LEFT half = Panel 12 · MOOD A
@@ -84,7 +84,7 @@ Characters: mid-ground: KHUC TIEN is a WOMAN, 22, a commoner craftswoman married
 Expression and action: TIEN rushes to DIEN and grips his sleeve with both hands.
 Lighting: follow the mood. Scene tint over everything: deep night blue, cold.
 Background: a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/dem.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/tranhgia.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/thu-phong.png
+Refs: truyen/muoi-ngay-huu-thu/characters/dien/default.png, truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/characters/tien/dem.png, truyen/muoi-ngay-huu-thu/props/tranhgia.png, truyen/muoi-ngay-huu-thu/places/thu-phong.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch09/out/ and stop.
 
@@ -97,16 +97,16 @@ The image generation batch is still in progress.
 codex
 The batch has not returned yet; I’m waiting for the image tool to finish.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a28570-7bb7-7722-81fa-9a1563fecebd/exec-be672d88-bcbe-4985-848d-e31a0bc347ea.png" "truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-08b-09b.png" && echo "08b-09b ok" >> truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a28570-7bb7-7722-81fa-9a1563fecebd/exec-be672d88-bcbe-4985-848d-e31a0bc347ea.png" "truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-08b-09b.png" && echo "08b-09b ok" >> truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a28570-7bb7-7722-81fa-9a1563fecebd/exec-dd48bc23-9cc4-451c-830a-c12f9904091b.png" "truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-11b-12b.png" && echo "11b-12b ok" >> truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a28570-7bb7-7722-81fa-9a1563fecebd/exec-dd48bc23-9cc4-451c-830a-c12f9904091b.png" "truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-11b-12b.png" && echo "11b-12b ok" >> truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a28570-7bb7-7722-81fa-9a1563fecebd/exec-53614fd0-e7e7-414b-99b2-06a4cd1a41fe.png" "truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-14c-15.png" && echo "14c-15 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a28570-7bb7-7722-81fa-9a1563fecebd/exec-53614fd0-e7e7-414b-99b2-06a4cd1a41fe.png" "truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-14c-15.png" && echo "14c-15 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch09/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch09/out/' in ~/bong-toon
  succeeded in 0ms:
 01c.png
 03.png

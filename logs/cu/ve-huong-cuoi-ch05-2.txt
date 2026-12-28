@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -76,7 +76,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch05/out/ and stop.
 codex
 Tôi sẽ tạo lần lượt ba ảnh đôi theo đúng thứ tự, lưu kết quả và cập nhật tiến độ sau mỗi ảnh.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -144,7 +144,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
  succeeded in 0ms:
 # 3. Vẽ ảnh
 
@@ -205,7 +205,7 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 `logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
 
 exec
-/bin/zsh -lc 'df -h /' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'df -h /' in ~/bong-toon
  succeeded in 0ms:
 Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
 /dev/disk3s1s1   228Gi    10Gi   255Mi    98%    410k  2.6M   14%   /

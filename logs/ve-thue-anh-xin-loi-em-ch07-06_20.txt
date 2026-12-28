@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -51,17 +51,17 @@ Expression and action: one tall clear glass of soy milk, full and steaming, stan
 Lighting: follow the mood. Scene tint over everything: cold clear late sun, pale gold, low from the RIGHT.
 Background: grey stone post and blurred lane.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THE SOY MILK GLASS is a tall plain clear drinking glass, about 14 cm high, with a thick flat base, filled with creamy-white hot soy milk, open at the top, steam curling up; when it is empty a thin milky film stays inside. Must show: tall clear glass; thick flat base; creamy-white soy milk; open top with steam. THE MONEY ENVELOPES are plain new cream envelopes (11 x 22 cm, long and slim), blank on both sides, slightly plump with banknotes inside. In chapter 7 there are exactly five in one bundle: two intact, three with a torn top edge closed again with a strip of clear shiny tape. Must show: long slim plain cream envelopes; blank on both sides; taped torn top edge on three of the five. THE APOLOGY CARD is a fresh clean cream-white card, postcard size (10 x 15 cm), square corners, not yellowed. FRONT: three or four centred rows of tiny violet typed dashes, in every row one or two dashes are RED and sit slightly below the line, exactly like the old cards. BACK: blank; when TIN reads it aloud the blank back faces the listener. Must show: fresh cream-white postcard-size card; rows of tiny violet dashes with one or two red dashes sunk below the line; blank back.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/cong-xanh-c7.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/thecu.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/valingan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/lysua.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/default.png, truyen/thue-anh-xin-loi-em/places/cong-xanh-c7.png, truyen/thue-anh-xin-loi-em/props/thecu.png, truyen/thue-anh-xin-loi-em/props/valingan.png, truyen/thue-anh-xin-loi-em/props/lysua.png
 
 When all panels are saved, list truyen/thue-anh-xin-loi-em/chapters/ch07/out/ and stop.
 
 codex
 Tôi sẽ tạo ảnh ghép hai khung theo đúng bộ ảnh tham chiếu và lưu vào đường dẫn đã chỉ định.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2a7a7-f2c9-7000-88a7-fef3b8c1b066/exec-392880e1-93c7-4a3d-a858-06fd144b99be.png" "truyen/thue-anh-xin-loi-em/chapters/ch07/out/_doi-06-20.png" && echo "06-20 ok" >> truyen/thue-anh-xin-loi-em/chapters/ch07/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2a7a7-f2c9-7000-88a7-fef3b8c1b066/exec-392880e1-93c7-4a3d-a858-06fd144b99be.png" "truyen/thue-anh-xin-loi-em/chapters/ch07/out/_doi-06-20.png" && echo "06-20 ok" >> truyen/thue-anh-xin-loi-em/chapters/ch07/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/thue-anh-xin-loi-em/chapters/ch07/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/thue-anh-xin-loi-em/chapters/ch07/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -93,7 +93,7 @@ _doi-06-20.png
 done.txt
 
 codex
-Đã lưu ảnh ghép khung 06 và 20 tại [_doi-06-20.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch07/out/_doi-06-20.png) và cập nhật `done.txt`.
+Đã lưu ảnh ghép khung 06 và 20 tại [_doi-06-20.png](truyen/thue-anh-xin-loi-em/chapters/ch07/out/_doi-06-20.png) và cập nhật `done.txt`.
 tokens used
 24,245
-Đã lưu ảnh ghép khung 06 và 20 tại [_doi-06-20.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch07/out/_doi-06-20.png) và cập nhật `done.txt`.
+Đã lưu ảnh ghép khung 06 và 20 tại [_doi-06-20.png](truyen/thue-anh-xin-loi-em/chapters/ch07/out/_doi-06-20.png) và cập nhật `done.txt`.

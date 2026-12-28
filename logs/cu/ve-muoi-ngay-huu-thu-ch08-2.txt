@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -50,7 +50,7 @@ Expression and action: TIEN pulls a long dark wooden scroll box out from under s
 Lighting: follow the mood. Scene tint over everything: deep night blue with one orange lantern.
 Background: a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): SCROLL BOX is a long dark wooden box, as long as a forearm and a half, for storing a rolled painting, with a carved pear-blossom family crest on its lid and a pale water stain across one corner of the lid. Must show: long dark wooden box; carved pear-blossom crest on lid; pale water stain across one lid corner.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/hopcuon.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/props/hopcuon.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-09b-11.png
 LEFT half = Panel 09 · MOOD D
@@ -67,7 +67,7 @@ Characters: mid-ground: THOI VAN HAC is a MAN, 32, a court painting appraiser. T
 Expression and action: THOI stands over her with the lantern, smiling softly.
 Lighting: follow the mood. Scene tint over everything: deep night blue with one orange lantern.
 Background: a riverside wooden warehouse at night: stacked rice sacks and crates, a loading door open to a dark river with moored boats, lantern light through gaps in the planks.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/tranhgia.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/props/tranhgia.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-12b-13.png
 LEFT half = Panel 12 · MOOD A
@@ -85,7 +85,7 @@ Expression and action: TIEN pulls the bamboo spatula from her bun, eyes on the s
 Lighting: follow the mood. Scene tint over everything: indigo night with a warm oil lamp.
 Background: lamp glow.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): TIEN'S BAMBOO SPATULA is a long thin flat strip of pale bamboo, about the length of a hand and a half, with a rounded tip, used to split layers of paper and normally pushed through her low bun like a hairpin. Must show: long thin flat pale bamboo strip; pushed through low bun like a hairpin; used to peel paper layers. FORGED BEN XUAN SCROLL is a rolled hanging landscape identical to the real Ben Xuan (misty spring river, wooden ferry, white pear trees, pale mountains, pale blue wave-pattern silk border) except for ONE brown water stain along the lower edge of the pale blue border, as if from a damp warehouse. A tiny red goose seal is hidden between its backing layers near the bottom corner; later it hangs slashed with silk strips hanging from three long cuts. Must show: looks exactly like Ben Xuan; brown water stain on lower edge of pale blue border; tiny hidden goose seal between backing layers; later slashed with three long cuts.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/tranhgia.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/quebocgiay.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/tay-vien.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/props/tranhgia.png, truyen/muoi-ngay-huu-thu/props/quebocgiay.png, truyen/muoi-ngay-huu-thu/places/tay-vien.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch08/out/ and stop.
 
@@ -94,16 +94,16 @@ Tôi sẽ tạo ba ảnh đôi trong cùng một lượt, lưu vào các đườ
 codex
 Ba ảnh vẫn đang được tạo; tôi đang chờ lượt xử lý hoàn tất để lưu kết quả.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a28456-9b9b-7df3-9327-c7e0949c923b/exec-52b28cde-ecd2-4583-9f75-6bd292be848a.png' '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-07-08b.png' && printf '%s\\n' '07 ok' '08 ok' >> '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a28456-9b9b-7df3-9327-c7e0949c923b/exec-52b28cde-ecd2-4583-9f75-6bd292be848a.png' 'truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-07-08b.png' && printf '%s\\n' '07 ok' '08 ok' >> 'truyen/muoi-ngay-huu-thu/chapters/ch08/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a28456-9b9b-7df3-9327-c7e0949c923b/exec-fd519773-7863-40ca-b37f-240dd11bae80.png' '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-09b-11.png' && printf '%s\\n' '09 ok' '11 ok' >> '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a28456-9b9b-7df3-9327-c7e0949c923b/exec-fd519773-7863-40ca-b37f-240dd11bae80.png' 'truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-09b-11.png' && printf '%s\\n' '09 ok' '11 ok' >> 'truyen/muoi-ngay-huu-thu/chapters/ch08/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a28456-9b9b-7df3-9327-c7e0949c923b/exec-f6c5607f-0e66-4d4e-9f30-934845df7fa6.png' '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-12b-13.png' && printf '%s\\n' '12 ok' '13 ok' >> '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a28456-9b9b-7df3-9327-c7e0949c923b/exec-f6c5607f-0e66-4d4e-9f30-934845df7fa6.png' 'truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-12b-13.png' && printf '%s\\n' '12 ok' '13 ok' >> 'truyen/muoi-ngay-huu-thu/chapters/ch08/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "ls '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "ls 'truyen/muoi-ngay-huu-thu/chapters/ch08/out/'" in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -119,13 +119,13 @@ done.txt
 codex
 Đã lưu ba ảnh đôi cho sáu khung và ghi trạng thái vào `done.txt`:
 
-- [_doi-07-08b.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-07-08b.png)
-- [_doi-09b-11.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-09b-11.png)
-- [_doi-12b-13.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-12b-13.png)
+- [_doi-07-08b.png](truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-07-08b.png)
+- [_doi-09b-11.png](truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-09b-11.png)
+- [_doi-12b-13.png](truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-12b-13.png)
 tokens used
 10,992
 Đã lưu ba ảnh đôi cho sáu khung và ghi trạng thái vào `done.txt`:
 
-- [_doi-07-08b.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-07-08b.png)
-- [_doi-09b-11.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-09b-11.png)
-- [_doi-12b-13.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-12b-13.png)
+- [_doi-07-08b.png](truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-07-08b.png)
+- [_doi-09b-11.png](truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-09b-11.png)
+- [_doi-12b-13.png](truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-12b-13.png)

@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -53,17 +53,17 @@ Expression and action: on the RIGHT NGAN crouches in front of the flat wooden pa
 Lighting: follow the mood. Scene tint over everything: warm honey-gold lamp light, blue evening behind the glass garden door.
 Background: walnut panel, brass pedals, honey floorboards.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THE MOTHER'S PIANO is an old upright piano, warm walnut-brown wood with a soft satin finish, plain square case, turned front legs, a folding lid over slightly ivory-yellow keys, a flat top, three brass pedals (the RIGHT one sticks) and one flat removable wooden panel below the keyboard. No maker's name. Must show: walnut-brown upright piano; ivory-yellow keys; three brass pedals; removable lower front panel. THE PATCHED BLAZER is TIN's peacock-teal velvet blazer with two matching FELT PATCHES, one on the back of EACH elbow: each an upright oval 9 x 12 cm of bright-red piano felt, sewn on with even cream stitches all around its edge. The blazer is slim, single-breasted, with notched lapels, two dark horn buttons and two flap pockets. On the prop sheet show the blazer alone from the front, from the back with both patches visible, one sleeve bent at the elbow, and a close-up of the patch. Must show: one upright oval bright-red felt patch 9 x 12 cm on the back of each elbow; even cream stitches around the edge; peacock-teal velvet blazer, notched lapels, two dark horn buttons.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/tin/patched.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/danma.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/khoalendan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/miengva.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, truyen/thue-anh-xin-loi-em/characters/tin/patched.png, truyen/thue-anh-xin-loi-em/props/danma.png, truyen/thue-anh-xin-loi-em/props/khoalendan.png, truyen/thue-anh-xin-loi-em/props/miengva.png
 
 When all panels are saved, list truyen/thue-anh-xin-loi-em/chapters/ch04/out/ and stop.
 
 codex
 Tôi sẽ tạo ảnh hai khung theo đúng các ảnh tham chiếu và lưu vào đường dẫn đã chỉ định.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2a693-bba9-7c41-8c62-21d4c29f0b22/exec-98dec88e-0560-4bf4-aab7-ffdb178798b9.png\" \"truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-17-24.png\" && printf '16 ok\\n23 ok\\n' >> truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2a693-bba9-7c41-8c62-21d4c29f0b22/exec-98dec88e-0560-4bf4-aab7-ffdb178798b9.png\" \"truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-17-24.png\" && printf '16 ok\\n23 ok\\n' >> truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/thue-anh-xin-loi-em/chapters/ch04/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/thue-anh-xin-loi-em/chapters/ch04/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 03.png
@@ -89,7 +89,7 @@ _doi-17-24.png
 done.txt
 
 codex
-Đã lưu ảnh hai khung tại [_doi-17-24.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-17-24.png) và ghi trạng thái vào `done.txt`.
+Đã lưu ảnh hai khung tại [_doi-17-24.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-17-24.png) và ghi trạng thái vào `done.txt`.
 tokens used
 11,935
-Đã lưu ảnh hai khung tại [_doi-17-24.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-17-24.png) và ghi trạng thái vào `done.txt`.
+Đã lưu ảnh hai khung tại [_doi-17-24.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-17-24.png) và ghi trạng thái vào `done.txt`.

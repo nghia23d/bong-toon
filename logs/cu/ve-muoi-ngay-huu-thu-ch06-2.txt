@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -48,17 +48,17 @@ Expression and action: TIEN at her lamp holds the thin inner layer of the divorc
 Lighting: follow the mood. Scene tint over everything: indigo night with a warm oil lamp.
 Background: a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): DOCK MAP is a rough hand-drawn map of the river docks on a single sheet of plain paper, about a forearm wide, with a few illegible brush notes in a hand that slants hard to the right. Must show: single rough sheet; river docks sketch; illegible brush notes slanting hard right. DIVORCE LETTER is a stiff cream-coloured paper sheet, palm-sized folds when creased, covered in illegible brush strokes with a square red seal impression in its corner. It is two layers: a thick cream outer sheet carrying the red seal, and a thin translucent inner layer peeled from it; it is often crumpled and smoothed flat, and ends torn in two halves. Must show: cream paper with crumpled creases; square red seal impression in corner; thick outer sheet plus thin translucent inner layer; illegible brush strokes.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/bando.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/huuthu.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/le-vien.png
+Refs: truyen/muoi-ngay-huu-thu/characters/dien/default.png, truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/props/bando.png, truyen/muoi-ngay-huu-thu/props/huuthu.png, truyen/muoi-ngay-huu-thu/places/le-vien.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch06/out/ and stop.
 
 codex
 Tôi sẽ tạo ảnh đôi cho hai khung, lưu vào đường dẫn đã cho và ghi nhận hoàn tất.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2856a-ee44-7d00-af92-ff126e329997/exec-6248de08-e74b-4bfc-98a0-28f5fbfd6e29.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch06/out/_doi-22-23b.png\" && printf '23 ok\\n24 ok\\n' >> truyen/muoi-ngay-huu-thu/chapters/ch06/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2856a-ee44-7d00-af92-ff126e329997/exec-6248de08-e74b-4bfc-98a0-28f5fbfd6e29.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch06/out/_doi-22-23b.png\" && printf '23 ok\\n24 ok\\n' >> truyen/muoi-ngay-huu-thu/chapters/ch06/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch06/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch06/out/' in ~/bong-toon
  succeeded in 0ms:
 01b.png
 02.png
@@ -82,7 +82,7 @@ _doi-22-23b.png
 done.txt
 
 codex
-Đã lưu ảnh đôi cho khung 23–24 tại [_doi-22-23b.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch06/out/_doi-22-23b.png) và ghi hoàn tất vào `done.txt`.
+Đã lưu ảnh đôi cho khung 23–24 tại [_doi-22-23b.png](truyen/muoi-ngay-huu-thu/chapters/ch06/out/_doi-22-23b.png) và ghi hoàn tất vào `done.txt`.
 tokens used
 7,731
-Đã lưu ảnh đôi cho khung 23–24 tại [_doi-22-23b.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch06/out/_doi-22-23b.png) và ghi hoàn tất vào `done.txt`.
+Đã lưu ảnh đôi cho khung 23–24 tại [_doi-22-23b.png](truyen/muoi-ngay-huu-thu/chapters/ch06/out/_doi-22-23b.png) và ghi hoàn tất vào `done.txt`.

@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+workdir: logs/cham-muoi-ngay-huu-thu
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -15,22 +15,22 @@ Bạn là người đọc lần đầu, không biết gì về truyện. Đọc 
 codex
 Mình sẽ đọc hướng dẫn mục lục trước, rồi đọc `thoai.txt` theo thứ tự với góc nhìn của người mới.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat docs/README.md' in logs/cham-muoi-ngay-huu-thu
  exited 1 in 0ms:
 cat: docs/README.md: No such file or directory
 
 exec
-/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'README.md' -g 'AGENTS.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'README.md' -g 'AGENTS.md'" in logs/cham-muoi-ngay-huu-thu
  succeeded in 25ms:
-/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+logs/cham-muoi-ngay-huu-thu
 thoai.txt
 
 exec
-/bin/zsh -lc 'cat thoai.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat thoai.txt' in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+workdir: logs/cham-muoi-ngay-huu-thu
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -45,14 +45,14 @@ Bạn là biên tập viên webtoon tiếng Việt khó tính. Đọc thoai.txt:
 codex
 Tôi sẽ đối chiếu lời thoại với hồ sơ nhân vật và thuật ngữ, rồi chọn tối đa 15 chỗ cần sửa nhất.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat docs/README.md' in logs/cham-muoi-ngay-huu-thu
  exited 1 in 0ms:
 cat: docs/README.md: No such file or directory
 
 exec
-/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
-/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+logs/cham-muoi-ngay-huu-thu
 muoi-ngay-huu-thu.md
 thoai.txt
 

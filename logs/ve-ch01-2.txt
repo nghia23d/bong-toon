@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -150,7 +150,7 @@ When all panels are saved, list chapters/ch01/out/ and stop.
 codex
 Tôi sẽ dùng skill imagegen để tạo lần lượt từng khung, giữ nguyên nhận diện nhân vật và phong cách theo ảnh tham chiếu.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -469,14 +469,14 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/zsh -lc "mkdir -p chapters/ch01/out && cp /Users/nghialt1/.codex/generated_images/01a27a77-d996-7ba3-84b2-e26bd94101bf/exec-984b46c6-34b9-4342-bd40-05ee3ac15d2c.png chapters/ch01/out/02.png && printf '02 ok\\n' >> chapters/ch01/out/done.txt && ls chapters/ch01/out" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "mkdir -p chapters/ch01/out && cp ~/.codex/generated_images/01a27a77-d996-7ba3-84b2-e26bd94101bf/exec-984b46c6-34b9-4342-bd40-05ee3ac15d2c.png chapters/ch01/out/02.png && printf '02 ok\\n' >> chapters/ch01/out/done.txt && ls chapters/ch01/out" in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
 done.txt
 
 codex
-Đã tạo [khung 02](/Users/nghialt1/bong-toon/chapters/ch01/out/02.png) và ghi `02 ok` vào [done.txt](/Users/nghialt1/bong-toon/chapters/ch01/out/done.txt). Chưa tạo các khung 03–18.
+Đã tạo [khung 02](chapters/ch01/out/02.png) và ghi `02 ok` vào [done.txt](chapters/ch01/out/done.txt). Chưa tạo các khung 03–18.
 
 Thư mục `chapters/ch01/out/` hiện có:
 
@@ -487,7 +487,7 @@ done.txt
 ```
 tokens used
 65,867
-Đã tạo [khung 02](/Users/nghialt1/bong-toon/chapters/ch01/out/02.png) và ghi `02 ok` vào [done.txt](/Users/nghialt1/bong-toon/chapters/ch01/out/done.txt). Chưa tạo các khung 03–18.
+Đã tạo [khung 02](chapters/ch01/out/02.png) và ghi `02 ok` vào [done.txt](chapters/ch01/out/done.txt). Chưa tạo các khung 03–18.
 
 Thư mục `chapters/ch01/out/` hiện có:
 

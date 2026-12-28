@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -39,17 +39,17 @@ Characters: mid-ground: THOI VAN HAC is a MAN, 32, a court painting appraiser. T
 Expression and action: THOI pauses at the door with his umbrella and looks back at her over his white fur stole with a soft unreadable smile FIX: THOI looks back over his shoulder, a thick white fox-fur collar around his neck, holding an umbrella. FIX: TIEN seen from behind: indigo-stained fingertips on her RIGHT hand (the hand on the viewer's LEFT side when seen from behind), her left hand plain or hidden; spatula in bun, sleeve cords, pouch..
 Lighting: follow the mood. Scene tint over everything: grey-blue rain light.
 Background: a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/tay-vien.png
+Refs: truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/places/tay-vien.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch07/out/ and stop.
 
 codex
 I’ll generate panel 15 with the supplied references and save it to the requested path.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2866f-1dc9-7c70-8e92-c12f4ff96570/exec-c8bf3292-2379-482d-af15-f11ede6af47f.png" "truyen/muoi-ngay-huu-thu/chapters/ch07/out/14.png" && echo "15 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2866f-1dc9-7c70-8e92-c12f4ff96570/exec-c8bf3292-2379-482d-af15-f11ede6af47f.png" "truyen/muoi-ngay-huu-thu/chapters/ch07/out/14.png" && echo "15 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch07/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch07/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -73,7 +73,7 @@ exec
 done.txt
 
 codex
-Saved panel 15 to [14.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/out/14.png) and appended `15 ok` to `done.txt`.
+Saved panel 15 to [14.png](truyen/muoi-ngay-huu-thu/chapters/ch07/out/14.png) and appended `15 ok` to `done.txt`.
 tokens used
 19,694
-Saved panel 15 to [14.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/out/14.png) and appended `15 ok` to `done.txt`.
+Saved panel 15 to [14.png](truyen/muoi-ngay-huu-thu/chapters/ch07/out/14.png) and appended `15 ok` to `done.txt`.

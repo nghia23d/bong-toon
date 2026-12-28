@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -43,7 +43,7 @@ Expression and action: THUA slides down from BACH and walks toward the wall, the
 Lighting: follow the mood. Scene tint over everything: deep indigo night with one lantern.
 Background: the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THUA'S INDIGO TURBAN CLOTH is a long indigo-blue cloth normally wound round his head as a turban; when taken off it is thrown over the elephant's eyes to calm it. Must show: long indigo-blue cloth; thrown over elephant's eyes.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/khanchan.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/tuong-vien.png
+Refs: truyen/ho-phai-thua/characters/thua/default.png, truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/props/khanchan.png, truyen/ho-phai-thua/places/tuong-vien.png
 
 RIGHT half = Panel 22 · MOOD E
 Shot: medium shot, memory.
@@ -60,7 +60,7 @@ Characters: foreground: THUA is a MAN, 20, the royal elephant keeper (mahout). V
 Expression and action: THUA looks up at CAM on the wall.
 Lighting: follow the mood. Scene tint over everything: deep indigo night with one lantern.
 Background: the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/tuong-vien.png
+Refs: truyen/ho-phai-thua/characters/thua/default.png, truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/places/tuong-vien.png
 
 RIGHT half = Panel 24 · MOOD A
 Shot: close-up.
@@ -68,7 +68,7 @@ Characters: foreground: CAM is a WOMAN, a 17-year-old girl, the tiger keeper's d
 Expression and action: CAM's hand drops the torch into the stone water trough.
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/places/ho-vien.png
 
 ### Panel 25 → truyen/ho-phai-thua/chapters/ch05/out/25.png · MOOD A
 Shot: close-up, dark.
@@ -76,7 +76,7 @@ Characters: foreground: CAM is a WOMAN, a 17-year-old girl, the tiger keeper's d
 Expression and action: CAM crouched alone on the dark wall top, smoke curling past her face.
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/places/ho-vien.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch05/out/ and stop.
 
@@ -85,64 +85,64 @@ Tôi sẽ tạo cả ba ảnh trong một lượt, kiểm tra bản xem trước
 codex
 Ba ảnh đang được tạo cùng lúc; tôi sẽ kiểm tra từng bản xem trước ngay khi công cụ trả kết quả.
 exec
-/bin/zsh -lc 'sips -s format jpeg -Z 768 "/Users/nghialt1/.codex/generated_images/01a2811b-9348-75f0-a058-210fc2af36af/exec-befbbe26-1091-4065-bbd4-bbc0eff1d9a1.png" --out /tmp/xem-0.jpg >/dev/null' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'sips -s format jpeg -Z 768 "~/.codex/generated_images/01a2811b-9348-75f0-a058-210fc2af36af/exec-befbbe26-1091-4065-bbd4-bbc0eff1d9a1.png" --out /tmp/xem-0.jpg >/dev/null' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'sips -s format jpeg -Z 768 "/Users/nghialt1/.codex/generated_images/01a2811b-9348-75f0-a058-210fc2af36af/exec-4e8551d7-3e62-44d9-b619-48d1a2bc6c31.png" --out /tmp/xem-1.jpg >/dev/null' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'sips -s format jpeg -Z 768 "~/.codex/generated_images/01a2811b-9348-75f0-a058-210fc2af36af/exec-4e8551d7-3e62-44d9-b619-48d1a2bc6c31.png" --out /tmp/xem-1.jpg >/dev/null' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'sips -s format jpeg -Z 768 "/Users/nghialt1/.codex/generated_images/01a2811b-9348-75f0-a058-210fc2af36af/exec-bb7c92c7-9cf8-49f6-914a-e6a7eafc3f2f.png" --out /tmp/xem-2.jpg >/dev/null' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'sips -s format jpeg -Z 768 "~/.codex/generated_images/01a2811b-9348-75f0-a058-210fc2af36af/exec-bb7c92c7-9cf8-49f6-914a-e6a7eafc3f2f.png" --out /tmp/xem-2.jpg >/dev/null' in ~/bong-toon
  succeeded in 0ms:
 codex
 Bản xem trước cho thấy khung 21 đặt Cầm dưới sân thay vì trên tường; khung 24 có thêm hổ. Tôi sẽ tạo lại hai ảnh ghép và lưu khung 25 đã đạt.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2811b-9348-75f0-a058-210fc2af36af/exec-bb7c92c7-9cf8-49f6-914a-e6a7eafc3f2f.png" "/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/25.png"' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2811b-9348-75f0-a058-210fc2af36af/exec-bb7c92c7-9cf8-49f6-914a-e6a7eafc3f2f.png" "truyen/ho-phai-thua/chapters/ch05/out/25.png"' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2811b-9348-75f0-a058-210fc2af36af/exec-4df7e057-a79e-4f66-bdad-f1334c86b354.png" "/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/_doi-21-22.png"' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2811b-9348-75f0-a058-210fc2af36af/exec-4df7e057-a79e-4f66-bdad-f1334c86b354.png" "truyen/ho-phai-thua/chapters/ch05/out/_doi-21-22.png"' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2811b-9348-75f0-a058-210fc2af36af/exec-4d541c56-29f6-4493-bbac-8c9f3a7af08f.png" "/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/_doi-23-24.png"' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2811b-9348-75f0-a058-210fc2af36af/exec-4d541c56-29f6-4493-bbac-8c9f3a7af08f.png" "truyen/ho-phai-thua/chapters/ch05/out/_doi-23-24.png"' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "printf '21 ok\\n22 ok\\n23 ok\\n24 ok\\n25 ok\\n' >> \"/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/done.txt\"" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "printf '21 ok\\n22 ok\\n23 ok\\n24 ok\\n25 ok\\n' >> \"truyen/ho-phai-thua/chapters/ch05/out/done.txt\"" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls -la "/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/"' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls -la "truyen/ho-phai-thua/chapters/ch05/out/"' in ~/bong-toon
  succeeded in 0ms:
 total 122560
-drwxr-xr-x@ 25 nghialt1  staff      800 Dec 17 06:13 .
-drwxr-xr-x@  4 nghialt1  staff      128 Dec 17 01:27 ..
-drwxr-xr-x@  3 nghialt1  staff       96 Dec 17 05:51 .dang-ve
--rw-r--r--@  1 nghialt1  staff  2995279 Dec 17 01:37 01.png
--rw-r--r--@  1 nghialt1  staff  2927157 Dec 17 01:37 02.png
--rw-r--r--@  1 nghialt1  staff  3554630 Dec 17 01:37 03.png
--rw-r--r--@  1 nghialt1  staff  3405028 Dec 17 01:37 04.png
--rw-r--r--@  1 nghialt1  staff  3536837 Dec 17 01:37 05.png
--rw-r--r--@  1 nghialt1  staff  3218350 Dec 17 01:37 07.png
--rw-r--r--@  1 nghialt1  staff  3765479 Dec 17 05:59 08.png
--rw-r--r--@  1 nghialt1  staff  3222900 Dec 17 05:59 09.png
--rw-r--r--@  1 nghialt1  staff  3089697 Dec 17 05:59 10.png
--rw-r--r--@  1 nghialt1  staff  2915581 Dec 17 05:59 12.png
--rw-r--r--@  1 nghialt1  staff  2963159 Dec 17 05:59 13.png
--rw-r--r--@  1 nghialt1  staff  3211901 Dec 17 05:59 14.png
--rw-r--r--@  1 nghialt1  staff  2791115 Dec 17 06:06 15b.png
--rw-r--r--@  1 nghialt1  staff  3044322 Dec 17 06:06 16.png
--rw-r--r--@  1 nghialt1  staff  2842830 Dec 17 06:06 17.png
--rw-r--r--@  1 nghialt1  staff  2713827 Dec 17 06:06 18.png
--rw-r--r--@  1 nghialt1  staff  2428342 Dec 17 06:06 19.png
--rw-r--r--@  1 nghialt1  staff  2690373 Dec 17 06:06 20.png
--rw-r--r--@  1 nghialt1  staff  2167161 Dec 17 06:11 25.png
--rw-r--r--@  1 nghialt1  staff  2797020 Dec 17 06:13 _doi-21-22.png
--rw-r--r--@  1 nghialt1  staff  2424187 Dec 17 06:13 _doi-23-24.png
--rw-r--r--@  1 nghialt1  staff      139 Dec 17 06:13 done.txt
+drwxr-xr-x@ 25 toi  staff      800 Dec 17 06:13 .
+drwxr-xr-x@  4 toi  staff      128 Dec 17 01:27 ..
+drwxr-xr-x@  3 toi  staff       96 Dec 17 05:51 .dang-ve
+-rw-r--r--@  1 toi  staff  2995279 Dec 17 01:37 01.png
+-rw-r--r--@  1 toi  staff  2927157 Dec 17 01:37 02.png
+-rw-r--r--@  1 toi  staff  3554630 Dec 17 01:37 03.png
+-rw-r--r--@  1 toi  staff  3405028 Dec 17 01:37 04.png
+-rw-r--r--@  1 toi  staff  3536837 Dec 17 01:37 05.png
+-rw-r--r--@  1 toi  staff  3218350 Dec 17 01:37 07.png
+-rw-r--r--@  1 toi  staff  3765479 Dec 17 05:59 08.png
+-rw-r--r--@  1 toi  staff  3222900 Dec 17 05:59 09.png
+-rw-r--r--@  1 toi  staff  3089697 Dec 17 05:59 10.png
+-rw-r--r--@  1 toi  staff  2915581 Dec 17 05:59 12.png
+-rw-r--r--@  1 toi  staff  2963159 Dec 17 05:59 13.png
+-rw-r--r--@  1 toi  staff  3211901 Dec 17 05:59 14.png
+-rw-r--r--@  1 toi  staff  2791115 Dec 17 06:06 15b.png
+-rw-r--r--@  1 toi  staff  3044322 Dec 17 06:06 16.png
+-rw-r--r--@  1 toi  staff  2842830 Dec 17 06:06 17.png
+-rw-r--r--@  1 toi  staff  2713827 Dec 17 06:06 18.png
+-rw-r--r--@  1 toi  staff  2428342 Dec 17 06:06 19.png
+-rw-r--r--@  1 toi  staff  2690373 Dec 17 06:06 20.png
+-rw-r--r--@  1 toi  staff  2167161 Dec 17 06:11 25.png
+-rw-r--r--@  1 toi  staff  2797020 Dec 17 06:13 _doi-21-22.png
+-rw-r--r--@  1 toi  staff  2424187 Dec 17 06:13 _doi-23-24.png
+-rw-r--r--@  1 toi  staff      139 Dec 17 06:13 done.txt
 
 codex
 Đã lưu đủ năm khung và cập nhật `done.txt`. Hai ảnh ghép được tạo lại một lần theo kết quả tự soát; các bản tạo lại chưa được xem lại, đúng theo yêu cầu.
 
-Các tệp trong [thư mục out](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/): `.dang-ve/`, `01.png`, `02.png`, `03.png`, `04.png`, `05.png`, `07.png`, `08.png`, `09.png`, `10.png`, `12.png`, `13.png`, `14.png`, `15b.png`, `16.png`, `17.png`, `18.png`, `19.png`, `20.png`, `25.png`, `_doi-21-22.png`, `_doi-23-24.png`, `done.txt`.
+Các tệp trong [thư mục out](truyen/ho-phai-thua/chapters/ch05/out/): `.dang-ve/`, `01.png`, `02.png`, `03.png`, `04.png`, `05.png`, `07.png`, `08.png`, `09.png`, `10.png`, `12.png`, `13.png`, `14.png`, `15b.png`, `16.png`, `17.png`, `18.png`, `19.png`, `20.png`, `25.png`, `_doi-21-22.png`, `_doi-23-24.png`, `done.txt`.
 tokens used
 17,188
 Đã lưu đủ năm khung và cập nhật `done.txt`. Hai ảnh ghép được tạo lại một lần theo kết quả tự soát; các bản tạo lại chưa được xem lại, đúng theo yêu cầu.
 
-Các tệp trong [thư mục out](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch05/out/): `.dang-ve/`, `01.png`, `02.png`, `03.png`, `04.png`, `05.png`, `07.png`, `08.png`, `09.png`, `10.png`, `12.png`, `13.png`, `14.png`, `15b.png`, `16.png`, `17.png`, `18.png`, `19.png`, `20.png`, `25.png`, `_doi-21-22.png`, `_doi-23-24.png`, `done.txt`.
+Các tệp trong [thư mục out](truyen/ho-phai-thua/chapters/ch05/out/): `.dang-ve/`, `01.png`, `02.png`, `03.png`, `04.png`, `05.png`, `07.png`, `08.png`, `09.png`, `10.png`, `12.png`, `13.png`, `14.png`, `15b.png`, `16.png`, `17.png`, `18.png`, `19.png`, `20.png`, `25.png`, `_doi-21-22.png`, `_doi-23-24.png`, `done.txt`.

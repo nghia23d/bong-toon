@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -40,17 +40,17 @@ Expression and action: TIEN walks back through the lantern-lit walkway with the 
 Lighting: follow the mood. Scene tint over everything: pale moonlight blue with white pear blossoms.
 Background: a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THOI'S HAND WARMER is a small round bronze hand warmer that fits in two hands, with a pierced lid, held against the chest or lying in his lap. Must show: small round bronze; pierced lid; held against chest or in lap. NHAN'S GREEN LETTER is a folded pale green paper letter, about the size of a hand, closed with a small red wax seal of a flying wild goose; inside only illegible brush lines that slant hard to the right. Several are kept together in a box later. Must show: pale green paper; small red wax seal of a flying wild goose; illegible slanted brush lines.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/lososuoi.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/thuxanh.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/characters/dien/default.png, truyen/muoi-ngay-huu-thu/props/lososuoi.png, truyen/muoi-ngay-huu-thu/props/thuxanh.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch03/out/ and stop.
 
 codex
 I’ll generate panel 23 with the five supplied references and save it to the requested path.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a28564-ddc8-7b42-8f5f-c412baf4d36d/exec-eed8fc09-b842-4aad-879a-7c4d433d1699.png" "truyen/muoi-ngay-huu-thu/chapters/ch03/out/21b.png" && echo "23 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch03/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a28564-ddc8-7b42-8f5f-c412baf4d36d/exec-eed8fc09-b842-4aad-879a-7c4d433d1699.png" "truyen/muoi-ngay-huu-thu/chapters/ch03/out/21b.png" && echo "23 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch03/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch03/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch03/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -76,7 +76,7 @@ exec
 done.txt
 
 codex
-Panel 23 saved to [21b.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch03/out/21b.png), and `23 ok` was appended to `done.txt`.
+Panel 23 saved to [21b.png](truyen/muoi-ngay-huu-thu/chapters/ch03/out/21b.png), and `23 ok` was appended to `done.txt`.
 
 The output directory contains:
 
@@ -88,7 +88,7 @@ done.txt
 ```
 tokens used
 7,136
-Panel 23 saved to [21b.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch03/out/21b.png), and `23 ok` was appended to `done.txt`.
+Panel 23 saved to [21b.png](truyen/muoi-ngay-huu-thu/chapters/ch03/out/21b.png), and `23 ok` was appended to `done.txt`.
 
 The output directory contains:
 

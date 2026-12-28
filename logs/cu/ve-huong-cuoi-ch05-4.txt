@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -76,7 +76,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch05/out/ and stop.
 codex
 Tôi sẽ dùng skill imagegen để tạo lần lượt ba ảnh đôi, giữ đúng ảnh tham chiếu và ghi tiến độ sau mỗi ảnh được lưu.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -144,7 +144,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md && cat docs/quy-trinh/3-ve-anh.md && df -h /' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md && cat docs/quy-trinh/3-ve-anh.md && df -h /' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -522,17 +522,17 @@ Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
 /dev/disk3s1s1   228Gi    10Gi   4.3Gi    71%    410k   45M    1%   /
 
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27d7a-98c4-7df2-8c78-fa9ed6679b05/exec-00116261-11c0-4fe8-8b15-a92f3b49e86b.png truyen/huong-cuoi/chapters/ch05/out/_doi-09b-11b.png && printf '09 ok\\n11 ok\\n' >> truyen/huong-cuoi/chapters/ch05/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27d7a-98c4-7df2-8c78-fa9ed6679b05/exec-00116261-11c0-4fe8-8b15-a92f3b49e86b.png truyen/huong-cuoi/chapters/ch05/out/_doi-09b-11b.png && printf '09 ok\\n11 ok\\n' >> truyen/huong-cuoi/chapters/ch05/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Ảnh đôi cho khung 09 và 11 đã được lưu. Tôi tiếp tục với khung 14 và 16.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27d7a-98c4-7df2-8c78-fa9ed6679b05/exec-0a20f955-0128-4641-bba3-3265a036d237.png truyen/huong-cuoi/chapters/ch05/out/_doi-14b-16b.png && printf '14 ok\\n16 ok\\n' >> truyen/huong-cuoi/chapters/ch05/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27d7a-98c4-7df2-8c78-fa9ed6679b05/exec-0a20f955-0128-4641-bba3-3265a036d237.png truyen/huong-cuoi/chapters/ch05/out/_doi-14b-16b.png && printf '14 ok\\n16 ok\\n' >> truyen/huong-cuoi/chapters/ch05/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Ảnh đôi cho khung 14 và 16 đã được lưu. Tôi đang tạo cặp cuối, khung 19 và 20.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27d7a-98c4-7df2-8c78-fa9ed6679b05/exec-4ff2cbb4-2951-4874-b7bd-fc64744d420c.png truyen/huong-cuoi/chapters/ch05/out/_doi-19b-20b.png && printf '19 ok\\n20 ok\\n' >> truyen/huong-cuoi/chapters/ch05/out/done.txt && ls -1 truyen/huong-cuoi/chapters/ch05/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27d7a-98c4-7df2-8c78-fa9ed6679b05/exec-4ff2cbb4-2951-4874-b7bd-fc64744d420c.png truyen/huong-cuoi/chapters/ch05/out/_doi-19b-20b.png && printf '19 ok\\n20 ok\\n' >> truyen/huong-cuoi/chapters/ch05/out/done.txt && ls -1 truyen/huong-cuoi/chapters/ch05/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png

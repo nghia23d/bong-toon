@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -50,7 +50,7 @@ Characters: foreground: MUN is an ANIMAL, a big cat: a large adult male Indochin
 Expression and action: far across the bright sand BACH folds down onto his knees with THUA still on his neck; in the foreground MUN lies quiet, chin on his paws; the elephant and the tiger far apart FIX: MUN wears NO collar and no chain: bare neck with one clean pale diagonal knife scar on the RIGHT side of his neck..
 Lighting: follow the mood. Scene tint over everything: bright hard spring sunlight, cinnabar and gold.
 Background: a large round open-air arena with high thick earthen walls about four metres tall plastered pale ochre, a flat sandy floor, a raised royal viewing pavilion on the wall top with a small curved yellow-glazed tile roof, a heavy wooden tiger gate at the base of the wall and a wide elephant gate opposite, a big drum on a red stand on the wall top, green Hue hills beyond.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/mun/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/bach/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-truong.png
+Refs: truyen/ho-phai-thua/characters/mun/default.png, truyen/ho-phai-thua/characters/bach/default.png, truyen/ho-phai-thua/characters/thua/default.png, truyen/ho-phai-thua/places/ho-truong.png
 
 ### TWO PANELS → truyen/ho-phai-thua/chapters/ch10/out/_doi-10b-11.png
 LEFT half = Panel 10 · MOOD A
@@ -68,7 +68,7 @@ Expression and action: firecrackers burst in smoke beside BACH; the elephant rea
 Lighting: follow the mood. Scene tint over everything: bright hard spring sunlight, cinnabar and gold.
 Background: a large round open-air arena with high thick earthen walls about four metres tall plastered pale ochre, a flat sandy floor, a raised royal viewing pavilion on the wall top with a small curved yellow-glazed tile roof, a heavy wooden tiger gate at the base of the wall and a wide elephant gate opposite, a big drum on a red stand on the wall top, green Hue hills beyond.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THUA'S INDIGO TURBAN CLOTH is a long indigo-blue cloth normally wound round his head as a turban; when taken off it is thrown over the elephant's eyes to calm it. Must show: long indigo-blue cloth; thrown over elephant's eyes. FIRECRACKER POUCH is a small dark cloth pouch holding a bundle of red paper firecrackers with fuses, small enough to tuck into a sash. Must show: small dark cloth pouch; bundle of red paper firecrackers with fuses.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/loc/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/bach/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/hatden.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/tuipha.png
+Refs: truyen/ho-phai-thua/characters/loc/default.png, truyen/ho-phai-thua/characters/bach/default.png, truyen/ho-phai-thua/characters/thua/default.png, truyen/ho-phai-thua/props/hatden.png, truyen/ho-phai-thua/props/tuipha.png
 
 ### TWO PANELS → truyen/ho-phai-thua/chapters/ch10/out/_doi-12d-15.png
 LEFT half = Panel 12 · MOOD A
@@ -85,7 +85,7 @@ Expression and action: silence: smoke drifts across the sand; on one side the wh
 Lighting: follow the mood. Scene tint over everything: bright hard spring sunlight, cinnabar and gold.
 Background: a large round open-air arena with high thick earthen walls about four metres tall plastered pale ochre, a flat sandy floor, a raised royal viewing pavilion on the wall top with a small curved yellow-glazed tile roof, a heavy wooden tiger gate at the base of the wall and a wide elephant gate opposite, a big drum on a red stand on the wall top, green Hue hills beyond.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THUA'S INDIGO TURBAN CLOTH is a long indigo-blue cloth normally wound round his head as a turban; when taken off it is thrown over the elephant's eyes to calm it. Must show: long indigo-blue cloth; thrown over elephant's eyes.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/mun/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/dao.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/bach/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/khanchan.png
+Refs: truyen/ho-phai-thua/characters/mun/default.png, truyen/ho-phai-thua/characters/cam/dao.png, truyen/ho-phai-thua/characters/bach/default.png, truyen/ho-phai-thua/characters/thua/default.png, truyen/ho-phai-thua/props/khanchan.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch10/out/ and stop.
 
@@ -96,16 +96,16 @@ The three image requests are still rendering.
 codex
 The batch is still running; I’m waiting for the image tool to return.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28564-6859-7602-a175-a374aa324a2e/exec-e16d004b-05d6-4259-8974-9f76f9eda195.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-04b-08b.png\" && printf '%s\\n' '04b-08b ok' >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a28564-6859-7602-a175-a374aa324a2e/exec-e16d004b-05d6-4259-8974-9f76f9eda195.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-04b-08b.png\" && printf '%s\\n' '04b-08b ok' >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28564-6859-7602-a175-a374aa324a2e/exec-51127c1c-756b-4356-9bf2-d60ff962d5b4.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-10b-11.png\" && printf '%s\\n' '10b-11 ok' >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a28564-6859-7602-a175-a374aa324a2e/exec-51127c1c-756b-4356-9bf2-d60ff962d5b4.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-10b-11.png\" && printf '%s\\n' '10b-11 ok' >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28564-6859-7602-a175-a374aa324a2e/exec-984d6d48-af7e-4dca-9d2d-2ce117367a00.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-12d-15.png\" && printf '%s\\n' '12d-15 ok' >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a28564-6859-7602-a175-a374aa324a2e/exec-984d6d48-af7e-4dca-9d2d-2ce117367a00.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-12d-15.png\" && printf '%s\\n' '12d-15 ok' >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch10/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch10/out/' in ~/bong-toon
  succeeded in 0ms:
 01c.png
 02.png
@@ -129,13 +129,13 @@ done.txt
 codex
 Saved all six panels as three two-panel images and updated `done.txt`.
 
-- [_doi-04b-08b.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-04b-08b.png)
-- [_doi-10b-11.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-10b-11.png)
-- [_doi-12d-15.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-12d-15.png)
+- [_doi-04b-08b.png](truyen/ho-phai-thua/chapters/ch10/out/_doi-04b-08b.png)
+- [_doi-10b-11.png](truyen/ho-phai-thua/chapters/ch10/out/_doi-10b-11.png)
+- [_doi-12d-15.png](truyen/ho-phai-thua/chapters/ch10/out/_doi-12d-15.png)
 tokens used
 29,607
 Saved all six panels as three two-panel images and updated `done.txt`.
 
-- [_doi-04b-08b.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-04b-08b.png)
-- [_doi-10b-11.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-10b-11.png)
-- [_doi-12d-15.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-12d-15.png)
+- [_doi-04b-08b.png](truyen/ho-phai-thua/chapters/ch10/out/_doi-04b-08b.png)
+- [_doi-10b-11.png](truyen/ho-phai-thua/chapters/ch10/out/_doi-10b-11.png)
+- [_doi-12d-15.png](truyen/ho-phai-thua/chapters/ch10/out/_doi-12d-15.png)

@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -107,7 +107,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch07/out/ and stop.
 codex
 Tôi sẽ dùng kỹ năng imagegen để vẽ lần lượt 11 khung, giữ các ảnh mẫu nhân vật và phong cách làm tham chiếu. Tôi sẽ ghi tiến độ sau từng khung được lưu.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -171,9 +171,9 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 # 3. Vẽ ảnh
 
@@ -549,15 +549,15 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27b92-a5c4-7611-aaec-912164a9d6aa/exec-923a4cba-6634-46a4-9be3-ba3988b6954d.png truyen/huong-cuoi/chapters/ch07/out/04.png && printf '04 ok\\n' >> truyen/huong-cuoi/chapters/ch07/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27b92-a5c4-7611-aaec-912164a9d6aa/exec-923a4cba-6634-46a4-9be3-ba3988b6954d.png truyen/huong-cuoi/chapters/ch07/out/04.png && printf '04 ok\\n' >> truyen/huong-cuoi/chapters/ch07/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 04 đã được lưu và ghi tiến độ. Tôi tiếp tục với khung 05.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27b92-a5c4-7611-aaec-912164a9d6aa/exec-8cd61a70-cc3a-4ddb-9c1b-e761d8bb74a4.png truyen/huong-cuoi/chapters/ch07/out/05.png && printf '05 ok\\n' >> truyen/huong-cuoi/chapters/ch07/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27b92-a5c4-7611-aaec-912164a9d6aa/exec-8cd61a70-cc3a-4ddb-9c1b-e761d8bb74a4.png truyen/huong-cuoi/chapters/ch07/out/05.png && printf '05 ok\\n' >> truyen/huong-cuoi/chapters/ch07/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls -1 truyen/huong-cuoi/chapters/ch07/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls -1 truyen/huong-cuoi/chapters/ch07/out/' in ~/bong-toon
  succeeded in 0ms:
 02.png
 04.png
@@ -567,7 +567,7 @@ done.txt
 codex
 Đã tạo và lưu **04.png** và **05.png**, đồng thời ghi tiến độ vào `done.txt`. Chín khung còn lại chưa được tạo: 07, 10, 11, 12, 13, 16, 20, 22 và 24.
 
-Thư mục [out](/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch07/out/) hiện có:
+Thư mục [out](truyen/huong-cuoi/chapters/ch07/out/) hiện có:
 
 ```text
 02.png
@@ -579,7 +579,7 @@ tokens used
 41,568
 Đã tạo và lưu **04.png** và **05.png**, đồng thời ghi tiến độ vào `done.txt`. Chín khung còn lại chưa được tạo: 07, 10, 11, 12, 13, 16, 20, 22 và 24.
 
-Thư mục [out](/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch07/out/) hiện có:
+Thư mục [out](truyen/huong-cuoi/chapters/ch07/out/) hiện có:
 
 ```text
 02.png

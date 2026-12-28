@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -39,17 +39,17 @@ Characters: foreground: BUI DIEN is a MAN, 28, a high judicial official. Very ta
 Expression and action: DIEN steps closer, moonlight on his scarred brow FIX: the thin pale vertical scar splits DIEN's LEFT eyebrow (the eyebrow on the viewer's RIGHT), clearly lit by moonlight; NO scar on his right eyebrow..
 Lighting: follow the mood. Scene tint over everything: pale moonlight blue with white pear blossoms.
 Background: pear blossoms, dark sky.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/default.png
+Refs: truyen/muoi-ngay-huu-thu/characters/dien/default.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch06/out/ and stop.
 
 codex
 Tôi sẽ tạo panel 21 theo prompt và ảnh tham chiếu đã cho, rồi lưu vào đường dẫn yêu cầu.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2866e-0107-7fb3-8d1a-4e95a5d12169/exec-cdbc6a87-9145-4a32-b5eb-0687d9b12c59.png" "truyen/muoi-ngay-huu-thu/chapters/ch06/out/20.png" && echo "21 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch06/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2866e-0107-7fb3-8d1a-4e95a5d12169/exec-cdbc6a87-9145-4a32-b5eb-0687d9b12c59.png" "truyen/muoi-ngay-huu-thu/chapters/ch06/out/20.png" && echo "21 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch06/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch06/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch06/out/' in ~/bong-toon
  succeeded in 0ms:
 01b.png
 02.png
@@ -74,7 +74,7 @@ exec
 done.txt
 
 codex
-Đã lưu panel 21 tại [20.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch06/out/20.png) và ghi `21 ok` vào `done.txt`.
+Đã lưu panel 21 tại [20.png](truyen/muoi-ngay-huu-thu/chapters/ch06/out/20.png) và ghi `21 ok` vào `done.txt`.
 
 Thư mục `out/`:
 
@@ -87,7 +87,7 @@ done.txt
 ```
 tokens used
 4,564
-Đã lưu panel 21 tại [20.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch06/out/20.png) và ghi `21 ok` vào `done.txt`.
+Đã lưu panel 21 tại [20.png](truyen/muoi-ngay-huu-thu/chapters/ch06/out/20.png) và ghi `21 ok` vào `done.txt`.
 
 Thư mục `out/`:
 

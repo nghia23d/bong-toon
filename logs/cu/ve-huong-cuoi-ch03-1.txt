@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -45,7 +45,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch03/out/ and stop.
 codex
 Tôi sẽ dùng kỹ năng imagegen để vẽ cặp khung theo ảnh mẫu, tự kiểm tra rồi lưu đúng đường dẫn yêu cầu.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -370,8 +370,8 @@ Bản đầu chưa đạt góc nhìn từ trên xuống ở khung phải; tôi �
 codex
 Bản tạo lại đang xử lý; tôi sẽ kiểm tra kết quả và ghi trạng thái các khung sau khi lưu.
 exec
-/bin/zsh -lc 'cp /Users/nghialt1/.codex/generated_images/01a27e9b-676b-77b0-b559-6582c6a29ba0/exec-5ae28452-5ce2-434b-8f16-810799ca521b.png truyen/huong-cuoi/chapters/ch03/out/_doi-06b-08b.png
-ls -1 truyen/huong-cuoi/chapters/ch03/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp ~/.codex/generated_images/01a27e9b-676b-77b0-b559-6582c6a29ba0/exec-5ae28452-5ce2-434b-8f16-810799ca521b.png truyen/huong-cuoi/chapters/ch03/out/_doi-06b-08b.png
+ls -1 truyen/huong-cuoi/chapters/ch03/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -400,7 +400,7 @@ _doi-06b-08b.png
 done.txt
 
 codex
-Đã lưu [_doi-06b-08b.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch03/out/_doi-06b-08b.png) sau một lần tạo lại bằng imagegen. Bản này vẫn chưa đạt hoàn toàn: liên kết giữa vòng tay và lọ ở khung trái chưa rõ, bàn tay ở khung phải khó xác nhận đủ năm ngón. Vì vậy tôi chưa ghi `ok` vào `done.txt`.
+Đã lưu [_doi-06b-08b.png](truyen/huong-cuoi/chapters/ch03/out/_doi-06b-08b.png) sau một lần tạo lại bằng imagegen. Bản này vẫn chưa đạt hoàn toàn: liên kết giữa vòng tay và lọ ở khung trái chưa rõ, bàn tay ở khung phải khó xác nhận đủ năm ngón. Vì vậy tôi chưa ghi `ok` vào `done.txt`.
 
 Nội dung thư mục `out/`:
 
@@ -414,7 +414,7 @@ done.txt
 ```
 tokens used
 19,441
-Đã lưu [_doi-06b-08b.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch03/out/_doi-06b-08b.png) sau một lần tạo lại bằng imagegen. Bản này vẫn chưa đạt hoàn toàn: liên kết giữa vòng tay và lọ ở khung trái chưa rõ, bàn tay ở khung phải khó xác nhận đủ năm ngón. Vì vậy tôi chưa ghi `ok` vào `done.txt`.
+Đã lưu [_doi-06b-08b.png](truyen/huong-cuoi/chapters/ch03/out/_doi-06b-08b.png) sau một lần tạo lại bằng imagegen. Bản này vẫn chưa đạt hoàn toàn: liên kết giữa vòng tay và lọ ở khung trái chưa rõ, bàn tay ở khung phải khó xác nhận đủ năm ngón. Vì vậy tôi chưa ghi `ok` vào `done.txt`.
 
 Nội dung thư mục `out/`:
 

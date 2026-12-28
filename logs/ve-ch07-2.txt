@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -35,7 +35,7 @@ When all panels are saved, list chapters/ch07/out/ and stop.
 codex
 Tôi sẽ dùng kỹ năng imagegen để vẽ panel 10 theo các ảnh nhân vật và mẫu nét đã cung cấp, rồi lưu ảnh và cập nhật trạng thái.
 exec
-/bin/zsh -lc 'cat docs/README.md && cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md && cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -414,7 +414,7 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
  succeeded in 0ms:
 # 3. Vẽ ảnh
 
@@ -474,7 +474,7 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 `logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
 
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c75-1b57-7591-8af6-806967efdcb7/exec-5966f0f4-c6c5-48ad-9691-18ec2f32b154.png chapters/ch07/out/04b.png && printf '10 ok\\n' >> chapters/ch07/out/done.txt && ls chapters/ch07/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c75-1b57-7591-8af6-806967efdcb7/exec-5966f0f4-c6c5-48ad-9691-18ec2f32b154.png chapters/ch07/out/04b.png && printf '10 ok\\n' >> chapters/ch07/out/done.txt && ls chapters/ch07/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 01a.png
@@ -494,7 +494,7 @@ exec
 done.txt
 
 codex
-Đã lưu panel 10 vào [04b.png](/Users/nghialt1/bong-toon/chapters/ch07/out/04b.png) và ghi `10 ok` vào `done.txt`.
+Đã lưu panel 10 vào [04b.png](chapters/ch07/out/04b.png) và ghi `10 ok` vào `done.txt`.
 
 ```text
 chapters/ch07/out/
@@ -517,7 +517,7 @@ done.txt
 ```
 tokens used
 34,519
-Đã lưu panel 10 vào [04b.png](/Users/nghialt1/bong-toon/chapters/ch07/out/04b.png) và ghi `10 ok` vào `done.txt`.
+Đã lưu panel 10 vào [04b.png](chapters/ch07/out/04b.png) và ghi `10 ok` vào `done.txt`.
 
 ```text
 chapters/ch07/out/

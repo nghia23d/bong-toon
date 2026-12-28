@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -158,7 +158,7 @@ When all panels are saved, list chapters/ch01/out/ and stop.
 codex
 Tôi sẽ dùng kỹ năng imagegen để tạo lần lượt từng khung, lưu đúng đường dẫn và ghi tiến độ sau mỗi khung thành công.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -477,14 +477,14 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/zsh -lc "mkdir -p chapters/ch01/out && cp /Users/nghialt1/.codex/generated_images/01a27a76-8c12-79b1-85ef-d82bd37be604/exec-f2eff3bb-2239-418a-ac49-a6c0dc94c098.png chapters/ch01/out/01.png && printf '01 ok\\n' >> chapters/ch01/out/done.txt && ls -l chapters/ch01/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "mkdir -p chapters/ch01/out && cp ~/.codex/generated_images/01a27a76-8c12-79b1-85ef-d82bd37be604/exec-f2eff3bb-2239-418a-ac49-a6c0dc94c098.png chapters/ch01/out/01.png && printf '01 ok\\n' >> chapters/ch01/out/done.txt && ls -l chapters/ch01/out/" in ~/bong-toon
  succeeded in 0ms:
 total 4936
--rw-r--r--@ 1 nghialt1  staff  2522148 Dec 15 23:09 01.png
--rw-r--r--@ 1 nghialt1  staff        6 Dec 15 23:09 done.txt
+-rw-r--r--@ 1 toi  staff  2522148 Dec 15 23:09 01.png
+-rw-r--r--@ 1 toi  staff        6 Dec 15 23:09 done.txt
 
 codex
-Đã tạo và lưu khung [01.png](/Users/nghialt1/bong-toon/chapters/ch01/out/01.png) bằng công cụ imagegen, đồng thời ghi `01 ok` vào [done.txt](/Users/nghialt1/bong-toon/chapters/ch01/out/done.txt).
+Đã tạo và lưu khung [01.png](chapters/ch01/out/01.png) bằng công cụ imagegen, đồng thời ghi `01 ok` vào [done.txt](chapters/ch01/out/done.txt).
 
 Các khung 02–18 chưa được tạo. Nội dung `chapters/ch01/out/` hiện có:
 
@@ -492,7 +492,7 @@ Các khung 02–18 chưa được tạo. Nội dung `chapters/ch01/out/` hiện 
 - `done.txt`
 tokens used
 65,706
-Đã tạo và lưu khung [01.png](/Users/nghialt1/bong-toon/chapters/ch01/out/01.png) bằng công cụ imagegen, đồng thời ghi `01 ok` vào [done.txt](/Users/nghialt1/bong-toon/chapters/ch01/out/done.txt).
+Đã tạo và lưu khung [01.png](chapters/ch01/out/01.png) bằng công cụ imagegen, đồng thời ghi `01 ok` vào [done.txt](chapters/ch01/out/done.txt).
 
 Các khung 02–18 chưa được tạo. Nội dung `chapters/ch01/out/` hiện có:
 

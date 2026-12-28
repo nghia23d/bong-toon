@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -50,7 +50,7 @@ Characters: foreground: MUN is an ANIMAL, a big cat: a large adult male Indochin
 Expression and action: far across the bright sand BACH folds down onto his knees with THUA still on his neck; in the foreground MUN lies quiet, chin on his paws; the elephant and the tiger far apart FIX: MUN wears NO collar and no chain: bare neck with one clean pale diagonal knife scar on the RIGHT side of his neck. FIX: no collar; the pale diagonal scar on the RIGHT side of Mun's neck clearly visible; coat exactly as his sheet..
 Lighting: follow the mood. Scene tint over everything: bright hard spring sunlight, cinnabar and gold.
 Background: a large round open-air arena with high thick earthen walls about four metres tall plastered pale ochre, a flat sandy floor, a raised royal viewing pavilion on the wall top with a small curved yellow-glazed tile roof, a heavy wooden tiger gate at the base of the wall and a wide elephant gate opposite, a big drum on a red stand on the wall top, green Hue hills beyond.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/mun/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/bach/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-truong.png
+Refs: truyen/ho-phai-thua/characters/mun/default.png, truyen/ho-phai-thua/characters/bach/default.png, truyen/ho-phai-thua/characters/thua/default.png, truyen/ho-phai-thua/places/ho-truong.png
 
 ### TWO PANELS → truyen/ho-phai-thua/chapters/ch10/out/_doi-15-23.png
 LEFT half = Panel 15 · MOOD D
@@ -67,20 +67,20 @@ Characters: mid-ground: MUN is an ANIMAL, a big cat: a large adult male Indochin
 Expression and action: the cage door open behind her, MUN walks toward the trees, then stops and looks back over his shoulder; CAM has raised her open palm out of habit; the tiger does not lie down FIX: MUN wears NO collar and no chain: bare neck with one clean pale diagonal knife scar on the RIGHT side of his neck. No iron ring near CAM's head. FIX: the white bandage is on CAM's LEFT forearm (the arm wearing the leather guard), her right arm unbandaged; Mun's pale neck scar visible on the right side of his neck..
 Lighting: follow the mood. Scene tint over everything: fresh green and soft gold.
 Background: the edge of a deep tropical forest on a mountainside: tall trees, ferns, morning mist, one shaft of sunlight.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/bach/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/mun/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/khanchan.png
+Refs: truyen/ho-phai-thua/characters/bach/default.png, truyen/ho-phai-thua/characters/mun/default.png, truyen/ho-phai-thua/characters/thua/default.png, truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/props/khanchan.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch10/out/ and stop.
 
 codex
 Tôi sẽ tạo hai ảnh đôi theo đúng bộ tham chiếu và lưu vào các đường dẫn đã chỉ định.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2866d-6081-7313-abfb-3195e075e0dc/exec-599b6351-da7b-44f0-a2d6-d05a8c429ed2.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-04b-08b.png\" && printf '%s ok\\n' \"04b-08b\" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2866d-6081-7313-abfb-3195e075e0dc/exec-599b6351-da7b-44f0-a2d6-d05a8c429ed2.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-04b-08b.png\" && printf '%s ok\\n' \"04b-08b\" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2866d-6081-7313-abfb-3195e075e0dc/exec-9cf2435a-7f01-4ab1-9267-71656e7167d3.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-15-23.png\" && printf '%s ok\\n' \"15-23\" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2866d-6081-7313-abfb-3195e075e0dc/exec-9cf2435a-7f01-4ab1-9267-71656e7167d3.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-15-23.png\" && printf '%s ok\\n' \"15-23\" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch10/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch10/out/' in ~/bong-toon
  succeeded in 0ms:
 01c.png
 02.png
@@ -110,15 +110,15 @@ done.txt
 codex
 Đã lưu bốn khung trong hai ảnh đôi:
 
-- [Khung 04b và 08b](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-04b-08b.png)
-- [Khung 15 và 23](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-15-23.png)
+- [Khung 04b và 08b](truyen/ho-phai-thua/chapters/ch10/out/_doi-04b-08b.png)
+- [Khung 15 và 23](truyen/ho-phai-thua/chapters/ch10/out/_doi-15-23.png)
 
-Đã cập nhật [done.txt](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/done.txt).
+Đã cập nhật [done.txt](truyen/ho-phai-thua/chapters/ch10/out/done.txt).
 tokens used
 26,608
 Đã lưu bốn khung trong hai ảnh đôi:
 
-- [Khung 04b và 08b](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-04b-08b.png)
-- [Khung 15 và 23](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-15-23.png)
+- [Khung 04b và 08b](truyen/ho-phai-thua/chapters/ch10/out/_doi-04b-08b.png)
+- [Khung 15 và 23](truyen/ho-phai-thua/chapters/ch10/out/_doi-15-23.png)
 
-Đã cập nhật [done.txt](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/done.txt).
+Đã cập nhật [done.txt](truyen/ho-phai-thua/chapters/ch10/out/done.txt).

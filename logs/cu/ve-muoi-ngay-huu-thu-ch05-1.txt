@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -48,7 +48,7 @@ Characters: foreground: BUI DIEN is a MAN, 28, a high judicial official. Very ta
 Expression and action: DIEN crouches by the straw-covered shape, examining a muddy straw sandal; a CONSTABLE in a red-and-black uniform bends beside him FIX: DIEN wears the dark crimson round-collar official robe and black two-winged gauze hat; scar on his LEFT eyebrow..
 Lighting: follow the mood. Scene tint over everything: cold grey-green mist.
 Background: a muddy riverbank under an arched stone bridge in morning mist, reeds, a few onlookers held back by constables.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/quan.png
+Refs: truyen/muoi-ngay-huu-thu/characters/dien/quan.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-05-20.png
 LEFT half = Panel 05 · MOOD A
@@ -64,20 +64,20 @@ Characters: mid-ground: THOI VAN HAC is a MAN, 32, a court painting appraiser. T
 Expression and action: THOI hurries in through the courtyard gate with a lantern and a folded paper, coughing into his handkerchief; TIEN stops short FIX: THOI has exactly two hands: one holds the lantern, the other presses a handkerchief to his mouth; no papers..
 Lighting: follow the mood. Scene tint over everything: pale moonlight blue with white pear blossoms.
 Background: a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/kinhtrieu/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/quan.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/le-vien.png
+Refs: truyen/muoi-ngay-huu-thu/characters/kinhtrieu/default.png, truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/characters/dien/quan.png, truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/places/le-vien.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch05/out/ and stop.
 
 codex
 Tôi sẽ tạo hai ảnh đôi theo đúng prompt và ảnh tham chiếu, rồi lưu kết quả và cập nhật done.txt.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28567-1e56-7142-a071-486e53571fcd/exec-e0653482-acc7-4662-9b15-753cc7940ac4.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-01-02.png\" && printf '%s\\n' '01-02 ok' >> truyen/muoi-ngay-huu-thu/chapters/ch05/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a28567-1e56-7142-a071-486e53571fcd/exec-e0653482-acc7-4662-9b15-753cc7940ac4.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-01-02.png\" && printf '%s\\n' '01-02 ok' >> truyen/muoi-ngay-huu-thu/chapters/ch05/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28567-1e56-7142-a071-486e53571fcd/exec-1e04f60b-2b78-4e58-98a6-e2656795897f.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-05-20.png\" && printf '%s\\n' '05-20 ok' >> truyen/muoi-ngay-huu-thu/chapters/ch05/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a28567-1e56-7142-a071-486e53571fcd/exec-1e04f60b-2b78-4e58-98a6-e2656795897f.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-05-20.png\" && printf '%s\\n' '05-20 ok' >> truyen/muoi-ngay-huu-thu/chapters/ch05/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch05/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch05/out/' in ~/bong-toon
  succeeded in 0ms:
 02b.png
 03.png
@@ -104,15 +104,15 @@ done.txt
 codex
 Đã tạo và lưu hai ảnh đôi:
 
-- [Panel 01–02](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-01-02.png)
-- [Panel 05 và 21](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-05-20.png)
+- [Panel 01–02](truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-01-02.png)
+- [Panel 05 và 21](truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-05-20.png)
 
 Đã cập nhật `done.txt` và liệt kê thư mục đầu ra.
 tokens used
 9,757
 Đã tạo và lưu hai ảnh đôi:
 
-- [Panel 01–02](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-01-02.png)
-- [Panel 05 và 21](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-05-20.png)
+- [Panel 01–02](truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-01-02.png)
+- [Panel 05 và 21](truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-05-20.png)
 
 Đã cập nhật `done.txt` và liệt kê thư mục đầu ra.

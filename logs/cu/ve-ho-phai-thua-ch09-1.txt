@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -50,17 +50,17 @@ Expression and action: inside the cage CAM keeps her left palm on MUN's shoulder
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): CAM'S FATHER'S KNIFE is a short curved claw-cutting knife, about the length of a hand, with a dark horn handle wrapped in faded red cord and a small V-notch on the back of the blade, kept in an old brown leather sheath and worn at Cam's right hip. Must show: short curved blade; dark horn handle wrapped in faded red cord; V-notch on back of blade; old brown leather sheath.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/mun/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/vua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/dao.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/characters/mun/default.png, truyen/ho-phai-thua/characters/vua/default.png, truyen/ho-phai-thua/props/dao.png, truyen/ho-phai-thua/places/ho-vien.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch09/out/ and stop.
 
 codex
 I’ll generate the two-panel image as one batch, save it to the requested path, and list the output directory.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2844a-eb56-7f13-9be8-1018f5f5b58a/exec-19366ab8-f575-4e8e-aa98-224f4d9669a5.png" "truyen/ho-phai-thua/chapters/ch09/out/_doi-07-15c.png" && echo "07-15c ok" >> truyen/ho-phai-thua/chapters/ch09/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2844a-eb56-7f13-9be8-1018f5f5b58a/exec-19366ab8-f575-4e8e-aa98-224f4d9669a5.png" "truyen/ho-phai-thua/chapters/ch09/out/_doi-07-15c.png" && echo "07-15c ok" >> truyen/ho-phai-thua/chapters/ch09/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch09/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch09/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -86,7 +86,7 @@ _doi-07-15c.png
 done.txt
 
 codex
-Saved [panels 07 and 15](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch09/out/_doi-07-15c.png) and appended `07-15c ok` to `done.txt`.
+Saved [panels 07 and 15](truyen/ho-phai-thua/chapters/ch09/out/_doi-07-15c.png) and appended `07-15c ok` to `done.txt`.
 tokens used
 11,039
-Saved [panels 07 and 15](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch09/out/_doi-07-15c.png) and appended `07-15c ok` to `done.txt`.
+Saved [panels 07 and 15](truyen/ho-phai-thua/chapters/ch09/out/_doi-07-15c.png) and appended `07-15c ok` to `done.txt`.

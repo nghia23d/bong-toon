@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -50,7 +50,7 @@ When all panels are saved, list chapters/ch06/out/ and stop.
 codex
 Tôi sẽ tạo lần lượt ba khung theo đúng ảnh tham chiếu và lưu tiến độ sau mỗi khung.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -114,7 +114,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
  succeeded in 0ms:
 # 3. Vẽ ảnh
 
@@ -176,7 +176,7 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 codex
 Tôi dùng quy trình imagegen để giữ các ảnh nhân vật và ảnh chuẩn nét làm tham chiếu trực tiếp.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -495,17 +495,17 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6d-1f2e-71f2-ab81-50236195a353/exec-ee81f7fd-fc19-40d5-a6e4-6265f19f299a.png chapters/ch06/out/04c.png && printf '09 ok\\n' >> chapters/ch06/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c6d-1f2e-71f2-ab81-50236195a353/exec-ee81f7fd-fc19-40d5-a6e4-6265f19f299a.png chapters/ch06/out/04c.png && printf '09 ok\\n' >> chapters/ch06/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 09 đã được lưu. Tôi đang tiếp tục với cảnh Sâm và Khoa trên sân đá.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6d-1f2e-71f2-ab81-50236195a353/exec-c9134094-1d89-4ee7-bb79-6aadb7ee7979.png chapters/ch06/out/06a.png && printf '12 ok\\n' >> chapters/ch06/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c6d-1f2e-71f2-ab81-50236195a353/exec-c9134094-1d89-4ee7-bb79-6aadb7ee7979.png chapters/ch06/out/06a.png && printf '12 ok\\n' >> chapters/ch06/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 12 đã lưu; tôi đang tạo khung cuối với Vy và Lốc.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6d-1f2e-71f2-ab81-50236195a353/exec-4df1a6b3-a790-41c4-95d6-9f17e02af36a.png chapters/ch06/out/08b.png && printf '17 ok\\n' >> chapters/ch06/out/done.txt && ls chapters/ch06/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c6d-1f2e-71f2-ab81-50236195a353/exec-4df1a6b3-a790-41c4-95d6-9f17e02af36a.png chapters/ch06/out/08b.png && printf '17 ok\\n' >> chapters/ch06/out/done.txt && ls chapters/ch06/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png

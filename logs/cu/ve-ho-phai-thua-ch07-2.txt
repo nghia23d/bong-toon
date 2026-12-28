@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -49,7 +49,7 @@ Characters: mid-ground: MANH is a MAN, a stocky guard captain in his forties: br
 Expression and action: MANH, the stocky guard captain with a thick black moustache, red-brown soldier tunic, black turban runs through the dark toward the far gate where a lantern waits, held by someone unseen in the dark FIX: MANH wears his black khan van turban, never bare-headed..
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/manh/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/dao.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/characters/manh/default.png, truyen/ho-phai-thua/props/dao.png, truyen/ho-phai-thua/places/ho-vien.png
 
 ### TWO PANELS → truyen/ho-phai-thua/chapters/ch07/out/_doi-19-20b.png
 LEFT half = Panel 19 · MOOD A
@@ -67,59 +67,59 @@ Expression and action: CAM's hand lowers the firecracker pouch and tucks it into
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): CAM'S FATHER'S KNIFE is a short curved claw-cutting knife, about the length of a hand, with a dark horn handle wrapped in faded red cord and a small V-notch on the back of the blade, kept in an old brown leather sheath and worn at Cam's right hip. Must show: short curved blade; dark horn handle wrapped in faded red cord; V-notch on back of blade; old brown leather sheath. LEAF PACKET is a small square packet of plain brown cloth folded around shredded dark green leaves (the leaves of the poison), palm-sized. Must show: small square of brown cloth; shredded dark green leaves; palm-sized. FIRECRACKER POUCH is a small dark cloth pouch holding a bundle of red paper firecrackers with fuses, small enough to tuck into a sash. Must show: small dark cloth pouch; bundle of red paper firecrackers with fuses.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/bach/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/khanchan.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/dao.png
+Refs: truyen/ho-phai-thua/characters/thua/default.png, truyen/ho-phai-thua/characters/bach/default.png, truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/props/khanchan.png, truyen/ho-phai-thua/props/dao.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch07/out/ and stop.
 
 codex
 Tôi sẽ tạo hai ảnh đôi theo đúng các prompt và ảnh tham chiếu đã cung cấp, rồi lưu kết quả vào thư mục đầu ra.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2844e-2cdf-75b0-b87a-d17f70f2089d/exec-469bf8bd-18f9-4b10-9053-9b39104ad3d2.png' 'truyen/ho-phai-thua/chapters/ch07/out/_doi-17-18.png' && printf '%s\\n' '17-18 ok' >> truyen/ho-phai-thua/chapters/ch07/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2844e-2cdf-75b0-b87a-d17f70f2089d/exec-469bf8bd-18f9-4b10-9053-9b39104ad3d2.png' 'truyen/ho-phai-thua/chapters/ch07/out/_doi-17-18.png' && printf '%s\\n' '17-18 ok' >> truyen/ho-phai-thua/chapters/ch07/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2844e-2cdf-75b0-b87a-d17f70f2089d/exec-0aac35c1-96a6-402b-9f9c-127fea043386.png' 'truyen/ho-phai-thua/chapters/ch07/out/_doi-19-20b.png' && printf '%s\\n' '19-20b ok' >> truyen/ho-phai-thua/chapters/ch07/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2844e-2cdf-75b0-b87a-d17f70f2089d/exec-0aac35c1-96a6-402b-9f9c-127fea043386.png' 'truyen/ho-phai-thua/chapters/ch07/out/_doi-19-20b.png' && printf '%s\\n' '19-20b ok' >> truyen/ho-phai-thua/chapters/ch07/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls -la truyen/ho-phai-thua/chapters/ch07/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls -la truyen/ho-phai-thua/chapters/ch07/out/' in ~/bong-toon
  succeeded in 0ms:
 total 113472
-drwxr-xr-x@ 24 nghialt1  staff      768 Dec 17 21:04 .
-drwxr-xr-x@  4 nghialt1  staff      128 Dec 17 06:03 ..
-drwxr-xr-x@  3 nghialt1  staff       96 Dec 17 20:55 .dang-ve
--rw-r--r--@  1 nghialt1  staff  3392350 Dec 17 06:13 01.png
--rw-r--r--@  1 nghialt1  staff  2866716 Dec 17 06:13 02.png
--rw-r--r--@  1 nghialt1  staff  2695398 Dec 17 21:00 03.png
--rw-r--r--@  1 nghialt1  staff  3040384 Dec 17 16:16 04.png
--rw-r--r--@  1 nghialt1  staff  3755820 Dec 17 06:13 05.png
--rw-r--r--@  1 nghialt1  staff  2698906 Dec 17 06:13 06.png
--rw-r--r--@  1 nghialt1  staff  3070576 Dec 17 11:14 07.png
--rw-r--r--@  1 nghialt1  staff  2598888 Dec 17 21:00 08.png
--rw-r--r--@  1 nghialt1  staff  2571173 Dec 17 21:00 09.png
--rw-r--r--@  1 nghialt1  staff  2660058 Dec 17 21:00 10.png
--rw-r--r--@  1 nghialt1  staff  2863735 Dec 17 21:00 11.png
--rw-r--r--@  1 nghialt1  staff  2817462 Dec 17 11:16 12.png
--rw-r--r--@  1 nghialt1  staff  2904398 Dec 17 21:00 13.png
--rw-r--r--@  1 nghialt1  staff  2534571 Dec 17 11:16 14.png
--rw-r--r--@  1 nghialt1  staff  3817478 Dec 17 11:19 15b.png
--rw-r--r--@  1 nghialt1  staff  3014138 Dec 17 16:16 21.png
--rw-r--r--@  1 nghialt1  staff  2898924 Dec 17 16:18 22.png
--rw-r--r--@  1 nghialt1  staff  2872137 Dec 17 16:18 23.png
--rw-r--r--@  1 nghialt1  staff  2337415 Dec 17 21:04 _doi-17-18.png
--rw-r--r--@  1 nghialt1  staff  2643849 Dec 17 21:04 _doi-19-20b.png
--rw-r--r--@  1 nghialt1  staff      177 Dec 17 21:04 done.txt
+drwxr-xr-x@ 24 toi  staff      768 Dec 17 21:04 .
+drwxr-xr-x@  4 toi  staff      128 Dec 17 06:03 ..
+drwxr-xr-x@  3 toi  staff       96 Dec 17 20:55 .dang-ve
+-rw-r--r--@  1 toi  staff  3392350 Dec 17 06:13 01.png
+-rw-r--r--@  1 toi  staff  2866716 Dec 17 06:13 02.png
+-rw-r--r--@  1 toi  staff  2695398 Dec 17 21:00 03.png
+-rw-r--r--@  1 toi  staff  3040384 Dec 17 16:16 04.png
+-rw-r--r--@  1 toi  staff  3755820 Dec 17 06:13 05.png
+-rw-r--r--@  1 toi  staff  2698906 Dec 17 06:13 06.png
+-rw-r--r--@  1 toi  staff  3070576 Dec 17 11:14 07.png
+-rw-r--r--@  1 toi  staff  2598888 Dec 17 21:00 08.png
+-rw-r--r--@  1 toi  staff  2571173 Dec 17 21:00 09.png
+-rw-r--r--@  1 toi  staff  2660058 Dec 17 21:00 10.png
+-rw-r--r--@  1 toi  staff  2863735 Dec 17 21:00 11.png
+-rw-r--r--@  1 toi  staff  2817462 Dec 17 11:16 12.png
+-rw-r--r--@  1 toi  staff  2904398 Dec 17 21:00 13.png
+-rw-r--r--@  1 toi  staff  2534571 Dec 17 11:16 14.png
+-rw-r--r--@  1 toi  staff  3817478 Dec 17 11:19 15b.png
+-rw-r--r--@  1 toi  staff  3014138 Dec 17 16:16 21.png
+-rw-r--r--@  1 toi  staff  2898924 Dec 17 16:18 22.png
+-rw-r--r--@  1 toi  staff  2872137 Dec 17 16:18 23.png
+-rw-r--r--@  1 toi  staff  2337415 Dec 17 21:04 _doi-17-18.png
+-rw-r--r--@  1 toi  staff  2643849 Dec 17 21:04 _doi-19-20b.png
+-rw-r--r--@  1 toi  staff      177 Dec 17 21:04 done.txt
 
 codex
 Đã lưu hai ảnh đôi cho bốn khung:
 
-- [Khung 17–18](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch07/out/_doi-17-18.png)
-- [Khung 19–20b](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch07/out/_doi-19-20b.png)
+- [Khung 17–18](truyen/ho-phai-thua/chapters/ch07/out/_doi-17-18.png)
+- [Khung 19–20b](truyen/ho-phai-thua/chapters/ch07/out/_doi-19-20b.png)
 
 Đã cập nhật `done.txt` và liệt kê thư mục đầu ra.
 tokens used
 13,359
 Đã lưu hai ảnh đôi cho bốn khung:
 
-- [Khung 17–18](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch07/out/_doi-17-18.png)
-- [Khung 19–20b](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch07/out/_doi-19-20b.png)
+- [Khung 17–18](truyen/ho-phai-thua/chapters/ch07/out/_doi-17-18.png)
+- [Khung 19–20b](truyen/ho-phai-thua/chapters/ch07/out/_doi-19-20b.png)
 
 Đã cập nhật `done.txt` và liệt kê thư mục đầu ra.

@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+workdir: logs/cham-muoi-ngay-huu-thu/v3
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -15,17 +15,17 @@ Bạn là người đọc lần đầu, không biết gì về truyện. Chỉ �
 codex
 Tôi sẽ đọc đúng thứ tự, chỉ dựa vào nội dung trong `kichban.txt` và ghi lại những chỗ thực sự làm người đọc lần đầu phải dừng lại.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc 'cat docs/README.md' in logs/cham-muoi-ngay-huu-thu/v3
  exited 1 in 0ms:
 cat: docs/README.md: No such file or directory
 
 exec
-/bin/zsh -lc "rg --files -g 'kichban.txt' -g 'README.md' -g 'AGENTS.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc "rg --files -g 'kichban.txt' -g 'README.md' -g 'AGENTS.md'" in logs/cham-muoi-ngay-huu-thu/v3
  succeeded in 0ms:
 kichban.txt
 
 exec
-/bin/zsh -lc 'cat kichban.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc 'cat kichban.txt' in logs/cham-muoi-ngay-huu-thu/v3
  succeeded in 0ms:
 === CH 1 Hưu thư trong tiệc
 [1.1] (a festive banquet in a noble mansion hall at dusk, guests at low tables, at the head table)
@@ -611,7 +611,7 @@ exec
 [10.25] (reuse crop of ch10-p24: the palace letter with its yellow silk seal, close)
   thuongcung/narr: “Cha con dặn ta: trong cung còn một bức ông bồi. Chỉ con gái ông được bóc.”
 exec
-/bin/zsh -lc "sed -n '270,370p' kichban.txt" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc "sed -n '270,370p' kichban.txt" in logs/cham-muoi-ngay-huu-thu/v3
  succeeded in 0ms:
   dien/narr: “Ta tin nàng.”
 [5.18] (TIEN stares at the thin sheet, one tear sliding down)

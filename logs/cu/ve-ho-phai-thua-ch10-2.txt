@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -49,7 +49,7 @@ Characters: foreground: CAM is a WOMAN, a 17-year-old girl, the tiger keeper's d
 Expression and action: on the far wall CAM points straight across at the pavilion, at the eunuch FIX: The white bandage is ONLY on CAM's LEFT forearm; her pointing right hand clean, no blood..
 Lighting: follow the mood. Scene tint over everything: bright hard spring sunlight, cinnabar and gold.
 Background: a large round open-air arena with high thick earthen walls about four metres tall plastered pale ochre, a flat sandy floor, a raised royal viewing pavilion on the wall top with a small curved yellow-glazed tile roof, a heavy wooden tiger gate at the base of the wall and a wide elephant gate opposite, a big drum on a red stand on the wall top, green Hue hills beyond.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/vua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-truong.png
+Refs: truyen/ho-phai-thua/characters/vua/default.png, truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/places/ho-truong.png
 
 ### TWO PANELS → truyen/ho-phai-thua/chapters/ch10/out/_doi-20b-23.png
 LEFT half = Panel 20 · MOOD A
@@ -65,7 +65,7 @@ Characters: mid-ground: MUN is an ANIMAL, a big cat: a large adult male Indochin
 Expression and action: the cage door open behind her, MUN walks toward the trees, then stops and looks back over his shoulder; CAM has raised her open palm out of habit; the tiger does not lie down FIX: MUN wears NO collar and no chain: bare neck with one clean pale diagonal knife scar on the RIGHT side of his neck. No iron ring near CAM's head..
 Lighting: follow the mood. Scene tint over everything: fresh green and soft gold.
 Background: the edge of a deep tropical forest on a mountainside: tall trees, ferns, morning mist, one shaft of sunlight.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/vua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/loc/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/mun/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-truong.png
+Refs: truyen/ho-phai-thua/characters/vua/default.png, truyen/ho-phai-thua/characters/loc/default.png, truyen/ho-phai-thua/characters/mun/default.png, truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/places/ho-truong.png
 
 ### Panel 25 → truyen/ho-phai-thua/chapters/ch10/out/25.png · MOOD A
 Shot: medium shot.
@@ -74,23 +74,23 @@ Expression and action: night in the palace: the KING stands alone before an empt
 Lighting: follow the mood. Scene tint over everything: lacquer black, cinnabar and gold leaf.
 Background: a corridor of the royal palace at night: red-lacquered columns with gold cloud patterns, yellow-glazed roof edges against the dark sky, an empty dark iron cage standing in the corridor.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THE KING'S BAMBOO CROP is a thin bamboo riding crop with a yellow silk tassel at the end, usually tucked behind his hip under the sash with only the last short end showing. Must show: thin bamboo riding crop; yellow silk tassel; tucked behind hip, end showing.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/vua/an.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/roivua.png
+Refs: truyen/ho-phai-thua/characters/vua/an.png, truyen/ho-phai-thua/props/roivua.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch10/out/ and stop.
 
 codex
 Tôi sẽ tạo cả ba ảnh trong một lượt, lưu đúng đường dẫn và ghi nhận từng ảnh hoàn tất.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a28568-5acf-7201-a05e-29f7dffc92e0/exec-c547de5a-aeea-4ef1-9dd5-a8fa7d067b92.png" "truyen/ho-phai-thua/chapters/ch10/out/_doi-17-18.png" && echo "17-18 ok" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a28568-5acf-7201-a05e-29f7dffc92e0/exec-c547de5a-aeea-4ef1-9dd5-a8fa7d067b92.png" "truyen/ho-phai-thua/chapters/ch10/out/_doi-17-18.png" && echo "17-18 ok" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a28568-5acf-7201-a05e-29f7dffc92e0/exec-0c7f22e5-280f-4ba8-81d4-6595a41f7812.png" "truyen/ho-phai-thua/chapters/ch10/out/_doi-20b-23.png" && echo "20b-23 ok" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a28568-5acf-7201-a05e-29f7dffc92e0/exec-0c7f22e5-280f-4ba8-81d4-6595a41f7812.png" "truyen/ho-phai-thua/chapters/ch10/out/_doi-20b-23.png" && echo "20b-23 ok" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a28568-5acf-7201-a05e-29f7dffc92e0/exec-7b9a6822-4d06-4c94-b61c-2314b9bf8928.png" "truyen/ho-phai-thua/chapters/ch10/out/25.png" && echo "25 ok" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a28568-5acf-7201-a05e-29f7dffc92e0/exec-7b9a6822-4d06-4c94-b61c-2314b9bf8928.png" "truyen/ho-phai-thua/chapters/ch10/out/25.png" && echo "25 ok" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch10/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch10/out/' in ~/bong-toon
  succeeded in 0ms:
 01c.png
 02.png
@@ -120,13 +120,13 @@ done.txt
 codex
 Đã lưu đủ 5 khung trong 3 ảnh và ghi hoàn tất vào `done.txt`:
 
-- [_doi-17-18.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-17-18.png)
-- [_doi-20b-23.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-20b-23.png)
-- [25.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/25.png)
+- [_doi-17-18.png](truyen/ho-phai-thua/chapters/ch10/out/_doi-17-18.png)
+- [_doi-20b-23.png](truyen/ho-phai-thua/chapters/ch10/out/_doi-20b-23.png)
+- [25.png](truyen/ho-phai-thua/chapters/ch10/out/25.png)
 tokens used
 27,291
 Đã lưu đủ 5 khung trong 3 ảnh và ghi hoàn tất vào `done.txt`:
 
-- [_doi-17-18.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-17-18.png)
-- [_doi-20b-23.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/_doi-20b-23.png)
-- [25.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch10/out/25.png)
+- [_doi-17-18.png](truyen/ho-phai-thua/chapters/ch10/out/_doi-17-18.png)
+- [_doi-20b-23.png](truyen/ho-phai-thua/chapters/ch10/out/_doi-20b-23.png)
+- [25.png](truyen/ho-phai-thua/chapters/ch10/out/25.png)

@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -41,7 +41,7 @@ Characters: foreground: MUN is an ANIMAL, a big cat: a large adult male Indochin
 Expression and action: MUN takes the meat gently from CAM's right hand through the bars; she leans her forehead close to the bars. MUN's coat ALMOST BLACK: wide dense black stripes with only thin dark rust-brown gaps, no grey or white fur patches; mouth closed, lips gently taking the meat MUN's coat ALMOST BLACK: stripes so wide and dense that only hairline dark-brown gaps show, overall reads black, no reddish or orange areas..
 Lighting: follow the mood. Scene tint over everything: pale morning gold with cinnabar shadows.
 Background: the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/mun/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/mun/default.png, truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/places/ho-vien.png
 
 RIGHT half = Panel 16 · MOOD E
 Shot: close-up on hands, memory.
@@ -50,14 +50,14 @@ Expression and action: memory: a man's hands with a leather guard on the left fo
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): CAM'S FATHER'S KNIFE is a short curved claw-cutting knife, about the length of a hand, with a dark horn handle wrapped in faded red cord and a small V-notch on the back of the blade, kept in an old brown leather sheath and worn at Cam's right hip. Must show: short curved blade; dark horn handle wrapped in faded red cord; V-notch on back of blade; old brown leather sheath.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/mun/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/dao.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/mun/default.png, truyen/ho-phai-thua/props/dao.png, truyen/ho-phai-thua/places/ho-vien.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch01/out/ and stop.
 
 codex
 Tôi sẽ tạo ảnh đôi cho khung 05 và 16 theo đúng các ảnh tham chiếu, lưu kết quả rồi liệt kê thư mục đầu ra.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2822e-7d53-7141-b345-c86c7b0bbbff/exec-722fa9a5-dd64-41d6-bbbb-b3f15b76121f.png\" \"truyen/ho-phai-thua/chapters/ch01/out/_doi-05-16.png\" && printf '05 ok\\n16 ok\\n' >> truyen/ho-phai-thua/chapters/ch01/out/done.txt && ls truyen/ho-phai-thua/chapters/ch01/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2822e-7d53-7141-b345-c86c7b0bbbff/exec-722fa9a5-dd64-41d6-bbbb-b3f15b76121f.png\" \"truyen/ho-phai-thua/chapters/ch01/out/_doi-05-16.png\" && printf '05 ok\\n16 ok\\n' >> truyen/ho-phai-thua/chapters/ch01/out/done.txt && ls truyen/ho-phai-thua/chapters/ch01/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -84,7 +84,7 @@ _doi-05-16.png
 done.txt
 
 codex
-Đã lưu ảnh đôi [khung 05–16](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch01/out/_doi-05-16.png) và ghi trạng thái hoàn tất vào `done.txt`.
+Đã lưu ảnh đôi [khung 05–16](truyen/ho-phai-thua/chapters/ch01/out/_doi-05-16.png) và ghi trạng thái hoàn tất vào `done.txt`.
 tokens used
 8,437
-Đã lưu ảnh đôi [khung 05–16](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch01/out/_doi-05-16.png) và ghi trạng thái hoàn tất vào `done.txt`.
+Đã lưu ảnh đôi [khung 05–16](truyen/ho-phai-thua/chapters/ch01/out/_doi-05-16.png) và ghi trạng thái hoàn tất vào `done.txt`.

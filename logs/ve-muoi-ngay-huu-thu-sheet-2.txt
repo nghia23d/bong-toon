@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -32,7 +32,7 @@ When done, list truyen/muoi-ngay-huu-thu/characters/*/default.png and stop.
 codex
 Tôi sẽ tạo lần lượt từng bảng nhân vật, lưu ảnh và ghi trạng thái trước khi chuyển sang nhân vật tiếp theo.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -102,7 +102,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 codex
 Tôi dùng hướng dẫn imagegen để tạo ảnh và kiểm tra yêu cầu vẽ của dự án trước khi bắt đầu.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -421,7 +421,7 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
  succeeded in 0ms:
 # 3. Vẽ ảnh
 
@@ -482,7 +482,7 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 `logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
 
 exec
-/bin/zsh -lc 'df -h /' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'df -h /' in ~/bong-toon
  succeeded in 0ms:
 Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
 /dev/disk3s1s1   228Gi    10Gi   1.4Gi    89%    410k   15M    3%   /

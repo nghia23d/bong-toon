@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -49,7 +49,7 @@ Characters: foreground: BUI OLD MADAM is a WOMAN, 56, the stern matriarch. Thin 
 Expression and action: BUI OLD MADAM's profile in incense smoke, beads still.
 Lighting: follow the mood. Scene tint over everything: dim smoky gold.
 Background: incense smoke.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/lao/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png
+Refs: truyen/muoi-ngay-huu-thu/characters/lao/default.png, truyen/muoi-ngay-huu-thu/characters/tien/default.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-10b-11b.png
 LEFT half = Panel 11 · MOOD A
@@ -65,7 +65,7 @@ Characters: mid-ground: THOI VAN HAC is a MAN, 32, a court painting appraiser. T
 Expression and action: THOI sits at TIEN's workbench with a small celadon cup of dark herbal cough medicine, rain outside the lattice.
 Lighting: follow the mood. Scene tint over everything: grey-blue rain light.
 Background: a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/lao/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/tay-vien.png
+Refs: truyen/muoi-ngay-huu-thu/characters/lao/default.png, truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/places/tay-vien.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-12-14.png
 LEFT half = Panel 13 · MOOD C
@@ -81,7 +81,7 @@ Characters: mid-ground: THOI VAN HAC is a MAN, 32, a court painting appraiser. T
 Expression and action: THOI pauses at the door with his umbrella and looks back at her over his white fur stole with a soft unreadable smile.
 Lighting: follow the mood. Scene tint over everything: grey-blue rain light.
 Background: a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/tay-vien.png
+Refs: truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/places/tay-vien.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch07/out/ and stop.
 
@@ -92,16 +92,16 @@ Các ảnh vẫn đang được tạo; tôi đang chờ hoàn tất để lưu v
 codex
 Công cụ tạo ảnh chưa trả kết quả; tôi tiếp tục chờ cả ba ảnh trong cùng lượt chạy.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a28456-7104-7142-912f-61bc9e504fc9/exec-fece5082-badd-4693-9d81-888e015c2fab.png' '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-07-08.png' && printf '%s\\n' '08 ok' '09 ok' >> '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a28456-7104-7142-912f-61bc9e504fc9/exec-fece5082-badd-4693-9d81-888e015c2fab.png' 'truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-07-08.png' && printf '%s\\n' '08 ok' '09 ok' >> 'truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a28456-7104-7142-912f-61bc9e504fc9/exec-2184061a-70ac-494e-a312-0962f3ae0369.png' '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-10b-11b.png' && printf '%s\\n' '11 ok' '12 ok' >> '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a28456-7104-7142-912f-61bc9e504fc9/exec-2184061a-70ac-494e-a312-0962f3ae0369.png' 'truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-10b-11b.png' && printf '%s\\n' '11 ok' '12 ok' >> 'truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a28456-7104-7142-912f-61bc9e504fc9/exec-7fe11218-95b5-4c2b-8a73-65ca5d6c8d6f.png' '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-12-14.png' && printf '%s\\n' '13 ok' '15 ok' >> '/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a28456-7104-7142-912f-61bc9e504fc9/exec-7fe11218-95b5-4c2b-8a73-65ca5d6c8d6f.png' 'truyen/muoi-ngay-huu-thu/chapters/ch07/out/_doi-12-14.png' && printf '%s\\n' '13 ok' '15 ok' >> 'truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch07/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch07/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png

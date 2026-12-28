@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -53,7 +53,7 @@ Expression and action: NGAN looks straight toward the gap at last, one hand at s
 Lighting: follow the mood. Scene tint over everything: late-afternoon highland light, low gold sun slanting in from the LEFT side of the frame.
 Background: blurred inner side of the sky-blue gate, thin steel chain at the LEFT.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THE TUNING FORK is a slim old steel tuning fork about 12 cm long: two straight parallel prongs, a short round stem ending in a small ball, the silver steel softly worn, no engraving. NGAN wears it on a black cord at her chest; she holds it by the stem and taps the prongs. Must show: two straight parallel steel prongs; short stem with a small ball end; about 12 cm, no engraving.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/san-trong-cong.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/amthoa.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/style/anchor-B.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/default.png, truyen/thue-anh-xin-loi-em/places/san-trong-cong.png, truyen/thue-anh-xin-loi-em/props/amthoa.png, truyen/thue-anh-xin-loi-em/style/anchor-B.png
 
 ### TWO PANELS → truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-14-22.png
 LEFT half = Panel 14 · MOOD C
@@ -70,7 +70,7 @@ Expression and action: TIN leans back in his chair under the green lamp, TIN's p
 Lighting: follow the mood. Scene tint over everything: warm green-gold desk lamp, cool glow of a phone screen.
 Background: dim shop, tall pigeonhole cabinet full of cream cards, blurred.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): TIN'S PHONE is a slightly larger smartphone with a plain dark grey back, two camera lenses one above the other, worn silver edges and a small violet ink thumb smudge on the back; the screen is never cracked and shows only soft blank bubbles, never readable. Must show: dark grey back; two lenses one above the other; violet ink smudge on the back; uncracked screen.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/tin/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/cong-xanh.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/tiem-noi-ho.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/dttin.png
+Refs: truyen/thue-anh-xin-loi-em/characters/tin/default.png, truyen/thue-anh-xin-loi-em/characters/ngan/default.png, truyen/thue-anh-xin-loi-em/places/cong-xanh.png, truyen/thue-anh-xin-loi-em/places/tiem-noi-ho.png, truyen/thue-anh-xin-loi-em/props/dttin.png
 
 ### TWO PANELS → truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-25-26.png
 LEFT half = Panel 25 · MOOD A
@@ -88,59 +88,59 @@ Expression and action: NGAN's own LEFT cheek, beauty mark and braid are toward u
 Lighting: follow the mood. Scene tint over everything: soft cool phone light on one cheek only, warm amber lamp rim on her hair.
 Background: dim cream room, amber lamp bokeh.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): NGAN'S PHONE is a slim smartphone with a plain matte plum-red back and one round camera lens in the upper corner of the back; the screen shows only soft blank bubbles, never readable. When the panel calls it the cracked phone, the glass has one small star-shaped crack in the upper LEFT corner of the screen with three short lines, always the same. Must show: matte plum-red back; single round camera lens; soft blank bubbles on the screen. THE PADLOCK is a new solid brass padlock as wide as three fingers (about 5 cm), plain square body with softly rounded edges, bright clean yellow metal, thick silver steel shackle, a small keyhole on the bottom edge, no engraving. It snaps shut by pressing the shackle down. Must show: square bright brass body about 5 cm; thick silver steel shackle; no engraving.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/nha-ngan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/dtngan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/okhoa.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/style/anchor-A.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/default.png, truyen/thue-anh-xin-loi-em/places/nha-ngan.png, truyen/thue-anh-xin-loi-em/props/dtngan.png, truyen/thue-anh-xin-loi-em/props/okhoa.png, truyen/thue-anh-xin-loi-em/style/anchor-A.png
 
 When all panels are saved, list truyen/thue-anh-xin-loi-em/chapters/ch01/out/ and stop.
 
 codex
 Tôi sẽ tạo ba ảnh đôi theo đúng các ảnh tham chiếu và lưu vào thư mục đầu ra.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a519-1f9a-74f1-afa6-abd5156e01f0/exec-65c7138c-3e5b-40cc-b5ee-59a5f4e1e193.png' 'truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-12-13.png' && printf '%s\\n' '12-13 ok' >> 'truyen/thue-anh-xin-loi-em/chapters/ch01/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a519-1f9a-74f1-afa6-abd5156e01f0/exec-65c7138c-3e5b-40cc-b5ee-59a5f4e1e193.png' 'truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-12-13.png' && printf '%s\\n' '12-13 ok' >> 'truyen/thue-anh-xin-loi-em/chapters/ch01/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a519-1f9a-74f1-afa6-abd5156e01f0/exec-3de6d699-e8ed-460f-8095-181e79c4c816.png' 'truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-14-22.png' && printf '%s\\n' '14-22 ok' >> 'truyen/thue-anh-xin-loi-em/chapters/ch01/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a519-1f9a-74f1-afa6-abd5156e01f0/exec-3de6d699-e8ed-460f-8095-181e79c4c816.png' 'truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-14-22.png' && printf '%s\\n' '14-22 ok' >> 'truyen/thue-anh-xin-loi-em/chapters/ch01/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a519-1f9a-74f1-afa6-abd5156e01f0/exec-976f51f4-ccf7-41e7-8bfc-5d95a06c4828.png' 'truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-25-26.png' && printf '%s\\n' '25-26 ok' >> 'truyen/thue-anh-xin-loi-em/chapters/ch01/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a519-1f9a-74f1-afa6-abd5156e01f0/exec-976f51f4-ccf7-41e7-8bfc-5d95a06c4828.png' 'truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-25-26.png' && printf '%s\\n' '25-26 ok' >> 'truyen/thue-anh-xin-loi-em/chapters/ch01/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls -l truyen/thue-anh-xin-loi-em/chapters/ch01/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls -l truyen/thue-anh-xin-loi-em/chapters/ch01/out/' in ~/bong-toon
  succeeded in 0ms:
 total 107328
--rw-r--r--@ 1 nghialt1  staff  3846159 Dec 24 05:50 01.png
--rw-r--r--@ 1 nghialt1  staff  3519089 Dec 24 05:49 05.png
--rw-r--r--@ 1 nghialt1  staff  3722764 Dec 24 05:49 06.png
--rw-r--r--@ 1 nghialt1  staff  3051160 Dec 24 05:49 07.png
--rw-r--r--@ 1 nghialt1  staff  3664666 Dec 24 05:49 08.png
--rw-r--r--@ 1 nghialt1  staff  3673262 Dec 24 05:50 09.png
--rw-r--r--@ 1 nghialt1  staff  1771735 Dec 24 05:49 11.png
--rw-r--r--@ 1 nghialt1  staff  3605172 Dec 24 05:49 16.png
--rw-r--r--@ 1 nghialt1  staff  3822492 Dec 24 05:51 17.png
--rw-r--r--@ 1 nghialt1  staff  2975936 Dec 24 05:50 18.png
--rw-r--r--@ 1 nghialt1  staff  3314518 Dec 24 05:51 19.png
--rw-r--r--@ 1 nghialt1  staff  2909387 Dec 24 05:50 20.png
--rw-r--r--@ 1 nghialt1  staff  2230309 Dec 24 05:49 21.png
--rw-r--r--@ 1 nghialt1  staff  2772417 Dec 24 05:51 23.png
--rw-r--r--@ 1 nghialt1  staff  3263618 Dec 24 05:51 24.png
--rw-r--r--@ 1 nghialt1  staff  2217538 Dec 24 05:53 _doi-12-13.png
--rw-r--r--@ 1 nghialt1  staff  2462154 Dec 24 05:53 _doi-14-22.png
--rw-r--r--@ 1 nghialt1  staff  2085524 Dec 24 05:53 _doi-25-26.png
--rw-r--r--@ 1 nghialt1  staff      117 Dec 24 05:53 done.txt
+-rw-r--r--@ 1 toi  staff  3846159 Dec 24 05:50 01.png
+-rw-r--r--@ 1 toi  staff  3519089 Dec 24 05:49 05.png
+-rw-r--r--@ 1 toi  staff  3722764 Dec 24 05:49 06.png
+-rw-r--r--@ 1 toi  staff  3051160 Dec 24 05:49 07.png
+-rw-r--r--@ 1 toi  staff  3664666 Dec 24 05:49 08.png
+-rw-r--r--@ 1 toi  staff  3673262 Dec 24 05:50 09.png
+-rw-r--r--@ 1 toi  staff  1771735 Dec 24 05:49 11.png
+-rw-r--r--@ 1 toi  staff  3605172 Dec 24 05:49 16.png
+-rw-r--r--@ 1 toi  staff  3822492 Dec 24 05:51 17.png
+-rw-r--r--@ 1 toi  staff  2975936 Dec 24 05:50 18.png
+-rw-r--r--@ 1 toi  staff  3314518 Dec 24 05:51 19.png
+-rw-r--r--@ 1 toi  staff  2909387 Dec 24 05:50 20.png
+-rw-r--r--@ 1 toi  staff  2230309 Dec 24 05:49 21.png
+-rw-r--r--@ 1 toi  staff  2772417 Dec 24 05:51 23.png
+-rw-r--r--@ 1 toi  staff  3263618 Dec 24 05:51 24.png
+-rw-r--r--@ 1 toi  staff  2217538 Dec 24 05:53 _doi-12-13.png
+-rw-r--r--@ 1 toi  staff  2462154 Dec 24 05:53 _doi-14-22.png
+-rw-r--r--@ 1 toi  staff  2085524 Dec 24 05:53 _doi-25-26.png
+-rw-r--r--@ 1 toi  staff      117 Dec 24 05:53 done.txt
 
 codex
-Đã lưu ba ảnh đôi vào thư mục [out](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch01/out/):
+Đã lưu ba ảnh đôi vào thư mục [out](truyen/thue-anh-xin-loi-em/chapters/ch01/out/):
 
-- [Khung 12–13](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-12-13.png)
-- [Khung 14–22](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-14-22.png)
-- [Khung 25–26](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-25-26.png)
+- [Khung 12–13](truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-12-13.png)
+- [Khung 14–22](truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-14-22.png)
+- [Khung 25–26](truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-25-26.png)
 
-Đã cập nhật [done.txt](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch01/out/done.txt).
+Đã cập nhật [done.txt](truyen/thue-anh-xin-loi-em/chapters/ch01/out/done.txt).
 tokens used
 14,635
-Đã lưu ba ảnh đôi vào thư mục [out](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch01/out/):
+Đã lưu ba ảnh đôi vào thư mục [out](truyen/thue-anh-xin-loi-em/chapters/ch01/out/):
 
-- [Khung 12–13](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-12-13.png)
-- [Khung 14–22](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-14-22.png)
-- [Khung 25–26](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-25-26.png)
+- [Khung 12–13](truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-12-13.png)
+- [Khung 14–22](truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-14-22.png)
+- [Khung 25–26](truyen/thue-anh-xin-loi-em/chapters/ch01/out/_doi-25-26.png)
 
-Đã cập nhật [done.txt](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch01/out/done.txt).
+Đã cập nhật [done.txt](truyen/thue-anh-xin-loi-em/chapters/ch01/out/done.txt).

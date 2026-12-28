@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -49,17 +49,17 @@ Expression and action: behind TIEN in the dark covered walkway, THOI stands hold
 Lighting: follow the mood. Scene tint over everything: deep night blue with one orange lantern.
 Background: a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): FORGED BEN XUAN SCROLL is a rolled hanging landscape identical to the real Ben Xuan (misty spring river, wooden ferry, white pear trees, pale mountains, pale blue wave-pattern silk border) except for ONE brown water stain along the lower edge of the pale blue border, as if from a damp warehouse. A tiny red goose seal is hidden between its backing layers near the bottom corner; later it hangs slashed with silk strips hanging from three long cuts. Must show: looks exactly like Ben Xuan; brown water stain on lower edge of pale blue border; tiny hidden goose seal between backing layers; later slashed with three long cuts.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/dem.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/tranhgia.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/le-vien.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/dem.png, truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/props/tranhgia.png, truyen/muoi-ngay-huu-thu/places/le-vien.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch08/out/ and stop.
 
 codex
 Tôi sẽ tạo ảnh đôi cho hai khung 24–25 theo các ảnh tham chiếu đã cung cấp, rồi lưu kết quả vào thư mục chương 8.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2856b-0411-79f2-bda6-b7abc767fbed/exec-7981b0ca-1eab-4bf0-924d-e52919bec849.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-22b-23b.png\" && printf '24 ok\\n25 ok\\n' >> truyen/muoi-ngay-huu-thu/chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2856b-0411-79f2-bda6-b7abc767fbed/exec-7981b0ca-1eab-4bf0-924d-e52919bec849.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-22b-23b.png\" && printf '24 ok\\n25 ok\\n' >> truyen/muoi-ngay-huu-thu/chapters/ch08/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch08/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch08/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -83,7 +83,7 @@ _doi-22b-23b.png
 done.txt
 
 codex
-Đã lưu ảnh đôi cho khung 24–25 tại [_doi-22b-23b.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-22b-23b.png) và cập nhật `done.txt`.
+Đã lưu ảnh đôi cho khung 24–25 tại [_doi-22b-23b.png](truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-22b-23b.png) và cập nhật `done.txt`.
 tokens used
 8,096
-Đã lưu ảnh đôi cho khung 24–25 tại [_doi-22b-23b.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-22b-23b.png) và cập nhật `done.txt`.
+Đã lưu ảnh đôi cho khung 24–25 tại [_doi-22b-23b.png](truyen/muoi-ngay-huu-thu/chapters/ch08/out/_doi-22b-23b.png) và cập nhật `done.txt`.

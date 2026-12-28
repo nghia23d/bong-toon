@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -40,14 +40,14 @@ Expression and action: PHUC, a thin middle-aged house servant in a plain grey se
 Lighting: follow the mood. Scene tint over everything: warm red-gold lantern light.
 Background: red lanterns, dark lacquered pillars, guests at low tables.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): BEN XUAN SCROLL (the genuine imperial original) is a tall hanging landscape painting, about as tall as a standing woman's torso when unrolled on its stand: a small wooden ferry crossing a misty spring river, white pear trees on the banks, pale distant mountains. Its mounting border is crisp, clean PALE BLUE silk woven with a wave pattern (not gold, not floral), with no stain and no cut. Must show: tall landscape painting; pale blue wave-pattern silk border; small wooden ferry on misty spring river; white pear trees and pale mountains; clean border with NO stain.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/phuc/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/benxuan.png
+Refs: truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/characters/phuc/default.png, truyen/muoi-ngay-huu-thu/props/benxuan.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch01/out/ and stop.
 
 codex
 Tôi sẽ tạo khung 07 theo đúng ảnh tham chiếu và lưu vào đường dẫn đã chỉ định.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2823a-89ff-7460-9f01-13c9de2a8c8e/exec-3abc8d5b-1205-4e07-a089-960a52485b89.png" "truyen/muoi-ngay-huu-thu/chapters/ch01/out/07c.png" && echo "07 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch01/out/done.txt && ls truyen/muoi-ngay-huu-thu/chapters/ch01/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2823a-89ff-7460-9f01-13c9de2a8c8e/exec-3abc8d5b-1205-4e07-a089-960a52485b89.png" "truyen/muoi-ngay-huu-thu/chapters/ch01/out/07c.png" && echo "07 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch01/out/done.txt && ls truyen/muoi-ngay-huu-thu/chapters/ch01/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -73,7 +73,7 @@ exec
 done.txt
 
 codex
-Đã lưu [khung 07]( /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch01/out/07c.png) và ghi `07 ok` vào `done.txt`.
+Đã lưu [khung 07]( truyen/muoi-ngay-huu-thu/chapters/ch01/out/07c.png) và ghi `07 ok` vào `done.txt`.
 tokens used
 5,649
-Đã lưu [khung 07]( /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch01/out/07c.png) và ghi `07 ok` vào `done.txt`.
+Đã lưu [khung 07]( truyen/muoi-ngay-huu-thu/chapters/ch01/out/07c.png) và ghi `07 ok` vào `done.txt`.

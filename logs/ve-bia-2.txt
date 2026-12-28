@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -26,7 +26,7 @@ When done, list the files you saved and stop.
 codex
 Tôi sẽ tạo hai ảnh theo mẫu nhân vật và các khung phong cách đã cung cấp, rồi lưu đúng hai đường dẫn yêu cầu.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -90,7 +90,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
  succeeded in 0ms:
 # 3. Vẽ ảnh
 
@@ -149,7 +149,7 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 `logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
 
 exec
-/bin/zsh -lc 'cp /Users/nghialt1/.codex/generated_images/01a27b09-602b-7e43-8091-cf3e1b604f3c/exec-f0a3d08d-270b-4e8e-b4a8-5dceda41be98.png characters/loc/portrait.png' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp ~/.codex/generated_images/01a27b09-602b-7e43-8091-cf3e1b604f3c/exec-f0a3d08d-270b-4e8e-b4a8-5dceda41be98.png characters/loc/portrait.png' in ~/bong-toon
  succeeded in 0ms:
 codex
 Ảnh chân dung Lộc đã được lưu. Tôi đang tạo tranh bìa với đầy đủ sáu nhân vật.
@@ -157,17 +157,17 @@ codex
 codex
 Tranh bìa đang được tạo; công cụ giới hạn số ảnh tham chiếu nên tôi đã dùng các mẫu nhân vật cùng khung có Bà Tư và Vy.
 exec
-/bin/zsh -lc 'cp /Users/nghialt1/.codex/generated_images/01a27b09-602b-7e43-8091-cf3e1b604f3c/exec-15cbf178-05d8-40f4-8db2-8001564799db.png tools/ve-anh/ref/bia.png' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp ~/.codex/generated_images/01a27b09-602b-7e43-8091-cf3e1b604f3c/exec-15cbf178-05d8-40f4-8db2-8001564799db.png tools/ve-anh/ref/bia.png' in ~/bong-toon
  succeeded in 0ms:
 codex
 Đã lưu:
 
-- [characters/loc/portrait.png](/Users/nghialt1/bong-toon/characters/loc/portrait.png)
-- [tools/ve-anh/ref/bia.png](/Users/nghialt1/bong-toon/tools/ve-anh/ref/bia.png)
+- [characters/loc/portrait.png](characters/loc/portrait.png)
+- [tools/ve-anh/ref/bia.png](tools/ve-anh/ref/bia.png)
 tokens used
 39,209
 Đã lưu:
 
-- [characters/loc/portrait.png](/Users/nghialt1/bong-toon/characters/loc/portrait.png)
-- [tools/ve-anh/ref/bia.png](/Users/nghialt1/bong-toon/tools/ve-anh/ref/bia.png)
+- [characters/loc/portrait.png](characters/loc/portrait.png)
+- [tools/ve-anh/ref/bia.png](tools/ve-anh/ref/bia.png)
 XONG

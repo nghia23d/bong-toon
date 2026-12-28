@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+workdir: logs/cham-muoi-ngay-huu-thu
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -15,25 +15,25 @@ Bạn là biên tập viên webtoon tiếng Việt khó tính. Đọc thoai.txt:
 codex
 Tôi sẽ đối chiếu lời thoại với hồ sơ nhân vật và thuật ngữ, rồi chọn tối đa 15 chỗ cần sửa nhất.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat docs/README.md' in logs/cham-muoi-ngay-huu-thu
  exited 1 in 0ms:
 cat: docs/README.md: No such file or directory
 
 exec
-/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
-/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+logs/cham-muoi-ngay-huu-thu
 muoi-ngay-huu-thu.md
 thoai.txt
 
 exec
-/bin/zsh -lc 'cat thoai.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat thoai.txt' in logs/cham-muoi-ngay-huu-thu
 exec
-/bin/zsh -lc 'cat muoi-ngay-huu-thu.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat muoi-ngay-huu-thu.md' in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+workdir: logs/cham-muoi-ngay-huu-thu
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -48,14 +48,14 @@ Bạn là biên tập viên webtoon tiếng Việt khó tính. Đọc thoai.txt:
 codex
 Tôi sẽ đối chiếu lời thoại với hồ sơ nhân vật và thuật ngữ, rồi chọn tối đa 15 chỗ cần sửa nhất.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat docs/README.md' in logs/cham-muoi-ngay-huu-thu
  exited 1 in 0ms:
 cat: docs/README.md: No such file or directory
 
 exec
-/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
-/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+logs/cham-muoi-ngay-huu-thu
 muoi-ngay-huu-thu.md
 thoai.txt
 
@@ -146,13 +146,13 @@ Tự chấm thường cao hơn thật khoảng 1 điểm.
 - Bỏ `draft` khi có tranh chương 1.
 
 exec
-/bin/zsh -lc 'wc -l thoai.txt && ls -lh thoai.txt && head -40 thoai.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'wc -l thoai.txt && ls -lh thoai.txt && head -40 thoai.txt' in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
      147 thoai.txt
--rw-r--r--@ 1 nghialt1  staff    12K Dec 16 13:09 thoai.txt
+-rw-r--r--@ 1 toi  staff    12K Dec 16 13:09 thoai.txt
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+workdir: logs/cham-muoi-ngay-huu-thu
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -167,71 +167,71 @@ Bạn là biên tập viên webtoon tiếng Việt khó tính. Đọc thoai.txt:
 codex
 Tôi sẽ đối chiếu lời thoại với hồ sơ nhân vật và thuật ngữ, rồi chọn tối đa 15 chỗ cần sửa nhất.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat docs/README.md' in logs/cham-muoi-ngay-huu-thu
  exited 1 in 0ms:
 cat: docs/README.md: No such file or directory
 
 exec
-/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
-/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+logs/cham-muoi-ngay-huu-thu
 muoi-ngay-huu-thu.md
 thoai.txt
 
 exec
-/bin/zsh -lc 'cat thoai.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat thoai.txt' in logs/cham-muoi-ngay-huu-thu
 exec
-/bin/zsh -lc 'cat muoi-ngay-huu-thu.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat muoi-ngay-huu-thu.md' in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+workdir: logs/cham-muoi-ngay-huu-thu
 model: gpt-6.1-terra
 provider: openai
 approval: never
 sandbox: read-only
 
 exec
-/bin/zsh -lc "rg --files /Users/nghialt1/bong-toon -g 'script.json' -g 'thoai.txt' -g 'README.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc "rg --files ~/bong-toon -g 'script.json' -g 'thoai.txt' -g 'README.md'" in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
-/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/thoai.txt
-/Users/nghialt1/bong-toon/README.md
-/Users/nghialt1/bong-toon/chapters/ch07/script.json
-/Users/nghialt1/bong-toon/docs/README.md
-/Users/nghialt1/bong-toon/worker/README.md
-/Users/nghialt1/bong-toon/chapters/ch10/script.json
-/Users/nghialt1/bong-toon/chapters/ch06/script.json
-/Users/nghialt1/bong-toon/docs/the-loai/README.md
-/Users/nghialt1/bong-toon/chapters/ch09/script.json
-/Users/nghialt1/bong-toon/chapters/ch08/script.json
-/Users/nghialt1/bong-toon/chapters/ch04/script.json
-/Users/nghialt1/bong-toon/chapters/ch05/script.json
-/Users/nghialt1/bong-toon/chapters/ch03/script.json
-/Users/nghialt1/bong-toon/chapters/ch01/script.json
-/Users/nghialt1/bong-toon/chapters/ch02/script.json
-/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch01/script.json
-/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch10/script.json
-/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch02/script.json
-/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch05/script.json
-/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch04/script.json
-/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch03/script.json
-/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch07/script.json
-/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch09/script.json
-/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch08/script.json
-/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch06/script.json
-/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch01/script.json
-/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/script.json
-/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch04/script.json
-/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch05/script.json
-/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch06/script.json
-/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch03/script.json
-/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch07/script.json
-/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/script.json
-/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/script.json
-/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch02/script.json
+logs/cham-muoi-ngay-huu-thu/thoai.txt
+README.md
+chapters/ch07/script.json
+docs/README.md
+worker/README.md
+chapters/ch10/script.json
+chapters/ch06/script.json
+docs/the-loai/README.md
+chapters/ch09/script.json
+chapters/ch08/script.json
+chapters/ch04/script.json
+chapters/ch05/script.json
+chapters/ch03/script.json
+chapters/ch01/script.json
+chapters/ch02/script.json
+truyen/huong-cuoi/chapters/ch01/script.json
+truyen/huong-cuoi/chapters/ch10/script.json
+truyen/huong-cuoi/chapters/ch02/script.json
+truyen/huong-cuoi/chapters/ch05/script.json
+truyen/huong-cuoi/chapters/ch04/script.json
+truyen/huong-cuoi/chapters/ch03/script.json
+truyen/huong-cuoi/chapters/ch07/script.json
+truyen/huong-cuoi/chapters/ch09/script.json
+truyen/huong-cuoi/chapters/ch08/script.json
+truyen/huong-cuoi/chapters/ch06/script.json
+truyen/muoi-ngay-huu-thu/chapters/ch01/script.json
+truyen/muoi-ngay-huu-thu/chapters/ch10/script.json
+truyen/muoi-ngay-huu-thu/chapters/ch04/script.json
+truyen/muoi-ngay-huu-thu/chapters/ch05/script.json
+truyen/muoi-ngay-huu-thu/chapters/ch06/script.json
+truyen/muoi-ngay-huu-thu/chapters/ch03/script.json
+truyen/muoi-ngay-huu-thu/chapters/ch07/script.json
+truyen/muoi-ngay-huu-thu/chapters/ch09/script.json
+truyen/muoi-ngay-huu-thu/chapters/ch08/script.json
+truyen/muoi-ngay-huu-thu/chapters/ch02/script.json
 
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -299,7 +299,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/5-cham-diem.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/5-cham-diem.md' in ~/bong-toon
  succeeded in 0ms:
 # 5. Chấm điểm và vòng sửa
 
@@ -358,7 +358,7 @@ Bạn là người đọc lần đầu, không biết gì về truyện. Đọc 
 Ghi điểm từng vòng vào thẻ truyện `docs/truyen/<slug>.md`.
 
 exec
-/bin/zsh -lc 'cat truyen/muoi-ngay-huu-thu/chapters/ch*/script.json' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat truyen/muoi-ngay-huu-thu/chapters/ch*/script.json' in ~/bong-toon
  succeeded in 0ms:
 {
  "n": 1,
@@ -9324,7 +9324,7 @@ exec
 for f in sorted(glob.glob(\"truyen/muoi-ngay-huu-thu/chapters/ch*/script.json\")):
  d=json.load(open(f)); print(\"===\",d[\"n\"],d[\"title\"])
  for i,p in enumerate(d[\"panels\"],1):
-  if p[\"dialogue\"]: print(\"[{}.{}]\".format(d[\"n\"],i),\" | \".join(x[\"who\"]+\"/\"+x[\"type\"]+\": \"+x[\"text\"] for x in p[\"dialogue\"]))'" in /Users/nghialt1/bong-toon
+  if p[\"dialogue\"]: print(\"[{}.{}]\".format(d[\"n\"],i),\" | \".join(x[\"who\"]+\"/\"+x[\"type\"]+\": \"+x[\"text\"] for x in p[\"dialogue\"]))'" in ~/bong-toon
  succeeded in 0ms:
 python3: warning: confstr() failed with code 5: couldn't get path of DARWIN_USER_TEMP_DIR; using /tmp instead
 python3: error: couldn't create cache file '/tmp/xcrun_db-jfyx0XqV' (errno=Operation not permitted)

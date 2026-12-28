@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -60,7 +60,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch05/out/ and stop.
 codex
 Tôi sẽ dùng kỹ năng imagegen để vẽ lần lượt hai ảnh đôi, tự kiểm tra từng ảnh trước khi lưu và ghi tiến độ.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -382,10 +382,10 @@ If installation is not possible in this environment, tell the user which depende
 codex
 Ảnh đôi đầu đã được tạo; tôi đang kiểm tra chi tiết tay, phụ kiện và bố cục trước khi lưu.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27e8f-13eb-7d30-9103-69f63209aab7/exec-66fd88a7-36a1-4bc2-83b3-c3e8e001955d.png truyen/huong-cuoi/chapters/ch05/out/_doi-05c-08b.png && printf '05 ok\\n08 ok\\n' >> truyen/huong-cuoi/chapters/ch05/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27e8f-13eb-7d30-9103-69f63209aab7/exec-66fd88a7-36a1-4bc2-83b3-c3e8e001955d.png truyen/huong-cuoi/chapters/ch05/out/_doi-05c-08b.png && printf '05 ok\\n08 ok\\n' >> truyen/huong-cuoi/chapters/ch05/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27e8f-13eb-7d30-9103-69f63209aab7/exec-785ce8a5-cf08-4490-9615-20e413378bad.png truyen/huong-cuoi/chapters/ch05/out/_doi-13b-20c.png && printf '13 ok\\n20 ok\\n' >> truyen/huong-cuoi/chapters/ch05/out/done.txt && ls -1 truyen/huong-cuoi/chapters/ch05/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27e8f-13eb-7d30-9103-69f63209aab7/exec-785ce8a5-cf08-4490-9615-20e413378bad.png truyen/huong-cuoi/chapters/ch05/out/_doi-13b-20c.png && printf '13 ok\\n20 ok\\n' >> truyen/huong-cuoi/chapters/ch05/out/done.txt && ls -1 truyen/huong-cuoi/chapters/ch05/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -419,8 +419,8 @@ done.txt
 codex
 Đã lưu hai ảnh đôi bằng công cụ tạo ảnh tích hợp và ghi tiến độ vào `done.txt`:
 
-- [_doi-05c-08b.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch05/out/_doi-05c-08b.png)
-- [_doi-13b-20c.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch05/out/_doi-13b-20c.png)
+- [_doi-05c-08b.png](truyen/huong-cuoi/chapters/ch05/out/_doi-05c-08b.png)
+- [_doi-13b-20c.png](truyen/huong-cuoi/chapters/ch05/out/_doi-13b-20c.png)
 
 Danh sách `truyen/huong-cuoi/chapters/ch05/out/`:
 
@@ -435,8 +435,8 @@ tokens used
 24,956
 Đã lưu hai ảnh đôi bằng công cụ tạo ảnh tích hợp và ghi tiến độ vào `done.txt`:
 
-- [_doi-05c-08b.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch05/out/_doi-05c-08b.png)
-- [_doi-13b-20c.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch05/out/_doi-13b-20c.png)
+- [_doi-05c-08b.png](truyen/huong-cuoi/chapters/ch05/out/_doi-05c-08b.png)
+- [_doi-13b-20c.png](truyen/huong-cuoi/chapters/ch05/out/_doi-13b-20c.png)
 
 Danh sách `truyen/huong-cuoi/chapters/ch05/out/`:
 

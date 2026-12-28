@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -52,7 +52,7 @@ Expression and action: TIN sits at the far LEFT end of the bench and fans himsel
 Lighting: follow the mood. Scene tint over everything: warm honey-gold lamp light, blue evening behind the glass garden door.
 Background: honey-coloured plank walls, a low warm hanging lamp, blue evening behind the glass garden door, softly blurred.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THE TUNING LEVER is a piano tuning lever about 28 cm long: a smooth pear-shaped dark walnut handle, a straight polished steel shaft and a short steel socket head set at a right angle at the tip. It lives in a rolled tool case of cream canvas tied with a dark red cord, together with a long strip of bright-red felt, two grey rubber wedges and one slim screwdriver. Must show: pear-shaped dark walnut handle; straight steel shaft with a short right-angled socket head; cream canvas tool roll with dark red cord; strip of bright-red felt. THE APOLOGY CARD is a fresh clean cream-white card, postcard size (10 x 15 cm), square corners, not yellowed. FRONT: three or four centred rows of tiny violet typed dashes, in every row one or two dashes are RED and sit slightly below the line, exactly like the old cards. BACK: blank; when TIN reads it aloud the blank back faces the listener. Must show: fresh cream-white postcard-size card; rows of tiny violet dashes with one or two red dashes sunk below the line; blank back.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/tin/patched.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/khoalendan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/themoi.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/nha-tin.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, truyen/thue-anh-xin-loi-em/characters/tin/patched.png, truyen/thue-anh-xin-loi-em/props/khoalendan.png, truyen/thue-anh-xin-loi-em/props/themoi.png, truyen/thue-anh-xin-loi-em/places/nha-tin.png
 
 ### TWO PANELS → truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-22-23.png
 LEFT half = Panel 21 · MOOD A
@@ -68,7 +68,7 @@ Characters: mid-ground: TIN is a MAN, 29, tall, about 183 cm, lean and long-legg
 Expression and action: TIN is already walking backwards to the kitchen with one thumb pointing over his shoulder, his RIGHT inky hand hidden behind his back.
 Lighting: follow the mood. Scene tint over everything: warm honey-gold lamp light, blue evening behind the glass garden door.
 Background: honey-coloured plank walls, a low warm hanging lamp, blue evening behind the glass garden door, softly blurred.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/tin/patched.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/nha-tin.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/style/anchor-A.png
+Refs: truyen/thue-anh-xin-loi-em/characters/tin/patched.png, truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, truyen/thue-anh-xin-loi-em/places/nha-tin.png, truyen/thue-anh-xin-loi-em/style/anchor-A.png
 
 ### TWO PANELS → truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-24-24b.png
 LEFT half = Panel 23 · MOOD A
@@ -86,7 +86,7 @@ Expression and action: in the LEFT foreground, large and sharp, DIEU in half bac
 Lighting: follow the mood. Scene tint over everything: warm honey-gold lamp light, blue evening behind the glass garden door.
 Background: honey-coloured plank walls, a low warm hanging lamp, blue evening behind the glass garden door, softly blurred.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THE MOTHER'S PIANO is an old upright piano, warm walnut-brown wood with a soft satin finish, plain square case, turned front legs, a folding lid over slightly ivory-yellow keys, a flat top, three brass pedals (the RIGHT one sticks) and one flat removable wooden panel below the keyboard. No maker's name. Must show: walnut-brown upright piano; ivory-yellow keys; three brass pedals; removable lower front panel.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/tin/patched.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/dieu/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/danma.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/nha-tin.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, truyen/thue-anh-xin-loi-em/characters/tin/patched.png, truyen/thue-anh-xin-loi-em/characters/dieu/default.png, truyen/thue-anh-xin-loi-em/props/danma.png, truyen/thue-anh-xin-loi-em/places/nha-tin.png
 
 When all panels are saved, list truyen/thue-anh-xin-loi-em/chapters/ch04/out/ and stop.
 
@@ -97,16 +97,16 @@ Ba ảnh đang được tạo; tôi sẽ lưu và ghi trạng thái khi công c�
 codex
 Công cụ tạo ảnh vẫn đang xử lý cả ba yêu cầu.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a687-d378-7503-aafb-a3d9c2a70a5b/exec-4a32f49a-730f-4fcb-8007-008417e5ccca.png' '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-20-21.png' && printf '%s ok\\n' '20-21' >> '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a687-d378-7503-aafb-a3d9c2a70a5b/exec-4a32f49a-730f-4fcb-8007-008417e5ccca.png' 'truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-20-21.png' && printf '%s ok\\n' '20-21' >> 'truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a687-d378-7503-aafb-a3d9c2a70a5b/exec-69e5042d-147e-4f9c-a26d-95d2a2fb66cf.png' '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-22-23.png' && printf '%s ok\\n' '22-23' >> '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a687-d378-7503-aafb-a3d9c2a70a5b/exec-69e5042d-147e-4f9c-a26d-95d2a2fb66cf.png' 'truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-22-23.png' && printf '%s ok\\n' '22-23' >> 'truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a687-d378-7503-aafb-a3d9c2a70a5b/exec-08cfc4bd-0276-4447-b0b2-9bd5b13816b6.png' '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-24-24b.png' && printf '%s ok\\n' '24-24b' >> '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a687-d378-7503-aafb-a3d9c2a70a5b/exec-08cfc4bd-0276-4447-b0b2-9bd5b13816b6.png' 'truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-24-24b.png' && printf '%s ok\\n' '24-24b' >> 'truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "ls '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "ls 'truyen/thue-anh-xin-loi-em/chapters/ch04/out/'" in ~/bong-toon
  succeeded in 0ms:
 01.png
 03.png
@@ -136,13 +136,13 @@ done.txt
 codex
 Đã lưu ba ảnh đôi và ghi trạng thái vào `done.txt`:
 
-- [_doi-20-21.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-20-21.png)
-- [_doi-22-23.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-22-23.png)
-- [_doi-24-24b.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-24-24b.png)
+- [_doi-20-21.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-20-21.png)
+- [_doi-22-23.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-22-23.png)
+- [_doi-24-24b.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-24-24b.png)
 tokens used
 15,464
 Đã lưu ba ảnh đôi và ghi trạng thái vào `done.txt`:
 
-- [_doi-20-21.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-20-21.png)
-- [_doi-22-23.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-22-23.png)
-- [_doi-24-24b.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-24-24b.png)
+- [_doi-20-21.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-20-21.png)
+- [_doi-22-23.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-22-23.png)
+- [_doi-24-24b.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-24-24b.png)

@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -27,30 +27,30 @@ I’ll generate the three location references together, inspect each at reduced 
 codex
 The three references are generated. I’m saving the inspected images to their requested locations now.
 exec
-/bin/zsh -lc 'ls -lt /Users/nghialt1/.codex/generated_images/01a27fe6-6212-7040-86ba-fca57ff0a7e6' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls -lt ~/.codex/generated_images/01a27fe6-6212-7040-86ba-fca57ff0a7e6' in ~/bong-toon
  succeeded in 0ms:
 total 16960
--rw-r--r--@ 1 nghialt1  staff  3181697 Dec 17 00:31 exec-5812c60d-9064-4f1a-b9a0-f6380bea45e9.png
--rw-r--r--@ 1 nghialt1  staff  2736747 Dec 17 00:30 exec-319ce9e4-bece-4c22-900b-71853b9f7928.png
--rw-r--r--@ 1 nghialt1  staff  2758131 Dec 17 00:29 exec-78028e77-6535-4cf6-a0a5-70340e0ad2ff.png
+-rw-r--r--@ 1 toi  staff  3181697 Dec 17 00:31 exec-5812c60d-9064-4f1a-b9a0-f6380bea45e9.png
+-rw-r--r--@ 1 toi  staff  2736747 Dec 17 00:30 exec-319ce9e4-bece-4c22-900b-71853b9f7928.png
+-rw-r--r--@ 1 toi  staff  2758131 Dec 17 00:29 exec-78028e77-6535-4cf6-a0a5-70340e0ad2ff.png
 
 2026-12-16T17:31:53.243458Z ERROR codex_core::tools::router: error=view_image.detail only supports `high` or `original`; omit `detail` for default high resized behavior, got `low`
 exec
 /bin/zsh -lc 'mkdir -p truyen/muoi-ngay-huu-thu/places
-cp /Users/nghialt1/.codex/generated_images/01a27fe6-6212-7040-86ba-fca57ff0a7e6/exec-319ce9e4-bece-4c22-900b-71853b9f7928.png truyen/muoi-ngay-huu-thu/places/sanh-tiec.png
-cp /Users/nghialt1/.codex/generated_images/01a27fe6-6212-7040-86ba-fca57ff0a7e6/exec-78028e77-6535-4cf6-a0a5-70340e0ad2ff.png truyen/muoi-ngay-huu-thu/places/tay-vien.png
-cp /Users/nghialt1/.codex/generated_images/01a27fe6-6212-7040-86ba-fca57ff0a7e6/exec-5812c60d-9064-4f1a-b9a0-f6380bea45e9.png truyen/muoi-ngay-huu-thu/places/le-vien.png' in /Users/nghialt1/bong-toon
+cp ~/.codex/generated_images/01a27fe6-6212-7040-86ba-fca57ff0a7e6/exec-319ce9e4-bece-4c22-900b-71853b9f7928.png truyen/muoi-ngay-huu-thu/places/sanh-tiec.png
+cp ~/.codex/generated_images/01a27fe6-6212-7040-86ba-fca57ff0a7e6/exec-78028e77-6535-4cf6-a0a5-70340e0ad2ff.png truyen/muoi-ngay-huu-thu/places/tay-vien.png
+cp ~/.codex/generated_images/01a27fe6-6212-7040-86ba-fca57ff0a7e6/exec-5812c60d-9064-4f1a-b9a0-f6380bea45e9.png truyen/muoi-ngay-huu-thu/places/le-vien.png' in ~/bong-toon
  succeeded in 0ms:
 codex
 Saved the three location references:
 
-- [Sảnh tiệc](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/sanh-tiec.png)
-- [Tây viện](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/tay-vien.png)
-- [Lê viện](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/le-vien.png)
+- [Sảnh tiệc](truyen/muoi-ngay-huu-thu/places/sanh-tiec.png)
+- [Tây viện](truyen/muoi-ngay-huu-thu/places/tay-vien.png)
+- [Lê viện](truyen/muoi-ngay-huu-thu/places/le-vien.png)
 tokens used
 39,871
 Saved the three location references:
 
-- [Sảnh tiệc](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/sanh-tiec.png)
-- [Tây viện](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/tay-vien.png)
-- [Lê viện](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/le-vien.png)
+- [Sảnh tiệc](truyen/muoi-ngay-huu-thu/places/sanh-tiec.png)
+- [Tây viện](truyen/muoi-ngay-huu-thu/places/tay-vien.png)
+- [Lê viện](truyen/muoi-ngay-huu-thu/places/le-vien.png)

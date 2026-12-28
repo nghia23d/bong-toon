@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -47,7 +47,7 @@ Characters: mid-ground: THOI VAN HAC is a MAN, 32, a court painting appraiser. T
 Expression and action: THOI hurries in through the courtyard gate with a lantern and a folded paper, coughing into his handkerchief; TIEN stops short.
 Lighting: follow the mood. Scene tint over everything: pale moonlight blue with white pear blossoms.
 Background: a stone-paved inner courtyard with one old white-blossoming pear tree in the middle, a low stone bench under it, grey tiled roofs and a covered walkway around it.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/le-vien.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/places/le-vien.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-21-22.png
 LEFT half = Panel 22 · MOOD A
@@ -64,7 +64,7 @@ Expression and action: a narrow yellowish pawn ticket with illegible brush strok
 Lighting: follow the mood. Scene tint over everything: lantern light.
 Background: blurred lantern.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): PAWN TICKET is a narrow yellowish strip of paper, about a hand's length and two fingers wide, with illegible brush strokes and a square red seal impression at the bottom; the seal blurs and bleeds pink in water. Must show: narrow yellowish paper strip; square red seal at bottom; illegible brush strokes.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/giaycamdo.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/le-vien.png
+Refs: truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/props/giaycamdo.png, truyen/muoi-ngay-huu-thu/places/le-vien.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch05/out/ and stop.
 
@@ -77,13 +77,13 @@ Công cụ tạo ảnh vẫn đang xử lý cả hai ảnh.
 codex
 Tôi vẫn đang chờ công cụ trả kết quả để hoàn tất việc lưu.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2845c-7640-76f2-a03e-ad8e7e72a6e8/exec-16b12b82-acf6-4920-8f7d-4465945d4052.png\" \"/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-19-20.png\" && printf '20 ok\\n21 ok\\n' >> \"/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch05/out/done.txt\"" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2845c-7640-76f2-a03e-ad8e7e72a6e8/exec-16b12b82-acf6-4920-8f7d-4465945d4052.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-19-20.png\" && printf '20 ok\\n21 ok\\n' >> \"truyen/muoi-ngay-huu-thu/chapters/ch05/out/done.txt\"" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2845c-7640-76f2-a03e-ad8e7e72a6e8/exec-28dcbe7a-5ca4-4882-bebc-ab62bb0e7c93.png\" \"/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-21-22.png\" && printf '22 ok\\n23 ok\\n' >> \"/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch05/out/done.txt\"" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2845c-7640-76f2-a03e-ad8e7e72a6e8/exec-28dcbe7a-5ca4-4882-bebc-ab62bb0e7c93.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch05/out/_doi-21-22.png\" && printf '22 ok\\n23 ok\\n' >> \"truyen/muoi-ngay-huu-thu/chapters/ch05/out/done.txt\"" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls "/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch05/out/"' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls "truyen/muoi-ngay-huu-thu/chapters/ch05/out/"' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png

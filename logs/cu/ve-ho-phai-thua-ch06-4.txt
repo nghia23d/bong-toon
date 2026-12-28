@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -40,17 +40,17 @@ Characters: mid-ground: LOC is a MAN, a palace eunuch in his fifties: plump, bea
 Expression and action: LOC, the plump beardless eunuch in a dark blue tunic with long sleeves, black turban's soft round face, smiling.
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/loc/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/loc/default.png, truyen/ho-phai-thua/places/ho-vien.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch06/out/ and stop.
 
 codex
 Tôi sẽ tạo panel 24 theo đúng prompt và ảnh tham chiếu, lưu kết quả rồi liệt kê thư mục đầu ra.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a28351-6da2-7e03-85d7-cd3a25e41ec3/exec-ac0379c9-cf6e-400d-a61d-55f7ffcc7f93.png" "truyen/ho-phai-thua/chapters/ch06/out/24.png" && echo "24 ok" >> truyen/ho-phai-thua/chapters/ch06/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a28351-6da2-7e03-85d7-cd3a25e41ec3/exec-ac0379c9-cf6e-400d-a61d-55f7ffcc7f93.png" "truyen/ho-phai-thua/chapters/ch06/out/24.png" && echo "24 ok" >> truyen/ho-phai-thua/chapters/ch06/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch06/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch06/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -78,11 +78,11 @@ exec
 done.txt
 
 codex
-Đã lưu panel 24 tại [24.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch06/out/24.png) và ghi `24 ok` vào [done.txt](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch06/out/done.txt).
+Đã lưu panel 24 tại [24.png](truyen/ho-phai-thua/chapters/ch06/out/24.png) và ghi `24 ok` vào [done.txt](truyen/ho-phai-thua/chapters/ch06/out/done.txt).
 
 Thư mục đầu ra hiện có: `01.png`, `02.png`, `03b.png`, `04.png`, `05.png`, `06b.png`, `07.png`, `08.png`, `10.png`, `11b.png`, `12.png`, `13.png`, `14.png`, `15b.png`, `16.png`, `17.png`, `18b.png`, `19.png`, `20.png`, `21.png`, `22.png`, `23.png`, `24.png` và `done.txt`.
 tokens used
 5,254
-Đã lưu panel 24 tại [24.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch06/out/24.png) và ghi `24 ok` vào [done.txt](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch06/out/done.txt).
+Đã lưu panel 24 tại [24.png](truyen/ho-phai-thua/chapters/ch06/out/24.png) và ghi `24 ok` vào [done.txt](truyen/ho-phai-thua/chapters/ch06/out/done.txt).
 
 Thư mục đầu ra hiện có: `01.png`, `02.png`, `03b.png`, `04.png`, `05.png`, `06b.png`, `07.png`, `08.png`, `10.png`, `11b.png`, `12.png`, `13.png`, `14.png`, `15b.png`, `16.png`, `17.png`, `18b.png`, `19.png`, `20.png`, `21.png`, `22.png`, `23.png`, `24.png` và `done.txt`.

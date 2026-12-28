@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -51,17 +51,17 @@ Expression and action: NGAN runs down the steep cobbled lane toward us, her open
 Lighting: follow the mood. Scene tint over everything: cold clear late sun, pale gold, low from the RIGHT.
 Background: a steep narrow cobbled hill lane in cold late sun: low stone retaining walls, a bank of dry brown leafless winter shrubs along the LEFT side, tall dark pines on the RIGHT side, one wooden electric pole; at the upper end the small sky-blue gate with its RIGHT leaf open in an ochre-yellow wall; red and brown tiled roofs of a highland town in the valley.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THE APOLOGY CARD is a fresh clean cream-white card, postcard size (10 x 15 cm), square corners, not yellowed. FRONT: three or four centred rows of tiny violet typed dashes, in every row one or two dashes are RED and sit slightly below the line, exactly like the old cards. BACK: blank; when TIN reads it aloud the blank back faces the listener. Must show: fresh cream-white postcard-size card; rows of tiny violet dashes with one or two red dashes sunk below the line; blank back.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/apron.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/nha-ngan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/okhoa.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/tolich.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/apron.png, truyen/thue-anh-xin-loi-em/characters/ngan/default.png, truyen/thue-anh-xin-loi-em/places/nha-ngan.png, truyen/thue-anh-xin-loi-em/props/okhoa.png, truyen/thue-anh-xin-loi-em/props/tolich.png
 
 When all panels are saved, list truyen/thue-anh-xin-loi-em/chapters/ch07/out/ and stop.
 
 codex
 Tôi sẽ tạo ảnh đôi cho hai khung, lưu vào đúng đường dẫn và ghi nhận hoàn tất.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2a7b3-e83d-7261-85b5-34391a73ae08/exec-fe5228e6-7fa5-4a2e-b983-0b1fff74f771.png" "truyen/thue-anh-xin-loi-em/chapters/ch07/out/_doi-16-23.png" && echo "16-23 ok" >> truyen/thue-anh-xin-loi-em/chapters/ch07/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2a7b3-e83d-7261-85b5-34391a73ae08/exec-fe5228e6-7fa5-4a2e-b983-0b1fff74f771.png" "truyen/thue-anh-xin-loi-em/chapters/ch07/out/_doi-16-23.png" && echo "16-23 ok" >> truyen/thue-anh-xin-loi-em/chapters/ch07/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/thue-anh-xin-loi-em/chapters/ch07/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/thue-anh-xin-loi-em/chapters/ch07/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -93,7 +93,7 @@ _doi-16-23.png
 done.txt
 
 codex
-Đã lưu ảnh đôi cho khung 16 và 23 tại [_doi-16-23.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch07/out/_doi-16-23.png) và ghi hoàn tất vào `done.txt`.
+Đã lưu ảnh đôi cho khung 16 và 23 tại [_doi-16-23.png](truyen/thue-anh-xin-loi-em/chapters/ch07/out/_doi-16-23.png) và ghi hoàn tất vào `done.txt`.
 tokens used
 9,713
-Đã lưu ảnh đôi cho khung 16 và 23 tại [_doi-16-23.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch07/out/_doi-16-23.png) và ghi hoàn tất vào `done.txt`.
+Đã lưu ảnh đôi cho khung 16 và 23 tại [_doi-16-23.png](truyen/thue-anh-xin-loi-em/chapters/ch07/out/_doi-16-23.png) và ghi hoàn tất vào `done.txt`.

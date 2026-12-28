@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -53,7 +53,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch01/out/ and stop.
 codex
 Tôi sẽ dùng kỹ năng imagegen để vẽ hai ảnh theo các khung và ảnh mẫu đã cung cấp, rồi tự kiểm tra trước khi lưu.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -375,11 +375,11 @@ If installation is not possible in this environment, tell the user which depende
 codex
 Lượt tạo ảnh đầu tiên không trả về tệp hoặc bản xem trước, nên tôi sẽ tiếp tục với khung còn lại và kiểm tra kết quả trả về.
 exec
-/bin/zsh -lc 'ls -lt /Users/nghialt1/.codex/generated_images/01a27e94-86ae-7c20-aee4-63390535fe48' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls -lt ~/.codex/generated_images/01a27e94-86ae-7c20-aee4-63390535fe48' in ~/bong-toon
  succeeded in 0ms:
 total 7272
--rw-r--r--@ 1 nghialt1  staff  1906704 Dec 16 18:23 exec-f85365bb-a299-4eff-9021-6fdde2c3d718.png
--rw-r--r--@ 1 nghialt1  staff  1810439 Dec 16 18:21 exec-8a2b3212-7685-4340-acfe-4a7b533402e6.png
+-rw-r--r--@ 1 toi  staff  1906704 Dec 16 18:23 exec-f85365bb-a299-4eff-9021-6fdde2c3d718.png
+-rw-r--r--@ 1 toi  staff  1810439 Dec 16 18:21 exec-8a2b3212-7685-4340-acfe-4a7b533402e6.png
 
 codex
 Ảnh đã được tạo; tôi thấy khung đôi để lộ mặt lưng điện thoại thay vì màn hình. Tôi sẽ vẽ lại khung này với yêu cầu màn hình hướng ra người xem.

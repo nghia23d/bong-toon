@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v2
+workdir: logs/cham-muoi-ngay-huu-thu/v2
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -15,20 +15,20 @@ Bạn là biên tập viên webtoon tiếng Việt khó tính. Đọc kichban.tx
 codex
 Tôi sẽ đọc chỉ dẫn dự án và các nguồn đối chiếu, rồi chấm lại toàn bộ thoại theo đúng tiêu chí bạn nêu.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v2
+/bin/zsh -lc 'cat docs/README.md' in logs/cham-muoi-ngay-huu-thu/v2
  exited 1 in 0ms:
 cat: docs/README.md: No such file or directory
 
 exec
-/bin/zsh -lc "pwd; rg --files -g 'kichban.txt' -g 'muoi-ngay-huu-thu.md' -g 'gio-nguoc.txt' -g 'README.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v2
+/bin/zsh -lc "pwd; rg --files -g 'kichban.txt' -g 'muoi-ngay-huu-thu.md' -g 'gio-nguoc.txt' -g 'README.md'" in logs/cham-muoi-ngay-huu-thu/v2
  succeeded in 0ms:
-/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v2
+logs/cham-muoi-ngay-huu-thu/v2
 gio-nguoc.txt
 muoi-ngay-huu-thu.md
 kichban.txt
 
 exec
-/bin/zsh -lc 'wc -l kichban.txt muoi-ngay-huu-thu.md gio-nguoc.txt; cat muoi-ngay-huu-thu.md; cat kichban.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v2
+/bin/zsh -lc 'wc -l kichban.txt muoi-ngay-huu-thu.md gio-nguoc.txt; cat muoi-ngay-huu-thu.md; cat kichban.txt' in logs/cham-muoi-ngay-huu-thu/v2
  succeeded in 0ms:
      579 kichban.txt
       85 muoi-ngay-huu-thu.md
@@ -700,7 +700,7 @@ Tự chấm thường cao hơn thật khoảng 1 điểm.
 [10.25] (reuse crop of ch10-p24: the palace letter with its yellow silk seal, close)
   thuongcung/narr: “Cha con dặn ta: trong cung còn một bức ông bồi. Chỉ con gái ông được bóc.”
 exec
-/bin/zsh -lc "sed -n '150,350p' kichban.txt" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v2
+/bin/zsh -lc "sed -n '150,350p' kichban.txt" in logs/cham-muoi-ngay-huu-thu/v2
  succeeded in 0ms:
   tien/say: Cha thiếp bồi nó mười lăm năm trước, giấu một mảnh giấy ở lớp trong cùng.
   tien/say: Cha dặn: ai bảo tranh giả, cứ bóc ra.
@@ -905,7 +905,7 @@ exec
 [7.7] (TIEN lifts the lid of the celadon bowl; sweet steam from a steamed pear in clear syrup cur)
 
 exec
-/bin/zsh -lc 'cat gio-nguoc.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v2
+/bin/zsh -lc 'cat gio-nguoc.txt' in logs/cham-muoi-ngay-huu-thu/v2
  succeeded in 0ms:
 === CH 1 Ngày gió tắt
 [1.1] (the pagoda city across cloud-piercing peaks at dawn, pale glowing wind streams flowing bet)

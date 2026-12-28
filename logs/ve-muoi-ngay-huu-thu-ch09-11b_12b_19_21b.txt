@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -49,7 +49,7 @@ Characters: mid-ground: THOI VAN HAC is a MAN, 32, a court painting appraiser. T
 Expression and action: THOI walks past TIEN toward the door with the scroll, his fur stole brushing her shoulder; she does not move (the brown water stain visible on the rolled edge of its border) FIX: HAC carries the fake scroll (pale blue border, brown stain at the edge) tucked under his arm as he passes; TIEN's hands are empty..
 Lighting: follow the mood. Scene tint over everything: deep night blue with one orange lantern.
 Background: a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/dem.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/huuthu.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/thu-phong.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/dem.png, truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/props/huuthu.png, truyen/muoi-ngay-huu-thu/places/thu-phong.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-19-21b.png
 LEFT half = Panel 17 · MOOD C
@@ -66,7 +66,7 @@ Expression and action: TIEN draws the thick cream outer sheet of the divorce let
 Lighting: follow the mood. Scene tint over everything: first grey-blue light of dawn.
 Background: a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): DIVORCE LETTER is a stiff cream-coloured paper sheet, palm-sized folds when creased, covered in illegible brush strokes with a square red seal impression in its corner. It is two layers: a thick cream outer sheet carrying the red seal, and a thin translucent inner layer peeled from it; it is often crumpled and smoothed flat, and ends torn in two halves. Must show: cream paper with crumpled creases; square red seal impression in corner; thick outer sheet plus thin translucent inner layer; illegible brush strokes.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/dem.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/huuthu.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/thu-phong.png
+Refs: truyen/muoi-ngay-huu-thu/characters/dien/default.png, truyen/muoi-ngay-huu-thu/characters/tien/dem.png, truyen/muoi-ngay-huu-thu/props/huuthu.png, truyen/muoi-ngay-huu-thu/places/thu-phong.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch09/out/ and stop.
 
@@ -75,48 +75,48 @@ Tôi sẽ tạo hai ảnh đôi theo đúng các ảnh tham chiếu và lưu k�
 codex
 Hai ảnh đang được tạo; tôi sẽ lưu và ghi trạng thái ngay khi công cụ hoàn tất.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2a518-bf1d-7783-8860-1feecb677fcf/exec-588220e3-48c7-4897-a321-84b3e3237653.png" "/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-11b-12b.png" && echo "10-11 ok" >> "/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt"' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2a518-bf1d-7783-8860-1feecb677fcf/exec-588220e3-48c7-4897-a321-84b3e3237653.png" "truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-11b-12b.png" && echo "10-11 ok" >> "truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt"' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2a518-bf1d-7783-8860-1feecb677fcf/exec-ad2fc68f-9742-4b91-955d-1d8118f45dbf.png" "/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-19-21b.png" && echo "17-20 ok" >> "/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt"' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2a518-bf1d-7783-8860-1feecb677fcf/exec-ad2fc68f-9742-4b91-955d-1d8118f45dbf.png" "truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-19-21b.png" && echo "17-20 ok" >> "truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt"' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls -l "/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/"' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls -l "truyen/muoi-ngay-huu-thu/chapters/ch09/out/"' in ~/bong-toon
  succeeded in 0ms:
 total 104752
--rw-r--r--@ 1 nghialt1  staff  3370312 Dec 18 02:17 01c.png
--rw-r--r--@ 1 nghialt1  staff  3055499 Dec 18 02:17 03.png
--rw-r--r--@ 1 nghialt1  staff  3202029 Dec 18 02:17 04.png
--rw-r--r--@ 1 nghialt1  staff  2870328 Dec 18 02:17 05.png
--rw-r--r--@ 1 nghialt1  staff  2885947 Dec 18 02:17 06.png
--rw-r--r--@ 1 nghialt1  staff  2961161 Dec 18 02:17 06a.png
--rw-r--r--@ 1 nghialt1  staff  3411705 Dec 18 02:23 08b.png
--rw-r--r--@ 1 nghialt1  staff  2822717 Dec 18 02:23 09b.png
--rw-r--r--@ 1 nghialt1  staff  3100802 Dec 18 02:23 14c.png
--rw-r--r--@ 1 nghialt1  staff  2547821 Dec 18 02:23 15.png
--rw-r--r--@ 1 nghialt1  staff  2426745 Dec 18 02:29 17.png
--rw-r--r--@ 1 nghialt1  staff  2352164 Dec 18 02:29 18.png
--rw-r--r--@ 1 nghialt1  staff  2817797 Dec 18 02:29 19b.png
--rw-r--r--@ 1 nghialt1  staff  3007322 Dec 18 02:29 22b.png
--rw-r--r--@ 1 nghialt1  staff  3081408 Dec 18 02:34 23.png
--rw-r--r--@ 1 nghialt1  staff  2710414 Dec 18 02:34 23e.png
--rw-r--r--@ 1 nghialt1  staff  2584279 Dec 18 02:34 24c.png
--rw-r--r--@ 1 nghialt1  staff  2324818 Dec 24 05:53 _doi-11b-12b.png
--rw-r--r--@ 1 nghialt1  staff  2061093 Dec 24 05:53 _doi-19-21b.png
--rw-r--r--@ 1 nghialt1  staff      124 Dec 24 05:53 done.txt
+-rw-r--r--@ 1 toi  staff  3370312 Dec 18 02:17 01c.png
+-rw-r--r--@ 1 toi  staff  3055499 Dec 18 02:17 03.png
+-rw-r--r--@ 1 toi  staff  3202029 Dec 18 02:17 04.png
+-rw-r--r--@ 1 toi  staff  2870328 Dec 18 02:17 05.png
+-rw-r--r--@ 1 toi  staff  2885947 Dec 18 02:17 06.png
+-rw-r--r--@ 1 toi  staff  2961161 Dec 18 02:17 06a.png
+-rw-r--r--@ 1 toi  staff  3411705 Dec 18 02:23 08b.png
+-rw-r--r--@ 1 toi  staff  2822717 Dec 18 02:23 09b.png
+-rw-r--r--@ 1 toi  staff  3100802 Dec 18 02:23 14c.png
+-rw-r--r--@ 1 toi  staff  2547821 Dec 18 02:23 15.png
+-rw-r--r--@ 1 toi  staff  2426745 Dec 18 02:29 17.png
+-rw-r--r--@ 1 toi  staff  2352164 Dec 18 02:29 18.png
+-rw-r--r--@ 1 toi  staff  2817797 Dec 18 02:29 19b.png
+-rw-r--r--@ 1 toi  staff  3007322 Dec 18 02:29 22b.png
+-rw-r--r--@ 1 toi  staff  3081408 Dec 18 02:34 23.png
+-rw-r--r--@ 1 toi  staff  2710414 Dec 18 02:34 23e.png
+-rw-r--r--@ 1 toi  staff  2584279 Dec 18 02:34 24c.png
+-rw-r--r--@ 1 toi  staff  2324818 Dec 24 05:53 _doi-11b-12b.png
+-rw-r--r--@ 1 toi  staff  2061093 Dec 24 05:53 _doi-19-21b.png
+-rw-r--r--@ 1 toi  staff      124 Dec 24 05:53 done.txt
 
 codex
 Đã lưu hai ảnh đôi cho bốn khung:
 
-- [_doi-11b-12b.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-11b-12b.png)
-- [_doi-19-21b.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-19-21b.png)
+- [_doi-11b-12b.png](truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-11b-12b.png)
+- [_doi-19-21b.png](truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-19-21b.png)
 
-Đã ghi trạng thái vào [done.txt](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt).
+Đã ghi trạng thái vào [done.txt](truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt).
 tokens used
 12,388
 Đã lưu hai ảnh đôi cho bốn khung:
 
-- [_doi-11b-12b.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-11b-12b.png)
-- [_doi-19-21b.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-19-21b.png)
+- [_doi-11b-12b.png](truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-11b-12b.png)
+- [_doi-19-21b.png](truyen/muoi-ngay-huu-thu/chapters/ch09/out/_doi-19-21b.png)
 
-Đã ghi trạng thái vào [done.txt](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt).
+Đã ghi trạng thái vào [done.txt](truyen/muoi-ngay-huu-thu/chapters/ch09/out/done.txt).

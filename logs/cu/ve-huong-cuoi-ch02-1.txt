@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -37,7 +37,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch02/out/ and stop.
 codex
 Tôi sẽ dùng kỹ năng imagegen để vẽ khung 22 theo ảnh tham chiếu, kiểm tra ảnh rồi lưu và ghi nhận kết quả.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -360,7 +360,7 @@ If installation is not possible in this environment, tell the user which depende
 codex
 Ảnh đầu có nét thừa trên sống mũi Vân; tôi sẽ tạo lại một lần và kiểm tra trước khi lưu.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27e8e-28ff-7963-8e6d-88ad109bbb40/exec-311c6575-2cb3-4bc2-97cf-6d9328e697f4.png truyen/huong-cuoi/chapters/ch02/out/22c.png && printf '22 ok\\n' >> truyen/huong-cuoi/chapters/ch02/out/done.txt && ls truyen/huong-cuoi/chapters/ch02/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27e8e-28ff-7963-8e6d-88ad109bbb40/exec-311c6575-2cb3-4bc2-97cf-6d9328e697f4.png truyen/huong-cuoi/chapters/ch02/out/22c.png && printf '22 ok\\n' >> truyen/huong-cuoi/chapters/ch02/out/done.txt && ls truyen/huong-cuoi/chapters/ch02/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 03b.png
@@ -385,7 +385,7 @@ exec
 done.txt
 
 codex
-Đã lưu [khung 22c]( /Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch02/out/22c.png) và thêm `22 ok` vào `done.txt`.
+Đã lưu [khung 22c]( truyen/huong-cuoi/chapters/ch02/out/22c.png) và thêm `22 ok` vào `done.txt`.
 
 Thư mục `out/`:
 
@@ -398,7 +398,7 @@ done.txt
 ```
 tokens used
 57,176
-Đã lưu [khung 22c]( /Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch02/out/22c.png) và thêm `22 ok` vào `done.txt`.
+Đã lưu [khung 22c]( truyen/huong-cuoi/chapters/ch02/out/22c.png) và thêm `22 ok` vào `done.txt`.
 
 Thư mục `out/`:
 

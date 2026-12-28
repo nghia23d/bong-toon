@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -36,7 +36,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch02/out/ and stop.
 codex
 Tôi sẽ dùng skill imagegen để tạo panel 22 theo các ảnh nhân vật và khung phong cách đã cung cấp, rồi lưu và kiểm tra đúng đường dẫn yêu cầu.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -104,11 +104,11 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'df -h /' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'df -h /' in ~/bong-toon
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
 /dev/disk3s1s1   228Gi    10Gi   5.0Gi    68%    410k   53M    1%   /
@@ -490,12 +490,12 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 `logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
 
 exec
-/bin/zsh -lc 'find /Users/nghialt1/.codex/generated_images -type f -mmin -5 -print' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'find ~/.codex/generated_images -type f -mmin -5 -print' in ~/bong-toon
  succeeded in 0ms:
-/Users/nghialt1/.codex/generated_images/01a27d93-499c-7813-9897-cedd450cdfc7/exec-00fadc38-8030-4eed-857d-a5f52778ab31.png
+~/.codex/generated_images/01a27d93-499c-7813-9897-cedd450cdfc7/exec-00fadc38-8030-4eed-857d-a5f52778ab31.png
 
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27d93-499c-7813-9897-cedd450cdfc7/exec-00fadc38-8030-4eed-857d-a5f52778ab31.png truyen/huong-cuoi/chapters/ch02/out/22b.png && printf '22 ok\\n' >> truyen/huong-cuoi/chapters/ch02/out/done.txt && ls truyen/huong-cuoi/chapters/ch02/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27d93-499c-7813-9897-cedd450cdfc7/exec-00fadc38-8030-4eed-857d-a5f52778ab31.png truyen/huong-cuoi/chapters/ch02/out/22b.png && printf '22 ok\\n' >> truyen/huong-cuoi/chapters/ch02/out/done.txt && ls truyen/huong-cuoi/chapters/ch02/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 03b.png
@@ -519,7 +519,7 @@ exec
 done.txt
 
 codex
-Đã lưu panel 22 tại [22b.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch02/out/22b.png) và ghi `22 ok` vào `done.txt`.
+Đã lưu panel 22 tại [22b.png](truyen/huong-cuoi/chapters/ch02/out/22b.png) và ghi `22 ok` vào `done.txt`.
 
 Thư mục `truyen/huong-cuoi/chapters/ch02/out/`:
 
@@ -531,7 +531,7 @@ Thư mục `truyen/huong-cuoi/chapters/ch02/out/`:
 ```
 tokens used
 34,207
-Đã lưu panel 22 tại [22b.png](/Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch02/out/22b.png) và ghi `22 ok` vào `done.txt`.
+Đã lưu panel 22 tại [22b.png](truyen/huong-cuoi/chapters/ch02/out/22b.png) và ghi `22 ok` vào `done.txt`.
 
 Thư mục `truyen/huong-cuoi/chapters/ch02/out/`:
 

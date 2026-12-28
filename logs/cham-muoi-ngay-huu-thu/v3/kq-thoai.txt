@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+workdir: logs/cham-muoi-ngay-huu-thu/v3
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -15,20 +15,20 @@ Bạn là biên tập viên webtoon tiếng Việt khó tính. Đọc kichban.tx
 codex
 Tôi sẽ đọc chỉ dẫn và các nguồn đối chiếu, rồi chấm lại toàn bộ thoại theo đúng khuôn trả lời bạn yêu cầu.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc 'cat docs/README.md' in logs/cham-muoi-ngay-huu-thu/v3
  exited 1 in 0ms:
 cat: docs/README.md: No such file or directory
 
 exec
-/bin/zsh -lc "pwd; rg --files -g 'kichban.txt' -g 'muoi-ngay-huu-thu.md' -g 'gio-nguoc.txt' -g 'README.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc "pwd; rg --files -g 'kichban.txt' -g 'muoi-ngay-huu-thu.md' -g 'gio-nguoc.txt' -g 'README.md'" in logs/cham-muoi-ngay-huu-thu/v3
  succeeded in 0ms:
-/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+logs/cham-muoi-ngay-huu-thu/v3
 gio-nguoc.txt
 muoi-ngay-huu-thu.md
 kichban.txt
 
 exec
-/bin/zsh -lc 'wc -l kichban.txt muoi-ngay-huu-thu.md gio-nguoc.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc 'wc -l kichban.txt muoi-ngay-huu-thu.md gio-nguoc.txt' in logs/cham-muoi-ngay-huu-thu/v3
  succeeded in 0ms:
      582 kichban.txt
       85 muoi-ngay-huu-thu.md
@@ -36,11 +36,11 @@ exec
     1071 total
 
 exec
-/bin/zsh -lc 'cat muoi-ngay-huu-thu.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc 'cat muoi-ngay-huu-thu.md' in logs/cham-muoi-ngay-huu-thu/v3
 exec
-/bin/zsh -lc 'cat gio-nguoc.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc 'cat gio-nguoc.txt' in logs/cham-muoi-ngay-huu-thu/v3
 exec
-/bin/zsh -lc 'cat kichban.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc 'cat kichban.txt' in logs/cham-muoi-ngay-huu-thu/v3
  succeeded in 0ms:
 # Mười Ngày Hưu Thư (`muoi-ngay-huu-thu`)
 Thể loại: ngôn tình cổ trang, bí ẩn, có cú lật · Gói văn phong: `docs/the-loai/ngon-tinh-co-trang.md` · Độ tuổi: 13+ · Trạng thái: xong chữ 10 chương (Claude tự chấm, chưa qua vòng chấm Codex), chưa vẽ bản mẫu nhân vật, chưa vẽ thử 8 khung cho gói mới. Web: `src/data/muoi-ngay-huu-thu.json` đang `draft: true`.
@@ -1119,7 +1119,7 @@ Tự chấm thường cao hơn thật khoảng 1 điểm.
 [10.25] (reuse crop of ch10-p24: the palace letter with its yellow silk seal, close)
   thuongcung/narr: “Cha con dặn ta: trong cung còn một bức ông bồi. Chỉ con gái ông được bóc.”
 exec
-/bin/zsh -lc "sed -n '130,582p' kichban.txt" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/v3
+/bin/zsh -lc "sed -n '130,582p' kichban.txt" in logs/cham-muoi-ngay-huu-thu/v3
  succeeded in 0ms:
 [3.5] (TIEN looks straight up at the PAWNSHOP OWNER (fat man in a brown silk cap) behind the bars)
   tien/say: Ta chỉ hỏi gần đây có ai mang tranh tới cầm không.

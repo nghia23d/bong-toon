@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -50,7 +50,7 @@ Characters: foreground: THE KING is a MAN, 21, the young ruler. Tall and very th
 Expression and action: the KING sits down again without turning his head; behind him guards drag LOC away down the pavilion steps, LOC twisting round to look up at his master; the KING never looks back; the smile returns to his lips, his eyes stay cold, fixed on the arena.
 Lighting: follow the mood. Scene tint over everything: bright hard spring sunlight, cinnabar and gold.
 Background: a large round open-air arena with high thick earthen walls about four metres tall plastered pale ochre, a flat sandy floor, a raised royal viewing pavilion on the wall top with a small curved yellow-glazed tile roof, a heavy wooden tiger gate at the base of the wall and a wide elephant gate opposite, a big drum on a red stand on the wall top, green Hue hills beyond.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/phuchinh/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/vua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/loc/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/gaytruc.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/hatden.png
+Refs: truyen/ho-phai-thua/characters/phuchinh/default.png, truyen/ho-phai-thua/characters/vua/default.png, truyen/ho-phai-thua/characters/loc/default.png, truyen/ho-phai-thua/props/gaytruc.png, truyen/ho-phai-thua/props/hatden.png
 
 ### TWO PANELS → truyen/ho-phai-thua/chapters/ch10/out/_doi-21b-22b.png
 LEFT half = Panel 21 · MOOD C
@@ -66,7 +66,7 @@ Characters: foreground: THUA is a MAN, 20, the royal elephant keeper (mahout). V
 Expression and action: on the river landing THUA, his indigo turban back on his head, leads BACH by the trunk down the bank toward the wide bamboo raft; BACH's pale freckled trunk curls around THUA's forearm; MUN's wooden cage waits on the raft beyond; THUA grins back over his shoulder.
 Lighting: follow the mood. Scene tint over everything: fresh morning jade green and gold.
 Background: the thick citadel wall and distant yellow-glazed palace roofs above a river landing in morning light.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/phuchinh/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/thua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/bach/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/mun/default.png
+Refs: truyen/ho-phai-thua/characters/phuchinh/default.png, truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/characters/thua/default.png, truyen/ho-phai-thua/characters/bach/default.png, truyen/ho-phai-thua/characters/mun/default.png
 
 ### TWO PANELS → truyen/ho-phai-thua/chapters/ch10/out/_doi-23-24.png
 LEFT half = Panel 23 · MOOD C
@@ -82,7 +82,7 @@ Characters: foreground: CAM is a WOMAN, a 17-year-old girl, the tiger keeper's d
 Expression and action: CAM lowers her bandaged arm and her palm, smiling a little with wet eyes, the empty forest beyond.
 Lighting: follow the mood. Scene tint over everything: fresh green and soft gold.
 Background: the edge of a deep tropical forest on a mountainside: tall trees, ferns, morning mist, one shaft of sunlight.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/mun/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png
+Refs: truyen/ho-phai-thua/characters/mun/default.png, truyen/ho-phai-thua/characters/cam/default.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch10/out/ and stop.
 
@@ -103,16 +103,16 @@ Still waiting for the batch to return.
 codex
 The generation service is still processing the requests.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28351-117e-76e0-a797-93114579441f/exec-ff32691b-1d87-469b-ba57-1efff641aa5a.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-19b-20b.png\" && printf '%s ok\\n' \"19b-20b\" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a28351-117e-76e0-a797-93114579441f/exec-ff32691b-1d87-469b-ba57-1efff641aa5a.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-19b-20b.png\" && printf '%s ok\\n' \"19b-20b\" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28351-117e-76e0-a797-93114579441f/exec-52b1c17e-cd54-4dc6-8c24-b56cd02abc2c.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-21b-22b.png\" && printf '%s ok\\n' \"21b-22b\" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a28351-117e-76e0-a797-93114579441f/exec-52b1c17e-cd54-4dc6-8c24-b56cd02abc2c.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-21b-22b.png\" && printf '%s ok\\n' \"21b-22b\" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28351-117e-76e0-a797-93114579441f/exec-057bbd79-fd5b-4ed7-b1b3-29f4d2b53b20.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-23-24.png\" && printf '%s ok\\n' \"23-24\" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a28351-117e-76e0-a797-93114579441f/exec-057bbd79-fd5b-4ed7-b1b3-29f4d2b53b20.png\" \"truyen/ho-phai-thua/chapters/ch10/out/_doi-23-24.png\" && printf '%s ok\\n' \"23-24\" >> truyen/ho-phai-thua/chapters/ch10/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch10/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch10/out/' in ~/bong-toon
  succeeded in 0ms:
 01c.png
 02.png

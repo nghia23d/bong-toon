@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -49,17 +49,17 @@ Expression and action: wedding night by red candles: TIEN in red holds out a sma
 Lighting: follow the mood. Scene tint over everything: faded warm sepia with red candle glow.
 Background: red wedding candles, red silk drapes.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): TIEN'S VERMILION BOX is a small round white porcelain box with an indigo lid, full of vermilion seal paste, small enough to sit in her palm. Must show: small round white porcelain; indigo lid; vermilion paste inside.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/hopson.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/tay-vien.png
+Refs: truyen/muoi-ngay-huu-thu/characters/dien/default.png, truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/props/hopson.png, truyen/muoi-ngay-huu-thu/places/tay-vien.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch02/out/ and stop.
 
 codex
 Tôi sẽ tạo một ảnh ghép cho hai khung theo đúng các ảnh tham chiếu và lưu vào đường dẫn đã cho.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2844e-587c-74d2-870b-8defbcc7de4d/exec-249d803e-0ba2-4596-a645-a9fb0e7555dd.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch02/out/_doi-14-19.png\" && printf '15 ok\\n20 ok\\n' >> truyen/muoi-ngay-huu-thu/chapters/ch02/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2844e-587c-74d2-870b-8defbcc7de4d/exec-249d803e-0ba2-4596-a645-a9fb0e7555dd.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch02/out/_doi-14-19.png\" && printf '15 ok\\n20 ok\\n' >> truyen/muoi-ngay-huu-thu/chapters/ch02/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch02/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch02/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -83,7 +83,7 @@ _doi-14-19.png
 done.txt
 
 codex
-Đã lưu ảnh ghép hai khung 15 và 20 tại [_doi-14-19.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch02/out/_doi-14-19.png) và ghi trạng thái vào `done.txt`.
+Đã lưu ảnh ghép hai khung 15 và 20 tại [_doi-14-19.png](truyen/muoi-ngay-huu-thu/chapters/ch02/out/_doi-14-19.png) và ghi trạng thái vào `done.txt`.
 tokens used
 7,375
-Đã lưu ảnh ghép hai khung 15 và 20 tại [_doi-14-19.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch02/out/_doi-14-19.png) và ghi trạng thái vào `done.txt`.
+Đã lưu ảnh ghép hai khung 15 và 20 tại [_doi-14-19.png](truyen/muoi-ngay-huu-thu/chapters/ch02/out/_doi-14-19.png) và ghi trạng thái vào `done.txt`.

@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -45,7 +45,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch04/out/ and stop.
 codex
 Tôi sẽ dùng kỹ năng tạo ảnh để vẽ cặp khung, kiểm tra ảnh theo mô tả rồi lưu kết quả và cập nhật tiến độ.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"

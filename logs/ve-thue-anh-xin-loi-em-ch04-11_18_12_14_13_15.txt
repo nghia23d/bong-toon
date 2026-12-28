@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -53,7 +53,7 @@ Expression and action: NGAN's phone with one cracked corner, lit screen toward u
 Lighting: follow the mood. Scene tint over everything: warm honey-gold lamp light, blue evening behind the glass garden door.
 Background: dark walnut wood, gold lamp reflection.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): NGAN'S PHONE is a slim smartphone with a plain matte plum-red back and one round camera lens in the upper corner of the back; the screen shows only soft blank bubbles, never readable. When the panel calls it the cracked phone, the glass has one small star-shaped crack in the upper LEFT corner of the screen with three short lines, always the same. Must show: matte plum-red back; single round camera lens; soft blank bubbles on the screen.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/danma.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/dtngan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/nha-tin.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/style/anchor-C.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, truyen/thue-anh-xin-loi-em/props/danma.png, truyen/thue-anh-xin-loi-em/props/dtngan.png, truyen/thue-anh-xin-loi-em/places/nha-tin.png, truyen/thue-anh-xin-loi-em/style/anchor-C.png
 
 ### TWO PANELS → truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-12-14.png
 LEFT half = Panel 11 · MOOD B
@@ -69,7 +69,7 @@ Characters: foreground: TIN is a MAN, 29, tall, about 183 cm, lean and long-legg
 Expression and action: in the middle TIN stands between his parents with both palms raised, his back to his mother, smiling much too wide at his father; LAM on the RIGHT by the garden door, DIEU small on the LEFT behind TIN's shoulder.
 Lighting: follow the mood. Scene tint over everything: warm honey-gold lamp light, blue evening behind the glass garden door.
 Background: honey-coloured plank walls, a low warm hanging lamp, blue evening behind the glass garden door, softly blurred.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/lam/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/tin/patched.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/dieu/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/nha-tin.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/style/anchor-B.png
+Refs: truyen/thue-anh-xin-loi-em/characters/lam/default.png, truyen/thue-anh-xin-loi-em/characters/tin/patched.png, truyen/thue-anh-xin-loi-em/characters/dieu/default.png, truyen/thue-anh-xin-loi-em/places/nha-tin.png, truyen/thue-anh-xin-loi-em/style/anchor-B.png
 
 ### TWO PANELS → truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-13-15.png
 LEFT half = Panel 12 · MOOD A
@@ -85,7 +85,7 @@ Characters: mid-ground: LAM is a MAN, 62, very tall, about 186 cm, big and heavy
 Expression and action: LAM walks back out through the glass door into the blue dark garden, the shears hanging from his hand; a line of muddy boot prints on the honey-coloured floorboards leads out after him.
 Lighting: follow the mood. Scene tint over everything: warm lamp light inside, cold blue evening outside.
 Background: honey-coloured plank walls, a low warm hanging lamp, blue evening behind the glass garden door, softly blurred.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/dieu/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/lam/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/nha-tin.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/style/anchor-A.png
+Refs: truyen/thue-anh-xin-loi-em/characters/dieu/default.png, truyen/thue-anh-xin-loi-em/characters/lam/default.png, truyen/thue-anh-xin-loi-em/places/nha-tin.png, truyen/thue-anh-xin-loi-em/style/anchor-A.png
 
 When all panels are saved, list truyen/thue-anh-xin-loi-em/chapters/ch04/out/ and stop.
 
@@ -94,41 +94,41 @@ I’ll generate the three paired images in one batch, save them to the requested
 codex
 The image batch is still generating. I’ll wait for the three results and the requested directory listing.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2a684-a8e7-70a3-a2fa-eb3cf2ab2ece/exec-f5a2f485-8318-47d2-ae62-45fa8d57bdf3.png" "truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-11-18.png" && echo "11-18 ok" >> truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2a684-a8e7-70a3-a2fa-eb3cf2ab2ece/exec-f5a2f485-8318-47d2-ae62-45fa8d57bdf3.png" "truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-11-18.png" && echo "11-18 ok" >> truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2a684-a8e7-70a3-a2fa-eb3cf2ab2ece/exec-42af7488-cb4c-455d-907a-3c05870d18ff.png" "truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-12-14.png" && echo "12-14 ok" >> truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2a684-a8e7-70a3-a2fa-eb3cf2ab2ece/exec-42af7488-cb4c-455d-907a-3c05870d18ff.png" "truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-12-14.png" && echo "12-14 ok" >> truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2a684-a8e7-70a3-a2fa-eb3cf2ab2ece/exec-09b3800d-7eac-43d1-b490-5253a47acbd1.png" "truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-13-15.png" && echo "13-15 ok" >> truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2a684-a8e7-70a3-a2fa-eb3cf2ab2ece/exec-09b3800d-7eac-43d1-b490-5253a47acbd1.png" "truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-13-15.png" && echo "13-15 ok" >> truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls -l truyen/thue-anh-xin-loi-em/chapters/ch04/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls -l truyen/thue-anh-xin-loi-em/chapters/ch04/out/' in ~/bong-toon
  succeeded in 0ms:
 total 35120
--rw-r--r--@ 1 nghialt1  staff  2499100 Dec 24 12:29 01.png
--rw-r--r--@ 1 nghialt1  staff  2600560 Dec 24 12:29 03.png
--rw-r--r--@ 1 nghialt1  staff  2182013 Dec 24 12:29 04.png
--rw-r--r--@ 1 nghialt1  staff  3370593 Dec 24 12:29 05.png
--rw-r--r--@ 1 nghialt1  staff  2378416 Dec 24 12:30 _doi-11-18.png
--rw-r--r--@ 1 nghialt1  staff  2602034 Dec 24 12:30 _doi-12-14.png
--rw-r--r--@ 1 nghialt1  staff  2332146 Dec 24 12:30 _doi-13-15.png
--rw-r--r--@ 1 nghialt1  staff       48 Dec 24 12:30 done.txt
+-rw-r--r--@ 1 toi  staff  2499100 Dec 24 12:29 01.png
+-rw-r--r--@ 1 toi  staff  2600560 Dec 24 12:29 03.png
+-rw-r--r--@ 1 toi  staff  2182013 Dec 24 12:29 04.png
+-rw-r--r--@ 1 toi  staff  3370593 Dec 24 12:29 05.png
+-rw-r--r--@ 1 toi  staff  2378416 Dec 24 12:30 _doi-11-18.png
+-rw-r--r--@ 1 toi  staff  2602034 Dec 24 12:30 _doi-12-14.png
+-rw-r--r--@ 1 toi  staff  2332146 Dec 24 12:30 _doi-13-15.png
+-rw-r--r--@ 1 toi  staff       48 Dec 24 12:30 done.txt
 
 codex
 Saved the three paired images and appended their completion entries to `done.txt`:
 
-- [_doi-11-18.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-11-18.png)
-- [_doi-12-14.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-12-14.png)
-- [_doi-13-15.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-13-15.png)
+- [_doi-11-18.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-11-18.png)
+- [_doi-12-14.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-12-14.png)
+- [_doi-13-15.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-13-15.png)
 
-The output directory also contains `01.png`, `03.png`, `04.png`, `05.png`, and [done.txt](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt).
+The output directory also contains `01.png`, `03.png`, `04.png`, `05.png`, and [done.txt](truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt).
 tokens used
 28,040
 Saved the three paired images and appended their completion entries to `done.txt`:
 
-- [_doi-11-18.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-11-18.png)
-- [_doi-12-14.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-12-14.png)
-- [_doi-13-15.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-13-15.png)
+- [_doi-11-18.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-11-18.png)
+- [_doi-12-14.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-12-14.png)
+- [_doi-13-15.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-13-15.png)
 
-The output directory also contains `01.png`, `03.png`, `04.png`, `05.png`, and [done.txt](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt).
+The output directory also contains `01.png`, `03.png`, `04.png`, `05.png`, and [done.txt](truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt).

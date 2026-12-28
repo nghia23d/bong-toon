@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -61,7 +61,7 @@ Background: open sky.
 
 When all panels are saved, list chapters/ch08/out/ and stop.
 
-2026-12-16T01:23:10.164568Z ERROR codex_rollout::recorder: rollout writer failed for /Users/nghialt1/.codex/sessions/2026/12/16/rollout-2026-12-16T08-23-06-01a27c72-2b13-7b92-889d-101d78893f5d.jsonl; buffered rollout items will be retried: No space left on device (os error 28); error_kind=StorageFull; raw_os_error=Some(28)
+2026-12-16T01:23:10.164568Z ERROR codex_rollout::recorder: rollout writer failed for ~/.codex/sessions/2026/12/16/rollout-2026-12-16T08-23-06-01a27c72-2b13-7b92-889d-101d78893f5d.jsonl; buffered rollout items will be retried: No space left on device (os error 28); error_kind=StorageFull; raw_os_error=Some(28)
 2026-12-16T01:23:10.199845Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
 2026-12-16T01:23:10.269220Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
 2026-12-16T01:23:30.460589Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
@@ -71,7 +71,7 @@ Tôi sẽ tạo lần lượt năm khung theo đúng prompt và lưu tiến đ�
 2026-12-16T01:23:31.260374Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
 2026-12-16T01:23:31.312938Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
 2026-12-16T01:23:31.454091Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
@@ -140,7 +140,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 2026-12-16T01:23:35.072866Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
 2026-12-16T01:23:35.120911Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
 2026-12-16T01:23:35.243148Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
  succeeded in 0ms:
 # 3. Vẽ ảnh
@@ -207,23 +207,23 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 2026-12-16T01:23:52.710204Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
 2026-12-16T01:23:52.795315Z ERROR codex_core::session: failed to record rollout items: thread-store internal error: No space left on device (os error 28)
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c72-2b13-7b92-889d-101d78893f5d/exec-014a9028-9068-40e1-9bc2-78e444f7fc3f.png chapters/ch08/out/05a.png && printf '10 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c72-2b13-7b92-889d-101d78893f5d/exec-014a9028-9068-40e1-9bc2-78e444f7fc3f.png chapters/ch08/out/05a.png && printf '10 ok\\n' >> chapters/ch08/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 10 đã được lưu. Tôi tiếp tục với cảnh Trần và Lộc ở tầng chín.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c72-2b13-7b92-889d-101d78893f5d/exec-6c87f16e-b549-426d-a7dd-b91746923d23.png chapters/ch08/out/07a.png && printf '13 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c72-2b13-7b92-889d-101d78893f5d/exec-6c87f16e-b549-426d-a7dd-b91746923d23.png chapters/ch08/out/07a.png && printf '13 ok\\n' >> chapters/ch08/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c72-2b13-7b92-889d-101d78893f5d/exec-62ab9c08-298d-4d9a-a6f2-a9a1d66b0899.png chapters/ch08/out/08a.png && printf '15 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c72-2b13-7b92-889d-101d78893f5d/exec-62ab9c08-298d-4d9a-a6f2-a9a1d66b0899.png chapters/ch08/out/08a.png && printf '15 ok\\n' >> chapters/ch08/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Đã lưu khung 13 và 15. Tôi đang vẽ hai khung cuối trên dây diều.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c72-2b13-7b92-889d-101d78893f5d/exec-91df66f2-25b7-4df0-991d-8e3982c6f9a4.png chapters/ch08/out/10a.png && printf '18 ok\\n' >> chapters/ch08/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c72-2b13-7b92-889d-101d78893f5d/exec-91df66f2-25b7-4df0-991d-8e3982c6f9a4.png chapters/ch08/out/10a.png && printf '18 ok\\n' >> chapters/ch08/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c72-2b13-7b92-889d-101d78893f5d/exec-40210ce1-6523-43d1-9bdd-ab72917cde31.png chapters/ch08/out/10b.png && printf '19 ok\\n' >> chapters/ch08/out/done.txt && ls chapters/ch08/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c72-2b13-7b92-889d-101d78893f5d/exec-40210ce1-6523-43d1-9bdd-ab72917cde31.png chapters/ch08/out/10b.png && printf '19 ok\\n' >> chapters/ch08/out/done.txt && ls chapters/ch08/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 01b.png

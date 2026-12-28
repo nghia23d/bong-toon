@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -37,7 +37,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch08/out/ and stop.
 codex
 Tôi sẽ tạo khung 22 theo ảnh nhân vật và phong cách tham chiếu, tự kiểm tra ảnh trước khi lưu và ghi trạng thái.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -105,11 +105,11 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
 exec
-/bin/zsh -lc 'df -h /' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'df -h /' in ~/bong-toon
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
 /dev/disk3s1s1   228Gi    10Gi   5.9Gi    64%    410k   62M    1%   /
@@ -496,9 +496,9 @@ Tôi dùng kỹ năng imagegen để vẽ theo các ảnh mẫu đã cung cấp;
 codex
 Ảnh đầu có vòng tay nằm sai cổ tay. Tôi sẽ vẽ lại một lần với vị trí vòng được nêu rõ.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27d94-e372-7da1-b521-fb5f5df8bf82/exec-faea2273-8850-4af5-9faa-00d70a72dbf2.png truyen/huong-cuoi/chapters/ch08/out/22c.png
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27d94-e372-7da1-b521-fb5f5df8bf82/exec-faea2273-8850-4af5-9faa-00d70a72dbf2.png truyen/huong-cuoi/chapters/ch08/out/22c.png
 printf '22 ok\\n' >> truyen/huong-cuoi/chapters/ch08/out/done.txt
-ls truyen/huong-cuoi/chapters/ch08/out/" in /Users/nghialt1/bong-toon
+ls truyen/huong-cuoi/chapters/ch08/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 02b.png
@@ -523,7 +523,7 @@ ls truyen/huong-cuoi/chapters/ch08/out/" in /Users/nghialt1/bong-toon
 done.txt
 
 codex
-Đã lưu [khung 22]( /Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch08/out/22c.png) và ghi `22 ok`.
+Đã lưu [khung 22]( truyen/huong-cuoi/chapters/ch08/out/22c.png) và ghi `22 ok`.
 
 Nội dung thư mục `truyen/huong-cuoi/chapters/ch08/out/`:
 
@@ -536,7 +536,7 @@ done.txt
 ```
 tokens used
 20,921
-Đã lưu [khung 22]( /Users/nghialt1/bong-toon/truyen/huong-cuoi/chapters/ch08/out/22c.png) và ghi `22 ok`.
+Đã lưu [khung 22]( truyen/huong-cuoi/chapters/ch08/out/22c.png) và ghi `22 ok`.
 
 Nội dung thư mục `truyen/huong-cuoi/chapters/ch08/out/`:
 

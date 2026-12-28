@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -57,7 +57,7 @@ When all panels are saved, list chapters/ch05/out/ and stop.
 codex
 Tôi sẽ tạo lần lượt bốn khung theo đúng prompt và ghi nhận từng khung sau khi lưu.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -123,7 +123,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 codex
 Tôi dùng kỹ năng imagegen để giữ nhân vật và nét vẽ nhất quán với các ảnh tham chiếu.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -442,22 +442,22 @@ If installation is not possible in this environment, tell the user which depende
 - `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
 
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6c-d18d-7041-a444-9d2a78c2aae9/exec-6c183bf6-a4e3-43bc-b7c2-47d50b1eed92.png chapters/ch05/out/01a.png && printf '02 ok\\n' >> chapters/ch05/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c6c-d18d-7041-a444-9d2a78c2aae9/exec-6c183bf6-a4e3-43bc-b7c2-47d50b1eed92.png chapters/ch05/out/01a.png && printf '02 ok\\n' >> chapters/ch05/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 02 đã được lưu. Tôi tiếp tục với cảnh Khoa sửa cần điều khiển giữa cơn bão.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6c-d18d-7041-a444-9d2a78c2aae9/exec-ca928001-09cc-47d4-b0d6-403186c56b07.png chapters/ch05/out/05a.png && printf '09 ok\\n' >> chapters/ch05/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c6c-d18d-7041-a444-9d2a78c2aae9/exec-ca928001-09cc-47d4-b0d6-403186c56b07.png chapters/ch05/out/05a.png && printf '09 ok\\n' >> chapters/ch05/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 09 đã được lưu. Tôi đang tạo cận cảnh bàn tay máy trên bánh đà.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6c-d18d-7041-a444-9d2a78c2aae9/exec-c4249109-8bd2-46ab-a836-376139937caa.png chapters/ch05/out/10a.png && printf '18 ok\\n' >> chapters/ch05/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c6c-d18d-7041-a444-9d2a78c2aae9/exec-c4249109-8bd2-46ab-a836-376139937caa.png chapters/ch05/out/10a.png && printf '18 ok\\n' >> chapters/ch05/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 18 đã được lưu. Tôi tiếp tục với toàn cảnh tòa tháp trong mưa.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6c-d18d-7041-a444-9d2a78c2aae9/exec-f889c48b-803d-470f-bf90-e9db1ed09a1e.png chapters/ch05/out/10b.png && printf '19 ok\\n' >> chapters/ch05/out/done.txt && ls chapters/ch05/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c6c-d18d-7041-a444-9d2a78c2aae9/exec-f889c48b-803d-470f-bf90-e9db1ed09a1e.png chapters/ch05/out/10b.png && printf '19 ok\\n' >> chapters/ch05/out/done.txt && ls chapters/ch05/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 01a.png

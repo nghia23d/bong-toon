@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -39,17 +39,17 @@ Characters: foreground: KHUC TIEN is a WOMAN, 22, a commoner craftswoman married
 Expression and action: TIEN's face drains of color, her eyes wide.
 Lighting: follow the mood. Scene tint over everything: indigo night with a warm oil lamp.
 Background: dark room.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/default.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch07/out/ and stop.
 
 codex
 Tôi sẽ tạo khung 24 theo ảnh tham chiếu và lưu vào đường dẫn đã chỉ định.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a28460-a0f8-7920-b61f-1f6d1b465ec2/exec-6ba46da9-5238-47fd-aed6-66d692d3e5fc.png" "truyen/muoi-ngay-huu-thu/chapters/ch07/out/22.png" && echo "24 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a28460-a0f8-7920-b61f-1f6d1b465ec2/exec-6ba46da9-5238-47fd-aed6-66d692d3e5fc.png" "truyen/muoi-ngay-huu-thu/chapters/ch07/out/22.png" && echo "24 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch07/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch07/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch07/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png

@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -40,17 +40,17 @@ Characters: foreground: THE KING is a MAN, 21, the young ruler. Tall and very th
 Expression and action: medium close-up, the hand NOT filling the frame: the KING's LEFT hand, half swallowed by the shadow of his long sleeve and by the barred shadow of the cage, slowly lets go of the cinnabar cage bar it grabbed when MUN lunged and slips back into the sleeve; on its back only a few faint pale marks, hard to make out in the shadow FIX: The king's LEFT hand shows all five fingers including the thumb, the hand smaller and NOT filling the frame, a faint crescent row of small tooth marks on its back. FIX: The king's hand is small in the frame, not filling it. FIX: the king's sleeve is GOLDEN-YELLOW dragon robe (default version), never purple or navy; the LEFT hand is small, half hidden in the sleeve shadow and the red bar shadow, just letting go of the red cage bar, five fingers, faint crescent tooth marks on the back of the hand..
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/vua/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/vua/default.png, truyen/ho-phai-thua/places/ho-vien.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch04/out/ and stop.
 
 codex
 Tôi sẽ tạo khung 16 theo đúng hai ảnh tham chiếu và lưu vào đường dẫn đã chỉ định.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2866c-751f-7411-8209-bab74ce7db9d/exec-73726f4b-c940-436e-ab9f-92791b7093e9.png" "truyen/ho-phai-thua/chapters/ch04/out/16c.png" && echo "16 ok" >> truyen/ho-phai-thua/chapters/ch04/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2866c-751f-7411-8209-bab74ce7db9d/exec-73726f4b-c940-436e-ab9f-92791b7093e9.png" "truyen/ho-phai-thua/chapters/ch04/out/16c.png" && echo "16 ok" >> truyen/ho-phai-thua/chapters/ch04/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch04/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/ho-phai-thua/chapters/ch04/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -79,7 +79,7 @@ exec
 done.txt
 
 codex
-Đã lưu khung 16 tại [16c.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch04/out/16c.png) và ghi `16 ok` vào `done.txt`.
+Đã lưu khung 16 tại [16c.png](truyen/ho-phai-thua/chapters/ch04/out/16c.png) và ghi `16 ok` vào `done.txt`.
 tokens used
 20,236
-Đã lưu khung 16 tại [16c.png](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch04/out/16c.png) và ghi `16 ok` vào `done.txt`.
+Đã lưu khung 16 tại [16c.png](truyen/ho-phai-thua/chapters/ch04/out/16c.png) và ghi `16 ok` vào `done.txt`.

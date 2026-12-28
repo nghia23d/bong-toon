@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -53,7 +53,7 @@ Expression and action: NGAN walks down the windy lane toward us in front on the 
 Lighting: follow the mood. Scene tint over everything: clear windy dusk, last cool blue light, a bright moon more than half full, one warm glow of the lamp.
 Background: a steep narrow cobbled hill lane coming down toward us between low stone retaining walls: along the LEFT bank only bare brown withered stalks with dry seed heads, tall pines on the RIGHT bank, one wooden electric pole, the small sky-blue gate and ochre wall at the upper end, red and brown tiled roofs of a highland town stepping down into the valley.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): TIN'S PHONE is a slightly larger smartphone with a plain dark grey back, two camera lenses one above the other, worn silver edges and a small violet ink thumb smudge on the back; the screen is never cracked and shows only soft blank bubbles, never readable. Must show: dark grey back; two lenses one above the other; violet ink smudge on the back; uncracked screen. THE TUNING LEVER is a piano tuning lever about 28 cm long: a smooth pear-shaped dark walnut handle, a straight polished steel shaft and a short steel socket head set at a right angle at the tip. It lives in a rolled tool case of cream canvas tied with a dark red cord, together with a long strip of bright-red felt, two grey rubber wedges and one slim screwdriver. Must show: pear-shaped dark walnut handle; straight steel shaft with a short right-angled socket head; cream canvas tool roll with dark red cord; strip of bright-red felt.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/tin/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/cong-xanh-tro.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/chauhoa.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/khoalendan.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, truyen/thue-anh-xin-loi-em/characters/tin/default.png, truyen/thue-anh-xin-loi-em/places/cong-xanh-tro.png, truyen/thue-anh-xin-loi-em/props/chauhoa.png, truyen/thue-anh-xin-loi-em/props/khoalendan.png
 
 ### TWO PANELS → truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-07-23.png
 LEFT half = Panel 06 · MOOD C
@@ -71,20 +71,20 @@ Expression and action: TIN on the LEFT, seen from the FRONT, his whole face towa
 Lighting: follow the mood. Scene tint over everything: warm honey-gold lamp light, blue evening behind the glass garden door.
 Background: honey-coloured plank walls, a low warm hanging lamp, blue evening behind the glass garden door, softly blurred.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THE PATCHED BLAZER is TIN's peacock-teal velvet blazer with two matching FELT PATCHES, one on the back of EACH elbow: each an upright oval 9 x 12 cm of bright-red piano felt, sewn on with even cream stitches all around its edge. The blazer is slim, single-breasted, with notched lapels, two dark horn buttons and two flap pockets. On the prop sheet show the blazer alone from the front, from the back with both patches visible, one sleeve bent at the elbow, and a close-up of the patch. Must show: one upright oval bright-red felt patch 9 x 12 cm on the back of each elbow; even cream stitches around the edge; peacock-teal velvet blazer, notched lapels, two dark horn buttons.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/tin/patched.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/khoalendan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/miengva.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/nha-tin.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/workvest.png, truyen/thue-anh-xin-loi-em/characters/tin/patched.png, truyen/thue-anh-xin-loi-em/props/khoalendan.png, truyen/thue-anh-xin-loi-em/props/miengva.png, truyen/thue-anh-xin-loi-em/places/nha-tin.png
 
 When all panels are saved, list truyen/thue-anh-xin-loi-em/chapters/ch04/out/ and stop.
 
 codex
 Tôi sẽ tạo hai ảnh đôi theo đúng bộ tham chiếu và lưu vào thư mục chương 4.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a693-7100-74b0-a60b-20bad185c2a9/exec-e13a0895-6e0b-49b7-9922-67445eafda44.png' 'truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-05-06.png' && printf '%s\\n' '05-06 ok' >> truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a693-7100-74b0-a60b-20bad185c2a9/exec-e13a0895-6e0b-49b7-9922-67445eafda44.png' 'truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-05-06.png' && printf '%s\\n' '05-06 ok' >> truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a693-7100-74b0-a60b-20bad185c2a9/exec-395a4293-a681-4d20-9d8d-43eed3f32e8b.png' 'truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-07-23.png' && printf '%s\\n' '07-23 ok' >> truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a693-7100-74b0-a60b-20bad185c2a9/exec-395a4293-a681-4d20-9d8d-43eed3f32e8b.png' 'truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-07-23.png' && printf '%s\\n' '07-23 ok' >> truyen/thue-anh-xin-loi-em/chapters/ch04/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/thue-anh-xin-loi-em/chapters/ch04/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/thue-anh-xin-loi-em/chapters/ch04/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 03.png
@@ -115,11 +115,11 @@ done.txt
 codex
 Đã lưu hai ảnh đôi và ghi trạng thái vào `done.txt`:
 
-- [_doi-05-06.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-05-06.png)
-- [_doi-07-23.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-07-23.png)
+- [_doi-05-06.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-05-06.png)
+- [_doi-07-23.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-07-23.png)
 tokens used
 18,701
 Đã lưu hai ảnh đôi và ghi trạng thái vào `done.txt`:
 
-- [_doi-05-06.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-05-06.png)
-- [_doi-07-23.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-07-23.png)
+- [_doi-05-06.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-05-06.png)
+- [_doi-07-23.png](truyen/thue-anh-xin-loi-em/chapters/ch04/out/_doi-07-23.png)

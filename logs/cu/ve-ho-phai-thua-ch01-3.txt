@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -41,7 +41,7 @@ Characters: foreground: CAM is a WOMAN, a 17-year-old girl, the tiger keeper's d
 Expression and action: LOC, a plump beardless middle-aged palace eunuch in a dark blue tunic with long sleeves, black turban, soft round face sets a small bundle wrapped in dark cloth on the straw in front of the kneeling CAM.
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/loc/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/characters/loc/default.png, truyen/ho-phai-thua/places/ho-vien.png
 
 RIGHT half = Panel 24 · MOOD A
 Shot: close-up on hands.
@@ -50,7 +50,7 @@ Expression and action: CAM's hands unwrap the cloth: a short curved claw-cutting
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): CAM'S FATHER'S KNIFE is a short curved claw-cutting knife, about the length of a hand, with a dark horn handle wrapped in faded red cord and a small V-notch on the back of the blade, kept in an old brown leather sheath and worn at Cam's right hip. Must show: short curved blade; dark horn handle wrapped in faded red cord; V-notch on back of blade; old brown leather sheath.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/dao.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/props/dao.png, truyen/ho-phai-thua/places/ho-vien.png
 
 ### Panel 25 → truyen/ho-phai-thua/chapters/ch01/out/25.png · MOOD A
 Shot: extreme close-up, lit from below.
@@ -59,65 +59,65 @@ Expression and action: CAM's face; the knife blade held up close reflects one of
 Lighting: follow the mood. Scene tint over everything: lacquer black and warm lamp gold.
 Background: the royal tiger yard at night: heavy wooden tiger cages with thick cinnabar-lacquered bars, low dark tiled roof, packed earth yard, a stone water trough, lit only by one small clay oil lamp; deep lacquer-black shadows.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): CAM'S FATHER'S KNIFE is a short curved claw-cutting knife, about the length of a hand, with a dark horn handle wrapped in faded red cord and a small V-notch on the back of the blade, kept in an old brown leather sheath and worn at Cam's right hip. Must show: short curved blade; dark horn handle wrapped in faded red cord; V-notch on back of blade; old brown leather sheath.
-Refs: /Users/nghialt1/bong-toon/truyen/ho-phai-thua/characters/cam/default.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/props/dao.png, /Users/nghialt1/bong-toon/truyen/ho-phai-thua/places/ho-vien.png
+Refs: truyen/ho-phai-thua/characters/cam/default.png, truyen/ho-phai-thua/props/dao.png, truyen/ho-phai-thua/places/ho-vien.png
 
 When all panels are saved, list truyen/ho-phai-thua/chapters/ch01/out/ and stop.
 
 codex
 Tôi sẽ tạo hai ảnh cho ba khung 23–25, kiểm tra từng ảnh theo mô tả rồi lưu vào đúng đường dẫn.
 exec
-/bin/zsh -lc 'sips -s format jpeg -Z 768 "/Users/nghialt1/.codex/generated_images/01a2800f-1508-71e1-b078-65a54d34b332/exec-a0d41e26-7f4d-4abd-8e8a-e5d0302a0d7e.png" --out /tmp/xem-0.jpg >/dev/null' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'sips -s format jpeg -Z 768 "~/.codex/generated_images/01a2800f-1508-71e1-b078-65a54d34b332/exec-a0d41e26-7f4d-4abd-8e8a-e5d0302a0d7e.png" --out /tmp/xem-0.jpg >/dev/null' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'sips -s format jpeg -Z 768 "/Users/nghialt1/.codex/generated_images/01a2800f-1508-71e1-b078-65a54d34b332/exec-68e80eaf-b2e8-475e-886f-ae6536cab141.png" --out /tmp/xem-1.jpg >/dev/null' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'sips -s format jpeg -Z 768 "~/.codex/generated_images/01a2800f-1508-71e1-b078-65a54d34b332/exec-68e80eaf-b2e8-475e-886f-ae6536cab141.png" --out /tmp/xem-1.jpg >/dev/null' in ~/bong-toon
  succeeded in 0ms:
 codex
 Ảnh ghép 23–24 đã đạt kiểm tra. Ở khung 25, lưỡi dao chưa đúng hình và thiếu bao da; tôi sẽ tạo lại khung này rồi lưu cả hai ảnh.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2800f-1508-71e1-b078-65a54d34b332/exec-a0d41e26-7f4d-4abd-8e8a-e5d0302a0d7e.png\" \"truyen/ho-phai-thua/chapters/ch01/out/_doi-23-24.png\"
-cp \"/Users/nghialt1/.codex/generated_images/01a2800f-1508-71e1-b078-65a54d34b332/exec-994d1180-ffe5-4a71-a4ee-5107c1295a67.png\" \"truyen/ho-phai-thua/chapters/ch01/out/25.png\"
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2800f-1508-71e1-b078-65a54d34b332/exec-a0d41e26-7f4d-4abd-8e8a-e5d0302a0d7e.png\" \"truyen/ho-phai-thua/chapters/ch01/out/_doi-23-24.png\"
+cp \"~/.codex/generated_images/01a2800f-1508-71e1-b078-65a54d34b332/exec-994d1180-ffe5-4a71-a4ee-5107c1295a67.png\" \"truyen/ho-phai-thua/chapters/ch01/out/25.png\"
 printf '23 ok\\n24 ok\\n25 ok\\n' >> \"truyen/ho-phai-thua/chapters/ch01/out/done.txt\"
-ls -la \"truyen/ho-phai-thua/chapters/ch01/out\"" in /Users/nghialt1/bong-toon
+ls -la \"truyen/ho-phai-thua/chapters/ch01/out\"" in ~/bong-toon
  succeeded in 0ms:
 total 130448
-drwxr-xr-x@ 25 nghialt1  staff      800 Dec 17 01:17 .
-drwxr-xr-x@  4 nghialt1  staff      128 Dec 16 18:23 ..
--rw-r--r--@  1 nghialt1  staff  3642440 Dec 17 01:03 01.png
--rw-r--r--@  1 nghialt1  staff  3144229 Dec 17 01:03 02.png
--rw-r--r--@  1 nghialt1  staff  2996618 Dec 17 00:04 03.png
--rw-r--r--@  1 nghialt1  staff  3319128 Dec 17 01:03 04.png
--rw-r--r--@  1 nghialt1  staff  3558063 Dec 16 23:56 05.png
--rw-r--r--@  1 nghialt1  staff  3117200 Dec 17 01:03 06.png
--rw-r--r--@  1 nghialt1  staff  3426822 Dec 17 01:03 07.png
--rw-r--r--@  1 nghialt1  staff  3190020 Dec 17 01:03 08.png
--rw-r--r--@  1 nghialt1  staff  3586771 Dec 17 00:12 10.png
--rw-r--r--@  1 nghialt1  staff  3122323 Dec 17 01:13 11.png
--rw-r--r--@  1 nghialt1  staff  3622836 Dec 17 00:12 12.png
--rw-r--r--@  1 nghialt1  staff  3121179 Dec 17 00:12 13.png
--rw-r--r--@  1 nghialt1  staff  2735430 Dec 17 01:13 14.png
--rw-r--r--@  1 nghialt1  staff  2802181 Dec 17 01:13 15b.png
--rw-r--r--@  1 nghialt1  staff  3360182 Dec 17 00:24 16.png
--rw-r--r--@  1 nghialt1  staff  2681499 Dec 17 01:13 17.png
--rw-r--r--@  1 nghialt1  staff  2345683 Dec 17 00:24 18.png
--rw-r--r--@  1 nghialt1  staff  2390825 Dec 17 00:24 19.png
--rw-r--r--@  1 nghialt1  staff  3099471 Dec 17 01:13 20.png
--rw-r--r--@  1 nghialt1  staff  2933508 Dec 17 01:13 21.png
--rw-r--r--@  1 nghialt1  staff  2125806 Dec 17 01:17 25.png
--rw-r--r--@  1 nghialt1  staff  2419439 Dec 17 01:17 _doi-23-24.png
--rw-r--r--@  1 nghialt1  staff      163 Dec 17 01:17 done.txt
+drwxr-xr-x@ 25 toi  staff      800 Dec 17 01:17 .
+drwxr-xr-x@  4 toi  staff      128 Dec 16 18:23 ..
+-rw-r--r--@  1 toi  staff  3642440 Dec 17 01:03 01.png
+-rw-r--r--@  1 toi  staff  3144229 Dec 17 01:03 02.png
+-rw-r--r--@  1 toi  staff  2996618 Dec 17 00:04 03.png
+-rw-r--r--@  1 toi  staff  3319128 Dec 17 01:03 04.png
+-rw-r--r--@  1 toi  staff  3558063 Dec 16 23:56 05.png
+-rw-r--r--@  1 toi  staff  3117200 Dec 17 01:03 06.png
+-rw-r--r--@  1 toi  staff  3426822 Dec 17 01:03 07.png
+-rw-r--r--@  1 toi  staff  3190020 Dec 17 01:03 08.png
+-rw-r--r--@  1 toi  staff  3586771 Dec 17 00:12 10.png
+-rw-r--r--@  1 toi  staff  3122323 Dec 17 01:13 11.png
+-rw-r--r--@  1 toi  staff  3622836 Dec 17 00:12 12.png
+-rw-r--r--@  1 toi  staff  3121179 Dec 17 00:12 13.png
+-rw-r--r--@  1 toi  staff  2735430 Dec 17 01:13 14.png
+-rw-r--r--@  1 toi  staff  2802181 Dec 17 01:13 15b.png
+-rw-r--r--@  1 toi  staff  3360182 Dec 17 00:24 16.png
+-rw-r--r--@  1 toi  staff  2681499 Dec 17 01:13 17.png
+-rw-r--r--@  1 toi  staff  2345683 Dec 17 00:24 18.png
+-rw-r--r--@  1 toi  staff  2390825 Dec 17 00:24 19.png
+-rw-r--r--@  1 toi  staff  3099471 Dec 17 01:13 20.png
+-rw-r--r--@  1 toi  staff  2933508 Dec 17 01:13 21.png
+-rw-r--r--@  1 toi  staff  2125806 Dec 17 01:17 25.png
+-rw-r--r--@  1 toi  staff  2419439 Dec 17 01:17 _doi-23-24.png
+-rw-r--r--@  1 toi  staff      163 Dec 17 01:17 done.txt
 
 codex
 Đã lưu ba khung:
 
-- [Khung 23–24](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch01/out/_doi-23-24.png)
-- [Khung 25](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch01/out/25.png)
+- [Khung 23–24](truyen/ho-phai-thua/chapters/ch01/out/_doi-23-24.png)
+- [Khung 25](truyen/ho-phai-thua/chapters/ch01/out/25.png)
 
-Khung 25 đã được tạo lại để sửa hình dao và bổ sung bao da; ảnh tạo lại chưa được xem theo yêu cầu. Đã cập nhật [done.txt](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch01/out/done.txt).
+Khung 25 đã được tạo lại để sửa hình dao và bổ sung bao da; ảnh tạo lại chưa được xem theo yêu cầu. Đã cập nhật [done.txt](truyen/ho-phai-thua/chapters/ch01/out/done.txt).
 tokens used
 13,093
 Đã lưu ba khung:
 
-- [Khung 23–24](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch01/out/_doi-23-24.png)
-- [Khung 25](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch01/out/25.png)
+- [Khung 23–24](truyen/ho-phai-thua/chapters/ch01/out/_doi-23-24.png)
+- [Khung 25](truyen/ho-phai-thua/chapters/ch01/out/25.png)
 
-Khung 25 đã được tạo lại để sửa hình dao và bổ sung bao da; ảnh tạo lại chưa được xem theo yêu cầu. Đã cập nhật [done.txt](/Users/nghialt1/bong-toon/truyen/ho-phai-thua/chapters/ch01/out/done.txt).
+Khung 25 đã được tạo lại để sửa hình dao và bổ sung bao da; ảnh tạo lại chưa được xem theo yêu cầu. Đã cập nhật [done.txt](truyen/ho-phai-thua/chapters/ch01/out/done.txt).

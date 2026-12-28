@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -94,7 +94,7 @@ When all panels are saved, list truyen/huong-cuoi/chapters/ch01/out/ and stop.
 codex
 Tôi sẽ đọc mục lục dự án, rồi tạo lần lượt chín khung theo đúng thứ tự và ghi nhận từng khung hoàn tất.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -158,7 +158,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
  succeeded in 0ms:
 # 3. Vẽ ảnh
 
@@ -217,12 +217,12 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 `logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
 
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-a6bfabe4-eb55-45ff-800d-7799dec59ad3.png truyen/huong-cuoi/chapters/ch01/out/11.png && printf '11 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-a6bfabe4-eb55-45ff-800d-7799dec59ad3.png truyen/huong-cuoi/chapters/ch01/out/11.png && printf '11 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 11 đã được lưu và ghi vào danh sách hoàn tất. Tôi tiếp tục với các khung còn lại theo thứ tự.
 exec
-/bin/zsh -lc 'ls truyen/huong-cuoi/chapters/ch01/out/ && rg --files truyen/huong-cuoi/chapters/ch01 | head -30' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/huong-cuoi/chapters/ch01/out/ && rg --files truyen/huong-cuoi/chapters/ch01 | head -30' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -247,39 +247,39 @@ truyen/huong-cuoi/chapters/ch01/out/01.png
 truyen/huong-cuoi/chapters/ch01/script.json
 
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-65dd0b14-123c-47ef-82c8-bb66c59c8bd9.png' truyen/huong-cuoi/chapters/ch01/out/15.png && printf '15 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-65dd0b14-123c-47ef-82c8-bb66c59c8bd9.png' truyen/huong-cuoi/chapters/ch01/out/15.png && printf '15 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Đã lưu khung 15. Các khung tiếp theo chuyển sang cảnh đêm trong phòng bệnh.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-e4cbe7c1-6b3e-427a-8e47-2512317fab80.png' truyen/huong-cuoi/chapters/ch01/out/16.png && printf '16 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-e4cbe7c1-6b3e-427a-8e47-2512317fab80.png' truyen/huong-cuoi/chapters/ch01/out/16.png && printf '16 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-5d5afc13-ab02-4189-9d8b-7b7a0623c825.png' truyen/huong-cuoi/chapters/ch01/out/17.png && printf '17 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-5d5afc13-ab02-4189-9d8b-7b7a0623c825.png' truyen/huong-cuoi/chapters/ch01/out/17.png && printf '17 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 16 và 17 đã lưu xong; tôi đang tạo tiếp cảnh phòng bệnh ban đêm.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-25d5cc50-0d08-4d87-aa2f-96cf3de149ec.png' truyen/huong-cuoi/chapters/ch01/out/18.png && printf '18 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-25d5cc50-0d08-4d87-aa2f-96cf3de149ec.png' truyen/huong-cuoi/chapters/ch01/out/18.png && printf '18 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-22c083bd-f347-487c-8aea-cd32e394fefd.png' truyen/huong-cuoi/chapters/ch01/out/19.png && printf '19 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-22c083bd-f347-487c-8aea-cd32e394fefd.png' truyen/huong-cuoi/chapters/ch01/out/19.png && printf '19 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 18 và 19 cũng đã lưu. Tôi tiếp tục các khung 21, 23 và 24.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-89bb999d-1fac-4696-87c4-124568d4fa7a.png' truyen/huong-cuoi/chapters/ch01/out/21.png && printf '21 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-89bb999d-1fac-4696-87c4-124568d4fa7a.png' truyen/huong-cuoi/chapters/ch01/out/21.png && printf '21 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 21 đã lưu; còn hai khung ở cửa phòng.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-7fe4294f-ec13-4bf8-b779-1fc9d3845194.png' truyen/huong-cuoi/chapters/ch01/out/23.png && printf '23 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-7fe4294f-ec13-4bf8-b779-1fc9d3845194.png' truyen/huong-cuoi/chapters/ch01/out/23.png && printf '23 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-0a08857d-c4a5-49e8-85aa-6dfeac1f7fbd.png' truyen/huong-cuoi/chapters/ch01/out/24.png && printf '24 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a27b4f-cfa2-7403-bab8-811e64a827b8/exec-0a08857d-c4a5-49e8-85aa-6dfeac1f7fbd.png' truyen/huong-cuoi/chapters/ch01/out/24.png && printf '24 ok\\n' >> truyen/huong-cuoi/chapters/ch01/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/huong-cuoi/chapters/ch01/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/huong-cuoi/chapters/ch01/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png

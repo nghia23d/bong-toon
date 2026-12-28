@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -52,7 +52,7 @@ Expression and action: the mountain road makes one hairpin bend: on the upper st
 Lighting: follow the mood. Scene tint over everything: deep blue night, pale late waning moon.
 Background: a lonely mountain pass road at night: a curved two-lane asphalt road climbing between tall black pines, a low white-painted stone guard wall on the outer side, thin ground mist, the small lights of the town above in the distance.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): NGAN'S SUITCASE is a medium upright travel case, about knee-high to an adult, smooth cream fabric sides with rounded corners, dark plum leather trim and corner patches, one dark plum handle on top, a telescopic metal handle and two small wheels. No stickers, no tags. Must show: medium cream case; dark plum leather trim and corners; two small wheels.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/beret.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/valingan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/trong-xe.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/style/anchor-A.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/beret.png, truyen/thue-anh-xin-loi-em/props/valingan.png, truyen/thue-anh-xin-loi-em/places/trong-xe.png, truyen/thue-anh-xin-loi-em/style/anchor-A.png
 
 ### TWO PANELS → truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-02-03.png
 LEFT half = Panel 02 · MOOD A
@@ -70,7 +70,7 @@ Expression and action: NGAN sits by the dark window, her head bowed, and stares 
 Lighting: follow the mood. Scene tint over everything: dim blue-green cabin, cold night in the window, one faint amber ceiling light.
 Background: dim blue-green bus cabin, dark green cloth seat back, softly blurred.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): NGAN'S PHONE is a slim smartphone with a plain matte plum-red back and one round camera lens in the upper corner of the back; the screen shows only soft blank bubbles, never readable. When the panel calls it the cracked phone, the glass has one small star-shaped crack in the upper LEFT corner of the screen with three short lines, always the same. Must show: matte plum-red back; single round camera lens; soft blank bubbles on the screen.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/beret.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/dtngan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/trong-xe.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/style/anchor-A.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/beret.png, truyen/thue-anh-xin-loi-em/props/dtngan.png, truyen/thue-anh-xin-loi-em/places/trong-xe.png, truyen/thue-anh-xin-loi-em/style/anchor-A.png
 
 ### TWO PANELS → truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-04-05.png
 LEFT half = Panel 04 · MOOD A
@@ -88,7 +88,7 @@ Expression and action: NGAN calls out loudly past us toward the front of the bus
 Lighting: follow the mood. Scene tint over everything: dim blue-green cabin, cold night in the window, one faint amber ceiling light.
 Background: dim aisle behind her, softly blurred.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): NGAN'S PHONE is a slim smartphone with a plain matte plum-red back and one round camera lens in the upper corner of the back; the screen shows only soft blank bubbles, never readable. When the panel calls it the cracked phone, the glass has one small star-shaped crack in the upper LEFT corner of the screen with three short lines, always the same. Must show: matte plum-red back; single round camera lens; soft blank bubbles on the screen.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/ngan/beret.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/dtngan.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/trong-xe.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/style/anchor-A.png
+Refs: truyen/thue-anh-xin-loi-em/characters/ngan/beret.png, truyen/thue-anh-xin-loi-em/props/dtngan.png, truyen/thue-anh-xin-loi-em/places/trong-xe.png, truyen/thue-anh-xin-loi-em/style/anchor-A.png
 
 When all panels are saved, list truyen/thue-anh-xin-loi-em/chapters/ch10/out/ and stop.
 
@@ -97,39 +97,39 @@ I’ll generate the three paired images in one batch, save them to the requested
 codex
 The three image generations are still running. The batch will save each result and list the output directory when they finish.
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a7ae-77ff-7a61-945a-a631b410573e/exec-4ce0998f-1725-41df-95bb-ddd34b33dd6d.png' '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-01-06.png' && printf '%s ok\\n' 01 06 >> '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a7ae-77ff-7a61-945a-a631b410573e/exec-4ce0998f-1725-41df-95bb-ddd34b33dd6d.png' 'truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-01-06.png' && printf '%s ok\\n' 01 06 >> 'truyen/thue-anh-xin-loi-em/chapters/ch10/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a7ae-77ff-7a61-945a-a631b410573e/exec-4c67ac6d-bfb9-4fea-9034-697110f9139c.png' '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-02-03.png' && printf '%s ok\\n' 02 03 >> '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a7ae-77ff-7a61-945a-a631b410573e/exec-4c67ac6d-bfb9-4fea-9034-697110f9139c.png' 'truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-02-03.png' && printf '%s ok\\n' 02 03 >> 'truyen/thue-anh-xin-loi-em/chapters/ch10/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp '/Users/nghialt1/.codex/generated_images/01a2a7ae-77ff-7a61-945a-a631b410573e/exec-4071d9db-9385-433a-9a3f-d47d53c4ab9b.png' '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-04-05.png' && printf '%s ok\\n' 04 05 >> '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/done.txt'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp '~/.codex/generated_images/01a2a7ae-77ff-7a61-945a-a631b410573e/exec-4071d9db-9385-433a-9a3f-d47d53c4ab9b.png' 'truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-04-05.png' && printf '%s ok\\n' 04 05 >> 'truyen/thue-anh-xin-loi-em/chapters/ch10/out/done.txt'" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "ls -la '/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/'" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "ls -la 'truyen/thue-anh-xin-loi-em/chapters/ch10/out/'" in ~/bong-toon
  succeeded in 0ms:
 total 12960
-drwxr-xr-x@ 6 nghialt1  staff      192 Dec 24 17:56 .
-drwxr-xr-x@ 4 nghialt1  staff      128 Dec 24 17:52 ..
--rw-r--r--@ 1 nghialt1  staff  2196761 Dec 24 17:56 _doi-01-06.png
--rw-r--r--@ 1 nghialt1  staff  2164835 Dec 24 17:56 _doi-02-03.png
--rw-r--r--@ 1 nghialt1  staff  2265014 Dec 24 17:56 _doi-04-05.png
--rw-r--r--@ 1 nghialt1  staff       36 Dec 24 17:56 done.txt
+drwxr-xr-x@ 6 toi  staff      192 Dec 24 17:56 .
+drwxr-xr-x@ 4 toi  staff      128 Dec 24 17:52 ..
+-rw-r--r--@ 1 toi  staff  2196761 Dec 24 17:56 _doi-01-06.png
+-rw-r--r--@ 1 toi  staff  2164835 Dec 24 17:56 _doi-02-03.png
+-rw-r--r--@ 1 toi  staff  2265014 Dec 24 17:56 _doi-04-05.png
+-rw-r--r--@ 1 toi  staff       36 Dec 24 17:56 done.txt
 
 codex
 Saved all six panels as three paired images:
 
-- [Panels 01 and 06](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-01-06.png)
-- [Panels 02 and 03](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-02-03.png)
-- [Panels 04 and 05](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-04-05.png)
+- [Panels 01 and 06](truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-01-06.png)
+- [Panels 02 and 03](truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-02-03.png)
+- [Panels 04 and 05](truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-04-05.png)
 
-The output directory also contains [done.txt](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/done.txt).
+The output directory also contains [done.txt](truyen/thue-anh-xin-loi-em/chapters/ch10/out/done.txt).
 tokens used
 12,965
 Saved all six panels as three paired images:
 
-- [Panels 01 and 06](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-01-06.png)
-- [Panels 02 and 03](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-02-03.png)
-- [Panels 04 and 05](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-04-05.png)
+- [Panels 01 and 06](truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-01-06.png)
+- [Panels 02 and 03](truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-02-03.png)
+- [Panels 04 and 05](truyen/thue-anh-xin-loi-em/chapters/ch10/out/_doi-04-05.png)
 
-The output directory also contains [done.txt](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch10/out/done.txt).
+The output directory also contains [done.txt](truyen/thue-anh-xin-loi-em/chapters/ch10/out/done.txt).

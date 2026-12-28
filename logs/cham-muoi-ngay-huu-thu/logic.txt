@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+workdir: logs/cham-muoi-ngay-huu-thu
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -15,14 +15,14 @@ user
 codex
 Tôi sẽ đọc mục lục tài liệu trước, rồi đối chiếu ba nguồn truyện theo từng chương để tìm lỗi và đề xuất câu thoại vá cụ thể.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat docs/README.md' in logs/cham-muoi-ngay-huu-thu
  exited 1 in 0ms:
 cat: docs/README.md: No such file or directory
 
 exec
-/bin/zsh -lc "pwd && rg --files -g 'README.md' -g 'outline.md' -g 'world.json' -g 'thoai.txt' -g 'AGENTS.md' | head -100" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc "pwd && rg --files -g 'README.md' -g 'outline.md' -g 'world.json' -g 'thoai.txt' -g 'AGENTS.md' | head -100" in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
-/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+logs/cham-muoi-ngay-huu-thu
 world.json
 outline.md
 thoai.txt
@@ -30,7 +30,7 @@ thoai.txt
 codex
 Thư mục truyện không có `docs/README.md` như chỉ dẫn; tôi đang kiểm tra mục lục ở thư mục dự án cha, đồng thời đọc trực tiếp ba tệp được yêu cầu.
 exec
-/bin/zsh -lc 'for f in ../docs/README.md ../../docs/README.md ../../../docs/README.md; do if test -f "$f"; then cat "$f"; break; fi; done' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'for f in ../docs/README.md ../../docs/README.md ../../../docs/README.md; do if test -f "$f"; then cat "$f"; break; fi; done' in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -98,7 +98,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'wc -l outline.md world.json thoai.txt && cat outline.md && cat world.json && cat thoai.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'wc -l outline.md world.json thoai.txt && cat outline.md && cat world.json && cat thoai.txt' in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
      109 outline.md
      154 world.json
@@ -369,7 +369,7 @@ Vòng 2:
 }
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+workdir: logs/cham-muoi-ngay-huu-thu
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -384,25 +384,25 @@ Bạn là biên tập viên webtoon tiếng Việt khó tính. Đọc thoai.txt:
 codex
 Tôi sẽ đối chiếu lời thoại với hồ sơ nhân vật và thuật ngữ, rồi chọn tối đa 15 chỗ cần sửa nhất.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat docs/README.md' in logs/cham-muoi-ngay-huu-thu
  exited 1 in 0ms:
 cat: docs/README.md: No such file or directory
 
 exec
-/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
-/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+logs/cham-muoi-ngay-huu-thu
 muoi-ngay-huu-thu.md
 thoai.txt
 
 exec
-/bin/zsh -lc 'cat thoai.txt' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat thoai.txt' in logs/cham-muoi-ngay-huu-thu
 exec
-/bin/zsh -lc 'cat muoi-ngay-huu-thu.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat muoi-ngay-huu-thu.md' in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+workdir: logs/cham-muoi-ngay-huu-thu
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -417,14 +417,14 @@ Bạn là biên tập viên webtoon tiếng Việt khó tính. Đọc thoai.txt:
 codex
 Tôi sẽ đối chiếu lời thoại với hồ sơ nhân vật và thuật ngữ, rồi chọn tối đa 15 chỗ cần sửa nhất.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc 'cat docs/README.md' in logs/cham-muoi-ngay-huu-thu
  exited 1 in 0ms:
 cat: docs/README.md: No such file or directory
 
 exec
-/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc "pwd && rg --files -g 'thoai.txt' -g 'muoi-ngay-huu-thu.md' -g 'README.md' -g 'AGENTS.md'" in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
-/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+logs/cham-muoi-ngay-huu-thu
 muoi-ngay-huu-thu.md
 thoai.txt
 
@@ -516,7 +516,7 @@ Tự chấm thường cao hơn thật khoảng 1 điểm.
 
 
 exec
-/bin/zsh -lc "cat ../../docs/quy-trinh/5-cham-diem.md; cat outline.md | tail -45; rg -n '"'^###|''^##|ch0[1-9]|ch10|'"\\[([0-9]+\\.)' thoai.txt" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc "cat ../../docs/quy-trinh/5-cham-diem.md; cat outline.md | tail -45; rg -n '"'^###|''^##|ch0[1-9]|ch10|'"\\[([0-9]+\\.)' thoai.txt" in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
 # 5. Chấm điểm và vòng sửa
 
@@ -634,7 +634,7 @@ Vòng 2:
 139:## Việc còn dở
 
 exec
-/bin/zsh -lc "python3 -c 'import json,glob; fs=sorted(glob.glob(\"../../truyen/muoi-ngay-huu-thu/chapters/ch*/script.json\")); print(\"files\",len(fs)); [(print(\"\\nCH\",d[\"n\"]),[(print(\"[\"+str(d[\"n\"])+\".\"+str(i)+\"] \"+\" | \".join(str(x.get(\"who\"))+\": \"+x.get(\"text\",\"\") for x in p[\"dialogue\"]))) for i,p in enumerate(d[\"panels\"],1) if p[\"dialogue\"]]) for d in map(lambda f:json.load(open(f)),fs)]'" in /Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu
+/bin/zsh -lc "python3 -c 'import json,glob; fs=sorted(glob.glob(\"../../truyen/muoi-ngay-huu-thu/chapters/ch*/script.json\")); print(\"files\",len(fs)); [(print(\"\\nCH\",d[\"n\"]),[(print(\"[\"+str(d[\"n\"])+\".\"+str(i)+\"] \"+\" | \".join(str(x.get(\"who\"))+\": \"+x.get(\"text\",\"\") for x in p[\"dialogue\"]))) for i,p in enumerate(d[\"panels\"],1) if p[\"dialogue\"]]) for d in map(lambda f:json.load(open(f)),fs)]'" in logs/cham-muoi-ngay-huu-thu
  succeeded in 0ms:
 files 10
 
@@ -853,7 +853,7 @@ CH 10
 [10.25] thuongcung: “Trong cung còn một bức tranh Khúc Mặc bồi. Ông dặn: chỉ con gái ông được bóc.”
 
 codex
-Tôi chấm dựa trên [outline.md](/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/outline.md), [world.json](/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/world.json) và kịch bản 10 chương. Lưu ý: [thoai.txt](/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/thoai.txt) hiện là log một lượt chấm trước, không chứa toàn bộ thoại; tôi đọc trực tiếp `script.json` để kiểm tra bản thực tế.
+Tôi chấm dựa trên [outline.md](logs/cham-muoi-ngay-huu-thu/outline.md), [world.json](logs/cham-muoi-ngay-huu-thu/world.json) và kịch bản 10 chương. Lưu ý: [thoai.txt](logs/cham-muoi-ngay-huu-thu/thoai.txt) hiện là log một lượt chấm trước, không chứa toàn bộ thoại; tôi đọc trực tiếp `script.json` để kiểm tra bản thực tế.
 
 ## Logic: 6/10
 
@@ -902,7 +902,7 @@ Các lỗi dưới đây gồm mâu thuẫn thực sự và những chỗ thiế
 Tổng thể, ba cú lật liên quan nhau và có thể mạnh hơn nhiều nếu vá luật hưu thư, cho Diễn một lý do im lặng khó phá hơn, và để Tiên **chứng minh** bức thật thay vì được sự cố trao đáp án.
 tokens used
 29,681
-Tôi chấm dựa trên [outline.md](/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/outline.md), [world.json](/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/world.json) và kịch bản 10 chương. Lưu ý: [thoai.txt](/Users/nghialt1/bong-toon/logs/cham-muoi-ngay-huu-thu/thoai.txt) hiện là log một lượt chấm trước, không chứa toàn bộ thoại; tôi đọc trực tiếp `script.json` để kiểm tra bản thực tế.
+Tôi chấm dựa trên [outline.md](logs/cham-muoi-ngay-huu-thu/outline.md), [world.json](logs/cham-muoi-ngay-huu-thu/world.json) và kịch bản 10 chương. Lưu ý: [thoai.txt](logs/cham-muoi-ngay-huu-thu/thoai.txt) hiện là log một lượt chấm trước, không chứa toàn bộ thoại; tôi đọc trực tiếp `script.json` để kiểm tra bản thực tế.
 
 ## Logic: 6/10
 

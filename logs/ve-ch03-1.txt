@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -43,7 +43,7 @@ When all panels are saved, list chapters/ch03/out/ and stop.
 codex
 Tôi sẽ tạo lần lượt hai khung theo ảnh nhân vật và phong cách đã cung cấp, rồi kiểm tra thư mục kết quả.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -109,9 +109,9 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 codex
 Tôi dùng hướng dẫn imagegen để tạo ảnh và giữ nguyên thứ tự từng khung như yêu cầu.
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
  succeeded in 0ms:
 # 3. Vẽ ảnh
 
@@ -489,12 +489,12 @@ If installation is not possible in this environment, tell the user which depende
 
 2026-12-16T01:17:27.148592Z ERROR codex_core::tools::router: error=`referenced_image_paths` must contain at most 5 paths
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6c-3412-70b1-90c1-e00776d7b1f5/exec-089eb337-7678-4160-afa8-f40fac15e80b.png chapters/ch03/out/05a.png && printf '07 ok\\n' >> chapters/ch03/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c6c-3412-70b1-90c1-e00776d7b1f5/exec-089eb337-7678-4160-afa8-f40fac15e80b.png chapters/ch03/out/05a.png && printf '07 ok\\n' >> chapters/ch03/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 codex
 Khung 07 đã được lưu. Tôi đang tạo khung 09.
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6c-3412-70b1-90c1-e00776d7b1f5/exec-a101b188-e526-4a03-974d-c6b4bf0a5f9c.png chapters/ch03/out/06a.png && printf '09 ok\\n' >> chapters/ch03/out/done.txt && ls chapters/ch03/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c6c-3412-70b1-90c1-e00776d7b1f5/exec-a101b188-e526-4a03-974d-c6b4bf0a5f9c.png chapters/ch03/out/06a.png && printf '09 ok\\n' >> chapters/ch03/out/done.txt && ls chapters/ch03/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png

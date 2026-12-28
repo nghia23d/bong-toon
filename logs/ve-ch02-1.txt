@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -35,7 +35,7 @@ When all panels are saved, list chapters/ch02/out/ and stop.
 codex
 Tôi sẽ tạo panel 19 theo các ảnh tham chiếu và lưu đúng đường dẫn yêu cầu, rồi kiểm tra danh sách thư mục đầu ra.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -99,7 +99,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
  succeeded in 0ms:
 # 3. Vẽ ảnh
 
@@ -160,7 +160,7 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 
 2026-12-16T01:17:06.368156Z ERROR codex_core::tools::router: error=`referenced_image_paths` must contain at most 5 paths
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c6b-e5d4-78d3-8356-b46488494da9/exec-fbdc77cc-fce0-42a8-9a5d-8eb9593cbe10.png chapters/ch02/out/13a.png && printf '19 ok\\n' >> chapters/ch02/out/done.txt && ls chapters/ch02/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c6b-e5d4-78d3-8356-b46488494da9/exec-fbdc77cc-fce0-42a8-9a5d-8eb9593cbe10.png chapters/ch02/out/13a.png && printf '19 ok\\n' >> chapters/ch02/out/done.txt && ls chapters/ch02/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 01a.png
@@ -182,7 +182,7 @@ exec
 done.txt
 
 codex
-Đã lưu panel 19 vào [13a.png](/Users/nghialt1/bong-toon/chapters/ch02/out/13a.png) và thêm `19 ok` vào `done.txt`.
+Đã lưu panel 19 vào [13a.png](chapters/ch02/out/13a.png) và thêm `19 ok` vào `done.txt`.
 
 Thư mục `chapters/ch02/out/`:
 
@@ -193,7 +193,7 @@ Thư mục `chapters/ch02/out/`:
 ```
 tokens used
 35,700
-Đã lưu panel 19 vào [13a.png](/Users/nghialt1/bong-toon/chapters/ch02/out/13a.png) và thêm `19 ok` vào `done.txt`.
+Đã lưu panel 19 vào [13a.png](chapters/ch02/out/13a.png) và thêm `19 ok` vào `done.txt`.
 
 Thư mục `chapters/ch02/out/`:
 

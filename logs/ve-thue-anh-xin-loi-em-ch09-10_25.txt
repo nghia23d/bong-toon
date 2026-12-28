@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -50,14 +50,14 @@ Expression and action: on the RIGHT DIEU stands at the covered upright piano and
 Lighting: follow the mood. Scene tint over everything: warm honey-gold lamp light, deep blue night behind the glass garden door.
 Background: honey-coloured plank walls, softly blurred; at the RIGHT edge the upright piano completely covered by its dusty-mauve velvet cloth with a short fringe, no keys and no wood visible.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): THE COVERED PIANO is the mother's old upright piano completely hidden under one heavy dusty-mauve velvet cloth with a short fringe: only the stepped shape of the piano shows, no keys, no wood. Must show: dusty-mauve velvet cloth with short fringe over the whole piano; no keys and no wood visible.
-Refs: /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/dieu/default.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/characters/tin/skyblue.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/props/danmaphu.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/places/nha-tin.png, /Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/style/anchor-D.png
+Refs: truyen/thue-anh-xin-loi-em/characters/dieu/default.png, truyen/thue-anh-xin-loi-em/characters/tin/skyblue.png, truyen/thue-anh-xin-loi-em/props/danmaphu.png, truyen/thue-anh-xin-loi-em/places/nha-tin.png, truyen/thue-anh-xin-loi-em/style/anchor-D.png
 
 When all panels are saved, list truyen/thue-anh-xin-loi-em/chapters/ch09/out/ and stop.
 
 codex
 Tôi sẽ tạo ảnh đôi cho hai khung theo các tham chiếu đã cho và lưu vào thư mục đầu ra.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2a7ae-c0f1-7331-9fc1-643f216ac923/exec-09f6a25a-9ac7-45b1-8dae-d641b41c1e3c.png\" \"truyen/thue-anh-xin-loi-em/chapters/ch09/out/_doi-10-25.png\" && printf '11 ok\\n26 ok\\n' >> truyen/thue-anh-xin-loi-em/chapters/ch09/out/done.txt && ls truyen/thue-anh-xin-loi-em/chapters/ch09/out/" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2a7ae-c0f1-7331-9fc1-643f216ac923/exec-09f6a25a-9ac7-45b1-8dae-d641b41c1e3c.png\" \"truyen/thue-anh-xin-loi-em/chapters/ch09/out/_doi-10-25.png\" && printf '11 ok\\n26 ok\\n' >> truyen/thue-anh-xin-loi-em/chapters/ch09/out/done.txt && ls truyen/thue-anh-xin-loi-em/chapters/ch09/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -96,7 +96,7 @@ _doi-10-25.png
 done.txt
 
 codex
-Đã lưu ảnh đôi cho khung 11 và 26 tại [_doi-10-25.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch09/out/_doi-10-25.png) và cập nhật `done.txt`.
+Đã lưu ảnh đôi cho khung 11 và 26 tại [_doi-10-25.png](truyen/thue-anh-xin-loi-em/chapters/ch09/out/_doi-10-25.png) và cập nhật `done.txt`.
 tokens used
 9,337
-Đã lưu ảnh đôi cho khung 11 và 26 tại [_doi-10-25.png](/Users/nghialt1/bong-toon/truyen/thue-anh-xin-loi-em/chapters/ch09/out/_doi-10-25.png) và cập nhật `done.txt`.
+Đã lưu ảnh đôi cho khung 11 và 26 tại [_doi-10-25.png](truyen/thue-anh-xin-loi-em/chapters/ch09/out/_doi-10-25.png) và cập nhật `done.txt`.

@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -53,7 +53,7 @@ Expression and action: grand establishing shot from high at the back of the hall
 Lighting: follow the mood. Scene tint over everything: warm red-gold lantern light.
 Background: the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): SCROLL BOX is a long dark wooden box, as long as a forearm and a half, for storing a rolled painting, with a carved pear-blossom family crest on its lid and a pale water stain across one corner of the lid. Must show: long dark wooden box; carved pear-blossom crest on lid; pale water stain across one lid corner.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/tho.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/phuc/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/quan.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/tho.png, truyen/muoi-ngay-huu-thu/characters/dien/default.png, truyen/muoi-ngay-huu-thu/characters/phuc/default.png, truyen/muoi-ngay-huu-thu/characters/dien/quan.png, truyen/muoi-ngay-huu-thu/characters/hac/default.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-05b-06.png
 LEFT half = Panel 04 · MOOD A
@@ -70,7 +70,7 @@ Characters: mid-ground: BUI DIEN is a MAN, 28, a high judicial official. Very ta
 Expression and action: an elderly COURT LADY, Senior Palace Matron Ha, about 65, small and very straight-backed, silver hair in a formal bun with plain jade pins, dark green palace robe embroidered with pale clouds, calm sharp eyes turns her gaze to DIEN; DIEN steps aside and gestures toward the back of the hall.
 Lighting: follow the mood. Scene tint over everything: bright white noon light through lattice doors.
 Background: the main hall of a noble Chinese mansion set for a banquet: dark lacquered pillars, rows of low tables with dishes, red silk lanterns, a long scroll stand at the head of the hall, carved wooden lattice doors open to a courtyard at dusk.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/hac/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/quan.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/giaycamdo.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/sanh-tiec.png
+Refs: truyen/muoi-ngay-huu-thu/characters/hac/default.png, truyen/muoi-ngay-huu-thu/characters/dien/quan.png, truyen/muoi-ngay-huu-thu/props/giaycamdo.png, truyen/muoi-ngay-huu-thu/places/sanh-tiec.png
 
 ### TWO PANELS → truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-07b-11.png
 LEFT half = Panel 07 · MOOD A
@@ -87,7 +87,7 @@ Expression and action: TIEN lets drops of water fall from a brush onto two red s
 Lighting: follow the mood. Scene tint over everything: bright white noon light.
 Background: table.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): PAWN TICKET is a narrow yellowish strip of paper, about a hand's length and two fingers wide, with illegible brush strokes and a square red seal impression at the bottom; the seal blurs and bleeds pink in water. Must show: narrow yellowish paper strip; square red seal at bottom; illegible brush strokes. DIVORCE LETTER is a stiff cream-coloured paper sheet, palm-sized folds when creased, covered in illegible brush strokes with a square red seal impression in its corner. It is two layers: a thick cream outer sheet carrying the red seal, and a thin translucent inner layer peeled from it; it is often crumpled and smoothed flat, and ends torn in two halves. Must show: cream paper with crumpled creases; square red seal impression in corner; thick outer sheet plus thin translucent inner layer; illegible brush strokes.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/tho.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/giaycamdo.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/huuthu.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/sanh-tiec.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/tho.png, truyen/muoi-ngay-huu-thu/props/giaycamdo.png, truyen/muoi-ngay-huu-thu/props/huuthu.png, truyen/muoi-ngay-huu-thu/places/sanh-tiec.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch10/out/ and stop.
 
@@ -96,16 +96,16 @@ Tôi sẽ tạo ba ảnh đôi theo đúng các ảnh tham chiếu và lưu vào
 codex
 Các ảnh đang được tạo; tôi sẽ lưu kết quả ngay khi công cụ hoàn tất.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2856b-71a8-7580-878e-ff8cf1eed8ef/exec-45bde932-7e0d-4afa-91d9-65808f9f1c52.png\" \"/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-01c-04c.png\" && printf '%s\\n' '01c-04c ok' >> \"/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/done.txt\"" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2856b-71a8-7580-878e-ff8cf1eed8ef/exec-45bde932-7e0d-4afa-91d9-65808f9f1c52.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-01c-04c.png\" && printf '%s\\n' '01c-04c ok' >> \"truyen/muoi-ngay-huu-thu/chapters/ch10/out/done.txt\"" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2856b-71a8-7580-878e-ff8cf1eed8ef/exec-e58757d0-b6bd-4e5d-8151-0d3c7c099718.png\" \"/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-05b-06.png\" && printf '%s\\n' '05b-06 ok' >> \"/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/done.txt\"" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2856b-71a8-7580-878e-ff8cf1eed8ef/exec-e58757d0-b6bd-4e5d-8151-0d3c7c099718.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-05b-06.png\" && printf '%s\\n' '05b-06 ok' >> \"truyen/muoi-ngay-huu-thu/chapters/ch10/out/done.txt\"" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a2856b-71a8-7580-878e-ff8cf1eed8ef/exec-1fcb015c-1898-4d20-b3a2-9999b82e8d71.png\" \"/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-07b-11.png\" && printf '%s\\n' '07b-11 ok' >> \"/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/done.txt\"" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a2856b-71a8-7580-878e-ff8cf1eed8ef/exec-1fcb015c-1898-4d20-b3a2-9999b82e8d71.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-07b-11.png\" && printf '%s\\n' '07b-11 ok' >> \"truyen/muoi-ngay-huu-thu/chapters/ch10/out/done.txt\"" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls "/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/"' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls "truyen/muoi-ngay-huu-thu/chapters/ch10/out/"' in ~/bong-toon
  succeeded in 0ms:
 _doi-01c-04c.png
 _doi-05b-06.png
@@ -115,13 +115,13 @@ done.txt
 codex
 Đã lưu ba ảnh đôi và cập nhật `done.txt`:
 
-- [_doi-01c-04c.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-01c-04c.png)
-- [_doi-05b-06.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-05b-06.png)
-- [_doi-07b-11.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-07b-11.png)
+- [_doi-01c-04c.png](truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-01c-04c.png)
+- [_doi-05b-06.png](truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-05b-06.png)
+- [_doi-07b-11.png](truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-07b-11.png)
 tokens used
 14,372
 Đã lưu ba ảnh đôi và cập nhật `done.txt`:
 
-- [_doi-01c-04c.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-01c-04c.png)
-- [_doi-05b-06.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-05b-06.png)
-- [_doi-07b-11.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-07b-11.png)
+- [_doi-01c-04c.png](truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-01c-04c.png)
+- [_doi-05b-06.png](truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-05b-06.png)
+- [_doi-07b-11.png](truyen/muoi-ngay-huu-thu/chapters/ch10/out/_doi-07b-11.png)

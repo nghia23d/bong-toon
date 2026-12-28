@@ -1,7 +1,7 @@
 Reading prompt from stdin...
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -35,7 +35,7 @@ When all panels are saved, list chapters/ch04/out/ and stop.
 codex
 Tôi sẽ tạo panel 12 theo các ảnh nhân vật và mẫu nét đã cho, rồi lưu và cập nhật trạng thái đúng đường dẫn yêu cầu.
 exec
-/bin/zsh -lc 'cat docs/README.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/README.md' in ~/bong-toon
  succeeded in 0ms:
 # Mục lục tài liệu Nghĩa Toon
 
@@ -99,7 +99,7 @@ chạy npm run build; báo lại: đã làm gì, điểm, còn thiếu gì. Khô
 ```
 
 exec
-/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat docs/quy-trinh/3-ve-anh.md' in ~/bong-toon
  succeeded in 0ms:
 # 3. Vẽ ảnh
 
@@ -159,7 +159,7 @@ Cách xem nhanh: ghép tờ tổng hợp mọi khung của chương (contact she
 `logs/cost.csv`. Gió Ngược: chương 1 18/18 khung trong 4 lượt, chương 2 13/13 trong 2 lượt.
 
 exec
-/bin/zsh -lc 'cat /Users/nghialt1/.codex/skills/.system/imagegen/SKILL.md' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cat ~/.codex/skills/.system/imagegen/SKILL.md' in ~/bong-toon
  succeeded in 0ms:
 ---
 name: "imagegen"
@@ -481,9 +481,9 @@ codex
 Tôi dùng skill imagegen để vẽ khung truyện, giữ nguyên mô tả và bố cục vùng trống theo yêu cầu.
 2026-12-16T01:26:18.809498Z ERROR codex_core::tools::router: error=`referenced_image_paths` must contain at most 5 paths
 exec
-/bin/zsh -lc "cp /Users/nghialt1/.codex/generated_images/01a27c74-4ef6-78f0-b6bb-9438b0dfeaed/exec-45afe71f-dc65-49bc-88a2-6b7cd843d490.png chapters/ch04/out/08a.png
+/bin/zsh -lc "cp ~/.codex/generated_images/01a27c74-4ef6-78f0-b6bb-9438b0dfeaed/exec-45afe71f-dc65-49bc-88a2-6b7cd843d490.png chapters/ch04/out/08a.png
 printf '12 ok\\n' >> chapters/ch04/out/done.txt
-ls chapters/ch04/out/" in /Users/nghialt1/bong-toon
+ls chapters/ch04/out/" in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -504,7 +504,7 @@ ls chapters/ch04/out/" in /Users/nghialt1/bong-toon
 done.txt
 
 codex
-Đã lưu panel 12 tại [08a.png](/Users/nghialt1/bong-toon/chapters/ch04/out/08a.png) và ghi `12 ok` vào `done.txt`.
+Đã lưu panel 12 tại [08a.png](chapters/ch04/out/08a.png) và ghi `12 ok` vào `done.txt`.
 
 ```text
 01.png  02.png  03.png  04.png  05.png  05a.png
@@ -513,7 +513,7 @@ codex
 ```
 tokens used
 37,498
-Đã lưu panel 12 tại [08a.png](/Users/nghialt1/bong-toon/chapters/ch04/out/08a.png) và ghi `12 ok` vào `done.txt`.
+Đã lưu panel 12 tại [08a.png](chapters/ch04/out/08a.png) và ghi `12 ok` vào `done.txt`.
 
 ```text
 01.png  02.png  03.png  04.png  05.png  05a.png

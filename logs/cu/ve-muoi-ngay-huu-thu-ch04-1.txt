@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -48,17 +48,17 @@ Characters: mid-ground: KHUC TIEN is a WOMAN, 22, a commoner craftswoman married
 Expression and action: TIEN holds the bundle of copied letters up toward DIEN FIX: DIEN wears his official outfit: dark crimson round-collar robe, black belt, iron tally plaque, black gauze hat with two stiff side wings..
 Lighting: follow the mood. Scene tint over everything: dim amber candlelight in dark wood.
 Background: a severe dark-wood study: a broad desk with neatly stacked case files tied with red string, an ink stone and brush rack, a cabinet with small brass-handled drawers, one tall candle lamp, bare walls.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/default.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/dien/quan.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/thuxanh.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/thu-phong.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/default.png, truyen/muoi-ngay-huu-thu/characters/dien/quan.png, truyen/muoi-ngay-huu-thu/props/thuxanh.png, truyen/muoi-ngay-huu-thu/places/thu-phong.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch04/out/ and stop.
 
 codex
 Tôi sẽ tạo ảnh đôi cho hai khung 07 và 13 theo đúng các ảnh tham chiếu, rồi lưu kết quả vào thư mục đã chỉ định.
 exec
-/bin/zsh -lc "cp \"/Users/nghialt1/.codex/generated_images/01a28565-b6e4-7d22-bd1f-d79d23c83413/exec-19e5770b-43aa-450a-b4e2-34c49beb5a7d.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch04/out/_doi-07-12.png\" && printf '07 ok\\n13 ok\\n' >> truyen/muoi-ngay-huu-thu/chapters/ch04/out/done.txt" in /Users/nghialt1/bong-toon
+/bin/zsh -lc "cp \"~/.codex/generated_images/01a28565-b6e4-7d22-bd1f-d79d23c83413/exec-19e5770b-43aa-450a-b4e2-34c49beb5a7d.png\" \"truyen/muoi-ngay-huu-thu/chapters/ch04/out/_doi-07-12.png\" && printf '07 ok\\n13 ok\\n' >> truyen/muoi-ngay-huu-thu/chapters/ch04/out/done.txt" in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch04/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch04/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -83,7 +83,7 @@ _doi-07-12.png
 done.txt
 
 codex
-Đã lưu ảnh đôi cho khung 07 và 13 tại [_doi-07-12.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch04/out/_doi-07-12.png) và ghi trạng thái vào `done.txt`.
+Đã lưu ảnh đôi cho khung 07 và 13 tại [_doi-07-12.png](truyen/muoi-ngay-huu-thu/chapters/ch04/out/_doi-07-12.png) và ghi trạng thái vào `done.txt`.
 tokens used
 7,438
-Đã lưu ảnh đôi cho khung 07 và 13 tại [_doi-07-12.png](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch04/out/_doi-07-12.png) và ghi trạng thái vào `done.txt`.
+Đã lưu ảnh đôi cho khung 07 và 13 tại [_doi-07-12.png](truyen/muoi-ngay-huu-thu/chapters/ch04/out/_doi-07-12.png) và ghi trạng thái vào `done.txt`.

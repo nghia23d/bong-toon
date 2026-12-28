@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -40,17 +40,17 @@ Expression and action: TIEN ties a dark charcoal hooded cloak over her indigo cl
 Lighting: follow the mood. Scene tint over everything: soft lavender dusk with a warm oil lamp.
 Background: a modest side-courtyard room turned into a mounting workshop: a long low workbench with stacks of rice paper, paste bowls, wide flat brushes, a drying board on the wall, paper lattice windows facing a courtyard with a blooming pear tree.
 Props (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): TIEN'S BAMBOO SPATULA is a long thin flat strip of pale bamboo, about the length of a hand and a half, with a rounded tip, used to split layers of paper and normally pushed through her low bun like a hairpin. Must show: long thin flat pale bamboo strip; pushed through low bun like a hairpin; used to peel paper layers.
-Refs: /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/characters/tien/dem.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/quebocgiay.png, /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/places/tay-vien.png
+Refs: truyen/muoi-ngay-huu-thu/characters/tien/dem.png, truyen/muoi-ngay-huu-thu/props/quebocgiay.png, truyen/muoi-ngay-huu-thu/places/tay-vien.png
 
 When all panels are saved, list truyen/muoi-ngay-huu-thu/chapters/ch08/out/ and stop.
 
 codex
 Tôi sẽ tạo khung 01 theo đúng các ảnh tham chiếu và lưu vào thư mục đầu ra.
 exec
-/bin/zsh -lc 'cp "/Users/nghialt1/.codex/generated_images/01a2866f-39cb-7a51-bea1-011769788df1/exec-f5b24760-792d-4fb6-9f6c-3eb977ac209f.png" "truyen/muoi-ngay-huu-thu/chapters/ch08/out/01.png" && echo "01 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch08/out/done.txt' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'cp "~/.codex/generated_images/01a2866f-39cb-7a51-bea1-011769788df1/exec-f5b24760-792d-4fb6-9f6c-3eb977ac209f.png" "truyen/muoi-ngay-huu-thu/chapters/ch08/out/01.png" && echo "01 ok" >> truyen/muoi-ngay-huu-thu/chapters/ch08/out/done.txt' in ~/bong-toon
  succeeded in 0ms:
 exec
-/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch08/out/' in /Users/nghialt1/bong-toon
+/bin/zsh -lc 'ls truyen/muoi-ngay-huu-thu/chapters/ch08/out/' in ~/bong-toon
  succeeded in 0ms:
 01.png
 02.png
@@ -75,11 +75,11 @@ exec
 done.txt
 
 codex
-Đã lưu [khung 01]( /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/01.png) và ghi `01 ok` vào `done.txt`.
+Đã lưu [khung 01]( truyen/muoi-ngay-huu-thu/chapters/ch08/out/01.png) và ghi `01 ok` vào `done.txt`.
 
 Thư mục đầu ra hiện có: `01.png`, `02.png`, `02a.png`, `03b.png`, `04.png`, `05b.png`, `07.png`, `08b.png`, `09b.png`, `11.png`, `12b.png`, `13.png`, `14b.png`, `15.png`, `17.png`, `19c.png`, `20d.png`, `21.png`, `22b.png`, `23b.png` và `done.txt`.
 tokens used
 5,476
-Đã lưu [khung 01]( /Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/chapters/ch08/out/01.png) và ghi `01 ok` vào `done.txt`.
+Đã lưu [khung 01]( truyen/muoi-ngay-huu-thu/chapters/ch08/out/01.png) và ghi `01 ok` vào `done.txt`.
 
 Thư mục đầu ra hiện có: `01.png`, `02.png`, `02a.png`, `03b.png`, `04.png`, `05b.png`, `07.png`, `08b.png`, `09b.png`, `11.png`, `12b.png`, `13.png`, `14b.png`, `15.png`, `17.png`, `19c.png`, `20d.png`, `21.png`, `22b.png`, `23b.png` và `done.txt`.

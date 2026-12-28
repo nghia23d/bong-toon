@@ -1,6 +1,6 @@
 OpenAI Codex v0.165.0-alpha.1.2
 --------
-workdir: /Users/nghialt1/bong-toon
+workdir: ~/bong-toon
 model: gpt-6.1-terra
 provider: openai
 approval: never
@@ -28,24 +28,24 @@ codex
 Ba ảnh đã được tạo; que tre có thêm họa tiết không được yêu cầu, nên tôi đang tạo lại ảnh đó trước khi lưu.
 exec
 /bin/zsh -lc 'mkdir -p truyen/muoi-ngay-huu-thu/props
-cp /Users/nghialt1/.codex/generated_images/01a27fe3-f0cd-7011-a638-4719483227ac/exec-ba4aee91-c4a8-4131-a070-e2c2475c64f3.png truyen/muoi-ngay-huu-thu/props/quebocgiay.png
-cp /Users/nghialt1/.codex/generated_images/01a27fe3-f0cd-7011-a638-4719483227ac/exec-60029c12-4a2a-42ec-a779-d92b77ac4a19.png truyen/muoi-ngay-huu-thu/props/thuxanh.png
-cp /Users/nghialt1/.codex/generated_images/01a27fe3-f0cd-7011-a638-4719483227ac/exec-458a6487-1442-4662-8871-63140e10043a.png truyen/muoi-ngay-huu-thu/props/tranhgia.png' in /Users/nghialt1/bong-toon
+cp ~/.codex/generated_images/01a27fe3-f0cd-7011-a638-4719483227ac/exec-ba4aee91-c4a8-4131-a070-e2c2475c64f3.png truyen/muoi-ngay-huu-thu/props/quebocgiay.png
+cp ~/.codex/generated_images/01a27fe3-f0cd-7011-a638-4719483227ac/exec-60029c12-4a2a-42ec-a779-d92b77ac4a19.png truyen/muoi-ngay-huu-thu/props/thuxanh.png
+cp ~/.codex/generated_images/01a27fe3-f0cd-7011-a638-4719483227ac/exec-458a6487-1442-4662-8871-63140e10043a.png truyen/muoi-ngay-huu-thu/props/tranhgia.png' in ~/bong-toon
  succeeded in 0ms:
 codex
 Đã lưu đủ ba ảnh:
 
-- [Que bóc giấy](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/quebocgiay.png)
-- [Thư xanh](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/thuxanh.png)
-- [Tranh giả](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/tranhgia.png)
+- [Que bóc giấy](truyen/muoi-ngay-huu-thu/props/quebocgiay.png)
+- [Thư xanh](truyen/muoi-ngay-huu-thu/props/thuxanh.png)
+- [Tranh giả](truyen/muoi-ngay-huu-thu/props/tranhgia.png)
 
 Ảnh que tre đã được tạo lại một lần để bỏ họa tiết thừa; bản lưu vẫn chưa thể hiện rõ thao tác bóc các lớp giấy.
 tokens used
 11,494
 Đã lưu đủ ba ảnh:
 
-- [Que bóc giấy](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/quebocgiay.png)
-- [Thư xanh](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/thuxanh.png)
-- [Tranh giả](/Users/nghialt1/bong-toon/truyen/muoi-ngay-huu-thu/props/tranhgia.png)
+- [Que bóc giấy](truyen/muoi-ngay-huu-thu/props/quebocgiay.png)
+- [Thư xanh](truyen/muoi-ngay-huu-thu/props/thuxanh.png)
+- [Tranh giả](truyen/muoi-ngay-huu-thu/props/tranhgia.png)
 
 Ảnh que tre đã được tạo lại một lần để bỏ họa tiết thừa; bản lưu vẫn chưa thể hiện rõ thao tác bóc các lớp giấy.
