@@ -1,0 +1,939 @@
+{
+ "n": 7,
+ "title": "Trả",
+ "hook": "Khế trả đúng thứ hắn nợ. Không thiếu, không dư.",
+ "panels": [
+  {
+   "id": "ch07-p01",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
+     "id": "khe",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, 1boy, from side, full body, dusk, purple sky, snowy cliff, detailed background. The girl: {mo.ca}, standing in front of a small sled to protect it. The man: {khe.c2}, standing opposite her, holding {@so}.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Thứ em cô để lại chỗ tôi. Tôi trả đây.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "01",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p02",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "khe",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "hands focus, close-up, head out of frame, dusk, purple light. A pale elegant hand holds out one single torn yellow page with wavy ink scribbles.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "02",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p03",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, close-up, dusk, blurry purple sky background. The girl: {mo.nua}, holding a yellow paper page with both hands, confused, lips trembling.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Cái gì đây?",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Lời của cô bé. “Em không khóc tới khi chị về.”",
+     "x": 50,
+     "y": 88,
+     "off": true
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "03",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p04",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, upper body, dynamic, dusk, purple sky, snow, detailed background. The girl: {mo.nua}, furious, crying, grabbing the black fur collar of a white robe with both hands, shouting.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "yell",
+     "text": "TRẢ EM TAO ĐÂY!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "04",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p05",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "khe",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, close-up, dusk, purple sky, blurry snow background. The man: {khe.nua}, looking down kindly, eyes almost closed, thin smile.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Tôi nói “thứ em cô để lại”. Tôi có nói “em cô” đâu.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Tôi nói sai chữ nào?",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "05",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p06",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, sitting on the ground, from above, full body, dusk, purple light, snow, detailed background. The girl: {mo.ca}, sitting in the snow, empty eyes, one yellow page beside her hand.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "06",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p07",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, scenery, night, dark blue sky, heavy snowstorm, very steep snowy mountain ridge, one tiny figure climbs, detailed background.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khuya. Dốc cuối lên đèo.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "07",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p08",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, upper body, night, dark blue sky, snowstorm. The boy: {ruoi.kn}, climbing against the wind, one arm in front of his face, ice on his hair, knees bending, exhausted.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Lạnh dữ… Ngồi nghỉ chút…",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "08",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p09",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, close-up, night, dark blue sky, snowstorm. The boy: {ruoi.kn}, slapping his own cheek with his right hand, eyes wide open.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ruoi",
+     "type": "shout",
+     "text": "Không! Ngồi là ngủ. Ngủ là chết queo!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "09",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p10",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, upper body, from below, night, dark blue sky, snowstorm. The boy: {ruoi.kn}, shouting to the sky with one fist raised.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ruoi",
+     "type": "yell",
+     "text": "TUI KHÔNG NGỒI XUỐNG TỚI KHI THẤY MẶT ÔNG!",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "…Có ai nghe không?",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "10",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p11",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, close-up, night, dark blue sky, snow. The huge hairy white face of a giant snow boar with ice tusks peeks out from behind a snow drift, small round eyes, curious.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "heo",
+     "type": "say",
+     "text": "Ụt.",
+     "x": 50,
+     "y": 86
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "11",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p12",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, upper body, night, dark blue sky, snow, pale blue glow. The boy: {ruoi.kn}, eyes glowing yellow and blue, pale blue light around his boots, surprised happy face.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ruoi",
+     "type": "shout",
+     "text": "Vậy cũng tính hả?!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "12",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p13",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, dynamic, night, dark blue sky, snowstorm. {@trau} charges down a steep mountain ridge toward the viewer.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "ĐÙNG ĐÙNG ĐÙNG",
+     "size": "XL",
+     "x": 50,
+     "y": 84,
+     "rotate": -5
+    }
+   ],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "13",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p14",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, close-up, night, dark blue sky, snowstorm. The boy: {ruoi.kn}, sharp grin, blue light on his face, steam from his mouth.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Hèn gì mày bỏ chạy. Trên đó có thứ còn bự hơn.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "heo",
+     "type": "say",
+     "text": "Ụt.",
+     "x": 50,
+     "y": 92,
+     "off": true
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "14",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p15",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, action shot, dynamic pose, from side, night, dark blue sky, snowstorm. The boy: {ruoi.kc}, running uphill and punching through one buffalo made of swirling snow with his grey stone left fist, the snow buffalo bursts apart. Key visual.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "BÙM",
+     "size": "XL",
+     "x": 30,
+     "y": 16,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "15",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p16",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, action shot, night, dark blue sky, snowstorm. The boy: {ruoi.kc}, thrown back by a wave of snow, digging his boots and one stone hand into the ice, still standing, gritted teeth.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Quỳ cũng không… Ngồi cũng không…",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "16",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p17",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, close-up, night, dark blue sky, snow. The girl: {mo.nua}, still sitting, head slowly rising, tears stopped, thinking, sharp eyes.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Cô ngồi từ chiều tới giờ. Tôi còn một chuyện muốn hỏi.",
+     "x": 50,
+     "y": 8,
+     "off": true
+    },
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Cô đi với cậu ấy chín ngày. Cậu ấy cao tới đâu rồi?",
+     "x": 50,
+     "y": 90,
+     "off": true
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "17",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p18",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, extreme close-up, eyes focus, night, dark blue sky. The wide hazel eyes of the girl: {mo}, suddenly understanding something.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "inner",
+     "text": "Hắn hỏi chiều cao. Hắn mà cũng có chuyện phải hỏi.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "18",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p19",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, indoors, close-up, night, warm lamp light, sepia memory. {@cot}, many small thin pencil lines climb up toward the one deep old mark.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Mùa thu vừa rồi, tui đứng vô vừa khít.",
+     "x": 50,
+     "y": 90,
+     "off": true
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "19",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p20",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, upper body, night, dark blue sky, snow. The girl: {mo.nua}, looking up at the viewer with a small pitiful tired face, shrugging, wiping her nose with her sleeve.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Nó hả? Lùn xịt.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Đứng vô cái vạch mẹ nó khắc, còn thiếu cả gang.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "20",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p21",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "khe",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, close-up, night, dark blue sky, blurry snow background. The man: {khe.nua}, relieved happy smile, eyes closed, closing {@so}.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Vậy thì kịp.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Cảm ơn cô. Cô thật thà quá.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "21",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p22",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "khe",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, from behind, full body, night, dark blue sky, snowy ridge. The man: {khe.c2}, jumping lightly from rock to rock up a mountain, robe and tails flying.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "22",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p23",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, upper body, night, dark blue sky, snow. The girl: {mo.nua}, standing up, wiping her tears with her fist, slow sly smile coming back, fierce eyes.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Tin liền.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Cả đời hắn chỉ nghe yêu nói. Có ai nói dối hắn bao giờ đâu.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "23",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p24",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, kneeling, from side, upper body, night, dark blue sky, snow. The girl: {mo.nua}, tying a thick rope around {@tuong} that wears a dark red scarf, gentle and determined.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Mầm. Mình đi đòi nợ.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "24",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p25",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, night, dark blue sky, snowy trail. One giant white shaggy snow boar with huge ice tusks sits in the middle of the trail like a dog, tongue out.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Ê, heo. Còn nhớ tao không? Tao dán bùa lên mũi mày nè.",
+     "x": 50,
+     "y": 8,
+     "off": true
+    },
+    {
+     "who": "heo",
+     "type": "say",
+     "text": "Ụt!!",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "25",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p26",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, upper body, dawn, pale purple sky, clouds below, snowy mountain top, detailed background. The boy: {ruoi.kn}, covered with ice, panting, one eye closed, slowly raising his face.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Gần sáng. Gió ngừng.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "26",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p27",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, scenery, dawn, pale purple sky, from below, {@deo}. {@hon}, gigantic, black and smooth like dark glass, no snow on it.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "27",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p28",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, from behind, very wide shot, dawn, pale purple sky, snowy mountain ridge, detailed background. The boy: {ruoi.kc}, tiny, standing in front of a gigantic wolf-shaped black rock.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Tới rồi.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Chào ông.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "28",
+   "inset_portrait": null,
+   "group_with": null
+  }
+ ]
+}
