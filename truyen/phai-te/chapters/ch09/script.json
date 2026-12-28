@@ -118,14 +118,14 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Té mà chuông kêu? Vậy đâu phải trượt chân?",
+     "text": "Năm đó bà chép sổ cũng nói vậy! Tui tin mà!",
      "x": 50,
      "y": 8
     },
     {
      "who": "dan",
      "type": "say",
-     "text": "Bữa đó… tui cũng cười.",
+     "text": "Xạo! Bữa đó ông cười to nhất!",
      "x": 50,
      "y": 88
     }
@@ -203,18 +203,28 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [
-    {
-     "id": "tru",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "1boy, solo, close-up, sunset, detailed background. The man: {tru.nua}, staring down, his breath stops.",
+   "cast": [],
+   "action_en": "hands focus, close-up, head out of frame, sunset light. A pale shaking hand pulls an old folded piece of torn yellow paper out of a white collar.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "ghi",
+     "type": "say",
+     "text": "…Anh giữ nửa trên?",
+     "x": 50,
+     "y": 8,
+     "off": true
+    },
+    {
+     "who": "tru",
+     "type": "say",
+     "text": "Tối đó ta xé, đọc tới chữ “té” rồi gấp lại. Từ đó chưa mở.",
+     "x": 50,
+     "y": 92,
+     "off": true
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
@@ -224,41 +234,6 @@
   },
   {
    "id": "ch09-p08",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [],
-   "action_en": "hands focus, close-up, head out of frame, sunset light. A pale shaking hand pulls an old folded piece of torn yellow paper out of a white collar.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "ghi",
-     "type": "say",
-     "text": "…Anh giữ nửa kia?",
-     "x": 50,
-     "y": 8,
-     "off": true
-    },
-    {
-     "who": "tru",
-     "type": "say",
-     "text": "Tối đó ta xé nó. Ta chỉ đọc tới chữ “té”.",
-     "x": 50,
-     "y": 92,
-     "off": true
-    }
-   ],
-   "sfx": [],
-   "gap_after": "long",
-   "reuse": null,
-   "image": "08",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch09-p09",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -279,12 +254,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "09",
+   "image": "08",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p10",
+   "id": "ch09-p09",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -311,13 +286,53 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "“…để đỡ đứa nhỏ.”",
+     "text": "“…để đỡ đứa nhỏ. Chuông kêu.”",
      "x": 50,
      "y": 90
     }
    ],
    "sfx": [],
    "gap_after": "long",
+   "reuse": null,
+   "image": "09",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch09-p10",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ghi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "hands focus, close-up, from above, head out of frame, sunset light. The ink stained hand of a girl turns over a torn half page of old yellow paper, small handwriting on the back side, stone floor.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ghi",
+     "type": "say",
+     "text": "Mặt sau nửa của anh còn chữ nè!",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "ghi",
+     "type": "say",
+     "text": "“Ba cái chuông kêu cùng một lúc. Mây trên trời sà xuống.”",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
    "reuse": null,
    "image": "10",
    "inset_portrait": null,
@@ -337,27 +352,27 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, close-up, sunset, detailed background. The girl: {ghi.nua}, eyes moving along the lines, faster and faster.",
+   "action_en": "1girl, solo, extreme close-up, sunset, golden light in her eyes, detailed background. The girl: {ghi.nua}, sudden understanding.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "ghi",
-     "type": "say",
-     "text": "Mặt sau nửa của anh còn chữ nè!",
+     "type": "inner",
+     "text": "Ba cái kêu chung, mây đã sà xuống…",
      "x": 50,
      "y": 8
     },
     {
      "who": "ghi",
-     "type": "say",
-     "text": "“Ba cái chuông kêu cùng một lúc. Mây trên trời sà xuống một khúc.”",
+     "type": "inner",
+     "text": "Vậy bảy cái kêu chung thì…!",
      "x": 50,
      "y": 90
     }
    ],
    "sfx": [],
-   "gap_after": "mid",
+   "gap_after": "long",
    "reuse": null,
    "image": "11",
    "inset_portrait": null,
@@ -369,31 +384,17 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [
-    {
-     "id": "ghi",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "1girl, solo, extreme close-up, sunset, golden light in her eyes, detailed background. The girl: {ghi.nua}, sudden understanding.",
+   "cast": [],
+   "action_en": "1girl, solo, standing in the last row, full body, sunset, everybody around her turns to look, detailed background. {@megi}, hands closed at her sides, shaking voice.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
-     "who": "ghi",
-     "type": "inner",
-     "text": "Ba cái, mây sà một khúc. Hồi nãy sáu cái…",
+     "who": "megi",
+     "type": "say",
+     "text": "Tôi chép đúng. Một cái là của tôi.",
      "x": 50,
      "y": 8
-    },
-    {
-     "who": "ghi",
-     "type": "inner",
-     "text": "Thiếu đúng một cái!",
-     "x": 50,
-     "y": 90
     }
    ],
    "sfx": [],
@@ -410,16 +411,23 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1girl, solo, standing in the last row, full body, sunset, everybody around her turns to look, detailed background. {@megi}, hands closed at her sides, shaking voice.",
+   "action_en": "1girl, solo, child, from below, upper body, sunset, orange sky background. {@mam}, sitting on a very high shoulder, shouting with all her strength.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
-     "who": "megi",
-     "type": "say",
-     "text": "Tôi chép đúng. Một cái là của tôi.",
+     "who": "mam",
+     "type": "yell",
+     "text": "CÒN MỘT CÁI CỦA BA TUI!",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "mam",
+     "type": "yell",
+     "text": "CÚ TÉ ĐẸP NHẤT ĐỜI… LÀ CỦA ANH!",
+     "x": 50,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -443,72 +451,6 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, sunset, detailed background. The man: {tru.nua}, lost, looking around like a child.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "tru",
-     "type": "say",
-     "text": "Hôm đó còn hai cái nữa. Của ai?",
-     "x": 50,
-     "y": 8
-    }
-   ],
-   "sfx": [],
-   "gap_after": "mid",
-   "reuse": null,
-   "image": "14",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch09-p15",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [],
-   "action_en": "1girl, solo, child, from below, upper body, sunset, orange sky background. {@mam}, sitting on a very high shoulder, shouting with all her strength.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "mam",
-     "type": "yell",
-     "text": "CỦA BA TUI ĐÓ!",
-     "x": 50,
-     "y": 8
-    },
-    {
-     "who": "mam",
-     "type": "yell",
-     "text": "BA KHEN ANH HOÀI! CÚ TÉ ĐẸP NHẤT ĐỜI!",
-     "x": 50,
-     "y": 90
-    }
-   ],
-   "sfx": [],
-   "gap_after": "long",
-   "reuse": null,
-   "image": "15",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch09-p16",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [
-    {
-     "id": "tru",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
    "action_en": "1boy, solo, extreme close-up, sunset, detailed background. The man: {tru.nua}, eyes shaking, one tear stays in his eye.",
    "background_en": "",
    "technique": null,
@@ -516,12 +458,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "16",
+   "image": "14",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p17",
+   "id": "ch09-p15",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -542,12 +484,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "17",
+   "image": "15",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p18",
+   "id": "ch09-p16",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -567,20 +509,27 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Cái chuông còn lại là của cha.",
+     "text": "Cổ chép đúng. Tui nín thinh, để cổ mang tiếng.",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "lan",
+     "type": "say",
+     "text": "Thằng Lỳ nói thiệt đó con.",
+     "x": 50,
+     "y": 92
     }
    ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "18",
+   "image": "16",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p19",
+   "id": "ch09-p17",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -615,12 +564,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "19",
+   "image": "17",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p20",
+   "id": "ch09-p18",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -648,12 +597,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "20",
+   "image": "18",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p21",
+   "id": "ch09-p19",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -681,12 +630,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "21",
+   "image": "19",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p22",
+   "id": "ch09-p20",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -707,12 +656,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "22",
+   "image": "20",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p23",
+   "id": "ch09-p21",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -733,12 +682,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "23",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p24",
+   "id": "ch09-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -766,12 +715,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "24",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p25",
+   "id": "ch09-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -808,18 +757,18 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "25",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p26",
+   "id": "ch09-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, close-up, heavy rain, grey memory light, the edge of a round stone platform, fog below. An old rolled straw mat with one corner patched with faded blue cloth lies halfway over the edge and is about to fall, the tiny hand of a small child sticks out of the mat.",
+   "action_en": "solo, child, sleeping, closed eyes, close-up, heavy rain, grey memory light, the edge of a round stone platform, fog below, detailed background. A small sleeping boy, 4 years old, short messy hair, only his face and one tiny hand stick out of an old rolled straw mat, one corner of the mat patched with faded blue cloth, the mat lies halfway over the stone edge and is about to fall.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -834,12 +783,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "26",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p27",
+   "id": "ch09-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -867,12 +816,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "27",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p28",
+   "id": "ch09-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -893,12 +842,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "28",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p29",
+   "id": "ch09-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -919,18 +868,18 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "29",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p30",
+   "id": "ch09-p28",
    "mood": "A",
    "place": null,
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, scenery, very wide shot, sunset, a huge broken stone platform on a cliff, two tiny figures fall together toward an endless sea of orange clouds.",
+   "action_en": "2boys, tiny people far away, scenery, very wide shot, sunset, a huge broken stone platform on a cliff, two tiny people fall together toward an endless sea of orange clouds., detailed background. ",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -945,12 +894,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "30",
+   "image": "28",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p31",
+   "id": "ch09-p29",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -978,12 +927,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "31",
+   "image": "29",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p32",
+   "id": "ch09-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -996,7 +945,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, falling, from front, upper body, sunset clouds background, wind. The man: {tru.nua}, hugging the cream colored sleeve of someone tightly with both arms, terrified, eyes shut.",
+   "action_en": "2boys, falling, from front, upper body, sunset clouds background, wind. A man with very long straight black hair in a long dark robe hugs the arm of a boy tightly with both arms, terrified, eyes shut. The boy with messy hair and a loose cream shirt is upside down beside him, calm sleepy face.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1011,12 +960,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "32",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p33",
+   "id": "ch09-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1044,7 +993,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "33",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   }

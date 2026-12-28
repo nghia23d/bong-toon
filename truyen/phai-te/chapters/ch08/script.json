@@ -302,7 +302,7 @@
     {
      "who": "chao",
      "type": "say",
-     "text": "Đừng! Dưới sân la, nó tưởng người ta cười nữa.",
+     "text": "Đừng! Thằng Trụ chỉ chịu nghe người dám đứng trước mặt nó.",
      "x": 50,
      "y": 82,
      "off": true
@@ -310,7 +310,7 @@
     {
      "who": "cai",
      "type": "say",
-     "text": "Mà thằng nhỏ có né đâu. Nó canh lúc mở miệng.",
+     "text": "Thằng nhỏ đâu có né. Thằng Trụ canh nó hở miệng là đánh.",
      "x": 50,
      "y": 95,
      "off": true
@@ -378,6 +378,47 @@
      "expression": ""
     }
    ],
+   "action_en": "2boys, dynamic, from side, full body, sunset, stone platform, detailed background. A tall man with very long straight black hair in a long dark robe strikes forward with one palm, a slim boy in a loose cream shirt falls backward flat under the man's arm with a calm sleepy face, the palm hits a stone pillar behind the boy and the pillar cracks.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Lần thứ sáu: Té Võng. Đòn trật. Cây cột lãnh đủ.",
+     "x": 50,
+     "y": 96
+    }
+   ],
+   "sfx": [
+    {
+     "text": "RẮC!",
+     "size": "L",
+     "x": 76,
+     "y": 24,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "10",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch08-p11",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ly",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
    "action_en": "1boy, solo, dynamic, from side, full body, sunset, detailed background. The boy: {ly.ca}, his back hits a stone pillar, cracks on the pillar, one eye closed.",
    "background_en": "",
    "technique": null,
@@ -401,12 +442,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "10",
+   "image": "11",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p11",
+   "id": "ch08-p12",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -434,12 +475,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "11",
+   "image": "12",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p12",
+   "id": "ch08-p13",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -469,12 +510,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "12",
+   "image": "13",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p13",
+   "id": "ch08-p14",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -495,12 +536,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "13",
+   "image": "14",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p14",
+   "id": "ch08-p15",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -513,7 +554,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, dynamic, thrown into the air by broken stones, from above, full body, sunset, detailed background. The boy: {ly.ca}, falling near the edge of a high platform, clouds far below.",
+   "action_en": "2boys, wide shot, from above, dynamic, sunset, huge round stone platform above the clouds, broken stone slabs fly up, detailed background. On the left a tall man with very long straight black hair in a long dark robe. On the right a slim boy in a loose cream shirt. The man stomps on the ground with one iron clog, the boy is thrown high into the air near the edge of the platform.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -528,12 +569,58 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "14",
+   "image": "15",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p15",
+   "id": "ch08-p16",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "tru",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
+     "id": "ly",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "2boys, close-up, upper body, from front, sunset, detailed background. In front a man with very long straight black hair and a dark robe, startled, eyes wide. Right behind his shoulder the head of a boy with messy hair and a bandage on his nose pops up, mouth open, sleepy eyes.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Lần thứ mười một: Té Có Khách.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "ly",
+     "type": "say",
+     "text": "Hôm…",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "16",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch08-p17",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -569,12 +656,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "15",
+   "image": "17",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p16",
+   "id": "ch08-p18",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -594,7 +681,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ba cái. Bốn cái.",
+     "text": "Chuông của Mầm. Rồi của Cô Non.",
      "x": 50,
      "y": 97
     }
@@ -610,12 +697,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "16",
+   "image": "18",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p17",
+   "id": "ch08-p19",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -643,12 +730,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "17",
+   "image": "19",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p18",
+   "id": "ch08-p20",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -670,12 +757,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "18",
+   "image": "20",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p19",
+   "id": "ch08-p21",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -688,14 +775,7 @@
     {
      "who": "ghi",
      "type": "inner",
-     "text": "Năm cái kêu rồi. Cái ở chân Lỳ là sáu.",
-     "x": 50,
-     "y": 10
-    },
-    {
-     "who": "ghi",
-     "type": "inner",
-     "text": "Còn cái thứ bảy?",
+     "text": "Năm cái kêu rồi. Mà cái ở chân Lỳ vẫn im.",
      "x": 50,
      "y": 90
     }
@@ -703,12 +783,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "19",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p20",
+   "id": "ch08-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -743,12 +823,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "20",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p21",
+   "id": "ch08-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -776,12 +856,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "21",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p22",
+   "id": "ch08-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -817,12 +897,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "22",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p23",
+   "id": "ch08-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -842,14 +922,14 @@
     {
      "who": "ly",
      "type": "yell",
-     "text": "ĐÓ!",
+     "text": "ĐÓ! ANH!",
      "x": 50,
      "y": 8
     },
     {
      "who": "dan",
      "type": "yell",
-     "text": "HÔM ĐÓ!",
+     "text": "HÔM ĐÓ ANH!",
      "x": 50,
      "y": 90,
      "off": true
@@ -858,12 +938,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "23",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p24",
+   "id": "ch08-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -898,53 +978,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "24",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p25",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [
-    {
-     "id": "ly",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "1boy, solo, dynamic, from side, upper body, sunset, dust, detailed background. The boy: {ly.nua}, getting up on one knee, shouting.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "ly",
-     "type": "yell",
-     "text": "ANH!",
-     "x": 50,
-     "y": 8
-    },
-    {
-     "who": "dan",
-     "type": "yell",
-     "text": "HÔM ĐÓ ANH!",
-     "x": 50,
-     "y": 90,
-     "off": true
-    }
-   ],
-   "sfx": [],
-   "gap_after": "short",
-   "reuse": null,
-   "image": "25",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch08-p26",
+   "id": "ch08-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -979,12 +1018,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "26",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p27",
+   "id": "ch08-p28",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1012,12 +1051,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "27",
+   "image": "28",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p28",
+   "id": "ch08-p29",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1053,12 +1092,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "28",
+   "image": "29",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p29",
+   "id": "ch08-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1096,12 +1135,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "29",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p30",
+   "id": "ch08-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1129,12 +1168,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "30",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p31",
+   "id": "ch08-p32",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1169,12 +1208,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "31",
+   "image": "32",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p32",
+   "id": "ch08-p33",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1187,7 +1226,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, lying face down on a stone floor, from side, full body, sunset, long shadows, detailed background. The boy: {ly.ca}, not moving, rolled mat beside him.",
+   "action_en": "2boys, wide shot, from side, sunset, long shadows, huge round stone platform, detailed background. On the left a tall man with very long straight black hair in a long dark robe. On the right a slim boy in a loose cream shirt. The boy lies face down on the stone floor and does not move, the man stands far away with his back turned, breathing hard.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1202,12 +1241,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "32",
+   "image": "33",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p33",
+   "id": "ch08-p34",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1228,12 +1267,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "33",
+   "image": "34",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p34",
+   "id": "ch08-p35",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1261,12 +1300,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "34",
+   "image": "35",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p35",
+   "id": "ch08-p36",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1288,12 +1327,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "35",
+   "image": "36",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p36",
+   "id": "ch08-p37",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1321,12 +1360,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "36",
+   "image": "37",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p37",
+   "id": "ch08-p38",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1339,7 +1378,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười một năm nay, lần nào đứng dậy nó cũng kêu.",
+     "text": "Từ hồi Lỳ còn nhỏ xíu, lần nào đứng dậy nó cũng kêu.",
      "x": 50,
      "y": 2
     },
@@ -1354,12 +1393,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "37",
+   "image": "38",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p38",
+   "id": "ch08-p39",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1375,16 +1414,24 @@
    "action_en": "1boy, solo, half hidden behind a stone pillar, upper body, sunset, detailed background. The old man: {lan.nua}, peeking out with both hands on his mouth, crying.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Thầy vừa lết lên tới nơi. Chân còn tê.",
+     "x": 50,
+     "y": 96
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "38",
+   "image": "39",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p39",
+   "id": "ch08-p40",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1412,12 +1459,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "39",
+   "image": "40",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p40",
+   "id": "ch08-p41",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1430,14 +1477,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, dynamic, from side, full body, sunset, a huge ring of wind and stones blasts out from the ground, detailed background. The man: {tru.ca}, pushed backward, iron clogs scraping the stone.",
+   "action_en": "2boys, dynamic, from side, full body, sunset, a huge ring of wind and stones blasts out from the standing feet of a boy in black cloth shoes in the foreground, detailed background. Behind the ring the man: {tru.ca}, pushed far backward, iron clogs scraping the stone.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Đất trả. Hai mươi mốt lần, một lượt.",
+     "text": "Đất trả nợ. Hai mươi mốt lần, một lượt.",
      "x": 50,
      "y": 97
     }
@@ -1453,12 +1500,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "40",
+   "image": "41",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p41",
+   "id": "ch08-p42",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1486,12 +1533,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "41",
+   "image": "42",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p42",
+   "id": "ch08-p43",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1512,7 +1559,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "42",
+   "image": "43",
    "inset_portrait": null,
    "group_with": null
   }

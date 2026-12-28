@@ -524,7 +524,7 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Đủ bảy cái chuông kêu, Trời cúi xuống nghe một câu.",
+     "text": "Bảy cái chuông kêu cùng một lúc, Trời cúi xuống nghe một câu.",
      "x": 50,
      "y": 8
     },
@@ -848,7 +848,7 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Bà ơi. Còn bánh không bà?",
+     "text": "Bà ơi, con rửa xong hết rồi. Còn bánh không bà?",
      "x": 50,
      "y": 8
     }
@@ -879,7 +879,15 @@
      "y": 8
     }
    ],
-   "sfx": [],
+   "sfx": [
+    {
+     "text": "keng…",
+     "size": "S",
+     "x": 74,
+     "y": 40,
+     "rotate": -8
+    }
+   ],
    "gap_after": "long",
    "reuse": null,
    "image": "25",
@@ -900,7 +908,7 @@
     {
      "who": "chao",
      "type": "yell",
-     "text": "HA HA HA! Bao nhiêu năm rồi mới…",
+     "text": "HA HA! Té bảy lần mà còn đòi ăn! Bà chịu con luôn!",
      "x": 50,
      "y": 8
     },

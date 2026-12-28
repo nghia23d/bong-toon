@@ -523,7 +523,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, holding a wooden plate, upper body, evening, chalk line background. The boy: {ly.nua}, offering a plate with one big round cake, hopeful.",
+   "action_en": "1boy, solo, holding a wooden plate, upper body, evening, chalk line background. The boy: {ly.nua}, offering a plate with one big yellow crispy folded pancake, hopeful.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -556,7 +556,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, solo, upper body, evening, green wall background. {@cai}, mouth full of cake, eyes sparkling, then forcing an angry face.",
+   "action_en": "1boy, solo, upper body, evening, green wall background. {@cai}, both cheeks puffed out with food, forcing a fake angry frown.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -676,11 +676,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "ly",
+     "type": "say",
+     "text": "Trời ơi.",
+     "x": 50,
+     "y": 8
+    },
+    {
      "who": "",
      "type": "narr",
      "text": "Trận 337. Lỳ gặp cái mái nhà. Cái mái thắng.",
      "x": 50,
-     "y": 2
+     "y": 96
     }
    ],
    "sfx": [
@@ -922,7 +929,7 @@
     {
      "who": "cai",
      "type": "say",
-     "text": "…Mày nghe không?",
+     "text": "…Mày nghe chuông kêu không?",
      "x": 50,
      "y": 8
     },
@@ -934,7 +941,15 @@
      "y": 90
     }
    ],
-   "sfx": [],
+   "sfx": [
+    {
+     "text": "keng…",
+     "size": "S",
+     "x": 50,
+     "y": 48,
+     "rotate": -8
+    }
+   ],
    "gap_after": "long",
    "reuse": null,
    "image": "29",
@@ -1112,7 +1127,7 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Con gặp nó rồi mà.",
+     "text": "Con gặp nó rồi mà. Nó té trước mặt con mười hai lần.",
      "x": 50,
      "y": 92
     }

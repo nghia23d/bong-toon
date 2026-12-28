@@ -292,16 +292,17 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "lan",
+     "who": "ly",
      "type": "say",
-     "text": "Ừ. Năm đó nó mười bảy.",
+     "text": "Bỏ tay áo xuống đi thầy. Con biết thầy khóc rồi.",
      "x": 50,
-     "y": 8
+     "y": 8,
+     "off": true
     },
     {
      "who": "lan",
      "type": "say",
-     "text": "Chung kết. Trời mưa.",
+     "text": "Ừ. Năm đó nó mười bảy. Chung kết. Trời mưa.",
      "x": 50,
      "y": 90
     }
@@ -364,6 +365,13 @@
      "text": "Khá lắm nhóc! Cú cuối nha!",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đối thủ: ba của Mầm.",
+     "x": 50,
+     "y": 97
     }
    ],
    "sfx": [],
@@ -380,13 +388,13 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, close-up, heavy rain, the edge of a round stone platform, fog below. An old rolled straw mat with one corner patched with faded blue cloth lies halfway over the edge and is about to fall, the tiny hand of a small child sticks out of the mat.",
+   "action_en": "solo, child, sleeping, closed eyes, close-up, heavy rain, the edge of a round stone platform, fog below, detailed background. A small sleeping boy, 4 years old, short messy hair, only his face and one tiny hand stick out of an old rolled straw mat, one corner of the mat patched with faded blue cloth, the mat lies halfway over the stone edge and is about to fall.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
    "sfx": [
     {
-     "text": "HỨC…",
+     "text": "SỘT…",
      "size": "S",
      "x": 50,
      "y": 24,
@@ -475,7 +483,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lưng chạm sàn.",
+     "text": "Ôm đứa nhỏ, lăn ngược vô. Lưng chạm sàn.",
      "x": 50,
      "y": 97
     }
@@ -494,7 +502,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "crowd, silhouettes, from above, heavy rain, thick white fog, detailed background. Many dark shadows of people far below laugh and point up.",
+   "action_en": "crowd, silhouettes, from above, heavy rain, thick white fog, detailed background. Many dark shadows of people on distant stone steps laugh and point.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -508,7 +516,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mưa mù mịt. Dưới sân chỉ thấy có vậy.",
+     "text": "Mưa mù mịt. Ngồi xa chỉ thấy có vậy.",
      "x": 50,
      "y": 97
     }
@@ -568,7 +576,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, solo, close-up, from above, heavy rain, detailed background. {@trube}, lying on the ground, his relieved smile slowly disappears, rain on his cheeks.",
+   "action_en": "1boy, solo, close-up, from above, heavy rain, detailed background. {@trube}, lying on the ground, hurt confused eyes, lips slightly open, rain on his cheeks.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -600,7 +608,7 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Cả ngàn người cười. Thầy mắc cỡ, thầy mắng nó.",
+     "text": "Thầy thấy nó cứu đứa nhỏ. Mà ngàn người cười, thầy mắc cỡ, thầy mắng.",
      "x": 50,
      "y": 8
     },
@@ -690,7 +698,15 @@
      "type": "say",
      "text": "Nên đứa sau, thầy chỉ dám dạy té.",
      "x": 50,
-     "y": 90
+     "y": 82
+    },
+    {
+     "who": "ly",
+     "type": "say",
+     "text": "Con cũng hư mà thầy.",
+     "x": 50,
+     "y": 95,
+     "off": true
     }
    ],
    "sfx": [],
@@ -795,7 +811,7 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Tui quay lại. Không phải để chép.",
+     "text": "Tui quay lại xin lỗi. Không phải để chép.",
      "x": 50,
      "y": 8
     },
@@ -837,7 +853,7 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Mẹ con chép đúng. Thầy hèn, thầy nín mười một năm.",
+     "text": "Mẹ con chép đúng. Cái kêu là chuông của thầy. Thầy hèn, nín mười một năm.",
      "x": 50,
      "y": 92,
      "off": true
@@ -931,7 +947,7 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Ổng té vì tui.",
+     "text": "Anh Trụ té vì tui.",
      "x": 50,
      "y": 8
     }
@@ -964,7 +980,7 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Mà ổng không biết là chuông kêu.",
+     "text": "Chuông này của thầy. Hôm đó nó kêu, mà ảnh đâu có biết.",
      "x": 50,
      "y": 8
     },
@@ -1046,7 +1062,7 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Vậy phải có người đứng trước mặt ổng mà nói.",
+     "text": "Vậy phải có người đứng trước mặt ảnh mà nói.",
      "x": 50,
      "y": 8
     },
