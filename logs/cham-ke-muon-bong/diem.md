@@ -98,3 +98,14 @@ Vòng 6: mọi cột ≥ 8 → đăng. Sau khi chấm còn sửa: hai câu tho�
 Vòng 2–4: bóng chổi và bóng hạc phải là mực đen (máy hay vẽ thành chổi thật, chim trắng) → tô lại bằng mã, viền sáng mảnh. Mun có bóng dưới chân ở khung 17 → xoá. Đánh xong không thấy bóng hoang đi đâu → thêm khung 14b. Kẹp tóc Hạc đổi bên → lật khung. Mun lúc xưng "tui" lúc xưng "tôi" → "tui" ở mọi chương.
 
 Vòng 5: mọi cột ≥ 8 → đăng. Sau đó sửa thêm hai câu người đọc còn vấp (bóng chổi, luật gõ của Cộc).
+
+## Chương 3
+
+| Chương | Vòng | Dễ hiểu | Thoại | Tranh | Muốn đọc tiếp | Nhất quán | Tranh chung |
+|---|---|---|---|---|---|---|---|
+| 3 | 1 | 8 | 8 | 7 | 8,5 | 8,7 | 8,3 |
+| 3 | 2 | 8,5 | 8,5 | 7,5 | 8,5 | 8,7 | 8,1 |
+
+Vòng 1: vẽ lại sáu khung (03 11 16 20 23 24), tô lại cổ áo Mun khung 9, xoá bóng đổ sau lưng bác gác cổng khung 23 vì đúng lúc đó bác không được có bóng.
+
+Vòng 2: cảnh che lửa thành chắp tay lạy (máy hay hiểu "hai tay khép trước ngực" thành cầu nguyện → tả "khum tròn như trái banh, giấu ngọn lửa bên trong"), nến khung 14 nằm trên sàn trong khi lời nói không dám đặt xuống, giày bác gác cổng khác nhau giữa 23 và 25.
