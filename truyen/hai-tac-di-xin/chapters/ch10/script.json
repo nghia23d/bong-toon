@@ -945,14 +945,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, looking up, upper body, day, bright sky, wind, detailed background. The boy: {chi.nua}, squinting up through his glasses, pointing, surprised.",
+   "action_en": "1boy, solo, from side, upper body, day, bright sky, clouds, strong wind, detailed background. The boy: {chi.nua}, hugging the top of a giant stone pole with one arm, holding the edge of a colorful patchwork flag, shouting down, surprised.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "chi",
-     "type": "say",
-     "text": "Bèo. Miếng trắng, mép bung chỉ rồi. Bên trong… có chữ.",
+     "type": "yell",
+     "text": "BÈO! Miếng trắng bung chỉ rồi! Trong mép có chữ!",
      "x": 50,
      "y": 8
     }
@@ -966,39 +966,6 @@
   },
   {
    "id": "ch10-p29",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [
-    {
-     "id": "bakhia",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "1boy, solo, from behind, upper body, day, bright sky, wind, detailed background. The old man: {bakhia.nua}, seen from behind, his huge shoulders shaking, covering his face with one hand.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "bakhia",
-     "type": "say",
-     "text": "Một tiếng. Ngắn ngủn…",
-     "x": 50,
-     "y": 8
-    }
-   ],
-   "sfx": [],
-   "gap_after": "long",
-   "reuse": null,
-   "image": "29",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch10-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1022,6 +989,39 @@
      "x": 50,
      "y": 92,
      "off": true
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "29",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch10-p30",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "bakhia",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, from behind, upper body, day, bright sky, wind, detailed background. The old man: {bakhia.nua}, seen from behind, his huge shoulders shaking, covering his face with one hand.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "bakhia",
+     "type": "say",
+     "text": "Một tiếng. Ngắn ngủn…",
+     "x": 50,
+     "y": 8
     }
    ],
    "sfx": [],
@@ -1059,7 +1059,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Đêm đó má kêu tên mình, cho gió đưa con vô bờ.",
+     "text": "Con kêu trật có bốn mươi mấy lần.",
      "x": 50,
      "y": 88
     }
@@ -1116,11 +1116,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm đó, má tự kêu tên mình, cho gió đẩy cái thúng đi.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "sen",
      "type": "yell",
      "text": "SEEENNNNN!!!",
      "x": 50,
-     "y": 8
+     "y": 92
     }
    ],
    "sfx": [],
