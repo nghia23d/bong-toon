@@ -15,6 +15,7 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 | Sửa **lời thoại, vị trí bong bóng, kịch bản** | `docs/truyen/<slug>.md` → `quy-trinh/2-kich-ban.md` | `<truyện>/chapters/chXX/script.json` (`text`, `x`, `y` tính theo % khung) | `npm run check`, xem bằng `npm run dev`, commit, `npm run deploy` |
 | **Vẽ, vẽ lại** khung bằng Codex | `quy-trinh/3-ve-anh.md` phần A | `<truyện>/chapters/`, `characters/` | `CHI=<slug> XEM=0 DOI=1 bash tools/ve-anh/ve-con-thieu.sh 5` |
 | **Viết prompt** cho khung tranh (mọi truyện) | `quy-trinh/3a-mau-prompt.md` | `truyen/<slug>/ta-anh.json`, luật riêng ở `world.json → anime.soat` | `python3 tools/ve-anh/xuong/soat-prompt.py <chương>` |
+| **Thiết kế nhân vật, nét, màu** cho truyện mới (vai stylist) | `quy-trinh/2b-stylist.md` | `truyen/<slug>/characters/*/bible.json`, `world.json → anime` | vẽ thử 4 kiểu nét, xếp cạnh truyện cũ, chọn kiểu khác nhất |
 | **Vẽ, vẽ lại** khung bằng máy Mac (Chạy Trước Biển) | `quy-trinh/3b-anime-may-mac.md` | `truyen/<slug>/ta-anh.json` | `python3 tools/ve-anh/xuong/ra-hang.py <chương>`, rồi các bước trong file đó |
 | **Chấm** ảnh, chữ, giao diện | `quy-trinh/5-cham-diem.md` | (chỉ đọc) | `TRUYEN=<slug> node tools/ve-anh/cham-anh.mjs <chương>` |
 | **Soát mạch**: bùn, ướt, rách, đồ đã mất có giữ đúng qua các khung không (trước khi chấm) | `quy-trinh/5-cham-diem.md` mục SOÁT MẠCH | `ta-anh.json` hoặc `script.json` | `TRUYEN=<slug> .may-ve/venv/bin/python tools/ve-anh/xuong/soat-mach.py <chương…>` |

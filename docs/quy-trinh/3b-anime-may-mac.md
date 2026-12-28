@@ -20,7 +20,7 @@
 
 ## Rút ra từ Kẻ Mượn Bóng (28/12/2026), truyện mới làm theo ngay từ đầu
 
-Nét chủ web khen là nét của truyện này: chép nguyên ba dòng `dau`, `dem`, `trong` trong `truyen/ke-muon-bong/world.json`, chỉ đổi đoạn nền trời.
+Nét của truyện này được chủ web khen đẹp, nhưng truyện khác KHÔNG chép lại: mỗi truyện một nét, một bảng màu, làm theo `2b-stylist.md`. Giữ chung phần `masterpiece … beautiful eyes, bright evenly lit face, minimal texture`.
 
 1. **Một khung một người** là chắc nhất. Người thứ hai thì để lời ở ngoài khung (`off`) hoặc chỉ ló một bàn tay.
 2. Áo quần gọi bằng thẻ `{x.nua}` (nửa người), `{x.ca}` (cả người), đừng viết tắt "red jacket": khung **nhìn từ sau lưng** mà tả áo ngắn là máy đổi áo.

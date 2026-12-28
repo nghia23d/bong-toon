@@ -881,25 +881,10 @@
      "text": "Khoan. Nửa trước đâu?",
      "x": 50,
      "y": 8
-    },
-    {
-     "who": "khe",
-     "type": "say",
-     "text": "Nửa đó không bán. Đừng hỏi nữa, tôi đền cô một câu hỏi khác, nói hết, không thiếu chữ nào.",
-     "x": 50,
-     "y": 80,
-     "off": true
-    },
-    {
-     "who": "mo",
-     "type": "say",
-     "text": "Ờ, nghe rồi. Để dành đó.",
-     "x": 50,
-     "y": 96
     }
    ],
    "sfx": [],
-   "gap_after": "long",
+   "gap_after": "short",
    "reuse": null,
    "image": "26",
    "inset_portrait": null,
@@ -919,10 +904,33 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, extreme close-up, eyes focus, night, dark background. The narrow golden eyes of the man: {khe}, wide open for the first time, slit pupils.",
+   "action_en": "1boy, solo, indoors, upper body, night, dim warm lamp light, wooden inn background. The man: {khe.nua}, waving one hand lightly, polite smile, eyes closed, teacup in the other hand.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Nửa đó không bán. Cô đừng hỏi nữa.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Đổi lại, cho cô hỏi một câu khác. Tôi trả lời hết, không thiếu chữ nào.",
+     "x": 50,
+     "y": 80
+    },
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Ờ, nghe rồi. Để dành đó.",
+     "x": 50,
+     "y": 95,
+     "off": true
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
@@ -932,6 +940,31 @@
   },
   {
    "id": "ch02-p28",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "khe",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, indoors, extreme close-up, eyes focus, night, dark background. The narrow golden eyes of the man: {khe}, wide open for the first time, slit pupils.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "28",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p29",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -966,12 +999,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "28",
+   "image": "29",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch02-p29",
+   "id": "ch02-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1012,12 +1045,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "29",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch02-p30",
+   "id": "ch02-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1037,7 +1070,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "30",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   }
