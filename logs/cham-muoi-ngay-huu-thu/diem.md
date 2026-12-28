@@ -114,3 +114,5 @@ Cột: dễ hiểu / thoại / tranh / muốn đọc tiếp. Mỗi vòng một n
 - Tờ hưu thư ở cảnh đêm chương 1 trước là giấy trắng, nay có chữ và dấu đỏ.
 - Câu cuối chương trên web không lặp lại câu vừa đọc.
 - Chương 3–10: thay câu khó, bỏ 12 khung trùng ý, vá lỗ hổng (đêm trước tiệc Diễn ôm tranh đi đâu, món nợ từ đâu, vì sao dọa lão bán giấy, minh oan cho Thôi Nhạn).
+- Chương 3: 7,5 / 8 / 8 / 8,5 → **8,5 / 8 / 8,5 / 8,5** · Chương 6: **8,5 / 8 / 8,5 / 8** · Chương 10: **8 / 8 / 8 / 8,5**
+- Chương 9: 7,5 / 7,5 / 7,5 / 8,5 → 7,5 / 7,5 / 8 / 8,5 → 8 / 7,5 / 8 / 8,5 (đã sửa thêm sáu câu) · Chương 5: 7,5 / 7,5 / 8 / 8,5 (đã sửa thêm bốn câu)
