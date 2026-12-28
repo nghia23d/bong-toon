@@ -133,7 +133,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Chổi, cối! Cho mượn bóng!",
+     "text": "Chổi! Cho mượn bóng!",
      "x": 78.0,
      "y": 8.0
     },
@@ -167,7 +167,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, dynamic pose, action shot, full body, night, dark background, village street. The boy: {mun.ca}, shouting, swinging one gigantic solid black broom made of black ink, black handle, black bristles, all black weapon bigger than himself, with both hands, wide black ink arc, three black shadow ghosts with white eyes are swept away, black ink splashes.",
+   "action_en": "1boy, solo, dynamic pose, action shot, full body, night, dark background, village street. The boy: {mun.ca}, shouting, holding one single gigantic straw broom over his shoulder with both hands like a baseball bat, the whole broom is solid black, long black pole and a huge wide fan of black bristles at the end, black smoke, three tall black shadow ghosts with plain round white eyes fly backwards.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -175,8 +175,8 @@
     {
      "text": "XOẸT",
      "size": "XL",
-     "x": 25.0,
-     "y": 80.0,
+     "x": 46.0,
+     "y": 88.0,
      "rotate": -8
     }
    ],
@@ -201,7 +201,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, kneeling on one knee, full body, night, dark background, stone ground. The boy: {mun.ca}, panting, sweat, clenched teeth, black ink-like smoke fading away from his empty hands. {@hoang} stand around him in a circle.",
+   "action_en": "1boy, solo, cowboy shot, night, dark background, village street. The boy: {mun.nua}, panting, sweat, clenched teeth, looking down at a tiny broken black twig of a broom in his open palm, thin black smoke rising from it. {@hoang} with plain round white eyes stand behind him.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -285,15 +285,17 @@
      "who": "mun",
      "type": "say",
      "text": "Tui kể sau được không?",
-     "x": 77.0,
-     "y": 56.0
+     "x": 34.0,
+     "y": 66.0,
+     "than": 48.0
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Nãy giờ tôi đếm lỗi của cậu. Lỗi này tính bằng mười!",
-     "x": 36.0,
-     "y": 91.0
+     "text": "Cậu mở cổng ban đêm hả? Tội này bằng mười tội!",
+     "x": 62.0,
+     "y": 92.0,
+     "off": true
     }
    ],
    "sfx": [],
@@ -318,14 +320,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, upper body, night, dark background. The girl: {hac.nua}, frowning, one hand raised, a small thin black long-necked bird made of ink-like shadow beside her is pushed back by long thin black arms.",
+   "action_en": "1girl, solo, from behind, wide shot, night, dark background, village street, stone ground. The girl: {hac.ca}, seen from behind, one arm stretched forward. One very small black crane bird with spread wings flies just in front of her hand. Far away at the end of the street stands a row of very tall black shadow ghosts with plain round white eyes, much bigger than the bird.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "hac",
      "type": "inner",
-     "text": "Bóng mình ngắn quá, đánh không tới!",
+     "text": "Bóng hạc ngắn quá, với không tới tụi nó!",
      "x": 50.0,
      "y": 91.0
     }
@@ -413,7 +415,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, kicking, high kick, dynamic pose, from below, foreshortening, full body, night, dark background. The boy: {mun.ca}, shouting, kicks a tall wooden lantern pole with one foot, the pole cracks in the middle, a glowing round white paper lantern hangs from the top of the leaning pole.",
+   "action_en": "1boy, solo, kicking, high kick, dynamic pose, from below, foreshortening, full body, night, dark background. The boy: {mun.ca}, shouting, kicks a tall wooden lantern pole with one foot, the wooden pole is snapped in two pieces in the middle, big wood splinters flying, the upper half falls down with a glowing round white paper lantern.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -421,16 +423,17 @@
      "who": "mun",
      "type": "shout",
      "text": "Hạc! Đứng yên đó!",
-     "x": 80.0,
-     "y": 68.0
+     "x": 76.0,
+     "y": 6.0,
+     "than": 66.0
     }
    ],
    "sfx": [
     {
      "text": "RẮC",
      "size": "XL",
-     "x": 78.0,
-     "y": 88.0,
+     "x": 24.0,
+     "y": 80.0,
      "rotate": -8
     }
    ],
@@ -498,15 +501,16 @@
      "type": "shout",
      "text": "Ra ngoài hết!",
      "x": 26.0,
-     "y": 8.0
+     "y": 7.0,
+     "than": 38.0
     }
    ],
    "sfx": [
     {
      "text": "VÙ",
      "size": "XL",
-     "x": 26.0,
-     "y": 84.0,
+     "x": 24.0,
+     "y": 88.0,
      "rotate": -8
     }
    ],
@@ -551,7 +555,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Ai là tụi mình?",
+     "text": "Ai “tụi mình” với cậu?",
      "x": 72.0,
      "y": 92.0
     }
@@ -579,15 +583,15 @@
      "who": "dan",
      "type": "shout",
      "text": "Cổng mở toang! Ai làm?",
-     "x": 34.0,
-     "y": 72.0
+     "x": 24.0,
+     "y": 84.0
     },
     {
      "who": "dan",
      "type": "shout",
      "text": "Còn ai nữa! Cái thằng không bóng!",
-     "x": 62.0,
-     "y": 90.0
+     "x": 68.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -722,8 +726,9 @@
      "who": "truong",
      "type": "say",
      "text": "Mở cổng ban đêm là đuổi khỏi làng.",
-     "x": 42.0,
-     "y": 72.0
+     "x": 38.0,
+     "y": 74.0,
+     "than": 50.0
     }
    ],
    "sfx": [],
@@ -756,8 +761,9 @@
      "who": "du",
      "type": "say",
      "text": "Tôi coi nó không kỹ. Phạt thì phạt tôi.",
-     "x": 34.0,
-     "y": 5.0
+     "x": 26.0,
+     "y": 6.0,
+     "than": 52.0
     }
    ],
    "sfx": [],
@@ -829,7 +835,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, comic, day, village alley, detailed background. The boy: {mun.nua}, looking down into his own open jacket, one finger on his lips, playful smile. {@coc} hides inside the front of his jacket at his chest, only its round black head with two big cute round white eyes peeks out.",
+   "action_en": "1boy, solo, upper body, comic, day, village alley, detailed background. The boy: {mun.nua}, one finger on his lips, playful smile, looking sideways at {@coc} that sits on his shoulder.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -886,8 +892,9 @@
      "who": "truong",
      "type": "say",
      "text": "Nể cậu, ta cho nó thi. Nó tự rớt thì khỏi ai mang tiếng.",
-     "x": 64.0,
-     "y": 60.0
+     "x": 66.0,
+     "y": 56.0,
+     "than": 50.0
     },
     {
      "who": "truong",
@@ -926,7 +933,7 @@
     {
      "who": "du",
      "type": "say",
-     "text": "…Chuyện đó đừng nói nó nghe. Chắc mai mưa.",
+     "text": "…Chuyện đó đừng cho nó biết.",
      "x": 50.0,
      "y": 90.0
     }

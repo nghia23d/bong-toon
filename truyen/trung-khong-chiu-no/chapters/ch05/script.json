@@ -1,7 +1,7 @@
 {
  "n": 5,
  "title": "Trong vỏ",
- "hook": "Mai là bán kết. Vỏ còn một nửa.",
+ "hook": "Còn đúng một đêm.",
  "panels": [
   {
    "id": "ch05-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tối.",
+     "text": "Tối thui.",
      "x": 50,
      "y": 2
     },
@@ -165,7 +165,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, still life, close-up, indoors, night, moonlight. {@cuc} on a straw nest, the top of the shell opens a little like a lid.",
+   "action_en": "no humans, still life, close-up, indoors, night, moonlight. {@cuc} on a straw nest, the top of the shell opens a little like a lid, two tiny pink paws hold the lid from inside.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -199,7 +199,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, creature focus, from behind, full body, indoors, night, moonlight. {@gai}, very small, seen from behind, standing next to a straw bed, looking up at a sleeping boy.",
+   "action_en": "1boy, sleeping, indoors, night, moonlight, straw bed. A boy with light brown hair sleeps with his mouth open on a straw bed, and {@gai}, very small, seen from behind, stands next to the bed looking at him.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -442,7 +442,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Luật làm trứng: không cười, không hắt xì, không đi tiểu ban ngày.",
+     "text": "Luật làm trứng: không cười, không hắt xì, không thò chân ban ngày.",
      "x": 50,
      "y": 2
     }
@@ -461,7 +461,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, still life, close-up, day. {@cuc}, being tickled by one yellow duckling feather, the shell trembling and cheeks-like pink spots of heat.",
+   "action_en": "no humans, still life, close-up, day. {@cuc}, the hand of a boy tickles it with one yellow feather, the shell trembles, steam comes out of the top.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -497,7 +497,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, creature focus, indoors, night, moonlight. {@chan}, holding a blanket corner and pulling it over a straw bed.",
+   "action_en": "no humans, creature focus, indoors, night, moonlight. {@chan}, one tiny pink paw reaching out of a gap in the shell, pulling the corner of a blanket over a straw bed.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -584,9 +584,18 @@
      "type": "say",
      "text": "Má ơi, gối con lại bung nữa rồi!",
      "x": 50,
+     "y": 8,
+     "off": true,
+     "ten": "Đậu"
+    },
+    {
+     "who": "ma",
+     "type": "say",
+     "text": "Nữa hả? Để má may cho con cái áo thiệt dày.",
+     "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Sáng hôm sau"
+     "ten": "Má"
     }
    ],
    "sfx": [
@@ -731,7 +740,7 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Nay ôm chặt chút nha. Hôm qua sợ quá.",
+     "text": "Nửa tháng, chân tui lành rồi. Nay ôm chặt chút nha.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -755,7 +764,15 @@
    "action_en": "no humans, dark, close-up. The inside wall of a dark round shell, a new crack grows slowly from one side to the other, thin light comes in.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Sáng mai là bán kết. Mà vỏ sắp bể rồi.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [
     {
      "text": "RẮC... RẮC...",

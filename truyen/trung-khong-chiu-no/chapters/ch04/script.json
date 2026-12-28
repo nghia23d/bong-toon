@@ -136,16 +136,16 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, dynamic, indoors, night. One huge wooden beam breaks and falls from the dark roof, splinters, rain comes in.",
+   "action_en": "no humans, dynamic, indoors, night, splashing water. A big wooden door bursts open, one wall of dark flood water crashes into a room, wooden shelves with straw baskets of white eggs fall over.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
    "sfx": [
     {
-     "text": "RẮC!",
-     "size": "L",
-     "x": 50,
-     "y": 24,
+     "text": "ẦM!",
+     "size": "XL",
+     "x": 30,
+     "y": 60,
      "rotate": -8
     }
    ],
@@ -169,12 +169,20 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, from above, indoors, night, dark water. The boy: {dau.nua}, lying in shallow dark water, his legs under one huge wooden beam, eyes closed, wet hair.",
+   "action_en": "1boy, solo, dynamic pose, midair, diving, from side, full body, indoors, night, splashing water. The boy: {dau.ca}, leaping forward with both arms stretched out, catching one falling straw basket of white eggs just above the water.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "dau",
+     "type": "yell",
+     "text": "Đừng có bể!",
+     "x": 50,
+     "y": 8
+    }
+   ],
    "sfx": [],
-   "gap_after": "long",
+   "gap_after": "mid",
    "reuse": null,
    "image": "06",
    "inset_portrait": null,
@@ -182,6 +190,57 @@
   },
   {
    "id": "ch04-p07",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, dynamic, indoors, night. One huge wooden beam breaks and falls from the dark roof, splinters, rain comes in.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "RẮC!",
+     "size": "L",
+     "x": 50,
+     "y": 24,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "07",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p08",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "dau",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, from above, indoors, night, dark water. The boy: {dau.nua}, lying in shallow dark water, his legs under one huge wooden beam, eyes closed, wet hair.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "08",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p09",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -202,12 +261,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "07",
+   "image": "09",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p08",
+   "id": "ch04-p10",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -228,12 +287,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "08",
+   "image": "10",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p09",
+   "id": "ch04-p11",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -254,12 +313,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "09",
+   "image": "11",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p10",
+   "id": "ch04-p12",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -280,12 +339,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "10",
+   "image": "12",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p11",
+   "id": "ch04-p13",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -306,12 +365,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "11",
+   "image": "13",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p12",
+   "id": "ch04-p14",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -324,7 +383,7 @@
     {
      "who": "dieu",
      "type": "yell",
-     "text": "Đậu! Đậu ơi!",
+     "text": "Đậu! Má ông kêu tui tới nè!",
      "x": 50,
      "y": 8,
      "off": true,
@@ -334,12 +393,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "12",
+   "image": "14",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p13",
+   "id": "ch04-p15",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -359,12 +418,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "13",
+   "image": "15",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p14",
+   "id": "ch04-p16",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -392,12 +451,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "14",
+   "image": "16",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p15",
+   "id": "ch04-p17",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -410,12 +469,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "15",
+   "image": "17",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p16",
+   "id": "ch04-p18",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -436,12 +495,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "16",
+   "image": "18",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p17",
+   "id": "ch04-p19",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -461,12 +520,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "17",
+   "image": "19",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p18",
+   "id": "ch04-p20",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -487,12 +546,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "18",
+   "image": "20",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p19",
+   "id": "ch04-p21",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -520,12 +579,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "19",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p20",
+   "id": "ch04-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -553,12 +612,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "20",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p21",
+   "id": "ch04-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -586,12 +645,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "21",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p22",
+   "id": "ch04-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -623,12 +682,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "22",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p23",
+   "id": "ch04-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -651,12 +710,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "23",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p24",
+   "id": "ch04-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -676,22 +735,31 @@
     {
      "who": "ma",
      "type": "say",
-     "text": "Mười ngàn trứng, không bể quả nào. Con tui giỏi quá.",
+     "text": "Cây đà bự vậy, ai nhấc nổi mà cứu nó?",
      "x": 50,
      "y": 8,
      "off": true,
      "ten": "Má"
+    },
+    {
+     "who": "dieu",
+     "type": "say",
+     "text": "Dạ... con Sa.",
+     "x": 60,
+     "y": 90,
+     "off": true,
+     "ten": "Diều"
     }
    ],
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "24",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p25",
+   "id": "ch04-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -726,12 +794,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "25",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch04-p26",
+   "id": "ch04-p28",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -744,7 +812,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "26",
+   "image": "28",
    "inset_portrait": null,
    "group_with": null
   }

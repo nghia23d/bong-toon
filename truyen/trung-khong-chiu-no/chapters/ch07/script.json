@@ -59,7 +59,7 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Bà nghe không? Ai bán hột vịt lộn giờ này?",
+     "text": "Trốn cô Ánh ở đây chắc êm. Ủa, ai bán hột vịt lộn giờ này?",
      "x": 50,
      "y": 8
     }
@@ -217,14 +217,14 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, sepia, day, village road background. A teenage boy with messy black hair hugs one big cream colored egg on an old bicycle, laughing.",
+   "action_en": "1boy, solo, sepia, day, village road background. A teenage boy with messy black hair hugs one big cream colored egg on an old bicycle, laughing.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Ba mươi năm trước. Quả trứng của chú tên Lộn.",
+     "text": "Bốn mươi năm trước. Quả trứng của chú tên Lộn.",
      "x": 50,
      "y": 2
     }
@@ -243,7 +243,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, sepia, day. A teenage boy with messy black hair sits with one big cream colored egg, a group of laughing people point at him from behind.",
+   "action_en": "1boy, sepia, day, village background. A teenage boy with messy black hair sits with one big cream colored egg, a group of laughing people point at him from behind.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -271,7 +271,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, sepia, evening, foot of a mountain. A teenage boy with messy black hair puts one big cream colored egg down on the grass, looking away.",
+   "action_en": "1boy, solo, sepia, evening, foot of a mountain, detailed background. A teenage boy with messy black hair puts one big cream colored egg down on the grass, looking away.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -339,7 +339,7 @@
     {
      "who": "tu",
      "type": "say",
-     "text": "Tao đi ba ngày. Lúc quay lại, trứng mất tiêu.",
+     "text": "Tao mắc cỡ. Ba năm mới dám quay lại. Trứng mất tiêu.",
      "x": 50,
      "y": 8
     },
@@ -482,7 +482,7 @@
     {
      "who": "tu",
      "type": "say",
-     "text": "Chưa. Ba mươi năm chưa dám gõ.",
+     "text": "Chưa. Bốn mươi năm chưa dám gõ.",
      "x": 50,
      "y": 8
     },
@@ -600,10 +600,20 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, scenery, night, foot of a mountain. A long line of lanterns comes slowly along the dark path.",
+   "action_en": "no humans, scenery, night, foot of a mountain. One single lantern comes slowly along the dark path, one woman in a long white skirt carries it, far away.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "tu",
+     "type": "say",
+     "text": "Cô Ánh! Núp lẹ!",
+     "x": 50,
+     "y": 90,
+     "off": true,
+     "ten": "Ông Tư"
+    }
+   ],
    "sfx": [
     {
      "text": "LẠCH CẠCH",
@@ -621,6 +631,32 @@
   },
   {
    "id": "ch07-p20",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "multiple boys, 1girl, comic, full body, night, moonlight, grass field. One small round mossy rock, and three people crouching behind it in a row, much bigger than the rock: an old man with grey hair, a boy with light brown hair in a pale blue padded jacket, a girl with long black hair and a sky blue ribbon, all covering their own eyes.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Một cục đá. Ba người núp. Thấy hết trơn.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "20",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch07-p21",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -648,12 +684,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "20",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch07-p21",
+   "id": "ch07-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -676,17 +712,26 @@
      "text": "Kệ nó. Chừng nào nó muốn ra thì nó ra.",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "dieu",
+     "type": "say",
+     "text": "Ủa... sao ông không giật mình?",
+     "x": 50,
+     "y": 90,
+     "off": true,
+     "ten": "Diều"
     }
    ],
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "21",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch07-p22",
+   "id": "ch07-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -721,12 +766,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "22",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch07-p23",
+   "id": "ch07-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -749,12 +794,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "23",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch07-p24",
+   "id": "ch07-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -774,7 +819,7 @@
     {
      "who": "anh",
      "type": "say",
-     "text": "Thà cháu giận cô cả đời. Cô không chờ nữa đâu.",
+     "text": "Thà con giận cô cả đời. Cô không chờ nữa đâu.",
      "x": 50,
      "y": 8
     }
@@ -782,12 +827,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "24",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch07-p25",
+   "id": "ch07-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -815,12 +860,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "25",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch07-p26",
+   "id": "ch07-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -848,7 +893,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "26",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   }

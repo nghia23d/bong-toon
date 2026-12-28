@@ -84,7 +84,16 @@
     {
      "who": "anh",
      "type": "say",
-     "text": "Đem búa lớn ra. Lần này cô không tới trễ.",
+     "text": "Đem búa của ông nội cô ra. Gõ dưới chân núi thôi.",
+     "x": 50,
+     "y": 8,
+     "off": true,
+     "ten": "Cô Ánh"
+    },
+    {
+     "who": "anh",
+     "type": "say",
+     "text": "Lần này cô không tới trễ.",
      "x": 50,
      "y": 90,
      "off": true,
@@ -245,6 +254,39 @@
    "shot": "",
    "cast": [
     {
+     "id": "dau",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, from side, dynamic, dawn, dust, ropes, detailed background. A gigantic round iron ram head swings in from the left and stops just in front of the face of a boy with light brown hair in a pale blue padded jacket, who stands still with both arms open, eyes shut tight, his hair blown back by the wind.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "KÉT!",
+     "size": "XL",
+     "x": 30,
+     "y": 70,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "08",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch09-p09",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
      "id": "anh",
      "version": "default",
      "position": "fg",
@@ -258,7 +300,7 @@
     {
      "who": "anh",
      "type": "say",
-     "text": "Sao cháu biết? Cháu có thấy nó đâu!",
+     "text": "Sao con biết? Con có thấy nó đâu!",
      "x": 50,
      "y": 8
     }
@@ -266,12 +308,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "08",
+   "image": "09",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p09",
+   "id": "ch09-p10",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -291,7 +333,7 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Tui ôm một đứa y vậy hai năm rồi.",
+     "text": "Con ôm một đứa y vậy hai năm rồi.",
      "x": 50,
      "y": 8
     }
@@ -299,12 +341,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "09",
+   "image": "10",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p10",
+   "id": "ch09-p11",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -339,12 +381,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "10",
+   "image": "11",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p11",
+   "id": "ch09-p12",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -372,12 +414,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "11",
+   "image": "12",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p12",
+   "id": "ch09-p13",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -400,12 +442,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "12",
+   "image": "13",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p13",
+   "id": "ch09-p14",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -433,12 +475,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "13",
+   "image": "14",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p14",
+   "id": "ch09-p15",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -459,12 +501,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "14",
+   "image": "15",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p15",
+   "id": "ch09-p16",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -492,12 +534,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "15",
+   "image": "16",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p16",
+   "id": "ch09-p17",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -518,12 +560,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "16",
+   "image": "17",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p17",
+   "id": "ch09-p18",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -544,12 +586,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "17",
+   "image": "18",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p18",
+   "id": "ch09-p19",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -570,18 +612,18 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "18",
+   "image": "19",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p19",
+   "id": "ch09-p20",
    "mood": "A",
    "place": null,
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, creature focus, close-up, dawn. {@gai}, ear against green moss, nodding, then rubbing its own leg and pulling a painful face.",
+   "action_en": "no humans, creature focus, close-up, dawn. {@gai}, one ear pressed against green moss, eyes closed, listening carefully.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -596,18 +638,18 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "19",
+   "image": "20",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p20",
+   "id": "ch09-p21",
    "mood": "A",
    "place": null,
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, creature focus, full body, dawn. {@gai}, acting on the ground: sitting down on a tiny toy house, legs stiff, falling over sideways.",
+   "action_en": "no humans, creature focus, full body, dawn. {@gai}, sitting on the ground, holding one tiny foot with both paws, painful funny face, small lightning lines around the foot.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -624,12 +666,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "20",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p21",
+   "id": "ch09-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -657,12 +699,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "21",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p22",
+   "id": "ch09-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -675,20 +717,27 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trưa đó, cả xứ dọn xuống. Cho núi duỗi chân một bữa.",
+     "text": "Trưa đó, cả xứ dọn xuống, cho núi duỗi chân một bữa.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Riêng Đậu đi thụt lùi, không dám ngó.",
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "22",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p23",
+   "id": "ch09-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -697,24 +746,39 @@
    "action_en": "no humans, scenery, dynamic, day, blue sky, from below. {@nui}, standing up on four enormous legs, stretching like a cat, small houses still safe on its back, clouds around its neck.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hòn Trứng nở rồi.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nở lâu rồi.",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [
     {
      "text": "RẮC RẮC RẮC",
      "size": "L",
      "x": 50,
-     "y": 90,
+     "y": 74,
      "rotate": -8
     }
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "23",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p24",
+   "id": "ch09-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -728,21 +792,30 @@
      "who": "ti",
      "type": "say",
      "text": "Nhà tui ở trên lưng nó hả trời...",
-     "x": 50,
-     "y": 90,
+     "x": 40,
+     "y": 8,
      "off": true,
      "ten": "Tí Trâu"
+    },
+    {
+     "who": "dan",
+     "type": "say",
+     "text": "Hèn gì bữa lụt, nước tới chân nó là đứng!",
+     "x": 60,
+     "y": 92,
+     "off": true,
+     "ten": "Khán giả"
     }
    ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "24",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p25",
+   "id": "ch09-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -763,12 +836,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "25",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p26",
+   "id": "ch09-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -791,17 +864,26 @@
      "text": "Cục ơi... Giờ tui quay lại được chưa?",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "dieu",
+     "type": "say",
+     "text": "Quay đi! Tụi tui... chưa ai thấy gì hết á!",
+     "x": 50,
+     "y": 90,
+     "off": true,
+     "ten": "Diều"
     }
    ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "26",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p27",
+   "id": "ch09-p28",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -822,12 +904,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "27",
+   "image": "28",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p28",
+   "id": "ch09-p29",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -855,7 +937,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "28",
+   "image": "29",
    "inset_portrait": null,
    "group_with": null
   }
