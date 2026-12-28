@@ -1,6 +1,6 @@
 {
  "n": 2,
- "title": "Sai chữ nào",
+ "title": "Nửa câu",
  "hook": "Khế bán cho Rưỡi nửa câu. Nửa kia còn nằm trong sổ.",
  "panels": [
   {
@@ -37,9 +37,16 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Đường lên đèo tao rành. Công dẫn hai chục đồng, cho nợ.",
+     "text": "Dốc thẳng đóng băng, leo không nổi. Mình đi vòng, mười ngày là tới.",
      "x": 50,
-     "y": 88
+     "y": 18
+    },
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Công dẫn hai chục đồng. Cho nợ.",
+     "x": 50,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -188,7 +195,7 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "mo",
+     "who": "ruoi",
      "type": "say",
      "text": "Chủ quán mê tượng dữ ha.",
      "x": 50,
@@ -343,7 +350,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Một trăm.",
+     "text": "Trăm người ăn đó con.",
      "x": 50,
      "y": 8
     }
@@ -376,7 +383,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bát thứ bốn mươi.",
+     "text": "Tô thứ bốn mươi.",
      "x": 50,
      "y": 2
     }
@@ -442,7 +449,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "May cho cháu. Ăn không hết là ra đứng với mấy ông này.",
+     "text": "May cho con. Ăn không hết là ra đứng với mấy ông này.",
      "x": 50,
      "y": 8
     }
@@ -944,9 +951,16 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Lỡ miệng… Tôi mà cũng lỡ miệng.",
+     "text": "Cô ấy đáp “nghe rồi”…",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Tôi mà cũng có ngày lỡ miệng.",
+     "x": 50,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -990,7 +1004,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Tao không nói chữ đó với ai hết.",
+     "text": "Chữ “hứa” tao không nói với ai hết.",
      "x": 50,
      "y": 88
     }

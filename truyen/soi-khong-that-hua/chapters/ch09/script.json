@@ -92,7 +92,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Ông nghe thấy không? Con ông đó. Ngay sau lưng.",
+     "text": "Đông chí rồi. Thức đi ông. Con ông đang ở ngay sau lưng.",
      "x": 50,
      "y": 8
     },
@@ -125,7 +125,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, face focus, night, dark blue light. The man: {cha}, frozen inside dark clear ice, his yellow eyes are moving, one warm tear runs down inside the ice.",
+   "action_en": "1boy, solo, close-up, face focus, night, dark blue light. The man: {cha}, frozen inside dark clear ice, his yellow eyes just opened wide, one warm tear runs down inside the ice.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -400,28 +400,46 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [
-    {
-     "id": "khe",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "1boy, solo, action shot, dynamic pose, night, dark blue sky. The man: {khe.c2}, swinging one arm, huge spears of pale blue light made of glowing pages rain down on a black cliff, explosions. Key visual.",
+   "cast": [],
+   "action_en": "no humans, dynamic, night, dark blue light, black cliff wall. Dozens of grey stone arms and hands burst out of a black cliff wall, reaching and grabbing, glowing yellow pages flying between them. Key visual.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "loivo",
+     "type": "say",
+     "text": "Mai anh trả mà…",
+     "x": 28,
+     "y": 10,
+     "off": true
+    },
+    {
+     "who": "loivo",
+     "type": "say",
+     "text": "Lần cuối thôi, thiệt đó…",
+     "x": 70,
+     "y": 24,
+     "off": true
+    },
+    {
+     "who": "loivo",
+     "type": "say",
+     "text": "Chút nữa ba về…",
+     "x": 34,
+     "y": 92,
+     "off": true
+    }
+   ],
    "sfx": [
     {
-     "text": "ẦM ẦM",
-     "size": "XL",
-     "x": 72,
-     "y": 80,
+     "text": "RẮC RẮC RẮC",
+     "size": "L",
+     "x": 60,
+     "y": 60,
      "rotate": -5
     }
    ],
-   "gap_after": "short",
+   "gap_after": "mid",
    "reuse": null,
    "image": "13",
    "inset_portrait": null,
@@ -435,26 +453,26 @@
    "shot": "",
    "cast": [
     {
-     "id": "ruoi",
+     "id": "khe",
      "version": "default",
      "position": "fg",
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, from below, full body, night, dark cliff wall. The boy: {ruoi.kc}, climbing a vertical black cliff with one stone hand and one normal hand, explosions of ice around him, gritted teeth.",
+   "action_en": "1boy, solo, upper body, night, dark blue sky, pale blue light. The man: {khe.nua}, standing calmly among flying glowing yellow pages, one hand raised like a conductor.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
-     "who": "ruoi",
+     "who": "khe",
      "type": "say",
-     "text": "Không rớt… Không rớt…",
+     "text": "Toàn lời người ta bỏ dở. Nặng tay lắm đó cậu.",
      "x": 50,
      "y": 8
     }
    ],
    "sfx": [],
-   "gap_after": "short",
+   "gap_after": "mid",
    "reuse": null,
    "image": "14",
    "inset_portrait": null,
@@ -462,6 +480,39 @@
   },
   {
    "id": "ch09-p15",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, from below, full body, night, dark cliff wall. The boy: {ruoi.kc}, climbing a vertical black cliff, many grey stone hands coming out of the cliff pull his legs, he kicks them away, gritted teeth.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ruoi",
+     "type": "shout",
+     "text": "Buông ra! Tui còn lời phải giữ!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "15",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch09-p16",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -489,12 +540,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "15",
+   "image": "16",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p16",
+   "id": "ch09-p17",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -530,12 +581,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "16",
+   "image": "17",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p17",
+   "id": "ch09-p18",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -563,30 +614,30 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "17",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch09-p18",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [],
-   "action_en": "no humans, night, dark blue light, from side. A dark ice block with the shape of a tall man standing at the edge of a cliff, a boy's hand grabs the edge right behind him, pale blue glow.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "gap_after": "long",
-   "reuse": null,
    "image": "18",
    "inset_portrait": null,
    "group_with": null
   },
   {
    "id": "ch09-p19",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "2boys, night, dark blue light, from side, full body, silhouettes. A tall man frozen in dark ice stands at the edge of a cliff. Right behind him a boy with grey wolf ears climbs over the edge, the top of the boy's head is exactly as high as the man's shoulder, a thin pale blue line connects them.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "19",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch09-p20",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -614,12 +665,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "19",
+   "image": "20",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p20",
+   "id": "ch09-p21",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -639,7 +690,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Cậu ấy… đâu có thấp. Cô nói thiếu một gang mà?",
+     "text": "Băng phủ mười bảy năm, tôi đâu còn thấy vai ông ấy. Cô nói thiếu một gang mà?",
      "x": 50,
      "y": 8
     },
@@ -655,12 +706,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "20",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p21",
+   "id": "ch09-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -680,7 +731,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Khế. Ở quán trọ ông nói: tui hỏi trúng thì ông nói hết.",
+     "text": "Ở quán trọ, ông hứa: tui hỏi trúng thì ông nói hết, không thiếu chữ nào.",
      "x": 50,
      "y": 8
     },
@@ -695,12 +746,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "21",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p22",
+   "id": "ch09-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -729,12 +780,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "22",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p23",
+   "id": "ch09-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -770,12 +821,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "23",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p24",
+   "id": "ch09-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -784,7 +835,15 @@
    "action_en": "1boy, solo, extreme close-up, mouth focus, night, dark blue light. Thin closed smiling lips, grey stone spreads slowly from the corner of the mouth over pale skin.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "khe",
+     "type": "inner",
+     "text": "Nói ra là mất hết. Nín thôi. Xưa nay mình vẫn nín mà.",
+     "x": 50,
+     "y": 10
+    }
+   ],
    "sfx": [
     {
      "text": "RẠO… RẠO…",
@@ -796,12 +855,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "24",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p25",
+   "id": "ch09-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -829,12 +888,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "25",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p26",
+   "id": "ch09-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -869,30 +928,30 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "26",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch09-p27",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [],
-   "action_en": "no humans, full body, night, dark blue sky, light explosion. A grey stone statue of an elegant man in a long robe with two fox tails, hand stretched out, hundreds of glowing yellow pages burst from a book and fly into the sky like birds.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "gap_after": "mid",
-   "reuse": null,
    "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
    "id": "ch09-p28",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, full body, night, dark blue sky, light explosion. A grey stone statue of an elegant man in a long robe with one fox tail, hand stretched out, hundreds of glowing yellow pages burst from a book and fly into the sky like birds.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "28",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch09-p29",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -927,12 +986,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "28",
+   "image": "29",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p29",
+   "id": "ch09-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -973,12 +1032,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "29",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p30",
+   "id": "ch09-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1004,12 +1063,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "30",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p31",
+   "id": "ch09-p32",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1029,20 +1088,27 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Cha. Con ngang vai rồi nè.",
+     "text": "Cái vạch mẹ khắc… là vai cha hả?",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Con đứng vừa khít nè.",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "31",
+   "image": "32",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p32",
+   "id": "ch09-p33",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1063,12 +1129,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "32",
+   "image": "33",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p33",
+   "id": "ch09-p34",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1102,12 +1168,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "33",
+   "image": "34",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p34",
+   "id": "ch09-p35",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1136,7 +1202,7 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "34",
+   "image": "35",
    "inset_portrait": null,
    "group_with": null
   }

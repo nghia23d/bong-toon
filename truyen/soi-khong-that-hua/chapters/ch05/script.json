@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn năm ngày. Bão.",
+     "text": "Còn ba ngày. Bão.",
      "x": 50,
      "y": 2
     }
@@ -199,14 +199,14 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Củi. Gạo. Đá mài. Bà ngoại. Với bữa kia là vàng.",
+     "text": "Bữa đầu mày nói bùa. Rồi củi. Rồi gạo. Rồi tro bà ngoại…",
      "x": 50,
      "y": 8
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Bà ngoại tao đeo vàng.",
+     "text": "Bà ngoại tao thích ăn gạo.",
      "x": 50,
      "y": 90,
      "off": true
@@ -284,16 +284,23 @@
     {
      "who": "ba",
      "type": "say",
-     "text": "Ông nhà bà hứa với yêu gió: đèn này không tắt tới khi con trai về.",
+     "text": "Con trai bà xuống trấn làm lính, đi biệt.",
      "x": 50,
-     "y": 8
+     "y": 6
+    },
+    {
+     "who": "ba",
+     "type": "say",
+     "text": "Ông nhà bà hứa với yêu gió: đèn này không tắt tới khi nó về.",
+     "x": 50,
+     "y": 20
     },
     {
      "who": "ba",
      "type": "say",
      "text": "Bữa đó ổng sốt, ngủ quên.",
      "x": 50,
-     "y": 88
+     "y": 92
     }
    ],
    "sfx": [],
@@ -527,6 +534,41 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
+   "cast": [],
+   "action_en": "1girl, solo, indoors, close-up, night, warm lamp light, small wooden house. A thin pale kind woman, 45 years old, long black hair with some grey in a loose bun, sick, sitting in bed under a blanket, smiling and crying at the same time.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Mẹ nhìn tui đứng đó, cười, rồi khóc. Mẹ nói: “Vừa rồi.”",
+     "x": 50,
+     "y": 8,
+     "off": true
+    },
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Đầu đông thì mẹ mất.",
+     "x": 50,
+     "y": 92,
+     "off": true
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "16",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p17",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
    "cast": [
     {
      "id": "mo",
@@ -558,12 +600,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "16",
+   "image": "17",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p17",
+   "id": "ch05-p18",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -584,12 +626,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "17",
+   "image": "18",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p18",
+   "id": "ch05-p19",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -610,12 +652,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "18",
+   "image": "19",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p19",
+   "id": "ch05-p20",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -651,12 +693,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "19",
+   "image": "20",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p20",
+   "id": "ch05-p21",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -684,12 +726,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "20",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p21",
+   "id": "ch05-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -717,12 +759,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "21",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p22",
+   "id": "ch05-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -744,12 +786,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "22",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p23",
+   "id": "ch05-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -775,12 +817,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "23",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p24",
+   "id": "ch05-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -808,12 +850,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "24",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p25",
+   "id": "ch05-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -826,12 +868,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "25",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p26",
+   "id": "ch05-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -852,12 +894,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "26",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p27",
+   "id": "ch05-p28",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -885,12 +927,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "27",
+   "image": "28",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p28",
+   "id": "ch05-p29",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -916,21 +958,29 @@
     {
      "who": "ba",
      "type": "shout",
-     "text": "Đi mạnh giỏi nha! Cho cục gạo đắp mền kỹ vô!",
+     "text": "Cho cục gạo đắp mền kỹ vô nha!",
      "x": 50,
-     "y": 10,
+     "y": 8,
+     "off": true
+    },
+    {
+     "who": "ba",
+     "type": "shout",
+     "text": "Gặp thằng lính có râu dưới trấn thì kêu nó về ăn cơm!",
+     "x": 50,
+     "y": 22,
      "off": true
     }
    ],
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "28",
+   "image": "29",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p29",
+   "id": "ch05-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -943,7 +993,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "29",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   }

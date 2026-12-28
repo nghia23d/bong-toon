@@ -10,7 +10,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, scenery, dawn, pale purple sky, very wide shot, {@deo}. {@hon}, seen from behind, its back is turned to the viewer.",
+   "action_en": "no humans, scenery, dawn, pale purple sky, very wide shot, {@deo}. {@hon}, seen from behind, its back is turned to the viewer, a deep black cliff drops a few steps behind it.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -314,9 +314,16 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Ấm. Trong này ấm.",
+     "text": "Đâu phải đá. Là băng!",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Mà trong này ấm…",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -328,6 +335,32 @@
   },
   {
    "id": "ch08-p11",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, dynamic, dawn, pale purple sky, snowy ridge. The black shell of a gigantic wolf-shaped rock collapses into pieces like broken glass, a tall man-sized block of dark clear ice stands inside, golden light, snow dust.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "RÀO RÀO",
+     "size": "L",
+     "x": 50,
+     "y": 82,
+     "rotate": -4
+    }
+   ],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "11",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch08-p12",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -348,12 +381,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "11",
+   "image": "12",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p12",
+   "id": "ch08-p13",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -374,12 +407,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "12",
+   "image": "13",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p13",
+   "id": "ch08-p14",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -407,12 +440,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "13",
+   "image": "14",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p14",
+   "id": "ch08-p15",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -440,12 +473,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "14",
+   "image": "15",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p15",
+   "id": "ch08-p16",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -458,19 +491,19 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, from front, dawn, golden light, detailed background. The man: {cha.nua}, standing with both arms spread wide to block the way, frozen inside dark clear ice, eyes open and fierce, looking at the viewer, snow mountains reflected in the ice.",
+   "action_en": "1boy, solo, upper body, from front, dawn, golden light, detailed background. The man: {cha.nua}, standing with both arms spread wide to block the way, frozen inside dark clear ice, eyes closed, gritted teeth, strong determined face, snow mountains reflected in the ice.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "15",
+   "image": "16",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p16",
+   "id": "ch08-p17",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -507,12 +540,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "16",
+   "image": "17",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p17",
+   "id": "ch08-p18",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -540,12 +573,52 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "17",
+   "image": "18",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p18",
+   "id": "ch08-p19",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, upper body, from side, day, pale winter sky, snowy ridge background. The boy: {ruoi.kn}, scratching a block of dark clear ice with a small stone, tired, sweat, frost on his hair.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Từ sáng tới chiều, Rưỡi cào băng.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Cha ngủ gì mà ngủ kỹ vậy…",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "19",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch08-p20",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -558,7 +631,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, dusk, dark purple sky, snowy ridge background. The man: {khe.nua}, clapping his hands politely, two red fox tails behind him, thin smile.",
+   "action_en": "1boy, solo, upper body, dusk, dark purple sky, snowy ridge background. The man: {khe.nua}, clapping his hands politely, one long fluffy red fox tail behind him, thin smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -580,12 +653,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "18",
+   "image": "20",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p19",
+   "id": "ch08-p21",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -613,12 +686,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "19",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p20",
+   "id": "ch08-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -653,12 +726,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "20",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p21",
+   "id": "ch08-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -686,12 +759,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "21",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p22",
+   "id": "ch08-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -704,15 +777,15 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Đông mỗi năm xuống núi một đêm. Đi tới đâu, đóng băng tới đó.",
+     "text": "Thần Đông mỗi năm xuống núi một đêm. Đêm đó nó mới thở một hơi đã đóng băng nửa trấn.",
      "x": 50,
-     "y": 10,
+     "y": 8,
      "off": true
     },
     {
      "who": "khe",
      "type": "say",
-     "text": "Mười bảy năm nay nó không qua được chỗ này.",
+     "text": "Rồi cha cậu tới, đứng chặn. Mười bảy năm nay nó không qua được.",
      "x": 50,
      "y": 92,
      "off": true
@@ -721,12 +794,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "22",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p23",
+   "id": "ch08-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -762,12 +835,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "23",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p24",
+   "id": "ch08-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -802,12 +875,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "24",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p25",
+   "id": "ch08-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -835,12 +908,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "25",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p26",
+   "id": "ch08-p28",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -868,12 +941,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "26",
+   "image": "28",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p27",
+   "id": "ch08-p29",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -900,7 +973,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Không ai nghe thì là nói suông thôi, cậu à.",
+     "text": "Cha cậu chưa thức, còn tôi bịt tai. Không ai nghe thì là nói suông thôi.",
      "x": 50,
      "y": 90,
      "off": true
@@ -909,12 +982,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "27",
+   "image": "29",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p28",
+   "id": "ch08-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -942,12 +1015,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "28",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch08-p29",
+   "id": "ch08-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -960,7 +1033,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, from below, upper body, night, dark blue sky, pale blue light. The man: {khe.nua}, holding the boy's collar with one hand and lifting him, calm eyes, two red fox tails. The night sky full of snow behind.",
+   "action_en": "1boy, solo, from below, upper body, night, dark blue sky, pale blue light. The man: {khe.nua}, holding the boy's collar with one hand and lifting him, calm eyes, one long fluffy red fox tail. The night sky full of snow behind.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -975,7 +1048,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "29",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   }

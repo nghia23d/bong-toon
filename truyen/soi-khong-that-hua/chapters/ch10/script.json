@@ -102,7 +102,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Còn mày?",
+     "text": "Sức hồi nãy tao xài một cái là hết rồi. Còn mày tính sao?",
      "x": 50,
      "y": 88
     }
@@ -128,23 +128,32 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, kneeling, from side, upper body, night, pale blue glow. The boy: {ruoi.kn}, one hand on the head of {@tuong} that wears a dark red scarf, soft smile.",
+   "action_en": "1boy, solo, kneeling, from side, upper body, night, pale blue glow. The boy: {ruoi.kn}, one hand on the head of {@tuong} that wears a dark red scarf, holding one glowing yellow paper page in the other hand, soft smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
-     "who": "ruoi",
+     "who": "mo",
      "type": "say",
-     "text": "Mầm, để anh giữ giùm em cho.",
+     "text": "Lời của nó nè. Khế trả đó.",
      "x": 50,
-     "y": 8
+     "y": 6,
+     "off": true
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Anh không khóc tới khi chị Hai em về.",
+     "text": "Mầm, anh giữ giùm em. Anh không khóc tới khi chị Hai về.",
      "x": 50,
-     "y": 88
+     "y": 20
+    },
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "…Nghe rồi.",
+     "x": 50,
+     "y": 94,
+     "off": true
     }
    ],
    "sfx": [],
@@ -473,16 +482,23 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Con sói trên đèo không có thất hứa. Mười bảy năm nay ổng đứng chặn cho cái trấn này.",
+     "text": "Mười bảy năm Đông không xuống, mấy bác không thấy lạ hả?",
      "x": 50,
-     "y": 8
+     "y": 6
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Giờ tới phiên con ổng. Nó đứng có một mình.",
+     "text": "Con sói trên đèo có thất hứa đâu. Ổng đứng chặn cho cái trấn này đó.",
      "x": 50,
-     "y": 88
+     "y": 20
+    },
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Giờ con ổng đứng. Có một mình.",
+     "x": 50,
+     "y": 94
     }
    ],
    "sfx": [],
@@ -546,7 +562,7 @@
     {
      "who": "tre",
      "type": "say",
-     "text": "Giờ mình đứng cho ảnh đi nội.",
+     "text": "Giờ tới phiên mình đứng với ảnh, nội ơi.",
      "x": 50,
      "y": 88
     }
@@ -572,14 +588,14 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Tôi chửi ông ấy mười bảy năm…",
+     "text": "Tui chửi ông ấy mười bảy năm…",
      "x": 50,
      "y": 8
     },
     {
      "who": "dan",
      "type": "say",
-     "text": "Lấy cho tôi cây gậy.",
+     "text": "Lấy cho tui cây gậy.",
      "x": 50,
      "y": 88
     }
@@ -672,10 +688,19 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, scenery, night, dark blue sky, snowy mountain slope, from above. A long winding line of hundreds of small warm torch lights climbs up the dark mountain.",
+   "action_en": "no humans, scenery, night, dark blue sky, steep snowy mountain slope, from above. One giant white shaggy snow boar plows a deep straight path up through the snow, a long line of hundreds of small warm torch lights follows behind it.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "shout",
+     "text": "Theo dấu con heo! Nó ủi đường thẳng, nửa đêm là tới!",
+     "x": 50,
+     "y": 92,
+     "off": true
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
@@ -824,7 +849,7 @@
     {
      "who": "cha",
      "type": "say",
-     "text": "Nó cũng lạnh. Lâu rồi mới có người đứng gần.",
+     "text": "Nó cũng lạnh. Mà gặp ai người ta cũng chạy.",
      "x": 50,
      "y": 90,
      "off": true
@@ -923,10 +948,17 @@
    "dialogue": [
     {
      "who": "ruoi",
+     "type": "say",
+     "text": "Chị Hai em về rồi, Mầm… Hết phải nhịn rồi…",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "ruoi",
      "type": "yell",
      "text": "OAAAAAA!",
      "x": 50,
-     "y": 8
+     "y": 90
     }
    ],
    "sfx": [],
@@ -1060,16 +1092,23 @@
     {
      "who": "cha",
      "type": "say",
-     "text": "Mẹ con…",
+     "text": "Mẹ con có kể cho con nghe không?",
      "x": 50,
-     "y": 8
+     "y": 6
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mẹ thắp đèn tới đêm cuối. Không kể gì hết. Chỉ khắc cái vạch.",
+     "text": "Không. Mẹ chỉ thắp đèn, tới đêm cuối.",
      "x": 50,
-     "y": 90
+     "y": 20
+    },
+    {
+     "who": "cha",
+     "type": "say",
+     "text": "Bả sợ con chạy lên sớm. Thấy con là cha lùi liền.",
+     "x": 50,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -1085,6 +1124,39 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
+   "cast": [],
+   "action_en": "2boys, 1girl, upper body, day, soft golden light, snowy porch of an old wooden hut, one oil lamp hanging, detailed background. {@linh}, holding his fur hat in his hands, crying. A thin old man with living warm skin, white beard, knitted wool hat, hugs him. {@ba}, crying happily beside them.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dan",
+     "type": "say",
+     "text": "Cha… Con về trễ.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "ba",
+     "type": "say",
+     "text": "Vô ăn cơm. Cả nhà vô ăn cơm.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "33",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch10-p34",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
    "cast": [
     {
      "id": "mo",
@@ -1093,7 +1165,40 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, full body, day, snowy canyon background, soft light. The girl: {mo.ca}, standing inside {@vong}, arms crossed, stubborn face, snow on her head. A small red campfire outside.",
+   "action_en": "1girl, 1boy, day, soft light, snowy mountain pass background. A grey stone statue of an elegant man in a long robe with one fox tail, one hand stretched out. The girl: {mo.nua}, standing on her toes, sticking {@bua} on the forehead of the statue.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Chừng nào hết giận, tui nói nốt giùm cho.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "34",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch10-p35",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, full body, day, snowy canyon background, soft light. The girl: {mo.ca}, standing inside {@vong}, arms crossed, stubborn face, snow on her head. {@mam}, sitting outside the line, counting on her fingers.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1107,20 +1212,27 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Bốn mươi ba. Bốn mươi bốn.",
+     "text": "Bốn mươi ba.",
      "x": 50,
-     "y": 88
+     "y": 18
+    },
+    {
+     "who": "mam",
+     "type": "say",
+     "text": "Năm mươi!",
+     "x": 72,
+     "y": 92
     }
    ],
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "33",
+   "image": "35",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch10-p34",
+   "id": "ch10-p36",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1147,7 +1259,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Đứng cho đủ trăm. Giữ giùm mày. Im coi, quên số bây giờ!",
+     "text": "Đứng cho đủ trăm. Giữ giùm mày. Hai người im coi, tao quên số!",
      "x": 50,
      "y": 90,
      "off": true
@@ -1156,12 +1268,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "34",
+   "image": "36",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch10-p35",
+   "id": "ch10-p37",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1190,12 +1302,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "35",
+   "image": "37",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch10-p36",
+   "id": "ch10-p38",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1236,12 +1348,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "36",
+   "image": "38",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch10-p37",
+   "id": "ch10-p39",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1269,12 +1381,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "37",
+   "image": "39",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch10-p38",
+   "id": "ch10-p40",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1300,22 +1412,29 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Mơ! Hôm nay tao có đẹp trai không?!",
+     "text": "Mơ! Bữa nay tao đẹp trai không?!",
      "x": 50,
-     "y": 8
+     "y": 6
     },
     {
      "who": "mo",
      "type": "yell",
-     "text": "…KHÔNG!!!",
-     "x": 50,
-     "y": 92
+     "text": "KHÔ…",
+     "x": 30,
+     "y": 84
+    },
+    {
+     "who": "mo",
+     "type": "yell",
+     "text": "CÓ! CÓ! ĐƯỢC CHƯA!!!",
+     "x": 56,
+     "y": 96
     }
    ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "38",
+   "image": "40",
    "inset_portrait": null,
    "group_with": null
   }

@@ -1,7 +1,7 @@
 {
  "n": 4,
- "title": "Trăm tiếng đếm",
- "hook": "Đứng yên tới một trăm. Dễ ợt, nếu người đếm đàng hoàng.",
+ "title": "Đếm tới trăm",
+ "hook": "Đứng yên chờ đếm đủ một trăm. Dễ ợt, nếu người đếm đàng hoàng.",
  "panels": [
   {
    "id": "ch04-p01",
@@ -50,7 +50,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Đi vòng thì mất mười ngày.",
+     "text": "Vòng thêm lần nữa là mất cả tuần.",
      "x": 50,
      "y": 8
     },
@@ -166,7 +166,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Có trăm tiếng thôi hả? Tui từng đứng nguyên đêm đó!",
+     "text": "Đếm tới trăm thôi hả? Tui từng đứng nguyên đêm đó!",
      "x": 50,
      "y": 8
     },
@@ -666,7 +666,7 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Đếm lẹ đi! Hai tiếng nữa thôi!",
+     "text": "Đếm lẹ đi! Còn hai số nữa thôi!",
      "x": 50,
      "y": 8
     }
@@ -1025,7 +1025,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Cậu có nửa phần người, nên mới đá một tay. Người khác thì nguyên con.",
+     "text": "Cậu nửa người nửa yêu, luật nắm không trọn. Nên chỉ hoá đá một tay.",
      "x": 50,
      "y": 8,
      "off": true
@@ -1063,18 +1063,26 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "khe",
+     "type": "say",
+     "text": "Đường tắt ở bên trái. Tôi đâu muốn cậu trễ hẹn.",
+     "x": 50,
+     "y": 6,
+     "off": true
+    },
+    {
      "who": "mo",
      "type": "say",
      "text": "Rưỡi… Mày không hỏi trong xe có gì hả?",
      "x": 50,
-     "y": 8
+     "y": 20
     },
     {
      "who": "ruoi",
      "type": "say",
      "text": "Chừng nào mày muốn nói thì nói.",
      "x": 50,
-     "y": 88
+     "y": 92
     }
    ],
    "sfx": [],
