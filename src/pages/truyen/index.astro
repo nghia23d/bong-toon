@@ -24,10 +24,6 @@ const SEL = [['tinh-trang', 'status', 'Tình trạng'], ['xuat-xu', 'origin', 'X
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
           <input id="kp-q" type="search" placeholder="Tên truyện, tác giả, nhân vật…" autocomplete="off" enterkeyhint="search">
         </div>
-        <div class="filter" role="group" aria-label="Thể loại" data-fade>
-          <button type="button" aria-pressed="true" data-genre="">Tất cả</button>
-          {genres.map((g) => <button type="button" aria-pressed="false" data-genre={g}>{g}</button>)}
-        </div>
         <div class="kp-sel">
           {SEL.map(([id, k, label]) => <label class="pick"><span>{label}</span><select id={`kp-${id}`} data-key={k}><option value="">Tất cả</option>{opts(k).map((v) => <option>{v}</option>)}</select></label>)}
           <label class="pick"><span>Sắp xếp</span><select id="kp-sap-xep">
@@ -37,6 +33,10 @@ const SEL = [['tinh-trang', 'status', 'Tình trạng'], ['xuat-xu', 'origin', 'X
             <option value="ten">Tên A–Z</option>
             <option value="chuong">Nhiều chương</option>
           </select></label>
+        </div>
+        <div class="filter" role="group" aria-label="Thể loại" data-fade>
+          <button type="button" aria-pressed="true" data-genre="">Tất cả</button>
+          {genres.map((g) => <button type="button" aria-pressed="false" data-genre={g}>{g}</button>)}
         </div>
         <p class="kp-count"><span id="kp-count" aria-live="polite">{stories.length} truyện</span><button class="kp-reset" type="button" hidden>Xóa bộ lọc</button></p>
       </div>

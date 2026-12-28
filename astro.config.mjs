@@ -9,7 +9,7 @@ import { SITE } from './src/config.mjs';
 // Khi dùng tên miền riêng hoặc Cloudflare Pages thì không cần đặt, web chạy ở gốc "/".
 const base = process.env.BASE_PATH || '/';
 
-/** Gắn base vào các đường dẫn tuyệt đối viết tay trong HTML (href="/...", src="/...") khi web chạy trong thư mục con. */
+/** Gắn base vào các đường dẫn tuyệt đối viết tay trong HTML (href="/...", src="/...", từng ảnh trong srcset) khi web chạy trong thư mục con. */
 const prefixBase = {
   name: 'prefix-base',
   hooks: {
@@ -20,7 +20,8 @@ const prefixBase = {
       const files = (await readdir(root, { recursive: true })).filter((f) => f.endsWith('.html')).map((f) => join(root, f));
       for (const f of files) {
         const html = await readFile(f, 'utf8');
-        const out = html.replace(/\b(href|src|action|poster)="\/(?!\/)/g, (m, attr, i) => (html.startsWith(b + '/', i + attr.length + 2) ? m : `${attr}="${b}/`));
+        const out = html.replace(/\b(href|src|action|poster)="\/(?!\/)/g, (m, attr, i) => (html.startsWith(b + '/', i + attr.length + 2) ? m : `${attr}="${b}/`))
+          .replace(/\bsrcset="([^"]*)"/g, (m, ds) => `srcset="${ds.replace(/(^|,\s*)\/(?!\/)/g, (x, dau, i) => (ds.startsWith(b + '/', i + dau.length) ? x : `${dau}${b}/`))}"`);
         if (out !== html) await writeFile(f, out);
       }
     },
