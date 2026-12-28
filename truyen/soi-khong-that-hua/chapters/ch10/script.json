@@ -532,6 +532,13 @@
      "text": "Ai muốn chạy thì chạy. Con lên lại đây.",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Chú lính, má chú để phần cơm trên núi ba mươi năm rồi đó.",
+     "x": 50,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -693,9 +700,17 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "mo",
+     "who": "dan",
      "type": "shout",
      "text": "Theo dấu con heo! Nó ủi đường thẳng, nửa đêm là tới!",
+     "x": 50,
+     "y": 8,
+     "off": true
+    },
+    {
+     "who": "mo",
+     "type": "shout",
+     "text": "Mấy bác lên trước đi! Con cõng mấy đứa nhỏ theo sau!",
      "x": 50,
      "y": 92,
      "off": true
@@ -758,6 +773,14 @@
      "text": "Đừng làm tui khóc nha! Tui lỡ hứa rồi!",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "cha",
+     "type": "say",
+     "text": "Có yêu nghe thì người hứa cũng có sức. Con nghe đi.",
+     "x": 50,
+     "y": 90,
+     "off": true
     }
    ],
    "sfx": [],
@@ -1099,14 +1122,14 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Không. Mẹ chỉ thắp đèn, tới đêm cuối.",
+     "text": "Đêm cuối mẹ chỉ kịp nói: cha con ở trên núi.",
      "x": 50,
      "y": 20
     },
     {
      "who": "cha",
      "type": "say",
-     "text": "Bả sợ con chạy lên sớm. Thấy con là cha lùi liền.",
+     "text": "Bả đợi con đủ cao. Lên sớm, thấy con là cha lùi liền.",
      "x": 50,
      "y": 92
     }
@@ -1120,39 +1143,6 @@
   },
   {
    "id": "ch10-p33",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [],
-   "action_en": "2boys, 1girl, upper body, day, soft golden light, snowy porch of an old wooden hut, one oil lamp hanging, detailed background. {@linh}, holding his fur hat in his hands, crying. A thin old man with living warm skin, white beard, knitted wool hat, hugs him. {@ba}, crying happily beside them.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "dan",
-     "type": "say",
-     "text": "Cha… Con về trễ.",
-     "x": 50,
-     "y": 8
-    },
-    {
-     "who": "ba",
-     "type": "say",
-     "text": "Vô ăn cơm. Cả nhà vô ăn cơm.",
-     "x": 50,
-     "y": 88
-    }
-   ],
-   "sfx": [],
-   "gap_after": "long",
-   "reuse": null,
-   "image": "33",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch10-p34",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1179,6 +1169,39 @@
    ],
    "sfx": [],
    "gap_after": "mid",
+   "reuse": null,
+   "image": "33",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch10-p34",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "2boys, 1girl, upper body, day, soft golden light, snowy porch of an old wooden hut, one oil lamp hanging, detailed background. {@linh}, holding his fur hat in his hands, crying. A thin old man with living warm skin, white beard, knitted wool hat, hugs him. {@ba}, crying happily beside them.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dan",
+     "type": "say",
+     "text": "Cha… Con về trễ.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "ba",
+     "type": "say",
+     "text": "Vô ăn cơm. Cả nhà vô ăn cơm.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
    "reuse": null,
    "image": "34",
    "inset_portrait": null,
