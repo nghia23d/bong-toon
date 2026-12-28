@@ -1,7 +1,7 @@
 {
  "n": 10,
  "title": "Buông mà còn giữ",
- "hook": "Lần thứ mười ba.",
+ "hook": "Mùa mưa nào cũng có đứa mất áo mưa.",
  "panels": [
   {
    "id": "ch10-p01",
@@ -83,7 +83,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Có người trả lời nè.",
+     "text": "Tui quên đưa Lạc cái này. Có người trả lời nè.",
      "x": 50,
      "y": 8
     }
@@ -105,7 +105,16 @@
    "action_en": "hands focus, extreme close-up, head out of frame, sunset light. Two small hands together touch the paper tag of a tiny old sandal, one hand in a long cream sleeve, golden light.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "nho",
+     "type": "say",
+     "text": "Hồi hôm tui rút tay sớm quá. Giữ lâu chút coi.",
+     "x": 50,
+     "y": 8,
+     "off": true
+    }
+   ],
    "sfx": [
     {
      "text": "LOÉ",
@@ -128,7 +137,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, solo, upper body, day, soft old photo colors, village festival background. {@ongbe}, laughing, holding a round yellow balloon by a red string, hugging the balloon to his cheek.",
+   "action_en": "1boy, solo, upper body, day, soft old photo colors, village festival background. {@ongbe} with two sandals, laughing, holding a round yellow balloon by a red string, hugging the balloon to his cheek.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -551,7 +560,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Đi bộ không kịp đâu. Chỉ có mất thì mới về liền thôi.",
+     "text": "Đi bộ không kịp. Phải mất thì kho mới kéo về liền. Mà thẻ phải có tên chủ.",
      "x": 50,
      "y": 92,
      "off": true
@@ -612,7 +621,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Tui có chủ rồi hả?",
+     "text": "Vậy là… tui có chủ rồi hả?",
      "x": 50,
      "y": 8
     },
@@ -686,14 +695,14 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Tui không muốn buông.",
+     "text": "Buông ra là Lạc về kho. Mà tui không muốn buông.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Vậy mới tính là mất.",
+     "text": "Còn muốn giữ, vậy mới là mất.",
      "x": 50,
      "y": 92,
      "off": true
@@ -794,7 +803,15 @@
    "action_en": "no humans, from below, wide sunset sky, first stars. One round yellow balloon with a red string and a white paper tag rises into the golden light and starts to disappear in a small flash.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Có tên chủ rồi. Mất là có đường về.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
@@ -848,7 +865,7 @@
     {
      "who": "mit",
      "type": "say",
-     "text": "Vậy là tìm không được hả anh Hai?",
+     "text": "Anh Lạc về rồi hả? Vậy là tìm ông không được hả anh Hai?",
      "x": 50,
      "y": 8
     },
@@ -993,7 +1010,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Mà ông kêu con là Tròn…",
+     "text": "Cái hũ bự rỗng… là ông nhớ ra con rồi. Mà sao ông kêu con là Tròn…",
      "x": 50,
      "y": 8
     }
@@ -1270,7 +1287,7 @@
     {
      "who": "lac",
      "type": "yell",
-     "text": "LẦN THỨ MƯỜI BA!!!",
+     "text": "CÁI THỨ MƯỜI BA!!!",
      "x": 50,
      "y": 8
     }

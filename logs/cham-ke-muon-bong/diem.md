@@ -75,3 +75,6 @@ Vòng 1: áo Mun đổi ở khung 20, 25; bong bóng gắn nhầm người 13, 2
 | 1 | 3 | 7,5 | 8 | 7 | 8,5 | 8,4 | 8,1 |
 
 Vòng 3 (người đọc mới, khắt hơn): cổng làng mỗi khung một kiểu, trái banh giống cái giỏ, khung hô tên lệch nét, Mun ở khung 20 trông nhỏ tuổi, trưởng làng giảng luật một hơi. Đã sửa: cổng mở ghép từ đúng cái cổng đóng, viết lại 6 câu, vẽ lại 10 khung (04 08 09 13 15 16 20 24 25 27), bác gác cổng có mặt trong tranh.
+| 1 | 4 | 7,5 | 8 | 7,5 | 8,5 | 8,6 | 8,0 |
+
+Vòng 4: người đọc nào cũng vấp chơi chữ "bóng / trái banh" → bỏ, Mun chỉ muốn trả trái banh; giới thiệu Đèn Mẹ là ngọn lửa giữa làng. Khung 26, 28 dựng lại từ đúng cái cổng ở khung 22; khung 5 bóng hoa trong, ôm trọn cái thúng, thấy vân đá; khung 7 sạch vệt tối dưới giày. Vẽ lại 02 04 15 20 23 25.
