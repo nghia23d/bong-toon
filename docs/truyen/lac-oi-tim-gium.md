@@ -1,5 +1,5 @@
 # Lạc Ơi, Tìm Giùm! (`lac-oi-tim-gium`)
-Thể loại: đời thường, hài, phép lạ · 10+ · 10 chương · Vẽ bằng máy Mac (Anima) · Trạng thái: đang chấm kịch bản (28/12/2026).
+Thể loại: đời thường, hài, phép lạ · 10+ · 10 chương · Vẽ bằng máy Mac (Anima) · Trạng thái: kịch bản đã khoá lời sau ba vòng chấm (28/12/2026), chờ vẽ.
 
 > Có lộ cốt truyện ở các file bên dưới. Đừng kể lại cho chủ dự án trong chat: chủ dự án muốn tự đọc.
 
