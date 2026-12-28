@@ -11,7 +11,7 @@ Làm TRƯỚC khi viết lời tả tranh. Chủ web yêu cầu (28/12/2026): nh
 | Sói Không Thất Hứa | mực mảnh, bóng xám loãng, nền gần như không màu (thẻ `spot color`) | xám tuyết, đỏ sẫm, vàng bùa | lông thú, chần bông, nhiều lớp, thắt dây |
 | Hải Tặc Đi Xin | viền đen dày sạch, màu phẳng, mây trắng to (đã chốt) | xanh ngọc, san hô, tím nhạt | vải vá, tay xắn, chân đất, đồ quá khổ |
 | Lạc Ơi, Tìm Giùm! (bạn có món đồ lạ) | sách tranh, nét tròn đều, viền nâu | kem, bạc hà, vàng bơ | học sinh, đầu tròn, đồ đơn giản |
-| Phái Té | nét gắt kiểu thập niên 90 | cam đất, xanh lục, trời vàng | đồ tập vá, cuộn chiếu, giày vải; mỗi người một khối: cuộn, vuông, cột, tròn |
+| Phái Té | mực đậm nhạt, viền đen, nền trống một màu (đã chốt) | cam đất, xanh lục, trời vàng | đồ tập vá, cuộn chiếu, giày vải; mỗi người một khối: cuộn, vuông, cột, tròn |
 | Trứng Không Chịu Nở (thú đồng hành) | màu nước thật, mép loang, chừa giấy trắng | xanh trời, xanh cỏ, trắng vỏ trứng, một chấm đỏ | đồ lao động nông trại, áo nhồi trấu dày, thú tròn |
 | Hát Trúng Thì Về (hô bài) | mảnh, bay, nhiều dải giấy lụa | hồng sen, tím đêm, vàng đèn lồng | áo giấy trắng dài, hình lá bài hiện dần lên áo |
 
