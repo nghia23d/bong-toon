@@ -124,4 +124,4 @@ Cột: dễ hiểu / thoại / tranh / muốn đọc tiếp. Mỗi vòng một n
 - Chương 8: 7,5 / 7,5 / 8 / 8,5 → 8 / 8 / 7,5 / 8,5 → 8,5 / 8 / 8 / 8,5.
 - Chương 9: 8 / 7,5 / 8 / 8,5 → 8 / 8 / 8,5 / 9.
 - Bài học: chỗ người đọc khựng nhiều nhất là manh mối dùng ở chương sau mà chương trước chưa hề cho thấy, và câu gộp hai ý bằng "cũng vậy". Lông mày đậm xếch làm nữ chính trông dữ: sửa tại chỗ bằng cách xoá mày cũ, vẽ mày thon, khỏi vẽ lại cả khung.
-- Chương 5 (29/12): vẽ lại khung 8 (Tiên quỳ, tay không) và 21 (Thôi xách đèn, đưa dải giấy vàng), lấy đúng con dấu trên hưu thư ghép sang dải giấy: 8,5 / 8,5 / 7,5 / 8,5 → 8,5 / 8 / 7,5 / 8,5. Cột tranh còn vướng: khung 16–18 sáng như ban ngày giữa đêm, ba chữ "Ta tin nàng" mà vẽ hai cột dài.
+- Chương 5 (29/12): vẽ lại khung 8 (Tiên quỳ, tay không) và 21 (Thôi xách đèn, đưa dải giấy vàng), lấy đúng con dấu trên hưu thư ghép sang dải giấy: 8,5 / 8,5 / 7,5 / 8,5 → 8,5 / 8 / 7,5 / 8,5. Cột tranh còn vướng: khung 16–18 sáng như ban ngày giữa đêm, ba chữ "Ta tin nàng" mà vẽ hai cột dài. Vòng 3: 8,5 / 8 / 7,5 / 8,5 (mày Tiên dày, xếch ở khung 12, 17). Tô mày thon theo đa giác, thêm mảng đêm cho khung 16–18: 8,5 / 8 / 8 / 8,5.

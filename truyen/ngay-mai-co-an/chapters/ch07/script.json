@@ -1,7 +1,7 @@
 {
  "n": 7,
  "title": "Hạ màn",
- "hook": "Người An vừa bắt là người duy nhất muốn cứu họ.",
+ "hook": "Mới chín giờ kém bốn. Sao cây đèn rơi sớm vậy?",
  "panels": [
   {
    "id": "ch07-p01",
@@ -64,9 +64,16 @@
     {
      "who": "loc",
      "type": "say",
-     "text": "Vé bán hết rồi. Dây thì hồi chiều cô soát đủ rồi mà.",
+     "text": "Vé bán hết rồi. Với lại hồi chiều chính cô soát dây đèn mà.",
      "x": 72,
      "y": 90
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Lộc — chủ rạp",
+     "x": 80,
+     "y": 3
     }
    ],
    "sfx": [],
@@ -97,7 +104,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Khúc dây trong gói nhỏ hơn dây đèn chùm. Của cây đèn khác hả?",
+     "text": "Khúc dây trong gói mảnh hơn dây đèn chùm. Vậy là của cây đèn khác?",
      "x": 50,
      "y": 7
     },
@@ -158,7 +165,7 @@
     {
      "who": "nha",
      "type": "say",
-     "text": "Tôi chết bốn chục đêm trên sân khấu này rồi, cậu à.",
+     "text": "Vở này tôi chết bốn chục đêm rồi, cậu à.",
      "x": 68,
      "y": 18
     },
@@ -302,7 +309,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Báo trước rồi mới giết. Anh ta giỡn mặt mình.",
+     "text": "Gửi đồ báo trước rồi mới ra tay. Anh ta giỡn mặt mình.",
      "x": 50,
      "y": 91
     }
@@ -324,7 +331,15 @@
    "action_en": "behind a black curtain a man's hand in a cream sleeve holds a small folding knife against a thin beige rope; on the wrist a plain wristwatch with a black strap",
    "background_en": "black curtain, a thin line of golden stage light",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cùng lúc đó, sau cánh gà, có người cứa dây đèn.",
+     "x": 50,
+     "y": 3
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -492,7 +507,7 @@
     {
      "who": "khai",
      "type": "say",
-     "text": "…Phải. Yên mất rồi, tôi mới hiểu mình dựng cái gì.",
+     "text": "…Lúc dựng, tôi không biết để làm gì. Yên mất rồi, tôi mới hiểu.",
      "x": 50,
      "y": 90
     }
@@ -532,8 +547,9 @@
      "who": "uyen",
      "type": "say",
      "text": "Đứng yên đây. Xe tới liền.",
-     "x": 36,
-     "y": 90
+     "x": 14,
+     "y": 90,
+     "than": 38
     }
    ],
    "sfx": [
@@ -605,7 +621,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Đèn soát hết hồi chiều rồi. Anh đừng diễn nữa.",
+     "text": "Hồi chiều soát hết đèn rồi. Anh đừng diễn nữa.",
      "x": 72,
      "y": 7,
      "off": true,
@@ -614,7 +630,7 @@
     {
      "who": "khai",
      "type": "say",
-     "text": "…Đồng hồ cậu mấy giờ?",
+     "text": "…Tôi không đeo đồng hồ. Giờ là mấy giờ?",
      "x": 36,
      "y": 18
     },
@@ -668,14 +684,14 @@
     {
      "who": "khai",
      "type": "say",
-     "text": "Chín giờ là đèn rơi xuống chỗ này. Tháo còng đi! Còn cậu, trả lời tôi:",
+     "text": "Đèn sẽ rơi ngay dấu phấn đó, đúng chín giờ. Tháo còng đi!",
      "x": 34,
      "y": 7
     },
     {
      "who": "khai",
      "type": "say",
-     "text": "Mỗi tối, cậu kể chuyện này cho ai nghe?",
+     "text": "Mà khoan. Mỗi tối, cậu kể chuyện phá án cho ai nghe?",
      "x": 16,
      "y": 90,
      "than": 36
@@ -705,7 +721,15 @@
    "action_en": "AN's golden eyes, wide, the stage light in them",
    "background_en": "black",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "say",
+     "text": "…Sao anh biết chuyện đó?",
+     "x": 50,
+     "y": 90
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -717,10 +741,10 @@
    "mood": "A",
    "place": "canh-ga",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
-   "shot": "extreme close-up looking up",
+   "shot": "low angle looking up, dynamic",
    "group_with": null,
    "cast": [],
-   "action_en": "high above the wings of the theatre, one thin beige rope comes straight down from the dark ceiling and it has just torn apart in the middle, loose fibres in the air; directly below the torn end the big brass stage lantern has started to fall, tilted, with a short piece of torn rope still tied to its ring; the lantern hung ONLY on this rope: NO wall bracket, NO iron arm, NO hook on the wall; far behind, at the edge of a black backdrop, a hand in a cream sleeve holds the upper rope; no other person visible",
+   "action_en": "the torn upper end of a rope and a hand in a cream-white suit sleeve with three gold buttons holding a small folding knife that has just cut through the rope, high up in the dark beside a black curtain; below, the big lit brass stage lantern with a short torn piece of rope on its ring is starting to fall, white motion lines; the knife blade and the cut are clearly visible",
    "background_en": "dark theatre ceiling, dust in golden light",
    "technique": null,
    "dialogue": [],
@@ -736,64 +760,88 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "19"
+   "image": "19",
+   "mau": [
+    "ch07/out/09.png"
+   ]
   },
   {
    "id": "ch07-p20",
    "mood": "A",
    "place": "canh-ga",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
-   "shot": "dynamic diagonal, violent motion",
+   "shot": "dynamic full shot, violent motion, both bodies complete and easy to read",
    "group_with": null,
    "cast": [
     {
      "id": "khai",
      "version": "default",
      "position": "fg",
-     "expression": "shouting without sound, pushing with his whole body"
+     "expression": "shouting, teeth clenched, throwing his whole weight forward"
     },
     {
      "id": "uyen",
      "version": "default",
      "position": "fg",
-     "expression": "flying backwards, shocked"
+     "expression": "flying backwards, eyes wide, shocked"
     }
    ],
-   "action_en": "KHAI, still locked by one wrist with a steel handcuff to a rung of the iron ladder on the RIGHT, pushes UYEN away to the LEFT with his free arm; above him the big lit brass stage lantern is falling straight down out of the dark, tilted, a torn piece of rope trailing behind it, white motion lines; NO wall bracket, NO iron arm, the lantern is not attached to anything; a huge shadow falls over him",
-   "background_en": "speed and golden dust, brick wall",
+   "action_en": "same place as the reference scene picture: the iron ladder is on the LEFT and KHAI is still locked to it: his arm stretched back to the LEFT, a steel handcuff on that wrist, a short CLEARLY VISIBLE steel chain from the cuff to a ladder rung, pulled tight. With his other arm he shoves UYEN away to the RIGHT: his open palm is pressed flat on her shoulder, touching her; she falls backwards out of the way, feet leaving the floor. Directly above KHAI, only an arm length over his shoulder, the big lit brass stage lantern is falling, a torn piece of rope trailing behind it, white motion lines; its light and shadow fall on him. A white chalk cross on the wooden floor under KHAI",
+   "background_en": "brick wall and iron ladder on the left, dark curtain, golden dust",
    "technique": null,
    "dialogue": [],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "20"
+   "image": "20",
+   "mau": [
+    "ch07/out/15.png"
+   ]
   },
   {
    "id": "ch07-p21",
    "mood": "A",
    "place": "canh-ga",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
-   "shot": "almost abstract, flat black and white with gold splinters, key visual",
+   "shot": "medium shot from behind his back, the moment of impact, key visual, no wounds, no blood",
    "group_with": null,
-   "cast": [],
-   "action_en": "a white flash; broken lantern glass like golden stars flies outward from the centre over flat black; one end of a wine-red silk scarf in the air; no person visible; key visual",
-   "background_en": "flat black",
+   "cast": [
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "fg",
+     "expression": "face hidden, head bowed, turned away from us"
+    }
+   ],
+   "action_en": "KHAI seen from BEHIND, on one knee, back bent, one wrist still chained by a steel handcuff to a rung of the iron ladder on the LEFT; the big brass stage lantern has just hit his shoulder and breaks: glass bursts outward from his shoulder like golden stars, a strong white flash, his black coat and wine-red scarf thrown up by the blow; nobody else; no wound, no blood; key visual",
+   "background_en": "flat black, the iron ladder on the left",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khải đẩy Uyên ra. Cây đèn rơi trúng vai anh.",
+     "x": 50,
+     "y": 97
+    }
+   ],
    "sfx": [
     {
      "text": "RẦM",
      "size": "XL",
-     "x": 50,
-     "y": 50,
+     "x": 72,
+     "y": 16,
      "rotate": -6
     }
    ],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "21"
+   "image": "21",
+   "mau": [
+    "ch07/out/15.png"
+   ]
   },
   {
    "id": "ch07-p22",
@@ -826,7 +874,7 @@
    "mood": "A",
    "place": "canh-ga",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
-   "shot": "close-up from above, quiet, no wounds shown",
+   "shot": "medium shot from above, quiet, no wounds shown, all three people readable",
    "group_with": null,
    "cast": [
     {
@@ -839,35 +887,43 @@
      "id": "an",
      "version": "default",
      "position": "fg",
-     "expression": "only his bare hands holding his shoulder visible"
+     "expression": "pale, eyes wet, looking down at KHAI"
+    },
+    {
+     "id": "uyen",
+     "version": "default",
+     "position": "mg",
+     "expression": "biting her lip, eyes wet, looking at the handcuff"
     }
    ],
-   "action_en": "KHAI lies on the wooden floor among golden glass splinters, covered to the chest with his black coat; AN's bare hands hold his shoulder",
-   "background_en": "dark wooden floor, glass splinters like stars",
+   "action_en": "KHAI lies on his back on the dark wooden floor among golden glass splinters and the broken brass lantern, coat open, calm; AN kneels at the RIGHT, bare hands holding KHAI's shoulder; UYEN kneels at the LEFT and with a small key opens the steel handcuff on KHAI's wrist, the short chain hangs from the iron ladder behind her",
+   "background_en": "dark wooden floor, iron ladder at the left edge, glass splinters like stars",
    "technique": null,
    "dialogue": [
     {
-     "who": "khai",
-     "type": "say",
-     "text": "Cậu giống Yên quá.",
-     "x": 32,
-     "y": 80,
-     "than": 30
+     "who": "",
+     "type": "narr",
+     "text": "Uyên run tay mở còng cho Khải.",
+     "x": 50,
+     "y": 2
     },
     {
      "who": "khai",
      "type": "say",
-     "text": "Nhìn đồ giỏi… hơn nhìn người.",
-     "x": 36,
-     "y": 92,
-     "than": 62
+     "text": "Cậu giống Yên thiệt. Nhìn đồ thì giỏi, nhìn người thì dở.",
+     "x": 56,
+     "y": 91,
+     "than": 38
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "23"
+   "image": "23",
+   "mau": [
+    "ch07/out/15.png"
+   ]
   },
   {
    "id": "ch07-p24",
@@ -887,7 +943,15 @@
    "action_en": "from the pocket of the black coat a spool of bright red thread has rolled over the dark floor to AN's bare fingers, leaving a long red line; beside it a needle and a small stack of blank white tags; key visual",
    "background_en": "dark wooden floor",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Trong túi áo Khải rơi ra cây kim, cuộn chỉ đỏ, xấp thẻ trắng.",
+     "x": 50,
+     "y": 3
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -916,7 +980,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Anh ấy gửi… để mình kịp cứu người.",
+     "text": "Mấy món đồ báo trước là anh ấy gửi… để mình kịp cứu người.",
      "x": 50,
      "y": 90
     }
@@ -961,14 +1025,14 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Người tụi mình vừa bắt…",
+     "text": "Người tụi mình vừa còng…",
      "x": 30,
      "y": 5
     },
     {
      "who": "an",
      "type": "inner",
-     "text": "là người duy nhất muốn cứu họ.",
+     "text": "là người duy nhất muốn cứu mọi người.",
      "x": 30,
      "y": 16
     }

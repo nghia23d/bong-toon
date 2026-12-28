@@ -64,14 +64,14 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Khúc dây trong gói nhỏ hơn dây đèn chùm. Tôi thấy rồi, mà lo canh anh Khải nên bỏ qua.",
+     "text": "Dây trong gói mảnh hơn dây đèn chùm, vậy là của đèn khác. Tôi thấy mà bỏ qua.",
      "x": 50,
      "y": 7
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Người còng ảnh là tôi mà.",
+     "text": "Người còng anh Khải là tôi mà.",
      "x": 72,
      "y": 90,
      "off": true,
@@ -112,7 +112,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Tôi không làm nữa.",
+     "text": "Cô giữ giùm cái thẻ này. Tôi không phá án nữa.",
      "x": 50,
      "y": 8
     }
@@ -182,14 +182,14 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Anh Khải gửi cho anh, vì tin anh nhìn ra.",
+     "text": "Đeo thẻ lại đi. Tôi không giữ giùm đâu.",
      "x": 66,
      "y": 7
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Anh nghỉ thì mấy món đó ai đọc?",
+     "text": "Anh Khải gửi đồ cho anh. Anh nghỉ thì ai đọc?",
      "x": 66,
      "y": 90
     }
@@ -205,29 +205,29 @@
    "mood": "B",
    "place": "nha-hat",
    "scene_tint": "warm even lamp light",
-   "shot": "medium group shot in the grey morning",
+   "shot": "medium group shot, serious mood",
    "group_with": null,
    "cast": [
     {
      "id": "uyen",
      "version": "default",
      "position": "fg",
-     "expression": "holding up a wristwatch by the strap"
+     "expression": "serious and sharp, mouth closed, eyebrows drawn together, NOT smiling, holding up a wristwatch by the strap"
     },
     {
      "id": "nha",
      "version": "default",
      "position": "mg",
-     "expression": "wrapped in a grey blanket, make-up smeared, still proud"
+     "expression": "wrapped in a grey blanket, make-up smeared, frowning, pointing with one finger at LOC's wrist"
     },
     {
      "id": "loc",
      "version": "default",
      "position": "mg",
-     "expression": "one hand slowly sliding behind his back"
+     "expression": "caught: nervous sideways glance, a drop of sweat, his other hand pulling his sleeve down over a wristwatch with a black strap"
     }
    ],
-   "action_en": "on the bare stage UYEN in the LEFT foreground holds up a plain wristwatch with a black strap; NHA stands in the CENTRE, LOC on the RIGHT with his cane",
+   "action_en": "same stage as the reference scene picture, same clothes: UYEN in the LEFT foreground holds up a plain wristwatch with a black strap; NHA in the CENTRE points at LOC's wrist; LOC on the RIGHT with his cane, on his wrist an identical plain wristwatch with a black strap that he tries to hide under his sleeve",
    "background_en": "old small theatre softly out of focus: wine-red velvet curtains, worn red seats",
    "technique": null,
    "dialogue": [
@@ -257,14 +257,18 @@
      "type": "say",
      "text": "Ông Lộc kìa. Đồ xịn không đeo, đeo cái đó, quê thấy ghê.",
      "x": 58,
-     "y": 91
+     "y": 91,
+     "ten": "Nhã"
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "06"
+   "image": "06",
+   "mau": [
+    "ch08/out/06.cu.png"
+   ]
   },
   {
    "id": "ch08-p07",
@@ -281,28 +285,28 @@
      "expression": "a thin smile, eyes like glass"
     }
    ],
-   "action_en": "LOC looks straight at us; two policemen hold him by both cream sleeves and his own hands are EMPTY, pulled down and out of the picture; a policeman's hand in a dark navy uniform sleeve reaches in from the RIGHT edge and holds up a small folding knife with beige rope fibres on the blade",
+   "action_en": "almost the same picture as the reference scene picture: LOC in the middle, seen to the waist, looks straight at us with a thin cold smile, his hands EMPTY and held down behind him; two policemen in dark navy uniforms stand left and right and hold his cream sleeves; the policeman on the RIGHT holds up a small folding knife with beige rope fibres on the blade in his own raised free hand, at the far RIGHT edge beside his own shoulder, far away from LOC's body, like a piece of evidence; NO extra hand from outside the picture, NO blade near LOC's chest",
    "background_en": "old small theatre softly out of focus: wine-red velvet curtains, worn red seats",
    "technique": null,
    "dialogue": [
     {
      "who": "loc",
      "type": "say",
-     "text": "Hợp đồng thuê rạp còn tám năm. Phải có người chết, rạp đóng cửa, tôi mới bán đất được.",
+     "text": "Rạp có người chết thì phải đóng cửa. Đóng cửa tôi mới bán đất được.",
      "x": 50,
      "y": 7
     },
     {
      "who": "loc",
      "type": "say",
-     "text": "Tôi viết cho Hộp thư 44, than đoàn hát chiếm rạp nhà tôi.",
+     "text": "Tôi viết thư cho Hộp thư 44 đăng trên báo. Ít bữa sau, có người gửi cho tôi cái loa.",
      "x": 50,
      "y": 84
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Con dao trong túi ông Lộc còn dính sợi dây.",
+     "text": "Cảnh sát moi trong túi ông ta ra con dao còn dính xơ dây đèn.",
      "x": 50,
      "y": 97
     }
@@ -311,7 +315,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "07"
+   "image": "07",
+   "mau": [
+    "ch08/out/07.cu.png"
+   ]
   },
   {
    "id": "ch08-p08",
@@ -339,16 +346,24 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "loc",
-     "type": "say",
-     "text": "Lúc đầu cái loa tính giết cô Nhã kìa.",
-     "x": 66,
-     "y": 8
+     "who": "",
+     "type": "narr",
+     "text": "Nhã — diễn viên chính",
+     "x": 22,
+     "y": 97
     },
     {
      "who": "loc",
      "type": "say",
-     "text": "Tối thứ Năm nó đổi ý, biểu tôi thả đèn trúng thằng Khải. Dặn xong, nó kêu gỡ loa.",
+     "text": "Cái loa biểu tôi giết cô Nhã.",
+     "x": 66,
+     "y": 8,
+     "ten": "Lộc"
+    },
+    {
+     "who": "loc",
+     "type": "say",
+     "text": "Tối thứ Năm nó đổi ý, biểu tôi giết thằng Khải.",
      "x": 70,
      "y": 90,
      "off": true,
@@ -378,21 +393,24 @@
      "type": "say",
      "text": "Ba cái này đều chạy sai.",
      "x": 36,
-     "y": 6
+     "y": 6,
+     "ten": "An"
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Đồng hồ của hai vụ trước, tôi tưởng hàng dỏm nên không đo.",
+     "text": "Đồng hồ của hai vụ trước, tôi tưởng hàng dỏm nên không so giờ.",
      "x": 64,
-     "y": 80
+     "y": 80,
+     "ten": "Uyên"
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Giờ đo mới thấy sai y như nhau: sớm đúng bốn phút.",
+     "text": "Giờ so mới thấy sai y như nhau: sớm đúng bốn phút.",
      "x": 64,
-     "y": 92
+     "y": 92,
+     "ten": "Uyên"
     }
    ],
    "sfx": [],
@@ -470,7 +488,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "“Mỗi tối, cậu kể chuyện này cho ai nghe?”",
+     "text": "“Mỗi tối, cậu kể chuyện phá án cho ai nghe?”",
      "x": 50,
      "y": 90
     }
@@ -636,7 +654,15 @@
    "action_en": "AN's golden eyes above the rim of a tea cup, steam rising in front of them",
    "background_en": "black",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Câu đó… là câu của người trong loa.",
+     "x": 50,
+     "y": 5
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
@@ -794,7 +820,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "“Đồng hồ này chạy sớm. Cô còn kịp.”",
+     "text": "Ông hay nói với khách: “Đồng hồ này chạy sớm. Cô còn kịp.”",
      "x": 50,
      "y": 3
     }
@@ -828,7 +854,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Cả thành phố chỉ có một cái đồng hồ sớm bốn phút.",
+     "text": "Cả thành phố chỉ có cái này sớm bốn phút. Người chỉnh ba cái kia ở ngay đây.",
      "x": 50,
      "y": 90
     }
@@ -874,13 +900,6 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Chuyến tàu là con chưa kịp kể. Nên bác Vinh còn sống.",
-     "x": 50,
-     "y": 82
-    },
-    {
-     "who": "an",
-     "type": "inner",
      "text": "Chính con dắt ông tới chỗ anh Khải.",
      "x": 50,
      "y": 95
@@ -899,15 +918,8 @@
    "scene_tint": "cool ink-teal night with one warm brass lamp",
    "shot": "wide lonely shot, midnight",
    "group_with": null,
-   "cast": [
-    {
-     "id": "an",
-     "version": "default",
-     "position": "mg",
-     "expression": "stopping in front of the counter"
-    }
-   ],
-   "action_en": "the hall is empty and dark; on the clean counter under the only lamp lies one small flat parcel; AN stands before it; the back-room door is dark",
+   "cast": [],
+   "action_en": "the same picture as the reference scene picture; only the parcel on the counter changes: it is a flat parcel wrapped in WHITE wrinkled paper tied crosswise with thin BLACK thread",
    "background_en": "the lost-property counter in a corner of the old station hall, seen from the hall: a long dark walnut counter running across the whole picture, one brass desk lamp with a dome shade on the LEFT end, a small brass table bell beside it, a narrow brass drop slot with a hinged flap in the panelled wall on the far LEFT; behind the counter floor-to-ceiling dark shelves with neatly tagged umbrellas, suitcases, hats and boxes; on the RIGHT one tall arched window with rain running down, a slim wooden bird perch in front of it, and a half-glazed back-room door with frosted glass",
    "technique": null,
    "dialogue": [
@@ -923,7 +935,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "23"
+   "image": "23",
+   "mau": [
+    "ch08/out/23.cu.png"
+   ]
   },
   {
    "id": "ch08-p24",
@@ -977,10 +992,10 @@
      "id": "an",
      "version": "default",
      "position": "fg",
-     "expression": "behind the tag, eyes wide and clear"
+     "expression": "frightened but steady: eyes wide open, eyebrows slightly raised and drawn together, lips pressed together, no smile, one drop of cold sweat"
     }
    ],
-   "action_en": "AN's gloved fingers hold up one white luggage tag on a black thread, blank with a soft grey handwritten squiggle, and behind it one cream cardboard train ticket with a teal stripe and no hole; his face behind them; key visual",
+   "action_en": "the same picture as the reference scene picture, only the face changes: AN's gloved fingers hold up one white luggage tag on a black thread, completely BLANK, and beside it one cream cardboard train ticket with a teal stripe, completely BLANK; behind them AN's face in cold light: he has just understood that he is the next victim, eyes wide, mouth closed and tense, he is NOT smiling; key visual",
    "background_en": "black",
    "technique": null,
    "dialogue": [
@@ -1010,7 +1025,10 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "25"
+   "image": "25",
+   "mau": [
+    "ch08/out/25.goc.png"
+   ]
   }
  ]
 }
