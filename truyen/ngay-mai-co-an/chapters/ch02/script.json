@@ -1,7 +1,7 @@
 {
  "n": 2,
  "title": "Cái thang ướt",
- "hook": "Người này không làm lần đầu. Người này đã tập rồi.",
+ "hook": "Hung thủ không run một chút nào. Vì đã tập trước nhiều lần.",
  "panels": [
   {
    "id": "ch02-p01",
@@ -38,14 +38,14 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Tối hôm qua. Trước một ngày.",
+     "text": "Tối hôm qua. Lúc đó bác Bách còn sống.",
      "x": 30,
      "y": 18
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Vậy hoặc anh nói dối, hoặc anh làm ra nó.",
+     "text": "Một là anh xạo, hai là cặp này do anh làm giả.",
      "x": 68,
      "y": 90
     }
@@ -91,7 +91,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Để tôi hỏi. Bảy giờ sáng mai có mặt ở phố Hạ. Trễ là tôi còng.",
+     "text": "Để tôi hỏi. Sáu giờ sáng mai có mặt ở phố Hạ. Trễ là tôi còng.",
      "x": 66,
      "y": 88
     }
@@ -123,14 +123,14 @@
      "expression": "small, walking ahead"
     }
    ],
-   "action_en": "UYEN strides ahead without an umbrella; AN follows two steps behind under a big black umbrella with a white tag still hanging from its handle; in front of them an old narrow lamp shop glows amber between grey houses",
+   "action_en": "UYEN strides ahead without an umbrella in the MIDDLE; AN follows clearly farther back on the LEFT, smaller, under a big black umbrella with a white tag still hanging from its handle; on the RIGHT the shop window of an old narrow lamp shop full of antique brass OIL LAMPS glows amber, only lamps in the window",
    "background_en": "a narrow old river-town street in the rain: ochre two-storey shophouses with tiled roofs, wet stone paving reflecting warm lamps, bare power poles, a grey river at the end",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Phố Hạ, sáng thứ Bảy. Tiệm đèn của ông Bách.",
+     "text": "Phố Hạ, sáu giờ sáng thứ Bảy. Trời mưa, còn tối om.",
      "x": 50,
      "y": 2
     }
@@ -176,9 +176,16 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Gọn quá.",
+     "text": "Hiện trường gọn quá, trung úy.",
      "x": 22,
-     "y": 84
+     "y": 82
+    },
+    {
+     "who": "uyen",
+     "type": "say",
+     "text": "Tối qua có ba người ở gần đây. Tôi hỏi từng người rồi.",
+     "x": 64,
+     "y": 94
     }
    ],
    "sfx": [],
@@ -202,7 +209,7 @@
      "expression": "eyes red from crying, wiping his nose with his forearm"
     }
    ],
-   "action_en": "HUNG sits on a low stool among the lamps in his slate-blue apron, shoulders hunched, looking up at us; a plain wristwatch with a black strap on his wrist",
+   "action_en": "HUNG sits on a low stool among the lamps in his slate-blue apron, shoulders hunched, looking up at us; a plain wristwatch with a black strap is strapped around the wrist of the forearm he lifts to his nose, blank white dial facing us; the table beside him holds only one oil lamp",
    "background_en": "the old lamp shop softly out of focus: wooden shelves of antique oil lamps, amber glass shades hanging from the beams, grey rainy daylight",
    "technique": null,
    "dialogue": [
@@ -210,15 +217,15 @@
      "who": "",
      "type": "narr",
      "text": "Hưng — thợ phụ, bảy năm ở tiệm",
-     "x": 20,
-     "y": 3
+     "x": 82,
+     "y": 66
     },
     {
      "who": "hung",
      "type": "say",
      "text": "Dạ trưa thứ Năm em xin về quê. Tối qua mới lên, ngồi quán nước đối diện.",
      "x": 50,
-     "y": 13
+     "y": 6
     },
     {
      "who": "hung",
@@ -264,8 +271,15 @@
      "who": "diem",
      "type": "say",
      "text": "Chín giờ hơn tôi mới đi làm về. Bác tôi đã nằm đó rồi.",
-     "x": 46,
-     "y": 90
+     "x": 40,
+     "y": 82
+    },
+    {
+     "who": "diem",
+     "type": "say",
+     "text": "Bữa nay là sinh nhật bác.",
+     "x": 66,
+     "y": 94
     }
    ],
    "sfx": [],
@@ -303,7 +317,7 @@
     {
      "who": "le",
      "type": "say",
-     "text": "Trời đất ơi! Hồi sáng thứ Sáu tui có cãi ổng thiệt!",
+     "text": "Hỏi tui có cãi với ổng không hả? Có chớ, sáng thứ Sáu đó!",
      "x": 56,
      "y": 13
     },
@@ -361,21 +375,21 @@
      "expression": "only his white-gloved hand visible"
     }
    ],
-   "action_en": "AN's gloved fingertips rest just under a handwritten blue crayon squiggle in one circled square of a paper wall calendar; a stub of blue crayon hangs beside it on a string",
+   "action_en": "AN on the LEFT looks at a sheet of cream paper hanging on the wall from a dark wooden bar on the RIGHT; the paper is COMPLETELY BLANK, no grid, no lines, no marks (the calendar print is added later); his gloved fingertips touch only the lowest edge of the paper; he is NOT smiling, sad eyes, closed mouth; a blue crayon hangs beside the paper on a string",
    "background_en": "kitchen wall, warm lamp glow",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Nét chữ to, tròn, vui vẻ:",
+     "text": "Ô thứ Sáu, mùng 4. Chữ bác Bách ghi bằng chì xanh:",
      "x": 50,
      "y": 3
     },
     {
      "who": "bach",
      "type": "inner",
-     "text": "“4/12: không leo thang. Cậu ở ga dặn.”",
+     "text": "“Không leo thang.” Mình dặn bác đúng câu này.",
      "x": 50,
      "y": 88
     }
@@ -408,7 +422,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Bác có nghe mình.",
+     "text": "Vậy là bác có nghe lời mình.",
      "x": 50,
      "y": 90
     }
@@ -427,7 +441,7 @@
    "shot": "extreme low close-up at floor level, both objects very large, same light",
    "group_with": null,
    "cast": [],
-   "action_en": "on the dry plank floor: on the LEFT the two wooden feet of the ladder caked with fresh wet brown mud and a small puddle under them; on the RIGHT a pair of clean dry cloth slippers",
+   "action_en": "seen from just above the dry plank floor: a plain wooden ladder LIES FLAT on the floor, its bottom end comes into the picture from the LEFT, the two rail ends caked with fresh wet brown mud, a small puddle under them; on the RIGHT, close to it, a pair of clean dry cloth slippers",
    "background_en": "bare worn plank floor of the lamp shop, soft grey daylight from the RIGHT",
    "technique": null,
    "dialogue": [
@@ -473,7 +487,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Bác đem thang ra sân rồi, đâu tính leo nữa.",
+     "text": "Sáng bác đã đem thang ra sân cất, đâu tính leo nữa.",
      "x": 28,
      "y": 7
     },
@@ -517,6 +531,13 @@
    "background_en": "dark ceiling beams, unlit hanging lamps",
    "technique": null,
    "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Trên xà còn dính một khúc chỉ.",
+     "x": 64,
+     "y": 6
+    },
     {
      "who": "an",
      "type": "say",
@@ -563,25 +584,25 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "hung",
-     "type": "say",
-     "text": "Chắc tại cặp kính để dành mờ quá, nên bác bước hụt…",
-     "x": 50,
-     "y": 7
-    },
-    {
      "who": "le",
      "type": "say",
      "text": "Thôi nín đi con! Tội nghiệp, thương ổng như cha!",
-     "x": 24,
-     "y": 20
+     "x": 30,
+     "y": 8
+    },
+    {
+     "who": "hung",
+     "type": "say",
+     "text": "Chắc bác đeo cặp kính cũ, mờ quá nên bước hụt…",
+     "x": 58,
+     "y": 26
     },
     {
      "who": "diem",
      "type": "say",
      "text": "Khóc cho lắm bác cũng đâu có dậy.",
-     "x": 80,
-     "y": 90
+     "x": 79,
+     "y": 52
     }
    ],
    "sfx": [],
@@ -611,7 +632,7 @@
      "expression": "proud, chin up, very pale"
     }
    ],
-   "action_en": "UYEN on the LEFT faces DIEM on the RIGHT, close; a row of unlit lamps between and behind them",
+   "action_en": "UYEN on the LEFT faces DIEM on the RIGHT, close; DIEM holds a bundle of rust-orange hand-KNITTED scarf tight against her chest with both hands, half hidden by her cardigan sleeves; a row of unlit lamps between and behind them",
    "background_en": "the old lamp shop softly out of focus: wooden shelves of antique oil lamps, amber glass shades hanging from the beams, grey rainy daylight",
    "technique": null,
    "dialogue": [
@@ -626,8 +647,15 @@
      "who": "diem",
      "type": "say",
      "text": "Phải. Muốn còng thì còng đi.",
-     "x": 72,
-     "y": 90
+     "x": 70,
+     "y": 82
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Diễm nắm chặt một cái khăn đan dở.",
+     "x": 50,
+     "y": 97
     }
    ],
    "sfx": [],
@@ -664,7 +692,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Hàng cuối đan vội. Cô thức đêm cho kịp sinh nhật bác, đúng không?",
+     "text": "Khăn này cô đan tặng bác. Mấy hàng cuối đan vội, sợ không kịp sinh nhật.",
      "x": 50,
      "y": 7
     }
@@ -735,7 +763,7 @@
     {
      "who": "chuquan",
      "type": "say",
-     "text": "Cái rầm hả? Trận banh chín giờ còn chưa đá mà!",
+     "text": "Cái rầm hả? Trước chín giờ lận. Lúc đó trận banh chín giờ còn chưa đá mà!",
      "x": 74,
      "y": 91
     }
@@ -807,7 +835,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Dù thất lạc. Dùng xong nhớ trả.",
+     "text": "Cây dù này khách bỏ quên. Xài xong nhớ trả.",
      "x": 70,
      "y": 8
     },
@@ -867,7 +895,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Đẩy. Đặt kính. Khiêng thang. Ra quán. Không vấp chỗ nào.",
+     "text": "Trung úy nhìn coi. Cả tiệm toàn đèn thủy tinh, mà trên kệ không bể một cây.",
      "x": 34,
      "y": 13
     }
@@ -893,7 +921,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Ai làm chuyện này lần đầu cũng run. Cũng quên cái gì đó.",
+     "text": "Đẩy người, đặt kính, khiêng cái thang dài ngoằng vô. Vậy mà không đụng trúng gì hết.",
      "x": 50,
      "y": 6
     }
@@ -932,21 +960,21 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Còn người này thì sao?",
+     "text": "Giết người mà khéo vậy hả? Tay đâu có run chút nào.",
      "x": 72,
      "y": 8
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Người này không làm lần đầu.",
+     "text": "Chắc là đã tập trước.",
      "x": 30,
      "y": 20
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Người này đã tập rồi.",
+     "text": "Mà phải tập nhiều lần mới được vậy.",
      "x": 34,
      "y": 90
     }
@@ -959,6 +987,24 @@
   },
   {
    "id": "ch02-p24",
+   "mood": "B",
+   "place": "quay",
+   "scene_tint": "warm even lamp light",
+   "shot": "notebook page drawn by so-tay.mjs, not by the drawing model",
+   "group_with": null,
+   "cast": [],
+   "action_en": "one page of AN's notebook",
+   "background_en": "notebook",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "24"
+  },
+  {
+   "id": "ch02-p25",
    "mood": "C",
    "place": "gac-den",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -984,7 +1030,7 @@
      "expression": "looking aside, lips pressed"
     }
    ],
-   "action_en": "poster: HUNG on the LEFT, DIEM in the CENTRE, LE on the RIGHT, all three half in ink shadow; in front of them the round amber spectacles hang from one bright red thread; key visual",
+   "action_en": "poster: HUNG on the LEFT, DIEM in the CENTRE, LE on the RIGHT, all three half in ink shadow; HUNG's arms are crossed so his wristwatch is hidden; in front of them the round amber spectacles with BOTH long tortoiseshell temples visible hang from one bright red thread; key visual",
    "background_en": "flat deep ink teal with one warm beam",
    "technique": null,
    "dialogue": [
@@ -1007,7 +1053,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "24"
+   "image": "25"
   }
  ]
 }

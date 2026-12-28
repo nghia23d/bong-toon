@@ -65,7 +65,7 @@
     }
    ],
    "action_en": "PHUC on the RIGHT leans on the zinc bar; a young waiter in a white jacket behind the bar nods and points at the spot where PHUC stands",
-   "background_en": "a narrow dining car: a short zinc bar on the LEFT with glasses and a coffee machine, stools, small tables with cream cloths on the RIGHT, brass wall lamps, night windows with rain",
+   "background_en": "a narrow dining car: a short zinc bar on the LEFT with glasses and a coffee machine, stools, small tables with cream cloths on the RIGHT, brass wall lamps, night windows with rain, nothing but black night outside",
    "technique": null,
    "dialogue": [
     {
@@ -123,7 +123,7 @@
     {
      "who": "thu",
      "type": "say",
-     "text": "Thuốc do cô giữ mà, cô Hạnh.",
+     "text": "Thuốc tim của ông nhà do cô giữ mà, cô Hạnh.",
      "x": 26,
      "y": 8
     },
@@ -187,23 +187,23 @@
      "expression": "RIGHT window seat in the upper half, LEFT window seat in the lower half"
     }
    ],
-   "action_en": "one picture divided into an upper and a lower half, both show the same small table from the ceiling: in the upper half VINH sits at the LEFT window seat under his hanging hat and coat and AN at the RIGHT window seat; in the lower half the two men have changed places, the hat and coat still hang on the LEFT",
+   "action_en": "one picture divided into an upper and a lower half, both show the same small table from the ceiling: in the upper half VINH sits at the LEFT window seat under his hanging hat and coat and AN at the RIGHT window seat; in the lower half the two men have changed places, the hat and coat still hang on the LEFT; VINH wears only his olive three-piece suit, no overcoat on him; every person has two complete hands",
    "background_en": "teal seats and wood floor seen from above",
    "technique": null,
    "dialogue": [
     {
-     "who": "an",
-     "type": "say",
+     "who": "",
+     "type": "narr",
      "text": "Trước mười giờ, bác Vinh ngồi ghế 17.",
      "x": 50,
-     "y": 5
+     "y": 3
     },
     {
-     "who": "an",
-     "type": "say",
-     "text": "Rồi cửa sổ dột. Chúng tôi đổi chỗ.",
+     "who": "",
+     "type": "narr",
+     "text": "Rồi cửa sổ dột. An với bác đổi chỗ.",
      "x": 50,
-     "y": 54
+     "y": 53
     }
    ],
    "sfx": [],
@@ -246,7 +246,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Bà Thu thấy. Cô Hạnh cũng thấy. Hai người sao lộn được.",
+     "text": "Bà Thu, cô Hạnh đều thấy tụi tôi đổi chỗ. Hai người đó sao lộn được.",
      "x": 50,
      "y": 7
     },
@@ -279,7 +279,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Người này biết ghế của bác Vinh, mà không biết chúng tôi đã đổi chỗ.",
+     "text": "Lúc đèn tắt, áo mũ bác Vinh vẫn treo ở ghế 17. Người đó tưởng bác còn ngồi đây.",
      "x": 50,
      "y": 91,
      "off": true
@@ -331,7 +331,7 @@
     {
      "who": "phuc",
      "type": "say",
-     "text": "Chú em nói gì vậy? Tôi có ở đây đâu!",
+     "text": "Nhìn tôi làm gì? Lúc đổi chỗ tôi đâu có ở đây!",
      "x": 72,
      "y": 90
     }
@@ -357,7 +357,7 @@
      "expression": "absolutely sure, golden eyes, bare hand pointing at an empty seat"
     }
    ],
-   "action_en": "AN stands and points with his bare hand; the beam of light cuts across the dark carriage; key visual, ink-poster look",
+   "action_en": "AN stands with one arm raised and stretched out, the index finger of his bare hand pointing straight at the empty seat; the beam of light cuts across the dark carriage; key visual, ink-poster look",
    "background_en": "flat deep ink teal carriage, one warm beam",
    "technique": null,
    "dialogue": [
@@ -384,6 +384,24 @@
   },
   {
    "id": "ch05-p10",
+   "mood": "B",
+   "place": "quay",
+   "scene_tint": "warm even lamp light",
+   "shot": "notebook page drawn by so-tay.mjs, not by the drawing model",
+   "group_with": null,
+   "cast": [],
+   "action_en": "one page of AN's notebook",
+   "background_en": "notebook",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "10"
+  },
+  {
+   "id": "ch05-p11",
    "mood": "A",
    "place": "toa-5",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -413,10 +431,43 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "10"
+   "image": "11"
   },
   {
-   "id": "ch05-p11",
+   "id": "ch05-p12",
+   "mood": "C",
+   "place": "toa-5",
+   "scene_tint": "deep ink teal with one clean warm beam",
+   "shot": "extreme close-up at floor level, one beam of light, the object huge and exact",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "phuc",
+     "version": "default",
+     "position": "fg",
+     "expression": "only one shoe and the hem of his beige trousers visible"
+    }
+   ],
+   "action_en": "one brand-new expensive BROWN leather loafer on the dark carriage floor, side view, the leather shiny and new but the round TOE TIP badly scuffed and scratched, pale wood dust on the edge of the sole; nothing else in the picture",
+   "background_en": "dark carriage floor, deep ink teal",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "say",
+     "text": "Giày anh mới tinh, mà mũi trầy hết. Đi trong tối, vấp hoài mới ra vậy.",
+     "x": 50,
+     "y": 7
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "12"
+  },
+  {
+   "id": "ch05-p13",
    "mood": "C",
    "place": "toa-5",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -430,14 +481,14 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Mười hai bước tới. Mười hai bước về.",
+     "text": "Mười hai bước tới, mười hai bước về. Khỏi cần nhìn.",
      "x": 50,
      "y": 5
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Không ai làm nổi. Trừ người đã tập tới trầy mũi giày.",
+     "text": "Anh đâu có làm nổi. Anh tập nhiều đêm nên mới nổi.",
      "x": 50,
      "y": 92
     }
@@ -446,10 +497,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "11"
+   "image": "13"
   },
   {
-   "id": "ch05-p12",
+   "id": "ch05-p14",
    "mood": "C",
    "place": "toa-5",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -476,27 +527,26 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Mực này hồi nãy An quẹt lên quai tách đó.",
+     "text": "An quẹt mực tím lên quai tách từ trước. Giờ mực dính đầy tay anh.",
      "x": 50,
      "y": 7
     },
     {
-     "who": "hanh",
+     "who": "uyen",
      "type": "say",
-     "text": "Hồi nãy thuốc đổ… anh Phúc lượm giùm em.",
+     "text": "Cô Hạnh cũng kể rồi: lúc cổ làm đổ thuốc, anh có lượm giùm.",
      "x": 50,
-     "y": 91,
-     "off": true
+     "y": 91
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "12"
+   "image": "14"
   },
   {
-   "id": "ch05-p13",
+   "id": "ch05-p15",
    "mood": "D",
    "place": "toa-5",
    "scene_tint": "soft rainy daylight mixed with cosy lamps",
@@ -539,10 +589,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "13"
+   "image": "15"
   },
   {
-   "id": "ch05-p14",
+   "id": "ch05-p16",
    "mood": "A",
    "place": "toa-5",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -569,14 +619,14 @@
     {
      "who": "phuc",
      "type": "say",
-     "text": "Ba để cái xưởng lại cho anh hết.",
+     "text": "Ba cho anh hết cái xưởng. Có chừa tôi cái gì đâu.",
      "x": 70,
      "y": 7
     },
     {
      "who": "vinh",
      "type": "say",
-     "text": "Ba để nợ lại cho anh hết. Anh trả mười năm mới xong.",
+     "text": "Ba để lại toàn nợ. Anh trả mười năm mới xong.",
      "x": 30,
      "y": 90
     }
@@ -585,10 +635,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "14"
+   "image": "16"
   },
   {
-   "id": "ch05-p15",
+   "id": "ch05-p17",
    "mood": "A",
    "place": "toa-5",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -619,10 +669,10 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "15"
+   "image": "17"
   },
   {
-   "id": "ch05-p16",
+   "id": "ch05-p18",
    "mood": "D",
    "place": "san-ga",
    "scene_tint": "soft rainy daylight mixed with cosy lamps",
@@ -642,23 +692,30 @@
      "expression": "moved, hat in his hand"
     }
    ],
-   "action_en": "early grey morning on a small wet platform: AN on the LEFT gives VINH on the RIGHT the cream train ticket with a star-shaped hole and a white tag on bright red thread; THU waits behind with an umbrella",
+   "action_en": "early grey morning on a small wet platform: AN on the LEFT gives VINH on the RIGHT the cream train ticket with a star-shaped hole and a white tag on bright red thread; behind them THU, copper-brown finger-wave bob, ivory coat dress, pearl necklace, waits with an umbrella",
    "background_en": "platform one at night: long wet stone platform seen lengthwise, slim teal cast-iron columns and a glazed canopy on the LEFT, warm round lamps every few metres, the track on the RIGHT one step below the edge, a pale safety line along the edge, rain in the lamp light, dark river hills beyond",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Sáng hôm sau, ga cuối.",
+     "x": 50,
+     "y": 2
+    },
     {
      "who": "vinh",
      "type": "say",
      "text": "Cậu nói đi trả đồ. Trả gì vậy?",
      "x": 70,
-     "y": 7
+     "y": 10
     },
     {
      "who": "an",
      "type": "say",
      "text": "Dạ, cái vé này. Của bác.",
      "x": 30,
-     "y": 18
+     "y": 21
     },
     {
      "who": "an",
@@ -672,10 +729,10 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "16"
+   "image": "18"
   },
   {
-   "id": "ch05-p17",
+   "id": "ch05-p19",
    "mood": "D",
    "place": "toa-5",
    "scene_tint": "soft rainy daylight mixed with cosy lamps",
@@ -695,26 +752,40 @@
      "expression": "very still"
     }
    ],
-   "action_en": "in the empty carriage going home UYEN on the RIGHT pushes a thin brown paper folder across the small table to AN on the LEFT; pale morning river outside",
+   "action_en": "in the empty carriage going home UYEN on the RIGHT pushes a thin brown paper folder across the small table to AN on the LEFT; pale morning river outside; AN wears his navy pea coat and cream scarf, no teal jacket, no tie",
    "background_en": "empty old carriage, pale blue dawn window",
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Trên chuyến tàu về.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "uyen",
      "type": "say",
-     "text": "Tôi xin được hồ sơ này. Của chị anh.",
-     "x": 68,
-     "y": 8
+     "text": "Phúc khai y như Hưng: tập trong nhà kho, nghe tiếng nói trong loa.",
+     "x": 66,
+     "y": 10
+    },
+    {
+     "who": "uyen",
+     "type": "say",
+     "text": "Còn cái này tôi mới xin được. Hồ sơ của chị anh.",
+     "x": 66,
+     "y": 91
     }
    ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "17"
+   "image": "19"
   },
   {
-   "id": "ch05-p18",
+   "id": "ch05-p20",
    "mood": "E",
    "place": "toa-5",
    "scene_tint": "faded warm ivory and rose",
@@ -759,10 +830,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "18"
+   "image": "20"
   },
   {
-   "id": "ch05-p19",
+   "id": "ch05-p21",
    "mood": "A",
    "place": "toa-5",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -776,14 +847,14 @@
      "expression": "eyes lowered, voice almost gone"
     }
    ],
-   "action_en": "AN holds the folder on his knees, his fringe shadows his face, dawn light on his cheek",
+   "action_en": "AN holds the folder on his knees, his fringe shadows his face, dawn light on his cheek; AN wears his navy pea coat and cream scarf, no teal jacket, no tie",
    "background_en": "pale blue dawn window",
    "technique": null,
    "dialogue": [
     {
      "who": "uyen",
      "type": "say",
-     "text": "Lúc tìm thấy, chị ấy thiếu một chiếc găng tay đỏ.",
+     "text": "Lúc tìm thấy, chị anh thiếu một chiếc găng tay đỏ.",
      "x": 70,
      "y": 6,
      "off": true
@@ -791,7 +862,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Tôi vô làm ở quầy là để chờ nó.",
+     "text": "Tôi vô làm ở quầy để chờ chiếc găng đó.",
      "x": 42,
      "y": 89
     }
@@ -800,10 +871,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "19"
+   "image": "21"
   },
   {
-   "id": "ch05-p20",
+   "id": "ch05-p22",
    "mood": "E",
    "place": "pho-mua",
    "scene_tint": "faded warm ivory and rose",
@@ -833,10 +904,10 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "20"
+   "image": "22"
   },
   {
-   "id": "ch05-p21",
+   "id": "ch05-p23",
    "mood": "B",
    "place": "toa-5",
    "scene_tint": "warm even lamp light",
@@ -856,7 +927,7 @@
      "expression": "surprised, holding a cup"
     }
    ],
-   "action_en": "UYEN on the RIGHT, face turned to the window, has pushed the steel cup of a thermos flask against AN's hand on the LEFT",
+   "action_en": "UYEN on the RIGHT, face turned to the window, has pushed the steel cup of a thermos flask against AN's hand on the LEFT; AN wears his navy pea coat and cream scarf, no teal jacket, no tie",
    "background_en": "empty old carriage, golden morning light",
    "technique": null,
    "dialogue": [
@@ -872,10 +943,10 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "21"
+   "image": "23"
   },
   {
-   "id": "ch05-p22",
+   "id": "ch05-p24",
    "mood": "D",
    "place": "buong-sau",
    "scene_tint": "soft rainy daylight mixed with cosy lamps",
@@ -925,10 +996,10 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "22"
+   "image": "24"
   },
   {
-   "id": "ch05-p23",
+   "id": "ch05-p25",
    "mood": "A",
    "place": "phong-uyen",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -949,7 +1020,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Bảy vụ tai nạn cũ. Nhà nào cũng có người đeo đồng hồ dây đen.",
+     "text": "Bảy vụ tai nạn cũ. Vụ nào trong nhà cũng có người đeo đồng hồ dây đen.",
      "x": 62,
      "y": 7
     },
@@ -965,10 +1036,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "23"
+   "image": "25"
   },
   {
-   "id": "ch05-p24",
+   "id": "ch05-p26",
    "mood": "A",
    "place": "phong-uyen",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -989,7 +1060,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Vụ thứ tám là chị anh. Sau đó im luôn năm năm.",
+     "text": "Vụ thứ tám là chị anh. Sau đó im năm năm, rồi mới tới bác Bách.",
      "x": 50,
      "y": 6,
      "off": true
@@ -999,10 +1070,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "24"
+   "image": "26"
   },
   {
-   "id": "ch05-p25",
+   "id": "ch05-p27",
    "mood": "C",
    "place": "phong-uyen",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -1039,7 +1110,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "25"
+   "image": "27"
   }
  ]
 }

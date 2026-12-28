@@ -90,14 +90,14 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Con Loa cũng nói câu này.",
+     "text": "Con nhồng ở quầy cũng hay nói câu này.",
      "x": 50,
      "y": 7
     },
     {
      "who": "an",
      "type": "inner",
-     "text": "Hưng khai cái loa cũng hay nói vậy.",
+     "text": "Hưng khai giọng trong cái loa cũng nói vậy.",
      "x": 50,
      "y": 90
     }
@@ -142,7 +142,7 @@
     {
      "who": "khai",
      "type": "say",
-     "text": "Công an cặp với quầy đồ thất lạc. Tuồng này lạ à nghen.",
+     "text": "Công an đi chung với quầy đồ thất lạc. Tuồng này lạ à nghen.",
      "x": 34,
      "y": 8
     },
@@ -254,7 +254,7 @@
     {
      "who": "khai",
      "type": "say",
-     "text": "Yên hay khoe: em tôi nhìn cái nút áo là biết ai mới khóc.",
+     "text": "Yên hay khoe: “Em tôi nhìn nút áo là biết ai vừa khóc.”",
      "x": 50,
      "y": 8,
      "off": true
@@ -287,7 +287,7 @@
      "expression": "soft, almost tender, not noticing"
     }
    ],
-   "action_en": "AN on the LEFT, the puppet in his hands, glances over his shoulder at KHAI on the RIGHT, who looks at the puppet",
+   "action_en": "AN on the LEFT holds the same small unfinished boy puppet (light ash-blond hair, tiny teal jacket with one brass button, one bright red stitch on its bare wooden chest; no dress, no collar) in his hands and glances over his shoulder at KHAI on the RIGHT, who looks at the puppet",
    "background_en": "a small prop workshop with one tall window: a wooden workbench with spools of thread, brushes in a jar, half-finished puppets hanging from strings, warm dusty light",
    "technique": null,
    "dialogue": [
@@ -399,14 +399,14 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Căn gác của bác Bách.",
+     "text": "Đây là căn gác của bác Bách.",
      "x": 50,
      "y": 8
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Kế bên là toa 5.",
+     "text": "Còn đây là toa 5 trên tàu.",
      "x": 50,
      "y": 92
     }
@@ -447,7 +447,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Người nói chắc đứng đâu đó trong kho.",
+     "text": "Dây tới vách là hết. Chắc người nói đứng trong kho luôn.",
      "x": 50,
      "y": 90
     }
@@ -573,8 +573,8 @@
     {
      "text": "KÉT",
      "size": "L",
-     "x": 22,
-     "y": 30,
+     "x": 20,
+     "y": 10,
      "rotate": -6
     }
    ],
@@ -742,14 +742,14 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Kẻ này rành tàu. Đồ trong phòng tập toàn mua từ quầy anh.",
+     "text": "Kẻ này rành ga. Đồ trong phòng tập toàn mua từ quầy anh.",
      "x": 30,
      "y": 7
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Ông Lộc ba đời đường sắt. Còn ông Thọ thì sao?",
+     "text": "Ông Lộc rành đường sắt. Ông Thọ cũng vậy. Anh nghĩ sao?",
      "x": 30,
      "y": 18
     },
@@ -803,7 +803,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Tôi nghe tiếng ông nói chuyện với con Loa tới khuya.",
+     "text": "Tôi ngủ gục ngoài quầy, vẫn nghe tiếng ông nói với con Loa.",
      "x": 50,
      "y": 92,
      "off": true
@@ -852,14 +852,14 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Sợi dây của cái loa dò tới tường là cụt. Chắc người nói ở ngay trong kho.",
+     "text": "Dây loa thì tới vách là hết. Người nói phải đứng ngay trong kho.",
      "x": 50,
      "y": 18
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Vậy chỉ còn một người. Tôi cho người theo anh ta rồi.",
+     "text": "Vậy còn mỗi Khải. Tôi cho người theo anh ta rồi.",
      "x": 50,
      "y": 90
     }
@@ -872,6 +872,24 @@
   },
   {
    "id": "ch06-p21",
+   "mood": "B",
+   "place": "quay",
+   "scene_tint": "warm even lamp light",
+   "shot": "notebook page drawn by so-tay.mjs, not by the drawing model",
+   "group_with": null,
+   "cast": [],
+   "action_en": "one page of AN's notebook",
+   "background_en": "notebook",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "21"
+  },
+  {
+   "id": "ch06-p22",
    "mood": "C",
    "place": "quay",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -885,7 +903,7 @@
      "expression": "only his white-gloved hands visible"
     }
    ],
-   "action_en": "on a torn-off calendar page (the sheet is completely blank, no marks, no print) lies a short length of thin beige stage rope, cut cleanly at one end and sliced two thirds through in the middle, a white tag tied to it with bright red thread",
+   "action_en": "on a torn-off calendar page (the sheet is completely blank, no marks, no print) lies a short length of thin beige stage rope, ONE continuous piece of rope, sliced only two thirds through at its middle, the last third of the strands still joined, a few white fibres sticking out, a white tag tied to it with bright red thread",
    "background_en": "dark walnut counter top, warm lamp light",
    "technique": null,
    "dialogue": [
@@ -908,10 +926,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "21"
+   "image": "22"
   },
   {
-   "id": "ch06-p22",
+   "id": "ch06-p23",
    "mood": "A",
    "place": "nha-hat",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -938,7 +956,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Kho của anh. Câu “Làm lại từ đầu” cũng của anh.",
+     "text": "Dây đèn bị cứa. Kho của anh. Câu “Làm lại từ đầu” cũng của anh.",
      "x": 34,
      "y": 7
     },
@@ -954,10 +972,10 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "22"
+   "image": "23"
   },
   {
-   "id": "ch06-p23",
+   "id": "ch06-p24",
    "mood": "B",
    "place": "nha-hat",
    "scene_tint": "warm even lamp light",
@@ -995,10 +1013,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "23"
+   "image": "24"
   },
   {
-   "id": "ch06-p24",
+   "id": "ch06-p25",
    "mood": "A",
    "place": "nha-hat",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -1035,10 +1053,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "24"
+   "image": "25"
   },
   {
-   "id": "ch06-p25",
+   "id": "ch06-p26",
    "mood": "C",
    "place": "nha-hat",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -1060,7 +1078,7 @@
      "who": "khai",
      "type": "say",
      "text": "Tối mai hạ màn, tôi chỉ tận mặt cho cậu.",
-     "x": 50,
+     "x": 27,
      "y": 7
     },
     {
@@ -1075,7 +1093,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "25"
+   "image": "26"
   }
  ]
 }

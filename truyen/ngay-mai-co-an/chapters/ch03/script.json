@@ -57,8 +57,9 @@
      "who": "le",
      "type": "say",
      "text": "Cậu kêu tụi tui tới làm chi? Bữa nay tui còn bán hàng!",
-     "x": 74,
-     "y": 12
+     "x": 90,
+     "y": 11,
+     "than": 72
     }
    ],
    "sfx": [],
@@ -107,21 +108,21 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Cặp này tới quầy tôi một ngày trước khi bác mất.",
+     "text": "Cặp bên trái tới quầy tôi một ngày trước khi bác mất.",
      "x": 24,
      "y": 5
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Cặp giữa là kính thật. Bác gửi tôi giữ.",
+     "text": "Cặp giữa là cặp bác đeo hằng ngày. Bác gửi tôi giữ.",
      "x": 50,
      "y": 16
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Cặp này nằm dưới người bác.",
+     "text": "Cặp bên phải nằm dưới người bác.",
      "x": 76,
      "y": 92
     }
@@ -167,14 +168,14 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Không cặp nào hết. Bác đeo cặp gọng vuông để dành.",
+     "text": "Không cặp nào hết. Bác đeo cặp gọng vuông cũ.",
      "x": 30,
      "y": 18
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Đổi ở quầy tôi, tối thứ Năm.",
+     "text": "Bác đổi kính ở quầy tôi, tối thứ Năm.",
      "x": 32,
      "y": 91
     }
@@ -211,18 +212,18 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "hung",
-     "type": "say",
-     "text": "Chắc tại cặp kính để dành mờ quá, nên bác bước hụt…",
-     "x": 50,
-     "y": 8
-    },
-    {
      "who": "",
      "type": "narr",
-     "text": "Hôm qua, lúc Hưng khóc.",
+     "text": "Hôm qua, Hưng vừa khóc vừa nói:",
      "x": 50,
-     "y": 97
+     "y": 3
+    },
+    {
+     "who": "hung",
+     "type": "say",
+     "text": "Chắc bác đeo cặp kính cũ, mờ quá nên bước hụt…",
+     "x": 56,
+     "y": 15
     }
    ],
    "sfx": [],
@@ -261,7 +262,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Trưa thứ Năm anh về quê. Tới tối bác mới đổi kính.",
+     "text": "Anh Hưng về quê từ trưa thứ Năm. Tối đó bác mới đổi kính.",
      "x": 30,
      "y": 7,
      "off": true
@@ -269,7 +270,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Sao anh biết bác đeo cặp để dành?",
+     "text": "Từ đó anh đâu gặp bác nữa. Sao biết bác đeo cặp cũ?",
      "x": 30,
      "y": 90,
      "off": true
@@ -322,17 +323,17 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Lúc đó dưới đất chỉ có kính tròn.",
-     "x": 30,
-     "y": 18,
+     "text": "Lúc đó dưới đất chỉ có kính tròn thôi.",
+     "x": 26,
+     "y": 77,
      "off": true
     },
     {
      "who": "hung",
      "type": "say",
-     "text": "Mà lúc nghe rầm em đang ngồi ngoài quán!",
-     "x": 50,
-     "y": 90
+     "text": "Thì… em đoán! Với lại lúc nghe cái rầm, em ngồi ngoài quán mà!",
+     "x": 48,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -356,21 +357,21 @@
      "expression": "explaining calmly, pointing up with his bare hand"
     }
    ],
-   "action_en": "one demonstration: a heavy brass lamp hangs from the dark beam on a thin white thread; the thread runs down and is tied around one glowing incense stick standing in a small cup on the workbench, a thin ribbon of smoke rising; the glowing tip is only a finger's width above the knot; AN stands on the RIGHT and points at the knot",
+   "action_en": "one demonstration of a simple trap, like a pulley: ONE long thin white thread goes UP from the ring on top of a heavy brass lamp, OVER the dark ceiling beam, and comes DOWN again on the other side, far LEFT of the lamp, straight to the workbench, where its end is tied in a tight knot around ONE upright glowing incense stick standing in a small heavy iron cup; the lamp hangs free in the air in the MIDDLE, held only by this thread; the glowing tip of the incense is just above the knot, a thin ribbon of smoke rising; AN stands on the RIGHT and points at the knot, BOTH hands bare, no gloves",
    "background_en": "dark ceiling beam above, lamp shop shelves in soft shadow",
    "technique": null,
    "dialogue": [
     {
      "who": "an",
      "type": "say",
-     "text": "Bác đi cầu thang lên gác, rồi bị đẩy xuống. Lúc đó mưa lớn nhất.",
-     "x": 44,
+     "text": "Hung thủ đẩy bác từ trên gác xuống lúc mưa lớn nhất, nên không ai nghe.",
+     "x": 50,
      "y": 6
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Nhang cháy từ từ, xuống tới sợi chỉ.",
+     "text": "Xong mới treo cây đèn bằng sợi chỉ. Đầu chỉ bên kia cột vô giữa cây nhang.",
      "x": 56,
      "y": 92
     }
@@ -396,24 +397,31 @@
      "expression": "unmoved, not blinking"
     }
    ],
-   "action_en": "the white thread has burned through and whips up; the heavy brass lamp has just hit the plank floor with a burst of dust; the incense stick still smokes in its cup on the workbench; AN stands on the RIGHT",
+   "action_en": "a moment later: the incense stick has burned down to the knot and the thin white thread is burned through; its loose end whips up over the dark ceiling beam; the heavy brass lamp has just crashed onto the plank floor in the MIDDLE with a burst of dust; the short incense stick still smokes in its small iron cup on the workbench on the LEFT; AN stands on the RIGHT, BOTH hands bare, no gloves",
    "background_en": "dark ceiling beam above, lamp shop shelves in soft shadow",
    "technique": null,
    "dialogue": [
     {
      "who": "an",
      "type": "say",
-     "text": "Lúc đó người buộc chỉ đã ngồi uống trà bên kia đường.",
-     "x": 62,
-     "y": 7
+     "text": "Nhang cháy tới chỗ cột là chỉ đứt, đèn rớt.",
+     "x": 50,
+     "y": 6
+    },
+    {
+     "who": "an",
+     "type": "say",
+     "text": "Cái rầm đó là cây đèn. Lúc đó hung thủ đang ngồi uống nước bên kia đường.",
+     "x": 30,
+     "y": 46
     }
    ],
    "sfx": [
     {
      "text": "RẦM",
      "size": "L",
-     "x": 34,
-     "y": 76,
+     "x": 60,
+     "y": 90,
      "rotate": -6
     }
    ],
@@ -424,6 +432,24 @@
   },
   {
    "id": "ch03-p10",
+   "mood": "B",
+   "place": "quay",
+   "scene_tint": "warm even lamp light",
+   "shot": "notebook page drawn by so-tay.mjs, not by the drawing model",
+   "group_with": null,
+   "cast": [],
+   "action_en": "one page of AN's notebook",
+   "background_en": "notebook",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "10"
+  },
+  {
+   "id": "ch03-p11",
    "mood": "A",
    "place": "tiem-den",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -450,7 +476,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Rồi anh chạy vô đầu tiên, gạt tro. Nên chỗ này còn mùi nhang.",
+     "text": "Anh chạy vô trước tiên, gạt hết tro nhang. Mà mùi thì gạt không hết.",
      "x": 30,
      "y": 8
     },
@@ -466,10 +492,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "10"
+   "image": "11"
   },
   {
-   "id": "ch03-p11",
+   "id": "ch03-p12",
    "mood": "C",
    "place": "tiem-den",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -483,21 +509,21 @@
      "expression": "walking slowly, eyes on the lamps"
     }
    ],
-   "action_en": "AN walks along a long shelf of old brass lamps, all of them grey with dust; exactly one lamp in the middle is clean and shines, with finger marks on its brass bowl; his bare hand reaches for it",
+   "action_en": "AN walks along a long shelf of old brass lamps, all of them grey with dust; exactly one lamp in the middle is clean and shines, with finger marks on its brass bowl; BOTH his hands are BARE, no gloves; one bare hand reaches for it",
    "background_en": "long shelf of dusty antique brass lamps, deep shadow",
    "technique": null,
    "dialogue": [
     {
      "who": "an",
      "type": "say",
-     "text": "Trong kịch bản của anh không có cặp kính vuông.",
+     "text": "Anh tính hết rồi, chỉ không ngờ bác đeo kính vuông.",
      "x": 40,
      "y": 7
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Nên anh không biết giấu nó ở đâu.",
+     "text": "Nên phải giấu nó đi. Giấu đại đâu đó trong tiệm này.",
      "x": 40,
      "y": 90
     }
@@ -506,10 +532,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "11"
+   "image": "12"
   },
   {
-   "id": "ch03-p12",
+   "id": "ch03-p13",
    "mood": "C",
    "place": "tiem-den",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -526,15 +552,23 @@
    "action_en": "old thick black square spectacles have slid out of the opened brass bowl of a lamp and lie in AN's bare open palm; one drop of lamp oil shines on the lens",
    "background_en": "deep ink teal",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "say",
+     "text": "Trong bầu đèn. Cả kệ bám bụi, chỉ cây này sạch.",
+     "x": 50,
+     "y": 91
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "12"
+   "image": "13"
   },
   {
-   "id": "ch03-p13",
+   "id": "ch03-p14",
    "mood": "A",
    "place": "tiem-den",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -555,14 +589,14 @@
     {
      "who": "hung",
      "type": "say",
-     "text": "Tôi lấy đèn thật đem bán, để đèn giả vô.",
+     "text": "Tôi lấy đèn thật của bác đem bán, để đèn giả vô thế.",
      "x": 50,
      "y": 7
     },
     {
      "who": "hung",
      "type": "say",
-     "text": "Thứ Hai là bác kiểm kho.",
+     "text": "Thứ Hai bác kiểm kho là lộ hết.",
      "x": 50,
      "y": 90
     }
@@ -571,10 +605,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "13"
+   "image": "14"
   },
   {
-   "id": "ch03-p14",
+   "id": "ch03-p15",
    "mood": "A",
    "place": "tiem-den",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -594,7 +628,7 @@
      "expression": "seen from behind, head low"
     }
    ],
-   "action_en": "AN crouches in front of HUNG, whose shoulder is dark in the LEFT foreground",
+   "action_en": "AN crouches in front of HUNG, whose shoulder is dark in the LEFT foreground; AN's BOTH hands are BARE, no gloves, resting on his knees",
    "background_en": "the old lamp shop softly out of focus: wooden shelves of antique oil lamps, amber glass shades hanging from the beams, grey rainy daylight",
    "technique": null,
    "dialogue": [
@@ -617,13 +651,13 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "14"
+   "image": "15"
   },
   {
-   "id": "ch03-p15",
+   "id": "ch03-p16",
    "mood": "E",
    "place": "kho-canh",
-   "scene_tint": "faded warm ivory and rose",
+   "scene_tint": "almost pitch black, cold blue teal darkness, one warm brass lamp",
    "shot": "wide memory shot, key visual, eerie, tiny figure in huge darkness",
    "group_with": null,
    "cast": [
@@ -641,42 +675,9 @@
     {
      "who": "hung",
      "type": "narr",
-     "text": "“Y hệt cái gác này. Từng cây đèn. Tôi tập chín đêm.”",
+     "text": "“Một nhà kho tối thui. Họ kẻ vạch sàn, dựng thang, giả làm cái gác này. Tôi tập chín đêm.”",
      "x": 50,
      "y": 3
-    }
-   ],
-   "sfx": [],
-   "inset_portrait": null,
-   "gap_after": "short",
-   "reuse": null,
-   "image": "15"
-  },
-  {
-   "id": "ch03-p16",
-   "mood": "E",
-   "place": "kho-canh",
-   "scene_tint": "faded warm ivory and rose",
-   "shot": "close-up from below, looming",
-   "group_with": null,
-   "cast": [],
-   "action_en": "an old grey horn loudspeaker high on a dark pillar, seen from far below, lit from one side like a face; thin cable running down into the dark",
-   "background_en": "pitch-dark warehouse roof",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "hung",
-     "type": "narr",
-     "text": "“Xe thùng bít kín chở tới. Không biết ở đâu, không thấy mặt ai.”",
-     "x": 50,
-     "y": 3
-    },
-    {
-     "who": "hung",
-     "type": "narr",
-     "text": "“Chỉ có cái loa. Nó nghe tiếng chân. Sai nửa bước là bắt làm lại từ đầu.”",
-     "x": 50,
-     "y": 97
     }
    ],
    "sfx": [],
@@ -687,43 +688,29 @@
   },
   {
    "id": "ch03-p17",
-   "mood": "A",
-   "place": "tiem-den",
-   "scene_tint": "cool ink-teal night with one warm brass lamp",
-   "shot": "close-up, he breaks at last",
+   "mood": "E",
+   "place": "kho-canh",
+   "scene_tint": "almost pitch black, cold blue teal darkness, one warm brass lamp",
+   "shot": "close-up from below, looming",
    "group_with": null,
-   "cast": [
-    {
-     "id": "hung",
-     "version": "default",
-     "position": "fg",
-     "expression": "real tears now, a crooked smile"
-    }
-   ],
-   "action_en": "HUNG covers half his face with one hand; his plain wristwatch with a black strap is large in the picture",
-   "background_en": "shelves of brass lamps in shadow",
+   "cast": [],
+   "action_en": "an old grey horn loudspeaker high on a dark pillar, seen from far below, lit from one side like a face; thin cable running down into the dark",
+   "background_en": "pitch-dark warehouse roof",
    "technique": null,
    "dialogue": [
     {
      "who": "hung",
-     "type": "say",
-     "text": "Tới bữa làm thật… không có cái thang. Không có cặp kính tròn.",
+     "type": "narr",
+     "text": "“Họ chở tôi tới bằng xe thùng bít kín. Không biết ở đâu, không thấy mặt ai.”",
      "x": 50,
-     "y": 7
+     "y": 3
     },
     {
      "who": "hung",
-     "type": "say",
-     "text": "Tôi lén giữ một cặp kính tập làm mẫu. Hoảng quá, móc ra để.",
+     "type": "narr",
+     "text": "“Chỉ có tiếng nói trong loa. Tôi bước sai nửa bước là nó bắt làm lại từ đầu.”",
      "x": 50,
-     "y": 80
-    },
-    {
-     "who": "hung",
-     "type": "say",
-     "text": "Kính tập cặp nào cũng nứt y vậy.",
-     "x": 50,
-     "y": 92
+     "y": 97
     }
    ],
    "sfx": [],
@@ -734,6 +721,53 @@
   },
   {
    "id": "ch03-p18",
+   "mood": "A",
+   "place": "tiem-den",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "close-up, he breaks at last",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "hung",
+     "version": "default",
+     "position": "fg",
+     "expression": "real tears running down, brows knotted, mouth turned DOWN and pressed shut in a sob, NOT smiling, no teeth"
+    }
+   ],
+   "action_en": "HUNG covers half his face with one hand; his plain wristwatch with a black strap is large in the picture",
+   "background_en": "shelves of brass lamps in shadow",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hung",
+     "type": "say",
+     "text": "Hồi tập, thang để sẵn trong nhà, bác thì đeo kính tròn. Bữa đó trật hết trơn.",
+     "x": 50,
+     "y": 7
+    },
+    {
+     "who": "hung",
+     "type": "say",
+     "text": "Tôi có lén giữ một cặp kính tập. Hoảng quá, móc ra bỏ dưới người bác.",
+     "x": 50,
+     "y": 80
+    },
+    {
+     "who": "hung",
+     "type": "say",
+     "text": "Kính tập cặp nào cũng nứt sẵn y chang vậy đó.",
+     "x": 50,
+     "y": 92
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "18"
+  },
+  {
+   "id": "ch03-p19",
    "mood": "D",
    "place": "tiem-den",
    "scene_tint": "soft rainy daylight mixed with cosy lamps",
@@ -776,10 +810,10 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "18"
+   "image": "19"
   },
   {
-   "id": "ch03-p19",
+   "id": "ch03-p20",
    "mood": "D",
    "place": "pho-mua",
    "scene_tint": "soft rainy daylight mixed with cosy lamps",
@@ -799,16 +833,23 @@
      "expression": "holding the whole round spectacles out with both bare hands"
     }
    ],
-   "action_en": "in front of the lamp shop door AN on the RIGHT gives the whole round amber spectacles with both hands to DIEM on the LEFT, who wears the rust-orange neckerchief around her own neck",
+   "action_en": "in front of the lamp shop door AN on the RIGHT gives the whole round amber spectacles with both hands to DIEM on the LEFT, who hugs a thick hand-KNITTED rust-orange wool scarf with big visible knit stitches folded against her chest with her other arm (nothing around her neck)",
    "background_en": "a narrow old river-town street in the rain: ochre two-storey shophouses with tiled roofs, wet stone paving reflecting warm lamps, bare power poles, a grey river at the end",
    "technique": null,
    "dialogue": [
     {
      "who": "diem",
      "type": "say",
-     "text": "Bác tôi… có nghe lời cậu.",
+     "text": "Khăn này tôi đan cho bác, bác chưa kịp quàng.",
+     "x": 34,
+     "y": 7
+    },
+    {
+     "who": "diem",
+     "type": "say",
+     "text": "Bác… có nghe lời cậu không?",
      "x": 30,
-     "y": 8
+     "y": 17
     },
     {
      "who": "an",
@@ -822,10 +863,10 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "19"
+   "image": "20"
   },
   {
-   "id": "ch03-p20",
+   "id": "ch03-p21",
    "mood": "B",
    "place": "quay",
    "scene_tint": "warm even lamp light",
@@ -858,16 +899,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khải — đạo diễn Nhà hát Đèn Dầu, hay mua đồ thanh lý",
+     "text": "Hôm sau, ở quầy đồ thất lạc.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khải — đạo diễn Nhà hát Đèn Dầu, khách quen của quầy",
      "x": 26,
-     "y": 3
+     "y": 9
     },
     {
      "who": "khai",
      "type": "say",
      "text": "Dạo này quầy có nhận món gì lạ không cậu?",
      "x": 30,
-     "y": 14
+     "y": 20
     },
     {
      "who": "an",
@@ -881,10 +929,10 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "20"
+   "image": "21"
   },
   {
-   "id": "ch03-p21",
+   "id": "ch03-p22",
    "mood": "A",
    "place": "quay",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -906,10 +954,10 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "21"
+   "image": "22"
   },
   {
-   "id": "ch03-p22",
+   "id": "ch03-p23",
    "mood": "D",
    "place": "buong-sau",
    "scene_tint": "soft rainy daylight mixed with cosy lamps",
@@ -929,7 +977,7 @@
      "expression": "listening kindly, tea pot in both hands"
     }
    ],
-   "action_en": "AN on the LEFT and THO on the RIGHT, cap off, sit at the round tea table; THO's fine gold watch chain with one paler link crosses his waistcoat in the lamp light; between the cups lies a small piece of bright red thread",
+   "action_en": "AN on the LEFT and THO on the RIGHT, cap off, sit at the round tea table; ONE fine gold watch chain with one paler silver link crosses THO's waistcoat in the lamp light, the watch itself is hidden in his pocket; on the table only the tea pot, two cups and one small piece of bright red thread",
    "background_en": "the small warm back room softly out of focus: green-shaded ceiling lamp, dark cabinet, cane chairs",
    "technique": null,
    "dialogue": [
@@ -943,7 +991,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Chỉ đỏ cột kiểu này là của chị con đó ông.",
+     "text": "Sợi chỉ cột gói đồ đó, giống hệt chỉ chị con hay xài.",
      "x": 28,
      "y": 12
     },
@@ -959,10 +1007,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "22"
+   "image": "23"
   },
   {
-   "id": "ch03-p23",
+   "id": "ch03-p24",
    "mood": "D",
    "place": "buong-sau",
    "scene_tint": "soft rainy daylight mixed with cosy lamps",
@@ -976,7 +1024,7 @@
      "expression": "a sad gentle smile, looking at the red thread"
     }
    ],
-   "action_en": "THO sets the tea pot down very softly and straightens the bright red thread on the table with one fingertip",
+   "action_en": "THO's one hand sets the tea pot down very softly, one fingertip of the other hand straightens the bright red thread on the table; ONE fine gold watch chain with one paler silver link on his waistcoat, the watch hidden in his pocket; on the table only the tea pot, two cups and the red thread",
    "background_en": "the small warm back room softly out of focus: green-shaded ceiling lamp, dark cabinet, cane chairs",
    "technique": null,
    "dialogue": [
@@ -999,10 +1047,10 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "23"
+   "image": "24"
   },
   {
-   "id": "ch03-p24",
+   "id": "ch03-p25",
    "mood": "A",
    "place": "quay",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -1016,7 +1064,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáu giờ rưỡi. Vẫn là tờ lịch của ngày mai.",
+     "text": "Sáu giờ rưỡi, lại có gói rớt xuống. Vẫn bọc bằng tờ lịch của ngày mai.",
      "x": 50,
      "y": 2
     }
@@ -1033,10 +1081,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "24"
+   "image": "25"
   },
   {
-   "id": "ch03-p25",
+   "id": "ch03-p26",
    "mood": "C",
    "place": "quay",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -1064,7 +1112,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Mà đã bấm lỗ rồi.",
+     "text": "Tàu chưa chạy, mà vé đã bấm lỗ rồi. Cái lỗ hình ngôi sao.",
      "x": 50,
      "y": 93
     }
@@ -1073,7 +1121,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "25"
+   "image": "26"
   }
  ]
 }

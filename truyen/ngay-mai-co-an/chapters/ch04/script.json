@@ -38,14 +38,14 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Trống trơn. Người thuê mất mười hai năm rồi, tôi đang tra người nhà.",
+     "text": "Hộp trống trơn. Người thuê chết mười hai năm rồi, tôi đang tra người nhà.",
      "x": 30,
      "y": 80
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Xe thùng cũng thuê qua thư. Tài xế không biết chở ai.",
+     "text": "Xe thùng chở Hưng cũng thuê qua thư. Tài xế không biết chở ai.",
      "x": 30,
      "y": 92
     }
@@ -77,7 +77,7 @@
      "expression": "small, following"
     }
    ],
-   "action_en": "an old teal and cream night train waits along the platform on the RIGHT with warm lit windows; UYEN and AN walk toward an open carriage door between passengers with umbrellas",
+   "action_en": "an old teal and cream night train waits along the platform on the RIGHT with warm lit windows; UYEN and AN walk toward an open carriage door between passengers with umbrellas; AN wears a navy pea coat and a cream scarf, no teal jacket, no tie",
    "background_en": "platform one at night: long wet stone platform seen lengthwise, slim teal cast-iron columns and a glazed canopy on the LEFT, warm round lamps every few metres, the track on the RIGHT one step below the edge, a pale safety line along the edge, rain in the lamp light, dark river hills beyond",
    "technique": null,
    "dialogue": [
@@ -156,7 +156,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Là ông này. Tôi đã xin phòng vé ghế đối diện.",
+     "text": "Ông này ngồi ghế 17. Mình xin được ghế đối diện.",
      "x": 74,
      "y": 88
     }
@@ -288,7 +288,7 @@
     {
      "who": "thu",
      "type": "say",
-     "text": "Thuốc tim của anh, uống dư là nguy đó, cô Hạnh.",
+     "text": "Thuốc tim của ông nhà, uống dư là nguy đó, cô Hạnh.",
      "x": 28,
      "y": 7
     },
@@ -326,18 +326,18 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "an",
-     "type": "inner",
+     "who": "",
+     "type": "narr",
      "text": "Hộp thuốc của Hạnh thiếu hai viên.",
-     "x": 36,
-     "y": 6
+     "x": 50,
+     "y": 3
     },
     {
-     "who": "an",
-     "type": "inner",
+     "who": "",
+     "type": "narr",
      "text": "Giày Phúc mới tinh mà đã trầy mũi.",
-     "x": 74,
-     "y": 91
+     "x": 50,
+     "y": 97
     }
    ],
    "sfx": [],
@@ -400,7 +400,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Giờ thì hai tấm y chang.",
+     "text": "Bấm lỗ xong, giống hệt cái vé trong gói.",
      "x": 50,
      "y": 92
     }
@@ -439,14 +439,14 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Người ta dựng cả một toa tàu để tập hả?",
+     "text": "Vé này bấm lỗ từ hôm qua. Vậy là họ tập cả trên tàu hả?",
      "x": 70,
      "y": 7
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Tập xong rồi. Tối nay họ chỉ làm lại.",
+     "text": "Tập xong rồi. Tối nay họ chỉ làm lại y vậy.",
      "x": 30,
      "y": 90
     }
@@ -544,7 +544,7 @@
      "expression": "surprised, looking up, palm open"
     }
    ],
-   "action_en": "water drips from the top of the window frame onto VINH's open palm and onto the empty seat edge beside him; his brown fedora and camel overcoat hang on the hook next to him",
+   "action_en": "outside the plain rectangular train window only black night and rain streaks, NO station, NO arches; VINH wears only his olive three-piece suit, no overcoat on him; water drips from the top of the window frame onto VINH's open palm and onto the empty seat edge beside him; his brown fedora and camel overcoat hang on the hook next to him",
    "background_en": "old night-train carriage softly out of focus: warm wood panelling, teal seats, brass wall lamps, night window with rain streaks",
    "technique": null,
    "dialogue": [
@@ -611,7 +611,7 @@
      "who": "an",
      "type": "say",
      "text": "Bác qua ghế con đi, bên này khô.",
-     "x": 62,
+     "x": 32,
      "y": 7
     },
     {
@@ -668,7 +668,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Chốt cửa sổ là tôi nới. Giờ tôi ngồi ghế 17.",
+     "text": "Chốt cửa sổ là tôi cố ý nới cho dột. Giờ người ngồi ghế 17 là tôi.",
      "x": 30,
      "y": 5
     }
@@ -681,6 +681,24 @@
   },
   {
    "id": "ch04-p16",
+   "mood": "B",
+   "place": "quay",
+   "scene_tint": "warm even lamp light",
+   "shot": "notebook page drawn by so-tay.mjs, not by the drawing model",
+   "group_with": null,
+   "cast": [],
+   "action_en": "one page of AN's notebook",
+   "background_en": "notebook",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "16"
+  },
+  {
+   "id": "ch04-p17",
    "mood": "C",
    "place": "toa-5",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -710,10 +728,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "16"
+   "image": "17"
   },
   {
-   "id": "ch04-p17",
+   "id": "ch04-p18",
    "mood": "C",
    "place": "toa-5",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -734,7 +752,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Ngay mắt gỗ. Quai hướng ra cửa sổ.",
+     "text": "Tách để ngay mắt gỗ. Quai quay ra cửa sổ. Phải nhớ kỹ.",
      "x": 50,
      "y": 91
     }
@@ -743,10 +761,10 @@
    "inset_portrait": null,
    "gap_after": "mid",
    "reuse": null,
-   "image": "17"
+   "image": "18"
   },
   {
-   "id": "ch04-p18",
+   "id": "ch04-p19",
    "mood": "A",
    "place": "toa-an",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -756,15 +774,23 @@
    "action_en": "on a shiny zinc bar lies one man's hand, cropped at the wrist, wearing a plain wristwatch with a black strap turned toward its owner; the fingers tap; above it, out of focus, a glowing brass ceiling lamp; no face, no sleeve visible",
    "background_en": "a narrow dining car: a short zinc bar on the LEFT with glasses and a coffee machine, stools, small tables with cream cloths on the RIGHT, brass wall lamps, night windows with rain, nothing but black night outside",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cùng lúc đó, ở toa ăn. Có người đang canh giờ.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "18"
+   "image": "19"
   },
   {
-   "id": "ch04-p19",
+   "id": "ch04-p20",
    "mood": "A",
    "place": "ngoai-tau",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -787,17 +813,42 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "19"
+   "image": "20"
   },
   {
-   "id": "ch04-p20",
+   "id": "ch04-p21",
    "mood": "A",
    "place": "toa-5",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
    "shot": "almost completely black picture, only thin blue outlines",
    "group_with": null,
-   "cast": [],
-   "action_en": "total darkness inside the moving carriage; through the plain rectangular train window only black night, rain streaks and the passing steel beams of a bridge, NO station, NO arches, NO houses, NO lamps; the faint blue light shows only the edges of four people sitting at the folding table, two on the LEFT bench and two on the RIGHT bench facing each other, and one white cup in the middle of the table",
+   "cast": [
+    {
+     "id": "an",
+     "version": "khach",
+     "position": "mg",
+     "expression": "not blinking, already looking down"
+    },
+    {
+     "id": "vinh",
+     "version": "default",
+     "position": "mg",
+     "expression": "hand on his chest"
+    },
+    {
+     "id": "thu",
+     "version": "default",
+     "position": "mg",
+     "expression": "holding her pearls"
+    },
+    {
+     "id": "hanh",
+     "version": "default",
+     "position": "mg",
+     "expression": "curled around her bag"
+    }
+   ],
+   "action_en": "total darkness inside the moving carriage; through the plain rectangular train window only black night, rain streaks and the passing steel beams of a bridge, NO station, NO arches, NO houses, NO lamps; the faint blue light shows only the edges of the same four people at the folding table: AN with his long scarf and THU with her short curls on the LEFT bench, VINH with his moustache and overcoat and HANH with her round glasses on the RIGHT bench, and one white cup in the middle of the table",
    "background_en": "black carriage, faint blue window",
    "technique": null,
    "dialogue": [
@@ -811,9 +862,10 @@
     {
      "who": "hanh",
      "type": "say",
-     "text": "Em xin lỗi! Ai đạp chân em?",
-     "x": 70,
-     "y": 30
+     "text": "Á! Ai đạp chân em vậy?",
+     "x": 74,
+     "y": 27,
+     "than": 92
     },
     {
      "who": "uyen",
@@ -828,10 +880,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "20"
+   "image": "21"
   },
   {
-   "id": "ch04-p21",
+   "id": "ch04-p22",
    "mood": "A",
    "place": "toa-5",
    "scene_tint": "cool ink-teal night with one warm brass lamp",
@@ -854,10 +906,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "21"
+   "image": "22"
   },
   {
-   "id": "ch04-p22",
+   "id": "ch04-p23",
    "mood": "D",
    "place": "toa-5",
    "scene_tint": "soft rainy daylight mixed with cosy lamps",
@@ -913,10 +965,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "22"
+   "image": "23"
   },
   {
-   "id": "ch04-p23",
+   "id": "ch04-p24",
    "mood": "C",
    "place": "toa-5",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -926,15 +978,23 @@
    "action_en": "the same white enamel tea cup with a teal rim on the same table; now it stands two fingers to the RIGHT of the dark knot in the wood, leaving a small wet ring on the knot, and its handle points toward us; the violet ink on the handle is smudged",
    "background_en": "small folding train table of light wood grain, warm brass lamp light",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Cái tách bị xê đi rồi. Quai cũng xoay hướng khác.",
+     "x": 50,
+     "y": 6
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "23"
+   "image": "24"
   },
   {
-   "id": "ch04-p24",
+   "id": "ch04-p25",
    "mood": "B",
    "place": "toa-5",
    "scene_tint": "warm even lamp light",
@@ -954,7 +1014,7 @@
      "expression": "startled, cup at his lips"
     }
    ],
-   "action_en": "AN on the LEFT reaches across the table and covers the cup in VINH's hand on the RIGHT with his gloved palm",
+   "action_en": "AN on the LEFT reaches across the table and covers the white enamel cup with a teal rim in VINH's hand on the RIGHT with his gloved palm",
    "background_en": "old night-train carriage softly out of focus: warm wood panelling, teal seats, brass wall lamps, night window with rain streaks",
    "technique": null,
    "dialogue": [
@@ -970,10 +1030,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "24"
+   "image": "25"
   },
   {
-   "id": "ch04-p25",
+   "id": "ch04-p26",
    "mood": "C",
    "place": "toa-5",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -994,7 +1054,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Có người vừa bỏ thuốc vào tách của tôi.",
+     "text": "Có người vừa bỏ thuốc vào tách của tôi. May mà tôi chưa uống.",
      "x": 50,
      "y": 90
     }
@@ -1003,10 +1063,10 @@
    "inset_portrait": null,
    "gap_after": "short",
    "reuse": null,
-   "image": "25"
+   "image": "26"
   },
   {
-   "id": "ch04-p26",
+   "id": "ch04-p27",
    "mood": "C",
    "place": "toa-5",
    "scene_tint": "deep ink teal with one clean warm beam",
@@ -1026,7 +1086,7 @@
      "expression": "standing up behind him, newspaper falling"
     }
    ],
-   "action_en": "AN looks straight at us over the rim of the cup, steam in front of his face; behind him UYEN has jumped up in the aisle, the newspaper falling; key visual",
+   "action_en": "AN holds the white enamel cup with a teal rim well away from his face, at chest height, its violet-smudged handle turned toward us, he is NOT drinking, lips closed, and looks straight at us, a little steam rising; behind him UYEN has jumped up in the aisle, the newspaper falling; key visual",
    "background_en": "old night-train carriage softly out of focus: warm wood panelling, teal seats, brass wall lamps, night window with rain streaks",
    "technique": null,
    "dialogue": [
@@ -1049,7 +1109,7 @@
    "inset_portrait": null,
    "gap_after": "long",
    "reuse": null,
-   "image": "26"
+   "image": "27"
   }
  ]
 }
