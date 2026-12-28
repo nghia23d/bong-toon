@@ -84,3 +84,17 @@ Vòng 4: người đọc nào cũng vấp chơi chữ "bóng / trái banh" → b
 Vòng 5: chỉ còn cột tranh. Khe cổng ở khung 26 giống cây cột xanh, cánh cổng khung 28 khác khung 22, đầu em bé khung 5 như dán vào, khung 19–20 Mun trông nhỏ, trái banh khung 10 khác khung 8. Sửa bằng cách dựng khung thô từ đúng cái cổng rồi cho máy tô lại ("anh" + "manh" trong hàng việc).
 
 Vòng 6: mọi cột ≥ 8 → đăng. Sau khi chấm còn sửa: hai câu thoại dễ nhầm người nói, tóc mai trưởng làng khung 15 sậm lại cho khớp khung 18, trái banh khung 10 đúng màu khung 8.
+
+## Chương 2
+
+| Chương | Vòng | Dễ hiểu | Thoại | Tranh | Muốn đọc tiếp | Nhất quán | Tranh chung |
+|---|---|---|---|---|---|---|---|
+| 2 | 1 | 7 | 7,5 | 6,5 | 8 | 8,2 | 7,8 |
+| 2 | 2 | 7,5 | 8 | 7,5 | 8,5 | 8,4 | 8,0 |
+| 2 | 3 | 7,5 | 8 | 7,5 | 8,5 | 8,7 | 8,1 |
+| 2 | 4 | 8 | 8,5 | 7,5 | 8,5 | | |
+| 2 | 5 | 8 | 8,5 | 8 | 8,5 | | |
+
+Vòng 2–4: bóng chổi và bóng hạc phải là mực đen (máy hay vẽ thành chổi thật, chim trắng) → tô lại bằng mã, viền sáng mảnh. Mun có bóng dưới chân ở khung 17 → xoá. Đánh xong không thấy bóng hoang đi đâu → thêm khung 14b. Kẹp tóc Hạc đổi bên → lật khung. Mun lúc xưng "tui" lúc xưng "tôi" → "tui" ở mọi chương.
+
+Vòng 5: mọi cột ≥ 8 → đăng. Sau đó sửa thêm hai câu người đọc còn vấp (bóng chổi, luật gõ của Cộc).

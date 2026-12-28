@@ -208,7 +208,7 @@
     {
      "who": "mun",
      "type": "inner",
-     "text": "Bóng cây chổi có chút xíu. Hết xài rồi.",
+     "text": "Bóng chổi xài được có một cái. Tiêu rồi.",
      "x": 50.0,
      "y": 92.0
     }
@@ -295,7 +295,8 @@
      "text": "Cậu mở cổng ban đêm hả? Tội này bằng mười tội!",
      "x": 62.0,
      "y": 92.0,
-     "off": true
+     "off": true,
+     "ten": "Hạc"
     }
    ],
    "sfx": [],
@@ -328,7 +329,7 @@
      "who": "hac",
      "type": "inner",
      "text": "Bóng mình ngắn quá, với không tới tụi nó!",
-     "x": 66.0,
+     "x": 34.0,
      "y": 90.0
     }
    ],
@@ -501,16 +502,16 @@
      "type": "shout",
      "text": "Ra ngoài hết!",
      "x": 26.0,
-     "y": 7.0,
-     "than": 38.0
+     "y": 88.0,
+     "than": 48.0
     }
    ],
    "sfx": [
     {
      "text": "VÙ",
      "size": "XL",
-     "x": 24.0,
-     "y": 88.0,
+     "x": 78.0,
+     "y": 92.0,
      "rotate": -8
     }
    ],
@@ -536,16 +537,16 @@
      "who": "",
      "type": "narr",
      "text": "Bóng hoang chạy sạch ra rừng.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 96.0
     }
    ],
    "sfx": [
     {
      "text": "ẦM",
      "size": "XL",
-     "x": 30,
-     "y": 60,
+     "x": 50.0,
+     "y": 74.0,
      "rotate": -8
     }
    ],
@@ -553,7 +554,8 @@
    "reuse": null,
    "image": "14b",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch02-p15",
@@ -891,30 +893,30 @@
      "who": "mun",
      "type": "say",
      "text": "Nhóc tên gì? Không nói được hả? Vậy kêu là Cộc nha.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 70.0
     },
     {
      "who": "mun",
      "type": "say",
      "text": "Có ai tới thì chui vô áo tui.",
-     "x": 50,
-     "y": 18
+     "x": 50.0,
+     "y": 83.0
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Một tiếng gõ là ừ. Hai tiếng là không.",
-     "x": 50,
-     "y": 98
+     "text": "Cộc gõ để trả lời: một cái là ừ, hai cái là không.",
+     "x": 50.0,
+     "y": 96.0
     }
    ],
    "sfx": [
     {
      "text": "CỐC",
      "size": "S",
-     "x": 72,
-     "y": 62,
+     "x": 80.0,
+     "y": 60.0,
      "rotate": -8
     }
    ],
@@ -922,7 +924,8 @@
    "reuse": null,
    "image": "23",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch02-p24",
