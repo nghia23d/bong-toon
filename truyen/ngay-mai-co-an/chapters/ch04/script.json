@@ -31,21 +31,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hưng khai: anh ta viết thư theo mẩu rao vặt cũ. “Bạn bị lấy mất thứ gì? Hộp thư 44.”",
+     "text": "Hưng khai: thấy mẩu rao “Bạn bị lấy mất thứ gì? Hộp thư 44”, rồi viết thư tới đó.",
      "x": 50,
      "y": 2
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Hộp trống trơn. Người thuê chết mười hai năm rồi, tôi đang tra người nhà.",
+     "text": "Hộp thư trống trơn. Người đứng tên chết mười hai năm rồi, tôi đang tra người nhà.",
      "x": 30,
      "y": 80
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Xe thùng chở Hưng cũng thuê qua thư. Tài xế không biết chở ai.",
+     "text": "Xe chở Hưng đi tập cũng thuê qua thư. Tài xế không biết mặt người thuê.",
      "x": 30,
      "y": 92
     }
@@ -302,9 +302,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bà Thu — vợ ông Vinh. Hạnh — thư ký",
-     "x": 50,
-     "y": 97
+     "text": "Bà Thu — vợ ông Vinh",
+     "x": 24,
+     "y": 72
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hạnh — thư ký",
+     "x": 78,
+     "y": 72
     }
    ],
    "sfx": [],
@@ -328,14 +335,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hộp thuốc của Hạnh thiếu hai viên.",
+     "text": "Hộp thuốc tim Hạnh giữ thiếu hai viên.",
      "x": 50,
      "y": 3
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Giày Phúc mới tinh mà đã trầy mũi.",
+     "text": "Dưới gầm bàn, giày Phúc mới tinh mà đã trầy mũi.",
      "x": 50,
      "y": 97
     }
@@ -364,7 +371,15 @@
    "action_en": "at the far end of the carriage UYEN hides behind a big open newspaper that she is holding upside down, a paper cup in her other hand; a small child next to her stares at the paper",
    "background_en": "old night-train carriage softly out of focus: warm wood panelling, teal seats, brass wall lamps, night window with rain streaks",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "khach",
+     "type": "say",
+     "text": "Cô ơi, cô cầm báo ngược kìa.",
+     "x": 24,
+     "y": 33
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "short",
@@ -855,7 +870,7 @@
      "expression": "curled around her bag"
     }
    ],
-   "action_en": "total darkness inside the moving carriage, EVERY lamp is switched OFF and black, no glowing bulb anywhere; through the plain rectangular window only night, rain streaks and the passing steel beams of a bridge; the faint blue light shows only the edges of the same four people at the folding table with four small porcelain tea cups: AN with his long scarf and THU with her short curls on the LEFT bench, VINH with his moustache and HANH with her round glasses on the RIGHT bench; the dark shapes of a fedora and an overcoat hang on the hook on the LEFT beside AN; AN wears his navy pea coat and cream scarf, no teal jacket, no tie; VINH wears ONLY his olive three-piece suit: NO overcoat on his body, NO overcoat on his shoulders, NO hat in his hands",
+   "action_en": "total darkness inside the moving carriage, EVERY lamp is switched OFF and black, no glowing bulb anywhere; through the plain rectangular window only night, rain streaks and the passing steel beams of a bridge; the faint blue light shows only the edges of four people at the folding table with four small porcelain tea cups; camera at the aisle end of the table, looking straight at the window. LEFT bench: AN sits at the BACK of the bench, right next to the window; THU sits in FRONT of him on the same bench, closest to us. RIGHT bench: VINH sits at the BACK, right next to the window; HANH sits in FRONT of him, closest to us. So AN and VINH face each other at the window, THU and HANH face each other near us; HANH jerks and lifts one foot, startled; the camel overcoat and brown fedora hang on the brass hook on the LEFT wall by the window beside AN; AN wears his navy pea coat and cream scarf, no teal jacket, no tie; VINH wears ONLY his olive three-piece suit: NO overcoat on his body, NO overcoat on his shoulders, NO hat in his hands",
    "background_en": "black carriage, faint blue window",
    "technique": null,
    "dialogue": [
@@ -949,7 +964,7 @@
      "expression": "curled around her bag"
     }
    ],
-   "action_en": "warm lamps on again: AN at the LEFT window seat with THU beside him, VINH at the RIGHT window seat with HANH beside him; the camel overcoat and brown fedora still hang on the brass hook on the LEFT beside AN; on the table four identical cups, each a small white PORCELAIN tea cup with a rounded bowl, a thin curved handle and a teal rim, standing on its own saucer; AN wears his navy pea coat and cream scarf, no teal jacket, no tie; VINH wears ONLY his olive three-piece suit: NO overcoat on his body, NO overcoat on his shoulders, NO hat in his hands",
+   "action_en": "warm lamps on again; camera at the aisle end of the table, looking straight at the window. LEFT bench: AN sits at the BACK of the bench, right next to the window; THU sits in FRONT of him on the same bench, closest to us. RIGHT bench: VINH sits at the BACK, right next to the window; HANH sits in FRONT of him, closest to us. So AN and VINH face each other at the window, THU and HANH face each other near us; on the table four identical cups, one in front of each person, each a small white PORCELAIN tea cup with a rounded bowl, a thin curved handle and a teal rim, standing on its own saucer; the camel overcoat and brown fedora hang on the brass hook on the LEFT wall by the window beside AN; AN wears his navy pea coat and cream scarf, no teal jacket, no tie; VINH wears ONLY his olive three-piece suit: NO overcoat on his body, NO overcoat on his shoulders, NO hat in his hands",
    "background_en": "old night-train carriage softly out of focus: warm wood panelling, teal seats, brass wall lamps, night window with rain streaks",
    "technique": null,
    "dialogue": [

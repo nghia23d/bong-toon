@@ -66,5 +66,11 @@ Sau vòng 2 sửa thêm năm câu người đọc thấy vướng (con Loa học
 | 4 | 2 | 6 | 7,5 | 7 | 7,5 |  |  |
 | 6 | 2 | 7 | 8 | 8,5 | 8,5 |  |  |
 | 6 | 3 | 7,5 | 8 | 8,5 | 8,5 |  |  |
+| 3 | 4 | 7,5 | 7,5 | 8,5 | 8,5 |  |  |
+| 4 | 3 | 7 | 8 | 7 | 8,5 |  |  |
+| 6 | 4 | 8 | 8 | 8 | 8,5 |  |  |
+| 3 | 5 | 8 | 8,5 | 8 | 9 |  |  |
 
 Chương 2 đăng 28/12 lúc 23:40 (sau vòng 4 chỉ sửa hai câu: "Kính nứt này", "Lúc đó banh còn chưa đá mà"). Chương 4 vòng 2 rớt vì áo mũ, chỗ ngồi và cái tách vẽ không khớp nhau giữa các khung: đã vẽ lại 9 khung.
+
+Chương 3 đăng 29/12 rạng sáng sau vòng 5 (sau khi chấm chỉ sửa ba câu thoại nhỏ).

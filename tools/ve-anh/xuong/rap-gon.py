@@ -7,8 +7,10 @@ import sys,os,json
 sys.path.insert(0,os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import cv2
 from sang import sang
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from da_lut import da_lut
 B=os.path.abspath(__file__).split('/tools/ve-anh/')[0]+'/'; T=os.environ['TRUYEN']; n=int(sys.argv[1]); c=f'ch{n:02d}'; M=B+'.may-ve/ve-lai/'
-THU=json.load(open(B+f'truyen/{T}/world.json'))['anime'].get('thu','')
+_a=json.load(open(B+f'truyen/{T}/world.json'))['anime']; THU=_a.get('thu',''); DA=_a.get('da_sang',0)   # da_sang: kéo da ngăm thành da sáng cho cả truyện
 D=B+f'truyen/{T}/chapters/{c}/'; O=D+'out/'; os.makedirs(O,exist_ok=True); S=json.load(open(D+'script.json')); P={p['image']:p for p in S['panels']}
 fs=f'{M}dat/{T}-{c}.json'; cu=json.load(open(fs)) if os.path.exists(fs) else {}; moi=[]; thieu=[]; con=set(P)
 for l in open(f'{M}dat/{T}-{c}.txt'):
@@ -18,7 +20,7 @@ for l in open(f'{M}dat/{T}-{c}.txt'):
     f=f'{M}{THU}va/{c}-{k}.png' if h=='va' else f'{M}{THU}an{n:02d}/{c}-{k}-h{h}.png'
     if not os.path.exists(f): thieu.append(f'{k}:{h}'); continue
     khoa=f'{dau} {os.path.getmtime(f):.0f}'
-    if cu.get(k)!=khoa or not os.path.exists(O+k+'.png'): cv2.imwrite(O+k+'.png',sang(cv2.imread(f),float(o[0]) if o else 1.)); cu[k]=khoa; moi.append(k)
+    if cu.get(k)!=khoa or not os.path.exists(O+k+'.png'): cv2.imwrite(O+k+'.png',sang(da_lut(cv2.imread(f),DA) if DA else cv2.imread(f),float(o[0]) if o else 1.)); cu[k]=khoa; moi.append(k)
     j=0
     for b in bb:
         v=b.split()
