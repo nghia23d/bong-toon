@@ -237,7 +237,7 @@ html.vt-theme .story-cover{view-transition-name:none}
 /* Màn hẹp: khung nằm chồng nhau, chéo theo chiều dọc; khung đóng là một dải ngang quanh đôi mắt */
 @media (max-width:860px){
   .bn{--n:26px;--khe:6px;--nho:30px;--cao:clamp(392px,54svh,440px);display:block;height:auto;padding-top:calc(var(--nho) - 8px)}
-  .bn-o,.bn-o:last-child{--h:340px;--c:72%;height:112px;margin:0 0 calc(var(--khe) - var(--n));transition:height .5s var(--ease)}
+  .bn-o,.bn-o:last-child{--h:316px;--c:72%;height:120px;margin:0 0 calc(var(--khe) - var(--n));transition:height .5s var(--ease)}
   .bn-o.on{--h:calc(var(--cao)*.92);--c:60%;height:var(--cao)}
   .bn-khung,.bn-mo{clip-path:polygon(0 var(--n),100% 0,100% calc(100% - var(--n)),0 100%)}
   .bn-nguoi{clip-path:polygon(0 calc(var(--nho) + var(--n)),100% var(--nho),100% calc(100% - var(--n)),0 100%)}
@@ -306,6 +306,8 @@ html.vt-theme .story-cover{view-transition-name:none}
 /* Thẻ truyện (StoryCard.astro): bìa trong khung viền mực, tên truyện chữ tựa */
 .stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:34px 22px}
 #truyen-khac .stories{grid-template-columns:repeat(4,minmax(0,1fr))}
+/* .ke (trang chủ, Khám phá, tủ truyện): thẻ nằm ngang, bìa bên trái, bên phải có câu giới thiệu để biết truyện kể gì mà khỏi mở */
+.stories.ke{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:30px 32px}
 .story-card{display:grid;gap:12px;text-decoration:none;border-radius:var(--r)}
 .story-card-cover{position:relative;display:block;aspect-ratio:2/3;border:2px solid var(--frame);border-radius:var(--r);overflow:hidden;background:var(--soft);transition:transform var(--t) var(--spring),box-shadow var(--t)}
 .story-card-cover img{width:100%;height:100%;object-fit:cover;transition:transform var(--t-slow) var(--ease)}
@@ -318,6 +320,9 @@ html.vt-theme .story-cover{view-transition-name:none}
 .story-card-txt strong{font:800 25px/1.04 var(--head);letter-spacing:.005em;margin-bottom:4px;text-wrap:balance}
 .story-card-txt em{display:none;font-style:normal;font-size:15px;line-height:1.45;margin-bottom:8px}
 .story-card-txt small{color:var(--ink2);font-size:14px;line-height:1.4}
+.ke .story-card{grid-template-columns:136px minmax(0,1fr);gap:18px;align-items:center}
+.ke .story-card-txt em{display:block}
+.ke .story-card-cover i{top:7px;right:7px}.ke .story-card-cover b{left:7px;bottom:7px}
 
 /* ---------- Trang truyện ---------- */
 /* "Sân khấu" đầu trang: bìa truyện làm mờ thành nền, ngả về màu riêng của truyện. Sáng: nhạt như giấy in màu; tối: như rạp chiếu. */
@@ -639,6 +644,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 /* ---------- Tủ truyện ---------- */
 #shelf:has(.shelf-card){display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:20px;margin-top:28px}
 .shelf-card{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;padding:16px;border-radius:var(--r);background:var(--card);box-shadow:inset 0 0 0 2px var(--line)}
+.tu-chua{margin:56px 0 30px}
 .shelf-card img{border-radius:6px;aspect-ratio:2/3;object-fit:cover;width:110px;box-shadow:0 0 0 1.5px var(--frame)}
 .shelf-card h2{font-size:30px}
 .shelf-card h2 a{border-radius:var(--r-s)}.shelf-card h2 a:hover{color:var(--link)}
@@ -732,9 +738,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
   .kp-tools .filter{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:2px 16px 4px;scrollbar-width:none}
   .stories,#truyen-khac .stories{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
   /* số truyện lẻ: thẻ đầu (mới cập nhật nhất) nằm ngang trọn hàng, để cuối danh sách không có thẻ đứng lẻ */
-  #truyen .stories>li:first-child:nth-last-child(odd){grid-column:1/-1}
-  #truyen .stories>li:first-child:nth-last-child(odd) .story-card{grid-template-columns:1fr 1fr;gap:14px;align-items:center}
-  #truyen .stories>li:first-child:nth-last-child(odd) em{display:block}
+  .stories.ke{grid-template-columns:minmax(0,1fr);gap:20px}.ke .story-card{grid-template-columns:112px minmax(0,1fr);gap:16px}
   .story-card-txt strong{font-size:22px}
   .filter::-webkit-scrollbar{display:none}
   .srch{margin-top:12px;max-height:calc(100dvh - 24px)}
