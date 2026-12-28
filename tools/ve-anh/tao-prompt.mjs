@@ -25,11 +25,12 @@ const ANCHORS = ['A', 'B', 'C', 'D', 'E'].map((m) => `${R === '.' ? '' : R + '/'
 const RR = R === '.' ? '' : R + '/', anchorOf = (m) => ANCHORS.find((a) => a.endsWith(`-${m}.png`)) || ANCHORS[0];
 const noi = (g, uu) => g.flatMap((p) => { const v = placeOf(p), a = v && placeImg(v, p); return a && !!v.uu_tien === uu ? [`${RR}${a}`] : []; }).filter(existsSync); // nơi chốn có "uu_tien": true trong world.json (cổng xanh) đứng trước đồ vật
 const refs = (g) => { const all = (f) => g.flatMap(f).filter(existsSync); return [...new Set([...all((p) => p.cast.map((c) => existsSync(`${RR}characters/${c.id}/${c.version}.png`) ? `${RR}characters/${c.id}/${c.version}.png` : `${RR}characters/${c.id}/default.png`)), ...noi(g, true), ...all((p) => propsOf(p).map((v) => `${RR}props/${v.id}.png`)), ...noi(g, false), anchorOf(g[0].mood)].filter(Boolean))].slice(0, 5).map((f) => `${process.cwd()}/${f}`); }; // công cụ vẽ đòi đường dẫn tuyệt đối và nhận tối đa 5 ảnh: ưu tiên nhân vật > đồ vật > nơi chốn > mẫu nét
+const chiTay = (p) => p.cast.length > 0 && p.cast.every((c) => /\bonly\b.*\b(hands?|fingers?|fingertips|wrist|palm|sleeve|gloves?)\b/i.test(c.expression) && !/\b(face|eyes?|hair|shoulder|back)\b/i.test(c.expression)); // khung chỉ có bàn tay: không nói rõ thì máy vẽ thêm người lạ
 const panel = (p) => { const i = S.panels.indexOf(p) + 1, tech = p.technique && WORLD.techniques[p.technique];
   return `### Panel ${pad(i)} → ${dir}/out/${stem(p)}.png · MOOD ${p.mood}
 Shot: ${p.shot}.
 Characters: ${p.cast.length ? p.cast.map(who).join(' | ') : 'none (scenery or object shot)'}.
-Expression and action: ${p.action_en}.
+Expression and action: ${chiTay(p) ? 'ONLY the hands and objects described here are in the picture: NO faces, NO heads, NO bodies, nobody else. ' : ''}${p.action_en}.
 Lighting: follow the mood. Scene tint over everything: ${p.scene_tint}.
 Background: ${p.background_en}.${tech ? `\nTechnique effect: ${tech.visual_en}.` : ''}${propsOf(p).length ? `\nProps (recurring objects: must match their prop sheet exactly, same shape, colour and details in every panel): ${propsOf(p).map((v) => `${v.appearance_en} Must show: ${v.keys.join('; ')}.`).join(' ')}` : ''}
 Refs: ${refs([p]).join(', ') || 'none'}`; };

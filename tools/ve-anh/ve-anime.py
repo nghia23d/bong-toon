@@ -37,6 +37,10 @@ mx.eval(list(m.prompt_cache.values()))
 m.text_encoder = None
 gc.collect()
 mx.clear_cache()
+for _ in range(9):  # vừa nhả bộ đọc chữ 1,1 GB, phần vẽ chưa nạp: đợi máy hết căng tối đa 45 giây. Mức căng giữ nguyên như cũ, còn căng thì vòng dưới vẫn nghỉ
+    if not cang():
+        break
+    time.sleep(5)
 
 
 class EulerA:  # euler ancestral cho rectified flow (như ComfyUI sample_euler_ancestral_RF): tác giả Anima ghi là viền mềm, mảnh hơn er_sde

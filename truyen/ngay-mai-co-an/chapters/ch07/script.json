@@ -1,0 +1,969 @@
+{
+ "n": 7,
+ "title": "Hạ màn",
+ "hook": "Người An vừa bắt là người duy nhất muốn cứu họ.",
+ "panels": [
+  {
+   "id": "ch07-p01",
+   "mood": "D",
+   "place": "nha-hat",
+   "scene_tint": "soft rainy daylight mixed with cosy lamps",
+   "shot": "wide establishing shot, full house, festive",
+   "group_with": null,
+   "cast": [],
+   "action_en": "the theatre is full: rows of people in evening clothes seen from the back, the closed wine-red curtain glowing, the round chandelier lit above the stage",
+   "background_en": "an old small opera-style theatre: dark wood stage with heavy wine-red velvet curtains, one large round chandelier of oil-lamp glass above the centre of the stage, smaller stage lanterns on ropes above both wings, rows of worn red seats",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tối Chủ Nhật. Ba trăm khách.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "01"
+  },
+  {
+   "id": "ch07-p02",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "medium two-shot, argument in whispers",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "uyen",
+     "version": "default",
+     "position": "fg",
+     "expression": "furious, holding up a rope piece"
+    },
+    {
+     "id": "loc",
+     "version": "default",
+     "position": "fg",
+     "expression": "ice-cold politeness, both hands on his cane"
+    }
+   ],
+   "action_en": "UYEN on the LEFT holds up a short piece of thin beige rope with a white tag; LOC on the RIGHT looks over her head at the stage",
+   "background_en": "the dim LEFT wing of the stage: black side curtains, ropes on iron pegs, brick wall, an iron ladder fixed to the wall",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "uyen",
+     "type": "say",
+     "text": "Có người muốn cho đèn rơi. Ông hoãn đi!",
+     "x": 30,
+     "y": 7
+    },
+    {
+     "who": "loc",
+     "type": "say",
+     "text": "Vé bán hết rồi. Dây thì hồi chiều cô soát đủ rồi mà.",
+     "x": 70,
+     "y": 18
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "02"
+  },
+  {
+   "id": "ch07-p03",
+   "mood": "C",
+   "place": "canh-ga",
+   "scene_tint": "deep ink teal with one clean warm beam",
+   "shot": "close-up, two ropes side by side, exact",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "an",
+     "version": "default",
+     "position": "fg",
+     "expression": "only his white-gloved hands visible"
+    }
+   ],
+   "action_en": "AN's gloved hands hold the short sliced piece of thin beige rope next to the main chandelier rope tied on its iron peg; the chandelier rope is clearly twice as thick",
+   "background_en": "brick wall, iron pegs",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Dây gửi tới nhỏ hơn dây đèn chùm.",
+     "x": 50,
+     "y": 7
+    },
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Chuông mở màn rồi. Lo cây đèn lớn trước.",
+     "x": 50,
+     "y": 91
+    }
+   ],
+   "sfx": [
+    {
+     "text": "RENG",
+     "size": "M",
+     "x": 74,
+     "y": 40,
+     "rotate": 8
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "03"
+  },
+  {
+   "id": "ch07-p04",
+   "mood": "D",
+   "place": "canh-ga",
+   "scene_tint": "soft rainy daylight mixed with cosy lamps",
+   "shot": "medium shot, proud and funny",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "nha",
+     "version": "default",
+     "position": "fg",
+     "expression": "chin up, magnificent, unafraid"
+    },
+    {
+     "id": "an",
+     "version": "default",
+     "position": "mg",
+     "expression": "worried"
+    }
+   ],
+   "action_en": "NHA in her emerald gown fixes a gold earring before a small mirror on the RIGHT; AN stands behind her on the LEFT",
+   "background_en": "the dim LEFT wing of the stage: black side curtains, ropes on iron pegs, brick wall, an iron ladder fixed to the wall",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "say",
+     "text": "Tôi thay dây đèn chùm rồi. Cô đừng đứng dưới đó lâu.",
+     "x": 28,
+     "y": 7
+    },
+    {
+     "who": "nha",
+     "type": "say",
+     "text": "Tôi chết bốn chục đêm trên sân khấu này rồi, cậu à.",
+     "x": 68,
+     "y": 18
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nhã — diễn viên chính",
+     "x": 82,
+     "y": 97
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "04"
+  },
+  {
+   "id": "ch07-p05",
+   "mood": "D",
+   "place": "nha-hat",
+   "scene_tint": "soft rainy daylight mixed with cosy lamps",
+   "shot": "close-up over the seats, warm",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "tho",
+     "version": "default",
+     "position": "fg",
+     "expression": "happy like a child, cap on his knees, waving"
+    }
+   ],
+   "action_en": "THO sits in the middle of the front row, his cap on his knees, in an old neat jacket over his waistcoat, and waves toward us with a programme in his hand",
+   "background_en": "rows of worn red seats, blurred audience",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Ông tự mua vé đi coi. Cả đời ông chưa coi hát lần nào.",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "05"
+  },
+  {
+   "id": "ch07-p06",
+   "mood": "D",
+   "place": "nha-hat",
+   "scene_tint": "soft rainy daylight mixed with cosy lamps",
+   "shot": "wide shot, key visual, the play at its most beautiful",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "nha",
+     "version": "default",
+     "position": "mg",
+     "expression": "arms open, singing out the last monologue"
+    }
+   ],
+   "action_en": "NHA stands alone in the centre of the stage in a circle of golden light, emerald velvet and a cloud of black curls, painted moon and paper waves behind her, the audience dark; key visual",
+   "background_en": "stage with painted moon and paper waves, wine-red curtain drawn to both sides",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "06"
+  },
+  {
+   "id": "ch07-p07",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "medium shot from the dark, he does not know he is watched",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "mg",
+     "expression": "watching the stage, lips moving with the lines"
+    },
+    {
+     "id": "an",
+     "version": "default",
+     "position": "fg",
+     "expression": "dark profile, watching him"
+    }
+   ],
+   "action_en": "KHAI stands in the LEFT wing beside the iron ladder, golden stage light on his face; in the RIGHT foreground the dark profile of AN hidden behind a black curtain, slowly pulling the white glove off one hand",
+   "background_en": "the dim LEFT wing of the stage: black side curtains, ropes on iron pegs, brick wall, an iron ladder fixed to the wall",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "07"
+  },
+  {
+   "id": "ch07-p08",
+   "mood": "C",
+   "place": "canh-ga",
+   "scene_tint": "deep ink teal with one clean warm beam",
+   "shot": "ink collage, key objects floating around his face",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "fg",
+     "expression": "seen from the front, unreadable"
+    }
+   ],
+   "action_en": "KHAI's face in the centre in flat ink shadow; around him four small clear pictures: a crate of old suitcases, a floor plan of dust outlines, a spool of bright red thread, a black myna bird with an open beak",
+   "background_en": "flat deep ink teal",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Kho của anh ta. Chỉ đỏ cũng của anh ta.",
+     "x": 50,
+     "y": 5
+    },
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Báo trước rồi mới giết. Anh ta giỡn mặt mình.",
+     "x": 50,
+     "y": 91
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "08"
+  },
+  {
+   "id": "ch07-p09",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "extreme close-up, anonymous and cold",
+   "group_with": null,
+   "cast": [],
+   "action_en": "behind a black curtain a man's hand in a cream sleeve holds a small folding knife against a thin beige rope; on the wrist a plain wristwatch with a black strap",
+   "background_en": "black curtain, a thin line of golden stage light",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "09"
+  },
+  {
+   "id": "ch07-p10",
+   "mood": "C",
+   "place": "canh-ga",
+   "scene_tint": "deep ink teal with one clean warm beam",
+   "shot": "low close-up on the floor",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "fg",
+     "expression": "only his black shoes and coat hem visible"
+    }
+   ],
+   "action_en": "KHAI's black shoes stand on a small chalk cross on the wooden floor; three steps behind it there is a second chalk cross",
+   "background_en": "dark wooden stage floor",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Dấu phấn? Anh ta tính làm gì ở đây?",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "10"
+  },
+  {
+   "id": "ch07-p11",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "medium shot, they step out of the dark on both sides",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "an",
+     "version": "default",
+     "position": "fg",
+     "expression": "cold, gloves already off"
+    },
+    {
+     "id": "uyen",
+     "version": "default",
+     "position": "fg",
+     "expression": "hand on her handcuffs"
+    },
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "mg",
+     "expression": "caught between them, alarmed"
+    }
+   ],
+   "action_en": "AN steps out from the RIGHT, UYEN from the LEFT; KHAI stands between them under a hanging stage lantern",
+   "background_en": "the dim LEFT wing of the stage: black side curtains, ropes on iron pegs, brick wall, an iron ladder fixed to the wall",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "say",
+     "text": "Hết vở rồi, anh Khải.",
+     "x": 70,
+     "y": 8
+    },
+    {
+     "who": "khai",
+     "type": "say",
+     "text": "Chưa. Hai người tránh xa chỗ này ra!",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "11"
+  },
+  {
+   "id": "ch07-p12",
+   "mood": "C",
+   "place": "canh-ga",
+   "scene_tint": "deep ink teal with one clean warm beam",
+   "shot": "close two-shot, accusation",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "an",
+     "version": "default",
+     "position": "fg",
+     "expression": "quiet anger"
+    },
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "fg",
+     "expression": "listening, almost sorry for him"
+    }
+   ],
+   "action_en": "AN on the RIGHT, bare hand pointing; KHAI on the LEFT does not step back",
+   "background_en": "the dim LEFT wing of the stage: black side curtains, ropes on iron pegs, brick wall, an iron ladder fixed to the wall",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "say",
+     "text": "Người dựng phòng tập là anh.",
+     "x": 70,
+     "y": 7
+    },
+    {
+     "who": "khai",
+     "type": "say",
+     "text": "Phải.",
+     "x": 28,
+     "y": 18
+    },
+    {
+     "who": "an",
+     "type": "say",
+     "text": "Chị tôi tin anh.",
+     "x": 70,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "12"
+  },
+  {
+   "id": "ch07-p13",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "extreme close-up, the wound",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "fg",
+     "expression": "eyes closed for one second, a real pain"
+    }
+   ],
+   "action_en": "KHAI's face, the golden light trembling on it",
+   "background_en": "black curtain",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "khai",
+     "type": "say",
+     "text": "…Phải. Yên mất rồi, tôi mới hiểu mình dựng cái gì.",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "13"
+  },
+  {
+   "id": "ch07-p14",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "close-up of hands, quick and hard",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "uyen",
+     "version": "default",
+     "position": "fg",
+     "expression": "only her hands and mustard sleeves visible"
+    },
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "fg",
+     "expression": "only his wrist, black coat sleeve and silver ring visible"
+    }
+   ],
+   "action_en": "UYEN's hands snap one steel handcuff around KHAI's wrist and the other around a rung of the iron ladder on the brick wall",
+   "background_en": "brick wall, iron ladder",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "uyen",
+     "type": "say",
+     "text": "Đứng yên đây. Xe tới liền.",
+     "x": 36,
+     "y": 90
+    }
+   ],
+   "sfx": [
+    {
+     "text": "CẠCH",
+     "size": "L",
+     "x": 66,
+     "y": 30,
+     "rotate": -8
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "14"
+  },
+  {
+   "id": "ch07-p15",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "medium shot from slightly above, he pulls at the chain",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "fg",
+     "expression": "for the first time afraid, looking up over his head"
+    }
+   ],
+   "action_en": "KHAI, one wrist chained to the iron ladder, pulls hard and looks up; the big stage lantern hangs right above him on a thin beige rope",
+   "background_en": "the dim LEFT wing of the stage: black side curtains, ropes on iron pegs, brick wall, an iron ladder fixed to the wall",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "khai",
+     "type": "shout",
+     "text": "Tháo ra! Coi cây đèn trên đầu kìa!",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "15"
+  },
+  {
+   "id": "ch07-p16",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "close-up",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "fg",
+     "expression": "forcing himself to be calm, breathing fast"
+    }
+   ],
+   "action_en": "KHAI turns his face to AN, sweat on his temple",
+   "background_en": "brick wall in shadow",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "say",
+     "text": "Đèn nào hồi chiều cũng soát rồi. Anh đừng diễn nữa.",
+     "x": 72,
+     "y": 7,
+     "off": true
+    },
+    {
+     "who": "khai",
+     "type": "say",
+     "text": "…Đồng hồ cậu mấy giờ?",
+     "x": 36,
+     "y": 18
+    },
+    {
+     "who": "an",
+     "type": "say",
+     "text": "…Chín giờ kém bốn.",
+     "x": 72,
+     "y": 90,
+     "off": true
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "16"
+  },
+  {
+   "id": "ch07-p17",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "close two-shot, suddenly gentle, time stands still",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "fg",
+     "expression": "relief, a small real smile"
+    },
+    {
+     "id": "an",
+     "version": "default",
+     "position": "fg",
+     "expression": "confused"
+    },
+    {
+     "id": "uyen",
+     "version": "default",
+     "position": "bg",
+     "expression": "hesitating, a tiny key in her fingers"
+    }
+   ],
+   "action_en": "KHAI on the LEFT bends close to AN on the RIGHT and speaks low; the chain hangs between them; behind them UYEN hesitates with a tiny key in her fingers",
+   "background_en": "the dim LEFT wing of the stage: black side curtains, ropes on iron pegs, brick wall, an iron ladder fixed to the wall",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "khai",
+     "type": "say",
+     "text": "Còn bốn phút. Cô tháo còng đi. Còn cậu, trả lời tôi:",
+     "x": 34,
+     "y": 7
+    },
+    {
+     "who": "khai",
+     "type": "say",
+     "text": "Mỗi tối, cậu kể chuyện này cho ai nghe?",
+     "x": 34,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "17"
+  },
+  {
+   "id": "ch07-p18",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "extreme close-up, silence",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "an",
+     "version": "default",
+     "position": "fg",
+     "expression": "blank, a thought that does not want to come"
+    }
+   ],
+   "action_en": "AN's golden eyes, wide, the stage light in them",
+   "background_en": "black",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "18"
+  },
+  {
+   "id": "ch07-p19",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "extreme close-up looking up",
+   "group_with": null,
+   "cast": [],
+   "action_en": "high above, the thin beige rope, sliced two thirds through, tears apart; the lantern below it tilts; far behind, at the edge of a black backdrop, a hand in a cream sleeve has just pulled the rope",
+   "background_en": "dark theatre ceiling, dust in golden light",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "PỰT",
+     "size": "L",
+     "x": 62,
+     "y": 44,
+     "rotate": -12
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "19"
+  },
+  {
+   "id": "ch07-p20",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "dynamic diagonal, violent motion",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "fg",
+     "expression": "shouting without sound, pushing with his whole body"
+    },
+    {
+     "id": "uyen",
+     "version": "default",
+     "position": "fg",
+     "expression": "flying backwards, shocked"
+    }
+   ],
+   "action_en": "KHAI, still chained by one wrist to the iron ladder on the RIGHT, pushes UYEN away to the LEFT with his free arm; a huge shadow falls over him",
+   "background_en": "speed and golden dust, brick wall",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "20"
+  },
+  {
+   "id": "ch07-p21",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "almost abstract, flat black and white with gold splinters, key visual",
+   "group_with": null,
+   "cast": [],
+   "action_en": "a white flash; broken lantern glass like golden stars flies outward from the centre over flat black; one end of a wine-red silk scarf in the air; no person visible; key visual",
+   "background_en": "flat black",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "RẦM",
+     "size": "XL",
+     "x": 50,
+     "y": 50,
+     "rotate": -6
+    }
+   ],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "21"
+  },
+  {
+   "id": "ch07-p22",
+   "mood": "D",
+   "place": "nha-hat",
+   "scene_tint": "soft rainy daylight mixed with cosy lamps",
+   "shot": "wide shot from the stage, terrible irony",
+   "group_with": null,
+   "cast": [],
+   "action_en": "the wine-red curtain has just closed; seen through its gap the whole audience stands and claps with happy faces",
+   "background_en": "an old small opera-style theatre: dark wood stage with heavy wine-red velvet curtains, one large round chandelier of oil-lamp glass above the centre of the stage, smaller stage lanterns on ropes above both wings, rows of worn red seats",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ba trăm người vỗ tay. Họ tưởng hết vở.",
+     "x": 50,
+     "y": 3
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "22"
+  },
+  {
+   "id": "ch07-p23",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "close-up from above, quiet, no wounds shown",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "fg",
+     "expression": "lying on the floor, eyes half open, very calm"
+    },
+    {
+     "id": "an",
+     "version": "default",
+     "position": "fg",
+     "expression": "only his bare hands holding his shoulder visible"
+    }
+   ],
+   "action_en": "KHAI lies on the wooden floor among golden glass splinters, covered to the chest with his black coat; AN's bare hands hold his shoulder",
+   "background_en": "dark wooden floor, glass splinters like stars",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "khai",
+     "type": "say",
+     "text": "Cậu giống Yên quá.",
+     "x": 50,
+     "y": 7
+    },
+    {
+     "who": "khai",
+     "type": "say",
+     "text": "Nhìn đồ giỏi… hơn nhìn người.",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "23"
+  },
+  {
+   "id": "ch07-p24",
+   "mood": "C",
+   "place": "canh-ga",
+   "scene_tint": "deep ink teal with one clean warm beam",
+   "shot": "extreme low close-up, key visual, only one colour",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "an",
+     "version": "default",
+     "position": "fg",
+     "expression": "only his bare hand visible"
+    }
+   ],
+   "action_en": "from the pocket of the black coat a spool of bright red thread has rolled over the dark floor to AN's bare fingers, leaving a long red line; beside it a needle and a small stack of blank white tags; key visual",
+   "background_en": "dark wooden floor",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "24"
+  },
+  {
+   "id": "ch07-p25",
+   "mood": "A",
+   "place": "canh-ga",
+   "scene_tint": "cool ink-teal night with one warm brass lamp",
+   "shot": "close-up, everything breaks",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "an",
+     "version": "default",
+     "position": "fg",
+     "expression": "horror, tears coming, mouth open"
+    }
+   ],
+   "action_en": "AN kneels and looks at the red thread on his palm",
+   "background_en": "deep ink teal",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Anh ấy gửi… để mình kịp cứu người.",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "short",
+   "reuse": null,
+   "image": "25"
+  },
+  {
+   "id": "ch07-p26",
+   "mood": "C",
+   "place": "canh-ga",
+   "scene_tint": "deep ink teal with one clean warm beam",
+   "shot": "wide top-down shot, two small figures in darkness, key visual",
+   "group_with": null,
+   "cast": [
+    {
+     "id": "an",
+     "version": "default",
+     "position": "mg",
+     "expression": "kneeling"
+    },
+    {
+     "id": "uyen",
+     "version": "default",
+     "position": "mg",
+     "expression": "standing, handcuff key in her hand"
+    },
+    {
+     "id": "khai",
+     "version": "default",
+     "position": "mg",
+     "expression": "lying still"
+    }
+   ],
+   "action_en": "seen from high above: a small circle of golden light on the dark stage floor, AN kneeling beside KHAI, UYEN standing with a tiny key in her hand, one long thin red thread curling through the light; key visual",
+   "background_en": "black stage floor",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Người tôi vừa bắt…",
+     "x": 50,
+     "y": 6
+    },
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "là người duy nhất muốn cứu họ.",
+     "x": 50,
+     "y": 92
+    }
+   ],
+   "sfx": [],
+   "inset_portrait": null,
+   "gap_after": "long",
+   "reuse": null,
+   "image": "26"
+  }
+ ]
+}

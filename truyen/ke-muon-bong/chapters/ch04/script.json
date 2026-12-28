@@ -1,0 +1,883 @@
+{
+ "n": 4,
+ "title": "Đèn đen",
+ "hook": "Thầy Dù giấu Mun chuyện gì dưới cây dù?",
+ "panels": [
+  {
+   "id": "ch04-p01",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "crowd, multiple boys, multiple girls, night, {@san}, warm lantern light. Frightened villagers of different ages in plain loose shirts hold paper lanterns close to their feet and huddle together, an old woman with a headscarf, a fat man with a mustache, children hiding behind a tall thin man.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tối đó đếm lại: ba người mất bóng.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "dan",
+     "type": "say",
+     "text": "Hắn về rồi. Kẻ cắt bóng tám năm trước!",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "01",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p02",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "multiple boys, multiple girls, upper body, night, warm lantern light, dark background. A fat man with a mustache in a brown shirt points at the viewer, furious, shouting, behind him an old woman with a headscarf.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "dan",
+     "type": "shout",
+     "text": "Tại nó mở cổng! Nó rước hắn vô!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "02",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p03",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, upper body, night, dark background, warm lantern light. The boy: {mun.nua}, pale, shocked, looking down, clenched fists.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mun",
+     "type": "inner",
+     "text": "Tại mình?",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "03",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p04",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, 1boy, walking, from side, cowboy shot, night, dark background, village street. The girl: {hac.nua}, pulling the boy by his sleeve, looking ahead, serious. The boy: {mun.nua}, surprised.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Tối kia cậu mở. Trưa nay cổng mở sẵn, ai vô chẳng được.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Lỗi đâu phải của cậu mà giành. Tôi đếm loạn hết.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "04",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p05",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1girl, solo, sitting, from side, indoors, night, dark wooden wall background, dim warm lamp light. A beautiful woman, 38 years old, long loose dark blue hair, pale blue robe, sits by a window and stares into nothing, empty dull grey eyes, blank face.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "narr",
+     "text": "Mẹ tôi. Tám năm nay bà ngồi vậy đó.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "05",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p06",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1girl, 1girl child, indoors, evening, dark wooden wall background. A small girl: {hac-be}, {hac.be}, holds up a drawing sheet with both hands and smiles with tears, in front of a sitting woman with long loose dark blue hair and a pale blue robe seen from behind.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "narr",
+     "text": "Bóng giữ lòng của người ta. Bị cắt mất bóng là quên hết, hết buồn, hết thương.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "06",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p07",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, portrait, night, dark background, warm light. The girl: {hac.nua}, sharp determined eyes, tears held back.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mun",
+     "type": "say",
+     "text": "Tui cũng đâu có bóng. Sao tui vẫn biết buồn?",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Ai biết. Cậu có bị cắt đâu.",
+     "x": 50,
+     "y": 18
+    },
+    {
+     "who": "hac",
+     "type": "say",
+     "text": "Tôi học võ để bắt hắn. Chỉ vậy thôi.",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "07",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p08",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, night, dark background, empty village street, thick low mist, old wooden houses. All the paper lanterns along the street go out one by one, only the farthest one still glows.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "PHỤT",
+     "size": "L",
+     "x": 40,
+     "y": 50,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "08",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p09",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "lang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, standing, full body, from front, wide shot, night, dark background, thick mist, village street. The white-haired man: {lang.ca}, holding {@liem} in one hand and {@den} in the other hand, standing still in the middle of the street, moonlight.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "09",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p10",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "lang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, portrait, close-up, night, dark background, moonlight. The white-haired man: {lang.nua}, looking straight at the viewer, white hair moving in the wind.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "lang",
+     "type": "say",
+     "text": "Đèn sáng quá. Phiền ghê.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "10",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p11",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, 1boy, upper body, night, dark background. The girl: {hac.nua}, furious, shaking. The boy: {mun.nua}, scared, holding her back by the arm.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "shout",
+     "text": "Trả bóng cho mẹ tôi!",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "mun",
+     "type": "say",
+     "text": "Khoan! Hạc!",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "11",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p12",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "lang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, dynamic pose, action shot, from below, night, dark background. The white-haired man: {lang.ca}, swinging {@liem} in a wide arc, white hair flying, a sharp white crescent slash of light.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "XOẸT",
+     "size": "XL",
+     "x": 34,
+     "y": 30,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "12",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p13",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "du",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, dynamic pose, from front, night, dark background. The man: {du.nua}, holding an open {@du} forward like a shield with both hands, serious sharp eyes. A gigantic round black umbrella made of ink-like shadow opens in front of him, bright sparks.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "du",
+     "type": "say",
+     "text": "Lùi lại, hai đứa.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [
+    {
+     "text": "KENG",
+     "size": "XL",
+     "x": 70,
+     "y": 64,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "13",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p14",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "du",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
+     "id": "lang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "2boys, face to face, from side, cowboy shot, night, dark background, thick mist. The man: {du.nua}, holding a {@du}. The white-haired man: {lang.nua}, holding {@liem}. They stare at each other.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "lang",
+     "type": "say",
+     "text": "Lâu quá không gặp, Vọng.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "du",
+     "type": "say",
+     "text": "Tao không có gì để nói với mày.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "14",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p15",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, close-up, night, dark background, moonlight. The boy: {mun.nua}, confused, looking up.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mun",
+     "type": "inner",
+     "text": "Vọng? Đó là… tên thật của thầy?",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "15",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p16",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "lang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, close-up, face focus, night, dark background. The white-haired man: {lang.nua}, head tilted, the blank white mask very close, a faint amber light reflected on the mask.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Người đeo mặt nạ thấy mặt Mun. Hắn đứng khựng lại.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "lang",
+     "type": "say",
+     "text": "…Ra vậy.",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "16",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p17",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
+     "id": "coc",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, close-up, night, dark background, dim light. {@coc} hides inside the open dusty red jacket of a boy, only two big round white eyes visible, trembling, one tiny arm stretched out.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Trong áo Mun, Cộc run bần bật. Nó cứ đòi chui ra.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "17",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p18",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, from above, full body, night, dark background, stone ground. The girl: {hac.ca}, fallen on the ground, terrified, looking up. Her own long dark shadow lies on the pale stone in front of her, a black crescent sickle blade comes down toward that shadow.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "inner",
+     "text": "Hắn nhắm bóng mình!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "18",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p19",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, close-up, night, dark background. The girl: {hac.nua}, screaming, wide open mouth, tears, one hand reaching out toward the viewer.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "hac",
+     "type": "yell",
+     "text": "MUN! LẤY BÓNG TÔI ĐI!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "19",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p20",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, dynamic pose, from below, full body, midair, night sky, huge white crescent moon behind him. The boy: {mun.ca}, fierce bright amber eyes, shouting. Two gigantic black feathered bird wings made of ink-like shadow and feathers spread wide from his back, black feathers everywhere, key visual.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "20",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p21",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
+     "id": "lang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "2boys, action shot, dynamic, from side, night, dark background. The boy: {mun.nua}, with two big black feathered bird wings made of ink-like shadow, strikes forward with one wing. The white-haired man: {lang.nua}, blocks with {@liem}, pushed back, white hair flying, sparks.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mun",
+     "type": "shout",
+     "text": "Cút khỏi làng tôi!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [
+    {
+     "text": "RẦM",
+     "size": "XL",
+     "x": 50,
+     "y": 66,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "21",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p22",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, upper body, night, dark background. The boy: {mun.nua}, with black feathered bird wings made of ink-like shadow, looks at his own shoulder in surprise, a thin cut in the jacket with black soot smoke rising from it.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mun",
+     "type": "inner",
+     "text": "Trúng vai. Mà sao… không đau?",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "22",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p23",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "hac",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, kneeling, full body, night, dark background, pale stone ground. The girl: {hac.ca}, holding her own shoulder with one hand, face twisted in pain, teeth clenched, sweat. One thin black ink thread runs from her heel along the ground out of the picture.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bóng của Hạc. Nên người đau là Hạc.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "23",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p24",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "lang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, standing on a rooftop, from below, full body, night sky, moonlight, {@mai}. The white-haired man: {lang.ca}, holding {@den}, looking down, robe blowing in the wind.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "lang",
+     "type": "say",
+     "text": "Bóng cho mượn rồi, mà gót con nhỏ vẫn còn dính một sợi.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "lang",
+     "type": "say",
+     "text": "Nó chưa biết gì hết hả, Vọng?",
+     "x": 50,
+     "y": 88
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "24",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch04-p25",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "lang",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, from behind, over the shoulder, night, dark background, moonlight. The white-haired man: very long straight white hair, long black high-collar robe, turning his head, only the edge of the smooth blank white mask visible.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "lang",
+     "type": "say",
+     "text": "Mày giấu nó cái gì dưới cây dù đó?",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "25",
+   "inset_portrait": null,
+   "group_with": null
+  }
+ ]
+}

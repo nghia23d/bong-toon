@@ -14,7 +14,8 @@ L=[]
 for c in cs:
     f=B+f'.may-ve/ve-lai/kich-ban/ch{c:02d}.json'; P=doc(f if TR=='chay-truoc-bien' and os.path.exists(f) else D+f'chapters/ch{c:02d}/script.json')['panels']; L.append(f'\n===== CHƯƠNG {c} =====')
     for p in P:
-        L.append(f"\n[{c}:{p['image']}] THẤY: {canh(f'{c}:'+p['image'])}")
+        k=f"{c}:{p['image'] or p['id']}"; x=f"{p.get('shot','')}. {', '.join(ten.get(i['id'],i['id'])+' ('+i.get('expression','')+')' for i in p.get('cast') or [])}. {p.get('action_en','')}. Place: {p.get('background_en','')[:90]}{' (ghép sau khi vẽ: '+p['kim']+')' if p.get('kim') else ''}"   # truyện mới tả cảnh ngay trong script.json
+        L.append(f"\n[{k}] THẤY: {canh(k) if k in T else x}")
         for d in p['dialogue']: w=d.get('who'); L.append(f"  {'(lời dẫn)' if not w else ('(mọi người)' if w=='all' else ten.get(w,w))}{' (nghĩ)' if d.get('type')=='inner' else ''}: {d['text']}")
         for s in p.get('sfx') or []: L.append(f"  (tiếng động) {s['text'] if isinstance(s,dict) else s}")
 truoc='\n'.join(f'Chương {k}: {v}' for k,v in ke.items() if str(k).isdigit() and int(k)<cs[0])
@@ -42,7 +43,7 @@ TRẢ LỜI bằng tiếng Việt, đúng mẫu:
 ĐÃ ĐỌC: chương mấy tới chương mấy
 1) Kể cả truyện trong 10 câu: ai làm gì, vì sao, bí mật là gì, kết ra sao.
 2) LỖ HỔNG LOGIC, nặng trước nhẹ sau: [khung] chuyện gì, mâu thuẫn với [khung] nào (chép câu), vì sao người đọc sẽ hỏi, cách vá NHẸ NHẤT bằng một câu thoại hoặc lời dẫn (viết sẵn câu, ghi đặt ở khung nào). Trước khi ghi một lỗi, tìm lại trong truyện xem đã có câu trả lời chưa; có rồi thì bỏ. Xếp mỗi lỗi một mức: NẶNG (hỏng cú lật hay động cơ), VỪA (người đọc sẽ hỏi), NHẸ (ít ai để ý).
-3) Bảng: luật thế giới (nước rút, giờ giấc, tù và, tim biển), động cơ của từng người, ai biết gì từ lúc nào. Chỗ nào không khớp thì nói.
+3) Bảng: luật thế giới (giờ giấc, ngày tháng, quy tắc riêng của truyện), động cơ của từng người, ai biết gì từ lúc nào. Chỗ nào không khớp thì nói.
 4) ĐIỂM logic (thang 10, lẻ 0,5, thẳng tay): nhân quả / động cơ / thời gian / luật thế giới / TỔNG. Mỗi điểm một câu lý do, và nói rõ thiếu gì thì lên 9.
 """
 r=B+f'tools/ve-anh/out/doc/{TR}-{'logic' if logic else 'chu'}-{cs[0]:02d}-{cs[-1]:02d}.txt'; os.makedirs(os.path.dirname(r),exist_ok=True); open(r,'w').write(o); print(r,len(o),'chữ cái')
