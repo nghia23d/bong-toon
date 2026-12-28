@@ -31,9 +31,11 @@ for (let k = 0; k < ps.length; k += MOI) {
   luoi.push(f);
 }
 // tờ bản mẫu: mọi nhân vật có mặt, mỗi tấm cao 420
-const cast = [...new Set(ps.flatMap((p) => p.cast.map((c) => c.id)))].filter((id) => existsSync(`${RR}characters/${id}/default.png`));
+// chưa có tờ mẫu toàn thân (truyện vẽ máy Mac) thì lấy chân dung
+const mauNv = (id) => ['default', 'portrait'].map((t) => `${RR}characters/${id}/${t}.png`).find((f) => existsSync(f));
+const cast = [...new Set(ps.flatMap((p) => p.cast.map((c) => c.id)))].filter((id) => mauNv(id));
 const vat = [...new Map(ps.flatMap(propsOf).map((v) => [v.id, v])).values()]; // đồ vật xuyên suốt có trong các khung
-const anhMau = [...cast.map((id) => [id, `${RR}characters/${id}/default.png`]), ...vat.filter((v) => !TA && existsSync(`${RR}props/${v.id}.png`)).map((v) => [v.id, `${RR}props/${v.id}.png`]), ...[...new Set(ps.map((p) => !TA && placeOf(p) && placeImg(placeOf(p), p)).filter(Boolean))].map((f) => [f.split('/').pop().replace('.png', ''), `${RR}${f}`])];
+const anhMau = [...cast.map((id) => [id, mauNv(id)]), ...vat.filter((v) => !TA && existsSync(`${RR}props/${v.id}.png`)).map((v) => [v.id, `${RR}props/${v.id}.png`]), ...[...new Set(ps.map((p) => !TA && placeOf(p) && placeImg(placeOf(p), p)).filter(Boolean))].map((f) => [f.split('/').pop().replace('.png', ''), `${RR}${f}`])];
 if (anhMau.length) {
   const tam = await Promise.all(anhMau.map(([, f]) => sharp(f).resize({ height: 420 }).toBuffer({ resolveWithObject: true })));
   let x = 0; const c = tam.map((t) => { const o = { input: t.data, left: x, top: T }; x += t.info.width + 8; return o; });
