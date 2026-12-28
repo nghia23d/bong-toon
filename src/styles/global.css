@@ -306,7 +306,10 @@ html.vt-theme .story-cover{view-transition-name:none}
 /* Thẻ truyện (StoryCard.astro): bìa trong khung viền mực, tên truyện chữ tựa */
 .stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:34px 22px}
 #truyen-khac .stories{grid-template-columns:repeat(4,minmax(0,1fr))}
-/* .ke (trang chủ, Khám phá, tủ truyện): thẻ nằm ngang, bìa bên trái, bên phải có câu giới thiệu để biết truyện kể gì mà khỏi mở */
+/* .to (Khám phá): bìa dọc lớn, 4 cột máy tính, 2 cột điện thoại */
+.stories.to{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:44px 28px}
+.to .story-card-txt em{display:block;margin-bottom:4px}
+/* .ke (trang chủ, tủ truyện): thẻ nằm ngang, bìa bên trái, bên phải có câu giới thiệu để biết truyện kể gì mà khỏi mở */
 .stories.ke{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:30px 32px}
 .story-card{display:grid;gap:12px;text-decoration:none;border-radius:var(--r)}
 .story-card-cover{position:relative;display:block;aspect-ratio:2/3;border:2px solid var(--frame);border-radius:var(--r);overflow:hidden;background:var(--soft);transition:transform var(--t) var(--spring),box-shadow var(--t)}
@@ -738,6 +741,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
   .kp-tools .filter{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:2px 16px 4px;scrollbar-width:none}
   .stories,#truyen-khac .stories{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
   /* số truyện lẻ: thẻ đầu (mới cập nhật nhất) nằm ngang trọn hàng, để cuối danh sách không có thẻ đứng lẻ */
+  .stories.to{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}.to .story-card-txt em{display:none}
   .stories.ke{grid-template-columns:minmax(0,1fr);gap:20px}.ke .story-card{grid-template-columns:112px minmax(0,1fr);gap:16px}
   .story-card-txt strong{font-size:22px}
   .filter::-webkit-scrollbar{display:none}

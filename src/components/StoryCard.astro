@@ -2,12 +2,12 @@
 // Thẻ truyện dùng chung (trang chủ, Khám phá): bìa 2:3 có độ tuổi và tình trạng, tên, thể loại, số chương; trong danh sách .ke thẻ nằm ngang, có thêm câu giới thiệu.
 // Lượt xem / đánh giá chỉ hiện khi bật SITE.api (stats.js điền vào [data-stat]); không bật thì không có số nào.
 import { STORIES, storyUrl } from '../data/index.js';
-const { s, eager = false } = Astro.props;
+const { s, eager = false, sizes = '(max-width:700px) 46vw, 180px' } = Astro.props; // sizes: bìa hiện rộng bao nhiêu, để màn nét lấy bìa lớn
 const n = s.chapters.length, nuoc = new Set(STORIES.map((x) => x.origin)).size > 1 && s.origin; // mọi truyện cùng xuất xứ thì khỏi ghi
 ---
 <a class="story-card" href={storyUrl(s.slug)} data-vt={s.slug} style={/^#[0-9a-f]{6}$/i.test(s.accent || '') ? `--acc:${s.accent}` : undefined}>
   <span class="story-card-cover">
-    {s.coverSm ? <img src={s.coverSm} alt="" width="400" height="600" loading={eager ? 'eager' : 'lazy'} decoding="async" data-vt-cover> : <span class="ph">Bìa đang vẽ</span>}
+    {s.coverSm ? <img src={s.coverSm} srcset={s.coverSm !== s.cover ? `${s.coverSm} 400w, ${s.cover} 800w` : undefined} sizes={sizes} alt="" width="400" height="600" loading={eager ? 'eager' : 'lazy'} decoding="async" data-vt-cover> : <span class="ph">Bìa đang vẽ</span>}
     {s.age && <i>{s.age}</i>}
     {s.status && <b>{s.status}</b>}
   </span>

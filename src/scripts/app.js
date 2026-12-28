@@ -72,7 +72,7 @@ $$('[data-chaps]').forEach((ol) => { const r = R[ol.dataset.chaps]; if (!r) retu
 // Trang chủ: hàng "Đọc tiếp" từ lịch sử đọc trên máy (chỗ đã giữ sẵn nhờ <html data-reads>, xem Base.astro)
 const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 // Đọc tới đâu: đang ở chương 2 thì nói "Đang đọc chương 2/10", không nói "đã đọc 0 chương" (chương chỉ tính là xong khi đọc hết)
-const toi = (s, r) => { const xong = r?.done?.length || 0, ch = r?.ch || 0, het = s.total && xong >= s.total; return { pt: s.total ? Math.round((het ? 1 : Math.max(xong, ch ? ch - .5 : 0) / s.total) * 100) : 0, chu: het ? `Đã đọc hết ${s.total} chương` : ch ? `Đang đọc chương ${ch}/${s.total}` : `Chưa đọc, ${s.total} chương` }; };
+const toi = (s, r) => { const xong = r?.done?.length || 0, ch = r?.ch || 0, het = s.total && xong >= s.total; return { pt: s.total ? Math.round((het ? 1 : Math.max(xong, ch ? ch - .5 : 0) / s.total) * 100) : 0, chu: het ? `Đã đọc hết ${s.total} chương` : ch ? `Đang đọc chương ${ch}/${s.total}` : `Đã lưu, chưa đọc chương nào` }; };
 const thanh = (t) => `<span class="shelf-bar" role="img" aria-label="${t.chu}"><i style="width:${t.pt}%"></i></span>`;
 const dt = $('#doc-tiep');
 if (dt) {
@@ -134,7 +134,7 @@ $$('[data-save]').forEach((b) => { const slug = b.dataset.save, show = (on) => {
 // Trang tủ truyện: truyện đã lưu hoặc đang đọc dở
 const box = $('#shelf');
 if (box) {
-  const S = JSON.parse(box.dataset.stories), saved = shelf(), list = S.filter((s) => saved.includes(s.slug) || R[s.slug]);
+  const S = JSON.parse(box.dataset.stories), saved = shelf(), list = S.filter((s) => saved.includes(s.slug) || R[s.slug]).sort((a, b) => (R[b.slug]?.at || 0) - (R[a.slug]?.at || 0)); // đang đọc đứng trước, mới lưu đứng sau
   box.innerHTML = list.length ? list.map((s) => {
     const r = R[s.slug], t = toi(s, r), cur = r?.ch && s.chaps.find((c) => c.n === r.ch);
     return `<article class="shelf-card">${s.cover ? `<img src="${B + s.cover}" alt="" width="110" height="165" loading="lazy">` : '<span class="ph"></span>'}<div><h2><a href="${B + s.url}" style="text-decoration:none">${esc(s.title)}</a></h2><p>${esc(s.tagline)}</p>
@@ -142,7 +142,7 @@ if (box) {
       <div class="cta">${s.total ? `<a class="btn btn-main" href="${B + (cur ? cur.url : s.chaps[0].url)}">${cur ? `Đọc tiếp chương ${cur.n}` : 'Đọc từ chương 1'}</a>` : `<a class="btn btn-line" href="${B + s.url}">Xem trang truyện</a>`}</div></div></article>`;
   }).join('') : `<p class="prose">Tủ còn trống. Mở một truyện rồi bấm “Lưu vào tủ truyện”, hoặc cứ đọc, web sẽ tự nhớ.</p><div class="cta"><a class="btn btn-main" href="${B}/truyen/">Khám phá truyện</a></div>`;
   const chua = S.filter((s) => s.total && !list.includes(s)); // gợi ý truyện chưa đọc, tủ trống cũng có thứ để bấm
-  if (chua.length) box.insertAdjacentHTML('afterend', `<h2 class="tu-chua">Chưa đọc</h2><ul class="stories ke">${chua.slice(0, 6).map((s) => `<li><a class="story-card" href="${B + s.url}"><span class="story-card-cover">${s.cover ? `<img src="${B + s.cover}" alt="" width="400" height="600" loading="lazy">` : ''}</span><span class="story-card-txt"><strong>${esc(s.title)}</strong><em>${esc(s.tagline)}</em><small>${s.total} chương</small></span></a></li>`).join('')}</ul>`);
+  if (chua.length) box.insertAdjacentHTML('afterend', `<h2 class="tu-chua">Truyện khác để đọc</h2><ul class="stories ke">${chua.slice(0, 6).map((s) => `<li><a class="story-card" href="${B + s.url}"><span class="story-card-cover">${s.cover ? `<img src="${B + s.cover}" alt="" width="400" height="600" loading="lazy">` : ''}</span><span class="story-card-txt"><strong>${esc(s.title)}</strong><em>${esc(s.tagline)}</em><small>${s.total} chương</small></span></a></li>`).join('')}</ul>`);
 }
 
 // Có bản mới: so mã bản dựng của trang với /version.json khi mở trang, khi quay lại tab và mỗi 5 phút.
