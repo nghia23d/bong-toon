@@ -65,7 +65,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Tui bị chém mà cậu đau. Từ giờ tui không mượn bóng ai nữa.",
+     "text": "Tui bị chém mà cậu đau. Từ giờ tui không mượn bóng cậu nữa.",
      "x": 50.0,
      "y": 62.0
     }
@@ -376,9 +376,9 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "hac",
-     "type": "say",
-     "text": "Mẹ. Đây là Mun. Nó… bạn con.",
+     "who": "",
+     "type": "narr",
+     "text": "Tối đó, Hạc dẫn Mun vô phòng mẹ.",
      "x": 28.0,
      "y": 4.0
     }
@@ -403,11 +403,19 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "hac",
+     "type": "say",
+     "text": "Mẹ. Đây là Mun. Nó… bạn con.",
+     "x": 50,
+     "y": 8,
+     "off": true
+    },
+    {
      "who": "",
      "type": "narr",
      "text": "Mẹ Hạc — mất bóng đã tám năm",
-     "x": 50.0,
-     "y": 98.0
+     "x": 50,
+     "y": 98
     }
    ],
    "sfx": [],
@@ -415,8 +423,7 @@
    "reuse": null,
    "image": "08b",
    "inset_portrait": null,
-   "group_with": null,
-   "dat": 1
+   "group_with": null
   },
   {
    "id": "ch05-p09",
@@ -534,14 +541,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, day, blurry village alley background. The boy: {mun.nua}, frozen, forced smile, one eyebrow twitching.",
+   "action_en": "1boy, solo, upper body, day, blurry village alley background. The boy: {mun.nua}, hurt look in his eyes, raised worried eyebrows, trying to smile, wavy trembling mouth, one big sweatdrop, one hand scratching his cheek.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "mun",
      "type": "say",
-     "text": "Nói bậy. Tui bị bỏ rơi mà. Có biết cha là ai đâu.",
+     "text": "Nói bậy. Tui bị bỏ rơi, làm gì có cha.",
      "x": 50.0,
      "y": 88.0
     }
@@ -894,14 +901,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, lying on the ground, unconscious, from above, full body, sunset, orange light, wide empty courtyard with large flat square beige stone tiles, detailed background. The man: {du.ca}, eyes closed, lying on his back, one arm stretched out, black shoes, a {@du} lies open next to him.",
+   "action_en": "1boy, solo, kneeling on the ground, sitting on his heels, slumped forward, head down, eyes closed, unconscious, from front, from above, full body, sunset, strong backlight, orange sky, wide empty courtyard with flat beige stone tiles, detailed background. The man: {du.ca}. His one long dark human-shaped shadow stretches on the ground from his knees toward the viewer.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Không còn dù che nữa. Dưới chân thầy, cái bóng chỉ còn một mẩu.",
+     "text": "Chiều xuống, bóng ai cũng dài cả sân. Bóng thầy chỉ còn một mẩu.",
      "x": 50.0,
      "y": 4.5
     }
