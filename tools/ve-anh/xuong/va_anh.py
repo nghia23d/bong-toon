@@ -82,6 +82,24 @@ def catbong(a,ps,p,q,phia=1,nguong=300,rim=(66,112,206),r=45):
     H,W=a.shape[:2]; yy,xx=np.mgrid[0:H,0:W]; d=((q[0]-p[0])*(yy-p[1])-(q[1]-p[1])*(xx-p[0]))/np.hypot(q[0]-p[0],q[1]-p[1])*phia; z=vung((H,W),ps); bo=(z>0)&(d>0); o,toi=_nen_sang(a,z,nguong,r)
     m=((cv2.dilate((toi&bo).astype(np.uint8),np.ones((13,13),np.uint8))>0)&bo).astype(np.float32); f=_tron(a,o,cv2.GaussianBlur(m,(0,0),.8)*(d>-.5)).astype(np.float32)
     k=np.clip(1-np.abs(d-1.2)/1.6,0,1)*(cv2.erode(cv2.dilate(toi.astype(np.uint8),np.ones((5,5),np.uint8)),np.ones((7,7),np.uint8))>0)*.85; return _tron(f,np.array(rim,np.float32),k.astype(np.float32))
+def da_toi(a,ps,chua,F,lo=22,amin=1.5):
+    """Da nằm trong bóng xanh, cảnh đêm (màu nhạt, ngả tím): nâng đều theo độ sáng nên không loang như da_deu(). F: màu da sáng muốn có (B,G,R), mặt (174,188,222), tay (162,176,212), cổ (134,150,190); chua: tròng mắt, miệng, lần sát viền kẻo ra quầng."""
+    z=vung(a.shape[:2],ps)
+    for p in chua: cv2.fillPoly(z,[np.int32(p)],0)
+    L=lab(a); l=L[...,0]; A=cv2.GaussianBlur(L[...,1],(0,0),1.6); k=(z>0)&(l>lo+8)&(A>amin); n,c=np.histogram(l[k],30); i=int(n.argmax()); S=np.median(a[k&(np.abs(l-(c[i]+c[i+1])/2)<3)].reshape(-1,3),0); F=np.array(F,np.float32)
+    w=z*np.clip((l-lo)/9,0,1)*np.clip((A-amin)/2.5,0,1); return _tron(a,np.minimum(a*(F/np.maximum(S,1)),np.maximum(F*1.12,a).clip(0,250)),cv2.GaussianBlur(w.astype(np.float32),(0,0),.8))
+def tach(a,trong,ngoai,lan=6):
+    """Mặt nạ một người hay một vật: chắc là vật trong các đa giác `trong`, chắc là nền ở ngoài các đa giác `ngoai`, khoảng giữa máy tự đoán. Dùng để thay nền hay lấy tượng, đồ vật sang khung khác."""
+    g=np.full(a.shape[:2],cv2.GC_BGD,np.uint8); g[vung(a.shape[:2],ngoai)>0]=cv2.GC_PR_FGD; g[vung(a.shape[:2],trong)>0]=cv2.GC_FGD; cv2.grabCut(a,g,None,np.zeros((1,65)),np.zeros((1,65)),lan,cv2.GC_INIT_WITH_MASK); m=((g==1)|(g==3)).astype(np.uint8); _,lb,st,_=cv2.connectedComponentsWithStats(m); return cv2.morphologyEx((lb==1+int(np.argmax(st[1:,4]))).astype(np.uint8),cv2.MORPH_CLOSE,np.ones((5,5),np.uint8))
+def van(src,dung,s=14):
+    """Lấy riêng vân (nét cọ, đường gạch) của một mảng sàn, tường, bỏ màu nền: cộng vào nền đoán bằng dien() là vá được mảng lớn mà không lộ. dung: chỗ nào của src là sàn thật; lấy vân ở chỗ khác bằng cv2.remap."""
+    d=dung.astype(np.float32); B=lambda x,r:cv2.GaussianBlur(x,(0,0),r); return (src-B(src*d[...,None],s)/np.maximum(B(d,s),1e-3)[...,None])*B(cv2.erode(dung.astype(np.uint8),np.ones((9,9),np.uint8)).astype(np.float32),2)[...,None]
+def khan(t,tren,duoi,nep,do,che=1,day=2.6,mep=(16,12,18)):
+    """Khăn quấn cổ. t=To(...); tren, duoi: mép trên, mép dưới đi từ trái qua phải; nep: [(điểm…),bề rộng] các nếp gấp; do: màu vải; che: 1 trừ mặt nạ của tóc, tay nằm trước khăn."""
+    do=np.array(do,np.float32); tr,dg=tron(tren),tron(duoi); W=t.da(np.vstack([tr,dg[::-1]]))*che; t.mau(W,do); u=np.linspace(0,1,60); T,D=[np.stack([np.interp(u,np.linspace(0,1,len(q)),q[:,k]) for k in (0,1)],1) for q in (tr,dg)]; f=lambda q:T*(1-q)+D*q
+    t.mau(W*t.mem(t.da(np.vstack([f(.62),D[::-1]])),1.6)*.85,do*.66); t.mau(W*t.mem(t.da(np.vstack([T,f(.10)[::-1]])),1.2)*.8,do*.62); t.mau(W*t.mem(t.da(np.vstack([f(.22)[6:-8],f(.38)[6:-8][::-1]])),1.6)*.55,np.minimum(do*1.28+6,255))
+    for q,r in nep: t.mau(t.net(tron(q),.6,giua=r)*W,mep)
+    t.mau(t.net(np.vstack([tr,dg[::-1],tr[:1]]),day)*che,mep)
 def bang(t,L_,R_,ys,h,nghieng,cong=10,chua=None,bong=None,net=(18,16,20)):
     """Băng vải quấn quanh tay, chân. t=To(...); L_, R_: mép trái, phải của tay theo y; ys: các vòng; nghieng: mép phải cao hơn mép trái; chua: mặt nạ 0..1 chỗ được vẽ (trừ bàn tay che trước)."""
     G=1 if chua is None else chua
@@ -95,4 +113,4 @@ def bang(t,L_,R_,ys,h,nghieng,cong=10,chua=None,bong=None,net=(18,16,20)):
 if __name__=='__main__':   # tự kiểm: nền gạch có bóng, xoá xong phải sáng lại mà đường gạch còn
     a=np.full((200,200,3),(100,150,200),np.uint8); a[::40]=(40,60,90); b=a.copy(); b[60:140,60:140]=(b[60:140,60:140]*.4).astype(np.uint8); c=xoabong(b,[[(54,54),(146,54),(146,146),(54,146)]],([0,200],[(100,150,200)]*2),r=31)
     e2=xoabong(b,[[(54,54),(146,54),(146,146),(54,146)]],r=31); assert abs(e2[100,100].astype(int)-a[100,100]).max()<14 and e2[80,100].sum()<e2[100,100].sum()*.85,(e2[100,100],e2[80,100]); e3=catbong(b,[[(50,50),(150,50),(150,150),(50,150)]],(50,100),(150,100)); assert e3[130,100].sum()>380 and e3[70,100].sum()<220,(e3[130,100],e3[70,100])
-    assert abs(c[100,100].astype(int)-a[100,100]).max()<12 and c[80,100].sum()<c[100,100].sum()*.7,(c[100,100],c[80,100]); e=np.full((60,60,3),235,np.uint8); cv2.circle(e,(30,30),12,(40,60,110),-1); cv2.circle(e,(30,30),4,(8,8,8),-1); g=mat_mau(e,30,30,12,12); assert int(g[30,22,2])-int(g[30,22,0])>90 and g[30,30].max()<30,(g[30,22],g[30,30]); print('✓ va_anh')
+    assert abs(c[100,100].astype(int)-a[100,100]).max()<12 and c[80,100].sum()<c[100,100].sum()*.7,(c[100,100],c[80,100]); e=np.full((60,60,3),235,np.uint8); cv2.circle(e,(30,30),12,(40,60,110),-1); cv2.circle(e,(30,30),4,(8,8,8),-1); g=mat_mau(e,30,30,12,12); assert int(g[30,22,2])-int(g[30,22,0])>90 and g[30,30].max()<30,(g[30,22],g[30,30]); q=np.full((80,80,3),(60,48,52),np.uint8); q[20:60,20:60]=(96,92,128); q=da_toi(q,[[(10,10),(70,10),(70,70),(10,70)]],[],(174,188,222)); assert q[40,40].sum()>520 and q[14,14].sum()<200,(q[40,40],q[14,14]); w_=np.full((90,90,3),(200,190,180),np.uint8); cv2.circle(w_,(45,45),20,(40,30,120),-1); m_=tach(w_,[[(38,38),(52,38),(52,52),(38,52)]],[[(18,18),(72,18),(72,72),(18,72)]]); assert m_[45,60] and not m_[20,20]; print('✓ va_anh')

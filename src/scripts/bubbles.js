@@ -10,9 +10,9 @@ function fix(cap) {
   bs.forEach((el) => { el.style.marginTop = el.style.marginLeft = el.style.width = ''; el.style.removeProperty('--tx'); el.style.removeProperty('--ty'); });
   // chữ xuống dòng thì hộp giữ nguyên bề rộng tối đa, hai bên trống hoác: thu hộp vừa dòng dài nhất
   for (const el of bs) {
-    const r = document.createRange(); r.selectNodeContents(el); const ls = [...r.getClientRects()].filter((x) => x.width > 1);
+    const r = document.createRange(); const ls = [...el.childNodes].flatMap((n) => { r.selectNodeContents(n); return [...r.getClientRects()]; }).filter((x) => x.width > 1); // đo từng mẩu chữ: tên người nói là khối rộng bằng cả hộp, đo gộp thì hộp không bao giờ thu lại
     if (new Set(ls.map((x) => Math.round(x.top))).size < 2) continue;
-    const cs = getComputedStyle(el), tx = el.querySelector('b,span') ? 0 : Math.max(...ls.map((x) => x.right)) - Math.min(...ls.map((x) => x.left));
+    const cs = getComputedStyle(el), tx = el.querySelector('b:not(.bb-ten),span') ? 0 : Math.max(...ls.map((x) => x.right)) - Math.min(...ls.map((x) => x.left));
     if (tx) el.style.width = Math.ceil(tx + parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight) + parseFloat(cs.borderLeftWidth) + parseFloat(cs.borderRightWidth)) + 1 + 'px';
   }
   const H = cap.getBoundingClientRect(), placed = [], E = 6;

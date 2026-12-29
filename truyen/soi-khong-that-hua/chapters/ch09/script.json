@@ -225,7 +225,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Ông ấy kẹt trong băng, có đáp lời cậu được đâu.",
+     "text": "Cậu có hứa gì thì ông ấy cũng đâu đáp được.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -246,7 +246,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, dynamic, night, dark blue sky, snowy ridge. One giant white shaggy snow boar with huge ice tusks jumps over a snowy ridge under the moon, a small sled tied on its back.",
+   "action_en": "no humans, dynamic, night, dark blue sky, snowy ridge. One giant white shaggy snow boar with huge ice tusks jumps over a snowy ridge under the moon, a small sled with one purple cloth bundle tied on its back.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -613,26 +613,26 @@
    "shot": "",
    "cast": [
     {
-     "id": "khe",
+     "id": "ruoi",
      "version": "default",
      "position": "fg",
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, night, dark blue sky. The man: {khe.nua}, turning his head and looking down to the side, then suddenly his smile is gone, golden eyes wide open.",
+   "action_en": "1boy, solo, from above, upper body, night, dark blue sky, pale blue glow, snowy cliff edge, dark abyss below. The boy: {ruoi.kn}, climbing over the edge of a cliff, one elbow and one grey stone hand on the snow, looking up, gritted teeth, fierce grin.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Khế nhìn xuống vách đá.",
+     "who": "ruoi",
+     "type": "shout",
+     "text": "Tới rồi nè!",
      "x": 50,
-     "y": 2
+     "y": 8
     }
    ],
    "sfx": [],
-   "gap_after": "long",
+   "gap_after": "mid",
    "reuse": null,
    "image": "18",
    "inset_portrait": null,
@@ -640,6 +640,39 @@
   },
   {
    "id": "ch09-p19",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "khe",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, close-up, night, dark blue sky. The man: {khe.nua}, pulling small yellow paper charms off his face with one hand, looking down to the side, his smile is gone, golden eyes wide open.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khế gỡ bùa ra, nhìn xuống vách đá.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "19",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch09-p20",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -656,17 +689,25 @@
      "x": 50,
      "y": 8,
      "off": true
+    },
+    {
+     "who": "khe",
+     "type": "inner",
+     "text": "Nó đủ cao rồi. Ông ta có lùi cũng đâu gãy lời nữa.",
+     "x": 50,
+     "y": 92,
+     "off": true
     }
    ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "19",
+   "image": "20",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p20",
+   "id": "ch09-p21",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -695,7 +736,7 @@
     {
      "who": "mo",
      "type": "inner",
-     "text": "Khế hết cười rồi. Chả vừa thấy cái gì?",
+     "text": "Khế hết cười rồi. Lão vừa thấy gì vậy?",
      "x": 50,
      "y": 92
     }
@@ -703,12 +744,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "20",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p21",
+   "id": "ch09-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -736,12 +777,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "21",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p22",
+   "id": "ch09-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -778,12 +819,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "22",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p23",
+   "id": "ch09-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -803,7 +844,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Ở quán trọ, ông cho tui hỏi một câu. Ông nói hết, không thiếu chữ nào.",
+     "text": "Ở quán trọ, ông hứa trả lời tui một câu, nói cho hết, không thiếu chữ nào.",
      "x": 50,
      "y": 8
     },
@@ -818,12 +859,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "23",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p24",
+   "id": "ch09-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -853,12 +894,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "24",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p25",
+   "id": "ch09-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -895,12 +936,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "25",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p26",
+   "id": "ch09-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -929,12 +970,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "26",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p27",
+   "id": "ch09-p28",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -962,12 +1003,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "27",
+   "image": "28",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p28",
+   "id": "ch09-p29",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1002,12 +1043,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "28",
+   "image": "29",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p29",
+   "id": "ch09-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1020,12 +1061,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "29",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p30",
+   "id": "ch09-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1060,12 +1101,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "30",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p31",
+   "id": "ch09-p32",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1106,12 +1147,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "31",
+   "image": "32",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p32",
+   "id": "ch09-p33",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1137,12 +1178,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "32",
+   "image": "33",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p33",
+   "id": "ch09-p34",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1177,12 +1218,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "33",
+   "image": "34",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p34",
+   "id": "ch09-p35",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1203,12 +1244,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "34",
+   "image": "35",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p35",
+   "id": "ch09-p36",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1242,12 +1283,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "35",
+   "image": "36",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch09-p36",
+   "id": "ch09-p37",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1276,7 +1317,7 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "36",
+   "image": "37",
    "inset_portrait": null,
    "group_with": null
   }

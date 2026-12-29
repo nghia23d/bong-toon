@@ -1,7 +1,7 @@
 {
  "n": 6,
  "title": "Hai khuôn mặt",
- "hook": "Mười sáu năm Mun đi tìm cái bóng. Hoá ra nó chính là cái bóng.",
+ "hook": "Mười sáu năm Mun mong có một cái bóng. Hoá ra nó chính là cái bóng.",
  "panels": [
   {
    "id": "ch06-p01",
@@ -17,7 +17,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, lying on back, upper body, indoors, night, dark interior, {@nha}. The man: {du.nua}, unconscious, eyes closed, pale, lying on a straw mat under a grey blanket, {@dendau} on the floor beside him.",
+   "action_en": "1boy, solo, sleeping, closed eyes, lying on his back, upper body, from above, indoors, night, dark interior, {@nha}. The man: {du.nua}, unconscious, both eyes closed, pale, long brown hair spread on a small straw pillow, a grey blanket up to his chest, {@dendau} on the floor beside him.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -25,8 +25,8 @@
      "who": "",
      "type": "narr",
      "text": "Đêm. Còn hai ngày nữa là Ngày Trời Tắt.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 3.0
     }
    ],
    "sfx": [],
@@ -34,7 +34,8 @@
    "reuse": null,
    "image": "01",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p01b",
@@ -58,8 +59,8 @@
      "who": "mun",
      "type": "say",
      "text": "Trưởng làng, ai cắt bóng thầy con? Ông biết mà, đúng không?",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 91.0
     }
    ],
    "sfx": [],
@@ -67,7 +68,8 @@
    "reuse": null,
    "image": "01b",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p02",
@@ -91,22 +93,22 @@
      "who": "truong",
      "type": "say",
      "text": "Không ai cắt đâu. Thầy cậu tự cắt đó.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 56.0
     },
     {
      "who": "truong",
      "type": "say",
      "text": "Mỗi rằm một miếng, cho cậu.",
-     "x": 50,
-     "y": 18
+     "x": 50.0,
+     "y": 71.0
     },
     {
      "who": "truong",
      "type": "say",
      "text": "Ta thấy một lần. Thầy cậu bắt ta thề không nói.",
-     "x": 50,
-     "y": 90
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -114,7 +116,8 @@
    "reuse": null,
    "image": "02",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p03",
@@ -138,8 +141,8 @@
      "who": "mun",
      "type": "say",
      "text": "Cho con? Để làm gì?",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -147,7 +150,8 @@
    "reuse": null,
    "image": "03",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p04",
@@ -163,7 +167,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, indoors, night, dark background, dim warm lamp light. The older man: {truong.nua}, turning his eyes away, frowning.",
+   "action_en": "1boy, solo, upper body, from side, profile, sitting, indoors, night, dark wooden room, one warm paper lamp behind him, dim warm light on his cheek. The older man: {truong.nua}, turning his face away, eyes lowered, worried frown, thin lips pressed together, wrinkles at the corner of his eye.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -171,15 +175,15 @@
      "who": "truong",
      "type": "say",
      "text": "Để cậu sống. Còn cậu là cái gì, ta cũng không biết.",
-     "x": 50,
-     "y": 8
+     "x": 42.0,
+     "y": 74.0
     },
     {
      "who": "truong",
      "type": "say",
-     "text": "Bóng thầy cậu còn có một mẩu, vậy mà bữa đó vẫn xông ra che hai đứa. Nên mới gục.",
-     "x": 50,
-     "y": 88
+     "text": "Bóng thầy còn một mẩu, vậy mà đêm gã đó tới vẫn đem ra che hai đứa. Nên mới gục.",
+     "x": 42.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -187,7 +191,8 @@
    "reuse": null,
    "image": "04",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p04b",
@@ -211,15 +216,15 @@
      "who": "truong",
      "type": "say",
      "text": "Ta đi kêu thầy thuốc.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 5.0
     },
     {
      "who": "truong",
      "type": "say",
      "text": "Cậu còn ở đây thì rằm nào thầy cậu cũng cắt.",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -227,7 +232,8 @@
    "reuse": null,
    "image": "04b",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p05",
@@ -243,16 +249,16 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, child, sepia, memory, faded colors, indoors, night. A small child: {mun-be}, {mun.be}, sleeping on a straw mat, smiling. A man's hand in a sage green sleeve lays a small piece of black shadow like a blanket over the child.",
+   "action_en": "1boy, solo, child, sepia, memory, faded colors, indoors, night. A small child: {mun-be}, old plain grey cotton robe, fast asleep, both eyes closed, lying on his side on a straw mat, smiling in his sleep. A man's hand in a wide sage green sleeve lays one soft black shadow like a thin blanket over the child.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "mun",
      "type": "inner",
-     "text": "Mỗi rằm mình ngủ ngon lắm. Mình cứ tưởng tại trăng rằm.",
-     "x": 50,
-     "y": 8
+     "text": "Hồi nhỏ, rằm nào mình cũng ngủ ngon lắm. Cứ tưởng tại trăng rằm.",
+     "x": 50.0,
+     "y": 6.0
     }
    ],
    "sfx": [],
@@ -260,7 +266,8 @@
    "reuse": null,
    "image": "05",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p06",
@@ -282,7 +289,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, wide shot, from above, sitting small in the corner of a big dark room, full body, indoors, night, {@nha}. The boy: {mun.denca}, sitting on the floor hugging his knees, crying silently, {@coc} leaning on his foot, {@dendau} beside him. A man sleeps on a straw mat under a grey blanket next to him.",
+   "action_en": "1boy, solo, wide shot, from above, sitting small in the corner of a big dark room, full body, indoors, night, {@nha}. The boy: {mun.denca}, sitting on the floor hugging his knees, crying silently, {@coc} leaning on his foot, {@dendau} beside him. Behind him a man with long dark brown hair sleeps on a straw mat, covered with a grey blanket.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -290,8 +297,8 @@
      "who": "mun",
      "type": "inner",
      "text": "Mười sáu năm. Mình sống bằng bóng của thầy.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 6.0
     }
    ],
    "sfx": [],
@@ -299,7 +306,8 @@
    "reuse": null,
    "image": "06",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p07",
@@ -316,8 +324,8 @@
      "who": "",
      "type": "narr",
      "text": "Áo đỏ thầy may. Thầy nói mặc màu này cho dễ thấy. Mun xếp lại, để cạnh thầy.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 4.0
     }
    ],
    "sfx": [],
@@ -325,7 +333,8 @@
    "reuse": null,
    "image": "07",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p08",
@@ -341,16 +350,16 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, kneeling, upper body, from front, indoors, night, dark interior, soft warm light on his face. The boy: {mun.den}, setting {@dendau} down on the floor with both hands, tears on his cheeks, sad gentle eyes, closed mouth.",
+   "action_en": "1boy, solo, kneeling, upper body, from front, indoors, night, dark interior, soft warm light on his face. The boy: {mun.den}, holding {@dendau} carefully with both hands in front of his chest, looking down at the little flame, tears on his cheeks, sad gentle eyes, closed mouth.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "mun",
      "type": "inner",
-     "text": "Thầy dặn đừng tắt đèn. Con đi, đèn con để lại cho thầy.",
-     "x": 50,
-     "y": 8
+     "text": "Thầy dặn đừng tắt đèn. Con đi rồi, đèn để lại cho thầy nghen.",
+     "x": 50.0,
+     "y": 53.5
     }
    ],
    "sfx": [],
@@ -358,7 +367,8 @@
    "reuse": null,
    "image": "08",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p08b",
@@ -381,16 +391,16 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Con đi rồi, rằm này thầy khỏi cắt nữa.",
-     "x": 50,
-     "y": 8
+     "text": "Con đi thì rằm này thầy khỏi cắt nữa.",
+     "x": 34.0,
+     "y": 7.0
     },
     {
      "who": "mun",
      "type": "inner",
-     "text": "Hai ngày nữa cả làng gọi tên mình. Lỡ gọi mà bóng không ra, thầy lại cắt nữa thì sao.",
-     "x": 50,
-     "y": 88
+     "text": "Hai ngày nữa làng gọi tên mình, mà chắc gì bóng nở. Ở lại, thầy còn cắt. Thôi, mình đi.",
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -398,7 +408,8 @@
    "reuse": null,
    "image": "08b",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p09",
@@ -427,16 +438,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bác gác cổng mất bóng rồi, đêm nay chưa ai thay. Mun tự mở cổng, rồi kéo sập lại.",
-     "x": 50,
-     "y": 2
+     "text": "Bác gác cổng mất bóng rồi, đêm nay chưa ai thay. Mun tự mở cổng. Cổng sập lại sau lưng.",
+     "x": 50.0,
+     "y": 3.0
     },
     {
      "who": "mun",
      "type": "say",
-     "text": "Ra rồi là hết đường vô đó, Cộc. Đêm, làng này không mở cổng cho ai đâu.",
-     "x": 50,
-     "y": 88
+     "text": "Ra rồi là hết đường về nghen, Cộc. Ban đêm, làng này không mở cổng cho ai đâu.",
+     "x": 40.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -444,7 +455,8 @@
    "reuse": null,
    "image": "09",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p09b",
@@ -467,7 +479,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Mình đi tìm hắn. Đòi bóng lại cho bác gác cổng, cho mẹ Hạc.",
+     "text": "Mình đi tìm gã mặt nạ. Đòi bóng lại cho bác gác cổng, cho mẹ Hạc.",
      "x": 50,
      "y": 8
     },
@@ -484,7 +496,8 @@
    "reuse": null,
    "image": "09b",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p10",
@@ -507,7 +520,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Áo thầy may giữ hơi người. Cởi ra rồi, bóng hoang tưởng Mun cùng loài với tụi nó.",
+     "text": "Cởi áo đỏ rồi, Mun đen thui trong tối. Tụi bóng hoang ngỡ nó cũng là bóng.",
      "x": 50,
      "y": 2
     },
@@ -524,25 +537,8 @@
    "reuse": null,
    "image": "10",
    "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch06-p11",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [],
-   "action_en": "1boy, solo, very wide shot, night, dark background, {@rung}. Far away between the trees one tiny man with long white hair in a long black robe sits on a fallen tree trunk next to {@den}, blank white mask, pale white light around him.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [],
-   "sfx": [],
-   "gap_after": "short",
-   "reuse": null,
-   "image": "11",
-   "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p12",
@@ -566,8 +562,8 @@
      "who": "lang",
      "type": "say",
      "text": "Tới rồi hả. Từ bữa thấy mặt mày, tao ngồi đây đợi miết.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 6.0
     }
    ],
    "sfx": [],
@@ -575,7 +571,8 @@
    "reuse": null,
    "image": "12",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p13",
@@ -598,7 +595,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cộc quay đầu, chạy thẳng về làng kêu người.",
+     "text": "Thấy gã, Cộc hoảng, chạy về làng kêu người. Nó nhỏ xíu, chui khe cổng là lọt.",
      "x": 50,
      "y": 2
     }
@@ -608,7 +605,8 @@
    "reuse": null,
    "image": "13",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p14",
@@ -624,7 +622,7 @@
      "expression": ""
     }
    ],
-   "action_en": "2boys, wide shot, from behind, full body, night, dark background, {@rung}. In the foreground a slim teenage boy seen from behind, messy short black hair, plain black shirt with long sleeves, loose dark grey trousers, both fists clenched, legs apart. In front of him the white-haired man: {lang.ca}, blank white mask on his face, sitting on a fallen tree trunk, {@den} beside him, pale light.",
+   "action_en": "2boys, wide shot, from behind, full body, night, dark background, {@rung}. In the foreground a slim teenage boy seen from behind, messy short black hair, plain black shirt with long sleeves, dark cloth sash belt tied around his waist, very loose baggy dark grey trousers gathered below the knees, white cloth wraps around shins, flat black cotton shoes, both fists clenched, legs apart. In front of him the white-haired man: {lang.ca}, blank white mask on his face, sitting on a fallen tree trunk, {@den} beside him, pale light.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -632,8 +630,8 @@
      "who": "mun",
      "type": "say",
      "text": "Trả bóng cho người ta đi. Rồi ông muốn đánh tui cũng được.",
-     "x": 50,
-     "y": 8
+     "x": 28.0,
+     "y": 7.0
     }
    ],
    "sfx": [],
@@ -641,7 +639,8 @@
    "reuse": null,
    "image": "14",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p15",
@@ -665,15 +664,15 @@
      "who": "lang",
      "type": "say",
      "text": "Trong này có bà mẹ thương con. Có ông già nhớ quê.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 5.0
     },
     {
      "who": "lang",
      "type": "say",
-     "text": "Xài bóng người ta, tao mới biết buồn vui. Vài bữa bóng nguội, lại phải kiếm cái khác.",
-     "x": 50,
-     "y": 88
+     "text": "Xài bóng người ta, tao mới biết buồn vui. Vài bữa nó nguội, tao cất vô đèn, kiếm cái khác.",
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -681,7 +680,14 @@
    "reuse": null,
    "image": "15",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1,
+   "ne": [
+    8,
+    72,
+    84,
+    28
+   ]
   },
   {
    "id": "ch06-p16",
@@ -705,15 +711,15 @@
      "who": "mun",
      "type": "say",
      "text": "Bà mẹ đó… là mẹ Hạc phải không?",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 6.0
     },
     {
      "who": "mun",
      "type": "say",
      "text": "Bóng của ông đâu, sao phải đi lấy của người ta?",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -721,7 +727,8 @@
    "reuse": null,
    "image": "16",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p17",
@@ -744,7 +751,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hắn đứng dậy. Đèn để ngay sau lưng, mà dưới chân hắn không có cái bóng nào.",
+     "text": "Hắn đứng dậy. Đèn sáng ngay bên chân, vậy mà hắn không có cái bóng nào.",
      "x": 50,
      "y": 2
     }
@@ -754,7 +761,8 @@
    "reuse": null,
    "image": "17",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p18",
@@ -770,7 +778,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, night, dark background, pale light. The white-haired man: {lang.nua}, black gloved fingers on the edge of the smooth blank white mask, starting to lift it.",
+   "action_en": "1boy, solo, removing mask, upper body, from front, night, dark background, pale light. The white-haired man: very long straight white hair, long black high-collar robe, one black gloved hand lifts his oval blank white mask up to his forehead, only his chin and his closed mouth can be seen under the lifted mask, his eyes are still hidden behind the mask.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -778,8 +786,8 @@
      "who": "lang",
      "type": "say",
      "text": "Mày hỏi bóng tao đâu hả? Nhìn đi.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 91.0
     }
    ],
    "sfx": [],
@@ -787,7 +795,8 @@
    "reuse": null,
    "image": "18",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p19",
@@ -803,7 +812,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, portrait, close-up, night, dark background, soft even light on face. The white-haired man: {lang-mat}, {lang.nua}, looking straight at the viewer, holding a smooth blank white mask beside his cheek.",
+   "action_en": "1boy, solo, portrait, close-up, night, dark background, soft even light on face. The white-haired man: {lang-mat}, long black high-collar robe, looking straight at the viewer, his whole face is visible, holding a smooth blank white mask low in front of his chest with one black gloved hand.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -812,7 +821,8 @@
    "reuse": null,
    "image": "19",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p20",
@@ -834,7 +844,7 @@
      "expression": ""
     }
    ],
-   "action_en": "2boys, face to face, profile, from side, close-up, symmetrical, night, dark background, pale light. On the left the boy: {mun.den}, looking up. On the right the white-haired man: {lang-mat}, {lang.nua}, looking down at the boy. The same face, the same nose, the same eyebrows.",
+   "action_en": "2boys, face to face, profile, from side, close-up, symmetrical, night, dark background, pale light. On the left the boy: {mun.den}, looking up. On the right the white-haired man: {lang-mat}, long black high-collar robe, looking down at the boy. The same face, the same nose, the same eyebrows.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -842,8 +852,8 @@
      "who": "mun",
      "type": "inner",
      "text": "Mặt của mình.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 6.0
     }
    ],
    "sfx": [],
@@ -851,7 +861,8 @@
    "reuse": null,
    "image": "20",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p21",
@@ -874,9 +885,9 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Thầy nói tui không phải con ông… Vậy sao mặt mình y chang nhau?",
-     "x": 50,
-     "y": 8
+     "text": "Thầy nói tui không phải con ông… Vậy sao mặt tui với ông y chang?",
+     "x": 50.0,
+     "y": 88.0
     }
    ],
    "sfx": [],
@@ -884,7 +895,8 @@
    "reuse": null,
    "image": "21",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p22",
@@ -900,7 +912,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, night, dark background. The white-haired man: {lang-mat}, {lang.nua}, calm, empty eyes.",
+   "action_en": "1boy, solo, close-up, night, dark background. The white-haired man: {lang-mat}, long black high-collar robe, calm, empty eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -908,8 +920,15 @@
      "who": "lang",
      "type": "say",
      "text": "Thầy mày nói đúng đó. Tao không có con.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 75.0
+    },
+    {
+     "who": "lang",
+     "type": "say",
+     "text": "Mày là cái bóng của tao.",
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -917,7 +936,8 @@
    "reuse": null,
    "image": "22",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch06-p23",
@@ -938,11 +958,11 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "lang",
-     "type": "say",
-     "text": "Mày là cái bóng của tao.",
-     "x": 50,
-     "y": 8,
+     "who": "",
+     "type": "narr",
+     "text": "Đèn rọi sáng đất. Dưới chân Mun cũng không có bóng.",
+     "x": 50.0,
+     "y": 4.0,
      "off": true
     }
    ],
@@ -951,7 +971,8 @@
    "reuse": null,
    "image": "23",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   }
  ]
 }

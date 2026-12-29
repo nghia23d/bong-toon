@@ -14,7 +14,11 @@ def loi(c,k,t):
     if re.search(r'indoors|cave|cavern|interior|inside|flat light green|shed\b|kitchen|lamp room|stone tower',dau): net=W['trong']
     elif re.search(r'\bnight\b|\bdark\b|starry',dau) and not re.search(r'sepia|memory|\bday\b|morning|noon|sunset|sunlight|(golden|orange|blue|bright) sky',dau): net=W['dem']   # "mái ngói dark" giữa ban ngày không phải cảnh đêm
     else: net=W['dau']
-    return ', '.join(x for x in net.split(', ') if x not in bo)+', '+mo(t,W,BI)
+    if re.search(r'no humans|very wide shot|tiny figures|silhouettes?\b',dau): bo|={x for x in net.split(', ') if re.search(r'\b(eyes|face|skin|blush|eyelashes)\b',x)}   # còn sót một thẻ mắt là hồ nước, con cá mọc mặt người (Sói 3:01, 3:08, 3:22)
+    r=mo(t,W,BI); mot=not re.search(r'2boys|2girls|1girl, 1boy|1boy, 1girl|multiple|crowd',dau)
+    if mot and re.search(r'\b(asleep|sleeping|unconscious|eyes closed|closed eyes|eyes shut)\b',t):   # người ngủ: gỡ mọi câu "beautiful eyes", "green eyes", không thì máy vẽ mắt mở (Kẻ Mượn Bóng 6:01, 6:05)
+        bo|={x for x in net.split(', ') if x.endswith('eyes')}; r='closed eyes, eyes shut, long eyelashes, '+', '.join(x for x in r.split(', ') if not re.fullmatch(r'(?!closed)[a-z -]*eyes',x.strip()))
+    return ', '.join(x for x in net.split(', ') if x not in bo)+', '+r
 if __name__=='__main__':
     cs=[int(a) for a in sys.argv[1:] if a.isdigit()] or (sorted({int(k.split(':')[0]) for k in T}) if 'het' in sys.argv else sys.exit('thiếu số chương (hoặc "het")')); chon=dict(a.split('=') for a in sys.argv[1:] if '=' in a)
     H=os.environ.get('HAT','7').split()

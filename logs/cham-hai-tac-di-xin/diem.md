@@ -58,3 +58,4 @@ Chương 4, bản chữ trước khi vẽ (29/12): lần 1 7 · 8,5 · 8 · 8; l
 Chương 5, bản chữ trước khi vẽ (29/12): lần 1 6,5 · 8 · 7,5 · 8,5; lần 2 7,5 · 8,5 · 8,5 · 9. Sửa: Bèo nghe sự thật thì đứng dậy bỏ về, lá cờ trải trên bàn, câu áo cụt tay thành câu hỏi, Chỉ gặp ba má của Tí, xưởng cấm hỏi tên, Lụa nói rõ là đòi cờ, Ba Khía đưa bè tới đón, dấu ngón tay thấy từ đầu bữa.
 Chương 6, bản chữ trước khi vẽ (29/12): Dễ hiểu 7,5 · Lời 8 · Cảm xúc 8,5 · Muốn đọc 8,5. Sửa: màu từng miếng vải, bốn đứa cùng cho thì một đứa nghi là bạc, Bèo chưa hay chuyện tờ giấy, dấu tay có mùi nước sốt.
 Chương 7, bản chữ trước khi vẽ (29/12): Dễ hiểu 7,5 · Lời 8 · Cảm xúc 8,5 · Muốn đọc 7,5. Sửa: hồi ức kể rõ hơn, vì sao cảng bị vây, câu chuyển đi từng đảo, móc cuối chương đổi thành lá cờ trên Cột Cờ.
+Chương 8, 9, 10, bản chữ trước khi vẽ (29/12, Dễ hiểu · Lời · Cảm xúc · Muốn đọc): 8: 6,5 · 7,5 · 8 · 8,5; 9: 6,5 · 7,5 · 8,5 · 8; 10: 7 · 8 · 9 · 8. Đang sửa theo từng câu bị nêu.

@@ -104,7 +104,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Vậy là nó nằm trên đầu mình từ hồi nào tới giờ hả?",
+     "text": "Vậy là tụi mình ôm nó nãy giờ mà không hay hả?",
      "x": 50,
      "y": 8
     }
@@ -338,18 +338,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Hạ cờ xuống coi lại.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "chi",
      "type": "say",
      "text": "Miếng trắng này… đường kim này đâu phải của tui.",
      "x": 50,
-     "y": 8
+     "y": 76
     },
     {
      "who": "chi",
      "type": "say",
      "text": "Vải bao gối mà.",
      "x": 50,
-     "y": 88
+     "y": 93
     }
    ],
    "sfx": [],
@@ -636,14 +643,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, standing at the bow of a white ship, from below, cowboy shot, day, sky background. The man: {lua.nua}, looking up at a flag, for the first time surprised, then polite smile.",
+   "action_en": "1boy, solo, standing at the bow of a white ship, from below, cowboy shot, day, sky background. The man: {lua.nua}, looking down at a small raft, for the first time surprised, then polite smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "lua",
      "type": "say",
-     "text": "Bữa ăn tối tôi đã ngờ. Tưởng để nó bạc hết là xong.",
+     "text": "Hôm ăn tối tôi đã ngờ nó là lá cờ. Tưởng vải bạc hết là xong.",
      "x": 50,
      "y": 8
     },
@@ -676,14 +683,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, upper body, day, sky background. The girl: {beo.nua}, shouting, suspicious, hugging the stone pole with one arm.",
+   "action_en": "1girl, solo, upper body, day, sky background. The girl: {beo.nua}, shouting, suspicious, hugging a rolled colorful patchwork flag tightly with both arms.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "beo",
      "type": "say",
-     "text": "Ông treo lên cho mọi người hả?",
+     "text": "Mua rồi ông có treo lên cho bà con không?",
      "x": 50,
      "y": 8
     }
@@ -756,7 +763,7 @@
     {
      "who": "beo",
      "type": "yell",
-     "text": "VẬY THÌ LÊN ĐÂY MÀ LẤY!",
+     "text": "HẾT ĐƯỜNG CHẠY THÌ LEO! LÊN ĐÂY MÀ LẤY!",
      "x": 50,
      "y": 92
     }
@@ -922,7 +929,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Kêu gió là thằng Chỉ rớt luôn! Xin lỗi nha!",
+     "text": "Kêu gió là thằng Chỉ bay mất! Ăn đỡ cái vá nha!",
      "x": 50,
      "y": 8
     }
@@ -1142,18 +1149,25 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "linh",
-     "type": "say",
-     "text": "Sơn lẹ lên! Buồm bà Lành bạc nữa rồi!",
+     "who": "",
+     "type": "narr",
+     "text": "Trên tàu Hãng, buồm lại trở chứng.",
      "x": 50,
-     "y": 8
+     "y": 2
     },
     {
      "who": "linh",
      "type": "say",
-     "text": "Lẹ lên! Đô Đốc mà thấy là chết!",
+     "text": "Sơn trắng lại lẹ lên! Buồm bà Lành bạc nữa rồi!",
      "x": 50,
-     "y": 88
+     "y": 76
+    },
+    {
+     "who": "linh",
+     "type": "say",
+     "text": "Đô Đốc mà thấy là chết!",
+     "x": 50,
+     "y": 93
     }
    ],
    "sfx": [],
@@ -1210,9 +1224,16 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Tôi biết. Miếng đó, hai chục năm nay tôi đốt không nỡ. Nên phải đốt mấy miếng kia.",
+     "text": "Tôi biết.",
      "x": 50,
-     "y": 8
+     "y": 72
+    },
+    {
+     "who": "lua",
+     "type": "inner",
+     "text": "Miếng đó, hai chục năm nay mình đốt không nỡ. Nên phải đốt mấy miếng kia.",
+     "x": 50,
+     "y": 92
     }
    ],
    "sfx": [],

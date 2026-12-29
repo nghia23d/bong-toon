@@ -136,6 +136,24 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Khói thở vẽ thành cụm có vạch nối vào miệng thì ai cũng đọc ra thuốc lá: xoá hết.
 - Da sậm thì kéo sáng bằng `sang-da.py`, khoanh đa giác `p:` quanh mặt và cổ. Bầu dục dễ để lại vệt loang ở cổ.
 
+**Vẽ bằng máy Mac, rút từ Kẻ Mượn Bóng chương 5 (29/12)**
+- Chương này 28 vòng chấm mới đạt, 20 vòng cuối chỉ kẹt cột tranh. Thứ kéo lên là vẽ lại 10 bản cho ba khung (12 phút máy), không phải vá thêm nét.
+- Khung chốt phải đọc được trong một giây: **bỏ bớt cho tới khi còn đúng điều lời thoại nói.** Cái bóng có áo, có tay thì người đọc thấy "cái nồi", "cái ghế"; chỉ còn đôi chân dài, cắt ngang hông thì ai cũng khen.
+- Bóng đổ quan trọng thì tính ra từ chính viền người trong tranh (chiếu xuống sàn quanh điểm tụ), đừng trông vào máy vẽ. Bóng phải chạm giày.
+- Cần thêm chỗ cho chữ thì nới sàn bằng cách phóng quanh điểm tụ, giữ đúng độ sáng chỗ nối. Soi gương là đường gạch gãy khúc thành hình thoi.
+- Hai khung liền nhau trong một phòng: cùng giờ, cùng nguồn sáng, cùng áo, cùng đai, cùng màu mắt. Đặt cạnh nhau mà nhìn trước khi giao chấm.
+- Khung hai người hay hỏng: cho máy ra ba, bốn bản một người và ba, bốn bản hai người, lấy mỗi loại một bản làm hai khung. Vừa có khung rộng vừa có khung gần.
+- Người đọc đã cho đủ 8 thì chỉ sửa đúng mấy chỗ họ nêu rồi đăng, đừng mở thêm vòng.
+
+**Dàn dựng trước khi vẽ, rút từ Sói Không Thất Hứa chương 2 (30/12)**
+- Mười vòng chấm cột tranh kẹt 7 đến 7,5 vì hai điều vá không hết: nhân vật đứng yên nhìn thẳng ở quá nhiều khung, và cùng một người mà mỗi khung một kiểu mặt. Dàn dựng lại bảy khung, vẽ mới 14 tấm (17 phút máy) là cả hai người đọc thôi chê ngay vòng sau.
+- **Trước khi xếp hàng vẽ**, đếm khung tĩnh: lời tả có `upper body`, `from front`, `close-up` mà không có góc máy hay động tác. Quá một phần tư chương thì viết lại. Mỗi khung chọn một trong các góc: `from side, profile` · `from above, high angle` · `from below, low angle` · `dutch angle, dynamic pose` · `foreshortening` (tay đưa về phía người đọc) · `from behind`.
+- Câu nói phải có việc làm đi kèm: "Đừng rờ" thì xoè tay chặn, "Mày thấy sao?" thì người kia cắn bánh ngó chỗ khác, "Trăm người ăn" thì vẽ bà chủ bé xíu đứng trên cái vạc khổng lồ. Tranh nói được điều đó thì lời ngắn đi một nửa.
+- Mặt nữ của Anima hay trượt sang người lớn, môi dày. Thêm `youthful round face, small nose, small mouth, thin lips` vào **mọi** khung của nhân vật đó, không chỉ khung cận.
+- Người phụ, đám đông cũng phải cùng nét với dàn chính: tả `anime face`, hoặc cho họ quay lưng, chìm trong bóng. Tả nghề và tuổi trần trụi thì máy ra mặt tả thực, nhìn như truyện khác chen vào.
+- Tay nắm, chỗ đứng, chỗ ngồi phải thấy được: ai đứng trên cao thì vẽ luôn cái bục.
+- Bong bóng có tên người nói từng rộng quá mức vì đo nhầm cả khối tên (đã sửa trong `bubbles.js`). Bóng che mặt thì xem lại bề rộng trước khi dời chỗ.
+
 **Chấm**
 - Tự soát trước: soát mạch, gom nhân vật, bảng mặt, dò bóng thoại. Người chấm chỉ nên gặp lỗi về cảm xúc và mạch truyện.
 - Hai người chấm cùng một bản lệch nhau nửa tới một điểm. Sửa theo **câu họ chỉ ra**, đừng chạy theo con số. Chương 4 chấm bảy lượt mà điểm chỉ dao động quanh 7 tới 8.
@@ -167,8 +185,8 @@ The girl pulls the boy toward a {@xuong-tep}.
 | Đếm công vẽ, tìm chương và khung tốn nhất | `python3 $X/dem-ve.py [1-14]` |
 | Mọi khuôn mặt lớn | `$PY $X/bang_mat.py 1-3` |
 | **Sửa một chỗ trong tranh**: cắt ô, giao klein, dán lại đúng chỗ đúng màu | `$PY $X/sua_khung.py giao …` rồi `dan …` (cách gọi ở đầu file) |
-| **Vá bằng tính toán, không cần vẽ lại** (da sáng, mắt cùng màu, xoá bóng, nốt ruồi, băng vải, thay nền) | các hàm trong `$X/va_anh.py`, mỗi hàm có lời dặn. `xoabong(a, vùng)` tự đoán màu nền, `catbong` cắt bóng theo đường thẳng. Đo toạ độ ở ảnh gốc 832 × 1248 |
-| **Da mặt còn sậm** (cảnh ngược nắng, hoàng hôn, đêm) | cả chương: `$PY $X/do-da.py <ảnh…>` in độ sáng da từng mặt, khung sậm có dấu ✗; thêm `--sua <thư mục>` là tự làm sáng mặt và cổ. Máy dò sót thì `ảnh.png@x,y,rộng,cao`. Bàn tay: `da_deu(a, [đa giác])` trong `va_anh.py`. Xem lại bằng mắt, nâng quá tay là trắng bệch |
+| **Vá bằng tính toán, không cần vẽ lại** (da sáng, mắt cùng màu, xoá bóng, nốt ruồi, băng vải, thay nền) | các hàm trong `$X/va_anh.py`, mỗi hàm có lời dặn. `xoabong(a, vùng)` tự đoán màu nền, `catbong` cắt bóng theo đường thẳng, `tach` tách người khỏi nền, `van` lấy vân sàn để vá mảng lớn, `khan` vẽ khăn quấn cổ, `cat_vat`, `dat_vat` dùng một vật mẫu cho mọi khung. Đo toạ độ ở ảnh gốc 832 × 1248 |
+| **Da mặt còn sậm** (cảnh ngược nắng, hoàng hôn, đêm) | cả chương: `$PY $X/do-da.py <ảnh…>` in độ sáng da từng mặt, khung sậm có dấu ✗; thêm `--sua <thư mục>` là tự làm sáng mặt và cổ. Máy dò sót thì `ảnh.png@x,y,rộng,cao`. Bàn tay: `da_deu(a, [đa giác])`, cảnh đêm da ngả tím thì `da_toi(a, [đa giác], [mắt, miệng], màu)`, đều trong `va_anh.py`. Xem lại bằng mắt, nâng quá tay là trắng bệch |
 | Lấy trọn bản klein mà giữ màu tranh gốc | `$PY $X/khop_mau.py goc.png klein.png ra.png "x0,y0,x1,y1"` |
 | Biển ở nền đêm thành đáy biển khô | `$PY $X/can_bien.py tranh.png ra.png <y chân trời> "x,y/x,y/x,y" […]` (khoanh đúng mảng biển) |
 | In lời, sửa lời | `python3 $X/loi.py 3`, `sua_loi.py` (cách gọi ở đầu file) |
