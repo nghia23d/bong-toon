@@ -103,6 +103,9 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Khung cận tay, cận đồ vật: đếm tay. Khung rót trà từng có ba cánh tay.
 - Mỗi người có một bên cố định cho kẹp tóc, nốt ruồi, tóc bím. Sai bên thì lật ngang cả khung, khỏi vẽ lại (nhớ đổi `x` của bóng thoại).
 - Vũ khí, đồ nghề lạ (lưỡi hái, đèn, lá cờ) mà máy vẽ mỗi khung một kiểu thì vẽ **một món chuẩn** bằng `net.py`, rồi dán lại món đó bằng `manh()` cho mọi khung có nó.
+- Vá ba lượt mà người đọc vẫn không thấy điều lời dẫn nói thì **ý của khung sai**, vẽ lại từ đầu. Bóng người nằm dưới đất là một ví dụ: trên điện thoại nó thành vũng nước, cho nó đổ lên tường thì ai cũng thấy.
+- Cắt sát bớt một góc, lật ngang, hay lấy cặp mắt của khung bên cạnh dán sang cứu được nhiều khung hơn vẽ lại. Thử ba cách đó trước.
+- Lời thoại có từ hai nghĩa ("yêu" là yêu quái hay là thương) thì viết đủ chữ.
 - Hai khung liền nhau mà đồ vật đổi tay hay đổi chỗ thì thêm một câu dẫn ngắn: "Mun giật cây nến, lấy tay che gió." Thiếu câu này là bị báo "nhảy cảnh".
 - Chạy thì phải ra chạy: nghiêng người, vạch tốc độ, lửa hay tóc tạt về sau. Đứng thẳng chỉnh tề thì người đọc bảo là đi bộ.
 - Bóng thoại của ai thì người đó phải có mặt và đứng gần bóng. Khung đông người, người đang cười dưới bóng sẽ bị hiểu là người nói (14:25).

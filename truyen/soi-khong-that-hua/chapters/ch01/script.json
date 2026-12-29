@@ -19,7 +19,7 @@
      "type": "narr",
      "text": "Trấn Chân Đèo. Còn mười hai ngày nữa là đông chí, đêm dài nhất trong năm.",
      "x": 50.0,
-     "y": 5.0
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -51,7 +51,7 @@
     {
      "who": "mo",
      "type": "shout",
-     "text": "Bùa đuổi yêu đây! Dán một tấm, yêu chạy ba làng!",
+     "text": "Bùa trừ yêu đây! Dán một tấm, yêu quái chạy ba làng!",
      "x": 50.0,
      "y": 78.0
     },
@@ -329,14 +329,14 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Sói có một nửa thôi mà!",
+     "text": "Tui chỉ sói có một nửa thôi mà!",
      "x": 50.0,
      "y": 80.0
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Một người, thêm nửa con sói. Kêu tui là Rưỡi.",
+     "text": "Người thì đủ một, dư thêm nửa con sói. Một rưỡi. Kêu tui là Rưỡi.",
      "x": 50.0,
      "y": 93.0
     }
@@ -370,7 +370,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tối đó, Rưỡi bị nhốt giữa sân trấn.",
+     "text": "Tối đó, heo con được thả. Rưỡi thì bị nhốt giữa sân trấn.",
      "x": 50.0,
      "y": 3.0
     },
@@ -454,7 +454,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Mày xuống đây làm gì?",
+     "text": "Nè, bánh bao. Mày xuống đây làm gì?",
      "x": 50.0,
      "y": 80.0,
      "off": true,
@@ -486,7 +486,15 @@
    "action_en": "no humans, dynamic, night, dark blue sky, from below. One giant white shaggy wild boar with a pig snout, short curved ivory tusks and small red angry eyes bursts through a broken tall wooden town gate, wooden splinters and snow explode, steam from its nose, roaring.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nửa đêm, một con heo tuyết to bằng căn nhà húc sập cổng trấn.",
+     "x": 50.0,
+     "y": 4.0
+    }
+   ],
    "sfx": [
     {
      "text": "RẦM!!",
@@ -657,7 +665,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, close-up, night, dark blue sky, blurry iron bars background. The girl: {mo.nua}, biting her lip, sweating, both hands on a big old iron padlock that hangs on black vertical iron bars in the foreground between her and the viewer, pushing a hairpin into it.",
+   "action_en": "hands focus, close-up, no face, night, dark blue sky, falling snow. Two hands of a young girl with wide cream white quilted sleeves push one thin metal hairpin into the keyhole of one big old rusty iron padlock, the padlock locks a black iron chain around black vertical iron bars.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -672,16 +680,18 @@
      "who": "mo",
      "type": "say",
      "text": "Trời ơi, tao khùng rồi mới mở cho mày!",
-     "x": 40.0,
-     "y": 60.0
+     "x": 50.0,
+     "y": 92.0,
+     "off": true,
+     "ten": "Mơ"
     }
    ],
    "sfx": [
     {
      "text": "CÁCH",
      "size": "M",
-     "x": 78.0,
-     "y": 74.0,
+     "x": 80.0,
+     "y": 62.0,
      "rotate": -8
     }
    ],
@@ -830,7 +840,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Yêu hứa mà có người đáp “nghe rồi”, lời hứa sẽ cho nó sức mạnh.",
+     "text": "Yêu quái đã hứa, có người đáp “nghe rồi” là mạnh thêm.",
      "x": 50.0,
      "y": 93.0
     }
@@ -954,7 +964,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, night, dark blue sky, snowy mountain ridge far behind. The boy: {ruoi.nua}, one hand resting on the pink snout of a giant white shaggy wild boar with ice tusks and small red eyes beside him, looking away toward the mountains, serious.",
+   "action_en": "1boy, solo, upper body, night, dark blue sky, snowy mountain ridge far behind. The boy: {ruoi.nua}, one hand gently petting the snout of a giant white shaggy wild boar beside him, the boar is scared and shy, droopy floppy ears, big round teary red eyes, raised worried eyebrows, sweat drops, mouth closed, the boy looks away toward the mountains, serious.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1042,7 +1052,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, upper body, night, blurry crowd and red paper lanterns background. The girl: {mo.nua}, buttoned coat with a small round collar, very fair bright skin, huge greedy toothy smile, sparkling eyes, hitting a big round golden brass gong hanging on a red rope with a wooden mallet. Far behind her in the crowd stands one tall slim man in a plain white robe with long copper red hair.",
+   "action_en": "1girl, solo, upper body, night, dark blue sky, blurry red paper lanterns background. The girl: {mo.nua}, buttoned cream quilted jacket with a small round collar, very fair bright skin, huge greedy toothy smile, sparkling eyes, a flat sash of thin yellow paper slips across her chest. One hand holds up one big flat round golden brass gong by a short red rope, the other hand swings one wooden mallet with a red cloth head, hitting the gong, motion lines.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1050,16 +1060,16 @@
      "who": "mo",
      "type": "shout",
      "text": "Coi sói đứng đây! Hai đồng một lượt!",
-     "x": 64.0,
-     "y": 92.0
+     "x": 62.0,
+     "y": 93.0
     }
    ],
    "sfx": [
     {
      "text": "KENG",
      "size": "L",
-     "x": 25.0,
-     "y": 61.0,
+     "x": 24.0,
+     "y": 30.0,
      "rotate": -8
     }
    ],
@@ -1116,11 +1126,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Sáng hôm sau.",
+     "x": 50.0,
+     "y": 3.0
+    },
+    {
      "who": "dan",
      "type": "say",
      "text": "Ăn đi cậu. Hôm qua tui… xin lỗi.",
      "x": 50.0,
-     "y": 4.0
+     "y": 11.0
     },
     {
      "who": "dan",
@@ -1229,7 +1246,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Nó hứa giữ đèo. Vậy mà đêm đó thần Đông vẫn thổi tới, đóng băng nửa trấn.",
+     "text": "Mười bảy năm trước, nó hứa chặn thần Mùa Đông. Vậy mà thần vẫn xuống, đóng băng nửa trấn.",
      "x": 50.0,
      "y": 80.0
     },
