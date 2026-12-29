@@ -224,15 +224,9 @@
      "version": "default",
      "position": "fg",
      "expression": ""
-    },
-    {
-     "id": "ruoi",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
     }
    ],
-   "action_en": "1girl, 1boy, sitting back to back, full body, day, {@ho}. The girl: {mo.ca}, sitting on the ice, holding a half-eaten round white steamed bun, another bun in her other hand, talking. The boy: {ruoi.ca}, sitting behind her back to back, eating a bun, looking straight ahead. {@xe} stands next to them, a small bronze gong and a wooden stick hang on the sled.",
+   "action_en": "1girl, solo, from side, full body, day, {@ho}. The girl: {mo.ca}, sitting on the edge of {@xe}, holding a half-eaten round white steamed bun in one hand and another white steamed bun in her other hand, cheeks full, looking away.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -241,14 +235,16 @@
      "type": "say",
      "text": "Ủa, sao mày mua dư một phần?",
      "x": 50,
-     "y": 8
+     "y": 8,
+     "off": true,
+     "ten": "Rưỡi"
     },
     {
      "who": "mo",
      "type": "say",
      "text": "Tao ăn khoẻ.",
      "x": 50,
-     "y": 88
+     "y": 8
     }
    ],
    "sfx": [],
@@ -272,7 +268,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, from side, profile, upper body, day, frozen lake background. The girl: {mo.nua}, sitting on the edge of a wooden sled, chewing a white steamed bun with full cheeks, wet eyes, leaning her shoulder against a big upright bundle wrapped in plum purple cloth, looking down at it.",
+   "action_en": "1girl, solo, from side, profile, upper body, day, frozen lake background. The girl: {mo.nua}, biting into one white steamed bun that she holds in her hand, wet eyes, leaning her shoulder against a big upright bundle wrapped in plum purple cloth and tied with ropes, looking down at the bundle.",
    "background_en": "",
    "technique": null,
    "dialogue": [],

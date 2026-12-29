@@ -37,7 +37,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Dốc thẳng đi một đêm là tới, mà đóng băng, leo không nổi.",
+     "text": "Leo dốc thẳng thì một đêm là tới. Mà đóng băng rồi, leo không nổi.",
      "x": 25.0,
      "y": 15.0
     },
@@ -294,7 +294,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cả quán đồng thanh.",
+     "text": "Khách trong quán toàn là yêu quái.",
      "x": 50.0,
      "y": 3.0
     },
@@ -372,8 +372,9 @@
      "who": "dan",
      "type": "say",
      "text": "Trăm người ăn đó con.",
-     "x": 78.0,
-     "y": 6.0
+     "x": 76.0,
+     "y": 8.0,
+     "than": 40.0
     }
    ],
    "sfx": [],
@@ -405,7 +406,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Ăn không hết là hoá đá, ra đứng với mấy cậu kia.",
+     "text": "Ăn không hết là hoá đá, ra đứng với mấy người kia.",
      "x": 50.0,
      "y": 92.0
     }
@@ -432,7 +433,25 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Mấy cậu đó người thường đó con. Hứa mà yêu quái đáp “nghe rồi”, nuốt lời là hoá đá.",
+     "text": "Mấy người đó là người thường đó con.",
+     "x": 50.0,
+     "y": 60.0,
+     "off": true,
+     "ten": "Bà chủ quán"
+    },
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Người thường cũng hoá đá hả bác?",
+     "x": 50.0,
+     "y": 76.0,
+     "off": true,
+     "ten": "Rưỡi"
+    },
+    {
+     "who": "dan",
+     "type": "say",
+     "text": "Yêu quái mà đáp “nghe rồi” thì người thường nuốt lời cũng hoá đá.",
      "x": 50.0,
      "y": 92.0,
      "off": true,
@@ -495,14 +514,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, sitting at a wooden table, from front, warm wooden inn background. The boy: {ruoi.nua}, eating porridge with a wooden spoon, one eye half closed, teary eyes, exhausted, tall towers of empty wooden bowls on both sides of him.",
+   "action_en": "1boy, solo, indoors, full body, dynamic angle, from above, warm wooden inn, steam. The boy: {ruoi.nua}, sitting cross-legged on the floor, shoveling white rice porridge into his mouth with a big wooden spoon, puffed cheeks, crying, one bowl in his left hand, surrounded by dozens of full wooden bowls.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Tô thứ chín mươi chín.",
+     "text": "Còn bảy mươi tô nữa.",
      "x": 50.0,
      "y": 4.0
     }
@@ -529,7 +548,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, lying on his back on a wooden bench, full body, night, warm lamp light. The boy: {ruoi.ca}, round swollen belly under his cream fur cape, dizzy eyes, one arm hanging down, a wall of empty bowls behind him.",
+   "action_en": "1boy, solo, indoors, from above, full body, lying on his back on the wooden floor, arms and legs spread out, night, warm lamp light. The boy: {ruoi.ca}, huge round swollen belly under his tunic, exhausted, open mouth, surrounded by a messy mountain of empty round wooden bowls.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -537,8 +556,8 @@
      "who": "",
      "type": "narr",
      "text": "Nửa đêm.",
-     "x": 24.0,
-     "y": 5.0
+     "x": 17.0,
+     "y": 3.0
     },
     {
      "who": "ruoi",
@@ -586,6 +605,33 @@
    "gap_after": "long",
    "reuse": null,
    "image": "16",
+   "inset_portrait": null,
+   "group_with": null,
+   "dat": 1
+  },
+  {
+   "id": "ch02-p16b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1boy, solo, wide shot, from side, full body, indoors, night, old wooden mountain inn room, red paper lanterns hanging from the ceiling, empty wooden tables and benches, dark wooden walls, dim light. The man: {khe.ca}, sitting alone at a wooden table beside a dark window, legs crossed, a white tea cup and one small oil lamp on his table.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khách về phòng hết. Còn một người ngồi lại.",
+     "x": 50.0,
+     "y": 91.0
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "16b",
    "inset_portrait": null,
    "group_with": null,
    "dat": 1
@@ -649,9 +695,15 @@
      "version": "default",
      "position": "fg",
      "expression": ""
+    },
+    {
+     "id": "khe",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, upper body, from side, night, warm lamp light, old wooden mountain inn room background. The boy: {ruoi.nua}, long dark red wool scarf wrapped around his neck, sitting up on a wooden bench, nose raised, sniffing the air, suspicious narrowed eyes, wolf ears turned back, one hand on his round full belly.",
+   "action_en": "2boys, wide shot, from side, full body, indoors, night, warm lamp light, old wooden mountain inn room, dark wooden walls, red paper lanterns, one small round wooden table, one continuous background. On the left the boy: {ruoi.ca}, sitting on a wooden stool, elbows on the table, chin on his hand, suspicious narrowed eyes, closed mouth. On the right the man: {khe.ca}, sitting on a chair, holding a white tea cup, calm polite smile, looking at the boy.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -659,17 +711,15 @@
      "who": "ruoi",
      "type": "say",
      "text": "Mùi cáo.",
-     "x": 50.0,
-     "y": 74.0
+     "x": 24.0,
+     "y": 13.0
     },
     {
      "who": "khe",
      "type": "say",
      "text": "Phải. Còn cậu có mùi con sói trên Đèo Câm.",
-     "x": 50.0,
-     "y": 93.0,
-     "off": true,
-     "ten": "Khế"
+     "x": 72.0,
+     "y": 66.0
     }
    ],
    "sfx": [],
@@ -730,13 +780,19 @@
    "shot": "",
    "cast": [
     {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
      "id": "khe",
      "version": "default",
      "position": "fg",
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, upper body, from side, profile, night, sitting beside a dark window, falling snow outside, dim warm lamp light. The man: {khe.nua}, looking out of the window, eyes half closed, faint smile, holding a white tea cup with steam.",
+   "action_en": "2boys, wide shot, from side, dynamic angle, indoors, night, warm lamp light, old wooden mountain inn room, dark wooden walls, red paper lanterns, one small round wooden table, one continuous background. On the left the boy: {ruoi.ca}, jumping up from his stool, both hands on the table, leaning close to the man, shouting with open mouth, shocked eyes. On the right the man: {khe.ca}, sitting calmly, holding a white tea cup, looking sideways at the boy, faint smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -744,8 +800,8 @@
      "who": "khe",
      "type": "say",
      "text": "Đêm ông ấy hứa, tôi là người nghe.",
-     "x": 62.0,
-     "y": 90.0
+     "x": 70.0,
+     "y": 82.0
     }
    ],
    "sfx": [],
@@ -869,8 +925,8 @@
    "dialogue": [
     {
      "who": "ruoi",
-     "type": "inner",
-     "text": "Trễ là mình thành đá như mấy cậu này.",
+     "type": "say",
+     "text": "Trễ là tao hoá đá y mấy người này đó.",
      "x": 64.0,
      "y": 20.5
     },
@@ -886,7 +942,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Ừ. Mà tao muốn nghe ổng nói gì.",
+     "text": "Ừ. Với lại tao muốn biết ổng hứa cái gì.",
      "x": 66.0,
      "y": 84.0
     }
@@ -1067,7 +1123,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Khoan. Nghe cụt ngủn. Nửa trước đâu?",
+     "text": "Khoan. Câu này cụt đầu. Nửa trước đâu?",
      "x": 74.0,
      "y": 84.0
     }
@@ -1088,38 +1144,42 @@
    "shot": "",
    "cast": [
     {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
      "id": "khe",
      "version": "default",
      "position": "fg",
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, upper body, night, dim warm lamp light, wooden inn background. The man: {khe.nua}, waving one hand lightly, polite smile, eyes closed, teacup in the other hand.",
+   "action_en": "1girl, 1boy, wide shot, from side, indoors, night, warm lamp light, old wooden mountain inn room, dark wooden walls, red paper lanterns, one small round wooden table, one continuous background. On the right the girl: {mo.ca}, standing, leaning over the table toward the man, one hand flat on the table, sly smile. On the left the man: {khe.ca}, sitting upright, holding a white tea cup, polite smile, looking at the girl.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "khe",
      "type": "say",
-     "text": "Nửa đó không bán. Hỏi mấy cũng vậy.",
-     "x": 40.0,
-     "y": 50.0
+     "text": "Nửa đó không bán. Hỏi mấy lần cũng vậy.",
+     "x": 30.0,
+     "y": 64.0
     },
     {
      "who": "khe",
      "type": "say",
      "text": "Bù lại, cô hỏi câu khác đi. Tôi trả lời hết, không thiếu chữ nào.",
-     "x": 50.0,
-     "y": 78.0
+     "x": 32.0,
+     "y": 79.0
     },
     {
      "who": "mo",
      "type": "say",
      "text": "Ờ, nghe rồi. Để dành đó.",
-     "x": 50.0,
-     "y": 95.0,
-     "off": true,
-     "ten": "Mơ"
+     "x": 78.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -1178,7 +1238,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, from behind, full body, night, dark blue sky, snowy pine forest path, soft snow. The man: {khe.ca}, walking away in the snow with {@so} under his arm, one long fluffy red fox tail behind him.",
+   "action_en": "1boy, solo, from behind, looking back over his shoulder, full body, walking, night, dark blue sky, snowy pine forest path, falling snow, footprints in the snow. The man: {khe.ca}, holding {@so} under his arm, one big long fluffy red fox tail behind him, small crooked smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1187,21 +1247,23 @@
      "type": "narr",
      "text": "Ngoài quán, một lát sau.",
      "x": 50.0,
-     "y": 3.0
+     "y": 2.0
     },
     {
      "who": "khe",
      "type": "inner",
      "text": "Mình lỡ hứa trả lời hết, cô ấy đáp “nghe rồi” mất…",
-     "x": 40.0,
-     "y": 10.6
+     "x": 58.0,
+     "y": 14.5,
+     "than": 80.0
     },
     {
      "who": "khe",
      "type": "inner",
      "text": "Mình mà cũng có ngày lỡ miệng.",
-     "x": 50.0,
-     "y": 93.5
+     "x": 40.0,
+     "y": 91.0,
+     "than": 22.0
     }
    ],
    "sfx": [],
@@ -1235,23 +1297,16 @@
      "type": "say",
      "text": "Mơ. Mày hứa dẫn tao tới nơi nha.",
      "x": 50.0,
-     "y": 66.0
+     "y": 70.0
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Dẫn thì dẫn. Chứ chữ đó tao không nói với ai bao giờ.",
+     "text": "Dẫn thì dẫn. Chứ chữ “hứa” là tao không nói với ai bao giờ.",
      "x": 50.0,
-     "y": 81.0,
+     "y": 90.0,
      "off": true,
      "ten": "Mơ"
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Mơ né đúng một chữ: “hứa”.",
-     "x": 50.0,
-     "y": 97.0
     }
    ],
    "sfx": [],

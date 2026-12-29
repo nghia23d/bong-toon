@@ -152,6 +152,10 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Mặt nữ của Anima hay trượt sang người lớn, môi dày. Thêm `youthful round face, small nose, small mouth, thin lips` vào **mọi** khung của nhân vật đó, không chỉ khung cận.
 - Người phụ, đám đông cũng phải cùng nét với dàn chính: tả `anime face`, hoặc cho họ quay lưng, chìm trong bóng. Tả nghề và tuổi trần trụi thì máy ra mặt tả thực, nhìn như truyện khác chen vào.
 - Tay nắm, chỗ đứng, chỗ ngồi phải thấy được: ai đứng trên cao thì vẽ luôn cái bục.
+- Đoạn hai người nói chuyện mà toàn khung một người thì cột tranh đứng ở 7,5 dù từng khung đều đẹp. Cứ ba, bốn khung một người phải có một khung **hai người đối mặt** thấy cả cái bàn, khoảng cách, ai chồm tới ai ngả ra. Câu lệnh ra được ngay: `2boys, wide shot, from side, full body, … On the left the boy: … On the right the man: …`, vẽ ba, bốn bản lấy một, rồi chỉnh màu mắt, dây lưng, màu da bằng `va_anh.py`.
+- Đồ vật lặp lại (tô chén, nồi, đèn, tượng) thì chốt **một hình** trước khi vẽ cả đoạn. Tô gỗ, thùng gỗ, chén đất trong ba khung liền nhau bị chê ba vòng.
+- Dấu trang trí vẽ tay đừng để đọc ra chữ: nét bùa cũ bị đọc thành "on". Nay là con triện vuông xoắn.
+- Câu giải thích luật mà tám người đọc đều vấp thì đừng sửa chữ nữa: tách thành hỏi và đáp, cho nhân vật hỏi giùm người đọc.
 - Bong bóng có tên người nói từng rộng quá mức vì đo nhầm cả khối tên (đã sửa trong `bubbles.js`). Bóng che mặt thì xem lại bề rộng trước khi dời chỗ.
 
 **Chấm**
