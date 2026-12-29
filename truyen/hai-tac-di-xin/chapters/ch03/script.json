@@ -57,7 +57,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Ba mươi chín. Sao bà không kêu một lượt cho xong?",
+     "text": "Tên thứ ba mươi chín rồi. Sao bà không đọc một lèo cho lẹ?",
      "x": 50,
      "y": 84,
      "off": true,
@@ -102,6 +102,13 @@
      "text": "ĐỨNG YÊN! ĐÂY LÀ XIN!",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "beo",
+     "type": "shout",
+     "text": "Bèo, hải tặc đi xin đây!",
+     "x": 50,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -118,7 +125,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1girl, solo, cowboy shot, day, ginger field background. {@gung}, holding a big iron frying pan on her shoulder, not scared at all, chewing.",
+   "action_en": "1girl, solo, cowboy shot, day, ginger field background. {@gung}, holding a big iron frying pan on her shoulder, not scared at all.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -353,7 +360,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Cho để chọc tức người khác thì tui không dám lấy.",
+     "text": "Cho để chọc tức nhau thì tui không dám lấy.",
      "x": 50,
      "y": 88
     }
@@ -419,7 +426,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Xin hụt. Lần đầu trong đời.",
+     "text": "Xin hụt rồi. Quê ghê.",
      "x": 50,
      "y": 8
     }
@@ -495,7 +502,7 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "Cô Gừng thuê tàu canh em gái. Tháng này tiền canh tăng gấp ba nha.",
+     "text": "Cô Gừng, tiền tàu canh em gái tháng này gấp ba nha.",
      "x": 50,
      "y": 8
     }
@@ -641,9 +648,27 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hai đảo bị siết cùng một lúc. Cầu thì chưa qua được.",
+     "text": "Cầu thì chưa qua được.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "chi",
+     "type": "say",
+     "text": "Kêu ông Sáu cho tụi nó ngủ đi!",
+     "x": 50,
+     "y": 74,
+     "off": true,
+     "ten": "Chỉ"
+    },
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Hai đảo ngủ theo thì ai giữ nhà?",
+     "x": 50,
+     "y": 92,
+     "off": true,
+     "ten": "Bèo"
     }
    ],
    "sfx": [],
@@ -861,14 +886,14 @@
      "expression": ""
     }
    ],
-   "action_en": "no humans, dynamic, night. Two white sailing ships crash into each other side by side, broken wood pieces flying, white foam.",
+   "action_en": "no humans, wide shot, dynamic, night, dark teal sea, stars. Two white sailing ships crash into each other, one continuous background, broken wood pieces flying, white foam.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "chi",
      "type": "say",
-     "text": "Để tui may dính luôn cho gọn.",
+     "text": "Dính nhau luôn rồi. Khỏi may.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -887,6 +912,40 @@
    "gap_after": "long",
    "reuse": null,
    "image": "27",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch03-p27b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1boy, solo, upper body, from above, night, dark teal sea, white foam. {@quan}, soaking wet, holding on to a floating barrel, angry red face.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "quan",
+     "type": "yell",
+     "text": "Tui về mách Đô Đốc cho coi!",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "gung",
+     "type": "say",
+     "text": "Mách giùm luôn: hai đảo hết thuê canh rồi nha!",
+     "x": 50,
+     "y": 92,
+     "off": true
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "27b",
    "inset_portrait": null,
    "group_with": null
   },
@@ -945,9 +1004,16 @@
     {
      "who": "mat",
      "type": "say",
-     "text": "Má dặn hai đứa nói chung một câu. Chị khúc đầu, tui khúc sau.",
+     "text": "Có mật nè. Chị ăn không?",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "mat",
+     "type": "say",
+     "text": "Hồi đó má dặn mỗi đứa nửa câu. Chị khúc đầu, tui khúc sau.",
+     "x": 50,
+     "y": 90
     }
    ],
    "sfx": [],

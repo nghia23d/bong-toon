@@ -158,6 +158,8 @@ The girl pulls the boy toward a {@xuong-tep}.
 | Soát lời tả | `python3 $X/soat-prompt.py 3` |
 | Người lạ đọc bản chữ, trước khi vẽ | `python3 tools/ve-anh/doc-chu.py 1 2 3` rồi giao agent mới |
 | Bỏ vào hàng vẽ | `python3 $X/ra-hang.py 3 05=22,33` |
+| Chương mới: mỗi khung hai bản để chọn | `HAT="7 8" BAC=<bậc> python3 $X/ra-hang.py 3` |
+| Sửa bible, world.json, lời tả sau khi đã xếp hàng | `GOC=<slug đang vẽ> python3 $X/lam-moi-hang.py` (mọi dòng đang chờ lấy lời tả mới) |
 | Bảng ảnh để chọn | `$PY $X/to_anh.py ra.jpg 5 700 <ảnh…>` |
 | Phóng to có thước | `$PY $X/xem_goc.py ra.jpg 800 anh.png:0,0,400,400` |
 | Cả chương cỡ lớn | `zsh $X/soi.sh 03` |
@@ -165,6 +167,7 @@ The girl pulls the boy toward a {@xuong-tep}.
 | Đếm công vẽ, tìm chương và khung tốn nhất | `python3 $X/dem-ve.py [1-14]` |
 | Mọi khuôn mặt lớn | `$PY $X/bang_mat.py 1-3` |
 | **Sửa một chỗ trong tranh**: cắt ô, giao klein, dán lại đúng chỗ đúng màu | `$PY $X/sua_khung.py giao …` rồi `dan …` (cách gọi ở đầu file) |
+| **Vá bằng tính toán, không cần vẽ lại** (da sáng, mắt cùng màu, xoá bóng, nốt ruồi, băng vải, thay nền) | các hàm trong `$X/va_anh.py`, mỗi hàm có lời dặn. Đo toạ độ ở ảnh gốc 832 × 1248 |
 | Lấy trọn bản klein mà giữ màu tranh gốc | `$PY $X/khop_mau.py goc.png klein.png ra.png "x0,y0,x1,y1"` |
 | Biển ở nền đêm thành đáy biển khô | `$PY $X/can_bien.py tranh.png ra.png <y chân trời> "x,y/x,y/x,y" […]` (khoanh đúng mảng biển) |
 | In lời, sửa lời | `python3 $X/loi.py 3`, `sua_loi.py` (cách gọi ở đầu file) |

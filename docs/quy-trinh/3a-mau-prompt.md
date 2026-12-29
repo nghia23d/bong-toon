@@ -170,3 +170,24 @@ Graphic key art for a webtoon site banner, in the look of a bold hand-inked post
 - **Nhân vật** (kèm `default.png` làm ảnh mẫu): tả lại mặt, tóc, đồ theo `bible.json`; `three-quarter bust, chin low, eyes straight at the viewer`; một tay cầm **đồ vật của chính truyện** ngang mặt (lá thư, đèn bão, âm thoa, que thử hương), tóc và khăn bay về bên trái. Chốt câu: `The FIGURE layer: only the figure on a fully transparent background, from the chest up, the head about half of the picture height, only the bottom edge cuts the figure, nothing touches the left, right or top border, exactly five fingers on each visible hand.`
 - **Nền**: `scenery only, no people, no animals. The left 55 percent is calm and dark enough for large white text; the big shape (moon, sun, wave, round window) sits right of the centre.` Hai lớp này còn ghép được thành bìa đứng (`ghep-bia.py`). Mỗi truyện một hình khối và một màu khác nhau.
 - Nhìn lại trước khi dùng: màu lông, mốc nhận dạng có đúng bản mẫu không (hổ Mun lần đầu bị vẽ đỏ cam, phải ghi rõ mã màu nâu sẫm rồi vẽ lại); tóc, khăn có bị mép tranh cắt thẳng không.
+
+## Soát lời tả trước khi vẽ (rút ra 29/12/2026, sau chín vòng chấm Kẻ Mượn Bóng chương 5)
+
+- **Đang nói thì miệng phải trống.** Đừng tả "eating", "biting", "mouth full" ở khung có lời: người đọc nào cũng bắt lỗi "ngậm bánh mà nói". Tả cầm trên tay: `holding a half-eaten bun, one full cheek, talking`.
+- **Món đồ quan trọng, pho tượng, căn nhà xuất hiện từ hai khung trở lên thì có một câu tả cố định** trong `world.json → anime.vat`, mọi khung gọi `{@ten}`. Tả rời từng khung là mỗi khung ra một hình.
+- **Truyện xưa thì nói rõ đồ xưa**: `wooden mugs`, `fur hats`, `the inn stands alone`. Để trống là máy tự thêm ly giấy, mũ len, nhà cao tầng sáng đèn ngoài cửa sổ.
+- **Cú nhảy, cú bay phải thấy mặt đất ở dưới** (`tiny village rooftops far below`), không thì nhìn như ngồi giữa trời.
+- **Cảnh đánh nhau, ném, né: mỗi người một khung**, tả dáng mất thăng bằng và hướng vật bay. Hai người đứng cạnh nhau trong một khung là ra ảnh chụp chung.
+- Nhân vật mất món gì ở khung này (giày, mũ) thì khung sau cũng không có. Không cần thì đừng cho mất.
+- **Góc máy phải đổi luôn tay.** Hai người lạ cùng chấm tranh 6,5 và 7 vì "khung nào cũng một người đứng nhìn thẳng", dù mặt vẽ đẹp. `soat-prompt.py` giờ báo khi: hơn ba khung liền đều chân dung nhìn thẳng, quá 45% chương là chân dung, dưới bốn cảnh rộng. Đổi bằng bốn mẫu đã chạy tốt:
+  - Mở cảnh hoặc trước lúc cao trào: `very wide shot, from behind, one continuous background`. Người gần quay lưng ở `foreground`, người kia nhỏ, đứng xa, nhìn về phía mình.
+  - Hai người nói chuyện: `over-the-shoulder shot`, chỉ tả lưng, tóc, vai áo của người quay lưng.
+  - Ngại ngùng, rình, trốn: `peeking from behind a wooden sliding door, half of his body hidden`.
+  - Ném, đấm, chỉ tay: `dynamic throwing pose, low angle, dutch angle, foreshortening`, tay vươn về phía người xem, vật bay kèm `white motion trails`.
+- **Hỏi luật của truyện ở từng khung.** Mun không có bóng thì khung nào cũng phải xoá bóng dưới chân, kể cả hình in qua cửa giấy. Người bị thương tay trái thì đừng để tay đó ném. Hai khung liền nhau mà tay trái, tay phải, băng, kẹp tóc đổi bên là người đọc thấy ngay.
+- **Đừng để giống nhân vật nổi tiếng.** Tóc xanh rêu cộng tàn nhang, búi nhọn cộng nét mặt lười là ra người của truyện khác. Thấy giống thì đổi màu tóc, bỏ chi tiết đó.
+- **Chuyện quan trọng nhất chương phải nhìn tranh là hiểu, che chữ đi vẫn đoán được.** Cái bóng bị cắt chỉ rõ khi: cùng màu với các bóng khác trong khung, mép cắt so le mấy nhát, có nét đứt chỉ phần đã mất.
+- **Khung chốt của chương thì làm trước tiên và làm kỹ nhất.** Kẻ Mượn Bóng chương 5 kẹt bảy vòng chấm chỉ vì hai khung cho thấy cái bóng bị cắt. Ba điều rút ra:
+  1. Để máy vẽ trọn hình rồi mới cắt, xoá bằng tính toán. Hình tự dựng bằng đa giác (nét đứt, bóng phẳng, hai nửa so sánh) bị chê "như cắt dán" ở cả ba lần thử.
+  2. Tránh cảnh mà chuyện lạ trông giống chuyện thường: người quỳ thì bóng vốn đã ngắn, cắt đi không ai thấy. Đứng thẳng, bóng dài về phía người xem, thiếu đầu thiếu vai thì thấy liền.
+  3. Trước khi ráp cả chương, đưa riêng tấm đó (không chữ) cho một người lạ hỏi "nhìn thấy gì lạ?". Tốn chừng một phần sáu công của một lượt chấm cả chương.

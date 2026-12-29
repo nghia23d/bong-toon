@@ -30,3 +30,5 @@ Vòng 3 (biên tập mới, bản đã vá): cả truyện Ý tưởng 9,2 · Lo
 
 Mười lỗi còn lại đã vá xong, khoá lời. Chương 1, 6, 9 chấm lại khi có tranh.
 
+
+Chương 1, đọc bản chữ trước khi vẽ, người lạ (29/12): Dễ hiểu 7 · Lời 8,5 · Cảm xúc 8 · Muốn đọc 8,5. Đã sửa: thêm khung Lạc nhảy ra khỏi tủ và câu cấm của thủ kho, giới thiệu bà nội, Mít, lý do mở tiệm, Nhớ hỏi Lạc là món gì.

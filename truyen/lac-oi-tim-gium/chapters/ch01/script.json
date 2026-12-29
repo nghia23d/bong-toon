@@ -10,7 +10,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, scenery, wide shot, rain, afternoon, {@xom}, a small pale mint primary school gate at the end, puddles, soft grey clouds.",
+   "action_en": "no humans, scenery, wide shot, heavy rain, afternoon, soft grey clouds, a narrow alley with potted plants, old mint green houses and electric wires, a small pale mint primary school gate at the end, puddles.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -269,7 +269,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Dép… Toàn dép chiếc trái không vậy?",
+     "text": "Dép… Toàn chiếc trái. Tui mất chiếc phải mà!",
      "x": 50,
      "y": 8
     }
@@ -488,6 +488,15 @@
      "text": "Kho Đồ Mất! Trên đời ai mất cái gì là rớt về đây hết!",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "nho",
+     "type": "say",
+     "text": "Leo thang mà mang ủng sắt chi vậy?",
+     "x": 50,
+     "y": 92,
+     "off": true,
+     "ten": "Nhớ"
     }
    ],
    "sfx": [],
@@ -630,7 +639,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, full body, {@kho} background, water splash. The boy: {nho.ca}, hit by three wet yellow raincoats flying at him from the shelves, one raincoat hangs over his head like a hood, his surprised face visible, stumbling backward.",
+   "action_en": "1boy, solo, full body, {@kho} background, water splash. The boy: {nho.ca}, hit by many wet yellow raincoats flying at him from the shelves, one raincoat hangs over his head like a hood, his surprised face visible, stumbling backward.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -715,7 +724,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Món nào cũng có thẻ ghi tên chủ. Ai đè tay lên chữ là thấy lúc món đó bị mất.",
+     "text": "Món nào cũng có thẻ ghi tên chủ. Sờ vô chữ là thấy hồi nó bị mất ra sao.",
      "x": 50,
      "y": 8
     },
@@ -802,7 +811,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nguyên chữ đó là “thất lạc”. Mà thấy cậu mừng quá, Nhớ không nỡ nói.",
+     "text": "Chắc là chữ “thất lạc”. Mà thấy nó mừng quá, Nhớ không nỡ nói.",
      "x": 50,
      "y": 98
     }
@@ -828,7 +837,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Chủ còn đi tìm thì kệ của món đó cao. Hết tìm thì kệ lún.",
+     "text": "Chủ còn kiếm thì kệ còn cao. Chủ thôi kiếm là kệ lún.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -865,7 +874,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, sitting on the floor, hugging his knees, full body, {@kho} background. The boy: {lac.ca}, small sad smile, looking at his string.",
+   "action_en": "1boy, solo, wide shot, from behind, sitting small on the floor, hugging his knees, full body, {@kho}. The boy: {lac.ca}, sitting alone in front of one old wooden shelf that is half sunk into the cracked stone floor, looking up at it, soft lantern light.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -903,9 +912,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "nho",
+     "type": "say",
+     "text": "Mà khoan. Ông là món gì vậy?",
+     "x": 50,
+     "y": 8,
+     "off": true,
+     "ten": "Nhớ"
+    },
+    {
      "who": "lac",
      "type": "say",
-     "text": "Sáu tuổi, sún răng, đi dép một bên. Dễ nhận lắm!",
+     "text": "Quên rồi. Mà nhớ chủ nè: sáu tuổi, sún răng. Dễ nhận lắm!",
      "x": 50,
      "y": 8
     },
@@ -1095,6 +1113,41 @@
    "shot": "",
    "cast": [
     {
+     "id": "lac",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, from behind, dynamic pose, full body, dark warehouse background, bright white light from an open cabinet door. The boy: {lac.ca}, jumping through an open wooden cabinet door into the bright light, one arm stretched forward, heavy iron boots.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "thukho",
+     "type": "yell",
+     "text": "Đứng lại! Món có thẻ không được ra khỏi kho!",
+     "x": 50,
+     "y": 8,
+     "off": true,
+     "ten": "Thủ kho"
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "30",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch01-p31",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
      "id": "nho",
      "version": "default",
      "position": "fg",
@@ -1111,6 +1164,15 @@
      "text": "Ra rồi! Về tới trường rồi!",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "lac",
+     "type": "say",
+     "text": "Đây là… bên ngoài hả?",
+     "x": 50,
+     "y": 92,
+     "off": true,
+     "ten": "Lạc"
     }
    ],
    "sfx": [
@@ -1124,12 +1186,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "30",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p31",
+   "id": "ch01-p32",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1140,11 +1202,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Bà nội Nhớ bán xôi trước cổng trường.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "banoi",
      "type": "say",
      "text": "Bạn thằng Nhớ hả con? Coi cái mặt tròn chưa kìa.",
      "x": 50,
-     "y": 8
+     "y": 88
     },
     {
      "who": "lac",
@@ -1159,12 +1228,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "31",
+   "image": "32",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p32",
+   "id": "ch01-p33",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1177,17 +1246,18 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, eating, upper body, evening, {@nha}. The boy: {lac.nua}, cheeks full of rice, chopsticks in his hand, very happy.",
+   "action_en": "1boy, solo, upper body, evening, {@nha}. The boy: {lac.nua}, holding a rice bowl and chopsticks, one grain of rice on his cheek, very happy, talking.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "me",
      "type": "say",
-     "text": "Ba má đi làm xa hả con? Thôi ở đây chơi. Trăng tròn ghê ha.",
+     "text": "Ba má đi làm xa hả? Thôi ở đây chơi. Coi kìa, trăng bữa nay tròn ghê.",
      "x": 50,
      "y": 8,
-     "off": true
+     "off": true,
+     "ten": "Mẹ Nhớ"
     },
     {
      "who": "lac",
@@ -1207,12 +1277,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "32",
+   "image": "33",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p33",
+   "id": "ch01-p34",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1244,12 +1314,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "33",
+   "image": "34",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p34",
+   "id": "ch01-p35",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1277,12 +1347,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "34",
+   "image": "35",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p35",
+   "id": "ch01-p36",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1309,7 +1379,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mít — 5 tuổi, đo hết mọi thứ",
+     "text": "Mít — em gái Nhớ, 5 tuổi, đo hết mọi thứ",
      "x": 50,
      "y": 98
     }
@@ -1317,12 +1387,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "35",
+   "image": "36",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p36",
+   "id": "ch01-p37",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1335,7 +1405,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng chủ nhật, tiệm mở cửa. Tìm một món, lấy công hai ngàn.",
+     "text": "Lạc tìm đồ giỏi quá, hai đứa mở tiệm luôn. Tìm một món, lấy công hai ngàn.",
      "x": 50,
      "y": 2
     }
@@ -1351,12 +1421,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "36",
+   "image": "37",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p37",
+   "id": "ch01-p38",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1384,12 +1454,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "37",
+   "image": "38",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p38",
+   "id": "ch01-p39",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1426,12 +1496,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "38",
+   "image": "39",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p39",
+   "id": "ch01-p40",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1451,14 +1521,14 @@
     {
      "who": "mit",
      "type": "say",
-     "text": "Ông nội em mất rồi.",
+     "text": "Ông nội mất rồi.",
      "x": 50,
      "y": 8
     },
     {
      "who": "mit",
      "type": "say",
-     "text": "Tìm giùm em nha.",
+     "text": "Tìm ông giùm em nha.",
      "x": 50,
      "y": 90
     }
@@ -1466,12 +1536,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "39",
+   "image": "40",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p40",
+   "id": "ch01-p41",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1499,12 +1569,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "40",
+   "image": "41",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p41",
+   "id": "ch01-p42",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1524,7 +1594,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "41",
+   "image": "42",
    "inset_portrait": null,
    "group_with": null
   }

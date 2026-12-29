@@ -10,7 +10,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, wide shot, late afternoon, golden light, {@bien}. A {@be}, one small orange red cloth is nailed on the mast and hangs still, the raft floats alone in the middle of the flat sea.",
+   "action_en": "no humans, wide shot, late afternoon, golden light, {@bien}. A {@be}, one small square frayed red cloth and one small plain white cloth are tied to the mast and hang straight down, the raft floats alone in the middle of the flat sea.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -43,7 +43,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, sitting, upper body, late afternoon, sea background. The girl: {beo.nua}, drinking from a coconut shell, tired, one hand on her throat, tongue out a little.",
+   "action_en": "1girl, solo, sitting, upper body, late afternoon, sea background. The girl: {beo.nua}, holding an empty coconut shell upside down, tired, one hand on her throat, tongue out a little.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -83,14 +83,14 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Vải người ta cho, kêu đúng tên người cho là có gió? Sao xưa giờ không ai biết?",
+     "text": "Ai cho vải thì kêu tên người đó là có gió? Sao xưa giờ không ai biết?",
      "x": 50,
      "y": 8
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Có ai cho không ai cái gì đâu mà biết. Tui cũng mới biết hồi sáng.",
+     "text": "Thời buổi này có ai cho ai cái gì đâu mà biết. Tui cũng mới biết hồi sáng.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -118,14 +118,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, from side, late afternoon, blurry sea background. The boy: {chi.nua}, annoyed, one eyebrow raised, looking up at a badly nailed red cloth on a wooden mast.",
+   "action_en": "1boy, solo, upper body, from side, late afternoon, blurry sea background. The boy: {chi.nua}, annoyed, one eyebrow raised, looking up at a small red cloth and a small white cloth tied to a wooden mast with one huge messy knot.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "chi",
      "type": "say",
-     "text": "Mà ai lấy đinh đóng vải vậy trời. Đưa đây.",
+     "text": "Mà ai cột vải như cột heo vậy trời. Đưa đây.",
      "x": 50,
      "y": 8
     }
@@ -151,14 +151,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, dynamic pose, upper body, late afternoon, golden light, dark background. The boy: {chi.nua}, focused sharp eyes, sewing at high speed, silver needle leaves a bright curved line of light in the air, thread flying around him.",
+   "action_en": "1boy, solo, dynamic pose, upper body, late afternoon, golden light, golden sky background, speed lines. The boy: {chi.nua}, focused sharp eyes, sewing a small loop onto a red cloth at high speed, silver needle leaves a bright curved line of light in the air, thread flying around him.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Chỉ sợ nước, sợ cao, sợ cá. Tay chỉ hết run đúng một lúc: lúc may.",
+     "text": "Thằng Chỉ sợ nước, sợ cao, sợ cá. Vậy mà cầm kim lên là tay hết run.",
      "x": 50,
      "y": 2
     }
@@ -192,7 +192,7 @@
      "expression": ""
     }
    ],
-   "action_en": "hands focus, close-up, head out of frame, late afternoon. Two pale slender hands hold the edge of a small old orange red cloth, the edge is torn in a smooth curved line, not cut.",
+   "action_en": "hands focus, close-up, head out of frame, late afternoon. Two pale slender hands hold the edge of a small square frayed old red cloth, one edge is torn in a smooth curved line, not cut.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -232,7 +232,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Còn miếng trắng này, mép gấp dày quá. Để tui tháo ra may lại.",
+     "text": "Miếng trắng này mép gấp dày quá. Để tui tháo mép ra may lại.",
      "x": 50,
      "y": 8
     }
@@ -336,16 +336,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "beo",
+     "type": "say",
+     "text": "Người vớt tui kể biển lặng như tờ, mà cái thúng cứ chạy tuốt vô bờ.",
+     "x": 50,
+     "y": 8,
+     "off": true,
+     "ten": "Bèo"
+    },
+    {
      "who": "chi",
      "type": "say",
-     "text": "Nên sáng nào bà cũng đứng kêu…",
+     "text": "Vậy hồi đó ai kêu tên cho có gió?",
      "x": 50,
      "y": 8
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Người vớt tui nói biển lặng mà cái thúng còn trớn, chạy tuốt vô bờ. Chắc nhờ miếng này.",
+     "text": "Không biết. Nên sáng nào tui cũng đứng đoán.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -380,14 +389,14 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "…Vậy mai kêu ai?",
+     "text": "…Vậy mai đoán tên gì?",
      "x": 50,
      "y": 8
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Cô Tư!",
+     "text": "Cô Tư! Không trúng thì mốt đoán tiếp.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -398,6 +407,59 @@
    "gap_after": "long",
    "reuse": null,
    "image": "11",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p11b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "beo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
+     "id": "chi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, 1boy, wide shot, from side, morning, {@song}. A {@be} speeds over the waves, one small square red cloth on the mast is full of wind. The girl: {beo.ca}, standing at the front, arms spread, shouting happily. The boy: {chi.ca}, hugging the mast with his eyes shut.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Sáng ra Bèo hết khan. Đoán “Cô Tư”: trật. Kêu “Bà Năm”: gió lên liền.",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "who": "chi",
+     "type": "yell",
+     "text": "Có một miếng giẻ mà đòi trốn Hãng Gió hả?!",
+     "x": 50,
+     "y": 78
+    },
+    {
+     "who": "beo",
+     "type": "yell",
+     "text": "Thì đi xin thêm!",
+     "x": 50,
+     "y": 92
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "11b",
    "inset_portrait": null,
    "group_with": null
   },
@@ -415,7 +477,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đảo Ngủ Trưa. Mặt trời đứng giữa trưa cũng như đang ngáp.",
+     "text": "Đảo Ngủ Trưa, trạm xin đầu tiên. Tới ông mặt trời cũng như đang ngáp.",
      "x": 50,
      "y": 2
     }
@@ -467,7 +529,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, solo, lying in a hammock, full body, day, thatched porch, palm trees background. {@sau}, sleeping deeply in an old hammock, straw hat on his face, a small bird nest with two eggs on top of the hat, spider webs on the hammock ropes.",
+   "action_en": "1boy, solo, lying in a hammock, full body, day, thatched porch, palm trees background. {@sau}, sleeping deeply in an old hammock, one straw hat covers his face, a small bird nest with two eggs sits on top of the straw hat, spider webs on the hammock ropes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -502,7 +564,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, solo, upper body, day, palm trees background. A friendly fisherman, 40 years old, brown skin, wide straw hat, holding a fish basket, waving one hand.",
+   "action_en": "1boy, solo, upper body, day, palm trees background. A friendly fisherman, 40 years old, fair light skin, wide cone hat, holding a fish basket, waving one hand.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -535,7 +597,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, solo, close-up, day, blurry palm trees background. A fisherman with a wide straw hat, looking to the side at a sleeping old man far behind, sad smile.",
+   "action_en": "1boy, solo, close-up, day, blurry palm trees background. A fisherman, 40 years old, fair light skin, wide cone hat, looking to the side at a sleeping old man far behind, sad smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -603,16 +665,23 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, solo, close-up, face focus, day, soft light. {@sau}, one sleepy eye half open, long white beard, straw hat lifted a little.",
+   "action_en": "1boy, solo, close-up, face focus, day, soft light. {@sau}, one sleepy eye half open, one straw hat with a small bird nest on top of it pushed up on his forehead.",
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nghe tiếng gõ mái nhà, ông Sáu hé một mắt.",
+     "x": 50,
+     "y": 2
+    },
     {
      "who": "sau",
      "type": "say",
      "text": "…Thằng nhỏ về chưa?",
      "x": 50,
-     "y": 8
+     "y": 88
     }
    ],
    "sfx": [],
@@ -702,7 +771,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Sáu tỉnh đúng một phút.",
+     "text": "Ông Sáu tỉnh được đúng một phút.",
      "x": 50,
      "y": 2
     }
@@ -715,22 +784,79 @@
    "group_with": null
   },
   {
+   "id": "ch02-p21b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "beo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, kneeling, from side, upper body, day, thatched porch, soft light, detailed background. The girl: {beo.nua}, bowing her head politely next to a hammock, holding one small faded lavender cloth with both hands, whispering, thin lavender mist drifts out of the cloth.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Con cám ơn ông Sáu. Gặp thằng nhỏ là con kêu nó về liền.",
+     "x": 50,
+     "y": 78
+    },
+    {
+     "who": "chi",
+     "type": "say",
+     "text": "Oáp… Ủa, tự nhiên buồn ngủ ngang vậy trời.",
+     "x": 50,
+     "y": 92,
+     "off": true,
+     "ten": "Chỉ"
+    }
+   ],
+   "sfx": [
+    {
+     "text": "PHÙ…",
+     "size": "S",
+     "x": 74,
+     "y": 60,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "21b",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
    "id": "ch02-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, wide shot, day, {@bien}. A {@tau} with full round white sails rushes over the sea toward a small green island, big white waves.",
+   "action_en": "no humans, wide shot, from side, day, {@song}. A {@tau} with full round white sails rushes over the waves straight toward one tiny wooden raft, a small green island far behind the raft.",
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Vừa rời đảo thì đụng tàu Hãng, căng buồm Út Mót.",
+     "x": 50,
+     "y": 2
+    },
     {
      "who": "linh",
      "type": "yell",
      "text": "BUỒM ÚT MÓT! BUỒM ÚT MÓT!",
      "x": 50,
-     "y": 10,
+     "y": 24,
      "off": true,
      "ten": "Lính"
     },
@@ -752,6 +878,48 @@
    "group_with": null
   },
   {
+   "id": "ch02-p22b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "beo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, upper body, from front, day, windy, {@song}. The girl: {beo.nua}, sly clever grin, holding up her long wooden ladle, one small faded lavender cloth is tied like a flag to the top end of the ladle, thin lavender mist drifts out of the cloth.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "chi",
+     "type": "say",
+     "text": "Vải ông Sáu cho bà, sao đòi trả Hãng?",
+     "x": 50,
+     "y": 8,
+     "off": true,
+     "ten": "Chỉ"
+    },
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Gió ông Sáu, ai hít là ngủ. Để tui quạt cho tụi nó hít!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "22b",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
    "id": "ch02-p23",
    "mood": "A",
    "place": null,
@@ -765,7 +933,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, full body, from front, dynamic, day, {@bien}. The girl: {beo.ca}, standing on a wooden raft that speeds over the water, holding up a small lavender cloth, shouting with a huge open mouth, soft lavender mist flows out behind her.",
+   "action_en": "1girl, solo, full body, from front, dynamic, day, {@song}. The girl: {beo.ca}, standing on a small wooden raft, swinging her long wooden ladle toward the viewer with both hands like a big fan, one small faded lavender cloth is tied like a flag to the top end of the ladle, shouting with a huge open mouth, a big stream of soft lavender mist flows from the cloth toward the viewer.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -832,7 +1000,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, upper body, day, sea background, lavender mist. The girl: {beo.nua}, falling asleep while standing, drooling, eyes half closed, still holding up a lavender cloth.",
+   "action_en": "1girl, solo, upper body, day, sea background, lavender mist. The girl: {beo.nua}, falling asleep while standing, drooling, eyes half closed, still holding up her long wooden ladle with a small lavender cloth tied to its top end.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -881,14 +1049,14 @@
     {
      "who": "chi",
      "type": "inner",
-     "text": "Hít trúng gió này là ngủ. Bèo mà ngủ trước là hết kêu.",
+     "text": "Miếng tím ông Sáu cho Bèo, chắc phải Bèo kêu mới có gió. Nó ngủ là thua.",
      "x": 50,
      "y": 8
     },
     {
      "who": "chi",
      "type": "inner",
-     "text": "Phải bịt mũi. Mà có mỗi một cái kẹp.",
+     "text": "Hai đứa hai cái mũi. Mà có đúng một cái kẹp.",
      "x": 50,
      "y": 88
     }
@@ -928,7 +1096,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Sai tên rồi. Im re. Trả cái kẹp đây.",
+     "text": "Nghẹt mũi thành “Ôg Xáu” rồi. Sai tên là hết gió. Trả cái kẹp đây.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -956,18 +1124,23 @@
      "expression": ""
     }
    ],
-   "action_en": "feet focus, close-up, head out of frame, day, wooden raft floor. A long silver thread is tied around the big toe of a girl's bare foot in a rope sandal, the thread is pulled tight.",
+   "action_en": "1girl, 1boy, wide shot, from side, full body, day, {@song}, a small wooden raft, lavender mist. The girl: {beo.ca}, standing at the front of the raft, half asleep, raising her long wooden ladle with a small lavender cloth tied to its top end. The boy: {chi.ca}, sitting behind her on the raft, a wooden clothespin on his nose, pulling one long silver thread that is tied to her big toe.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "chi",
      "type": "say",
-     "text": "Bà cứ kêu. Bà gục là tui giật.",
+     "text": "Tui cột chỉ vô ngón chân bà rồi. Bà gục là tui giật!",
      "x": 50,
-     "y": 8,
-     "off": true,
-     "ten": "Chỉ"
+     "y": 8
+    },
+    {
+     "who": "chi",
+     "type": "say",
+     "text": "Ráng kêu nữa đi, tụi nó sắp ngủ hết rồi!",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -991,7 +1164,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, full body, dynamic, day, {@bien}, lavender mist. The girl: {beo.ca}, hopping on one leg, one foot pulled up by a silver thread, shouting with sleepy crying eyes, holding up a lavender cloth.",
+   "action_en": "1girl, solo, full body, dynamic, day, {@song}, lavender mist. The girl: {beo.ca}, on a wooden raft, hopping on one leg, one foot pulled up by a silver thread, shouting with sleepy crying eyes, holding up her long wooden ladle with a small lavender cloth tied to its top end.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1025,7 +1198,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "multiple boys, from above, day, white ship deck, lavender mist, detailed background. Many {@linh}s sleep in a big pile on the deck, {@quan} sleeps standing up with a snot bubble, white tall hat on his nose.",
+   "action_en": "multiple boys, from above, day, white ship deck, lavender mist, detailed background. Many {@linh}s sleep in a big pile on the deck, {@quan} sleeps standing up with a snot bubble, his hat slipped down over his eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1058,7 +1231,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tàu địch ngủ hết. Bèo cũng ngủ. Gió tắt mà bè còn trớn, không ai cầm lái.",
+     "text": "Tàu địch ngủ hết. Bèo cũng ngủ. Hồi nãy quạt hăng quá, bè bị đẩy lùi thẳng vô bãi đá.",
      "x": 50,
      "y": 2
     }
@@ -1150,7 +1323,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, from below, full body, dynamic, day, {@be}, black rocks and white foam on both sides. The boy: {chi.ca}, standing wide, pushing a big steering oar with his whole body, looking straight down at the water, gritting his teeth, brave.",
+   "action_en": "1boy, solo, from below, full body, dynamic, day, {@be}, black rocks and white foam on both sides. The boy: {chi.ca}, a wooden clothespin on his nose, standing wide, pushing a big steering oar with his whole body, looking straight down at the water, gritting his teeth, brave.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -1166,6 +1339,39 @@
    "gap_after": "long",
    "reuse": null,
    "image": "34",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p34b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "chi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, sitting, upper body, from front, late afternoon, calm sea background, black rocks far behind him. The boy: {chi.nua}, exhausted, messy hair, a wooden clothespin on his nose, hugging a wooden steering oar, shaky small proud smile, one tear.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "chi",
+     "type": "inner",
+     "text": "Mình… vừa nhìn thẳng xuống nước luôn.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "34b",
    "inset_portrait": null,
    "group_with": null
   },
@@ -1212,7 +1418,80 @@
    "group_with": null
   },
   {
+   "id": "ch02-p35b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "beo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, from front, upper body, dusk, orange sky, calm sea background. The girl: {beo.nua}, holding out one small plain white cloth toward the viewer with both hands, warm honest smile, soft eyes.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Ông mà dám lái hả? Vậy miếng trắng này, tui giao ông may chung luôn.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Mà nhớ chừa lại một ô nha.",
+     "x": 50,
+     "y": 90
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "35b",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
    "id": "ch02-p36",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "chi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "hands focus, close-up, from above, head out of frame, dusk, orange light, wooden raft floor. Two pale slender hands push three small cloths together on the floor, one white cloth, one red cloth, one lavender cloth, their curved torn edges fit together exactly like puzzle pieces.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "chi",
+     "type": "say",
+     "text": "Tháo mép gấp ra, miếng trắng cũng rách cong. Ba miếng khít rịt, y như một tấm bị xé.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "36",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p37",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1231,14 +1510,14 @@
      "expression": ""
     }
    ],
-   "action_en": "no humans, close-up, dusk, orange sky background. A {@co} on a crooked mast: one white cloth, one orange red cloth, one lavender cloth sewn together with very neat stitches, one empty hole with a curved edge between them.",
+   "action_en": "no humans, close-up, dusk, orange sky background. A {@co} on a crooked mast: one white cloth, one red cloth, one lavender cloth sewn together with very neat stitches, one empty hole with a curved edge between them.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "chi",
      "type": "say",
-     "text": "May xong rồi đó. Mà ô này chừa cho ai?",
+     "text": "May xong rồi đó. Mà ô này bà chừa cho ai?",
      "x": 50,
      "y": 8,
      "off": true,
@@ -1257,12 +1536,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "36",
+   "image": "37",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch02-p37",
+   "id": "ch02-p38",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1282,14 +1561,14 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Đừng. Gió của tui chắc xìu lắm.",
+     "text": "Đừng. Vải tui cho chắc ra gió xìu lắm.",
      "x": 50,
      "y": 8
     },
     {
      "who": "chi",
      "type": "say",
-     "text": "Với lại… buồm tàu tụi nó cũng tui may.",
+     "text": "Với lại… buồm cái tàu rượt mình cũng là tui may.",
      "x": 50,
      "y": 88
     }
@@ -1297,7 +1576,7 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "37",
+   "image": "38",
    "inset_portrait": null,
    "group_with": null
   }

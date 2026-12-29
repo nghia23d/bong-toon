@@ -52,3 +52,5 @@ Vòng 10 (29/12): Dễ hiểu 8,5 · Thoại 8,5 · Tranh 7,5 · Muốn đọc 8
 Vòng 11 (29/12): Dễ hiểu 8,5 · Thoại 8,5 · Tranh 7,5 · Muốn đọc 8. Sau vòng 11: tách khung 31 thành hai (30b hai lính la, 31 Bèo dùng lại tranh đúng mặt), khung 28 dùng ba lính đội mũ ăn chung một nồi, ống quần Chỉ về đúng màu, sửa một câu.
 
 **Vòng 12 (29/12): Dễ hiểu 8,5 · Thoại 8,5 · Tranh 8 · Muốn đọc 8,5. Đạt, đăng.** Sau vòng 12 vá thêm: miếng giẻ trên cột ở khung 33, câu dặn của bà cố.
+Chương 2, đọc bản chữ trước khi vẽ (29/12, Dễ hiểu · Lời · Cảm xúc · Muốn đọc): lần 1 7 · 8 · 8 · 8; lần 2 7,5 · 8,5 · 8,5 · 8,5; lần 3 7 · 8,5 · 8,5 · 8,5; lần 4 7,5 · 8,5 · 8,5 · 8,5. Sửa sau lần 4: đoạn gặp tàu Hãng đổi thành quạt gió ra phía tàu, bè bị đẩy lùi vô bãi đá; vải cột lên đầu cái vá; ông Sáu nghe tiếng gõ mái nên hé mắt.
+Chương 3, bản chữ trước khi vẽ (29/12): Dễ hiểu 8,5 · Lời 9 · Cảm xúc 9 · Muốn đọc 8,5. Sửa: Bèo xưng tên, vì sao không gọi ông Sáu, quan thu nợ ra sao sau khi tàu đâm nhau.

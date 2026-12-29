@@ -33,6 +33,20 @@ def soat(t,luat,ten=()):
     if len(t)>1500: o.append(f'dài {len(t)} chữ cái: bớt còn một hành động chính, hai ba món đồ')
     o+=[f'có tên nhân vật "{x}": máy viết tên lên tranh' for x in ten if re.search(rf'(?<!\{{)\b{x}\b',t)]
     return o
+# góc máy: người đọc chấm tranh dưới 8 nhiều lần vì "khung nào cũng một người đứng nhìn thẳng" (Kẻ Mượn Bóng chương 5, bảy vòng)
+DONG=r'wide shot|from (above|below|behind|side)|over-the-shoulder|dynamic|dutch angle|foreshortening|high angle|low angle|profile|pov|peeking|running|jumping|falling|flying|midair|lying|throwing|fighting|extreme close-up|bowing|kneeling'
+def chan_dung(t):   # một người, cỡ ngực hoặc mặt, nhìn thẳng, không góc không động tác
+    dau=re.match(r'[^.]*',t)[0]; return bool(re.search(r'\b1(boy|girl)\b',dau) and not re.search(r'\b1girl, 1boy|no humans|focus',dau) and re.search(r'upper body|close-up|portrait|cowboy shot',dau) and not re.search(DONG,dau))
+def goc_may(ks,T):
+    o=[]; run=[]
+    for k in ks+[None]:
+        if k and chan_dung(T[k]): run.append(k); continue
+        if len(run)>3: o.append(f'{run[0]} → {run[-1]}: {len(run)} khung liền đều một người nhìn thẳng. Đổi bớt: cảnh rộng thấy chỗ đứng, nhìn qua vai, góc thấp, cận tay, cận mắt')
+        run=[]
+    n=sum(chan_dung(T[k]) for k in ks); r=sum(bool(re.search('wide shot|scenery',re.match(r'[^.]*',T[k])[0])) for k in ks)
+    if n>.45*len(ks): o.append(f'chương {ks[0].split(":")[0]}: {n}/{len(ks)} khung là chân dung nhìn thẳng, nên dưới 45%')
+    if r<4: o.append(f'chương {ks[0].split(":")[0]}: chỉ {r} cảnh rộng, nên có ít nhất 4')
+    return o
 if __name__=='__main__':
     T=json.load(open(D+'ta-anh.json')); luat=CHUNG+json.load(open(D+'world.json')).get('anime',{}).get('soat',[]); n=0
     ten=[json.load(open(f'{D}characters/{i}/bible.json')).get('name','') for i in os.listdir(D+'characters') if os.path.exists(f'{D}characters/{i}/bible.json')]; ten=[x.split()[-1] for x in ten if x]
@@ -41,4 +55,9 @@ if __name__=='__main__':
         t=do_vat(t,*the)
         if sys.argv[1:] and not (k in sys.argv[1:] or k.split(':')[0] in sys.argv[1:]): continue
         for m in soat(t,luat,ten): n+=1; print(f'{k}  {m}')
+    C={}
+    for k in T:
+        if not sys.argv[1:] or k.split(':')[0] in sys.argv[1:]: C.setdefault(k.split(':')[0],[]).append(k)
+    for ks in C.values():
+        for m in goc_may(ks,T): n+=1; print('góc máy  '+m)
     print('✓ lời tả sạch' if not n else f'{n} chỗ cần xem'); sys.exit(1 if n else 0)

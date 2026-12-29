@@ -44,8 +44,9 @@ Người chấm từng khung không thấy lỗi nối giữa các khung (Hến 
 Người chấm đã biết truyện luôn thấy dễ hiểu, nên điểm của họ không tính (Nghĩa từng chê chương 1 Chạy Trước Biển khó hiểu trong khi người chấm cho 8,2).
 
 1. Ghi tóm tắt chương vừa xong vào `<truyện>/story/da-ke.json` (`{"1": "...", "2": "..."}`), chỉ gồm điều người đọc đã biết, không lộ bí mật.
-2. `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs <chương>` → ảnh màn hình điện thoại, tờ ghép `to-*.jpg`, `lenh.txt`. Tự soát tờ ghép trước: bong bóng chỉ đúng người, không che mặt, lời khớp tranh. Chữ tràn mép, bóng đè nhau thì để máy dò: `TRUYEN=<slug> DA_DUNG=1 node tools/ve-anh/soat-bong.mjs <chương>`.
-3. Giao **agent Sonnet mới** đúng một câu: `Đọc <đường dẫn lenh.txt> và làm đúng từng bước.` Thiếu dòng `ĐÃ ĐỌC: <đủ số ảnh>` thì bài không tính.
+2. `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs <chương>` → mỗi ảnh là một, hai khung nguyên vẹn (nét gấp đôi màn hình điện thoại), tờ ghép `to-*.jpg` sáu ảnh một tờ, `lenh.txt`. **Tự soi từng khung cỡ lớn trước, gom hết lỗi sửa một lượt rồi mới gọi người chấm**: bong bóng chỉ đúng người, không che mặt, lời khớp tranh, mặt nhân vật giống nhau giữa các khung, tay chân, đồ vật đúng thời, đúng luật của truyện. Chữ tràn mép, bóng đè nhau thì để máy dò: `TRUYEN=<slug> DA_DUNG=1 node tools/ve-anh/soat-bong.mjs <chương>`.
+3. Giao **hai agent Sonnet mới, không biết nhau** (Nghĩa chốt 29/12: "nhớ chấm kĩ"), mỗi người đúng một câu: `Đọc <đường dẫn lenh.txt> và làm đúng từng bước.` Thiếu dòng `ĐÃ ĐỌC: <đủ số ảnh>` thì bài không tính. Lấy **điểm thấp hơn** ở từng cột; cả hai cùng từ 8 ở mọi cột mới đăng. Khung bị cả hai cùng chê, hoặc bị chê hai vòng liền, thì đổi cách kể hoặc vẽ lại, không vá thêm.
+   Rẻ hơn: khung chốt vừa vẽ lại thì hỏi riêng một agent với đúng tấm đó, không kèm chữ, "nhìn thấy gì lạ?"; trả lời trúng ý rồi mới chấm cả chương.
 4. Kể sai, hoặc dễ hiểu dưới 8: sửa chữ rồi giao agent mới khác. Cột nào dưới 8 cũng làm vậy. Sau 3 vòng vẫn kẹt ở một cột thì đổi cách (đổi cảnh, đổi khung), đừng đăng.
 
 Chỗ người đọc hay khựng: nhân vật phụ không được nhắc tên trong chương (thêm thẻ tên ở lần đầu xuất hiện), không nói ai làm gì và vì sao, tranh có chi tiết lạ mà không ai giải thích.

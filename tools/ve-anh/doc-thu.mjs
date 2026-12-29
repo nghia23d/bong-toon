@@ -23,7 +23,7 @@ execFileSync('npx', ['astro', 'build', '--outDir', DIST], { env: { ...process.en
 
 const { chromium } = createRequire(`${homedir()}/pt-coach/`)('playwright-core');
 const b = await chromium.launch({ executablePath: process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' });
-const p = await b.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' }); // reduce: bong bóng hiện ngay, không chụp trúng lúc đang mờ
+const p = await b.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, reducedMotion: 'reduce' }); // reduce: bong bóng hiện ngay, không chụp trúng lúc đang mờ
 const loi = []; p.on('pageerror', (e) => loi.push(String(e)));
 await p.route('**/*', (r) => { // đọc thẳng từ dist, không cần máy chủ; chặn mọi thứ bên ngoài để khỏi cộng vào lượt xem thật
   const u = new URL(r.request().url()), f = DIST + decodeURIComponent(u.pathname) + (u.pathname.endsWith('/') ? 'index.html' : '');
@@ -31,15 +31,17 @@ await p.route('**/*', (r) => { // đọc thẳng từ dist, không cần máy ch
 });
 await p.goto(`http://localhost/truyen/${slug}/chuong-${n}/`, { waitUntil: 'networkidle' }); await p.waitForTimeout(1000);
 const cao = await p.evaluate(() => document.documentElement.scrollHeight), man = [];
-for (let y = 0; y < cao - 40; y += 800) {
-  await p.evaluate((y) => scrollTo({ top: y, behavior: 'instant' }), y); await p.waitForTimeout(350);
-  const f = `${OUT}/${pad(man.length)}.jpg`; await p.screenshot({ path: f, type: 'jpeg', quality: 82 }); man.push(f);
-  if (y + 844 >= cao) break;
-}
+for (let y = 0; y < cao; y += 700) { await p.evaluate((y) => scrollTo({ top: y, behavior: 'instant' }), y); await p.waitForTimeout(60); } // cho ảnh lười nạp hết
+await p.evaluate(async () => { await Promise.all([...document.images].filter((i) => !i.complete).map((i) => new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 4000); }))); scrollTo({ top: 0, behavior: 'instant' }); }); await p.waitForTimeout(400);
+// Cắt theo khung tranh, không cắt theo màn: trước 29/12 mỗi ảnh là một màn 844px, khung nào cũng bị xẻ đôi giữa hai ảnh nên người chấm nhìn không ra. Mỗi ảnh gồm một hay hai khung trọn vẹn, nét gấp đôi như điện thoại thật.
+const K = await p.evaluate(() => [...document.querySelectorAll('.panel')].map((k) => { const r = k.getBoundingClientRect(); return Math.ceil(r.bottom + scrollY); })), doan = []; let dau = 0, cuoiKhung = 0;
+for (const day of K) { if (cuoiKhung > dau && day - dau > 900) { doan.push([dau, cuoiKhung]); dau = cuoiKhung; } cuoiKhung = day; }
+doan.push([dau, cuoiKhung], [cuoiKhung, Math.min(cao, cuoiKhung + 480)]);
+for (const [y, y2] of doan) { const f = `${OUT}/${pad(man.length)}.jpg`; await p.screenshot({ path: f, type: 'jpeg', quality: 84, fullPage: true, clip: { x: 0, y, width: 390, height: y2 - y } }); man.push(f); }
 await b.close();
-for (let k = 0; k < man.length; k += 18) {
-  const g = man.slice(k, k + 18);
-  await sharp({ create: { width: 9 * 400, height: Math.ceil(g.length / 9) * 854, channels: 3, background: '#f0f' } }).composite(g.map((f, i) => ({ input: f, left: (i % 9) * 400, top: Math.floor(i / 9) * 854 }))).jpeg({ quality: 84 }).toFile(`${OUT}/to-${k / 18 + 1}.jpg`);
+for (let k = 0; k < man.length; k += 6) { // tờ ghép để tự soát, sáu ảnh một tờ, đủ lớn để thấy tay chân
+  const g = await Promise.all(man.slice(k, k + 6).map((f) => sharp(f).resize(420).toBuffer({ resolveWithObject: true })));
+  await sharp({ create: { width: 6 * 430, height: Math.max(...g.map((x) => x.info.height)), channels: 3, background: '#f0f' } }).composite(g.map((x, i) => ({ input: x.data, left: i * 430, top: 0 }))).jpeg({ quality: 86 }).toFile(`${OUT}/to-${k / 6 + 1}.jpg`);
 }
 const T = JSON.parse(readFileSync(`src/data/${slug}.json`, 'utf8')), O = `${process.cwd()}/${OUT}`;
 const cuoi = !existsSync(`${R}/chapters/ch${pad(n + 1)}/script.json`) && n > 1; // chương kết không có móc sang chương sau, hỏi cái kết thay vào
@@ -47,15 +49,15 @@ writeFileSync(`${OUT}/lenh.txt`, `Bạn là một độc giả Việt 18 tuổi,
 
 Truyện: "${T.title}".${n > 1 ? ` Tóm tắt các chương trước (bạn được kể lại):\n${Array.from({ length: n - 1 }, (_, i) => `Chương ${i + 1}: ${ke[i + 1]}`).join('\n')}` : ' Đây là chương đầu tiên.'}
 
-VIỆC CỦA BẠN: đọc CHƯƠNG ${n} qua ${man.length} ảnh chụp màn hình điện thoại, đúng thứ tự, từng ảnh một, bằng công cụ Read:
+VIỆC CỦA BẠN: đọc CHƯƠNG ${n} qua ${man.length} ảnh chụp trang đọc trên điện thoại, đúng thứ tự, từng ảnh một, bằng công cụ Read:
 ${O}/00.jpg, 01.jpg, … tới ${pad(man.length - 1)}.jpg (cùng thư mục).
-Hai ảnh liền nhau chồng lên nhau một chút, đó là do cuộn trang. Chỉ đọc ${man.length} ảnh này, KHÔNG mở file nào khác (kể cả to-*.jpg), KHÔNG sửa gì.
+Mỗi ảnh là một hoặc hai khung tranh trọn vẹn, ảnh sau nối liền ngay dưới ảnh trước. Chỉ đọc ${man.length} ảnh này, KHÔNG mở file nào khác (kể cả to-*.jpg), KHÔNG sửa gì.
 
 Trả lời bằng tiếng Việt, đúng mẫu:
 ĐÃ ĐỌC: <số ảnh>
 1) KỂ LẠI: 8–10 câu, chuyện gì xảy ra theo thứ tự. Chỗ nào bạn phải đoán thì ghi "(đoán)".
 2) CÂU KHÓ HIỂU: chép nguyên câu, nói vì sao khó hiểu, đề nghị câu thay (ngắn, đúng giọng người nói). Không có thì ghi "không có".
-3) LỖI TRANH: ảnh số mấy, lỗi gì (tay chân sai, nhân vật đổi áo/tóc, bong bóng chỉ sai người, vật bay lơ lửng, tranh không khớp lời). Chỉ ghi lỗi nhìn thấy thật, xếp nặng trước nhẹ sau.
+3) LỖI TRANH: ảnh số mấy, lỗi gì (tay chân sai, nhân vật đổi áo/tóc, bong bóng chỉ sai người, vật bay lơ lửng, tranh không khớp lời). Chỉ ghi lỗi nhìn thấy thật, xếp nặng trước nhẹ sau; trước khi ghi một lỗi thì mở lại đúng ảnh đó xem lần nữa cho chắc.
 4) ĐIỂM (thang 10, cho lẻ 0,5, chấm thẳng tay): Dễ hiểu / Lời thoại tự nhiên / Tranh / ${cuoi ? 'Cái kết có trọn vẹn không (đây là chương cuối cùng của truyện)' : 'Muốn đọc chương sau'}. Mỗi điểm một câu lý do.
 `);
 console.log(`${O}/lenh.txt · ${man.length} màn · cao ${cao} · lỗi trang ${loi.length} ${loi[0] || ''}`);

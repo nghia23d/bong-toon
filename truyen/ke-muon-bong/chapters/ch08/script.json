@@ -77,7 +77,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cộc gõ theo mấy tiếng. Hắn có nghe. Mà hắn cứ đi.",
+     "text": "Cộc gõ vô thân cây mấy tiếng. Hắn khựng lại một chút, rồi vẫn đi.",
      "x": 50,
      "y": 98
     }
@@ -109,7 +109,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, 1boy, piggyback, carrying, from front, full body, day, green forest, sunlight through trees, detailed background. The girl: {hac.ca}, blank empty grey eyes, riding on the boy's back, arms hanging over his shoulders. The boy: {mun.denca}, carrying the girl on his back, tired, sweat, small brave smile.",
+   "action_en": "1girl, 1boy, wide shot, piggyback, carrying, from front, full body, day, green forest, sunlight through trees, detailed background. The girl: {hac.ca}, blank empty grey eyes, riding on the boy's back, arms hanging over his shoulders. The boy: {mun.denca}, carrying the girl on his back, tired, sweat, small brave smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -200,7 +200,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, 1girl, from behind, full body, night, dark background, forest path, huge closed dark brown wooden double gate with diagonal braces ahead in a high stone wall. A boy with messy short black hair and a plain black shirt carries a girl with short dark blue bob hair and a white mandarin collar jacket with navy trim, navy cloth belt and loose navy trousers on his back, {@coc} beside them.",
+   "action_en": "1boy, 1girl, very wide shot, from behind, full body, night, dark background, forest path, huge closed dark brown wooden double gate with diagonal braces ahead in a high stone wall. A boy with messy short black hair and a plain black shirt carries a girl with short dark blue bob hair and a white mandarin collar jacket with navy trim, navy cloth belt and loose navy trousers on his back, {@coc} beside them. Many round glowing white eyes in the dark forest behind them.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -549,11 +549,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Thầy Dù vịn cổng đứng lên.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "truong",
      "type": "say",
      "text": "Cha mở đây, Hạc.",
      "x": 50,
-     "y": 8
+     "y": 88
     }
    ],
    "sfx": [],
@@ -642,7 +649,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, kneeling, from above, night, {@san}, warm lantern light. The boy: {mun.denca}, kneeling on clean bright stone, hands on his knees, looking down. Villagers in ancient asian linen robes with cloth belts in cream, brown and grey, fair skin stand around him far away.",
+   "action_en": "1boy, solo, wide shot, kneeling, from above, night, {@san}, warm lantern light. The boy: {mun.denca}, kneeling on clean bright stone, hands on his knees, looking down. Villagers in ancient asian linen robes with cloth belts in cream, brown and grey, fair skin stand around him far away.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -708,7 +715,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, night, warm lantern light. The boy: {mun.den}, crying and laughing at the same time, a round rice cake in his mouth.",
+   "action_en": "1boy, solo, close-up, night, warm lantern light. The boy: {mun.den}, crying and laughing at the same time, holding a round rice cake with one bite mark.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -914,9 +921,17 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Thiếu ruột thịt gọi trước, bóng không ra. Thầy tìm cách mười sáu năm rồi con.",
+     "text": "Phải ruột thịt gọi trước. Ruột thịt con chỉ có hắn, mà lòng hắn trống trơn.",
      "x": 50,
-     "y": 88,
+     "y": 74,
+     "off": true
+    },
+    {
+     "who": "du",
+     "type": "say",
+     "text": "Thầy tìm cách mười sáu năm rồi con.",
+     "x": 50,
+     "y": 92,
      "off": true
     }
    ],
@@ -964,6 +979,45 @@
    "gap_after": "short",
    "reuse": null,
    "image": "26",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch08-p26b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
+     "id": "du",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, from behind, upper body, night, warm candle light, dark background. The boy: {mun.den}, sitting on a wooden doorstep seen from behind, his head leaning on the shoulder of a man in a sage green robe with shoulder-length wavy dark brown hair, hundreds of small candle flames far in front of them.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mun",
+     "type": "say",
+     "text": "…Dạ. Vậy mai con đứng kế thầy nghen.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "26b",
    "inset_portrait": null,
    "group_with": null
   }

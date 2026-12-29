@@ -72,7 +72,14 @@
      "type": "say",
      "text": "Nghe tiếng mà quay đầu lại là cá thần dưới hồ trồi lên nuốt.",
      "x": 50,
-     "y": 88
+     "y": 18
+    },
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Bịt tai cũng vậy. Nó nói ngay trong đầu.",
+     "x": 50,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -144,7 +151,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, 1boy, walking, from front, full body, day, {@ho}, detailed background. The boy: {ruoi.ca}, walking with a stiff neck looking straight ahead, pale blue glow around his neck. The girl: {mo.ca}, walking beside him pulling {@xe}.",
+   "action_en": "1girl, 1boy, wide shot, walking, from front, full body, day, {@ho}, detailed background. The girl: {mo.ca}, walking ahead, pulling {@xe}. The boy: {ruoi.ca}, walking beside her with a stiff neck looking straight ahead, pale blue glow around his neck.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -225,14 +232,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, 1boy, sitting back to back, full body, day, {@ho}. The girl: {mo.ca}, sitting on the ice, eating a round white steamed bun, another bun in her other hand. The boy: {ruoi.ca}, sitting behind her back to back, eating a bun, looking straight ahead.",
+   "action_en": "1girl, 1boy, sitting back to back, full body, day, {@ho}. The girl: {mo.ca}, sitting on the ice, holding a half-eaten round white steamed bun, another bun in her other hand, talking. The boy: {ruoi.ca}, sitting behind her back to back, eating a bun, looking straight ahead. {@xe} stands next to them, a small bronze gong and a wooden stick hang on the sled.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mày mua hai phần chi vậy?",
+     "text": "Ủa, sao mày mua dư một phần?",
      "x": 50,
      "y": 8
     },
@@ -265,7 +272,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, close-up, day, blurry frozen lake background. The girl: {mo.nua}, forcing herself to chew the second bun, cheeks full, eyes wet, looking down at something beside her.",
+   "action_en": "1girl, solo, close-up, day, blurry frozen lake background. The girl: {mo.nua}, forcing herself to chew the second bun, cheeks full, eyes wet, one hand resting on a big bundle wrapped in plum purple cloth beside her, looking down at it.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -360,6 +367,13 @@
      "x": 50,
      "y": 8,
      "off": true
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Lời hứa ghì cổ Rưỡi lại, không cho quay.",
+     "x": 50,
+     "y": 96
     }
    ],
    "sfx": [
@@ -751,33 +765,20 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [
-    {
-     "id": "mo",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    },
-    {
-     "id": "ruoi",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "1girl, 1boy, running, from front, full body, dynamic, day, frozen lake, cracking ice behind them, detailed background. The boy: {ruoi.ca}, running and pulling {@xe} by the rope. The girl: {mo.ca}, running beside him, pushing the sled.",
+   "cast": [],
+   "action_en": "no humans, wide shot, from above, day, frozen lake with one big round hole in the ice. One gigantic pale blue catfish sinks backward into the dark water, belly up, white foam, floating ice blocks.",
    "background_en": "",
    "technique": null,
-   "dialogue": [
+   "dialogue": [],
+   "sfx": [
     {
-     "who": "mo",
-     "type": "shout",
-     "text": "Bờ kìa!",
+     "text": "ÙMMM",
+     "size": "L",
      "x": 50,
-     "y": 8
+     "y": 24,
+     "rotate": -8
     }
    ],
-   "sfx": [],
    "gap_after": "short",
    "reuse": null,
    "image": "22",
@@ -804,7 +805,46 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, 1boy, lying on the snow, from above, full body, day, snowy lake shore, detailed background. The boy: {ruoi.ca} and the girl: {mo.ca} lie on their backs side by side in the snow, exhausted, laughing, breath steam.",
+   "action_en": "1girl, 1boy, running, from front, full body, dynamic, day, frozen lake, cracking ice behind them, detailed background. The girl: {mo.ca}, running, one hand holding her hat, shouting. The boy: {ruoi.ca}, running beside her and pulling {@xe} by the rope.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "shout",
+     "text": "Bờ kìa!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "23",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch03-p24",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, 1boy, lying on the snow, from above, full body, one continuous background, day, snowy lake shore. The girl: {mo.ca}, lying on her back in the snow, laughing. The boy: {ruoi.ca}, lying on his back in the snow near her, exhausted, laughing, breath steam.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -826,12 +866,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "23",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch03-p24",
+   "id": "ch03-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -851,7 +891,7 @@
     {
      "who": "hovang",
      "type": "say",
-     "text": "Con đạp kìa! Con tui đạp trong bụng mẹ nó kìa! Ha ha!",
+     "text": "Nó đạp kìa! Con tui đạp trong bụng mẹ nó kìa! Ha ha!",
      "x": 50,
      "y": 12,
      "off": true
@@ -860,12 +900,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "24",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch03-p25",
+   "id": "ch03-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -893,12 +933,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "25",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch03-p26",
+   "id": "ch03-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -918,7 +958,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Cậu muốn nghe thêm không? Chỉ cần nói: tôi sẽ không bao giờ…",
+     "text": "Muốn nghe nốt câu cha cậu hứa không? Nói theo tôi: tôi sẽ không bao giờ…",
      "x": 50,
      "y": 8
     }
@@ -926,12 +966,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "26",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch03-p27",
+   "id": "ch03-p28",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -973,12 +1013,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "27",
+   "image": "28",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch03-p28",
+   "id": "ch03-p29",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1015,12 +1055,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "28",
+   "image": "29",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch03-p29",
+   "id": "ch03-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1039,27 +1079,34 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, 1boy, sitting beside a small campfire, night, dark blue sky, snowy pine forest. The boy: {ruoi.nua}, looking at the girl. The girl: {mo.nua}, looking into the fire, hugging her knees.",
+   "action_en": "1girl, 1boy, wide shot, sitting beside a small campfire, night, dark blue sky, snowy pine forest. The girl: {mo.nua}, looking into the fire, hugging her knees. The boy: {ruoi.nua}, looking at the girl.",
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm. Khế đi mất từ hồi nào.",
+     "x": 50,
+     "y": 2
+    },
     {
      "who": "ruoi",
      "type": "say",
      "text": "Mơ. Đứa nhỏ kêu “chị Hai” là ai vậy?",
      "x": 50,
-     "y": 8
+     "y": 88
     }
    ],
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "29",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch03-p30",
+   "id": "ch03-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1087,7 +1134,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "30",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   }

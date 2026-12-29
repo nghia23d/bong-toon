@@ -90,7 +90,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Kiểu gõ đó… của anh em tao.",
+     "text": "Kiểu gõ đó… hai anh em tao đặt ra.",
      "x": 50,
      "y": 8
     },
@@ -291,6 +291,32 @@
    "group_with": null
   },
   {
+   "id": "ch10-p09b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1boy, child, solo, full body, dark, black background, warm golden glow. A small round black shadow shell breaks open like an egg, a small boy, 7 years old, short messy black hair, plain white shirt, steps out of the black ink, glowing softly, looking up.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cái bóng nhỏ xíu nhớ ra mình là ai.",
+     "x": 50,
+     "y": 2
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "09b",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
    "id": "ch10-p10",
    "mood": "A",
    "place": null,
@@ -337,7 +363,7 @@
     {
      "who": "tre",
      "type": "say",
-     "text": "Anh Hai lạnh không? Vô lẹ đi!",
+     "text": "Anh Hai lạnh không? Cổng mở rồi, vô lẹ đi!",
      "x": 50,
      "y": 8
     }
@@ -473,7 +499,7 @@
     {
      "who": "du",
      "type": "shout",
-     "text": "Đốt nến lên, có sáng bóng mới ra! Gọi tên nó đi!",
+     "text": "Đốt nến lên, có sáng bóng mới ra! Lặng, gọi nó đi!",
      "x": 50,
      "y": 8
     }
@@ -530,11 +556,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Lặng đứng đơ, lòng lại trống trơn. Cả làng gọi liều.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "all",
      "type": "yell",
      "text": "MUN!",
      "x": 50,
-     "y": 8
+     "y": 88
     }
    ],
    "sfx": [],
@@ -599,7 +632,7 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Phải ruột thịt gọi trước…",
+     "text": "Vẫn phải ruột thịt gọi trước…",
      "x": 50,
      "y": 88,
      "off": true
@@ -639,7 +672,7 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Lặng. Nó từ mày mà ra. Mày gọi đi.",
+     "text": "Lặng. Nó từ mày mà ra. Trống cũng được, mày gọi đi.",
      "x": 50,
      "y": 8
     }
@@ -703,11 +736,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Trời hé nắng.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "all",
      "type": "yell",
      "text": "MUN!!!",
      "x": 50,
-     "y": 8
+     "y": 88
     }
    ],
    "sfx": [],
@@ -764,7 +804,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, from front, full body, bright warm sunlight, {@san}. The boy: {mun.ca}, standing in the sun, looking down at his own dark shadow on the stone floor, crying, both hands over his mouth.",
+   "action_en": "1boy, solo, wide shot, from front, full body, bright warm sunlight, {@san}. The boy: {mun.ca}, standing in the sun, looking down at his own dark shadow on the stone floor, crying, both hands over his mouth.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -915,23 +955,30 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, child, solo, from behind, full body, sunset, golden light, village entrance, {@cong}, gate wide open. A small boy, 7 years old, short messy black hair, plain white shirt, waves goodbye, his body dissolves into small golden lights.",
+   "action_en": "1boy, child, solo, wide shot, from behind, full body, sunset, golden light, village entrance, {@cong}, gate wide open. A small boy, 7 years old, short messy black hair, plain white shirt, waves goodbye, his body dissolves into small golden lights.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Chiều đó, Lặng gọi trước. Cả làng gọi theo, trễ mười sáu năm.",
+     "text": "Gặp được anh Hai rồi, Tí tới lúc phải đi.",
      "x": 50,
-     "y": 2
+     "y": 4
     },
     {
      "who": "all",
      "type": "yell",
      "text": "TÍ!",
      "x": 50,
-     "y": 88
+     "y": 80
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Lặng gọi trước, cả làng gọi theo. Trễ mười sáu năm.",
+     "x": 50,
+     "y": 97
     }
    ],
    "sfx": [],
@@ -1014,7 +1061,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Ngoài kia còn nhiều bóng không ai gọi tên. Tao đi gọi.",
+     "text": "Ngoài kia còn nhiều bóng không ai gọi tên. Tao đi gọi, coi như trả nợ.",
      "x": 50,
      "y": 8
     },
@@ -1024,6 +1071,13 @@
      "text": "Đêm đó tao có nghe, Lặng. Tao xin lỗi.",
      "x": 50,
      "y": 88
+    },
+    {
+     "who": "lang",
+     "type": "say",
+     "text": "…Ừ. Tao biết.",
+     "x": 50,
+     "y": 94
     }
    ],
    "sfx": [],
@@ -1080,7 +1134,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, from behind, full body, dusk, purple sky, dark forest path. The white-haired man: very long straight white hair, long black robe, walking away with a warm glowing paper lantern, tiny warm lights between the trees.",
+   "action_en": "1boy, solo, wide shot, from behind, full body, dusk, purple sky, dark forest path. The white-haired man: very long straight white hair, long black robe, walking away with a warm glowing paper lantern, tiny warm lights between the trees.",
    "background_en": "",
    "technique": null,
    "dialogue": [

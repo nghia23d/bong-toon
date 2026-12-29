@@ -43,7 +43,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cộc ngồi nép dưới chân Đèn Mẹ, cứ ngó ra cổng.",
+     "text": "Hạc ngồi cạnh Đèn Mẹ, nhìn ai cũng như không.",
+     "x": 50,
+     "y": 4
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cộc nép dưới chân Đèn Mẹ, cứ ngó ra cổng.",
      "x": 50,
      "y": 98
     }
@@ -84,7 +91,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Trưa mà đứng giữa nến, con tỉnh queo nè. Bác hết sợ con lấy bóng rồi hả?",
+     "text": "Có nến cái là con tỉnh liền. Bác hết sợ con lấy bóng rồi hả?",
      "x": 50,
      "y": 8
     },
@@ -183,14 +190,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, day, dim noon light, eclipse, blurry candles background. The boy: {mun.nua}, tying a white cloth around his hand, brave smile, wet eyes.",
+   "action_en": "1boy, solo, upper body, day, dim noon light, eclipse, blurry candles background. The boy: {mun.nua}, one fist on his chest, brave smile, wet eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "du",
      "type": "say",
-     "text": "Về với hắn thì con hết. Ở lại thì con tan.",
+     "text": "Về với hắn thì không còn thằng Mun nữa. Ở lại thì trời tắt con tan.",
      "x": 50,
      "y": 8,
      "off": true
@@ -198,7 +205,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Con theo hắn thì chỉ mình Hạc tỉnh. Giựt được cái đèn kia, ai cũng tỉnh.",
+     "text": "Con theo hắn thì chỉ mình Hạc tỉnh. Giựt được cái đèn đen, ai cũng tỉnh.",
      "x": 50,
      "y": 86
     },
@@ -271,7 +278,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, cowboy shot, day, dim noon light, eclipse, blurry candles background. The older man: {truong.nua}, standing straight, empty hands, sad eyes.",
+   "action_en": "1boy, solo, cowboy shot, day, dim noon light, eclipse, blurry candles background. The older man: {truong.nua}, laying his tall wooden staff down on the stone floor, looking up, sad eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -305,7 +312,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, dim dark light, {@san}. {@hoang} rush over many small white candles in one big black wave, flames bend and go out, thin smoke.",
+   "action_en": "no humans, wide shot, dim dark light, {@san}. {@hoang} rush over many small white candles in one big black wave, flames bend and go out, thin smoke.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -420,7 +427,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Trưa mà. Bóng ai cũng ngắn.",
+     "text": "Trời còn trưa. Bóng ai cũng ngắn.",
      "x": 50,
      "y": 8
     },
@@ -461,7 +468,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Con ếch với cây diều, Mun giấu sẵn sau Đèn Mẹ từ sáng.",
+     "text": "Mun để sẵn con ếch với cây diều sau Đèn Mẹ, chờ lúc này.",
      "x": 50,
      "y": 2
     },
@@ -616,14 +623,14 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "crowd, from below, dim dark light, village courtyard. Many small lit white candles stand on the stone floor, villagers in ancient asian linen robes with cloth belts in cream, brown and grey, fair skin crouch beside them, their gigantic long black shadows stretch up the walls of the old wooden houses to the roofs.",
+   "action_en": "crowd, wide shot, from below, dim dark light, village courtyard. Many small lit white candles stand on the stone floor, villagers in ancient asian linen robes with cloth belts in cream, brown and grey, fair skin crouch beside them, their gigantic long black shadows stretch up the walls of the old wooden houses to the roofs.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "mun",
      "type": "inner",
-     "text": "Khoan. Trời sụp tối, giờ chỉ còn nến. Nến để sát đất…",
+     "text": "Khoan. Trời sụp tối rồi, giờ chỉ còn ánh nến. Nến để sát đất…",
      "x": 50,
      "y": 8
     },
@@ -806,9 +813,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ba trăm cái bóng. Bóng hoang dạt hết ra cổng.",
+     "text": "Ba trăm cái bóng vươn tới chân Mun. Đầu kia vẫn dính chân chủ.",
      "x": 50,
-     "y": 2
+     "y": 4
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bóng hoang dạt hết ra cổng.",
+     "x": 50,
+     "y": 97
     }
    ],
    "sfx": [],
@@ -950,18 +964,36 @@
      "y": 8
     }
    ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "27",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch09-p27b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, dynamic, close-up, dim dark light, dark background. One gigantic fist made of black ink-like shadow smashes into {@den}, the black paper cracks, bright pale white light bursts out of the cracks.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
    "sfx": [
     {
      "text": "TOẠC",
      "size": "XL",
-     "x": 64,
-     "y": 64,
+     "x": 34,
+     "y": 22,
      "rotate": -8
     }
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "27",
+   "image": "27b",
    "inset_portrait": null,
    "group_with": null
   },
@@ -1144,7 +1176,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Vậy thì tôi che.",
+     "text": "Để tôi che.",
      "x": 50,
      "y": 88
     }

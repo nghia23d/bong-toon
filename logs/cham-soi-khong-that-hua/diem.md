@@ -35,3 +35,4 @@ Chương 5 và 9 còn dưới 8, là hai chương được vá nhiều nhất sa
 | 1 | 12 | 9 | 9 | 8 | 8,5 |
 
 Chương 2, bản chữ trước khi vẽ, người đọc lạ (29/12): Dễ hiểu 7,5 · Lời 8,5 · Cảm xúc 7,5 · Muốn đọc 8,5. Đã sửa 11 câu, nói thẳng luật "người hứa với yêu rồi quên cũng hoá đá", thêm một khung ngập ngừng trước khi hứa.
+Chương 3, bản chữ trước khi vẽ (29/12): Dễ hiểu 8 · Lời 8,5 · Cảm xúc 9 · Muốn đọc 9. Sửa: bịt tai cũng vô ích, thêm khung cá chìm, Khế đi mất, lời hứa ghì cổ.

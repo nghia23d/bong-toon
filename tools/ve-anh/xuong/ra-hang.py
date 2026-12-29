@@ -12,7 +12,7 @@ def loi(c,k,t):
     bo=set(b for i in re.findall(r'\{([a-z]+)',t) for b in BI[i].get('bo',[]))
     if re.search(r'no humans|still life|(hands?|feet|boots?) focus|scenery',dau): bo|=MAT|({'fair glowing skin'} if 'no humans' in dau else set())
     if re.search(r'indoors|cave|cavern|interior|inside|flat light green|shed\b|kitchen|lamp room|stone tower',dau): net=W['trong']
-    elif re.search(r'\bnight\b|\bdark\b|starry',dau) and not re.search(r'sepia|memory',dau): net=W['dem']
+    elif re.search(r'\bnight\b|\bdark\b|starry',dau) and not re.search(r'sepia|memory|\bday\b|morning|noon|sunset|sunlight|(golden|orange|blue|bright) sky',dau): net=W['dem']   # "mái ngói dark" giữa ban ngày không phải cảnh đêm
     else: net=W['dau']
     return ', '.join(x for x in net.split(', ') if x not in bo)+', '+mo(t,W,BI)
 if __name__=='__main__':
@@ -26,4 +26,7 @@ if __name__=='__main__':
             for i,h in enumerate(chon[k].split(',') if chon else H):
                 L.append((i,{'out':f'{B}.may-ve/ve-lai/{THU}an{c:02d}/ch{c:02d}-{k}-h{h}.png','prompt':loi(c,k,t),'rong':832,'cao':1248,'hat':int(h),'may':W['may']}))
         L=[v for _,v in sorted(L,key=lambda a:a[0])]   # hạt đầu của mọi khung đi trước: sớm có đủ một bộ để xem
-        f=f"{B}.may-ve/viec/{os.environ.get('BAC','04')}-ch{c:02d}{'-lai' if chon else ''}.anime-turbo.jsonl"; open(f,'w').write(''.join(json.dumps(v,ensure_ascii=False)+'\n' for v in L)); print(os.path.basename(f),len(L))
+        # chia gói 8 tranh (GOI=… để đổi): hàng vẽ chỉ chọn việc mới giữa hai gói, nên gói nhỏ thì việc gấp chen vào được ngay
+        g=int(os.environ.get('GOI','8')); f=f"{B}.may-ve/viec/{os.environ.get('BAC','04')}-ch{c:02d}{'-lai' if chon else ''}"
+        for i in range(0,len(L),g): open(f"{f}-{chr(97+i//g)}.anime-turbo.jsonl",'w').write(''.join(json.dumps(v,ensure_ascii=False)+'\n' for v in L[i:i+g]))
+        print(os.path.basename(f),len(L),'tranh,',-(-len(L)//g),'gói')
