@@ -1,7 +1,7 @@
 {
  "n": 2,
  "title": "Nửa câu",
- "hook": "Khế bán cho Rưỡi nửa câu. Nửa kia còn nằm trong sổ.",
+ "hook": "Trên xe chỉ có một cái bọc. Mơ đang nói chuyện với ai?",
  "panels": [
   {
    "id": "ch02-p01",
@@ -38,14 +38,14 @@
      "who": "mo",
      "type": "say",
      "text": "Dốc thẳng đi một đêm là tới, mà đóng băng, leo không nổi.",
-     "x": 50.0,
-     "y": 78.0
+     "x": 25.0,
+     "y": 15.0
     },
     {
      "who": "mo",
      "type": "say",
      "text": "Đi vòng mười ngày. Công dẫn hai chục đồng, cho mày nợ.",
-     "x": 50.0,
+     "x": 30.0,
      "y": 94.0
     }
    ],
@@ -330,7 +330,7 @@
      "type": "say",
      "text": "Mày vừa hứa đó.",
      "x": 50.0,
-     "y": 75.0,
+     "y": 76.0,
      "off": true,
      "ten": "Mơ"
     },
@@ -439,7 +439,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Hết… nồi… rồi…",
+     "text": "Ăn… hết… nồi… rồi…",
      "x": 50.0,
      "y": 93.0
     }
@@ -466,9 +466,16 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Lệ quán bà: ai khoe miệng là có người đáp. Ăn không hết thì ra đứng với mấy ông này.",
+     "text": "Lệ quán bà: ai nói mạnh miệng, cả quán đáp “nghe rồi” liền.",
      "x": 50.0,
-     "y": 92.0
+     "y": 78.0
+    },
+    {
+     "who": "dan",
+     "type": "say",
+     "text": "Ăn không hết là hoá đá, ra đứng với mấy ông này.",
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -496,7 +503,8 @@
      "text": "Người mà hứa với yêu rồi quên thì cũng hoá đá, y như yêu.",
      "x": 50.0,
      "y": 92.0,
-     "off": true
+     "off": true,
+     "ten": "Bà chủ quán"
     }
    ],
    "sfx": [],
@@ -524,7 +532,15 @@
    "action_en": "1girl, solo, wide shot, from side, full body, indoors, night, dim blue moonlight, {@tro}. The girl: {mo.ca}, standing small and alone in front of three tall grey stone statues of travelers in fur hats and long winter coats, holding the stone hand of one statue, looking down, sad.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "inner",
+     "text": "…Lạnh ngắt.",
+     "x": 72.0,
+     "y": 8.0
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
@@ -588,7 +604,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, upper body, night, dim warm lamp light, wooden inn background. The boy: {ruoi.nua}, sitting up on a bench, one hand on his round full belly, sniffing the air, suspicious narrowed eyes.",
+   "action_en": "1boy, solo, indoors, upper body, from side, night, warm lamp light, old wooden mountain inn room background. The boy: {ruoi.nua}, long dark red wool scarf wrapped around his neck, sitting up on a wooden bench, nose raised, sniffing the air, suspicious narrowed eyes, wolf ears turned back, one hand on his round full belly.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -629,9 +645,15 @@
      "version": "default",
      "position": "fg",
      "expression": ""
+    },
+    {
+     "id": "khe",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
     }
    ],
-   "action_en": "2boys, wide shot, from side, face to face across a low wooden table, one continuous background, indoors, night, warm lamp light, {@tro}. The boy: {ruoi.nua}, jumping up from his seat, both hands slamming on the table, wide shocked eyes, mouth open. The man: {khe.nua}, sitting calmly behind the table, holding a white tea cup, thin smile.",
+   "action_en": "2boys, wide shot, from side, full body, indoors, night, warm lamp light, old wooden mountain inn room, one small low wooden table, one continuous background. The boy: {ruoi.nua}, jumping up from his seat, both hands slamming on the table, leaning forward, wide shocked eyes, mouth open, shouting. The man: elegant handsome young man, pale skin, very long straight copper red hair, narrow golden eyes, plain white high collar robe, black fur shawl, sitting calmly behind the table, holding a white tea cup, thin polite smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -639,17 +661,15 @@
      "who": "ruoi",
      "type": "say",
      "text": "Ông biết cha tui?!",
-     "x": 50.0,
-     "y": 80.0
+     "x": 22.0,
+     "y": 7.0
     },
     {
      "who": "khe",
      "type": "say",
      "text": "Đêm ông ấy hứa, tôi là người nghe.",
-     "x": 50.0,
-     "y": 94.0,
-     "off": true,
-     "ten": "Khế"
+     "x": 72.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -690,7 +710,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Lời còn trong này. Tôi bán cho cậu một nửa.",
+     "text": "Còn ghi trong sổ này. Tôi bán cho cậu nửa câu thôi.",
      "x": 50.0,
      "y": 63.0
     },
@@ -775,24 +795,24 @@
      "who": "mo",
      "type": "say",
      "text": "…Đằng nào mày cũng lên đó mà.",
-     "x": 50.0,
-     "y": 5.0,
+     "x": 38.0,
+     "y": 4.4,
      "off": true,
      "ten": "Mơ"
     },
     {
      "who": "ruoi",
      "type": "inner",
-     "text": "Không tới kịp là ra đứng với mấy ông này.",
-     "x": 50.0,
-     "y": 72.0
+     "text": "Trễ là mình thành đá như mấy ông này.",
+     "x": 27.0,
+     "y": 85.5
     },
     {
      "who": "ruoi",
      "type": "say",
      "text": "…Mà tui muốn nghe ổng nói gì.",
-     "x": 50.0,
-     "y": 91.0
+     "x": 66.0,
+     "y": 95.4
     }
    ],
    "sfx": [],
@@ -889,7 +909,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, close-up, face focus, night, dim light. The boy: {ruoi.nua}, silent, lowered eyes, wolf ears down.",
+   "action_en": "1boy, solo, indoors, close-up, from side, profile, night, dim warm lamp light, blurry dark wooden inn background. The boy: {ruoi.nua}, long dark red wool scarf wrapped around his neck, silent, lowered sad eyes looking down, closed mouth, wolf ears down.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -903,7 +923,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Vậy là hứa nuôi tui lớn. Rồi bỏ.",
+     "text": "Tức là hứa nuôi tui tới lớn. Vậy mà ổng bỏ đi.",
      "x": 50.0,
      "y": 93.0
     }
@@ -930,16 +950,16 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, close-up, night, dim warm lamp light. The man: {khe.nua}, raising the white tea cup to his lips, eyes closed, calm smile.",
+   "action_en": "2boys, wide shot, from above, high angle, full body, indoors, night, warm lamp light, old wooden mountain inn room, wooden floor, one continuous background. Two people sit face to face at one small low wooden table with a white teapot and {@so} on it. The boy: {ruoi.ca}, sitting cross-legged, head lowered, wolf ears down. The man: elegant handsome young man, pale skin, very long straight copper red hair, plain white high collar robe, black fur shawl, sitting upright, raising a white tea cup to his lips, eyes closed.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "khe",
      "type": "say",
-     "text": "Câu đó là cậu nói. Tôi không nói vậy.",
-     "x": 50.0,
-     "y": 90.0
+     "text": "Đó là cậu tự suy ra. Tôi không nói vậy.",
+     "x": 66.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -1005,7 +1025,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Nửa đó không bán, hỏi cũng vậy thôi.",
+     "text": "Nửa đó không bán. Hỏi mấy cũng vậy.",
      "x": 40.0,
      "y": 50.0
     },
@@ -1048,7 +1068,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, extreme close-up, eyes focus, night, dark background. The narrow golden eyes of the man: {khe}, wide open for the first time, slit pupils.",
+   "action_en": "1boy, solo, extreme close-up, eyes focus, night, dark background. The two narrow golden eyes of a handsome man with pale skin and red eyeliner, wide open in surprise, thin vertical slit pupils, long copper red hair strands at both sides, one drop of sweat.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -1081,7 +1101,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Cô ấy đáp “nghe rồi”…",
+     "text": "Tôi lỡ hứa trả lời hết, cô ấy đáp “nghe rồi” mất…",
      "x": 26.0,
      "y": 7.0
     },
@@ -1129,7 +1149,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Chữ “hứa” tao không nói với ai hết.",
+     "text": "Cái chữ mày vừa nói đó, tao không nói với ai bao giờ.",
      "x": 50.0,
      "y": 92.0,
      "off": true,
@@ -1158,10 +1178,25 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, wide shot, from side, full body, night, dark blue sky, falling snow, wooden inn wall background, one red paper lantern. The girl: {mo.ca}, crouching in the snow beside {@xe}, gently placing one white steamed bun on top of the bundle, soft sad smile.",
+   "action_en": "1girl, solo, wide shot, from side, full body, night, dark blue sky, falling snow, wooden inn wall background, one red paper lantern. The girl: {mo.ca}, her hair parted in the middle so that her forehead shows, crouching in the snow beside {@xe}, reaching out one hand with a white steamed bun over the bundle, looking at the bundle, soft sad smile.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Bánh còn nóng nè.",
+     "x": 26.0,
+     "y": 7.0
+    },
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Ráng chút nữa thôi nha.",
+     "x": 27.0,
+     "y": 18.0
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,

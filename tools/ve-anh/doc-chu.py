@@ -7,6 +7,7 @@ def doc(f,md={}): return json.load(open(f)) if os.path.exists(f) else md
 T={**doc(D+'ta-anh.json'),**doc(D+'ghep.json')}; ke=doc(D+'story/da-ke.json'); ten={}
 for i in os.listdir(D+'characters'):
     b=doc(D+f'characters/{i}/bible.json'); ten[i]=b.get('name',i)
+ten={**doc(D+'truyen.json').get('ten_phu',{}),**ten}   # người phụ không có bible: truyen.json → ten_phu
 W=doc(D+'world.json').get('anime',{}).get('vat',{})
 def canh(k):
     t=re.sub(r'\{@([a-z0-9-]+)\}',lambda m:W.get(m[1],m[1]),T.get(k,'(chưa tả cảnh)')); return re.sub(r'\{([a-z]+)(-[a-z]+)?(\.[a-z0-9]+)?\}',lambda m:ten.get(m[1],m[1]),t)

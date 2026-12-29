@@ -167,7 +167,8 @@ The girl pulls the boy toward a {@xuong-tep}.
 | Đếm công vẽ, tìm chương và khung tốn nhất | `python3 $X/dem-ve.py [1-14]` |
 | Mọi khuôn mặt lớn | `$PY $X/bang_mat.py 1-3` |
 | **Sửa một chỗ trong tranh**: cắt ô, giao klein, dán lại đúng chỗ đúng màu | `$PY $X/sua_khung.py giao …` rồi `dan …` (cách gọi ở đầu file) |
-| **Vá bằng tính toán, không cần vẽ lại** (da sáng, mắt cùng màu, xoá bóng, nốt ruồi, băng vải, thay nền) | các hàm trong `$X/va_anh.py`, mỗi hàm có lời dặn. Đo toạ độ ở ảnh gốc 832 × 1248 |
+| **Vá bằng tính toán, không cần vẽ lại** (da sáng, mắt cùng màu, xoá bóng, nốt ruồi, băng vải, thay nền) | các hàm trong `$X/va_anh.py`, mỗi hàm có lời dặn. `xoabong(a, vùng)` tự đoán màu nền, `catbong` cắt bóng theo đường thẳng. Đo toạ độ ở ảnh gốc 832 × 1248 |
+| **Da mặt còn sậm** (cảnh ngược nắng, hoàng hôn, đêm) | cả chương: `$PY $X/do-da.py <ảnh…>` in độ sáng da từng mặt, khung sậm có dấu ✗; thêm `--sua <thư mục>` là tự làm sáng mặt và cổ. Máy dò sót thì `ảnh.png@x,y,rộng,cao`. Bàn tay: `da_deu(a, [đa giác])` trong `va_anh.py`. Xem lại bằng mắt, nâng quá tay là trắng bệch |
 | Lấy trọn bản klein mà giữ màu tranh gốc | `$PY $X/khop_mau.py goc.png klein.png ra.png "x0,y0,x1,y1"` |
 | Biển ở nền đêm thành đáy biển khô | `$PY $X/can_bien.py tranh.png ra.png <y chân trời> "x,y/x,y/x,y" […]` (khoanh đúng mảng biển) |
 | In lời, sửa lời | `python3 $X/loi.py 3`, `sua_loi.py` (cách gọi ở đầu file) |

@@ -183,7 +183,7 @@
      "expression": ""
     }
    ],
-   "action_en": "no humans, wide shot, night, sepia memory, thick fog, black sea. A big white ship moves through the fog, far away a very small lonely shape of a woman stands in the shallow water with both arms raised, one tiny round basket floats away from her.",
+   "action_en": "no humans, wide shot, night, sepia memory, thick fog, black sea. A big white ship moves through the fog, one tiny round basket floats on the dark water, far away behind it one very small blurry human shadow stands in the shallow water.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -199,7 +199,7 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Một tiếng ngắn ngủn. Mà kêu dài tới hết hơi.",
+     "text": "Có một chữ thôi. Mà người đó kéo dài tới hết hơi.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -234,9 +234,16 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Rồi im. Sáng ra tao bỏ nghề. Tao không dám hỏi người đó là ai.",
+     "text": "Gió đưa cái thúng đi mất. Rồi im re.",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "bakhia",
+     "type": "say",
+     "text": "Sáng ra tao bỏ nghề. Tao không dám hỏi người đó là ai.",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -260,7 +267,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, close-up, face focus, early morning, soft light, grey fog background. The girl: {beo.nua}, frozen, wide trembling eyes, one hand slowly touches a small white cloth.",
+   "action_en": "1girl, solo, close-up, face focus, early morning, soft light, grey fog background. The girl: {beo.nua}, frozen, wide trembling eyes, one hand slowly touches one plain white square in the middle of a grey patchwork flag.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -302,14 +309,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, upper body, early morning, soft light, grey fog background. The girl: {beo.nua}, crying quietly and smiling at the same time, holding a small white cloth to her cheek.",
+   "action_en": "1girl, solo, upper body, early morning, soft light, grey fog background. The girl: {beo.nua}, crying quietly and smiling at the same time, holding the plain white square of a grey patchwork flag to her cheek.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "beo",
      "type": "say",
-     "text": "Vậy là… có người kêu cho con thiệt.",
+     "text": "Vậy là… hồi đó có người kêu gió cho con thiệt.",
      "x": 50,
      "y": 8
     }
@@ -571,7 +578,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm. Cảng Nợ Gió bị vây kín.",
+     "text": "Gió hình con trâu, ai cũng thấy. Cảng Nợ Gió bị vây kín.",
      "x": 50,
      "y": 2
     },
@@ -741,6 +748,15 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "linh",
+     "type": "say",
+     "text": "…Chắc cá quẫy.",
+     "x": 50,
+     "y": 10,
+     "off": true,
+     "ten": "Lính"
+    },
+    {
      "who": "",
      "type": "narr",
      "text": "Lọt.",
@@ -868,7 +884,7 @@
      "expression": ""
     }
    ],
-   "action_en": "hands focus, close-up, head out of frame, dawn, soft light. Two wrinkled hands hold a small old cloth, it is clean, the hole is mended with very small neat stitches.",
+   "action_en": "hands focus, close-up, head out of frame, dawn, soft light. Two wrinkled hands hold a small old cloth, it is clean, its torn edge is mended with very small neat stitches.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -884,7 +900,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Bữa đầu tiên. Nó nói đồ người ta cho thì phải giữ kỹ.",
+     "text": "Bữa đầu tiên. Nó biểu con vá, nói đồ người ta cho phải giữ kỹ.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -912,7 +928,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Cuốn sổ tên của Hãng!",
+     "text": "Cuốn sổ tên của Hãng! Hèn gì nó nấc cục cả đêm!",
      "x": 50,
      "y": 92,
      "off": true,
@@ -1089,7 +1105,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Út Mót không muốn cho nữa. Vòng vây hở một lỗ, bè chui ra.",
+     "text": "Út Mót hết muốn cho Hãng mượn gió. Vòng vây hở một lỗ, bè chui ra.",
      "x": 50,
      "y": 2
     }
@@ -1120,11 +1136,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Rồi bè đi từng đảo.",
+     "x": 50,
+     "y": 2
+    },
+    {
      "who": "beo",
      "type": "say",
      "text": "Con không có bán đâu ông.",
      "x": 50,
-     "y": 8,
+     "y": 16,
      "off": true,
      "ten": "Bèo"
     },
@@ -1183,7 +1206,7 @@
     {
      "who": "gung",
      "type": "say",
-     "text": "Hồi đó nó đem trả tao tận tay. Đứa vậy mà đi bán gì!",
+     "text": "Hồi đó con đem trả cô tận tay. Đứa vậy mà đi bán cái gì!",
      "x": 50,
      "y": 8
     },
@@ -1264,7 +1287,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Hồi xưa nó là một miếng.",
+     "text": "Nó là lá cờ trên Cột Cờ. Lá cờ mất trăm năm nay.",
      "x": 50,
      "y": 88
     }

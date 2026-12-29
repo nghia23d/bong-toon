@@ -10,7 +10,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, scenery, dusk, purple sky, heavy snowstorm, snowy mountain slope, detailed background. {@nhaba} stands alone, its small lamp is the only warm light.",
+   "action_en": "no humans, scenery, very wide shot, dusk, purple sky, heavy snowstorm, snowy mountain slope, detailed background. {@nhaba} stands alone, its small lamp is the only warm light.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -43,7 +43,7 @@
     {
      "who": "ba",
      "type": "say",
-     "text": "Khách! Trời đất, vô lẹ, vô lẹ!",
+     "text": "Khách! Trời đất, vô lẹ! Kéo luôn cái xe vô cho ấm!",
      "x": 50,
      "y": 8
     }
@@ -62,14 +62,14 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, dusk, purple sky, snowy porch of an old wooden hut, one oil lamp hanging from the roof. {@ongda}, he wears a real knitted wool hat and a real scarf.",
+   "action_en": "no humans, wide shot, dusk, purple sky, snowy porch of an old wooden hut, one oil lamp hanging from the roof. {@ongda}, he wears a real knitted wool hat and a real scarf, thick white snow covers his hat, face and shoulders.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Bà ơi, ông này đứng ngoài này lạnh lắm.",
+     "text": "Bà ơi, kêu ông vô đi. Đứng đây lạnh lắm.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -126,7 +126,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Dạ, gạo.",
+     "text": "Dạ… gạo.",
      "x": 50,
      "y": 8
     }
@@ -152,14 +152,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, indoors, close-up, warm wooden room background. The girl: {mo.nua}, quick fake smile, eyes looking sideways, one finger raised.",
+   "action_en": "1girl, solo, indoors, close-up, from side, warm wooden room background. The girl: {mo.nua}, quick fake smile, eyes looking sideways, one finger raised, sweatdrop.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Hồi nãy mày nói là củi mà.",
+     "text": "Ủa, hôm bữa mày nói là bùa mà?",
      "x": 50,
      "y": 8,
      "off": true,
@@ -168,7 +168,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Gạo… để trên củi.",
+     "text": "Thì… bùa giữ gạo.",
      "x": 50,
      "y": 8
     }
@@ -194,25 +194,23 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, upper body, warm wooden room background. The boy: {ruoi.dn}, counting on the fingers of his right hand, thinking hard, puzzled.",
+   "action_en": "1boy, solo, indoors, upper body, from front, warm wooden room background. The boy: {ruoi.dn}, holding up an empty wooden bowl high with his right hand, big awkward grin, one sweatdrop, eyes looking sideways.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "ruoi",
-     "type": "say",
-     "text": "Bữa đầu mày nói bùa. Rồi củi. Rồi gạo. Rồi tro bà ngoại…",
+     "type": "inner",
+     "text": "Chết. Mình lỡ miệng.",
      "x": 50,
      "y": 8
     },
     {
-     "who": "mo",
+     "who": "ruoi",
      "type": "say",
-     "text": "Bà ngoại tao thích ăn gạo.",
+     "text": "Bà ơi, cho con thêm chén nữa!",
      "x": 50,
-     "y": 90,
-     "off": true,
-     "ten": "Mơ"
+     "y": 88
     }
    ],
    "sfx": [],
@@ -229,7 +227,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1girl, solo, indoors, from side, upper body, warm fire light, wooden room. {@ba}, gently spreading a thick blanket over a round bundle covered by plum purple cloth, soft smile.",
+   "action_en": "1girl, solo, indoors, from side, full body, warm fire light, wooden room, fireplace. {@ba}, gently spreading a thick blanket over a round bundle covered by plum purple cloth that stands on a small wooden sled, soft smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -280,7 +278,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1girl, solo, from side, upper body, night, dark blue sky, snowy porch, warm lamp light. {@ba}, standing on a stool, pouring oil into a hanging oil lamp, a grey stone hand of a statue beside her.",
+   "action_en": "1girl, solo, wide shot, from side, full body, night, dark blue sky, snowy porch, warm lamp light. {@ba}, standing on a stool, pouring oil into a hanging oil lamp, beside her {@ongda}, he wears a real knitted wool hat and a real scarf.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -294,14 +292,14 @@
     {
      "who": "ba",
      "type": "say",
-     "text": "Ông nhà bà hứa với yêu gió: đèn này không tắt tới khi nó về.",
+     "text": "Ông nhà bà hứa với con yêu Gió Bấc: đèn này không tắt tới khi thằng con về.",
      "x": 50,
      "y": 20
     },
     {
      "who": "ba",
      "type": "say",
-     "text": "Có yêu nghe, ổng thức mấy tháng không biết mệt. Bữa đó sốt, ngủ quên.",
+     "text": "Yêu nghe rồi nên ổng thức mấy tháng không mệt. Tới bữa sốt, ngủ quên.",
      "x": 50,
      "y": 92
     }
@@ -327,7 +325,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, night, blurry snowy porch background, warm lamp light. The boy: {ruoi.dn}, listening, wolf ears forward, sad eyes.",
+   "action_en": "1boy, solo, upper body, from side, night, blurry snowy porch background, warm lamp light. The boy: {ruoi.dn}, listening, wolf ears forward, sad eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -360,17 +358,31 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [],
-   "action_en": "hands focus, close-up, head out of frame, night, warm lamp light, snow. A wrinkled old hand holds the grey stone hand of a statue, two fingers of the stone hand already have warm living skin color.",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, standing in an open wooden doorway, upper body, night, warm light behind her, snow. The girl: {mo.nua}, holding a soup bowl with both hands, uneasy, eyes looking down.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
+     "who": "mo",
+     "type": "say",
+     "text": "Con trai bà có biết không?",
+     "x": 50,
+     "y": 8
+    },
+    {
      "who": "ba",
      "type": "say",
-     "text": "Ba mươi năm trước lạnh ngắt. Rờ thử coi, giờ ấm rồi nè.",
+     "text": "Nó thề không lên đây nữa. Bà cũng đâu dám nhắn, sợ nó tự trách cả đời.",
      "x": 50,
-     "y": 10,
+     "y": 90,
      "off": true
     }
    ],
@@ -387,6 +399,33 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
+   "cast": [],
+   "action_en": "hands focus, close-up, head out of frame, night, warm lamp light, snow. A wrinkled old hand holds the grey stone hand of a statue, two fingers of the stone hand already have warm living skin color.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ba",
+     "type": "say",
+     "text": "Hồi đầu tay ổng lạnh ngắt. Ba mươi năm, ấm được hai ngón rồi nè.",
+     "x": 50,
+     "y": 10,
+     "off": true
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "12",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p13",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
    "cast": [
     {
      "id": "ruoi",
@@ -395,7 +434,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, night, blurry warm lamp light background, snow. The boy: {ruoi.dn}, brushing snow off his grey stone left hand, frowning, new snow already sticking on it.",
+   "action_en": "1boy, solo, close-up, night, blurry warm lamp light background, snow. The boy: {ruoi.dn}, brushing snow off his clenched grey stone fist, frowning, new snow already sticking on it.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -418,12 +457,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "12",
+   "image": "13",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p13",
+   "id": "ch05-p14",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -436,7 +475,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, sitting on wooden steps, upper body, night, dark blue sky, warm lamp light. The boy: {ruoi.dn}, looking up at the hanging lamp, gentle face.",
+   "action_en": "1boy, solo, sitting on wooden steps, full body, from side, night, dark blue sky, warm lamp light, snowy porch. The boy: {ruoi.dc}, looking up at the hanging lamp, gentle face.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -458,12 +497,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "13",
+   "image": "14",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p14",
+   "id": "ch05-p15",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -476,7 +515,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, 1boy, indoors, night, warm lamp light, small wooden house. A slender kind woman, 30 years old, long black hair in a loose bun, simple cream winter dress, measuring a small boy against {@cot}. The boy: {ruoi-be}, standing on his tiptoes, laughing, the mark is far above his head.",
+   "action_en": "1girl, 1boy, full body, indoors, night, warm lamp light, small wooden house. A slender kind woman, 30 years old, long black hair in a loose bun, simple cream winter dress, measuring a small boy against {@cot}. The boy: {ruoi-be}, standing on his tiptoes, laughing, the mark is far above his head.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -493,12 +532,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "14",
+   "image": "15",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p15",
+   "id": "ch05-p16",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -530,27 +569,36 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "15",
+   "image": "16",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p16",
+   "id": "ch05-p17",
    "mood": "A",
    "place": null,
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1girl, solo, indoors, close-up, night, warm lamp light, small wooden house. A thin pale kind woman, 45 years old, long black hair with some grey in a loose bun, sick, sitting in bed under a blanket, smiling and crying at the same time.",
+   "action_en": "1girl, solo, indoors, close-up, night, warm lamp light, small wooden house. A thin pale kind woman, 45 years old, long black hair with some grey in a loose bun, sick, sitting in bed under a blanket, looking at the viewer, smiling and crying at the same time.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mẹ nhìn tui đứng đó, cười, rồi khóc. Mẹ nói: “Vừa rồi. Mẹ khoẻ lại rồi mẹ kể.”",
+     "text": "Mẹ nằm trên giường ngó qua, cười, rồi khóc.",
      "x": 50,
-     "y": 8,
+     "y": 6,
+     "off": true,
+     "ten": "Rưỡi"
+    },
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Mẹ nói: “Vừa khít rồi… Đợi mẹ khoẻ, mẹ kể.”",
+     "x": 50,
+     "y": 20,
      "off": true,
      "ten": "Rưỡi"
     },
@@ -567,12 +615,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "16",
+   "image": "17",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p17",
+   "id": "ch05-p18",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -609,18 +657,52 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "17",
+   "image": "18",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p18",
+   "id": "ch05-p19",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, from behind, upper body, indoors, night, dark background, pale blue moonlight, small wooden house. The black shadow silhouette of a tall broad-shouldered man with long hair and wolf ears stands right beside an old wooden house pillar, one deep horizontal knife mark on the pillar is exactly at the height of his shoulder.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "inner",
+     "text": "Khoan… “…tới khi con tao đứng ngang vai tao.”",
+     "x": 50,
+     "y": 92,
+     "off": true
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "19",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p20",
    "mood": "A",
    "place": null,
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, dynamic, night, dark blue sky, snowstorm. A giant ghostly face made of white wind and snow with hollow dark eyes blows toward a small wooden hut.",
+   "action_en": "no humans, wide shot, dynamic, night, dark blue sky, snowstorm. A giant ghostly face made of white wind and snow with hollow dark eyes blows toward a small wooden hut.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -635,12 +717,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "18",
+   "image": "20",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p19",
+   "id": "ch05-p21",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -653,7 +735,7 @@
     {
      "who": "ba",
      "type": "shout",
-     "text": "Gió Bấc! Năm nào nó cũng tới đòi tắt đèn!",
+     "text": "Gió Bấc! Năm nào nó cũng tới thổi tắt đèn của bà!",
      "x": 50,
      "y": 8
     }
@@ -661,12 +743,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "19",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p20",
+   "id": "ch05-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -686,28 +768,70 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Đèn này không tắt tới sáng! Để tui canh!",
+     "text": "Để con giữ! Đèn này không tắt tới sáng!",
      "x": 50,
      "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "22",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p23",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, close-up, dynamic, dutch angle, night, snowstorm, dark background. The girl: {mo.nua}, shouting in panic, one hand reaching out, hair and snow blowing.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mo",
+     "type": "shout",
+     "text": "Mày mới mất một tay vì hứa đó!",
+     "x": 50,
+     "y": 7
+    },
+    {
+     "who": "ruoi",
+     "type": "shout",
+     "text": "Thì còn một tay!",
+     "x": 50,
+     "y": 78,
+     "off": true,
+     "ten": "Rưỡi"
     },
     {
      "who": "ba",
      "type": "shout",
-     "text": "Nghe rồi con!",
+     "text": "…Nghe rồi con!",
      "x": 50,
-     "y": 92,
+     "y": 93,
      "off": true
     }
    ],
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "20",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p21",
+   "id": "ch05-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -720,7 +844,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, action shot, dynamic pose, night, dark blue sky, snowstorm. The boy: {ruoi.dc}, jumping between spinning blades of white wind, holding a small glowing lamp in his right hand, blocking a wind blade with his grey stone left hand, sparks.",
+   "action_en": "1boy, solo, wide shot, action shot, dynamic pose, night, dark blue sky, snowstorm, small wooden hut background. The boy: {ruoi.dc}, jumping between spinning blades of white wind, holding a small glowing lamp in his right hand, blocking a wind blade with his grey stone left fist, sparks.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -735,12 +859,12 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "21",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p22",
+   "id": "ch05-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -753,14 +877,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, action shot, night, snowstorm, on a snowy wooden roof. The girl: {mo.ca}, swinging a huge thick blanket like a net against a cloud of white wind, shouting.",
+   "action_en": "1girl, solo, action shot, from below, night, snowstorm, on a snowy wooden roof. The girl: {mo.ca}, swinging a huge thick blanket like a net against a cloud of white wind, shouting.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "mo",
      "type": "shout",
-     "text": "Gió gì mà mất dạy! Tao bán mày cho tiệm phơi đồ!",
+     "text": "Gió gì mà mất dạy! Tao bắt mày về phơi đồ mướn!",
      "x": 50,
      "y": 8
     }
@@ -768,12 +892,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "22",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p23",
+   "id": "ch05-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -796,12 +920,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "23",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p24",
+   "id": "ch05-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -820,19 +944,19 @@
      "expression": ""
     }
    ],
-   "action_en": "hands focus, close-up, head out of frame, night, dark background. A grey stone hand and a wrinkled old hand and a girl's hand in a cream white quilted sleeve cover one tiny flame together, warm orange glow.",
+   "action_en": "hands focus, close-up, head out of frame, night, dark background. A grey stone fist and a wrinkled old hand and a girl's hand in a cream white quilted sleeve cover one tiny flame together, warm orange glow.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "24",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p25",
+   "id": "ch05-p28",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -845,7 +969,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, sitting, full body, dawn, soft pink light, snowy porch of a wooden hut, detailed background. The boy: {ruoi.dc}, sitting asleep against a post, covered with snow, hugging one small oil lamp that is still burning.",
+   "action_en": "1boy, solo, sitting, wide shot, full body, dawn, soft pink light, snowy porch of a wooden hut, detailed background. The boy: {ruoi.dc}, sitting asleep against a post, covered with snow, hugging one small oil lamp that is still burning.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -860,12 +984,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "25",
+   "image": "28",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p26",
+   "id": "ch05-p29",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -878,12 +1002,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "26",
+   "image": "29",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p27",
+   "id": "ch05-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -896,20 +1020,27 @@
     {
      "who": "ba",
      "type": "say",
-     "text": "Ông… Ông nhúc nhích kìa…",
+     "text": "Ba mươi năm… lần đầu đèn qua được đêm Gió Bấc.",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "ba",
+     "type": "say",
+     "text": "Ông… Ông nhúc nhích kìa…",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "27",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p28",
+   "id": "ch05-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -937,12 +1068,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "28",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p29",
+   "id": "ch05-p32",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -961,7 +1092,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, 1boy, walking, from behind, full body, morning, bright snowy mountain trail, detailed background. The girl: {mo.ca} and the boy: {ruoi.dc} walk side by side, both pulling {@xe}. A tiny old woman waves far behind at a small hut.",
+   "action_en": "1girl, 1boy, walking, from behind, wide shot, full body, morning, bright snowy mountain trail, one continuous background, detailed background. The girl: {mo.ca} and the boy: {ruoi.dc} walk next to each other, both pulling {@xe}. A tiny old woman waves far behind at a small hut.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -976,7 +1107,7 @@
     {
      "who": "ba",
      "type": "shout",
-     "text": "Gặp thằng lính có râu dưới trấn, kêu nó về! Bà nhắn hoài, nó tưởng ổng còn giận!",
+     "text": "Con trai bà gác cổng dưới trấn. Kêu nó về ăn cơm, ổng hết giận lâu rồi!",
      "x": 50,
      "y": 22,
      "off": true
@@ -985,25 +1116,33 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "29",
+   "image": "32",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p30",
+   "id": "ch05-p33",
    "mood": "A",
    "place": null,
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, scenery, morning, from below, white snowy mountains, fresh heavy snow covers every tree, rock and peak. {@hon}, the rock is bare and pure black, no snow on it at all.",
+   "action_en": "no humans, scenery, very wide shot, morning, from below, white snowy mountains, fresh heavy snow covers every tree, rock and peak. {@hon}, the rock is bare and pure black, no snow on it at all.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cùng lúc đó, trên Đèo Câm.",
+     "x": 50,
+     "y": 2
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "30",
+   "image": "33",
    "inset_portrait": null,
    "group_with": null
   }

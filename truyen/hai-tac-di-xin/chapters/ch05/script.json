@@ -43,7 +43,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, late afternoon, white marble gate background. The boy: {chi.nua}, wearing a big fake moustache and a fisherman straw hat as a disguise, sweating, hugging a rolled {@co}.",
+   "action_en": "1boy, solo, upper body, late afternoon, white marble gate background. The boy: {chi.nua}, wearing a big fake black moustache and a wide straw farmer hat as a disguise, sweating, nervous.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -57,7 +57,7 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Đi sát tao. Ba má tụi nhỏ chắc ở trong này.",
+     "text": "Mày vô xưởng kiếm ba má tụi nhỏ. Tao giữ bè.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -143,14 +143,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, upper body, indoors, evening, white marble hall background, candle light. The girl: {beo.nua}, eating happily with both hands, sauce on her cheeks and fingers, wiping her thumb on a white napkin.",
+   "action_en": "1girl, solo, upper body, indoors, evening, white marble hall background, candle light. The girl: {beo.nua}, eating happily with chopsticks, puffed cheeks, orange sauce on her cheeks and fingers.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "beo",
      "type": "say",
-     "text": "Dạ được! Ngon quá! Chú cho con xin công thức nha!",
+     "text": "Dạ được! Ngon quá trời!",
      "x": 50,
      "y": 8
     }
@@ -164,6 +164,41 @@
   },
   {
    "id": "ch05-p06",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "beo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "hands focus, close-up, head out of frame, indoors, evening, candle light, white table. The hand of a girl with a turquoise sleeve, her thumb covered with orange sauce presses on a clean folded white napkin, a tiny thin scar on the thumb.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Chú cho con xin công thức nha!",
+     "x": 50,
+     "y": 8,
+     "off": true,
+     "ten": "Bèo"
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "06",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p07",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -202,55 +237,6 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "06",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch05-p07",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [
-    {
-     "id": "lua",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "1boy, solo, sitting, upper body, indoors, evening, candle light, white marble hall background. The man: {lua.nua}, chin resting on his gloved hands, looking past the viewer, calm interested eyes.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "lua",
-     "type": "say",
-     "text": "Tôi thích đồ lạ. Lá cờ đó, bao nhiêu?",
-     "x": 50,
-     "y": 8
-    },
-    {
-     "who": "beo",
-     "type": "say",
-     "text": "Không bán.",
-     "x": 50,
-     "y": 78,
-     "off": true,
-     "ten": "Bèo"
-    },
-    {
-     "who": "lua",
-     "type": "say",
-     "text": "Ai cũng có giá. Cô cứ nói số.",
-     "x": 50,
-     "y": 93
-    }
-   ],
-   "sfx": [],
-   "gap_after": "mid",
-   "reuse": null,
    "image": "07",
    "inset_portrait": null,
    "group_with": null
@@ -261,24 +247,27 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [
-    {
-     "id": "beo",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "1girl, solo, upper body, indoors, evening, candle light, white marble hall background. The girl: {beo.nua}, stops eating, calm clear eyes, noodle in the corner of her mouth.",
+   "cast": [],
+   "action_en": "no humans, from above, close-up, indoors, evening, candle light. One colorful patchwork flag lies spread on a long white table between silver plates, the flag is sewn from dark red, bright red, lavender, orange and honey yellow cloth pieces with neat stitches, one plain white square in the middle, one empty hole with a curved edge near the corner.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "beo",
      "type": "say",
-     "text": "Xin thì tui cho. Mua thì không.",
+     "text": "Cờ của tụi tui nè! Đẹp hông?",
      "x": 50,
-     "y": 8
+     "y": 8,
+     "off": true,
+     "ten": "Bèo"
+    },
+    {
+     "who": "lua",
+     "type": "say",
+     "text": "Đẹp. Bao nhiêu?",
+     "x": 50,
+     "y": 92,
+     "off": true
     }
    ],
    "sfx": [],
@@ -302,14 +291,23 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, indoors, evening, candle light. The man: {lua.nua}, silent, blinking, as if nobody ever said that to him, then thin smile.",
+   "action_en": "1boy, solo, sitting, upper body, from side, indoors, evening, candle light, white marble hall background. The man: {lua.nua}, chin resting on his gloved hands, looking down at the table, calm interested eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
+     "who": "beo",
+     "type": "say",
+     "text": "Không bán.",
+     "x": 50,
+     "y": 8,
+     "off": true,
+     "ten": "Bèo"
+    },
+    {
      "who": "lua",
      "type": "say",
-     "text": "…Vậy tôi xin.",
+     "text": "Ai cũng có giá. Cô cứ nói số.",
      "x": 50,
      "y": 8
     }
@@ -335,20 +333,20 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, close-up, leaning forward, indoors, evening, candle light. The girl: {beo.nua}, leaning over the table, face very close to the viewer, looking deep into the eyes, squinting.",
+   "action_en": "1girl, solo, upper body, from front, indoors, evening, candle light, white marble hall background. The girl: {beo.nua}, stops eating, calm clear eyes, noodle in the corner of her mouth.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "beo",
      "type": "say",
-     "text": "Ông xin mà mắt ông đang tính tiền.",
+     "text": "Xin thì tui cho. Mua thì không.",
      "x": 50,
      "y": 8
     }
    ],
    "sfx": [],
-   "gap_after": "long",
+   "gap_after": "mid",
    "reuse": null,
    "image": "10",
    "inset_portrait": null,
@@ -368,32 +366,16 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, indoors, evening, candle light, dark window background. The man: {lua.nua}, looking to the side, one gloved hand rises to the small pocket on his chest and stops.",
+   "action_en": "1boy, solo, close-up, from below, indoors, evening, candle light, dark window background. The man: {lua.nua}, silent, blinking, as if nobody ever said that to him, then thin smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "lua",
      "type": "say",
-     "text": "Cờ còn trống một ô.",
+     "text": "…Vậy tôi xin.",
      "x": 50,
      "y": 8
-    },
-    {
-     "who": "beo",
-     "type": "say",
-     "text": "Ô đó của thằng Chỉ.",
-     "x": 50,
-     "y": 78,
-     "off": true,
-     "ten": "Bèo"
-    },
-    {
-     "who": "lua",
-     "type": "say",
-     "text": "…Vậy à.",
-     "x": 50,
-     "y": 93
     }
    ],
    "sfx": [],
@@ -411,13 +393,97 @@
    "shot": "",
    "cast": [
     {
+     "id": "beo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, close-up, leaning forward, dutch angle, indoors, evening, candle light. The girl: {beo.nua}, leaning over the table, face very close to the viewer, looking deep into the eyes, squinting.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Ông xin mà mắt ông đang tính tiền.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "12",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p13",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
      "id": "lua",
      "version": "default",
      "position": "fg",
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, indoors, evening, candle light. The man: {lua.nua}, eyes fixed on something, thin smile gone for a moment.",
+   "action_en": "hands focus, close-up, head out of frame, indoors, evening, candle light. A slim man in a spotless ivory white silk admiral coat with pearl buttons, one white gloved hand rises to the small white silk pocket on his chest and stops.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "lua",
+     "type": "say",
+     "text": "Cờ còn trống một ô.",
+     "x": 50,
+     "y": 8,
+     "off": true
+    },
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Ô đó của thằng Chỉ.",
+     "x": 50,
+     "y": 78,
+     "off": true,
+     "ten": "Bèo"
+    },
+    {
+     "who": "lua",
+     "type": "say",
+     "text": "…Vậy à.",
+     "x": 50,
+     "y": 93,
+     "off": true
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "13",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p14",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "lua",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, close-up, from side, profile, indoors, evening, candle light, dark window background. The man: {lua.nua}, eyes fixed on something below, thin smile gone for a moment.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -448,12 +514,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "12",
+   "image": "14",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p13",
+   "id": "ch05-p15",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -466,34 +532,43 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, standing at a tall window, from side, indoors, evening, dusk sea outside. The man: {lua.nua}, looking out of the window, calm.",
+   "action_en": "1boy, solo, standing at a tall window, wide shot, from side, full body, indoors, evening, dusk sea outside, white marble hall. The man: {lua.ca}, looking out of the window, calm.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
+     "who": "beo",
+     "type": "say",
+     "text": "Gió mà cũng bán. Sao ông không cho luôn?",
+     "x": 50,
+     "y": 6,
+     "off": true,
+     "ten": "Bèo"
+    },
+    {
      "who": "lua",
      "type": "say",
-     "text": "Hồi chưa có tôi, đi đâu người ta cũng phải chèo tay.",
+     "text": "Hồi tôi chưa bán gió, đi đâu người ta cũng phải chèo tay.",
      "x": 50,
-     "y": 8
+     "y": 20
     },
     {
      "who": "lua",
      "type": "say",
      "text": "Có đứa nhỏ sốt, ba nó chèo ba ngày mới tới thầy thuốc. Trễ mất nửa ngày.",
      "x": 50,
-     "y": 88
+     "y": 92
     }
    ],
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "13",
+   "image": "15",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p14",
+   "id": "ch05-p16",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -521,12 +596,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "14",
+   "image": "16",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p15",
+   "id": "ch05-p17",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -553,7 +628,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Mà bà Năm phải mặc áo cụt một tay.",
+     "text": "Mà sao thuê buồm của ông xong, bà Năm phải cắt tay áo trả lãi?",
      "x": 50,
      "y": 88
     }
@@ -561,12 +636,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "15",
+   "image": "17",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p16",
+   "id": "ch05-p18",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -579,14 +654,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, from behind, full body, indoors, night, long dark corridor, warm light from one open door. The boy: {chi.ca}, walking slowly toward the light, one hand on the wall.",
+   "action_en": "1boy, solo, from behind, wide shot, full body, indoors, night, long dark corridor, warm light from one open door. The boy: {chi.ca}, walking slowly toward the light, one hand on the wall.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "chi",
      "type": "inner",
-     "text": "Tiếng máy may. Giờ này mà còn may.",
+     "text": "Khuya vầy mà xưởng vẫn còn may.",
      "x": 50,
      "y": 8
     }
@@ -602,30 +677,74 @@
    ],
    "gap_after": "short",
    "reuse": null,
-   "image": "16",
+   "image": "18",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p17",
+   "id": "ch05-p19",
    "mood": "A",
    "place": null,
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "multiple girls, multiple boys, wide shot, indoors, night, yellow lamp light. A huge sewing hall with endless rows of tired workers sewing huge white sails, high piles of old colorful clothes.",
+   "action_en": "multiple girls, multiple boys, wide shot, from above, indoors, night, yellow lamp light. A huge sewing hall with many long tables, many tired workers in plain grey clothes sew huge white sails, high piles of old colorful clothes on the floor.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "17",
+   "image": "19",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p18",
+   "id": "ch05-p20",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1boy, 1girl, upper body, from front, indoors, night, yellow lamp light, blurry sewing hall background. A thin tired man, 35 years old, short brown hair, and a thin tired woman, 33 years old, brown hair in a low bun, both in plain grey work clothes, standing up suddenly from their work, wide hopeful eyes, tears.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "chi",
+     "type": "say",
+     "text": "Ai là ba má con Tí, Đảo Con Nít?",
+     "x": 50,
+     "y": 8,
+     "off": true,
+     "ten": "Chỉ"
+    },
+    {
+     "who": "dan",
+     "type": "say",
+     "text": "Tí hả?! Nó… cao tới đâu rồi cậu?",
+     "x": 50,
+     "y": 78
+    },
+    {
+     "who": "chi",
+     "type": "say",
+     "text": "Dạ… nó làm đảo trưởng luôn rồi.",
+     "x": 50,
+     "y": 92,
+     "off": true,
+     "ten": "Chỉ"
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "20",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p21",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -646,12 +765,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "18",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p19",
+   "id": "ch05-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -680,7 +799,7 @@
     {
      "who": "lanh",
      "type": "say",
-     "text": "Buồm Lành. Miếng vải này coi quen ghê. Giống cái áo bà hồi mới vô.",
+     "text": "Buồm Lành. Miếng vải y chang cái áo bà hồi mới vô. Chắc áo giống áo.",
      "x": 50,
      "y": 92,
      "off": true
@@ -689,12 +808,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "19",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p20",
+   "id": "ch05-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -707,14 +826,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, indoors, night, lamp light. The boy: {chi.nua}, frozen, eyes slowly widening behind his round glasses, one drop of sweat.",
+   "action_en": "1boy, solo, close-up, from side, indoors, night, lamp light. The boy: {chi.nua}, frozen, eyes slowly widening behind his round glasses, one drop of sweat.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "chi",
      "type": "say",
-     "text": "Bà ơi… bà tên gì?",
+     "text": "Xưởng cấm hỏi tên nhau… Bà ơi, bà tên gì?",
      "x": 50,
      "y": 8
     },
@@ -730,12 +849,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "20",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p21",
+   "id": "ch05-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -762,7 +881,7 @@
     {
      "who": "chi",
      "type": "inner",
-     "text": "Đâu phải tên buồm. Là tên người.",
+     "text": "Mình cứ tưởng tên buồm. Thì ra là tên người.",
      "x": 50,
      "y": 88
     }
@@ -770,12 +889,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "21",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p22",
+   "id": "ch05-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -788,14 +907,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, indoors, night, dark background. The boy: {chi.nua}, looking at his own two trembling hands, horrified, tears in his eyes.",
+   "action_en": "1boy, solo, close-up, from above, indoors, night, dark background. The boy: {chi.nua}, looking down at his own two trembling hands, horrified, tears in his eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "chi",
      "type": "inner",
-     "text": "Mấy trăm người này… mình may hết.",
+     "text": "Vải của mấy trăm người này… chính tay mình may.",
      "x": 50,
      "y": 8
     }
@@ -803,12 +922,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "22",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p23",
+   "id": "ch05-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -844,12 +963,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "23",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p24",
+   "id": "ch05-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -862,7 +981,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, sitting, upper body, indoors, evening, candle light, white marble hall background. The man: {lua.nua}, calmly folding a white napkin, not looking at anyone.",
+   "action_en": "1boy, solo, sitting, upper body, from side, indoors, evening, candle light, white marble hall background. The man: {lua.nua}, calmly folding a white napkin, not looking at anyone.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -884,12 +1003,124 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "24",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p25",
+   "id": "ch05-p28",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "beo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, close-up, face focus, indoors, evening, candle light, dark background. The girl: {beo.nua}, smile completely gone, serious, looking straight at the viewer, a shadow over her forehead.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Lấy gió của người ta… rồi bắt người ta thuê lại.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "28",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p29",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "beo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, standing, cowboy shot, from below, indoors, evening, candle light, white marble hall background. The girl: {beo.ca}, standing up from the table, holding a rolled {@co} under one arm, calm angry eyes.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Cơm ngon thiệt. Mà tui nuốt không vô nữa.",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "29",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p30",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "beo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
+     "id": "chi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, 1boy, running, wide shot, from front, full body, dynamic, indoors, night, long white marble corridor, moonlight, one continuous background. The girl: {beo.ca}, running in front with a rolled patchwork flag under her arm. The boy: {chi.ca}, running behind her, worried.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "chi",
+     "type": "say",
+     "text": "Ba má con Tí còn trong xưởng!",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Ra khỏi đây đã. Rồi mình quay lại rước hết!",
+     "x": 50,
+     "y": 92
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "30",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -902,21 +1133,28 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, standing on a high white balcony, from below, full body, night, dark teal sky, many white sails behind him. The man: {lua.ca}, raising one thin white baton like an orchestra conductor, holding a thick ivory book in the other hand.",
+   "action_en": "1boy, solo, standing on a high white balcony, from below, full body, wide shot, night, dark teal sky, many white sails behind him. The man: {lua.ca}, raising one thin white baton like an orchestra conductor, reading from one thick ivory book in the other hand.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Ngoài cổng, Bèo chạy chưa tới bè.",
+     "text": "Hai đứa chạy chưa tới cổng.",
      "x": 50,
      "y": 2
     },
     {
      "who": "lua",
      "type": "say",
-     "text": "Khách muốn về. Lành. Út Mót. Tám Nhỏ. Tiễn khách.",
+     "text": "Khách thì về. Cờ thì ở lại.",
+     "x": 50,
+     "y": 78
+    },
+    {
+     "who": "lua",
+     "type": "say",
+     "text": "Lành. Út Mót. Tám Nhỏ.",
      "x": 50,
      "y": 92
     }
@@ -924,12 +1162,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "25",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p26",
+   "id": "ch05-p32",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -960,12 +1198,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "26",
+   "image": "32",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p27",
+   "id": "ch05-p33",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -976,9 +1214,15 @@
      "version": "default",
      "position": "fg",
      "expression": ""
+    },
+    {
+     "id": "chi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
     }
    ],
-   "action_en": "1girl, solo, full body, dynamic, night, stormy dark teal sea background. The girl: {beo.ca}, thrown backwards through the air by a strong wind, holding a rolled patchwork flag tightly to her chest.",
+   "action_en": "1girl, 1boy, full body, midair, dynamic, night, stormy dark teal sea background, one continuous background. The girl: {beo.ca}, thrown backwards through the air by a strong wind, holding a rolled patchwork flag tightly to her chest. The boy: {chi.ca}, thrown next to her, holding her sleeve, screaming.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -993,12 +1237,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "27",
+   "image": "33",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p28",
+   "id": "ch05-p34",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1018,7 +1262,7 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Cô có một mình, kêu mươi hơi là khan. Tôi có ba trăm người thay phiên.",
+     "text": "Cô có một mình, hô chục tiếng là khan. Tôi có ba trăm người thay phiên.",
      "x": 50,
      "y": 8
     }
@@ -1026,12 +1270,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "28",
+   "image": "34",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p29",
+   "id": "ch05-p35",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1061,12 +1305,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "29",
+   "image": "35",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p30",
+   "id": "ch05-p36",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1079,14 +1323,14 @@
     {
      "who": "linh",
      "type": "say",
-     "text": "Bốn tên đó hô khan cổ rồi! Còn ai nữa? Tao thuộc có mỗi buồm tàu tao!",
+     "text": "Có bốn cái tên, hô hoài khan cổ rồi! Còn ai nữa?",
      "x": 50,
      "y": 8
     },
     {
      "who": "linh",
      "type": "say",
-     "text": "Mấy trăm cái trên nóc này toàn đọc trong sổ không à!",
+     "text": "Mấy trăm tên kia toàn coi sổ mà đọc, ai nhớ nổi!",
      "x": 50,
      "y": 88
     }
@@ -1094,27 +1338,60 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "30",
+   "image": "36",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p31",
+   "id": "ch05-p37",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "bakhia",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, full body, from front, dynamic, night, dark teal sky, big white waves. The old man: {bakhia.ca}, standing on a small wooden raft, holding a long wooden steering oar with one hand, reaching out his other huge arm toward the viewer, shouting.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "bakhia",
+     "type": "yell",
+     "text": "NHẢY XUỐNG ĐÂY!!!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "37",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch05-p38",
    "mood": "A",
    "place": null,
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, wide shot, night, moonlight, calm dark teal sea. A small raft with a patchwork flag escapes fast from a white palace on a rock island, thin white trail on the water.",
+   "action_en": "no humans, very wide shot, night, moonlight, calm dark teal sea. A small raft with a patchwork flag escapes fast from a white palace on a rock island, thin white trail on the water.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "beo",
      "type": "yell",
-     "text": "BÀ NĂMMM! CHẠYYY!!!",
+     "text": "BÀ NĂMMM! THỔI ĐIII!!!",
      "x": 50,
-     "y": 12,
+     "y": 90,
      "off": true,
      "ten": "Bèo"
     }
@@ -1122,12 +1399,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "31",
+   "image": "38",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p32",
+   "id": "ch05-p39",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1147,7 +1424,7 @@
     {
      "who": "linh",
      "type": "say",
-     "text": "Thưa Đô Đốc, đuổi theo không ạ?",
+     "text": "Thưa Đô Đốc, cô ta chưa ký tờ nào mà chạy mất rồi ạ!",
      "x": 50,
      "y": 8,
      "off": true,
@@ -1156,7 +1433,7 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Khỏi.",
+     "text": "Khỏi đuổi.",
      "x": 50,
      "y": 92
     }
@@ -1164,12 +1441,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "32",
+   "image": "39",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch05-p33",
+   "id": "ch05-p40",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1198,7 +1475,7 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "33",
+   "image": "40",
    "inset_portrait": null,
    "group_with": null
   }

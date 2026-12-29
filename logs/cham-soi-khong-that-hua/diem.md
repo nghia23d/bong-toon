@@ -36,3 +36,10 @@ Chương 5 và 9 còn dưới 8, là hai chương được vá nhiều nhất sa
 
 Chương 2, bản chữ trước khi vẽ, người đọc lạ (29/12): Dễ hiểu 7,5 · Lời 8,5 · Cảm xúc 7,5 · Muốn đọc 8,5. Đã sửa 11 câu, nói thẳng luật "người hứa với yêu rồi quên cũng hoá đá", thêm một khung ngập ngừng trước khi hứa.
 Chương 3, bản chữ trước khi vẽ (29/12): Dễ hiểu 8 · Lời 8,5 · Cảm xúc 9 · Muốn đọc 9. Sửa: bịt tai cũng vô ích, thêm khung cá chìm, Khế đi mất, lời hứa ghì cổ.
+Chương 4, bản chữ trước khi vẽ (29/12, Dễ hiểu · Lời · Cảm xúc · Muốn đọc): lần 1 8 · 7,5 · 8,5 · 8; lần 2 8 · 8,5 · 8,5 · 8,5. Sửa: nói rõ bước ra thì hoá đá, khung kéo Mơ lên và gỡ dây khỏi nắm đá, Rưỡi hỏi sao thua mà vẫn được chỉ đường, thêm móc cuối chương, tám khung nhìn rộng.
+Chương 5, bản chữ trước khi vẽ (29/12): lần 1 7,5 · 7,5 · 8,5 · 9; lần 2 7,5 · 8 · 9 · 9. Sửa: bỏ trò "củi" vì chưa ai nghe, Rưỡi lỡ miệng rồi nói lảng, vì sao bà không nhắn con, đèn mỗi năm bị thổi tắt nên ba mươi năm mới ấm hai ngón, Mơ nhớ câu "ngang vai", Mơ can lúc Rưỡi hứa.
+Chương 6, bản chữ trước khi vẽ (29/12): Dễ hiểu 8,5 · Lời 8 · Cảm xúc 9 · Muốn đọc 9. Sửa: "chị của em", nhắc nguyên câu Khế hứa, quạ mổ sờn dây, Rưỡi hỏi Khế cần gì.
+Chương 7, bản chữ trước khi vẽ (29/12): Dễ hiểu 7 · Lời 7,5 · Cảm xúc 8 · Muốn đọc 9. Sửa: Mơ mừng hụt trước khi nhận tờ giấy, "Ụt" cũng tính là "nghe rồi", Khế ngồi chờ rồi mới hỏi, vì sao Khế tin lời dối, câu hỏi để dành còn nguyên.
+
+Chương 2, vòng 1 có tranh (29/12, hai người đọc độc lập): A Dễ hiểu 7,5 · Thoại 8 · Tranh 7 · Muốn đọc 8; B 7,5 · 8 · 7 · 8. Sửa: cái bọc một kiểu ở mọi khung, khung 19 bỏ vệt mực và vẽ lại, cận mắt Khế vẽ lại, tượng ở khung 22 thành người lớn, đuôi khăn khung 23, chiếc đũa khung 27, màu chồng tô khung 12, khăn khung 25, khung kết có lời, sáu câu thoại.
+Chương 2, vòng 2 có tranh (29/12): C Dễ hiểu 7 · Thoại 7,5 · Tranh 7 · Muốn đọc 8,5; D 8 · 8,5 · 7,5 · 9. Hai người cùng nói: tượng khung 22 nhỏ như búp bê, Rưỡi khung 19 nhỏ như con nít, khăn khung 10 vắt một bên, xe trượt và dải bùa khung 32 khác kiểu, lệ quán phải nói rõ hơn.

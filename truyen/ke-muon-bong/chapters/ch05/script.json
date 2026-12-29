@@ -1,7 +1,7 @@
 {
  "n": 5,
  "title": "Dưới cây dù",
- "hook": "Bóng của thầy chỉ còn một mẩu. Ai đã cắt bóng thầy?",
+ "hook": "Bóng của thầy chỉ còn đôi chân. Ai đã cắt bóng thầy?",
  "panels": [
   {
    "id": "ch05-p01",
@@ -307,6 +307,55 @@
    "dat": 1
   },
   {
+   "id": "ch05-p06b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, full body, action shot, dynamic pose, from below, foreshortening, leaning far backward, late afternoon, orange sky with clouds, ancient asian village yard background, dark curved tiled roofs. The boy: {mun.ca}, bending his body far back to dodge, both arms flung out for balance, one foot lifted off the ground, big confident grin, messy hair flying, several small grey pebbles fly past just over his chest with long straight motion lines, dust and wind.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Còn né đá thì không bóng nào né giùm.",
+     "x": 50.0,
+     "y": 4.0
+    },
+    {
+     "who": "mun",
+     "type": "yell",
+     "text": "NÉ ĐƯỢC RỒI NÈ!",
+     "x": 45.0,
+     "y": 94.0
+    }
+   ],
+   "sfx": [
+    {
+     "text": "VÚT VÚT",
+     "size": "M",
+     "x": 18.0,
+     "y": 47.0,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "06b",
+   "inset_portrait": null,
+   "group_with": null,
+   "dat": 1
+  },
+  {
    "id": "ch05-p07",
    "mood": "A",
    "place": null,
@@ -423,7 +472,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, kneeling, upper body, from front, indoors, evening, warm lamp light, dark wooden wall background. The boy: {mun.nua}, polite small bow, both hands resting on his knees, bright gentle smile, looking at viewer.",
+   "action_en": "1boy, 1woman, wide shot, from side, full body, indoors, night, old dark wooden room, straw mat floor, one warm paper lamp on the floor, moonlight from a window, one continuous background. A pale thin adult woman with very long straight black hair, dark teal robe with a white inner collar and a dark purple sash, sits on a low chair beside the window, expressionless, blank empty eyes, closed mouth. The boy: {mun.ca}, sitting on the straw mat in front of her, shy grin, one hand scratching the back of his head.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -431,24 +480,63 @@
      "who": "mun",
      "type": "say",
      "text": "Dạ con chào cô. Bữa nào Hạc cũng đếm coi con mắc mấy lỗi.",
-     "x": 50.0,
-     "y": 77.0
-    },
-    {
-     "who": "mun",
-     "type": "say",
-     "text": "Cô mau khoẻ rồi rầy nó giùm con.",
-     "x": 50.0,
-     "y": 94.0
+     "x": 62.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
-   "gap_after": "short",
+   "gap_after": "mid",
    "reuse": null,
    "image": "09",
    "inset_portrait": null,
    "group_with": null,
-   "dat": 1
+   "dat": 1,
+   "ne": [
+    10,
+    8,
+    70,
+    60
+   ]
+  },
+  {
+   "id": "ch05-p09b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, full body, from front, slightly from above, indoors, night, old dark wooden room, straw mat floor, one warm paper lamp on the floor beside him, soft moonlight from a window behind, one continuous background. The boy: {mun.ca}, kneeling on one knee on the straw mat, one hand scratching the back of his head, shy wide grin, light blush, bright eyes.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mun",
+     "type": "say",
+     "text": "Cô mau khoẻ rồi rầy Hạc giùm con.",
+     "x": 40.0,
+     "y": 93.0
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "09b",
+   "inset_portrait": null,
+   "group_with": null,
+   "dat": 1,
+   "ne": [
+    26,
+    0,
+    46,
+    70
+   ]
   },
   {
    "id": "ch05-p10",
@@ -491,7 +579,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "2boys, children, upper body, from front, low angle, day, sunlight, village alley, old wooden houses, detailed background. Two angry village boys, 9 years old, fair light skin, frowning, shouting with open mouths: the left boy has a messy brown topknot and a brown linen robe and points at the viewer with one finger, the right boy has a chubby round face, very short light brown hair, brown eyes, a grey linen robe and holds up one small stone in his raised fist.",
+   "action_en": "crowd, 1boy, 2girls, from front, upper body, late afternoon, orange sky, ancient asian village street background, wooden houses with dark curved tiled roofs. Angry frightened villagers in simple brown and grey robes face the viewer: a stout man with a short black beard in front, pointing his finger at the viewer and shouting, a young woman with a brown hair bun behind him hugging her small child tightly, fair light skin, beautiful clean anime faces.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -499,7 +587,7 @@
      "who": "",
      "type": "narr",
      "text": "Còn hai ngày. Trong làng bắt đầu có lời đồn.",
-     "x": 26.0,
+     "x": 50.0,
      "y": 4.0
     },
     {
@@ -507,7 +595,7 @@
      "type": "shout",
      "text": "Con của kẻ cắt bóng! Cút đi!",
      "x": 50.0,
-     "y": 94.0
+     "y": 95.0
     }
    ],
    "sfx": [],
@@ -539,7 +627,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Nói bậy! Tui bị bỏ rơi, cha là ai còn không biết.",
+     "text": "Nói bậy! Tui bị bỏ rơi, cha là ai tui còn không biết.",
      "x": 50.0,
      "y": 92.0
     }
@@ -559,7 +647,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "2boys, over-the-shoulder shot, day, village alley, detailed background. In the foreground the back of a teenage boy seen from behind, messy short black hair, dusty red cloth jacket, close to the camera. In front of him stands a tall thin old man, 70 years old, wrinkled fair face, short white hair, brown linen robe with a cloth belt, holding a paper lantern, staring at the boy with wide scared eyes.",
+   "action_en": "1boy, solo, upper body, from front, late afternoon, orange sky, ancient asian village street background, wooden houses with dark curved tiled roofs. An old village man, 70 years old, short white hair, white eyebrows, thin gentle wrinkled face, fair light skin, simple brown robe, holding a round paper lantern, standing still, staring at the viewer with shocked eyes, mouth slightly open, one hand on his chest.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -574,15 +662,15 @@
      "who": "dan",
      "type": "say",
      "text": "Mặt mày… y chang một đứa hồi xưa, lúc nó mười sáu. Nó tên Lặng.",
-     "x": 34.0,
-     "y": 56.0
+     "x": 50.0,
+     "y": 46.0
     },
     {
      "who": "dan",
      "type": "say",
-     "text": "Tám năm trước, tao nép sau cửa, thấy nó vác lưỡi hái. Kẻ cắt bóng chính là nó.",
-     "x": 34.0,
-     "y": 92.0
+     "text": "Tám năm trước, tao thấy tận mặt nó vác lưỡi hái. Kẻ cắt bóng chính là nó.",
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -610,7 +698,15 @@
    "action_en": "1boy, solo, running fast toward the viewer, from front, dynamic angle, foreshortening, cowboy shot, late afternoon, orange sky, wind, narrow dirt path in an ancient asian village, low wooden houses with dark curved tiled roofs, bamboo fence, speed lines. The boy: {mun.ca}, leaning forward, arms pumping, hair blown back, desperate face, clenched teeth, tears flying off his cheeks, evenly lit bright face.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Mun chạy một mạch về tìm thầy.",
+     "x": 50.0,
+     "y": 98.0
+    }
+   ],
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
@@ -639,7 +735,7 @@
      "expression": ""
     }
    ],
-   "action_en": "2boys, very wide shot, from behind, full body, sunset, orange sky, one continuous background, wide empty courtyard with flat beige stone tiles, low wall, shadowless ground. In the foreground a slim teenage boy seen from behind, standing still with clenched fists, messy short black hair, open dusty red cloth jacket with wide elbow-length sleeves, dark cloth sash belt, loose baggy dark grey trousers, white cloth wraps around shins, flat black cotton shoes. Far away in front of him, small, facing the viewer, the man: {du.ca}, hair tied in a low ponytail, standing under a {@du}.",
+   "action_en": "2boys, wide shot, over-the-shoulder shot, sunset, orange sky, one continuous background, wide empty courtyard with flat beige stone tiles, low wall. In the foreground a slim teenage boy seen from behind, messy short black hair, black high collar shirt, open dusty red cloth jacket with wide sleeves, clenched fists. In front of him the man: {du.ca}, hair tied in a low ponytail over his shoulder, faint beard stubble, standing and facing the viewer, holding one big open {@du} over his head, tired gentle face.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -647,7 +743,7 @@
      "who": "mun",
      "type": "shout",
      "text": "Thầy! Lặng là cha con hả?",
-     "x": 36.0,
+     "x": 31.0,
      "y": 95.0
     }
    ],
@@ -714,7 +810,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Ổng không phải cha con… sao mặt con y chang ổng?",
+     "text": "Lặng không phải cha con… Sao mặt con y chang ổng?",
      "x": 50.0,
      "y": 76.0
     },
@@ -755,7 +851,7 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Con là… Thôi, vô nhà đã. Thầy đứng hết nổi rồi.",
+     "text": "Con là… Thôi, vô nhà đã. Thầy đứng không nổi nữa.",
      "x": 50.0,
      "y": 90.0
     }
@@ -778,13 +874,22 @@
    "action_en": "no humans, sunset, orange sky, wide empty courtyard with flat beige stone tiles. One big round beige oil-paper umbrella lies on its side on the ground, seen from the outside, smooth plain paper canopy, evenly spaced straight ribs, short wooden handle, long shadow on the floor.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "mun",
+     "type": "inner",
+     "text": "Thầy… vừa buông dù?!",
+     "x": 50.0,
+     "y": 9.0,
+     "off": true
+    }
+   ],
    "sfx": [
     {
      "text": "LỘC CỘC",
      "size": "S",
-     "x": 40,
-     "y": 60,
+     "x": 30.0,
+     "y": 90.0,
      "rotate": -8
     }
    ],
@@ -792,7 +897,8 @@
    "reuse": null,
    "image": "19a",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p19b",
@@ -813,11 +919,12 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Cây dù văng ra. Lần đầu Mun thấy bóng của thầy.",
-     "x": 50,
-     "y": 2
+     "who": "mun",
+     "type": "inner",
+     "text": "Bóng của thầy… chỉ còn đôi chân. Nửa trên bị ai cắt mất, mép thẳng băng!",
+     "x": 50.0,
+     "y": 93.6,
+     "off": true
     }
    ],
    "sfx": [],
@@ -825,40 +932,14 @@
    "reuse": null,
    "image": "19b",
    "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch05-p19c",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [
-    {
-     "id": "mun",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "no humans, close-up, from above, sunset, orange light, flat beige stone tile floor. One long dark shadow of a man in a long coat on the ground, cut off along one perfectly straight line at the chest.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "mun",
-     "type": "inner",
-     "text": "Không có đầu. Không có vai. Mép thẳng băng, như bị dao cắt!",
-     "x": 50,
-     "y": 8
-    }
-   ],
-   "sfx": [],
-   "gap_after": "long",
-   "reuse": null,
-   "image": "19c",
-   "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1,
+   "ne": [
+    34,
+    2,
+    34,
+    97
+   ]
   },
   {
    "id": "ch05-p19",
@@ -915,15 +996,9 @@
      "version": "default",
      "position": "fg",
      "expression": ""
-    },
-    {
-     "id": "du",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
     }
    ],
-   "action_en": "1boy, solo, pov, from below, upper body, face focus, dutch angle, sunset, orange sky with clouds. The boy: {mun.nua}, leaning over the viewer and looking down at the viewer, crying, big tears falling down, shouting with a wide open mouth, raised worried eyebrows, terrified eyes, hands out of frame, evenly lit bright face.",
+   "action_en": "1boy, solo, from side, sunset, orange sky with clouds, flat low wall behind, detailed background. The boy: {mun.ca}, on his knees, leaning far forward with both hands on the ground, looking down at someone out of frame, crying, big tears, shouting with a wide open mouth, raised worried eyebrows, terrified eyes, messy hair moving in the wind.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -931,16 +1006,23 @@
      "who": "mun",
      "type": "say",
      "text": "Thầy ơi! Thầy…",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
-   "gap_after": "short",
+   "gap_after": "mid",
    "reuse": null,
    "image": "20",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1,
+   "ne": [
+    14,
+    82,
+    72,
+    18
+   ]
   },
   {
    "id": "ch05-p21",
@@ -956,23 +1038,23 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, face focus, sunset, orange sky, village yard background, dark shadow over the face. The boy: {mun.nua}, wide shocked eyes, tears, pale.",
+   "action_en": "1boy, solo, close-up, from slightly below, sunset, orange sky with clouds background, warm soft light. The boy: {mun.nua}, tears on his cheeks, burning determined amber eyes looking straight at the viewer, lowered eyebrows, clenched teeth, messy hair moving in the wind, evenly lit bright face, clean flat shading.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "mun",
      "type": "inner",
-     "text": "Mười sáu năm, thầy ở trong nhà cũng không cụp dù. Thì ra là để giấu cái này.",
-     "x": 50,
-     "y": 8
+     "text": "Mười sáu năm, vô tới nhà rồi thầy vẫn che dù. Thì ra là để giấu cái này.",
+     "x": 50.0,
+     "y": 80.0
     },
     {
      "who": "mun",
      "type": "inner",
      "text": "Ai? Ai cắt bóng thầy?!",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -980,7 +1062,8 @@
    "reuse": null,
    "image": "21",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   }
  ]
 }
