@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Biển Lặng. Từ bữa lá cờ trên Cột Cờ biến mất, trăm năm không có lấy một ngọn gió.",
+     "text": "Biển Lặng. Trăm năm trước, lá cờ trên Cột Cờ biến mất. Từ đó biển hết gió.",
      "x": 50.0,
      "y": 8.0
     }
@@ -44,7 +44,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cảng Nợ Gió. Muốn đi đâu thì chèo tay, không thì thuê buồm của Hãng Gió.",
+     "text": "Cảng Nợ Gió. Không có gió, khói bếp cứ bay thẳng lên trời.",
+     "x": 50.0,
+     "y": 8.0
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Muốn chạy buồm phải thuê của Hãng Gió. Buồm nào cũng có tên, gọi đúng tên mới có gió.",
      "x": 50.0,
      "y": 93.0
     }
@@ -71,23 +78,23 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, full body, from side, morning, {@be}, harbor background. The girl: {beo.ca}, standing in front of the mast with hands on hips, head up, shouting at one small plain white cloth nailed on the mast.",
+   "action_en": "1girl, solo, full body, from side, morning, {@be}, harbor background. The girl: {beo.ca}, standing in front of the mast, one hand cupped beside her open mouth, head up, shouting happily at one small plain white cloth tied to the mast.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Miếng vải trắng này nó có từ hồi còn ẵm. Sáng nào nó cũng kêu thử một cái tên.",
-     "x": 50.0,
-     "y": 97.0
+     "text": "Bèo có một miếng vải mà không biết nó tên gì. Sáng nào Bèo cũng đoán thử.",
+     "x": 34.0,
+     "y": 4.0
     },
     {
      "who": "beo",
      "type": "yell",
-     "text": "CÔ LAN!!!",
-     "x": 34.0,
-     "y": 9.0
+     "text": "MÀY TÊN LAN PHẢI KHÔNG?!",
+     "x": 24.0,
+     "y": 62.0
     }
    ],
    "sfx": [],
@@ -119,7 +126,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "…Im re. Vậy không phải cô Lan.",
+     "text": "…Im re. Vậy là mày không tên Lan.",
      "x": 50.0,
      "y": 92.0,
      "off": true,
@@ -155,9 +162,23 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Cô Mận, cô Đào, cô Cúc, cô Lan. Trật hết. Thôi, mai kêu tiếp.",
+     "text": "Mận, Đào, Cúc, Lan. Trật hết. Thôi, mai đoán tiếp.",
+     "x": 28.0,
+     "y": 56.0
+    },
+    {
+     "who": "beo",
+     "type": "shout",
+     "text": "Túi! Than bếp đó, nhả ra!",
+     "x": 30.0,
+     "y": 74.0
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Túi — bồ nông, gặp gì cũng nuốt",
      "x": 50.0,
-     "y": 94.0
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -190,8 +211,8 @@
      "who": "beo",
      "type": "yell",
      "text": "ĐỨNG YÊN! ĐÂY LÀ…!",
-     "x": 25.0,
-     "y": 9.0
+     "x": 60.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -216,9 +237,11 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "…Là gì?",
+     "text": "Lại cái gì nữa đây, Bèo?",
      "x": 50.0,
-     "y": 93.0
+     "y": 92.0,
+     "off": true,
+     "ten": "Khách"
     }
    ],
    "sfx": [],
@@ -251,22 +274,22 @@
      "who": "beo",
      "type": "say",
      "text": "…Là xin.",
-     "x": 76.0,
-     "y": 62.0
+     "x": 24.0,
+     "y": 56.0
     },
     {
      "who": "beo",
      "type": "say",
      "text": "Cho con xin miếng vải nào bà không xài nữa nha.",
-     "x": 60.0,
-     "y": 82.0
+     "x": 56.0,
+     "y": 80.0
     },
     {
      "who": "",
      "type": "narr",
      "text": "Bèo — 16 tuổi, chuyên đi xin",
      "x": 50.0,
-     "y": 97.0
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -326,8 +349,8 @@
      "who": "nam",
      "type": "say",
      "text": "Ủa, con xin vải, sao lại vá ghe cho bà?",
-     "x": 25.0,
-     "y": 42.0,
+     "x": 64.0,
+     "y": 5.0,
      "off": true,
      "ten": "Bà Năm"
     },
@@ -343,8 +366,8 @@
     {
      "text": "CỘC CỘC",
      "size": "M",
-     "x": 18.0,
-     "y": 57.0,
+     "x": 17.0,
+     "y": 50.0,
      "rotate": -8
     }
    ],
@@ -376,16 +399,16 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Con có cái bè, có cái cột. Thiếu có cái buồm à.",
+     "text": "Miếng vải của con gọi hoài không trúng tên. Con tính xin miếng khác về thử.",
      "x": 50.0,
-     "y": 76.0
+     "y": 74.0
     },
     {
      "who": "nam",
      "type": "say",
-     "text": "Buồm vải thường làm gì có gió. Chỉ buồm của Hãng mới có.",
+     "text": "Vải thường gọi sao ra gió được. Chỉ buồm của Hãng mới có tên.",
      "x": 50.0,
-     "y": 92.0,
+     "y": 91.0,
      "off": true,
      "ten": "Bà Năm"
     }
@@ -412,9 +435,9 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tàu thu nợ của Hãng Gió. Buồm nào cũng có tên, lính hô tên là buồm phồng.",
+     "text": "Tàu thu nợ của Hãng Gió. Buồm này tên Lành, lính phải gọi tên nó liên tục.",
      "x": 50.0,
-     "y": 93.0,
+     "y": 6.0,
      "off": true
     },
     {
@@ -422,7 +445,7 @@
      "type": "yell",
      "text": "BUỒM LÀNH ƠI! LÀNH ƠI! LÀNHHH!",
      "x": 50.0,
-     "y": 78.0,
+     "y": 92.0,
      "off": true,
      "ten": "Lính"
     }
@@ -449,9 +472,9 @@
     {
      "who": "linh",
      "type": "say",
-     "text": "Tới phiên mày hô buồm… Tao hết hơi rồi…",
-     "x": 34.0,
-     "y": 93.0
+     "text": "Tới phiên mày gọi buồm… Tao hết hơi rồi…",
+     "x": 27.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -476,7 +499,7 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "Bà Năm bún riêu. Trễ tiền thuê gió ba ngày. Thu buồm.",
+     "text": "Bà Năm bún riêu. Trễ tiền thuê buồm ba ngày. Hãng thu buồm lại.",
      "x": 50.0,
      "y": 93.0
     }
@@ -487,7 +510,13 @@
    "image": "14",
    "inset_portrait": null,
    "group_with": null,
-   "dat": 1
+   "dat": 1,
+   "ne": [
+    20,
+    5,
+    70,
+    50
+   ]
   },
   {
    "id": "ch01-p15",
@@ -503,14 +532,14 @@
     {
      "who": "nam",
      "type": "say",
-     "text": "Mất buồm thì tui lấy gì đi bán? Lấy gì trả mấy ông?",
+     "text": "Thu buồm thì ghe đâu chạy được? Tui lấy gì bán bún trả mấy ông?",
      "x": 50.0,
      "y": 78.0
     },
     {
      "who": "quan",
      "type": "say",
-     "text": "Không có tiền thì cắt áo trả lãi. Phải tự tay đưa.",
+     "text": "Hãng đang gom vải. Không có tiền thì cắt áo ra mà trả lãi.",
      "x": 50.0,
      "y": 93.0,
      "off": true,
@@ -539,7 +568,7 @@
     {
      "who": "nam",
      "type": "say",
-     "text": "Tháng trước tui cắt rồi, còn phải cám ơn mấy ông cho khất! Cắt nữa lấy gì mặc?",
+     "text": "Tháng trước tui cắt áo rồi, mấy ông còn bắt tui cám ơn! Cắt nữa lấy gì mặc?",
      "x": 58.0,
      "y": 72.0
     },
@@ -584,7 +613,7 @@
      "type": "shout",
      "text": "Đứng yên! Đây là xin! Xin cho bà khất bữa nay!",
      "x": 50.0,
-     "y": 94.0
+     "y": 64.0
     }
    ],
    "sfx": [],
@@ -609,9 +638,18 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "Xin? Trên biển này không ai cho không ai cái gì hết.",
+     "text": "Xin? Trên biển này làm gì có ai cho không. Lính đâu, lên thu!",
      "x": 50.0,
-     "y": 93.0
+     "y": 79.0
+    },
+    {
+     "who": "linh",
+     "type": "say",
+     "text": "Dạ… đợi tụi em thở cái đã…",
+     "x": 50.0,
+     "y": 93.0,
+     "off": true,
+     "ten": "Lính"
     }
    ],
    "sfx": [],
@@ -620,7 +658,13 @@
    "image": "18",
    "inset_portrait": null,
    "group_with": null,
-   "dat": 1
+   "dat": 1,
+   "ne": [
+    25,
+    0,
+    60,
+    45
+   ]
   },
   {
    "id": "ch01-p19",
@@ -629,23 +673,23 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "hands focus, close-up, head out of frame, day, warm light. Two old hands with fair light skin and brown sleeves give one small folded piece of old red fabric to the two open hands of a girl with turquoise sleeves. The red fabric is a soft frayed cloth patch, lying flat on the palms.",
+   "action_en": "hands focus, close-up, head out of frame, day, warm light. The two hands of one old woman with fair light skin and brown flowered sleeves hold out one small square piece of old red fabric toward the viewer. The red fabric is a soft frayed cloth patch, lying flat on her open palms.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "nam",
      "type": "say",
-     "text": "Bèo. Cầm miếng này đi con. Giẻ này bà cố của bà để lại.",
+     "text": "Bèo. Cầm miếng giẻ này đi con. Đồ gia truyền nhà bà đó.",
      "x": 50.0,
-     "y": 8.0
+     "y": 6.0
     },
     {
      "who": "nam",
      "type": "say",
      "text": "Không biết để làm gì mà nhà không ai dám bỏ. Thà cho con còn hơn để tụi nó lấy.",
      "x": 50.0,
-     "y": 88.0
+     "y": 91.0
     }
    ],
    "sfx": [],
@@ -654,7 +698,13 @@
    "image": "19",
    "inset_portrait": null,
    "group_with": null,
-   "dat": 1
+   "dat": 1,
+   "ne": [
+    20,
+    40,
+    62,
+    34
+   ]
   },
   {
    "id": "ch01-p20",
@@ -670,7 +720,7 @@
     {
      "who": "nam",
      "type": "say",
-     "text": "Bà cố có dặn một câu dài lắm. Bà nhớ có hai chữ đầu: “Chừng nào…”",
+     "text": "Hồi xưa bà cố có dặn một câu dài lắm. Bà nhớ được đúng hai chữ đầu: “Chừng nào…”",
      "x": 50.0,
      "y": 93.0
     }
@@ -704,7 +754,7 @@
     {
      "who": "beo",
      "type": "inner",
-     "text": "Người ta cho thì phải cám ơn. Mà cám ơn thì phải cho đàng hoàng.",
+     "text": "Người ta cho thì phải cám ơn. Mà cám ơn thì phải cám ơn cho đàng hoàng.",
      "x": 50.0,
      "y": 92.0
     }
@@ -731,7 +781,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, from front, dynamic angle, from below, foreshortening, day, bright sky, detailed background. The girl: {beo.ca}, fair light skin, shouting with a huge open mouth, eyes shut tight, one arm raised high, waving one small piece of red fabric above her head.",
+   "action_en": "1girl, solo, from front, dynamic angle, from below, foreshortening, day, bright sky, detailed background. The girl: {beo.ca}, fair light skin, shouting with a huge open mouth, eyes shut tight, one arm raised high, holding one small square red cloth in her raised hand.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -749,7 +799,13 @@
    "image": "22",
    "inset_portrait": null,
    "group_with": null,
-   "dat": 1
+   "dat": 1,
+   "ne": [
+    50,
+    0,
+    35,
+    14
+   ]
   },
   {
    "id": "ch01-p23",
@@ -768,13 +824,21 @@
    "action_en": "1girl, solo, close-up, face focus, day, clear turquoise sky background. The girl: {beo.nua}, fair light skin, surprised, eyes wide open, mouth slightly open, her hair blown sideways by a sudden soft wind.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Ơ… gió? Ở đâu ra vậy?",
+     "x": 50.0,
+     "y": 92.0
+    }
+   ],
    "sfx": [
     {
-     "text": "PHẤT…",
+     "text": "PHÙ…",
      "size": "S",
-     "x": 84.0,
-     "y": 14.0,
+     "x": 80.0,
+     "y": 16.0,
      "rotate": -8
     }
    ],
@@ -799,17 +863,18 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trăm năm nay khói ở cảng này chưa từng ngã.",
+     "text": "Trăm năm nay, khói ở cảng này chỉ biết bay thẳng lên trời.",
      "x": 50.0,
-     "y": 7.0
+     "y": 78.0
     },
     {
      "who": "dan",
      "type": "say",
-     "text": "…Khói… khói ngã kìa…",
+     "text": "…Khói… khói nghiêng kìa!",
      "x": 50.0,
-     "y": 92.0,
-     "off": true
+     "y": 93.0,
+     "off": true,
+     "ten": "Khách"
     }
    ],
    "sfx": [],
@@ -843,17 +908,26 @@
      "type": "say",
      "text": "Trời đất ơi… gió…",
      "x": 50.0,
-     "y": 94.0,
+     "y": 80.0,
      "off": true,
      "ten": "Bà Năm"
+    },
+    {
+     "who": "beo",
+     "type": "say",
+     "text": "Ủa? Cám ơn đúng tên người cho là có gió hả?!",
+     "x": 50.0,
+     "y": 94.0,
+     "off": true,
+     "ten": "Bèo"
     }
    ],
    "sfx": [
     {
      "text": "VÙÙÙÙ",
      "size": "L",
-     "x": 76.0,
-     "y": 24.0,
+     "x": 22.0,
+     "y": 32.0,
      "rotate": -8
     }
    ],
@@ -862,7 +936,13 @@
    "image": "25",
    "inset_portrait": null,
    "group_with": null,
-   "dat": 1
+   "dat": 1,
+   "ne": [
+    66,
+    3,
+    24,
+    14
+   ]
   },
   {
    "id": "ch01-p26",
@@ -927,9 +1007,9 @@
     {
      "who": "beo",
      "type": "shout",
-     "text": "Ai đói thì bỏ giáo xuống, cầm tô lên!",
+     "text": "Lính ơi! Ai đói thì xuống đây ăn bún!",
      "x": 50.0,
-     "y": 92.0
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -947,7 +1027,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "3boys, sitting side by side, upper body, from front, day, {@bun}. Three different young sailors with fair light skin in white sailor uniforms: the left boy is chubby with round cheeks and short brown hair without a hat, the middle boy is skinny with freckles and a round white cap, the right boy has messy black hair and a small bandage on his nose. They eat noodle soup happily and cry, cheeks full.",
+   "action_en": "3boys, sitting side by side, upper body, from front, day, {@bun}. Three young sailors with fair light skin and round white caps in white sailor uniforms slurp noodles with chopsticks together from one big clay pot, crying tears of joy, their spears lie on the wooden table.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -955,15 +1035,17 @@
      "who": "linh",
      "type": "say",
      "text": "Ngon quá bà Năm ơi…",
-     "x": 50.0,
-     "y": 7.0
+     "x": 30.0,
+     "y": 6.0
     },
     {
      "who": "linh",
      "type": "say",
-     "text": "Cho con thêm tô nữa…",
-     "x": 50.0,
-     "y": 17.0
+     "text": "Cho con thêm nồi nữa…",
+     "x": 66.0,
+     "y": 17.0,
+     "off": true,
+     "ten": "Lính"
     }
    ],
    "sfx": [],
@@ -988,7 +1070,7 @@
     {
      "who": "quan",
      "type": "yell",
-     "text": "Vải thường làm gì có gió! Nó ăn cắp vải của Hãng! HẢI TẶC! BẮT NÓ!",
+     "text": "Bỏ đũa xuống! Vải mà có gió là đồ ăn cắp của Hãng! HẢI TẶC! BẮT NÓ!",
      "x": 50.0,
      "y": 92.0
     }
@@ -1024,14 +1106,14 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Vải nhà bà làm gì có gió, bà Năm?",
+     "text": "Vải nhà bả làm gì có gió?",
      "x": 50.0,
      "y": 80.0
     },
     {
      "who": "dan",
      "type": "say",
-     "text": "Con Bèo mà ăn cắp hả trời…",
+     "text": "Con Bèo mà cũng ăn cắp hả trời…",
      "x": 50.0,
      "y": 94.0
     }
@@ -1040,6 +1122,33 @@
    "gap_after": "mid",
    "reuse": null,
    "image": "30",
+   "inset_portrait": null,
+   "group_with": null,
+   "dat": 1
+  },
+  {
+   "id": "ch01-p30b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "2boys, upper body, day, {@cang}. Two young sailors in white sailor uniforms and round white caps hold long spears with both hands, angry faces, shouting.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "linh",
+     "type": "shout",
+     "text": "Đứng yên! Đây là… bắt người!",
+     "x": 50.0,
+     "y": 87.0
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "30b",
    "inset_portrait": null,
    "group_with": null,
    "dat": 1
@@ -1067,12 +1176,39 @@
      "type": "say",
      "text": "Hải tặc hả… Nghe cũng ngầu.",
      "x": 50.0,
-     "y": 78.0
+     "y": 80.0
     },
     {
      "who": "beo",
      "type": "say",
      "text": "Ờ, vậy tui là hải tặc. Hải tặc đi xin.",
+     "x": 50.0,
+     "y": 93.0
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "31",
+   "inset_portrait": null,
+   "group_with": null,
+   "dat": 1
+  },
+  {
+   "id": "ch01-p31a",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1girl, solo, upper body, from front, day, {@bun}. {@nam}, shouting, one arm raised high waving goodbye, teary eyes, warm brave smile.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "nam",
+     "type": "shout",
+     "text": "Chạy đi con! Tụi lính ăn bún của bà rồi, tụi nó không nỡ bắt bà đâu!",
      "x": 50.0,
      "y": 92.0
     }
@@ -1080,7 +1216,83 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "31",
+   "image": "31a",
+   "inset_portrait": null,
+   "group_with": null,
+   "dat": 1
+  },
+  {
+   "id": "ch01-p31b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "beo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, cowboy shot, from below, day, clear sky, {@be}. The girl: {beo.ca}, standing on the raft, tying one small square red cloth to the bare wooden mast with both hands, looking back over her shoulder at the viewer, big confident grin, strong wind in her hair and coat.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bèo nhảy xuống bè, cột miếng giẻ lên cột buồm.",
+     "x": 38.0,
+     "y": 3.5
+    },
+    {
+     "who": "beo",
+     "type": "yell",
+     "text": "CÁM ƠN BÀ NĂMMMM!!!",
+     "x": 40.0,
+     "y": 90.0
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "31b",
+   "inset_portrait": null,
+   "group_with": null,
+   "dat": 1
+  },
+  {
+   "id": "ch01-p31c",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, wide shot, dutch angle, day, {@bien}. One {@tau} leans hard to one side in a very strong wind, big waves, white splash, one big closed wooden crate falls off the deck of the ship through the air.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tàu Hãng rượt theo, bị gió quật nghiêng. Một cái thùng rớt xuống biển.",
+     "x": 50.0,
+     "y": 5.0
+    }
+   ],
+   "sfx": [
+    {
+     "text": "VÙÙÙÙ",
+     "size": "L",
+     "x": 24.0,
+     "y": 46.0,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "31c",
    "inset_portrait": null,
    "group_with": null,
    "dat": 1
@@ -1106,24 +1318,24 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bèo kêu bà Năm thêm tiếng nữa. Gió hất thùng đồ của Hãng xuống bè. Trong thùng có người!",
-     "x": 50.0,
-     "y": 4.0
+     "text": "Sóng hất cái thùng lên trời. Thùng bể tung. Trong thùng có người!",
+     "x": 35.0,
+     "y": 4.5
     },
     {
      "who": "chi",
      "type": "yell",
      "text": "Á Á Á!!!",
      "x": 22.0,
-     "y": 92.0
+     "y": 90.0
     }
    ],
    "sfx": [
     {
      "text": "RẦM",
      "size": "L",
-     "x": 20.0,
-     "y": 74.0,
+     "x": 22.0,
+     "y": 64.0,
      "rotate": -8
     }
    ],
@@ -1148,29 +1360,70 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, sitting, hugging his knees, full body, day, {@be}, water all around. The boy: {chi.ca}, sitting on top of a pile of old ragged clothes, pale face, trembling, holding up one tiny needle like a sword.",
+   "action_en": "1boy, solo, sitting, hugging his knees tightly, full body, day, {@be}, water all around. The boy: {chi.ca}, terrified, pale face, wide teary eyes, wavy trembling open mouth, shaking, sweat, sitting on a pile of old ragged clothes in the middle of the raft, black shoes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Người đó rớt trúng bè của Bèo.",
+     "x": 50.0,
+     "y": 4.0
+    },
     {
      "who": "chi",
      "type": "say",
      "text": "Nước… Xung quanh toàn là nước…",
      "x": 50.0,
-     "y": 80.0
+     "y": 66.0
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Chỉ — 17 tuổi, thợ may của Hãng, trốn trong thùng ngủ",
+     "text": "Chỉ — 17 tuổi, thợ may của Hãng, ngủ quên trong thùng",
      "x": 50.0,
-     "y": 95.0
+     "y": 98.0
     }
    ],
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
    "image": "33",
+   "inset_portrait": null,
+   "group_with": null,
+   "dat": 1
+  },
+  {
+   "id": "ch01-p33b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "beo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, solo, cowboy shot, from below, day, clear sky, {@be}. The girl: {beo.ca}, holding the bare wooden mast with both hands, one small square red cloth tied to the mast, looking at the viewer, big confident grin, strong wind in her hair and coat.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "beo",
+     "type": "yell",
+     "text": "SỢ NƯỚC HẢ? VẬY ĐI CHO LẸ! CÁM ƠN BÀ NĂMMM!!!",
+     "x": 50.0,
+     "y": 90.0
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "33b",
    "inset_portrait": null,
    "group_with": null,
    "dat": 1
@@ -1195,21 +1448,14 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, 1boy, wide shot, from side, day, {@bien}. One small wooden raft with one mast rides a big wave at high speed, white splash, one small red cloth sail on the mast. On the left a cheerful girl with a short dark teal bob hair and a turquoise and red patchwork coat stands and shouts with one fist up. On the right a thin boy with short lavender purple hair, round glasses, white shirt and a navy blue apron hugs the mast with both arms, crying in fear.",
+   "action_en": "1boy, solo, from side, dynamic angle, day, {@bien}. The boy: {chi.nua}, hugging a thick wooden mast tightly with both arms and legs, crying and screaming in fear, big open mouth, tears flying back, hair and apron blown by strong wind, on a small wooden raft tilting on a giant curling wave, white splash, one small red cloth tied at the top of the mast fluttering.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
-     "who": "beo",
-     "type": "yell",
-     "text": "BÀ NĂMMMMMM!!!",
-     "x": 26.0,
-     "y": 8.0
-    },
-    {
      "who": "chi",
      "type": "yell",
-     "text": "Miếng giẻ bằng bàn tay mà kéo cái bè bay?! CHO TUI XUỐNG!!!",
+     "text": "Có miếng giẻ mà kéo cái bè bay luôn?! CHO TUI XUỐNG!!!",
      "x": 50.0,
      "y": 92.0
     }
@@ -1218,8 +1464,8 @@
     {
      "text": "ÀOOO",
      "size": "L",
-     "x": 80.0,
-     "y": 80.0,
+     "x": 17.0,
+     "y": 60.0,
      "rotate": -8
     }
    ],
@@ -1253,7 +1499,14 @@
      "type": "narr",
      "text": "Giữa biển lặng, cách đó nửa ngày đường.",
      "x": 50.0,
-     "y": 94.0
+     "y": 4.0
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Đô Đốc Lụa — 38 tuổi, chủ Hãng Gió",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],

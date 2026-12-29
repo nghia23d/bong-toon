@@ -28,5 +28,27 @@ Chương 1, bản có tranh, người đọc lạ (Dễ hiểu / Thoại / Tranh
 | Vòng | Ngày | Dễ hiểu | Thoại | Tranh | Muốn đọc |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 29/12 | 6,5 | 8 | 6,5 | 7,5 |
+| 2 | 29/12 | 6,5 | 8 | 7 | 8 |
+| 3 | 29/12 | 6,5 | 8 | 7 | 7,5 |
 
 Sau vòng 1: viết lại 10 câu, thêm tên người nói ngoài khung, thống nhất áo của Bèo (vẽ lại 06, 10, 28, 31), kéo sáng da, bỏ gáo bay.
+
+Sau vòng 2: nói luật "buồm có tên, gọi đúng tên mới có gió" ngay ở khung 2, sửa 11 câu, miếng giẻ nhỏ lại cho khớp lời, vẽ lại khung 34 (một người), vải trắng buộc dây thay móc áo.
+
+Vòng 4 (29/12): Dễ hiểu 7,5 · Thoại 8,5 · Tranh 7 · Muốn đọc 8. Sau vòng 4: nói thẳng luật "kêu đúng tên người cho là có gió", sửa 8 câu, bà Năm và Bèo mặc đúng áo quần ở khung 11, 31a, 31b, miếng vải nhỏ lại ở khung 25, thùng rớt xuống biển rồi mới bể, Chỉ đi giày, thêm tia hô to ở khung 22 và 29.
+
+Vòng 5 (29/12): Dễ hiểu 8 · Thoại 8,5 · Tranh 7 · Muốn đọc 8. Sau vòng 5: vẽ lại khung 28 (mỗi lính một tô), 31 (hai lính cầm giáo), 33 (Chỉ sợ thật), áo bà Năm khung 16 và 20 về màu nâu có hoa, phù hiệu luồng gió xoáy giống nhau trên mũ ông quan, thêm nhãn tên con bồ nông.
+
+Vòng 6 (29/12): Dễ hiểu 8 · Thoại 8,5 · Tranh 7,5 · Muốn đọc 8,5. Sau vòng 6: miếng giẻ đỏ vẽ lại cùng một kiểu mép sờn ở mọi khung (21, 25, 31b, 33b, 34), cột buồm khung 03 có thanh ngang như các khung khác, thêm khung 33b cho Bèo hét, chú thích khói ở khung 02.
+
+Vòng 7 (29/12): Dễ hiểu 8 · Thoại 8,5 · Tranh 7 · Muốn đọc 8. Sau vòng 7: vẽ một miếng giẻ vuông răng cưa cố định rồi đặt vào bảy khung (19, 21, 22, 25, 31b, 33b, 34), phù hiệu xoáy lên mũ mọi người lính, Chỉ mặc quần dài ở khung 34, sửa bốn câu.
+
+Vòng 8 (29/12): Dễ hiểu 8,5 · Thoại 8,5 · Tranh 7,5 · Muốn đọc 8,5. Sau vòng 8: vẽ lại khung 28 theo đúng mặt lính ở khung 13 và 26, tóc Bèo khung 31 có chỏm, bỏ hoa trên khăn khung 20, thêm nút buộc miếng giẻ, tia hô to khung 17, 27, 33b, dấu chìm né mặt.
+
+Vòng 9 (29/12): Dễ hiểu 8,5 · Thoại 8,5 · Tranh 7 · Muốn đọc 8. Sau vòng 9: khung 32 cắt gần (hết khối chân đen), tóc Bèo khung 31 xù như các khung khác, nồi bún có cà chua và riêu, bỏ dây đeo cổ khung 21, chú thích khung 24 dời xuống để thấy khói nghiêng, sửa ba câu.
+
+Vòng 10 (29/12): Dễ hiểu 8,5 · Thoại 8,5 · Tranh 7,5 · Muốn đọc 8,5. Sau vòng 10: miếng giẻ răng cưa nhìn như gói nhựa nên vẽ lại hết thành vải cũ sờn tua (hàm `gie`), Chỉ xắn quần đúng khung 33, khung 28 vẽ lại một anh lính đúng mặt, sửa ba câu.
+
+Vòng 11 (29/12): Dễ hiểu 8,5 · Thoại 8,5 · Tranh 7,5 · Muốn đọc 8. Sau vòng 11: tách khung 31 thành hai (30b hai lính la, 31 Bèo dùng lại tranh đúng mặt), khung 28 dùng ba lính đội mũ ăn chung một nồi, ống quần Chỉ về đúng màu, sửa một câu.
+
+**Vòng 12 (29/12): Dễ hiểu 8,5 · Thoại 8,5 · Tranh 8 · Muốn đọc 8,5. Đạt, đăng.** Sau vòng 12 vá thêm: miếng giẻ trên cột ở khung 33, câu dặn của bà cố.

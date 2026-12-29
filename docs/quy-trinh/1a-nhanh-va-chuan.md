@@ -127,6 +127,11 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Tả đồ của nhân vật bằng món cụ thể ("áo khoác xanh ngọc, vài miếng vá vuông màu cam"), đừng tả chung chung ("áo ghép vải vụn"): mỗi khung máy hiểu một kiểu, người chấm trừ nặng.
 - Ba người giống vai đứng cạnh nhau (lính, dân làng) thì tả từng người một món khác nhau, không thì ra một mặt chép ba lần.
 - Khung kẹt cột tranh ở 7,5 thường không phải vì mặt xấu mà vì **dàn cảnh**: đứng cạnh thay vì chặn, tạo dáng trên nền trơn, bóng đen không nhận ra ai. Ba cách rẻ mà ăn điểm: cắt gần vào chỗ có lực (bàn tay, mặt, mắt con thú), thêm tia sáng vào nền trơn, lấy khuôn mặt ở khung đẹp nhất đặt vào bóng tối. Sói chương 1 lên từ 7,5 thành 8 nhờ vậy.
+- **Nét mặt khoá sẵn làm khung sợ vẫn mỉm cười.** Bản tả nhân vật có "small shy smile", "sleepy eyes" thì khung nào cũng dính. `mo_the.py` giờ tự gỡ các chữ đó khi khung có tả cảm xúc riêng; viết bible mới thì đừng để nét mặt trong `anime.dau`.
+- Người đọc lạ trừ điểm tranh nhiều nhất vì **đồ vật không khớp**: cổ áo, áo của nhân vật phụ, phù hiệu, độ to của món đồ chính, giày. Trước khi giao chấm, xếp mọi khung của một người và mọi khung của một món đồ cạnh nhau rồi sửa cho giống. Rẻ hơn một vòng chấm.
+- Truyện mới: chạy `ne_mat.py` **trước** `nen-anh.mjs`, không thì dấu chìm đóng thẳng lên mặt nhân vật. Vật quan trọng (mẩu bóng, món đồ chính) thì thêm tay `"ne": [trái, trên, rộng, cao]` vào khung.
+- Món đồ chính của truyện (miếng giẻ, cái vòng…): viết một hàm vẽ tay nhận bốn góc rồi đặt vào mọi khung, đừng vá từng khung một kiểu. Hải Tặc chương 1 mất ba vòng chấm vì chuyện này.
+- Lời nhắc tới ai, món gì thì tranh phải thấy: lính "bắt người" thì thấy tay cầm giáo, "cầm tô lên" thì mỗi người một tô. Con vật có tên thì có nhãn tên ở lần đầu.
 - Khói thở vẽ thành cụm có vạch nối vào miệng thì ai cũng đọc ra thuốc lá: xoá hết.
 - Da sậm thì kéo sáng bằng `sang-da.py`, khoanh đa giác `p:` quanh mặt và cổ. Bầu dục dễ để lại vệt loang ở cổ.
 

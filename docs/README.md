@@ -45,7 +45,7 @@ Chạy web trên máy: `npm install`, rồi `npm run dev` (`DRAFT=1 npm run dev`
 | Ngày Mai Có Án | `docs/truyen/ngay-mai-co-an.md` | Codex, vẽ đủ 10 chương | trọn bộ 10 chương (29/12/2026) |
 | Kẻ Mượn Bóng | `docs/truyen/ke-muon-bong.md` | máy Mac (Anima), đang vẽ | chương 1 tới 4 (29/12/2026) |
 | Sói Không Thất Hứa | `docs/truyen/soi-khong-that-hua.md` | máy Mac (Anima), đang vẽ | chương 1 (29/12/2026) |
-| Hải Tặc Đi Xin | `docs/truyen/hai-tac-di-xin.md` | máy Mac (Anima), xong kịch bản, chờ vẽ | chưa đăng |
+| Hải Tặc Đi Xin | `docs/truyen/hai-tac-di-xin.md` | máy Mac (Anima) | chương 1 (29/12/2026) |
 | Lạc Ơi, Tìm Giùm! | `docs/truyen/lac-oi-tim-gium.md` | máy Mac (Anima), kịch bản đã khoá lời, chờ vẽ | chưa đăng |
 | Phái Té | `docs/truyen/phai-te.md` | máy Mac (Anima), kịch bản đã chốt, chờ vẽ | chưa đăng |
 | Trứng Không Chịu Nở | `docs/truyen/trung-khong-chiu-no.md` | máy Mac (Anima), kịch bản đã chốt, đang chọn nét | chưa đăng |

@@ -156,3 +156,9 @@ Vòng 2: cảnh che lửa thành chắp tay lạy (máy hay hiểu "hai tay khé
 Vòng 3–6: chữ đạt từ vòng 4, cột tranh đứng ở 7. Ba nguyên nhân lặp lại: da Mun lúc sáng lúc tối giữa hai khung liền nhau, cây nến đổi đồ đựng, áo khoác đổi kiểu cổ. Làm sáng da bằng cách khoanh vùng thì phải khoanh sát da, vùng rộng làm loang cả áo và tường.
 
 Chương 4, vòng 3–4: đoạn đánh nhau khó hiểu vì vũ khí mỗi khung một kiểu và không khung nào vẽ thứ cả đoạn nói tới (cái bóng, sợi bóng ở gót). Chữa: vũ khí tả bằng một thẻ phổ biến (`holding a scythe`), mỗi đòn một câu dẫn ngắn (ai làm gì), khung nào lời nhắc tới cái gì thì trong tranh phải thấy cái đó, máy không vẽ được thì vẽ thêm bằng tay.
+
+Chương 5, vòng 1 (29/12): Dễ hiểu 7,5 · Thoại 8 · Tranh 7 · Muốn đọc 8,5. Sửa: khung 22 vẽ lại mẩu bóng cắt thẳng, thêm khung 21b thầy nằm nhìn từ trên xuống, răng và khuy áo Mun khung 21, khung 09 tay để lên gối, khuy áo Hạc khung 01 và 07 về xanh đen, trời chiều khung 14 và 23, sửa bốn câu, dấu chìm né mặt.
+
+Vòng 8 của Hải Tặc cũng cho thấy: chạy `ne_mat.py` trước `nen-anh.mjs` cho mỗi truyện mới, không thì dấu chìm đè lên mặt.
+
+Chương 5, vòng 2 (29/12): Dễ hiểu 8 · Thoại 8 · Tranh 7 · Muốn đọc 8,5. Sửa: thêm khung con ếch (04b) trước khi Mun mượn bóng, bóng thầy ở 21b và 22 vẽ thành hình hai chân bị cắt một đường thẳng, miệng Mun khung 21 vẽ lại, nhãn mẹ Hạc, sửa năm câu và câu kết chương.

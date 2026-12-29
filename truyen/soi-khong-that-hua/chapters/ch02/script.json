@@ -44,7 +44,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Đi vòng mười ngày. Công dẫn hai chục đồng, cho nợ.",
+     "text": "Đi vòng mười ngày. Công dẫn hai chục đồng, cho mày nợ.",
      "x": 50,
      "y": 92
     }
@@ -427,7 +427,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Hết… rồi…",
+     "text": "Hết… nồi… rồi…",
      "x": 50,
      "y": 88
     }
@@ -453,7 +453,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "May cho con. Ăn không hết là ra đứng với mấy ông này.",
+     "text": "Lệ quán bà: ai khoe miệng là có người đáp. Ăn không hết thì ra đứng với mấy ông này.",
      "x": 50,
      "y": 8
     }
@@ -479,7 +479,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Khách quen cả. Hứa với yêu cho vui miệng, rồi quên.",
+     "text": "Người mà hứa với yêu rồi quên thì cũng hoá đá, y như yêu.",
      "x": 50,
      "y": 92,
      "off": true
@@ -506,7 +506,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, indoors, close-up, night, dim warm light, blurry wooden inn background. The girl: {mo.nua}, pale, staring at something, lips pressed together, one hand gripping her own sleeve.",
+   "action_en": "1girl, solo, indoors, close-up, night, dim warm light, blurry wooden inn background. The girl: {mo.nua}, pale, sad, lips pressed together, touching the stone hand of one grey stone statue of a man that stands next to her, looking down at the stone hand.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -571,7 +571,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, upper body, night, dim warm lamp light, wooden inn background. The boy: {ruoi.nua}, leaning forward, sniffing, suspicious narrowed eyes.",
+   "action_en": "1boy, solo, indoors, upper body, night, dim warm lamp light, wooden inn background. The boy: {ruoi.nua}, sitting up on a bench, one hand on his round full belly, sniffing the air, suspicious narrowed eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -585,7 +585,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Phải. Còn cậu có mùi của ông ấy.",
+     "text": "Phải. Còn cậu có mùi con sói trên Đèo Câm.",
      "x": 50,
      "y": 88,
      "off": true,
@@ -660,18 +660,27 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "khe",
+     "who": "ruoi",
      "type": "say",
-     "text": "Lời ông ấy còn trong này. Tôi bán cho cậu một nửa.",
+     "text": "Ổng hứa cái gì?",
      "x": 50,
-     "y": 8
+     "y": 6,
+     "off": true,
+     "ten": "Rưỡi"
     },
     {
      "who": "khe",
      "type": "say",
-     "text": "Giá là một lời hứa: tới Đèo Câm trước khi đêm đông chí hết.",
+     "text": "Lời còn trong này. Tôi bán cho cậu một nửa.",
      "x": 50,
-     "y": 88
+     "y": 76
+    },
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Giá là cậu hứa với tôi: tới Đèo Câm trước khi hết đêm đông chí.",
+     "x": 50,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -737,6 +746,46 @@
      "expression": ""
     }
    ],
+   "action_en": "1boy, solo, indoors, from side, upper body, night, dim warm lamp light, wooden inn. The boy: {ruoi.nua}, looking at three grey stone statues of men standing in the dim background, hesitating, swallowing, one sweatdrop, wolf ears low.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "ruoi",
+     "type": "inner",
+     "text": "Không tới kịp là ra đứng với mấy ông này.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "…Mà tui muốn nghe ổng nói gì.",
+     "x": 50,
+     "y": 92
+    }
+   ],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "22",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p23",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "ruoi",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
    "action_en": "1boy, solo, indoors, upper body, night, dark background, pale blue glow. The boy: {ruoi.nua}, one fist on his chest, serious eyes glowing yellow and blue, scarf floating.",
    "background_en": "",
    "technique": null,
@@ -744,7 +793,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Tui sẽ tới Đèo Câm trước khi đêm đông chí hết.",
+     "text": "Tui hứa tới Đèo Câm trước khi hết đêm đông chí.",
      "x": 50,
      "y": 8
     },
@@ -761,12 +810,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "22",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch02-p23",
+   "id": "ch02-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -789,12 +838,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "23",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch02-p24",
+   "id": "ch02-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -829,12 +878,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "24",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch02-p25",
+   "id": "ch02-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -862,12 +911,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "25",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch02-p26",
+   "id": "ch02-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -887,62 +936,13 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Khoan. Nửa trước đâu?",
+     "text": "Khoan. Nghe cụt ngủn. Nửa trước đâu?",
      "x": 50,
      "y": 8
     }
    ],
    "sfx": [],
    "gap_after": "short",
-   "reuse": null,
-   "image": "26",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch02-p27",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [
-    {
-     "id": "khe",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "1boy, solo, indoors, upper body, night, dim warm lamp light, wooden inn background. The man: {khe.nua}, waving one hand lightly, polite smile, eyes closed, teacup in the other hand.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "khe",
-     "type": "say",
-     "text": "Nửa đó không bán. Cô đừng hỏi nữa.",
-     "x": 50,
-     "y": 8
-    },
-    {
-     "who": "khe",
-     "type": "say",
-     "text": "Đổi lại, cho cô hỏi một câu khác. Tôi trả lời hết, không thiếu chữ nào.",
-     "x": 50,
-     "y": 80
-    },
-    {
-     "who": "mo",
-     "type": "say",
-     "text": "Ờ, nghe rồi. Để dành đó.",
-     "x": 50,
-     "y": 95,
-     "off": true,
-     "ten": "Mơ"
-    }
-   ],
-   "sfx": [],
-   "gap_after": "long",
    "reuse": null,
    "image": "27",
    "inset_portrait": null,
@@ -962,10 +962,34 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, indoors, extreme close-up, eyes focus, night, dark background. The narrow golden eyes of the man: {khe}, wide open for the first time, slit pupils.",
+   "action_en": "1boy, solo, indoors, upper body, night, dim warm lamp light, wooden inn background. The man: {khe.nua}, waving one hand lightly, polite smile, eyes closed, teacup in the other hand.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Nửa đó không bán, hỏi cũng vậy thôi.",
+     "x": 50,
+     "y": 8
+    },
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Đổi lại, cô hỏi câu khác đi. Tôi trả lời hết, không thiếu chữ nào.",
+     "x": 50,
+     "y": 80
+    },
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Ờ, nghe rồi. Để dành đó.",
+     "x": 50,
+     "y": 95,
+     "off": true,
+     "ten": "Mơ"
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
@@ -975,6 +999,31 @@
   },
   {
    "id": "ch02-p29",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "khe",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, indoors, extreme close-up, eyes focus, night, dark background. The narrow golden eyes of the man: {khe}, wide open for the first time, slit pupils.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "29",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch02-p30",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1009,12 +1058,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "29",
+   "image": "30",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch02-p30",
+   "id": "ch02-p31",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1051,12 +1100,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "30",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch02-p31",
+   "id": "ch02-p32",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1076,7 +1125,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "31",
+   "image": "32",
    "inset_portrait": null,
    "group_with": null
   }

@@ -1,7 +1,7 @@
 {
  "n": 5,
  "title": "Dưới cây dù",
- "hook": "Bóng của thầy chỉ còn một mẩu. Trong làng có người biết ai đã cắt.",
+ "hook": "Bóng của thầy chỉ còn một mẩu. Ai đã cắt nó suốt bấy nhiêu năm?",
  "panels": [
   {
    "id": "ch05-p01",
@@ -25,15 +25,15 @@
      "who": "",
      "type": "narr",
      "text": "Còn bốn ngày.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 5.0
     },
     {
      "who": "hac",
      "type": "say",
      "text": "Đừng đứng ngoài cửa nữa. Vô đi.",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -41,7 +41,8 @@
    "reuse": null,
    "image": "01",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p02",
@@ -65,8 +66,8 @@
      "who": "mun",
      "type": "say",
      "text": "Tui bị chém mà cậu đau. Từ giờ tui không mượn ai nữa.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 62.0
     }
    ],
    "sfx": [],
@@ -74,7 +75,8 @@
    "reuse": null,
    "image": "02",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p03",
@@ -104,15 +106,15 @@
      "who": "hac",
      "type": "say",
      "text": "Sai. Lỗi là cậu né dở.",
-     "x": 50,
-     "y": 8
+     "x": 66.0,
+     "y": 62.0
     },
     {
      "who": "hac",
      "type": "say",
      "text": "Ăn xong ra sân. Tôi dạy cậu né.",
-     "x": 50,
-     "y": 88
+     "x": 56.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -120,7 +122,8 @@
    "reuse": null,
    "image": "03",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p04",
@@ -150,23 +153,23 @@
      "who": "hac",
      "type": "say",
      "text": "Trúng. Trúng. Trúng nữa.",
-     "x": 50,
-     "y": 8
+     "x": 28.0,
+     "y": 66.0
     },
     {
      "who": "mun",
      "type": "shout",
      "text": "Cậu ném hay cậu trả thù vậy?",
-     "x": 50,
-     "y": 88
+     "x": 74.0,
+     "y": 5.0
     }
    ],
    "sfx": [
     {
      "text": "VÉO",
      "size": "M",
-     "x": 50,
-     "y": 56,
+     "x": 57.0,
+     "y": 30.0,
      "rotate": -8
     }
    ],
@@ -174,7 +177,43 @@
    "reuse": null,
    "image": "04",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
+  },
+  {
+   "id": "ch05-p04b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, close-up, day, village pond with lotus leaves. One small cute round green frog with big golden eyes sits on a big lotus leaf in the center, looking at the viewer, bright calm water.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "mun",
+     "type": "say",
+     "text": "Ếch ơi, cho mượn cái bóng nha!",
+     "x": 50.0,
+     "y": 90.0,
+     "off": true,
+     "ten": "Mun"
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "04b",
+   "inset_portrait": null,
+   "group_with": null,
+   "dat": 1,
+   "ne": [
+    25,
+    38,
+    45,
+    38
+   ]
   },
   {
    "id": "ch05-p05",
@@ -197,9 +236,9 @@
     {
      "who": "mun",
      "type": "shout",
-     "text": "Ếch! Cảm ơn nha!",
-     "x": 50,
-     "y": 8
+     "text": "Trời, tui nhảy cao dữ thần luôn!",
+     "x": 72.0,
+     "y": 6.0
     }
    ],
    "sfx": [],
@@ -207,7 +246,8 @@
    "reuse": null,
    "image": "05",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p06",
@@ -231,8 +271,8 @@
      "who": "",
      "type": "narr",
      "text": "Bóng ếch để nhảy. Bóng diều để lượn. Mỗi thứ một chiêu.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -240,7 +280,8 @@
    "reuse": null,
    "image": "06",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p07",
@@ -276,30 +317,30 @@
      "who": "hac",
      "type": "say",
      "text": "Hôm nay trúng có chín viên. Khá hơn.",
-     "x": 50,
-     "y": 8
+     "x": 72.0,
+     "y": 5.0
     },
     {
      "who": "mun",
      "type": "say",
      "text": "Cộc, cổ mới khen tao đó. Mày nghe không?",
-     "x": 50,
-     "y": 18
+     "x": 28.0,
+     "y": 70.0
     },
     {
      "who": "hac",
      "type": "say",
      "text": "Con bóng đó… tôi coi như chưa thấy.",
-     "x": 50,
-     "y": 90
+     "x": 62.0,
+     "y": 92.0
     }
    ],
    "sfx": [
     {
      "text": "CỐC",
      "size": "S",
-     "x": 78,
-     "y": 60,
+     "x": 14.0,
+     "y": 20.0,
      "rotate": -8
     }
    ],
@@ -307,7 +348,8 @@
    "reuse": null,
    "image": "07",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p08",
@@ -349,6 +391,32 @@
    "group_with": null
   },
   {
+   "id": "ch05-p08b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1girl, solo, sitting, upper body, indoors, evening, dim warm lamp light, dark wooden wall background, next to a window. A thin beautiful mature woman, 38 years old, very long loose straight dark blue hair, tired pale face, empty blue eyes looking far away, no expression, plain dark teal robe with a cloth belt, hands resting on her lap.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Mẹ Hạc — mất bóng đã tám năm",
+     "x": 50,
+     "y": 98
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "08b",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
    "id": "ch05-p09",
    "mood": "A",
    "place": null,
@@ -362,16 +430,16 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, crouching, upper body, indoors, evening, warm lamp light, dark wooden wall background. The boy: {mun.nua}, kneeling, gentle bright smile, waving one hand.",
+   "action_en": "1boy, solo, kneeling, upper body, from front, indoors, evening, warm lamp light, dark wooden wall background. The boy: {mun.nua}, polite small bow, both hands resting on his knees, bright gentle smile, looking at viewer.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "mun",
      "type": "say",
-     "text": "Dạ con chào cô. Hạc đếm lỗi con suốt. Cô mau khoẻ rầy nó giùm con.",
-     "x": 50,
-     "y": 8
+     "text": "Dạ con chào cô. Hạc đếm lỗi con suốt. Cô mau khoẻ rồi rầy nó giùm con.",
+     "x": 50.0,
+     "y": 88.0
     }
    ],
    "sfx": [],
@@ -379,7 +447,8 @@
    "reuse": null,
    "image": "09",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p10",
@@ -402,9 +471,9 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tám năm rồi, trong căn phòng đó mới có tiếng cười.",
-     "x": 50,
-     "y": 2
+     "text": "Tám năm rồi, Hạc mới cười trong căn phòng của mẹ.",
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -412,7 +481,8 @@
    "reuse": null,
    "image": "10",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p11",
@@ -421,7 +491,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "multiple boys, children, day, village alley, old wooden houses, detailed background. Four village children in ancient asian linen robes with cloth belts in cream, brown and grey, fair skin stand together, pointing at the viewer, shouting, one boy holds a small stone.",
+   "action_en": "multiple boys, children, day, village alley, old wooden houses, detailed background. Four village children in ancient asian linen robes with cloth belts in cream, brown and grey, fair light skin, very angry frowning faces, furrowed eyebrows, glaring at the viewer, shouting with open mouths, one boy points at the viewer, one boy raises his arm to throw a small stone, hostile mood.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -429,15 +499,15 @@
      "who": "",
      "type": "narr",
      "text": "Còn hai ngày.",
-     "x": 50,
-     "y": 2
+     "x": 20.0,
+     "y": 4.0
     },
     {
      "who": "tre",
      "type": "shout",
      "text": "Con của kẻ cắt bóng! Cút đi!",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -445,7 +515,8 @@
    "reuse": null,
    "image": "11",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p12",
@@ -468,9 +539,9 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Nói bậy. Tui con rơi mà. Con ai đâu.",
-     "x": 50,
-     "y": 8
+     "text": "Nói bậy. Tui bị bỏ rơi mà. Có biết cha là ai đâu.",
+     "x": 50.0,
+     "y": 88.0
     }
    ],
    "sfx": [],
@@ -478,7 +549,8 @@
    "reuse": null,
    "image": "12",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p13",
@@ -492,18 +564,25 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dan",
-     "type": "say",
-     "text": "Mặt mày… y chang thằng Lặng hồi nó mười sáu.",
-     "x": 50,
-     "y": 8
+     "who": "",
+     "type": "narr",
+     "text": "Có ông lão đứng lại, nhìn Mun thật lâu.",
+     "x": 50.0,
+     "y": 4.0
     },
     {
      "who": "dan",
      "type": "say",
-     "text": "Đêm đó tao nép sau cửa, thấy cái liềm. Kẻ cắt bóng là thằng Lặng đó, con.",
-     "x": 50,
-     "y": 88
+     "text": "Mặt mày… y chang thằng Lặng hồi nó mười sáu.",
+     "x": 46.0,
+     "y": 66.0
+    },
+    {
+     "who": "dan",
+     "type": "say",
+     "text": "Tám năm trước, tao nép sau cửa, thấy nó vác lưỡi hái. Kẻ cắt bóng là thằng Lặng đó.",
+     "x": 50.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -511,7 +590,8 @@
    "reuse": null,
    "image": "13",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p14",
@@ -527,7 +607,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, running, from side, full body, late afternoon, orange sky, wind, village street, detailed background. The boy: {mun.ca}, running fast, desperate face, tears flying.",
+   "action_en": "1boy, solo, running, from side, cowboy shot, late afternoon, orange sky, wind, narrow dirt path in an ancient asian village, low wooden houses with dark curved tiled roofs, bamboo fence, motion blur, speed lines. The boy: {mun.ca}, running fast, leaning forward, desperate face, tears flying.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -536,7 +616,8 @@
    "reuse": null,
    "image": "14",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p15",
@@ -558,7 +639,7 @@
      "expression": ""
     }
    ],
-   "action_en": "2boys, from side, cowboy shot, sunset, orange sky, empty village yard background, old round stone well. The boy: {mun.nua}, panting, shouting at the man. The man: {du.nua}, holding an open {@du}, standing with his back half turned.",
+   "action_en": "1boy, solo, upper body, from front, sunset, orange sky, empty village yard background. The boy: {mun.nua}, just stopped running, panting, shouting a desperate question, open mouth, raised worried eyebrows, tears in his eyes, sweat, one hand clenched on his chest, evenly lit bright face.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -566,8 +647,8 @@
      "who": "mun",
      "type": "shout",
      "text": "Con là con của Lặng hả thầy?",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -575,7 +656,8 @@
    "reuse": null,
    "image": "15",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p16",
@@ -599,8 +681,8 @@
      "who": "du",
      "type": "say",
      "text": "Không phải.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -608,7 +690,8 @@
    "reuse": null,
    "image": "16",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p17",
@@ -631,9 +714,9 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Vậy con là gì?",
-     "x": 50,
-     "y": 8
+     "text": "Vậy… con là cái gì hả thầy?",
+     "x": 50.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -641,7 +724,8 @@
    "reuse": null,
    "image": "17",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p18",
@@ -665,8 +749,8 @@
      "who": "du",
      "type": "say",
      "text": "Con là… Thôi, vô nhà đã. Thầy đứng hết nổi rồi.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -674,7 +758,8 @@
    "reuse": null,
    "image": "18",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p19",
@@ -698,8 +783,8 @@
      "who": "mun",
      "type": "yell",
      "text": "THẦY!",
-     "x": 50,
-     "y": 88,
+     "x": 74.0,
+     "y": 7.0,
      "off": true
     }
    ],
@@ -707,8 +792,8 @@
     {
      "text": "PHỊCH",
      "size": "XL",
-     "x": 70,
-     "y": 60,
+     "x": 30.0,
+     "y": 48.0,
      "rotate": -8
     }
    ],
@@ -716,7 +801,8 @@
    "reuse": null,
    "image": "19",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p20",
@@ -733,8 +819,8 @@
     {
      "text": "LỘC CỘC",
      "size": "S",
-     "x": 40,
-     "y": 60,
+     "x": 30.0,
+     "y": 88.0,
      "rotate": -8
     }
    ],
@@ -742,7 +828,8 @@
    "reuse": null,
    "image": "20",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p21",
@@ -764,7 +851,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, kneeling, from above, sunset, orange light, village yard background, stone floor. The boy: {mun.nua}, kneeling, holding the shoulders of a fallen man in a sage green robe with wavy dark brown hair, crying, looking at the ground.",
+   "action_en": "1boy, solo, pov, from below, upper body, sunset, plain orange sky background. The boy: {mun.nua}, leaning over the viewer, looking down at the viewer, both hands reaching toward the viewer, crying, big tears falling, shouting, open mouth, evenly lit bright face.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -772,8 +859,8 @@
      "who": "mun",
      "type": "say",
      "text": "Thầy ơi! Thầy…",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -781,7 +868,48 @@
    "reuse": null,
    "image": "21",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
+  },
+  {
+   "id": "ch05-p21b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "du",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, lying on the ground, unconscious, from above, full body, sunset, orange light, wide empty courtyard with large flat square beige stone tiles, detailed background. The man: {du.ca}, eyes closed, lying on his back, one arm stretched out, black shoes, a {@du} lies open next to him.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Không còn dù che nữa. Dưới chân thầy, cái bóng chỉ còn một mẩu.",
+     "x": 50.0,
+     "y": 4.5
+    }
+   ],
+   "sfx": [],
+   "gap_after": "mid",
+   "reuse": null,
+   "image": "21b",
+   "inset_portrait": null,
+   "group_with": null,
+   "dat": 1,
+   "ne": [
+    24,
+    76,
+    52,
+    24
+   ]
   },
   {
    "id": "ch05-p22",
@@ -790,16 +918,16 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, from above, close-up, sunset, orange light, village courtyard, clean smooth stone floor background. The feet of a fallen man in flat black cotton shoes and dark brown trousers at the edge of the picture, attached to them only one small leftover piece of black shadow with clean straight cut edges, like a cut piece of black cloth.",
+   "action_en": "hand focus, close-up, from above, sunset, orange light. One hand of a boy with a wide dusty red sleeve with a dark cuff, palm down, fingertips touching a flat smooth beige square stone tile floor, wide empty floor, shadowless floor, simple background.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Mười sáu năm, trong nhà thầy cũng che dù. Giờ Mun mới hiểu.",
-     "x": 50,
-     "y": 2
+     "text": "Mười sáu năm, trong nhà thầy cũng che dù. Thì ra là để giấu cái bóng.",
+     "x": 50.0,
+     "y": 4.6
     }
    ],
    "sfx": [],
@@ -807,7 +935,14 @@
    "reuse": null,
    "image": "22",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1,
+   "ne": [
+    0,
+    4,
+    80,
+    50
+   ]
   },
   {
    "id": "ch05-p23",
@@ -831,15 +966,15 @@
      "who": "mun",
      "type": "inner",
      "text": "Mép cắt thẳng. Cắt nhiều lần, nhiều năm…",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 82.0
     },
     {
      "who": "mun",
      "type": "inner",
-     "text": "Ai? Ai cắt thầy?!",
-     "x": 50,
-     "y": 88
+     "text": "Ai? Ai cắt bóng thầy?!",
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -847,7 +982,8 @@
    "reuse": null,
    "image": "23",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   }
  ]
 }
