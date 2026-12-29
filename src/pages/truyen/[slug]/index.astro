@@ -6,7 +6,7 @@ import ChapterList from '../../../components/ChapterList.astro';
 import CharProfiles from '../../../components/CharProfiles.astro';
 import StoryCard from '../../../components/StoryCard.astro';
 import { SITE } from '../../../config.mjs';
-import { STORIES, chapUrl, asset, storyStyle } from '../../../data/index.js';
+import { STORIES, chapUrl, asset, storyStyle, genreUrl } from '../../../data/index.js';
 export const getStaticPaths = () => STORIES.map((s) => ({ params: { slug: s.slug }, props: { s } }));
 const { s } = Astro.props, others = STORIES.filter((x) => x.slug !== s.slug).slice(0, 4), cover = s.cover, sheet = asset(`/truyen/${s.slug}/nv/sheet.webp`), n = s.chapters.length, first = s.chapters[0];
 const B = import.meta.env.BASE_URL.replace(/\/$/, ''), abs = (p) => new URL(B + p, Astro.site).href;
@@ -22,7 +22,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'ComicSeries', name: s.t
         <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a> / <a href="/truyen/">Khám phá</a> / <span>{s.title}</span></nav>
         <h1>{s.title}</h1>
         <p class="hero-tag">{s.tagline}</p>
-        <ul class="tags">{s.genres.map((g) => <li>{g}</li>)}{s.age && <li class="tag-age">{s.age}</li>}</ul>
+        <ul class="tags">{s.genres.map((g) => <li><a href={genreUrl(g)}>{g}</a></li>)}{s.age && <li class="tag-age">{s.age}</li>}</ul>
         <dl class="meta">
           <div><dt>Tình trạng</dt><dd>{s.status}</dd></div>
           <div><dt>Số chương</dt><dd>{n}</dd></div>

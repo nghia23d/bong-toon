@@ -630,7 +630,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, full body, {@kho} background, water splash. The boy: {nho.ca}, completely wrapped in many wet yellow raincoats, only his eyes and tufts of hair visible, stumbling.",
+   "action_en": "1boy, solo, full body, {@kho} background, water splash. The boy: {nho.ca}, hit by three wet yellow raincoats flying at him from the shelves, one raincoat hangs over his head like a hood, his surprised face visible, stumbling backward.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -715,7 +715,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Món nào cũng có thẻ ghi tên chủ. Người khác đè ngón tay lên chữ là thấy lúc nó mất.",
+     "text": "Món nào cũng có thẻ ghi tên chủ. Ai đè tay lên chữ là thấy lúc món đó bị mất.",
      "x": 50,
      "y": 8
     },
@@ -821,14 +821,14 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, wide shot, {@kho}. One tall wooden shelf sinks slowly into the floor like into soft sand, the other shelves around it stay tall.",
+   "action_en": "no humans, wide shot, {@kho}. One old wooden shelf is half sunk into the cracked stone floor, dust and small stones around it, the other shelves around it stand tall like towers.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "lac",
      "type": "say",
-     "text": "Chủ còn đi tìm mình thì cái kệ mình đứng cao. Hết người tìm thì kệ lún.",
+     "text": "Chủ còn đi tìm thì kệ của món đó cao. Hết tìm thì kệ lún.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -872,7 +872,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "“Về đi” tự nói cho mình thì không linh. Chắc chủ quên tui rồi. Tui phải ra ngoài kiếm ổng.",
+     "text": "Tự kêu “Về đi” cho mình thì không linh. Chắc chủ quên tui rồi. Tui phải ra ngoài kiếm ổng.",
      "x": 50,
      "y": 8
     }
@@ -1017,7 +1017,7 @@
     {
      "who": "thukho",
      "type": "say",
-     "text": "Ai đó? Kho đóng cửa lúc năm giờ. Mượn đồ phải ghi vào mẫu số bốn.",
+     "text": "Thủ kho đây! Kho đóng cửa lúc năm giờ. Mượn đồ phải ghi vào mẫu số bốn.",
      "x": 50,
      "y": 8
     }
@@ -1093,6 +1093,47 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
+   "cast": [
+    {
+     "id": "nho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, solo, falling, full body, from front, {@truong} background, orange sunset light through the windows. The boy: {nho.ca}, tumbling out of an open {@tu}, wearing a yellow raincoat, dizzy happy face.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
+    {
+     "who": "nho",
+     "type": "say",
+     "text": "Ra rồi! Về tới trường rồi!",
+     "x": 50,
+     "y": 8
+    }
+   ],
+   "sfx": [
+    {
+     "text": "RẦM",
+     "size": "M",
+     "x": 74,
+     "y": 70,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "30",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch01-p31",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
    "cast": [],
    "action_en": "1girl, solo, sitting on a low stool, upper body, sunset after the rain, school gate background. {@banoi}, beside a big steaming pot of yellow sticky rice, kind smile, holding a rice spoon.",
    "background_en": "",
@@ -1118,12 +1159,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "30",
+   "image": "31",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p31",
+   "id": "ch01-p32",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1158,7 +1199,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "…Ủa. Hễ nghe chữ đó là tui dạ. Ngộ ghê.",
+     "text": "…Ủa. Trong câu đó có chữ gì mà nghe là tui dạ liền. Ngộ ghê.",
      "x": 50,
      "y": 92
     }
@@ -1166,12 +1207,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "31",
+   "image": "32",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p32",
+   "id": "ch01-p33",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1203,12 +1244,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "32",
+   "image": "33",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p33",
+   "id": "ch01-p34",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1236,12 +1277,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "33",
+   "image": "34",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p34",
+   "id": "ch01-p35",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1276,12 +1317,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "34",
+   "image": "35",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p35",
+   "id": "ch01-p36",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1294,7 +1335,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng chủ nhật, tiệm mở cửa. Công hai ngàn một món.",
+     "text": "Sáng chủ nhật, tiệm mở cửa. Tìm một món, lấy công hai ngàn.",
      "x": 50,
      "y": 2
     }
@@ -1310,12 +1351,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "35",
+   "image": "36",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p36",
+   "id": "ch01-p37",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1343,12 +1384,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "36",
+   "image": "37",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p37",
+   "id": "ch01-p38",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1385,12 +1426,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "37",
+   "image": "38",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p38",
+   "id": "ch01-p39",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1425,12 +1466,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "38",
+   "image": "39",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p39",
+   "id": "ch01-p40",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1458,12 +1499,12 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "39",
+   "image": "40",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p40",
+   "id": "ch01-p41",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -1483,7 +1524,7 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "40",
+   "image": "41",
    "inset_portrait": null,
    "group_with": null
   }

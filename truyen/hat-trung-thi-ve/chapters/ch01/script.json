@@ -43,7 +43,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Người hô hát một câu, đoán điều người nghe giấu trong bụng.",
+     "text": "Người hô hát câu đố, đoán trúng chuyện người nghe đang giấu.",
      "x": 50,
      "y": 2
     },
@@ -163,7 +163,7 @@
     {
      "who": "ho",
      "type": "inner",
-     "text": "Tại mình hô trật.",
+     "text": "Tại mình hô trật nên bà mới mất tiếng.",
      "x": 50,
      "y": 90
     }
@@ -189,7 +189,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bộ bài nằm trong hộp năm năm, không ai hô tới.",
+     "text": "Năm năm rồi, không ai đem bộ bài ra hô.",
      "x": 50,
      "y": 2
     }
@@ -383,24 +383,24 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, creature focus, close-up, night, dark background. {@co}, beak wide open, biting a small glowing white paper letter.",
+   "action_en": "no humans, creature focus, close-up, night, dark background. {@co}, beak wide open, snapping at bright golden sparkles in front of its beak, fierce eye.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "co",
      "type": "yell",
-     "text": "TRẬT! Ăn một chữ!",
+     "text": "TRẬT! Tui ăn của bà một chữ!",
      "x": 50,
      "y": 8
     }
    ],
    "sfx": [
     {
-     "text": "CỘP",
+     "text": "KHÔNG",
      "size": "L",
-     "x": 60,
-     "y": 70,
+     "x": 66,
+     "y": 72,
      "rotate": -8
     }
    ],
@@ -549,7 +549,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "crowd, from front, night, festival, lanterns. Many happy villagers throw their hats in the air and cheer.",
+   "action_en": "1boy, solo, from front, cowboy shot, night, festival, cheering crowd and lanterns background. {@truong}, laughing with joy, both arms raised high.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -740,7 +740,7 @@
     {
      "who": "co",
      "type": "say",
-     "text": "...Thì phải có người kêu, người ta mới về chớ.",
+     "text": "...Phải có người kêu, tui mới về chớ.",
      "x": 50,
      "y": 90
     }
@@ -762,7 +762,15 @@
    "action_en": "hands focus, close-up, night, starlight. The long beak of a white ink crane knocks on a wooden post, golden light rings.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ba tiếng gõ. Trúng rồi!",
+     "x": 50,
+     "y": 98
+    }
+   ],
    "sfx": [
     {
      "text": "CỐC CỐC CỐC",
@@ -799,7 +807,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trúng thì lá bài về. Chữ cũng về.",
+     "text": "Trúng thì lá bài về, in lên áo Hò. Chữ bị ăn cũng về.",
      "x": 50,
      "y": 2
     }
@@ -867,7 +875,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tám đốm sáng rớt xuống phố. Mỗi đốm chui vào một người.",
+     "text": "Bộ bài chín lá. Tám lá kia rớt xuống phố, mỗi lá chui vào một người.",
      "x": 50,
      "y": 98
     }
@@ -876,6 +884,32 @@
    "gap_after": "long",
    "reuse": null,
    "image": "27",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch01-p28",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "1boy, solo, close-up, indoors, night, dark room. {@bay}, sleeping in bed with his mouth wide open, one small golden light floats down into his mouth.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [
+    {
+     "text": "KHÒ… ỰC!",
+     "size": "M",
+     "x": 66,
+     "y": 74,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "28",
    "inset_portrait": null,
    "group_with": null
   }

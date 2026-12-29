@@ -4,9 +4,9 @@
 // Máy tính: khung đứng cạnh nhau, rê chuột hoặc bấm là mở. Màn ≤ 860px: khung nằm chồng nhau, chạm là mở. Không tự chạy.
 // Truyện chỉ góp mặt khi đã có bn-nen.webp + bn-nv.webp và trường `banner` trong src/data/<slug>.json: x, y = tâm mặt theo % tranh, xd = tâm khi khung hẹp (nếu khác x), bui = kiểu mảnh bay.
 // Mở khung: app.js mục "Banner trang chủ". Hình dáng, chuyển động: global.css.
-import { STORIES, asset, chapUrl, storyUrl } from '../data/index.js';
+import { STORIES, asset, chapUrl, storyUrl, genreUrl } from '../data/index.js';
 const co = STORIES.filter((s) => s.banner && s.chapters.length && asset(`/truyen/${s.slug}/bn-nv.webp`) && asset(`/truyen/${s.slug}/bn-nen.webp`));
-const list = [...co.filter((s) => s.featured), ...co.filter((s) => !s.featured)].slice(0, 7);
+const list = [...co.filter((s) => s.featured), ...co.filter((s) => !s.featured)].slice(0, 5); // nhiều hơn 5 thì khung hẹp quá, mặt bị cắt (Nghĩa, 29/12)
 // Mảnh bay: vị trí, cỡ, nhịp cố định theo số thứ tự (không ngẫu nhiên để hai lần build giống nhau). Lớp sau nhân vật nhiều hơn lớp trước.
 const bui = (n, k) => Array.from({ length: n }, (_, i) => { const r = (m) => ((i + 1) * 7919 * (k + 3) + m * 104729) % 100; return `--l:${8 + r(1)}%;--t:${r(2) - 20}%;--s:${(0.7 + r(3) / 90).toFixed(2)};--d:${9 + r(4) % 8}s;--w:-${r(5) % 16}s;--q:${r(6) * 3.6 | 0}deg`; });
 const SAU = bui(14, 1), TRUOC = bui(6, 2);
@@ -25,7 +25,7 @@ const SAU = bui(14, 1), TRUOC = bui(6, 2);
       <script is:inline>(function () { var e = document.getElementById('chao'), d = new Date(), h = d.getHours(), t = ('0' + h).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
         e.textContent = h >= 22 || h < 4 ? t + ' rồi đó.' : h < 11 ? 'Chào buổi sáng.' : h < 14 ? 'Nghỉ trưa, đọc một chương?' : h < 18 ? 'Chiều nay đọc gì?' : 'Tối nay đọc gì?'; })();</script></>}
       <div class="bn-txt" id={`bn-${s.slug}`}>
-        <p class="bn-loai">{s.genres.join(', ')}</p>
+        <ul class="bn-loai" aria-label="Thể loại">{s.genres.map((g) => <li><a href={genreUrl(g)}>{g}</a></li>)}</ul>
         <h2><a href={storyUrl(s.slug)}>{s.title}</a></h2>
         <p class="bn-tag">{s.tagline}</p>
         <div class="bn-cta">

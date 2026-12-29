@@ -6,7 +6,7 @@ import StoryCard from '../components/StoryCard.astro';
 import Banner from '../components/Banner.astro';
 import Rail from '../components/Rail.astro';
 import { SITE } from '../config.mjs';
-import { STORIES, chapUrl, panelImg, brief } from '../data/index.js';
+import { STORIES, chapUrl, panelImg, brief, genreUrl } from '../data/index.js';
 const stories = STORIES;
 const feat = stories.find((s) => s.featured) || stories[0];
 const genres = [...new Set(stories.flatMap((s) => s.genres))].map((g) => ({ g, n: stories.filter((s) => s.genres.includes(g)).length })).sort((a, b) => b.n - a.n);
@@ -17,7 +17,6 @@ const pick = (st) => { const c = st.chapters[0], mid = st.docThu ? st.docThu - 1
     .filter((x) => x.im && x.b).sort((a, b) => Math.abs(a.i - mid) - Math.abs(b.i - mid) || b.i - a.i)[0];
   return t && { ...t, s: st, c, url: `${chapUrl(st.slug, c.n)}#k${t.i + 1}` }; };
 const tease = [...stories.filter((s) => s !== feat), feat].filter(Boolean).map(pick).find(Boolean);
-const genreUrl = (g) => `/truyen/?the-loai=${encodeURIComponent(g)}`;
 ---
 <Base page="home" title={`${SITE.name}: đọc truyện tranh cuộn dọc tiếng Việt`} description={SITE.description} image={feat?.cover || undefined}>
   <h1 class="wrap home-h">

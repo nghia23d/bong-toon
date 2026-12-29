@@ -8,7 +8,7 @@ im=cv2.imread(sys.argv[1]); muc=float(sys.argv[3]); h,w=im.shape[:2]
 hsv=cv2.cvtColor(im,cv2.COLOR_BGR2HSV); m=((hsv[...,0]<17)&(hsv[...,1]>45)&(hsv[...,2]>70)&((hsv[...,0]>=5)|(hsv[...,1]<115))).astype(np.uint8); mau=cv2.cvtColor(im.astype(np.float32)/255,cv2.COLOR_BGR2LAB); ra=np.zeros_like(m); dg=np.zeros((h,w),np.float32)
 for a in sys.argv[4:]:
     if a.startswith('p:'):
-        q=np.zeros_like(m); cv2.fillPoly(q,[np.array([[int(v) for v in d.split(',')] for d in a[2:].split(';')])],1); c=np.hypot(mau[...,1],mau[...,2]); dg=np.maximum(dg,q*np.clip((c-7)/8,0,1)); continue
+        q=np.zeros_like(m); cv2.fillPoly(q,[np.array([[int(v) for v in d.split(',')] for d in a[2:].split(';')])],1); c=np.hypot(mau[...,1],mau[...,2])*np.clip(mau[...,1]/4,0,1); dg=np.maximum(dg,q*np.clip((c-7)/8,0,1)); continue
     x,y,rx,ry=map(int,a.split(',')); box,loi=np.zeros_like(m),np.zeros_like(m); cv2.ellipse(box,(x,y),(rx,ry),0,0,360,1,-1); cv2.ellipse(loi,(x,y),(rx//2,ry//2),0,0,360,1,-1)
     A,B=np.median(mau[(loi&m)>0][:,1:],0); gan=(m>0)&(abs(mau[...,1]-A)<9)&(abs(mau[...,2]-B)<11)   # đúng màu da của chỗ được chỉ, không lấy áo nâu đỏ
     n,lab,st,_=cv2.connectedComponentsWithStats(cv2.erode(gan.astype(np.uint8),np.ones((3,3),np.uint8)),connectivity=4)

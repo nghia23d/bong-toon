@@ -103,6 +103,9 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Khung cận tay, cận đồ vật: đếm tay. Khung rót trà từng có ba cánh tay.
 - Mỗi người có một bên cố định cho kẹp tóc, nốt ruồi, tóc bím. Sai bên thì lật ngang cả khung, khỏi vẽ lại (nhớ đổi `x` của bóng thoại).
 - Vũ khí, đồ nghề lạ (lưỡi hái, đèn, lá cờ) mà máy vẽ mỗi khung một kiểu thì vẽ **một món chuẩn** bằng `net.py`, rồi dán lại món đó bằng `manh()` cho mọi khung có nó.
+- Lời tả áo phải nói rõ **cài kiểu gì** ("cài nút đồng tròn, cổ sơ mi nhỏ"). Viết chung chung "áo bông tay rộng" thì khung này ra áo khoác, khung kia ra áo vạt chéo, người đọc tưởng hai người. Kiểu tóc cũng vậy: bím nằm bên nào, buộc dây màu gì.
+- Con vật to thì so với thứ có trong khung. Lời ghi "to bằng căn nhà" mà tranh vẽ ngang vai người là bị trừ điểm; "to hơn con trâu" thì khớp.
+- Người đứng chắn thì phải thấy cái lưng, hai tay dang và thứ đang lao tới. Đứng cạnh, quay mặt ra người xem thì không ai hiểu là chắn.
 - Vá ba lượt mà người đọc vẫn không thấy điều lời dẫn nói thì **ý của khung sai**, vẽ lại từ đầu. Bóng người nằm dưới đất là một ví dụ: trên điện thoại nó thành vũng nước, cho nó đổ lên tường thì ai cũng thấy.
 - Cắt sát bớt một góc, lật ngang, hay lấy cặp mắt của khung bên cạnh dán sang cứu được nhiều khung hơn vẽ lại. Thử ba cách đó trước.
 - Lời thoại có từ hai nghĩa ("yêu" là yêu quái hay là thương) thì viết đủ chữ.
@@ -111,6 +114,19 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Bóng thoại của ai thì người đó phải có mặt và đứng gần bóng. Khung đông người, người đang cười dưới bóng sẽ bị hiểu là người nói (14:25).
 
 - Một việc lạ chỉ giải thích **một lần**, ở đúng một khung. Vừa có lời dẫn vừa có lời nhân vật giải thích cùng một chuyện bằng hai cách nói thì người đọc tưởng là hai chuyện.
+
+**Vẽ bằng máy Mac, rút từ Sói Không Thất Hứa và Hải Tặc Đi Xin (29/12)**
+- Vá hai lượt mà cột tranh vẫn 7 thì ngừng vá. Chọn bốn, năm khung yếu nhất, đổi hẳn ý khung rồi vẽ lại, khung một người là chắc nhất.
+- Bản nháp bị loại vì sai màu thì giữ lại. Bố cục đẹp mà sai màu, tô lại vài phút là dùng được; vẽ mới chưa chắc có bố cục đó.
+- Chi tiết theo nhân vật suốt truyện (bím tóc, sợi dây, nốt ruồi) thì cắt một mẫu chuẩn từ khung đẹp nhất, dán mẫu đó cho mọi khung bị thiếu. Vẽ tay riêng từng khung là mỗi khung một kiểu.
+- Từ tiếng Anh dễ bị hiểu sai: "coral" ra cành san hô, "straw roof" ra nón rơm, "plump woman" ra cô gái trẻ (viết "chubby grandmother, wrinkles"), "gong" ra đủ thứ (viết "handbell"). Muốn da sáng thì ghi "fair light skin" cho cả vai phụ, lính, dân làng.
+- Máy hay cho nhân vật ngậm que, thè lưỡi, cầm thêm một món nữa. Phóng to miệng và hai bàn tay ở mọi khung trước khi đưa chấm.
+- Lời nói gì thì tranh phải ra đúng vậy: khói ngã thì khói phải nằm ngang, vẫy vải thì tay phải cầm vải.
+- Nền trắng trơn lọt giữa các khung có trời thì đổ màu trời của khung bên cạnh vào.
+- Trước khi vẽ một chương, in bản chữ bằng `doc-chu.py` rồi giao người lạ đọc. Gộp được bốn chương của bốn truyện vào một lượt, khoảng 70 nghìn token. Hải Tặc chương 1 bỏ bước này nên vẽ xong mới biết khó hiểu (6,5), phải vẽ lại.
+- Tả đồ của nhân vật bằng món cụ thể ("áo khoác xanh ngọc, vài miếng vá vuông màu cam"), đừng tả chung chung ("áo ghép vải vụn"): mỗi khung máy hiểu một kiểu, người chấm trừ nặng.
+- Ba người giống vai đứng cạnh nhau (lính, dân làng) thì tả từng người một món khác nhau, không thì ra một mặt chép ba lần.
+- Da sậm thì kéo sáng bằng `sang-da.py`, khoanh đa giác `p:` quanh mặt và cổ. Bầu dục dễ để lại vệt loang ở cổ.
 
 **Chấm**
 - Tự soát trước: soát mạch, gom nhân vật, bảng mặt, dò bóng thoại. Người chấm chỉ nên gặp lỗi về cảm xúc và mạch truyện.

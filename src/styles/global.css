@@ -171,6 +171,7 @@ html.vt-theme .story-cover{view-transition-name:none}
 /* chip thể loại (trang truyện, hồ sơ): viền mảnh, không tô màu */
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
 .tags li{padding:4px 14px;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--line);background:var(--card);font-size:14px;font-weight:600}
+.tags a{position:relative;text-decoration:none}.tags a::after{content:"";position:absolute;inset:-12px -14px}.tags li:has(a:hover){box-shadow:inset 0 0 0 2px var(--ink)}
 .tags .tag-age{background:var(--ink)!important;color:var(--bg);box-shadow:none!important}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .stat{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;font-weight:600}
@@ -184,10 +185,10 @@ html.vt-theme .story-cover{view-transition-name:none}
 /* Banner (Banner.astro): dải khung truyện cắt chéo, khung .on rộng gấp --mo lần. Lớp từ dưới lên: nền → mảnh bay → nhân vật (khung mở thì nhô khỏi mép trên --nho) → bóng tối, mảnh bay gần → chữ.
    --n = độ chéo, --khe = khe giữa hai khung, --g1 / --g2 = góc trên trái / góc dưới phải (khung đầu, khung cuối thẳng theo mép màn hình).
    --x --y = tâm mặt theo % tranh nên truyện nào mặt cũng rơi đúng chỗ; --c = chỗ đó, tính theo bề ngang khung. Màu chữ cố định vì tranh nào phía dưới cũng tối, ở cả hai chế độ. */
-.bn{--n:48px;--khe:7px;--mo:3.8;--nho:44px;--cao:clamp(440px,60svh,680px);display:flex;height:calc(var(--cao) + var(--nho) + 4px);padding-top:calc(var(--nho) + 4px);overflow-x:clip}
+.bn{--n:48px;--khe:7px;--mo:3.4;--nho:44px;--cao:clamp(440px,60svh,680px);display:flex;height:calc(var(--cao) + var(--nho) + 4px);padding-top:calc(var(--nho) + 4px);overflow-x:clip}
 .bn-o{--g1:var(--n);--g2:calc(100% - var(--n));--c:51%;--h:calc(var(--cao)*.96);--fx:var(--xd,var(--x));position:relative;flex:1 1 0;min-width:0;margin-right:calc(var(--khe) - var(--n));color:#FFF6E4;--focus:#FFF6E4;transition:flex-grow .6s var(--ease)}
 .bn-o:first-child{--g1:0px}.bn-o:last-child{--g2:100%;margin-right:0}
-.bn-o.on{--c:70%;--h:calc((var(--cao) + var(--nho))*1.01);--fx:var(--x);flex-grow:var(--mo);z-index:1}
+.bn-o.on{--c:74%;--h:calc((var(--cao) + var(--nho))*1.01);--fx:var(--x);flex-grow:var(--mo);z-index:1}
 .bn-khung,.bn-mo{position:absolute;inset:0;clip-path:polygon(var(--g1) 0,100% 0,var(--g2) 100%,0 100%)}
 .bn-khung{background:#100B12}
 .bn-nguoi{position:absolute;inset:calc(var(--nho)*-1) 0 0;clip-path:polygon(calc(var(--g1) + 4px) 0,calc(100% + 4px) 0,var(--g2) 100%,0 100%);pointer-events:none}
@@ -201,15 +202,18 @@ html.vt-theme .story-cover{view-transition-name:none}
 .bn-txt{position:absolute;left:42px;bottom:clamp(26px,5svh,46px);z-index:2;display:grid;justify-items:start;gap:10px;width:clamp(290px,29vw,470px);visibility:hidden;opacity:0}
 .bn-o:first-child .bn-txt{left:max(24px,(100vw - 1180px)/2)}
 .on>.bn-txt{visibility:visible;opacity:1;transition:opacity .35s .22s}
-.bn-loai{font-weight:700;font-size:15px;text-shadow:0 1px 8px rgba(10,6,12,.9)}
-.bn-txt h2{font-size:clamp(44px,4.9vw,84px);line-height:1;text-wrap:balance;text-shadow:0 2px 22px rgba(10,6,12,.5)}
+.bn-loai{display:flex;flex-wrap:wrap;gap:6px}
+.bn-loai a{position:relative;display:block;padding:4px 12px;border-radius:999px;background:rgba(10,6,12,.5);box-shadow:inset 0 0 0 1.5px rgba(255,246,228,.5);font-weight:700;font-size:13px;line-height:1.5;text-decoration:none;transition:background var(--t-fast),color var(--t-fast)}
+.bn-loai a::after{content:"";position:absolute;inset:-9px -3px} /* vùng chạm đủ 44px */
+.bn-loai a:hover{background:#FFF6E4;color:#16131C}
+.bn-txt h2{font-size:clamp(34px,3vw,54px);line-height:1.04;text-wrap:balance;text-shadow:0 2px 22px rgba(10,6,12,.5)}
 .bn-txt h2 a{text-decoration:none}
-.bn-tag{font-weight:600;font-size:clamp(17px,1.3vw,20px);line-height:1.5;text-wrap:pretty;text-shadow:0 1px 12px rgba(10,6,12,.75)}
+.bn-tag{font-weight:600;font-size:clamp(15px,1.05vw,17.5px);line-height:1.5;text-wrap:pretty;text-shadow:0 1px 12px rgba(10,6,12,.75)}
 .bn-cta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;margin-top:8px}
 .bn-doc{--lip:rgba(0,0,0,.45);background:#FFF6E4;color:#16131C}
 .bn-xem{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:16px;text-underline-offset:5px;text-decoration-thickness:2px}
 .bn-mo{z-index:2;padding:0;border:0;background:none;color:inherit;cursor:pointer;text-align:left}
-.bn-mo span{position:absolute;left:14px;right:calc(var(--n) - 6px);bottom:24px;font:800 clamp(16px,1.5vw,27px)/1.08 var(--head);text-wrap:balance;text-shadow:0 1px 10px rgba(10,6,12,.8)}
+.bn-mo span{position:absolute;left:14px;right:calc(var(--n) + 4px);bottom:24px;font:800 clamp(15px,1.25vw,23px)/1.1 var(--head);text-wrap:balance;text-shadow:0 1px 10px rgba(10,6,12,.8)}
 .bn-mo:focus-visible{outline:0}.bn-mo:focus-visible span{right:calc(var(--n) + 10px);outline:3px solid var(--focus);outline-offset:5px;border-radius:4px}
 .on>.bn-mo{visibility:hidden}
 .bn-hi{position:absolute;left:max(24px,(100vw - 1180px)/2);top:32px;z-index:3;margin:0;font-size:18px;background:#fff;color:#111318;border-color:#1A1D3A;rotate:-2deg}
@@ -250,9 +254,8 @@ html.vt-theme .story-cover{view-transition-name:none}
   .bn-tren::before{background:linear-gradient(90deg,rgba(10,6,12,.86) 22%,rgba(10,6,12,.45) 48%,transparent 70%)}
   .bn-tren::after{background:linear-gradient(transparent 30%,rgba(16,11,18,.78) 54%,#100B12 80%)}
   .bn-txt,.bn-o:first-child .bn-txt{left:20px;right:20px;bottom:34px;width:auto;gap:6px}
-  .bn-loai{font-size:13.5px}
-  .bn-txt h2{font-size:clamp(34px,10.4vw,54px)}
-  .bn-tag{font-size:15.5px;line-height:1.45}
+  .bn-txt h2{font-size:clamp(28px,8.2vw,46px)}
+  .bn-tag{font-size:15px;line-height:1.45}
   .bn-cta{margin-top:6px;gap:4px 20px}.bn-cta .btn{flex:0 1 auto}
   .bn-mo span{left:20px;right:50%;top:calc(50% + var(--n)/4);bottom:auto;transform:translateY(-50%);font-size:clamp(21px,5.9vw,30px)}
   .bn-hi{display:none} /* màn hẹp: bong bóng nào cũng đè lên mặt */

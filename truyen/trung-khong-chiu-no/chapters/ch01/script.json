@@ -486,9 +486,16 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Con ghi tên thi rồi. Luật Hội: thú đang thi, không ai được đụng.",
+     "text": "Lỡ nó chưa muốn ra thì sao cô?",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "dau",
+     "type": "say",
+     "text": "Con ghi tên thi rồi. Luật Hội: thú đang thi, không ai được đụng.",
+     "x": 50,
+     "y": 88
     }
    ],
    "sfx": [],
@@ -592,7 +599,7 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "Ôm hai năm mà không chán hả? Xin quả khác đi.",
+     "text": "Ôm hai năm mà không chán hả? Gặp con Sa của tui là thua chắc đó.",
      "x": 50,
      "y": 8
     }
@@ -674,13 +681,20 @@
      "type": "say",
      "text": "Dạ không.",
      "x": 50,
-     "y": 90,
+     "y": 80,
      "off": true,
      "ten": "Đậu"
+    },
+    {
+     "who": "tu",
+     "type": "say",
+     "text": "Vậy cho coi chút thôi mà.",
+     "x": 50,
+     "y": 94
     }
    ],
    "sfx": [],
-   "gap_after": "short",
+   "gap_after": "long",
    "reuse": null,
    "image": "20",
    "inset_portrait": null,
@@ -688,39 +702,6 @@
   },
   {
    "id": "ch01-p21",
-   "mood": "A",
-   "place": null,
-   "scene_tint": "",
-   "shot": "",
-   "cast": [
-    {
-     "id": "tu",
-     "version": "default",
-     "position": "fg",
-     "expression": ""
-    }
-   ],
-   "action_en": "1boy, solo, upper body, day, village road background. The old man: {tu.nua}, leaning forward over his bicycle, staring with big hopeful eyes.",
-   "background_en": "",
-   "technique": null,
-   "dialogue": [
-    {
-     "who": "tu",
-     "type": "say",
-     "text": "Vậy cho coi chút thôi. Coi thôi mà.",
-     "x": 50,
-     "y": 8
-    }
-   ],
-   "sfx": [],
-   "gap_after": "long",
-   "reuse": null,
-   "image": "21",
-   "inset_portrait": null,
-   "group_with": null
-  },
-  {
-   "id": "ch01-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -741,12 +722,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "22",
+   "image": "21",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p23",
+   "id": "ch01-p22",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -768,7 +749,7 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Cho nó ấm má.",
+     "text": "Cho nó đỡ lạnh chớ má.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -778,12 +759,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "23",
+   "image": "22",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p24",
+   "id": "ch01-p23",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -813,12 +794,12 @@
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "24",
+   "image": "23",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p25",
+   "id": "ch01-p24",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -831,7 +812,7 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Xứ Gò gõ một cái là hỏi: có đó không?",
+     "text": "Ở Xứ Gò, gõ một cái là hỏi: có đó không?",
      "x": 50,
      "y": 8,
      "off": true,
@@ -840,7 +821,7 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Trong trứng gõ lại hai cái là: có đây.",
+     "text": "Nó gõ lại hai cái là đáp: có đây.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -858,12 +839,12 @@
    ],
    "gap_after": "mid",
    "reuse": null,
-   "image": "25",
+   "image": "24",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p26",
+   "id": "ch01-p25",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -891,12 +872,12 @@
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
-   "image": "26",
+   "image": "25",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p27",
+   "id": "ch01-p26",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -916,18 +897,18 @@
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
-   "image": "27",
+   "image": "26",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p28",
+   "id": "ch01-p27",
    "mood": "A",
    "place": null,
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, feet focus, close-up, indoors, night, moonlight, wooden floor. {@chan}, tiptoeing on the wooden floor.",
+   "action_en": "no humans, feet focus, close-up, indoors, night, moonlight, wooden floor. {@chan}, the two tiny feet wear small knitted orange socks, tiptoeing on the wooden floor.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -942,12 +923,12 @@
    ],
    "gap_after": "long",
    "reuse": null,
-   "image": "28",
+   "image": "27",
    "inset_portrait": null,
    "group_with": null
   },
   {
-   "id": "ch01-p29",
+   "id": "ch01-p28",
    "mood": "A",
    "place": null,
    "scene_tint": "",
@@ -960,7 +941,25 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, sleeping, indoors, night, moonlight. The boy: {dau.nua}, sleeping on a straw bed, smiling. Beside the bed stands {@chan}, one tiny pink paw reaching out of a gap in the shell and pulling the blanket up over him.",
+   "action_en": "1boy, sleeping, indoors, night, moonlight. The boy: {dau.nua}, sleeping on a straw bed, covered with a warm blanket up to his chin, smiling in his sleep.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [],
+   "sfx": [],
+   "gap_after": "long",
+   "reuse": null,
+   "image": "28",
+   "inset_portrait": null,
+   "group_with": null
+  },
+  {
+   "id": "ch01-p29",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [],
+   "action_en": "no humans, still life, full body, indoors, night, moonlight, dark blue room, wooden bed background. {@chan}, the two tiny feet wear small knitted orange socks, standing quietly next to a bed on a wooden floor, a round crack line in the shell.",
    "background_en": "",
    "technique": null,
    "dialogue": [
