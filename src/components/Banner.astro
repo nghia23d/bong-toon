@@ -8,12 +8,12 @@ import { STORIES, asset, chapUrl, storyUrl, genreUrl } from '../data/index.js';
 const co = STORIES.filter((s) => s.banner && s.chapters.length && asset(`/truyen/${s.slug}/bn-nv.webp`) && asset(`/truyen/${s.slug}/bn-nen.webp`));
 const list = [...co.filter((s) => s.featured), ...co.filter((s) => !s.featured)].slice(0, 5); // nhiều hơn 5 thì khung hẹp quá, mặt bị cắt (Nghĩa, 29/12)
 // Mảnh bay: vị trí, cỡ, nhịp cố định theo số thứ tự (không ngẫu nhiên để hai lần build giống nhau). Lớp sau nhân vật nhiều hơn lớp trước.
-const bui = (n, k) => Array.from({ length: n }, (_, i) => { const r = (m) => ((i + 1) * 7919 * (k + 3) + m * 104729) % 100; return `--l:${8 + r(1)}%;--t:${r(2) - 20}%;--s:${(0.7 + r(3) / 90).toFixed(2)};--d:${9 + r(4) % 8}s;--w:-${r(5) % 16}s;--q:${r(6) * 3.6 | 0}deg`; });
-const SAU = bui(14, 1), TRUOC = bui(6, 2);
+const bui = (n, k, rong) => Array.from({ length: n }, (_, i) => { const r = (m) => ((i + 1) * 7919 * (k + 3) + m * 104729) % 100; return `--l:${8 + r(1) * rong}%;--t:${r(2) * 0.7 - 20 | 0}%;--s:${(0.7 + r(3) / 90).toFixed(2)};--d:${9 + r(4) % 8}s;--w:-${r(5) % 16}s;--q:${r(6) * 3.6 | 0}deg`; });
+const SAU = bui(12, 1, 1), TRUOC = bui(5, 2, 0.25);
 ---
-{list.length > 0 && <section class="bn" data-bn aria-label="Truyện nổi bật">
+{list.length > 0 && <section class="bn" data-bn aria-label="Truyện nổi bật" style={`--sl:${list.length}`}>
   {list.map((s, i) => { const b = `/truyen/${s.slug}/bn-`, tai = { alt: '', width: 1536, height: 1024, decoding: 'async', sizes: '(max-width:860px) 360px, 900px', ...(i > 2 ? { loading: 'lazy' } : i ? {} : { fetchpriority: 'high' }) }; return (
-    <article class={`bn-o${i ? '' : ' on'}`} data-bui={s.banner.bui} style={`--x:${s.banner.x};--y:${s.banner.y}${s.banner.xd ? `;--xd:${s.banner.xd}` : ''}`}>
+    <article class={`bn-o${i ? '' : ' on'}`} data-bui={s.banner.bui} style={`--i:${i};--x:${s.banner.x};--y:${s.banner.y}${s.banner.xd ? `;--xd:${s.banner.xd}` : ''}`}>
       <div class="bn-khung" aria-hidden="true">
         <img class="bn-nen" src={`${b}nen.webp`} srcset={`${b}nen-s.webp 900w, ${b}nen.webp 1536w`} {...{ ...tai, sizes: '(max-width:860px) 300px, 900px' }}>
         <span class="bn-bui">{SAU.map((x) => <i style={x}></i>)}</span>

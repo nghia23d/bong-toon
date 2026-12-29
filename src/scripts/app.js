@@ -122,8 +122,19 @@ if (bn) {
     k.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse' && re.matches && !cho && !k.classList.contains('on')) cho = setTimeout(() => { cho = 0; mo(k); }, 130); }, { passive: true });
     k.addEventListener('pointerleave', () => { clearTimeout(cho); cho = 0; });
   });
-  // Chuột: nền và nhân vật lệch nhau vài px cho có chiều sâu
-  if (re.matches && !calm()) bn.addEventListener('pointermove', (e) => { const r = bn.getBoundingClientRect(); bn.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 2 - 1).toFixed(2)); bn.style.setProperty('--my', ((e.clientY - r.top) / r.height * 2 - 1).toFixed(2)); }, { passive: true });
+  // Tranh khung đóng giải mã sẵn lúc máy rảnh để lần mở đầu tiên không khựng
+  (window.requestIdleCallback || setTimeout)(() => $$('.bn-nen,.bn-nv', bn).forEach((im) => { im.loading = 'eager'; im.decode().catch(() => {}); }));
+  // Chuột: nền và nhân vật của khung đang mở lệch nhau vài px cho có chiều sâu. Mỗi khung hình đi thêm một phần quãng còn lại nên êm, tới nơi thì dừng hẳn.
+  if (re.matches && !calm()) {
+    let tx = 0, ty = 0, x = 0, y = 0, chay = 0, o;
+    const nhich = () => {
+      x += (tx - x) * .09; y += (ty - y) * .09;
+      const k = $('.bn-o.on', bn); $('.bn-nen', k).style.translate = `${x * 9}px ${y * 6}px`; $('.bn-nv', k).style.translate = `${x * -14}px ${y * -6}px`;
+      chay = Math.abs(tx - x) + Math.abs(ty - y) > .004 ? requestAnimationFrame(nhich) : 0;
+    };
+    bn.addEventListener('pointerenter', () => { o = bn.getBoundingClientRect(); });
+    bn.addEventListener('pointermove', (e) => { if (!o) return; tx = (e.clientX - o.left) / o.width * 2 - 1; ty = Math.max(-1, Math.min(1, (e.clientY - o.top) / o.height * 2 - 1)); if (!chay) chay = requestAnimationFrame(nhich); }, { passive: true });
+  }
 }
 // Hàng chip cuộn ngang ([data-fade]): mờ mép phải chỉ khi còn chip phía sau
 $$('[data-fade]').forEach((el) => { const upd = () => el.classList.toggle('at-end', el.scrollLeft + el.clientWidth >= el.scrollWidth - 4); el.addEventListener('scroll', upd, { passive: true }); new ResizeObserver(upd).observe(el); upd(); });
