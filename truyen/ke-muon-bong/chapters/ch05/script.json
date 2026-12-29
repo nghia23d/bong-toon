@@ -65,7 +65,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Tui bị chém mà cậu đau. Từ giờ tui không mượn ai nữa.",
+     "text": "Tui bị chém mà cậu đau. Từ giờ tui không mượn bóng ai nữa.",
      "x": 50.0,
      "y": 62.0
     }
@@ -229,7 +229,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, crouching, midair, jumping, comic, full body, day, blue sky, village pond with lotus leaves, detailed background. The boy: {mun.ca}, jumping very high like a frog, cheeks puffed. Big black frog legs made of ink-like shadow wrap around his legs.",
+   "action_en": "1boy, solo, midair, jumping high, knees up, arms raised, from below, dynamic pose, foreshortening, full body, day, blue sky, clouds, detailed background. The boy: {mun.ca}, laughing with open mouth, excited. Behind him one giant solid black silhouette of a jumping frog with two big round white eyes, long bent frog legs and webbed toes, simple flat black shape.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -237,8 +237,8 @@
      "who": "mun",
      "type": "shout",
      "text": "Trời, tui nhảy cao dữ thần luôn!",
-     "x": 72.0,
-     "y": 6.0
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -330,7 +330,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Con bóng đó… tôi coi như chưa thấy.",
+     "text": "Con bóng trên đầu cậu… tôi coi như chưa thấy.",
      "x": 62.0,
      "y": 92.0
     }
@@ -379,8 +379,8 @@
      "who": "hac",
      "type": "say",
      "text": "Mẹ. Đây là Mun. Nó… bạn con.",
-     "x": 50,
-     "y": 8
+     "x": 28.0,
+     "y": 4.0
     }
    ],
    "sfx": [],
@@ -388,7 +388,8 @@
    "reuse": null,
    "image": "08",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p08b",
@@ -405,8 +406,8 @@
      "who": "",
      "type": "narr",
      "text": "Mẹ Hạc — mất bóng đã tám năm",
-     "x": 50,
-     "y": 98
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -414,7 +415,8 @@
    "reuse": null,
    "image": "08b",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch05-p09",
@@ -714,9 +716,16 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Vậy… con là cái gì hả thầy?",
+     "text": "Không phải con ổng… sao mặt con y chang ổng?",
      "x": 50.0,
-     "y": 90.0
+     "y": 76.0
+    },
+    {
+     "who": "mun",
+     "type": "say",
+     "text": "Vậy con là cái gì hả thầy?",
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -820,7 +829,7 @@
      "text": "LỘC CỘC",
      "size": "S",
      "x": 30.0,
-     "y": 88.0,
+     "y": 90.0,
      "rotate": -8
     }
    ],
@@ -917,17 +926,24 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [],
+   "cast": [
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
    "action_en": "hand focus, close-up, from above, sunset, orange light. One hand of a boy with a wide dusty red sleeve with a dark cuff, palm down, fingertips touching a flat smooth beige square stone tile floor, wide empty floor, shadowless floor, simple background.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Mười sáu năm, trong nhà thầy cũng che dù. Thì ra là để giấu cái bóng.",
+     "who": "mun",
+     "type": "inner",
+     "text": "Mép bóng thẳng băng. Có người cắt. Cắt nhiều lần, nhiều năm rồi…",
      "x": 50.0,
-     "y": 4.6
+     "y": 91.0
     }
    ],
    "sfx": [],
@@ -965,9 +981,9 @@
     {
      "who": "mun",
      "type": "inner",
-     "text": "Mép cắt thẳng. Cắt nhiều lần, nhiều năm…",
+     "text": "Mười sáu năm, trong nhà thầy cũng che dù. Thì ra là để giấu cái này.",
      "x": 50.0,
-     "y": 82.0
+     "y": 80.0
     },
     {
      "who": "mun",

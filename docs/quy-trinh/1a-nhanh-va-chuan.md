@@ -131,6 +131,7 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Người đọc lạ trừ điểm tranh nhiều nhất vì **đồ vật không khớp**: cổ áo, áo của nhân vật phụ, phù hiệu, độ to của món đồ chính, giày. Trước khi giao chấm, xếp mọi khung của một người và mọi khung của một món đồ cạnh nhau rồi sửa cho giống. Rẻ hơn một vòng chấm.
 - Truyện mới: chạy `ne_mat.py` **trước** `nen-anh.mjs`, không thì dấu chìm đóng thẳng lên mặt nhân vật. Vật quan trọng (mẩu bóng, món đồ chính) thì thêm tay `"ne": [trái, trên, rộng, cao]` vào khung.
 - Món đồ chính của truyện (miếng giẻ, cái vòng…): viết một hàm vẽ tay nhận bốn góc rồi đặt vào mọi khung, đừng vá từng khung một kiểu. Hải Tặc chương 1 mất ba vòng chấm vì chuyện này.
+- Truyện có luật nhìn thấy được (ai không có bóng, khói bay thẳng, buồm không gió) thì dò **từng khung** theo luật đó trước khi giao chấm. Máy vẽ không biết luật: Kẻ Mượn Bóng chương 5 vẽ bóng cho cả người đã mất bóng.
 - Lời nhắc tới ai, món gì thì tranh phải thấy: lính "bắt người" thì thấy tay cầm giáo, "cầm tô lên" thì mỗi người một tô. Con vật có tên thì có nhãn tên ở lần đầu.
 - Khói thở vẽ thành cụm có vạch nối vào miệng thì ai cũng đọc ra thuốc lá: xoá hết.
 - Da sậm thì kéo sáng bằng `sang-da.py`, khoanh đa giác `p:` quanh mặt và cổ. Bầu dục dễ để lại vệt loang ở cổ.

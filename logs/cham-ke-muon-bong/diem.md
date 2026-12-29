@@ -162,3 +162,9 @@ Chương 5, vòng 1 (29/12): Dễ hiểu 7,5 · Thoại 8 · Tranh 7 · Muốn �
 Vòng 8 của Hải Tặc cũng cho thấy: chạy `ne_mat.py` trước `nen-anh.mjs` cho mỗi truyện mới, không thì dấu chìm đè lên mặt.
 
 Chương 5, vòng 2 (29/12): Dễ hiểu 8 · Thoại 8 · Tranh 7 · Muốn đọc 8,5. Sửa: thêm khung con ếch (04b) trước khi Mun mượn bóng, bóng thầy ở 21b và 22 vẽ thành hình hai chân bị cắt một đường thẳng, miệng Mun khung 21 vẽ lại, nhãn mẹ Hạc, sửa năm câu và câu kết chương.
+
+Chương 5, vòng 3 (29/12): Dễ hiểu 8 · Thoại 8 · Tranh 7 · Muốn đọc 8,5. Sửa: khung 22 đổi thành bàn tay Mun chạm mép bóng cắt thẳng, thêm khung mẹ Hạc (08b), mẩu bóng ở 21b liền một khối, dù khung 20 cắt gần, sửa bốn câu và dời câu "mép bóng" về đúng khung.
+
+Chương 5, vòng 4 (29/12): Dễ hiểu 8,5 · Thoại 8,5 · Tranh 7,5 · Muốn đọc 9. Sửa: xoá bóng mẹ Hạc trên vách (mất bóng thì không được có bóng), xoá bóng của Mun ở khung 04, 08, 14, bóng thầy ở 21b ngả từ hai ống chân rồi bị cắt thẳng, khung 22 cắt gần, sửa câu Mun hỏi thầy.
+
+Chương 5, vòng 5 (29/12): Dễ hiểu 8,5 · Thoại 8,5 · Tranh 7,5 · Muốn đọc 9. Sửa: khung 05 vẽ lại thành con ếch bóng khổng lồ sau lưng Mun, khung 06 diều có nan và nơ, phần bóng thầy đã mất ở 21b vẽ nét đứt, mép bóng khung 22 đậm hơn, mắt, da, nốt ruồi của Mun đồng bộ ở 02, 09, 12, 17, sửa ba câu.
