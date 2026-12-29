@@ -19,7 +19,7 @@
      "type": "narr",
      "text": "Tối đó đếm lại: ba người mất bóng.",
      "x": 50.0,
-     "y": 4.0
+     "y": 3.0
     },
     {
      "who": "dan",
@@ -44,7 +44,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "multiple boys, multiple girls, upper body, night, warm lantern light, dark background. A fat old man with a mustache in a brown linen robe points at the viewer, furious, shouting, behind him an old woman in a cream linen robe and a white headscarf.",
+   "action_en": "multiple boys, multiple girls, upper body, night, warm lantern light, dark background. An angry fat old man with short grey hair and a grey mustache, round face, fair skin, in a cream linen shirt and an open brown linen robe, points one finger at the viewer, shouting, frown. Beside him an old woman with a white headscarf, angry, frown. Soft blurry villagers behind them.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -53,7 +53,7 @@
      "type": "shout",
      "text": "Tại nó mở cổng! Nó rước hắn vô!",
      "x": 50.0,
-     "y": 91.0
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -125,14 +125,14 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Cậu mở cổng là chuyện hôm kia. Trưa nay cổng mở toang, ai vô chẳng được.",
+     "text": "Ban ngày cổng làng mở toang. Hắn vô lúc nào cũng được.",
      "x": 50.0,
      "y": 5.0
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Lỗi đâu phải của cậu mà giành.",
+     "text": "Đâu phải lỗi cậu. Đừng có ôm vô mình.",
      "x": 50.0,
      "y": 91.0
     }
@@ -159,9 +159,9 @@
     {
      "who": "hac",
      "type": "narr",
-     "text": "Mẹ tôi. Tám năm trước bị cắt bóng. Bóng giữ hết thương nhớ, mất bóng là quên hết.",
+     "text": "Hạc kể: “Tám năm trước, mẹ tôi bị hắn cắt bóng. Mất bóng là hết biết thương, biết nhớ.”",
      "x": 50.0,
-     "y": 94.0
+     "y": 5.0
     }
    ],
    "sfx": [],
@@ -186,7 +186,7 @@
     {
      "who": "hac",
      "type": "narr",
-     "text": "Tôi vẽ hai mẹ con, đưa mẹ coi. Mẹ hỏi: “Con nhà ai đây?”",
+     "text": "“Tôi vẽ hai mẹ con, đưa mẹ coi. Mẹ hỏi: Con nhà ai đây?”",
      "x": 50.0,
      "y": 2.0
     }
@@ -207,6 +207,12 @@
    "shot": "",
    "cast": [
     {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    },
+    {
      "id": "hac",
      "version": "default",
      "position": "fg",
@@ -222,23 +228,21 @@
      "type": "say",
      "text": "Tui cũng đâu có bóng. Sao tui vẫn biết buồn?",
      "x": 50.0,
-     "y": 66.0,
-     "off": true,
-     "ten": "Mun"
+     "y": 4.0
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Ai biết. Cậu có bị cắt đâu.",
+     "text": "Cậu vốn không có bóng, đâu phải bị cắt.",
      "x": 50.0,
-     "y": 80.0
+     "y": 83.0
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Tôi học võ chỉ để bắt hắn.",
+     "text": "Tôi học võ là để bắt kẻ cắt bóng.",
      "x": 50.0,
-     "y": 93.0
+     "y": 93.5
     }
    ],
    "sfx": [],
@@ -247,7 +251,23 @@
    "image": "07",
    "inset_portrait": null,
    "group_with": null,
-   "dat": 1
+   "dat": 1,
+   "ne": [
+    [
+     20,
+     2,
+     60,
+     30,
+     400
+    ],
+    [
+     20,
+     45,
+     60,
+     30,
+     400
+    ]
+   ]
   },
   {
    "id": "ch04-p08",
@@ -264,16 +284,16 @@
      "who": "",
      "type": "narr",
      "text": "Cả dãy đèn lồng tắt cùng lúc.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 95.0
     }
    ],
    "sfx": [
     {
      "text": "PHỤT",
      "size": "L",
-     "x": 40,
-     "y": 50,
+     "x": 50.0,
+     "y": 66.0,
      "rotate": -8
     }
    ],
@@ -281,7 +301,8 @@
    "reuse": null,
    "image": "08",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch04-p09",
@@ -300,7 +321,15 @@
    "action_en": "1boy, solo, standing, full body, from front, wide shot, night, dark background, thick mist, village street. The white-haired man: {lang.ca}, holding {@liem} in one hand and {@den} in the other hand, standing still in the middle of the street, moonlight.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tay hắn xách một cái lồng đèn vỏ đen.",
+     "x": 50.0,
+     "y": 95.0
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
@@ -330,7 +359,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Đèn sáng quá. Phiền ghê.",
+     "text": "Làng gì mà treo lắm đèn. Phiền ghê.",
      "x": 50.0,
      "y": 92.0
     }
@@ -400,16 +429,24 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, male focus, broad shoulders, flat chest, upper body, action shot, from front, night, dark background. The white-haired man: {lang.nua}, swinging {@liem} toward the viewer with one hand, long white hair flying, one sharp white crescent slash of light in front of him, speed lines.",
+   "action_en": "1boy, solo, male focus, broad shoulders, flat chest, upper body, action shot, from front, night, dark background. The white-haired man: {lang.nua}, holding a scythe with both hands, scythe raised high over his shoulder, long black wooden handle, one big curved crescent steel blade above his head, about to swing, long white hair flying, speed lines.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hắn giắt đèn sau lưng, vung lưỡi hái.",
+     "x": 50.0,
+     "y": 94.0
+    }
+   ],
    "sfx": [
     {
-     "text": "XOẸT",
+     "text": "VÙ",
      "size": "XL",
-     "x": 28.0,
-     "y": 86.0,
+     "x": 76.0,
+     "y": 27.0,
      "rotate": -8
     }
    ],
@@ -434,7 +471,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, dynamic pose, from front, night, dark background. The man: {du.nua}, holding an open {@du} forward like a shield with both hands, serious sharp eyes. A gigantic round black umbrella made of ink-like shadow opens in front of him, bright sparks.",
+   "action_en": "1boy, solo, dynamic pose, from side, cowboy shot, night, dark blue background, moonlight, speed lines. The man: {du.nua}, short stubble beard on his chin, serious sharp eyes, gripping the long wooden handle of one open {@du} with both hands and pushing the umbrella forward to the right like a shield, one long curved steel sickle blade hits the paper umbrella and stops there, big bright orange sparks at the point of impact.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -442,7 +479,7 @@
      "who": "du",
      "type": "say",
      "text": "Lùi lại, hai đứa.",
-     "x": 50.0,
+     "x": 40.0,
      "y": 93.0
     }
    ],
@@ -450,8 +487,8 @@
     {
      "text": "KENG",
      "size": "XL",
-     "x": 74.0,
-     "y": 74.0,
+     "x": 80.0,
+     "y": 72.0,
      "rotate": -8
     }
    ],
@@ -490,15 +527,15 @@
      "who": "lang",
      "type": "say",
      "text": "Lâu quá không gặp, Vọng.",
-     "x": 66.0,
-     "y": 70.0
+     "x": 50.0,
+     "y": 4.0
     },
     {
      "who": "du",
      "type": "say",
      "text": "Tao không có gì để nói với mày.",
-     "x": 40.0,
-     "y": 92.0
+     "x": 50.0,
+     "y": 95.0
     }
    ],
    "sfx": [],
@@ -643,15 +680,30 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Hắn chém lần nữa. Hạc nhảy lùi, té ngồi.",
+     "x": 28.0,
+     "y": 4.0
+    },
+    {
      "who": "hac",
-     "type": "inner",
-     "text": "Lưỡi liềm sượt sát chân. Hắn nhắm bóng của tôi!",
-     "x": 60.0,
-     "y": 5.0
+     "type": "say",
+     "text": "Hắn không chém tôi. Hắn chém cái bóng của tôi!",
+     "x": 27.0,
+     "y": 19.0
     }
    ],
-   "sfx": [],
-   "gap_after": "short",
+   "sfx": [
+    {
+     "text": "XOẸT",
+     "size": "XL",
+     "x": 16.0,
+     "y": 38.0,
+     "rotate": -8
+    }
+   ],
+   "gap_after": "mid",
    "reuse": null,
    "image": "18",
    "inset_portrait": null,
@@ -679,9 +731,16 @@
     {
      "who": "hac",
      "type": "yell",
-     "text": "MUN! LẤY BÓNG TÔI ĐI!",
+     "text": "MUN! HẮN SẮP CẮT BÓNG TÔI!",
      "x": 50.0,
-     "y": 92.0
+     "y": 84.0
+    },
+    {
+     "who": "hac",
+     "type": "shout",
+     "text": "Mượn bóng tôi mà đánh!",
+     "x": 50.0,
+     "y": 95.0
     }
    ],
    "sfx": [],
@@ -713,7 +772,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lần đầu tiên, Mun mượn bóng của một con người.",
+     "text": "Lần đầu tiên Mun mượn bóng người. Bóng Hạc hoá thành đôi cánh.",
      "x": 50.0,
      "y": 97.0
     }
@@ -751,19 +810,26 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Mun quạt cánh, đánh bật lưỡi hái ra.",
+     "x": 36.0,
+     "y": 3.0
+    },
+    {
      "who": "mun",
      "type": "shout",
      "text": "Cút khỏi làng tui!",
-     "x": 36.0,
-     "y": 90.0
+     "x": 34.0,
+     "y": 92.0
     }
    ],
    "sfx": [
     {
      "text": "RẦM",
      "size": "XL",
-     "x": 74.0,
-     "y": 74.0,
+     "x": 50,
+     "y": 66,
      "rotate": -8
     }
    ],
@@ -788,16 +854,23 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, night, dark blue background, moonlight, bright face. The boy: {mun.nua}, mouth closed, head turned to the side, looking down at the shoulder of his red jacket in surprise, one long slash tear across the shoulder of the red jacket, black cloth visible inside the tear, tiny black ink drops float up from the tear, falling black feathers.",
+   "action_en": "1boy, solo, upper body, night, dark blue background, moonlight, bright face. The boy: {mun.nua}, calm puzzled face, raised eyebrows, small open mouth, looking down at his own two open palms in front of his chest, unhurt, one torn cut on the red jacket sleeve, falling black feathers.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Lưỡi hái văng ra, nhưng kịp quẹt trúng cánh.",
+     "x": 50.0,
+     "y": 5.0
+    },
+    {
      "who": "mun",
      "type": "inner",
-     "text": "Trúng vai. Mà sao… không đau?",
-     "x": 50,
-     "y": 8
+     "text": "Trúng đòn rồi. Mà sao… không đau?",
+     "x": 50.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -829,7 +902,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lưỡi liềm chém trúng bóng của Hạc. Nên người đau là Hạc.",
+     "text": "Đôi cánh là bóng của Hạc. Cánh trúng đòn, người đau là Hạc.",
      "x": 50.0,
      "y": 93.0
     }
@@ -856,21 +929,28 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, standing on a rooftop, from below, full body, night sky, moonlight, {@mai}. The white-haired man: {lang.ca}, holding {@den}, looking down, robe blowing in the wind.",
+   "action_en": "1boy, solo, standing on a rooftop, from below, full body, night sky, moonlight, {@mai}. The white-haired man: {lang.ca}, one hand holding a long black scythe with a big curved steel blade over his shoulder, a small black paper lantern hanging from his other hand, looking down, robe and hair blowing in the wind.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Thoắt cái, hắn đã đứng trên mái nhà.",
+     "x": 50.0,
+     "y": 3.0
+    },
+    {
      "who": "lang",
      "type": "say",
-     "text": "Cho mượn rồi mà gót con nhỏ vẫn còn dính một sợi bóng.",
+     "text": "Thấy chưa, nhóc? Cánh mày trúng đòn, con nhỏ kia chịu đau.",
      "x": 50.0,
      "y": 82.0
     },
     {
      "who": "lang",
      "type": "say",
-     "text": "Nó chưa biết gì hết hả, Vọng?",
+     "text": "Nó chưa biết gì hả, Vọng?",
      "x": 50.0,
      "y": 94.0
     }
@@ -904,9 +984,9 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Dưới cây dù đó, mày giấu thằng nhỏ chuyện gì?",
+     "text": "Mày che dù cho nó suốt. Mày giấu nó chuyện gì?",
      "x": 50.0,
-     "y": 8.0
+     "y": 94.0
     }
    ],
    "sfx": [],

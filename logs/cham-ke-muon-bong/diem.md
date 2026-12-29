@@ -114,10 +114,42 @@ Vòng 5: mọi cột ≥ 8 → đăng. Sau đó sửa thêm hai câu người đ
 | 3 | 9 | 8 | 8,5 | 7,5 | 8,5 | | |
 | 3 | 10 | 8 | 8,5 | 7,5 | 8,5 | | |
 | 3 | 11 | 8,5 | 8,5 | 7 | 8,5 | | |
+| 3 | 12 | 8 | 8 | 7 | 8,5 | | |
+| 3 | 13 | 7,5 | 8 | 7 | 9 | | |
+| 3 | 14 | 8,5 | 8,5 | 7,5 | 8,5 | | |
+| 3 | 15 | 8,5 | 8,5 | 7,5 | 9 | | |
+| 3 | 16 | 8,5 | 8,5 | 7 | 8,5 | | |
 | 4 | 1 | 6,5 | 7 | 6 | 8 | | |
+| 4 | 2 | 7,5 | 8 | 6,5 | 8,5 | | |
+| 4 | 3 | 7 | 8 | 6,5 | 8,5 | | |
+| 4 | 4 | 8 | 8,5 | 7,5 | 8,5 | | |
+| 4 | 5 | 8 | 8 | 7 | 8,5 | | |
+| 4 | 6 | 7,5 | 8 | 7,5 | 8,5 | | |
+| 3 | 17 | 8,5 | 8,5 | 7 | 9 |  |  |
+| 4 | 7 | 8 | 8,5 | 7,5 | 8,5 |  |  |
+| 4 | 8 | 8,5 | 8,5 | 7,5 | 8,5 |  |  |
+| 3 | 18 | 8,5 | 8,5 | 7 | 9 |  |  |
+| 4 | 9 | 8 | 8 | 7,5 | 8,5 |  |  |
+| 3 | 19 | 8,5 | 8,5 | 7,5 | 8,5 |  |  |
+| 4 | 10 | 8,5 | 8,5 | 7,5 | 9 |  |  |
+| 3 | 20 | 8,5 | 8,5 | 7,5 | 9 |  |  |
+| 3 | 21 | 8 | 8,5 | 7,5 | 8,5 |  |  |
+| 4 | 11 | 8 | 8 | 7,5 | 8,5 |  |  |
+| 4 | 12 | 7,5 | 8 | 8 | 8,5 |  |  |
+| 3 | 22 | 8,5 | 8,5 | 7,5 | 9 |  |  |
+| 4 | 13 | 8 | 8,5 | 7,5 | 8,5 |  |  |
+| 3 | 23 | 8,5 | 8,5 | 7,5 | 9 |  |  |
+| 4 | 14 | 8 | 8 | 7 | 8,5 |  |  |
+| 3 | 24 | 8,5 | 8,5 | 7,5 | 9 |  |  |
+| 4 | 15 | 8,5 | 8,5 | 7,5 | 8,5 |  |  |
+| 4 | 16 | 8,5 | 8,5 | 7,5 | 9 |
+| 3 | 25 | 8,5 | 8,5 | 7,5 | 8,5 |  |  |
+| 3 | 26 | 8,5 | 8,5 | 8 | 9 |  |  |
 
 Vòng 1: vẽ lại sáu khung (03 11 16 20 23 24), tô lại cổ áo Mun khung 9, xoá bóng đổ sau lưng bác gác cổng khung 23 vì đúng lúc đó bác không được có bóng.
 
 Vòng 2: cảnh che lửa thành chắp tay lạy (máy hay hiểu "hai tay khép trước ngực" thành cầu nguyện → tả "khum tròn như trái banh, giấu ngọn lửa bên trong"), nến khung 14 nằm trên sàn trong khi lời nói không dám đặt xuống, giày bác gác cổng khác nhau giữa 23 và 25.
 
 Vòng 3–6: chữ đạt từ vòng 4, cột tranh đứng ở 7. Ba nguyên nhân lặp lại: da Mun lúc sáng lúc tối giữa hai khung liền nhau, cây nến đổi đồ đựng, áo khoác đổi kiểu cổ. Làm sáng da bằng cách khoanh vùng thì phải khoanh sát da, vùng rộng làm loang cả áo và tường.
+
+Chương 4, vòng 3–4: đoạn đánh nhau khó hiểu vì vũ khí mỗi khung một kiểu và không khung nào vẽ thứ cả đoạn nói tới (cái bóng, sợi bóng ở gót). Chữa: vũ khí tả bằng một thẻ phổ biến (`holding a scythe`), mỗi đòn một câu dẫn ngắn (ai làm gì), khung nào lời nhắc tới cái gì thì trong tranh phải thấy cái đó, máy không vẽ được thì vẽ thêm bằng tay.

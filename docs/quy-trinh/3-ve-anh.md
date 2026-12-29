@@ -113,6 +113,8 @@ TRUYEN=<slug> node tools/ve-anh/nen-anh.mjs                        # nén lên w
   - Khung chỉ có bàn tay: bỏ trống `cast`, tả màu da và tay áo trong `action_en`, không thì ra đồng hồ lạ, tay nhợt.
   - Lỗi nhỏ trên ảnh đẹp (thừa chiếc ủng, cột đèn, da lệch màu) thì sửa điểm ảnh, nhanh hơn vẽ lại và không mất dáng.
 - **Khung gần đẹp, chỉ sai một chỗ:** đừng vẽ lại từ đầu. Đưa chính khung đó làm ảnh mẫu thứ nhất, bản mẫu nhân vật làm ảnh thứ hai (cách viết dòng JSON ở cuối mục sau), prompt bắt đầu bằng "Edit Image 1: keep … exactly as they are. Only change …". Giữ được bố cục, trúng hơn vẽ mới. Khung Codex vẽ cũng sửa được cách này; máy làm mờ mặt thì chỉ lấy đúng chỗ cần bằng `ghep-sua.py`.
+- **Lời nhắc tới cái gì thì khung đó phải thấy cái đó** (cái bóng bị chém, sợi bóng ở gót, lưỡi hái). Máy không vẽ được thì vẽ thêm bằng `xuong/net.py`: đa giác trơn, nét thon hai đầu, tô bóng đổ. Mắt có tròng quá nhỏ cũng vẽ lại bằng cách này, mặt sống hẳn lên (29/12/2026).
+- **Vũ khí, đồ nghề: dùng từ máy quen** (`holding a scythe`), đừng tự ghép (`long crescent sickle`): từ ghép ra mỗi khung một món khác nhau.
 - Khung được phép cao thấp khác nhau: cắt dải ngang cận mắt, cận chân, hoặc nối thêm trời phía trên để bong bóng khỏi che mặt. Web lấy đúng tỉ lệ ảnh; khung thấp hơn bề ngang chỉ đóng một dấu web ở mép.
 - PNG gốc của truyện vẽ bằng máy không lên git: truyện mới thì thêm một dòng `truyen/<slug>/chapters/*/out/` vào `.gitignore`. Xong truyện thì xóa `out/` và `.may-ve/`.
 
@@ -173,6 +175,10 @@ RA=<thư mục thử> HF_HUB_OFFLINE=1 .may-ve/venv/bin/python tools/ve-anh/ve-m
 | `ghep-kim.py` | đặt kim và số lên mặt đồng hồ vẽ trống, theo `truyen/<slug>/kim.json`. Thêm `"tay": true` ra chữ viết tay, khoá `"lich"` in cả tờ lịch tháng lên tờ giấy trong tranh (có khoanh ngày, ghi chú); cách khai ở đầu tệp |
 | `so-tay.mjs` | dựng trang "sổ tay" ghi manh mối hoặc sơ đồ, khỏi tốn lượt vẽ, theo `truyen/<slug>/so-tay.json`. Dùng khi người đọc thử kêu manh mối dồn nhanh |
 | `xuong/rap-gon.py` | ráp một chương vẽ bằng máy Mac từ một bảng chữ: chọn hạt, nâng sáng, đặt bóng thoại (`3b-anime-may-mac.md`, bước 6) |
+| `xuong/da-toi.py` | da nâu, da tím trong bóng tối → da sáng, khoanh vùng bằng đa giác sát da. Chừa mắt vàng, tóc nâu, khăn đỏ ra ngoài vùng |
+| `xuong/da-hat.py` | làm sáng da theo **điểm gieo** `"x,y x,y…"` (điểm ảnh gốc), tự dừng ở nét mực, không loang ra áo hay tường. Dùng cái này trước, `da-toi.py` chỉ khi nét mực bị đứt |
+| `xuong/net.py` | bộ cọ vẽ tay thêm lên khung bằng Python: `To(ảnh, 858)` rồi `.dan` (tô đa giác, nhanh), `.vien` (nét thon), `.nhan` (bóng đổ), `.mem` (quầng sáng); `mat()` vẽ lại mắt; `manh()` chép một món đồ từ khung này sang khung khác, để cây nến, cái đĩa, lưỡi hái giống hệt nhau |
+| `xuong/doi-ao.py` | áo ngả xám, ngả xanh → màu kem chuẩn, giữ nét mực |
 | `sang.py` | Chỉnh sáng, dịu màu, làm mịn tranh Anima, chạy một lần mỗi ảnh |
 | `xuong/` | Xưởng vẽ lại cả chương: ra hàng, thẻ soát, nhận kết quả, ráp, đặt bong bóng, in dấu giày, đồng hồ (`3b-anime-may-mac.md`) |
 | `ghep-sua.py` | Lấy một vùng từ bản máy Mac sửa ghép vào ảnh gốc, chỗ khác giữ nguyên |
@@ -181,6 +187,8 @@ RA=<thư mục thử> HF_HUB_OFFLINE=1 .may-ve/venv/bin/python tools/ve-anh/ve-m
 | `ve-het.sh` | Bản cũ của `ve-con-thieu.sh`, đừng dùng |
 
 Sửa `tao-prompt.mjs` hoặc `khoi.mjs` xong phải chạy thử `node tools/ve-anh/tao-prompt.mjs <chương> | head`: lỗi cú pháp làm hỏng cả lượt vẽ.
+
+**Vẽ lại một khung mà chỉ đổi một chỗ (Codex):** đổi tên ảnh cũ thành `out/KK.cu.png`, thêm vào khung đó trong `script.json` trường `"mau": ["chNN/out/KK.cu.png"]`, viết `action_en` là "the same picture as the reference scene picture, only … changes". Ảnh mẫu đứng đầu danh sách nên góc máy, nét mặt giữ nguyên. Xong thì xoá `mau` và ảnh cũ.
 
 ## Soát mỗi chương vừa vẽ (dính lỗi nào thì vẽ lại)
 

@@ -1,7 +1,7 @@
 {
  "n": 3,
  "title": "Giữ lửa",
- "hook": "Bác gác cổng vẫn ngồi đó, vẫn thở. Chỉ có cái bóng là không còn.",
+ "hook": "Bác gác cổng vẫn đứng đó, vẫn thở. Chỉ có cái bóng là không còn.",
  "panels": [
   {
    "id": "ch03-p01",
@@ -60,7 +60,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Còn ai lẻ cặp không? Tui nè! Tui nhẹ cân, dễ kéo theo!",
+     "text": "Ai còn lẻ cặp không? Ghép với tui nè! Tui đi lẹ lắm!",
      "x": 50.0,
      "y": 91.0
     }
@@ -130,7 +130,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Tụi nó sợ tôi. Tôi hay bắt lỗi.",
+     "text": "Tôi hay bắt lỗi. Tụi nó ngán.",
      "x": 50.0,
      "y": 90.0
     }
@@ -211,7 +211,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Nhanh lên. Mới trưa mà cậu lừ đừ vậy?",
+     "text": "Nhanh lên. Sao cậu lừ đừ vậy?",
      "x": 50.0,
      "y": 80.0,
      "off": true,
@@ -220,7 +220,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Trưa nào tui cũng vậy. Chiều mới tỉnh.",
+     "text": "Trưa nào tui cũng đuối vậy đó. Chiều mới tỉnh.",
      "x": 50.0,
      "y": 93.0
     }
@@ -247,9 +247,9 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trưa đứng bóng. Bóng ai cũng ngắn ngủn, võ bóng gần như vô dụng.",
+     "text": "Trưa đứng bóng. Bóng Hạc co lại, còn chút xíu dưới chân. Võ bóng gần như vô dụng.",
      "x": 50.0,
-     "y": 96.0
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -411,7 +411,7 @@
     {
      "who": "mun",
      "type": "shout",
-     "text": "Hạc! Cho tui mượn bóng! Tui đánh, cậu giữ nến!",
+     "text": "Hạc! Cho tui mượn bóng! Tui chặn tụi nó, cậu giữ nến!",
      "x": 50.0,
      "y": 93.0
     }
@@ -446,8 +446,8 @@
      "who": "hac",
      "type": "shout",
      "text": "Không!",
-     "x": 78.0,
-     "y": 60.0
+     "x": 84.0,
+     "y": 74.0
     },
     {
      "who": "hac",
@@ -480,8 +480,8 @@
     {
      "text": "VÙ...",
      "size": "L",
-     "x": 30.0,
-     "y": 16.0,
+     "x": 82.0,
+     "y": 13.0,
      "rotate": -8
     }
    ],
@@ -511,11 +511,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Mun giành lấy cây nến, che gió.",
+     "x": 50.0,
+     "y": 5.0
+    },
+    {
      "who": "mun",
      "type": "say",
-     "text": "Đưa nến đây. Tui che!",
+     "text": "Đưa đây. Tui che!",
      "x": 50.0,
-     "y": 12.0
+     "y": 17.0
     }
    ],
    "sfx": [],
@@ -576,17 +583,24 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [],
-   "action_en": "no humans, day, wide shot, warm late afternoon sunlight. A small old wooden temple with a curved tiled roof on a mountain top above a sea of white clouds, long stone stairs.",
+   "cast": [
+    {
+     "id": "mun",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1boy, 1girl, side by side, running together, from front, dynamic pose, cowboy shot, outdoors, bright sunlight, blue sky, speed lines, dust, detailed background. The dark round mouth of a rocky cave with green grass is right behind them. The boy on the left: {mun.nua}, open jacket flying in the wind, clenched teeth, sweat, holding a small shallow brown wooden dish with one short white candle with a small orange flame in front of his chest. The girl on the right: {hac.nua}, running close behind his shoulder, open mouth, looking back at the cave.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Ra tới nắng, bóng hoang thôi đuổi. Tới đền, cây nến chỉ còn một mẩu.",
+     "text": "Hai đứa chạy ra tới nắng. Bóng hoang thôi đuổi, lửa vẫn còn cháy.",
      "x": 50.0,
-     "y": 96.0
+     "y": 3.0
     }
    ],
    "sfx": [],
@@ -605,24 +619,29 @@
    "shot": "",
    "cast": [
     {
-     "id": "mun",
+     "id": "truong",
      "version": "default",
      "position": "fg",
      "expression": ""
     }
    ],
-   "action_en": "hands focus, close-up, late afternoon, warm sunlight, blurry stone stairs background. Two hands of a young boy in dusty red sleeves hold one thin flat round brown wooden saucer by its edge, seen from the side, on the saucer stands one very short stub of a melted white candle with wax drips and one tiny flame, clean fair skin, clean simple shading.",
+   "action_en": "1boy, solo, mature male, upper body, from front, late afternoon, golden sky, mountain top, an old small wooden shrine with a curved tiled roof right behind him, stone steps, detailed background. The older man: {truong.nua}, small satisfied smile, nodding, one hand holding a tall wooden staff, the other hand holding up one small round dark wooden dish with one short lit white candle with a small flame.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Tới đền trên đỉnh.",
+     "x": 50.0,
+     "y": 3.0
+    },
+    {
      "who": "truong",
      "type": "say",
-     "text": "Mấy cặp kia tắt hết. Còn mỗi đốm lửa này. Hai đứa đậu.",
+     "text": "Mấy cặp kia tắt hết rồi. Còn mỗi cây này cháy. Hai đứa đậu.",
      "x": 50.0,
-     "y": 7.0,
-     "off": true,
-     "ten": "Trưởng làng"
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -655,8 +674,8 @@
      "who": "mun",
      "type": "shout",
      "text": "ĐẬU RỒI!",
-     "x": 24.0,
-     "y": 88.0
+     "x": 20.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -688,7 +707,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Phỏng thì phải đỏ chứ. Sao tay cậu đen như than?",
+     "text": "Lửa táp thì phải đỏ chứ. Sao tay cậu đen như than?",
      "x": 50.0,
      "y": 82.0,
      "off": true,
@@ -735,7 +754,7 @@
      "type": "say",
      "text": "Hôm nay tôi không bắt được lỗi nào của cậu.",
      "x": 50.0,
-     "y": 74.0
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -754,31 +773,38 @@
    "shot": "",
    "cast": [
     {
-     "id": "mun",
+     "id": "du",
      "version": "default",
      "position": "fg",
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, from front, upper body, dusk, purple sky, bright face, detailed background. The boy: {mun.nua}, big happy grin with closed eyes, one bare fist raised high in the air, bare wrists, green bushes behind him.",
+   "action_en": "1boy, solo, from front, upper body, dusk, purple and orange sky, bright face, green bushes behind him, detailed background. The man: {du.nua}, short stubble beard on his chin, holding one open {@du} over his own shoulder with one hand, gentle half smile, kind eyes looking at the viewer.",
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Chiều đó, Mun chạy đi khoe thầy Dù.",
+     "x": 50.0,
+     "y": 2.5
+    },
     {
      "who": "mun",
      "type": "say",
      "text": "Thầy ơi, lúc cả làng gọi tên, con đứng đâu cho oai?",
      "x": 50.0,
-     "y": 77.0
+     "y": 10.0,
+     "off": true,
+     "ten": "Mun"
     },
     {
      "who": "du",
      "type": "say",
      "text": "Đâu cũng được. Miễn đứng cho thẳng.",
      "x": 50.0,
-     "y": 92.0,
-     "off": true,
-     "ten": "Thầy Dù"
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -805,16 +831,16 @@
      "type": "say",
      "text": "Bác Tư! Con đậu rồi nè!",
      "x": 50.0,
-     "y": 8.0,
+     "y": 9.0,
      "off": true,
      "ten": "Mun"
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Bác Tư gác cổng, sáng nào cũng dúi cho Mun củ khoai.",
+     "text": "Trời tối, Mun ghé khoe bác Tư gác cổng. Ngày nào hai bác cháu cũng gặp nhau.",
      "x": 50.0,
-     "y": 96.0
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -832,7 +858,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, solo, portrait, upper body, dusk, dark blue background, soft even light on face. A chubby old gate guard, 60 years old, round face, neat grey mustache, round belly, dark brown closed linen robe with a high collar, wide straw hat, puzzled empty look, dull grey eyes without highlights, mouth slightly open.",
+   "action_en": "1boy, solo, cowboy shot, from front, standing, night, dark wooden village gate behind him, dark blue sky, soft warm lantern light on his whole face. A chubby old gate guard, 60 years old, round face, neat grey mustache, round belly, dark brown closed linen robe with a high collar, wide straw hat, puzzled empty look, dull grey eyes without highlights, mouth slightly open.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -841,7 +867,7 @@
      "type": "say",
      "text": "…Cậu là ai?",
      "x": 50.0,
-     "y": 93.0
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -866,9 +892,9 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cái ghế có bóng. Dưới chân Bác Tư thì trống trơn.",
-     "x": 50.0,
-     "y": 97.0
+     "text": "Bác Tư đứng dậy. Cái ghế có bóng. Bác thì không.",
+     "x": 40.0,
+     "y": 6.0
     }
    ],
    "sfx": [],

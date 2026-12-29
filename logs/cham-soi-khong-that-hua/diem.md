@@ -16,3 +16,10 @@ Người đọc lạ (Sonnet, bản đầu): Dễ hiểu 8–9,5, Thoại 8,5–
 
 Vòng 5 theo chương (Logic / Dễ hiểu / Câu kết): 1: 8,6/8,8/9,0 · 2: 8,4/8,2/8,2 · 3: 8,4/8,6/8,5 · 4: 8,3/8,6/8,4 · 5: 7,7/8,4/8,1 · 6: 8,5/8,7/9,0 · 7: 8,3/8,3/8,2 · 8: 8,0/8,0/8,8 · 9: 7,6/7,7/8,9 · 10: 8,2/8,3/8,9
 Chương 5 và 9 còn dưới 8, là hai chương được vá nhiều nhất sau vòng này. Khi có tranh phải chấm lại trước khi đăng.
+
+## Đọc thử bản có tranh (người đọc lạ, chỉ xem ảnh màn hình điện thoại)
+
+| Chương | Vòng | Dễ hiểu | Thoại | Tranh | Muốn đọc tiếp |
+|---|---|---|---|---|---|
+| 1 | 1 | 6,5 | 8 | 7 | 8 |
+| 1 | 2 | 8 | 8,5 | 7 | 8,5 |

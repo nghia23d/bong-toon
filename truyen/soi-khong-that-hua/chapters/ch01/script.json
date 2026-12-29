@@ -1,7 +1,7 @@
 {
  "n": 1,
  "title": "Một rưỡi",
- "hook": "Con sói duy nhất trong núi thất hứa. Rưỡi gọi ông là cha.",
+ "hook": "Cả núi chỉ có một con sói, mà nó đã thất hứa. Đó là cha của Rưỡi.",
  "panels": [
   {
    "id": "ch01-p01",
@@ -18,8 +18,8 @@
      "who": "",
      "type": "narr",
      "text": "Trấn Chân Đèo. Còn mười hai ngày nữa là đông chí, đêm dài nhất trong năm.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 5.0
     }
    ],
    "sfx": [],
@@ -27,7 +27,8 @@
    "reuse": null,
    "image": "01",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p02",
@@ -51,15 +52,15 @@
      "who": "mo",
      "type": "shout",
      "text": "Bùa đuổi yêu đây! Dán một tấm, yêu chạy ba làng!",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 78.0
     },
     {
      "who": "",
      "type": "narr",
      "text": "Mơ — 17 tuổi, bán bùa",
-     "x": 50,
-     "y": 98
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -67,7 +68,8 @@
    "reuse": null,
    "image": "02",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p03",
@@ -90,17 +92,18 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Thiệt không đó con?",
-     "x": 50,
-     "y": 8,
-     "off": true
+     "text": "Bùa thiệt không đó con?",
+     "x": 50.0,
+     "y": 80.0,
+     "off": true,
+     "ten": "Bà khách"
     },
     {
      "who": "mo",
      "type": "say",
      "text": "Con mà nói dối thì cho con té liền tại chỗ!",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -108,7 +111,8 @@
    "reuse": null,
    "image": "03",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p04",
@@ -124,7 +128,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, sitting on the ground, full body, day, old mountain village street with low wooden log houses and snowy roofs background. The girl: {mo.ca}, sitting in the snow after slipping, legs forward, paper charms falling around her, sweatdrop, awkward smile.",
+   "action_en": "1girl, solo, sitting on the ground, full body, day, old mountain village street with low wooden log houses and snowy roofs background. The girl: {mo.ca}, buttoned coat, fell on the snow, sitting sideways, one hand rubbing her lower back, wincing, one eye closed, embarrassed awkward grin, sweatdrop, motion lines, yellow paper slips flying in the air.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -132,16 +136,16 @@
      "who": "mo",
      "type": "say",
      "text": "…Đường trơn. Tại đường trơn.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [
     {
      "text": "BỊCH",
      "size": "M",
-     "x": 74,
-     "y": 60,
+     "x": 82.0,
+     "y": 58.0,
      "rotate": -8
     }
    ],
@@ -149,7 +153,8 @@
    "reuse": null,
    "image": "04",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p05",
@@ -163,11 +168,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Cùng lúc đó, ở cổng trấn.",
+     "x": 50.0,
+     "y": 5.0
+    },
+    {
      "who": "dan",
      "type": "say",
      "text": "Thùng này của ai? Trong đó có gì?",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -175,7 +187,8 @@
    "reuse": null,
    "image": "05",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p06",
@@ -199,8 +212,8 @@
      "who": "ruoi",
      "type": "say",
      "text": "Có heo.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -208,7 +221,8 @@
    "reuse": null,
    "image": "06",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p07",
@@ -229,19 +243,27 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Chú gác cổng cạy nắp thùng.",
+     "x": 50.0,
+     "y": 4.0
+    },
+    {
      "who": "dan",
      "type": "say",
      "text": "Heo mà biết nói?!",
-     "x": 50,
-     "y": 8,
-     "off": true
+     "x": 50.0,
+     "y": 82.0,
+     "off": true,
+     "ten": "Chú gác cổng"
     },
     {
      "who": "ruoi",
      "type": "say",
      "text": "Có heo thiệt. Có tui nữa, tại chú chưa hỏi tới.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -249,7 +271,8 @@
    "reuse": null,
    "image": "07",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p08",
@@ -266,15 +289,15 @@
      "who": "dan",
      "type": "shout",
      "text": "Tai sói! Yêu xuống núi!",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 5.0
     },
     {
      "who": "dan",
      "type": "shout",
      "text": "Bắt nó lại!",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -282,7 +305,8 @@
    "reuse": null,
    "image": "08",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p09",
@@ -305,16 +329,16 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Nửa thôi. Một người, cộng thêm nửa con sói.",
-     "x": 50,
-     "y": 8
+     "text": "Sói có một nửa thôi mà!",
+     "x": 50.0,
+     "y": 80.0
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Vị chi là rưỡi. Cứ kêu tui là Rưỡi.",
-     "x": 50,
-     "y": 88
+     "text": "Một người, thêm nửa con sói. Kêu tui là Rưỡi.",
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -322,7 +346,8 @@
    "reuse": null,
    "image": "09",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p10",
@@ -338,23 +363,23 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, sitting cross-legged, full body, night, dark blue sky, old mountain village square with low wooden log houses background, red paper lanterns. The boy: {ruoi.ca}, sitting inside an iron bar cage, black iron bars in front of him, bored, cheek resting on his fist, snow on his ears.",
+   "action_en": "1boy, solo, sitting cross-legged, full body, night, dark blue sky, old mountain village square with low wooden log houses background, red paper lanterns. The boy: {ruoi.ca}, locked inside a cage, black vertical iron bars in the foreground between him and the viewer, behind iron bars, bored, cheek resting on his fist, snow on his ears.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "",
      "type": "narr",
-     "text": "Tối đó, Rưỡi được xếp chỗ ngủ.",
-     "x": 50,
-     "y": 2
+     "text": "Tối đó, Rưỡi bị nhốt giữa sân trấn.",
+     "x": 50.0,
+     "y": 3.0
     },
     {
      "who": "ruoi",
      "type": "say",
      "text": "Có ai có cơm không?",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 95.0
     }
    ],
    "sfx": [],
@@ -362,7 +387,8 @@
    "reuse": null,
    "image": "10",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p11",
@@ -386,15 +412,15 @@
      "who": "mo",
      "type": "say",
      "text": "Ê, sói thiệt hả? Đứng kế tao một buổi, bùa bán gấp đôi.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 79.0
     },
     {
      "who": "ruoi",
      "type": "say",
      "text": "Có cơm không?",
-     "x": 50,
-     "y": 92,
+     "x": 50.0,
+     "y": 93.0,
      "off": true,
      "ten": "Rưỡi"
     }
@@ -404,7 +430,8 @@
    "reuse": null,
    "image": "11",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p12",
@@ -428,8 +455,8 @@
      "who": "mo",
      "type": "say",
      "text": "Mày xuống đây làm gì?",
-     "x": 50,
-     "y": 8,
+     "x": 50.0,
+     "y": 80.0,
      "off": true,
      "ten": "Mơ"
     },
@@ -437,8 +464,8 @@
      "who": "ruoi",
      "type": "say",
      "text": "Kiếm cha. Kiếm ra thì đấm ổng một cái.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -446,7 +473,8 @@
    "reuse": null,
    "image": "12",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p13",
@@ -455,7 +483,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, dynamic, night, dark blue sky, from below. {@heo} smashes through a tall wooden town gate, splinters and snow explode, steam from its mouth.",
+   "action_en": "no humans, dynamic, night, dark blue sky, from below. One giant white shaggy wild boar with a pig snout, short curved ivory tusks and small red angry eyes bursts through a broken tall wooden town gate, wooden splinters and snow explode, steam from its nose, roaring.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -463,8 +491,8 @@
     {
      "text": "RẦM!!",
      "size": "XL",
-     "x": 50,
-     "y": 16,
+     "x": 50.0,
+     "y": 82.0,
      "rotate": -6
     }
    ],
@@ -472,7 +500,8 @@
    "reuse": null,
    "image": "13",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p14",
@@ -481,7 +510,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "crowd, multiple boys, multiple girls, running, from front, night, dark background, snowy street, red paper lanterns. Townspeople run toward the viewer in panic, screaming: a big man with a black beard and a brown fur coat, an old woman with grey hair and a wool shawl, a young woman with a red headscarf and a cream coat, light peach skin.",
+   "action_en": "crowd, multiple boys, multiple girls, running, from front, night, dark background, snowy street, red paper lanterns. Three terrified townspeople run toward the viewer, all of them screaming with wide open mouths, wide eyes, scared: a big man with a black beard and a brown fur coat, an old man with a tall fur hat, a young woman with a red headscarf and a cream coat, fair light skin.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -489,8 +518,8 @@
      "who": "dan",
      "type": "shout",
      "text": "Heo tuyết! Chạy!",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -498,7 +527,8 @@
    "reuse": null,
    "image": "14",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p15",
@@ -512,11 +542,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Mơ liều mạng dán một tấm bùa lên mũi nó.",
+     "x": 50.0,
+     "y": 5.0
+    },
+    {
      "who": "mo",
      "type": "say",
      "text": "…Chắc dán ngược.",
-     "x": 50,
-     "y": 92,
+     "x": 50.0,
+     "y": 92.0,
      "off": true,
      "ten": "Mơ"
     }
@@ -526,7 +563,8 @@
    "reuse": null,
    "image": "15",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p16",
@@ -535,7 +573,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "3 children, sitting, huddled together, from front, night, dark wooden wall background, one broken plank. Two small girls and one small boy, light peach skin, quilted cotton coats in cream, brown and dull red, wool scarves, brown cloth boots, hugging each other, scared, tears in their eyes.",
+   "action_en": "3 children, sitting, huddled together, from front, night, dark wooden wall background, one broken plank. One small girl with black twin braids and a red coat, one small boy with short brown hair and a blue coat, one toddler with a fur hat, fair light skin, brown cloth boots, hugging each other, scared, tears in their eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -543,8 +581,8 @@
      "who": "tre",
      "type": "shout",
      "text": "Mẹ ơi!",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 9.0
     }
    ],
    "sfx": [],
@@ -552,7 +590,8 @@
    "reuse": null,
    "image": "16",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p17",
@@ -575,25 +614,25 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Mở cửa!",
-     "x": 50,
-     "y": 8
+     "text": "Mở cửa! Tao ra chặn nó!",
+     "x": 50.0,
+     "y": 72.0
     },
     {
      "who": "mo",
      "type": "say",
      "text": "Mày đánh lại nó hả?",
-     "x": 50,
-     "y": 80,
+     "x": 50.0,
+     "y": 83.0,
      "off": true,
      "ten": "Mơ"
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Không. Nhưng tao đứng chặn được.",
-     "x": 50,
-     "y": 95
+     "text": "Không. Nhưng tao đứng chắn được.",
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -601,7 +640,8 @@
    "reuse": null,
    "image": "17",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p18",
@@ -617,24 +657,31 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, close-up, night, dark blue sky, blurry iron bars background. The girl: {mo.nua}, biting her lip, sweating, pushing a hairpin into an old iron padlock with both hands.",
+   "action_en": "1girl, solo, close-up, night, dark blue sky, blurry iron bars background. The girl: {mo.nua}, biting her lip, sweating, both hands on a big old iron padlock that hangs on black vertical iron bars in the foreground between her and the viewer, pushing a hairpin into it.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Đứng ngoài song sắt, Mơ cạy ổ khoá.",
+     "x": 50.0,
+     "y": 4.0
+    },
+    {
      "who": "mo",
      "type": "say",
      "text": "Trời ơi, tao khùng rồi mới mở cho mày!",
-     "x": 50,
-     "y": 8
+     "x": 40.0,
+     "y": 60.0
     }
    ],
    "sfx": [
     {
      "text": "CÁCH",
      "size": "M",
-     "x": 74,
-     "y": 30,
+     "x": 78.0,
+     "y": 74.0,
      "rotate": -8
     }
    ],
@@ -642,7 +689,8 @@
    "reuse": null,
    "image": "18",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p19",
@@ -658,16 +706,24 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, from behind, facing away, back turned to the viewer, full body, wide shot, night, dark blue sky, snowy street. The boy: {ruoi.ca}, standing in the snow with legs wide and arms spread, seen from behind. In front of him one giant white shaggy wild boar with a pig snout and huge ice tusks charges toward him.",
+   "action_en": "1boy, solo, from behind, facing away, back turned to the viewer, full body, wide shot, night, dark blue sky, snowy street. The boy: {ruoi.ca}, standing in the snow with legs wide and both arms spread wide to block the way, seen from behind. In front of him one giant white shaggy wild boar with a pig snout, short curved ivory tusks and small red angry eyes runs toward him, snow explosion, speed lines.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Rưỡi nhảy ra, đứng chắn trước con heo.",
+     "x": 50.0,
+     "y": 5.0
+    }
+   ],
    "sfx": [
     {
      "text": "PHỊCH",
      "size": "L",
-     "x": 72,
-     "y": 70,
+     "x": 28.0,
+     "y": 91.0,
      "rotate": -8
     }
    ],
@@ -675,7 +731,8 @@
    "reuse": null,
    "image": "19",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p20",
@@ -698,16 +755,16 @@
     {
      "who": "ruoi",
      "type": "yell",
-     "text": "TAO KHÔNG LÙI MỘT BƯỚC!",
-     "x": 50,
-     "y": 8
+     "text": "TAO HỨA KHÔNG LÙI MỘT BƯỚC!",
+     "x": 50.0,
+     "y": 81.0
     },
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Tới sáng! Có ai nghe không?!",
-     "x": 50,
-     "y": 88
+     "text": "Tới sáng luôn! Ai nghe thì đáp một tiếng đi!",
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -715,7 +772,8 @@
    "reuse": null,
    "image": "20",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p21",
@@ -739,8 +797,8 @@
      "who": "mo",
      "type": "say",
      "text": "Ờ… nghe rồi?",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -748,7 +806,8 @@
    "reuse": null,
    "image": "21",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p22",
@@ -771,9 +830,9 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Loài yêu mà hứa, có người đáp “nghe rồi”, thì lời hứa có sức.",
-     "x": 50,
-     "y": 2
+     "text": "Yêu hứa mà có người đáp “nghe rồi”, lời hứa sẽ cho nó sức mạnh.",
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -781,7 +840,8 @@
    "reuse": null,
    "image": "22",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p23",
@@ -805,8 +865,8 @@
     {
      "text": "ẦMMM",
      "size": "XL",
-     "x": 50,
-     "y": 12,
+     "x": 26.0,
+     "y": 91.0,
      "rotate": -6
     }
    ],
@@ -814,7 +874,8 @@
    "reuse": null,
    "image": "23",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p24",
@@ -830,7 +891,7 @@
      "expression": ""
     }
    ],
-   "action_en": "feet focus, close-up, head out of frame, night, dark background, snow. Two brown fur boots wrapped with rope and dark indigo trousers stand firm in deep snow, cracked ice around them, pale blue glow under the soles.",
+   "action_en": "feet focus, close-up, head out of frame, night, dark background, snow. Two dark brown leather boots with thick fur cuffs and rope laces wrapped around them, dark indigo trousers, stand firm in deep snow, cracked ice around them, pale blue glow under the soles.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -838,8 +899,8 @@
      "who": "",
      "type": "narr",
      "text": "Không lùi một bước.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 5.0
     }
    ],
    "sfx": [],
@@ -847,7 +908,8 @@
    "reuse": null,
    "image": "24",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p25",
@@ -856,7 +918,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, full body, night, dark blue sky, snowy street. One giant white shaggy snow boar with huge curved ice tusks sits on its bottom like a dog, dizzy, big round scared eyes, ears down.",
+   "action_en": "no humans, full body, night, dark blue sky, snowy street. One giant white shaggy wild boar with a pink pig snout, short curved ivory tusks and small red eyes sits in the snow like a dog, exhausted, scared, trembling, ears down, sweatdrops, steam from its nose.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -864,8 +926,8 @@
      "who": "ruoi",
      "type": "say",
      "text": "Mày chạy cái gì mà dữ vậy?",
-     "x": 50,
-     "y": 8,
+     "x": 50.0,
+     "y": 5.0,
      "off": true,
      "ten": "Rưỡi"
     }
@@ -875,7 +937,8 @@
    "reuse": null,
    "image": "25",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p26",
@@ -891,7 +954,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, night, dark blue sky, snowy mountain ridge far behind. The boy: {ruoi.nua}, one hand resting on the round pink snout of a giant white shaggy wild boar with ice tusks beside him, looking away toward the mountains, serious.",
+   "action_en": "1boy, solo, upper body, night, dark blue sky, snowy mountain ridge far behind. The boy: {ruoi.nua}, one hand resting on the pink snout of a giant white shaggy wild boar with ice tusks and small red eyes beside him, looking away toward the mountains, serious.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -899,15 +962,15 @@
      "who": "ruoi",
      "type": "say",
      "text": "Nó không phá. Nó chạy trốn.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 87.0
     },
     {
      "who": "ruoi",
      "type": "say",
      "text": "Trên núi có cái gì đó.",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 95.0
     }
    ],
    "sfx": [],
@@ -915,7 +978,8 @@
    "reuse": null,
    "image": "26",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p27",
@@ -937,7 +1001,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, 1boy, upper body, night, old mountain village street with low wooden log houses and snowy roofs background, red paper lanterns. The girl: {mo.nua}, pulling the boy's sleeve with both hands, puzzled. The boy: {ruoi.nua}, thick white fur cape on his shoulders, standing stiff like a statue with arms straight down, sweatdrop.",
+   "action_en": "1girl, 1boy, upper body, night, old mountain village street with low wooden log houses and snowy roofs background, red paper lanterns. The girl: {mo.nua}, buttoned coat with a small round collar, pulling the boy's sleeve with both hands, puzzled. The boy: {ruoi.nua}, thick white fur cape on his shoulders, standing stiff like a statue with arms straight down, sweatdrop.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -945,15 +1009,15 @@
      "who": "mo",
      "type": "say",
      "text": "Xong rồi. Vô nhà đi.",
-     "x": 50,
-     "y": 8
+     "x": 32.0,
+     "y": 82.0
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Vô không được. Tao nói tới sáng lận.",
-     "x": 50,
-     "y": 88
+     "text": "Không vô được. Tao lỡ hứa đứng tới sáng rồi.",
+     "x": 66.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -961,7 +1025,8 @@
    "reuse": null,
    "image": "27",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p28",
@@ -977,7 +1042,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, upper body, night, blurry crowd and red paper lanterns background. The girl: {mo.nua}, very fair bright skin, huge greedy toothy smile, sparkling eyes, holding up a small round flat bronze gong in one hand and a wooden stick in the other hand. Far behind her in the crowd stands one tall slim man in a plain white robe with long copper red hair.",
+   "action_en": "1girl, solo, upper body, night, blurry crowd and red paper lanterns background. The girl: {mo.nua}, buttoned coat with a small round collar, very fair bright skin, huge greedy toothy smile, sparkling eyes, hitting a big round golden brass gong hanging on a red rope with a wooden mallet. Far behind her in the crowd stands one tall slim man in a plain white robe with long copper red hair.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -985,16 +1050,16 @@
      "who": "mo",
      "type": "shout",
      "text": "Coi sói đứng đây! Hai đồng một lượt!",
-     "x": 50,
-     "y": 8
+     "x": 64.0,
+     "y": 92.0
     }
    ],
    "sfx": [
     {
      "text": "KENG",
      "size": "L",
-     "x": 74,
-     "y": 66,
+     "x": 25.0,
+     "y": 61.0,
      "rotate": -8
     }
    ],
@@ -1002,7 +1067,8 @@
    "reuse": null,
    "image": "28",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p29",
@@ -1018,7 +1084,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, full body, from front, night, dark blue sky, heavy snow. The boy: {ruoi.ca}, standing stiff with arms at his sides, thick snow on his head and shoulders, knees pressed together, embarrassed red face, sweatdrop.",
+   "action_en": "1boy, solo, full body, from front, night, dark blue sky, heavy snow, old mountain village street with low wooden log houses and red paper lanterns background. The boy: {ruoi.ca}, standing stiff with arms at his sides, thick snow on his head and shoulders, knees pressed together, embarrassed red face, sweatdrop.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1026,8 +1092,8 @@
      "who": "ruoi",
      "type": "say",
      "text": "Mơ… tao mắc tè.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 95.0
     }
    ],
    "sfx": [],
@@ -1035,7 +1101,8 @@
    "reuse": null,
    "image": "29",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p30",
@@ -1044,7 +1111,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, solo, upper body, dawn, soft pink light, old mountain village street with low wooden log houses and snowy roofs background. A stout town guard, 50 years old, light peach skin, grey mustache, thick brown winter coat, fur hat, holding out a steaming bowl of porridge with both hands, embarrassed kind face.",
+   "action_en": "1boy, solo, upper body, dawn, soft pink light, old mountain village street with low wooden log houses and snowy roofs background. A stout town guard, 50 years old, light peach skin, grey mustache, thick brown winter coat, fur hat, holding out a steaming white bowl of porridge with both hands, embarrassed kind smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1052,15 +1119,24 @@
      "who": "dan",
      "type": "say",
      "text": "Ăn đi cậu. Hôm qua tui… xin lỗi.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 4.0
     },
     {
      "who": "dan",
      "type": "say",
-     "text": "Mà cậu kiếm cha hả? Ông ấy là ai?",
-     "x": 50,
-     "y": 88
+     "text": "Con Mơ nói cậu kiếm cha. Cha cậu là ai?",
+     "x": 50.0,
+     "y": 87.0
+    },
+    {
+     "who": "ruoi",
+     "type": "say",
+     "text": "Chỉ biết ổng là sói, sống trên núi này.",
+     "x": 50.0,
+     "y": 95.5,
+     "off": true,
+     "ten": "Rưỡi"
     }
    ],
    "sfx": [],
@@ -1068,7 +1144,8 @@
    "reuse": null,
    "image": "30",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p31",
@@ -1077,32 +1154,23 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, solo, close-up, dawn, blurry old mountain village street with low wooden log houses and snowy roofs background. A stout town guard, 50 years old, light peach skin, grey mustache, fur hat, the smile is gone, looking up into the distance, uneasy.",
+   "action_en": "1boy, solo, upper body, from front, dawn, blurry old mountain village street with low wooden log houses and snowy roofs background. A stout town guard, 50 years old, light peach skin, grey mustache, thick brown winter coat, fur hat, worried, looking up, one arm raised, pointing up with one finger.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
-     "who": "ruoi",
-     "type": "say",
-     "text": "Chỉ biết ổng là sói, sống trên núi này.",
-     "x": 50,
-     "y": 6,
-     "off": true,
-     "ten": "Rưỡi"
-    },
-    {
      "who": "dan",
      "type": "say",
      "text": "Trên núi này chỉ có một con sói thôi.",
-     "x": 50,
-     "y": 20
+     "x": 50.0,
+     "y": 84.0
     },
     {
      "who": "dan",
      "type": "say",
      "text": "Kia kìa.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 95.0
     }
    ],
    "sfx": [],
@@ -1110,7 +1178,8 @@
    "reuse": null,
    "image": "31",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p32",
@@ -1127,8 +1196,8 @@
      "who": "",
      "type": "narr",
      "text": "Hòn Sói trên Đèo Câm. Mười bảy năm rồi vẫn đứng đó.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -1136,7 +1205,8 @@
    "reuse": null,
    "image": "32",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p33",
@@ -1145,23 +1215,30 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, solo, close-up, dawn, blurry old mountain village street with low wooden log houses and snowy roofs background. A thin old townsman, 70 years old, light peach wrinkled skin, white beard, thick grey winter coat, shaking his head, sad cold eyes.",
+   "action_en": "1boy, solo, upper body, from front, dawn, blurry old mountain village street with low wooden log houses and snowy roofs background. A thin old man, simple anime face, fair light skin, small narrow eyes, few lines, long white beard, white hair, grey fur hat, thick grey winter coat, head tilted down, sad cold eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Một ông lão bước tới.",
+     "x": 50.0,
+     "y": 5.0
+    },
+    {
      "who": "dan",
      "type": "say",
      "text": "Nó hứa giữ đèo. Vậy mà đêm đó thần Đông vẫn thổi tới, đóng băng nửa trấn.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 80.0
     },
     {
      "who": "dan",
      "type": "say",
      "text": "Sáng ra nó đứng trên kia, hoá đá. Yêu thất hứa thì vậy.",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -1169,7 +1246,8 @@
    "reuse": null,
    "image": "33",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p34",
@@ -1194,7 +1272,8 @@
    "reuse": null,
    "image": "34",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p35",
@@ -1218,16 +1297,17 @@
      "who": "ruoi",
      "type": "say",
      "text": "Đường nào lên đó?",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 80.0
     },
     {
      "who": "dan",
      "type": "say",
      "text": "Cậu lên làm gì? Đá thì biết gì nữa đâu.",
-     "x": 50,
-     "y": 88,
-     "off": true
+     "x": 50.0,
+     "y": 93.0,
+     "off": true,
+     "ten": "Ông lão"
     }
    ],
    "sfx": [],
@@ -1235,7 +1315,8 @@
    "reuse": null,
    "image": "35",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch01-p36",
@@ -1259,8 +1340,8 @@
      "who": "ruoi",
      "type": "say",
      "text": "Đấm ổng một cái.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 91.0
     }
    ],
    "sfx": [],
@@ -1268,7 +1349,8 @@
    "reuse": null,
    "image": "36",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   }
  ]
 }

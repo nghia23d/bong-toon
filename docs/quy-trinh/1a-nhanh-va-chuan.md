@@ -78,6 +78,10 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Nhân vật buộc tội ai thì đưa bằng chứng trước, buộc tội sau. Người đọc phải thấy lá thư, cái đồng hồ rồi mới nghe câu "ông nói dối".
 - Luật thế giới dùng ở cao trào (tù và kêu, người đẩy bánh xe, biển mới cạn) thì nói gọn một câu ngay trước lúc dùng, dù chương trước đã kể.
 - Lời dẫn đừng hẹp hơn tranh. Câu "khăn vừa đủ quấn cổ" làm mười khung sau thành sai.
+- Mẹo về giờ giấc, máy móc: nói **ai tưởng gì, rồi chuyện gì xảy ra**, đừng nói phép tính. Ngày Mai Có Án chương 9 kẹt 6,5 bốn vòng với "vặn trễ lại bốn phút"; lên 8 khi đổi thành "Ông tưởng bốn phút nữa tàu mới tới, thì nó tới rồi".
+- Hỏi trước, đáp sau, tính cả khi cuộn: bóng thoại câu hỏi phải nằm cao hơn câu trả lời.
+- Người nói không có trong khung hay quay lưng thì thêm `ten` cho bóng thoại (nhãn tên đỏ). Đoạn nhớ lại mở bằng một câu dẫn: "Năm năm trước, con Yên hỏi ông."
+- Truyện xong thì xoá `ra`, đặt `status` là "Trọn bộ" **trước** khi đọc thử chương cuối: trang cuối lấy chữ theo hai trường này.
 
 **Tranh**
 - Mỗi khung người đọc chỉ nhìn một hai giây: hành động phải đọc được từ xa. Cắt khăn mà chỉ thấy bàn tay thì không ai hiểu.
@@ -94,7 +98,16 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Vẽ hạt đầu cho **cả chương** rồi mới chọn khung cần vẽ thêm. Xếp sẵn hai hạt cho mọi khung là phí: chương 14 chỉ 7 trong 29 khung cần vẽ lại.
 - Tranh đẹp mà thiếu điều lời dẫn nói thì cắt khung, sửa lời cho khớp. Nhanh hơn vẽ lại và người đọc không thấy thiếu.
 - Trước khi nhờ klein đổi mặt ai, mở ảnh người đó trong chương gần nhất. Nhớ nhầm Út Lượm là con gái thì mất một lượt sửa.
+- Cảnh rượt, cảnh thoát: vẽ đúng khoảnh khắc va chạm hay lao ra. Hai khung "trước" và "sau" với một câu dẫn ở giữa thì người đọc báo thiếu cảnh.
+- Chi tiết chốt chương (cái bóng, vết đen, món trong túi) phải thấy được mà không cần đọc chữ. Bóng ghế mờ thì vẽ đè cho đậm và dài ra; điện thoại trong túi phải ló ra đủ để nhận ra là điện thoại.
+- Khung cận tay, cận đồ vật: đếm tay. Khung rót trà từng có ba cánh tay.
+- Mỗi người có một bên cố định cho kẹp tóc, nốt ruồi, tóc bím. Sai bên thì lật ngang cả khung, khỏi vẽ lại (nhớ đổi `x` của bóng thoại).
+- Vũ khí, đồ nghề lạ (lưỡi hái, đèn, lá cờ) mà máy vẽ mỗi khung một kiểu thì vẽ **một món chuẩn** bằng `net.py`, rồi dán lại món đó bằng `manh()` cho mọi khung có nó.
+- Hai khung liền nhau mà đồ vật đổi tay hay đổi chỗ thì thêm một câu dẫn ngắn: "Mun giật cây nến, lấy tay che gió." Thiếu câu này là bị báo "nhảy cảnh".
+- Chạy thì phải ra chạy: nghiêng người, vạch tốc độ, lửa hay tóc tạt về sau. Đứng thẳng chỉnh tề thì người đọc bảo là đi bộ.
 - Bóng thoại của ai thì người đó phải có mặt và đứng gần bóng. Khung đông người, người đang cười dưới bóng sẽ bị hiểu là người nói (14:25).
+
+- Một việc lạ chỉ giải thích **một lần**, ở đúng một khung. Vừa có lời dẫn vừa có lời nhân vật giải thích cùng một chuyện bằng hai cách nói thì người đọc tưởng là hai chuyện.
 
 **Chấm**
 - Tự soát trước: soát mạch, gom nhân vật, bảng mặt, dò bóng thoại. Người chấm chỉ nên gặp lỗi về cảm xúc và mạch truyện.
