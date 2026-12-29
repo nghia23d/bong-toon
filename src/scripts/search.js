@@ -45,6 +45,7 @@ if (kp) {
   // đọc trạng thái từ địa chỉ (link từ trang chủ: ?the-loai=Hành động, ?q=…)
   const u = new URLSearchParams(location.search);
   for (const [k, p] of Object.entries(P)) if (u.get(p)) st[k] = u.get(p);
+  if (st.genre && !chips.some((b) => b.dataset.genre === st.genre)) { st.q ||= st.genre; st.genre = ''; } // nhãn cũ đã gộp (link cũ ?the-loai=Trinh thám): tìm bằng chữ
   const SORT = {
     moi: (a, b) => (b.dataset.updated || '').localeCompare(a.dataset.updated || ''),
     ten: (a, b) => a.dataset.title.localeCompare(b.dataset.title, 'vi'),

@@ -44,6 +44,6 @@ const FONT = { serif: '"Noto Serif","Source Serif 4",Georgia,"Times New Roman",s
 export const storyStyle = (s) => [/^#[0-9a-f]{6}$/i.test(s.accent || '') ? `--story:${s.accent}` : '', /^#[0-9a-f]{6}$/i.test(s.khe || '') ? `--khe:${s.khe}` : '', FONT[s.font] ? `--story-font:${FONT[s.font]}` : ''].filter(Boolean).join(';') || undefined;
 // Dữ liệu gọn cho JS phía trình duyệt: tủ truyện, đọc tiếp, ô tìm kiếm (/tim.json)
 export const brief = (s) => ({ slug: s.slug, title: s.title, tagline: s.tagline, cover: s.coverSm, url: storyUrl(s.slug), total: s.chapters.length, chaps: s.chapters.map((c) => ({ n: c.n, title: c.title, url: chapUrl(s.slug, c.n) })) });
-// Chữ để tìm: tên, tác giả, thể loại, xuất xứ, tên nhân vật (app gỡ dấu khi so)
+// Chữ để tìm: tên, tác giả, thể loại, từ khóa (tuKhoa: nhãn nhỏ như trinh thám, võ thuật), xuất xứ, tên nhân vật (app gỡ dấu khi so)
 export const genreUrl = (g) => `/truyen/?the-loai=${encodeURIComponent(g)}`; // trang Khám phá đã lọc sẵn thể loại
-export const haystack = (s) => [s.title, s.tagline, s.author, s.origin, ...s.genres, ...s.cast.map((c) => c.name)].filter(Boolean).join(' ');
+export const haystack = (s) => [s.title, s.tagline, s.author, s.origin, ...s.genres, ...(s.tuKhoa || []), ...s.cast.map((c) => c.name)].filter(Boolean).join(' ');

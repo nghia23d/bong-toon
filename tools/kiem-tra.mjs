@@ -5,6 +5,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 const loi = [], CAMS = {};
 const truyen = ['.', ...(existsSync('truyen') ? readdirSync('truyen').filter((d) => existsSync(`truyen/${d}/truyen.json`)).map((d) => `truyen/${d}`) : [])];
+const THE_LOAI = ['Hành động', 'Bí ẩn', 'Tình cảm', 'Cổ trang', 'Kỳ ảo', 'Hài hước'];
 const NV_ALL = new Set(), TYPES = ['say', 'shout', 'yell', 'inner', 'narr', 'sms', 'card'];
 for (const R of truyen) {
   const P = R === '.' ? '' : R + '/', META = existsSync(`${P}truyen.json`) ? JSON.parse(readFileSync(`${P}truyen.json`, 'utf8')) : {};
@@ -41,6 +42,7 @@ for (const R of truyen) {
 // thông tin truyện trên web: src/data/<slug>.json (từ cấm ở mọi chữ, id nhân vật trong cast)
 for (const f of readdirSync('src/data').filter((f) => f.endsWith('.json') && f !== 'anh.json')) {
   const t = readFileSync(`src/data/${f}`, 'utf8'), d = JSON.parse(t); CAMS[d.slug]?.(`src/data/${f}`, t);
+  for (const g of d.genres || []) if (!THE_LOAI.includes(g)) loi.push(`src/data/${f}: thể loại "${g}" ngoài sáu nhãn chung, ghi vào tuKhoa`);
   const ids = (d.cast || []).map((c) => c.id);
   for (const id of ids) if (!NV_ALL.has(id)) loi.push(`src/data/${f}: CAST "${id}" không có characters/${id}/bible.json`);
   if (!d.draft && !existsSync(`public/truyen/${d.slug}/bia.webp`)) loi.push(`src/data/${f}: thiếu bìa bia.webp, web sẽ lấy tạm một khung trong chương (vẽ ref/bia.png, hoặc ghép bằng ghep-bia.py, rồi chạy nen-anh.mjs)`);

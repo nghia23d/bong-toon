@@ -153,7 +153,7 @@ if (box) {
       <div class="cta">${s.total ? `<a class="btn btn-main" href="${B + (cur ? cur.url : s.chaps[0].url)}">${cur ? `Đọc tiếp chương ${cur.n}` : 'Đọc từ chương 1'}</a>` : `<a class="btn btn-line" href="${B + s.url}">Xem trang truyện</a>`}</div></div></article>`;
   }).join('') : `<p class="prose">Tủ còn trống. Mở một truyện rồi bấm “Lưu vào tủ truyện”, hoặc cứ đọc, web sẽ tự nhớ.</p><div class="cta"><a class="btn btn-main" href="${B}/truyen/">Khám phá truyện</a></div>`;
   const chua = S.filter((s) => s.total && !list.includes(s)); // gợi ý truyện chưa đọc, tủ trống cũng có thứ để bấm
-  if (chua.length) box.insertAdjacentHTML('afterend', `<h2 class="tu-chua">Truyện khác để đọc</h2><ul class="stories">${chua.slice(0, 6).map((s) => `<li><a class="story-card" href="${B + s.url}"><span class="story-card-cover">${s.cover ? `<img src="${B + s.cover}" alt="" width="400" height="600" loading="lazy">` : ''}</span><span class="story-card-txt"><strong>${esc(s.title)}</strong><em>${esc(s.tagline)}</em><small>${s.total} chương</small></span></a></li>`).join('')}</ul>`);
+  if (chua.length) box.insertAdjacentHTML('afterend', `<h2 class="tu-chua">Truyện khác để đọc</h2><ul class="stories">${chua.slice(0, 6).map((s) => `<li><a class="story-card" href="${B + s.url}"><span class="story-card-cover">${s.cover ? `<img src="${B + s.cover}" alt="" width="400" height="600" loading="lazy">` : ''}<em aria-hidden="true">${esc(s.tagline)}</em></span><span class="story-card-txt"><strong>${esc(s.title)}</strong><small>${s.total} chương</small></span></a></li>`).join('')}</ul>`);
 }
 
 // Có bản mới: so mã bản dựng của trang với /version.json khi mở trang, khi quay lại tab và mỗi 5 phút.
