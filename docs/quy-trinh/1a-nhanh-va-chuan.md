@@ -126,6 +126,8 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Trước khi vẽ một chương, in bản chữ bằng `doc-chu.py` rồi giao người lạ đọc. Gộp được bốn chương của bốn truyện vào một lượt, khoảng 70 nghìn token. Hải Tặc chương 1 bỏ bước này nên vẽ xong mới biết khó hiểu (6,5), phải vẽ lại.
 - Tả đồ của nhân vật bằng món cụ thể ("áo khoác xanh ngọc, vài miếng vá vuông màu cam"), đừng tả chung chung ("áo ghép vải vụn"): mỗi khung máy hiểu một kiểu, người chấm trừ nặng.
 - Ba người giống vai đứng cạnh nhau (lính, dân làng) thì tả từng người một món khác nhau, không thì ra một mặt chép ba lần.
+- Khung kẹt cột tranh ở 7,5 thường không phải vì mặt xấu mà vì **dàn cảnh**: đứng cạnh thay vì chặn, tạo dáng trên nền trơn, bóng đen không nhận ra ai. Ba cách rẻ mà ăn điểm: cắt gần vào chỗ có lực (bàn tay, mặt, mắt con thú), thêm tia sáng vào nền trơn, lấy khuôn mặt ở khung đẹp nhất đặt vào bóng tối. Sói chương 1 lên từ 7,5 thành 8 nhờ vậy.
+- Khói thở vẽ thành cụm có vạch nối vào miệng thì ai cũng đọc ra thuốc lá: xoá hết.
 - Da sậm thì kéo sáng bằng `sang-da.py`, khoanh đa giác `p:` quanh mặt và cổ. Bầu dục dễ để lại vệt loang ở cổ.
 
 **Chấm**
