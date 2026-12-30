@@ -1,7 +1,7 @@
 {
-  "title": "Gió Ngược",
+  "title": "Ai Nhốt Gió?",
   "genre": "Võ hiệp huyền huyễn (murim), 16+",
-  "premise": "Vân Đô là thành võ lâm dựng trên các đỉnh núi xuyên mây. Thư từ, hàng hóa và cả tin tức giang hồ đi theo phong mạch, những dòng gió chảy giữa các đỉnh. Tín sứ là người luyện phong khí, đứng trên phi đao cưỡi phong mạch để giao tin. Mười năm trước, Phong Các nắm quyền giữ gió. Ngày truyện mở đầu, phong mạch cả thành tắt.",
+  "premise": "Vân Đô là thành võ lâm dựng trên các đỉnh núi xuyên mây. Thư từ, hàng hóa và cả tin tức giang hồ đi theo phong mạch, những dòng gió chảy giữa các đỉnh. Tín sứ là người luyện phong khí, đứng trên phi đao cưỡi phong mạch để giao tin. Tháp Gió nắm quyền giữ gió. Ngày truyện mở đầu, phong mạch cả thành tắt.",
   "realms": {
     "_note": "Cảnh giới luyện phong khí. Màu khí và cường độ hào quang dùng để vẽ nhất quán.",
     "list": [
@@ -47,7 +47,7 @@
   "factions": [
     {
       "id": "phong-tin-duong",
-      "name": "Phong Tín Đường",
+      "name": "Hội đưa thư",
       "role": "hội tín sứ, chính phái, giao thư cho cả Vân Đô",
       "color": "đỏ thẫm và đen",
       "emblem_en": "a small black wing shape printed flat on the left chest",
@@ -55,8 +55,8 @@
     },
     {
       "id": "phong-cac",
-      "name": "Phong Các",
-      "role": "nơi giữ và điều hòa gió, đứng đầu là Các chủ Trấn; đứng ngoài chính tà",
+      "name": "Tháp Gió",
+      "role": "nơi giữ và điều hòa gió, đứng đầu là lão Genzo; đứng ngoài chính tà",
       "color": "đen và xám tro",
       "emblem_en": "a spiral weather-vane mark printed flat in dull bronze",
       "disciples": "lạnh lùng, im lặng, nuôi sói bão làm chó canh"
@@ -97,7 +97,7 @@
     },
     {
       "id": "xuong-khoa",
-      "name": "Xưởng Thiên Cơ của Khoa",
+      "name": "Xưởng máy của Kaji",
       "visual_en": "a tall workshop full of hanging wooden wings, gears and pulleys, a forge glowing in the corner, roof with a hole",
       "tint": "forge orange"
     },
@@ -109,13 +109,13 @@
     },
     {
       "id": "thap-phong",
-      "name": "Tháp Phong (Phong Các)",
+      "name": "Tháp Gió",
       "visual_en": "a colossal black nine-storey pagoda on the highest peak, bronze weather vane on top, round wind-door on the ninth storey; inside: halls of bronze bellows and shelves of glass cylinders holding glowing wind spirits",
       "tint": "cold indigo"
     },
     {
       "id": "quang-truong",
-      "name": "Quảng trường Phong Tín",
+      "name": "Quảng trường trên đỉnh đối diện Tháp Gió",
       "visual_en": "a wide stone square on the peak facing the Wind Pagoda across a deep gap, level with its upper storeys; stone lions and a great timber winch; the pagoda's ninth storey visible above a ring of storm cloud",
       "tint": "clear morning gold"
     }
@@ -149,11 +149,11 @@
   },
   "items": {
     "phi-dao-vy": {
-      "name": "Phi đao bạc của Vy",
+      "name": "Phi đao bạc của Nagi",
       "visual_en": "a slim silver single-edged sabre with a plain black wrapped hilt and a short red tassel; it hovers horizontally under her boots when she rides"
     },
     "song-dao-sam": {
-      "name": "Song đao Lôi Điện",
+      "name": "Song đao của Rai",
       "visual_en": "twin short sabres with gold-yellow hilts and black scabbards, carried crossed on the back"
     },
     "ong-thu": {
@@ -165,26 +165,26 @@
       "visual_en": "an old cream envelope sealed with dark red wax pressed with a spiral emblem, no writing; the seal glows soft gold when it is near its addressee"
     },
     "moc-dieu": {
-      "name": "Mộc Điểu",
+      "name": "Chim Gỗ",
       "visual_en": "a narrow dark-timber glider shaped like a bird with bronze ribs and a spinning flywheel at its centre"
     },
     "dieu-tin": {
-      "name": "Diều Tín",
+      "name": "Diều Thư",
       "visual_en": "an enormous swept-wing kite of bamboo ribs skinned with hundreds of pasted letters and envelopes in pale colours"
     },
     "tay-dong-khoa": {
-      "name": "Tay đồng của Khoa",
+      "name": "Tay đồng của Kaji",
       "visual_en": "an articulated bronze mechanical right forearm and hand with visible gears at the wrist"
     },
     "chan-dong-batu": {
-      "name": "Chân đồng của Bà Tư",
+      "name": "Chân đồng của bà Ume",
       "visual_en": "a bronze mechanical left leg below the knee, plain and worn"
     }
   },
   "rules": {
-    "khoa_gio": "Khi Phong Các khóa gió: phong mạch tắt và phong khí của mọi võ giả trong thành bị đè xuống, chỉ bật được từng chớp ngắn (một nhát chém, một cú bật). Không ai bay được lâu nếu không có phong mạch.",
-    "buc_man": "Tường bão là vòng bão quấn quanh các tầng giữa Tháp Phong, sinh ra từ gió bị nhốt. Muốn tới chân tháp bằng đường không phải xuyên qua nó. Tầng chín và cửa gió nằm PHÍA TRÊN Tường bão.",
-    "bao_lang": "Sói bão đánh hơi mảnh gió bỏ trốn (Lốc), không đánh hơi thư.",
+    "khoa_gio": "Khi lão Genzo khóa gió: phong mạch tắt và phong khí của mọi võ giả trong thành bị đè xuống, chỉ bật được từng chớp ngắn (một nhát chém, một cú bật). Không ai bay được lâu nếu không có phong mạch.",
+    "buc_man": "Tường bão là vòng bão quấn quanh các tầng giữa Tháp Gió, sinh ra từ gió bị nhốt. Muốn tới chân tháp bằng đường không phải xuyên qua nó. Tầng chín và cửa gió nằm PHÍA TRÊN Tường bão.",
+    "bao_lang": "Sói bão đánh hơi mảnh gió bỏ trốn (Mochi), không đánh hơi thư.",
     "con_an": "Dấu sáp trên phong thư nhận chủ: tự sáng và kéo về phía người nhận, càng gần càng sáng. Không cần đề tên."
   }
 }

@@ -1,7 +1,7 @@
 {
  "n": 6,
- "title": "Bạc màu",
- "hook": "Sáng đó, lần đầu tiên, Bèo không còn cái tên nào để kêu.",
+ "title": "Phai màu",
+ "hook": "Ba Khía vẫn giấu chuyện cái khăn. Nó dơ vì việc gì, mà ông không dám cho?",
  "panels": [
   {
    "id": "ch06-p01",
@@ -22,9 +22,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Sáng hôm sau, trên đường chạy trốn.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "chi",
      "type": "say",
-     "text": "Gió trong buồm Hãng là của bà con mình, mà không ai hay.",
+     "text": "Gió của Hãng là gió của bà con mình, mà không ai hay biết.",
      "x": 50,
      "y": 8
     },
@@ -85,7 +92,7 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "Luật mới: ai cho hải tặc vải, nợ tăng gấp đôi.",
+     "text": "Luật mới: ai đem vải cho hải tặc, nợ tăng gấp đôi.",
      "x": 50,
      "y": 8
     },
@@ -118,7 +125,7 @@
     {
      "who": "nam",
      "type": "say",
-     "text": "Nó xin về may cờ. Con đó tui coi từ nhỏ, đừng có mà nói bậy.",
+     "text": "Nó xin về may buồm. Con Bèo tui coi từ nhỏ, đừng có nói bậy.",
      "x": 50,
      "y": 8
     }
@@ -144,7 +151,7 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "Giấy bán vải. Năm chục đồng một miếng. Có dấu tay đàng hoàng.",
+     "text": "Nó đem bán cho Hãng. Giấy bán vải đây, có dấu tay nó đàng hoàng.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -172,14 +179,14 @@
     {
      "who": "nam",
      "type": "say",
-     "text": "…Cái thẹo ở ngón cái. Hồi nhỏ nó phụ tui xắt hành.",
+     "text": "…Cái thẹo này là hồi nhỏ nó phụ tui xắt hành, đứt tay.",
      "x": 50,
      "y": 8
     },
     {
      "who": "nam",
      "type": "say",
-     "text": "Dấu tay nó thiệt.",
+     "text": "Đúng là tay con Bèo rồi.",
      "x": 50,
      "y": 88
     }
@@ -205,7 +212,7 @@
     {
      "who": "gung",
      "type": "say",
-     "text": "Tui cho để chọc con Mật, nó còn đem trả lại. Vậy mà giờ nó đem bán hả?",
+     "text": "Hồi đầu tui cho, nó còn đem trả lại. Vậy mà giờ nó đem bán hả?",
      "x": 50,
      "y": 8
     }
@@ -231,7 +238,7 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "Ông ơi, giẻ của nhà ông, nó bán lấy tiền rồi.",
+     "text": "Ông Sáu ơi, miếng giẻ ông cho, nó bán lấy tiền rồi.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -292,7 +299,7 @@
     {
      "who": "linh",
      "type": "say",
-     "text": "Thưa, giấy có dấu tay phát đủ mỗi đảo rồi. Sao mình không đốt cờ nó cho lẹ?",
+     "text": "Thưa, giấy phát khắp các đảo rồi. Sao mình không đốt cờ nó cho lẹ?",
      "x": 50,
      "y": 8,
      "off": true,
@@ -301,7 +308,7 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Đốt thì người ta thương nó. Phải để người ta tiếc vì đã lỡ cho.",
+     "text": "Đốt thì người ta càng thương cô ấy. Để họ hết muốn cho, vải tự hết gió.",
      "x": 50,
      "y": 92
     }
@@ -327,14 +334,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ba ngày sau. Bèo chưa hay gì về mấy tờ giấy.",
+     "text": "Ba ngày tàu Hãng chặn hết các đảo. Bèo chưa ghé được đâu, chưa biết chuyện tờ giấy.",
      "x": 50,
      "y": 2
     },
     {
      "who": "linh",
      "type": "yell",
-     "text": "BUỒM TÁM NHỎ! VÂY NÓ LẠI!",
+     "text": "BUỒM HAI SƯƠNG! VÂY NÓ LẠI!",
      "x": 50,
      "y": 90,
      "off": true,
@@ -369,7 +376,7 @@
     {
      "who": "beo",
      "type": "yell",
-     "text": "CÔ GỪNG! CÔ MẬT! QUAY NÓ CHO TUI!",
+     "text": "CÔ GỪNG! CÔ MẬT! QUAY TÀU TỤI NÓ ĐI!",
      "x": 50,
      "y": 8
     }
@@ -445,7 +452,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Cờ… bạc màu rồi. Mấy bữa nay nó lợt dần, tui tưởng nắng ăn!",
+     "text": "Cờ đang phai màu kìa! Mấy bữa nay nó nhạt dần, tui tưởng tại nắng!",
      "x": 50,
      "y": 8
     }
@@ -471,7 +478,7 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Tới miếng của ông Sáu cũng đang bạc kìa.",
+     "text": "Tới miếng của ông Sáu cũng đang phai kìa.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -572,7 +579,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Gió nhúc nhích được một sợi tóc, thoảng mùi bún nguội. Rồi tắt.",
+     "text": "Gió chỉ lay được một sợi tóc, thoảng mùi bún nguội, rồi tắt.",
      "x": 50,
      "y": 98
     }
@@ -605,7 +612,7 @@
     {
      "who": "beo",
      "type": "yell",
-     "text": "TÍ! SÚN! CÒ! BỐNG!",
+     "text": "TÍ! SÚN! CÒ! NHÍM!",
      "x": 50,
      "y": 8
     }
@@ -631,7 +638,7 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "Gió con nít, có vậy thôi hả? Nè, cầm về mà đọc!",
+     "text": "Gió có chút xíu vậy thôi hả? Nè, cầm giấy này mà đọc!",
      "x": 50,
      "y": 8
     }
@@ -657,7 +664,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bốn đứa cùng cho. Chỉ cần một đứa nghi là vải bạc.",
+     "text": "Bốn đứa cho chung. Thằng Cò tin tờ giấy, vậy là cả miếng phai màu.",
      "x": 50,
      "y": 2
     }
@@ -767,7 +774,7 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "Khỏi đuổi. Trôi vô Biển Chết rồi. Vô đó thì tự chìm.",
+     "text": "Khỏi đuổi. Tụi nó trôi vô Biển Chết rồi. Vô đó không ai ra được.",
      "x": 50,
      "y": 8
     }
@@ -793,7 +800,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Biển Chết. Nước không chảy, cá không lội. Cả Hãng Gió cũng không thèm vô.",
+     "text": "Biển Chết. Nước không chảy, cá không sống nổi. Cả Hãng Gió cũng không dám vào.",
      "x": 50,
      "y": 2
     }
@@ -861,7 +868,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Kêu hoài… mà không ai trả lời…",
+     "text": "Tui kêu hoài… mà không còn ai cho gió nữa…",
      "x": 50,
      "y": 8
     }
@@ -894,7 +901,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Còn miếng trắng là không bạc nè.",
+     "text": "Còn miếng trắng là không phai nè.",
      "x": 50,
      "y": 8
     },
@@ -943,11 +950,11 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "“Giấy bán vải…” Bèo, dấu tay này… có mùi nước sốt bữa ăn tối đó!",
+     "text": "“Giấy bán vải”? Dấu tay màu nước sốt! Bữa ăn tối đó bà chùi tay vô đâu?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     }
    ],
    "sfx": [],
@@ -978,16 +985,16 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Tụi nó gạt người ta! Đâu phải tại bà, Bèo!",
+     "text": "Ông Lụa lấy dấu tay đó làm giấy giả! Đâu phải tại bà!",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Mà người ta tin. Tin rồi tiếc. Tiếc nên nó bạc.",
+     "text": "Mà người ta tin rồi. Giờ ai cũng hết muốn cho tui…",
      "x": 50,
      "y": 92
     }
@@ -1020,7 +1027,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Sáng rồi. Nay kêu ai? Tui ghi.",
+     "text": "Sáng rồi. Bữa nay đoán má tên gì? Để tui ghi.",
      "x": 50,
      "y": 8
     }

@@ -87,7 +87,7 @@ Lựa chọn của `status`, `origin`, `age` nằm trong `FILTERS` (`src/config.
 
 ## Sửa nội dung bằng Pages CMS
 
-Vào https://app.pagescms.org, đăng nhập GitHub, chọn repo. Sửa được: thông tin + nhân vật (`src/data/*.json`), lời thoại / loại / vị trí bong bóng / SFX / khoảng nghỉ từng khung (`script.json`), thuật ngữ của Gió Ngược (`glossary.json` ở gốc repo, sửa thẳng JSON). Mỗi lần lưu là một commit; kéo về máy rồi `npm run build` (tự kiểm cả khuôn kịch bản, phòng khi CMS ghi hỏng) và `npm run deploy`. Chương mới tạo bằng tay theo `2-kich-ban.md`, không tạo qua CMS.
+Vào https://app.pagescms.org, đăng nhập GitHub, chọn repo. Sửa được: thông tin + nhân vật (`src/data/*.json`), lời thoại / loại / vị trí bong bóng / SFX / khoảng nghỉ từng khung (`script.json`), thuật ngữ của Ai Nhốt Gió? (`glossary.json` ở gốc repo, sửa thẳng JSON). Mỗi lần lưu là một commit; kéo về máy rồi `npm run build` (tự kiểm cả khuôn kịch bản, phòng khi CMS ghi hỏng) và `npm run deploy`. Chương mới tạo bằng tay theo `2-kich-ban.md`, không tạo qua CMS.
 
 ## Chống copy / crawl (không hại SEO)
 

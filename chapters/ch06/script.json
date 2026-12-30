@@ -1,7 +1,7 @@
 {
   "n": 6,
-  "title": "Kẻ giữ gió",
-  "hook": "Cổng tháp đóng sầm. Lốc ở bên trong.",
+  "title": "Kẻ nhốt gió",
+  "hook": "Cổng tháp đã đóng. Nagi cứu Mochi bằng cách nào đây?",
   "panels": [
     {
       "id": "ch06-p01",
@@ -23,9 +23,16 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Trước cổng Tháp Gió, lão Genzo chặn đường ba người.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
           "who": "tran",
           "type": "say",
-          "text": "Tháp Phong không tiếp khách. Lui.",
+          "text": "Tháp Gió không tiếp khách. Để con cáo lại rồi đi.",
           "x": 50,
           "y": 88
         }
@@ -60,7 +67,15 @@
       "action_en": "SAM and VY on the wrecked glider in the rain, staring up at TRAN",
       "background_en": "rain",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Con cáo này đi với bọn ta! Đừng có mơ!",
+          "x": 30.0,
+          "y": 88.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -97,9 +112,9 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Tín sứ Vy, tuyến Bắc. Có thư gửi ông.",
-          "x": 50,
-          "y": 10
+          "text": "Khách nào? Ta là người đưa thư. Thư của ông đây.",
+          "x": 50.0,
+          "y": 90.0
         }
       ],
       "sfx": [],
@@ -196,14 +211,14 @@
         {
           "who": "tran",
           "type": "say",
-          "text": "Thư giả không lừa được lão phu.",
+          "text": "Dấu sáp của con gái lão phu? Làm giả khéo lắm.",
           "x": 50,
           "y": 10
         },
         {
           "who": "tran",
           "type": "say",
-          "text": "Mười năm rồi, con ta không gửi một dòng.",
+          "text": "Mười năm rồi, nó không gửi về một chữ.",
           "x": 50,
           "y": 88
         }
@@ -236,7 +251,7 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Thư thật. Ông nhìn kỹ đi.",
+          "text": "Càng gần người nhận, dấu sáp càng sáng. Ông nhìn nó đi.",
           "x": 50,
           "y": 88
         }
@@ -273,7 +288,15 @@
       "action_en": "TRAN silent, rain running off his hat brim",
       "background_en": "rain",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "tran",
+          "type": "say",
+          "text": "Thật hay giả thì cũng muộn rồi.",
+          "x": 60.0,
+          "y": 90.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",
@@ -306,7 +329,15 @@
       "action_en": "flashback: the younger TRAN (no hat, black moustache, plain dark robe) alone on the tower terrace at dawn, watching a great cloud ship sail away from the city into the clouds, one hand half raised and never finishing the wave",
       "background_en": "pale dawn sky, sea of clouds, heavy grain, desaturated",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Ngày đó, lão chạy tới thì thuyền mây chở con gái đã đi.",
+          "x": 50.0,
+          "y": 2.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -335,7 +366,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Sáng nào lão cũng ra hòm thư.",
+          "text": "Từ đó, sáng nào lão cũng ra hòm thư.",
           "x": 50,
           "y": 2
         },
@@ -368,14 +399,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Lão tin gió đã mang con đi, và không trả con về.",
+          "text": "Lão giận gió: gió đưa con lão đi mà không đưa về.",
           "x": 50,
           "y": 2
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Hôm nay tròn mười năm. Lão nhốt gió vào tháp.",
+          "text": "Chờ đủ mười năm không có thư, lão bắt hết gió nhốt vào tháp.",
           "x": 50,
           "y": 98
         }
@@ -414,16 +445,16 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Ba mươi con sói. Ta đếm rồi.",
-          "x": 65,
-          "y": 12
+          "text": "Ba mươi con sói. Ta đếm rồi, đừng dại.",
+          "x": 30.0,
+          "y": 6.0
         },
         {
           "who": "sam",
           "type": "say",
           "text": "Thì sao?",
-          "x": 30,
-          "y": 86
+          "x": 72.0,
+          "y": 88.0
         }
       ],
       "sfx": [],
@@ -460,7 +491,7 @@
         {
           "who": "sam",
           "type": "shout",
-          "text": "Lão nhốt gió, để cả thành mắc kẹt dưới kia?!",
+          "text": "Cả thành sắp chết đói vì lão! Thả gió ra!",
           "x": 34,
           "y": 80
         }
@@ -554,16 +585,16 @@
         {
           "who": "tran",
           "type": "say",
-          "text": "Mảnh gió đó, trả về tháp.",
-          "x": 66,
-          "y": 10
+          "text": "Lão phu nói rồi. Con cáo ở lại.",
+          "x": 22.0,
+          "y": 7.0
         },
         {
           "who": "vy",
           "type": "shout",
-          "text": "Không!",
-          "x": 80,
-          "y": 88
+          "text": "Đừng hòng!",
+          "x": 80.0,
+          "y": 88.0
         }
       ],
       "sfx": [],
@@ -680,18 +711,18 @@
       "technique": null,
       "dialogue": [
         {
-          "who": "vy",
-          "type": "shout",
-          "text": "LỐC!",
-          "x": 40,
-          "y": 92
-        },
-        {
           "who": "tran",
           "type": "say",
-          "text": "Bắt được mảnh gió rồi. Thả chúng đi.",
-          "x": 62,
-          "y": 22
+          "text": "Con cáo gió cuối cùng đây rồi. Thả ba đứa kia đi.",
+          "x": 62.0,
+          "y": 22.0
+        },
+        {
+          "who": "vy",
+          "type": "shout",
+          "text": "MOCHI!",
+          "x": 40.0,
+          "y": 92.0
         }
       ],
       "sfx": [],
@@ -755,7 +786,7 @@
         {
           "who": "vy",
           "type": "inner",
-          "text": "Lốc… ta đã hứa không buông ngươi.",
+          "text": "Mochi… ta đã hứa không buông ngươi mà.",
           "x": 50,
           "y": 88
         }

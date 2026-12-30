@@ -1,4 +1,4 @@
-export const meta = { name: 'cham-ctb', description: 'Người lạ đọc và giám khảo tranh chấm các chương Chạy Trước Biển', phases: [{ title: 'Chấm' }] }
+export const meta = { name: 'cham-ctb', description: 'Người lạ đọc và giám khảo tranh chấm các chương Dấu Giày Dưới Đáy Biển', phases: [{ title: 'Chấm' }] }
 // args: {goc:'<thư mục repo tuyệt đối>', ch:[2,3], doc:2, tranh:1}
 const a = args, D = a.goc + '/tools/ve-anh/out/', V = []
 for (const n of a.ch) { const c = (a.truyen || 'chay-truoc-bien') + '-ch' + String(n).padStart(2, '0')

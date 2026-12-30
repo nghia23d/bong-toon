@@ -1,7 +1,7 @@
 {
  "n": 4,
  "title": "Gió nước",
- "hook": "Vậy ban ngày anh trốn ở đâu?",
+ "hook": "Nếu anh Phong ở ngay trên đảo, ai đang giấu anh?",
  "panels": [
   {
    "id": "ch04-p01",
@@ -18,14 +18,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 4 đêm tới Hội Cạn. Nước lên lúc 4 giờ 28.",
+     "text": "Còn 4 đêm tới Hội Cạn. Nước lên lúc 4 giờ 28, lại sớm thêm.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Kình báo chú Bảy bị nước cuốn. Hến không tin, đêm nay bám theo xuồng Kình.",
+     "text": "Kình nói chú Hậu bị nước cuốn. Yến không tin, rủ Xu bám theo xuồng Kình.",
      "x": 50,
      "y": 98
     }
@@ -64,21 +64,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tép — lái xuồng buồm cho Hến",
+     "text": "Xu — lái xuồng buồm cho Yến",
      "x": 50,
      "y": 2
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Bám theo xuồng Kình hả bà? Tiền công gấp đôi nha.",
+     "text": "Bám theo xuồng chị Kình hả bà? Tiền công gấp đôi nha.",
      "x": 72,
      "y": 78
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Gấp đôi thì gấp đôi. Miễn kiếm ra chú Bảy.",
+     "text": "Gấp đôi thì gấp đôi. Miễn tìm ra chú Hậu.",
      "x": 34,
      "y": 91
     }
@@ -111,14 +111,14 @@
     {
      "who": "hen",
      "type": "shout",
-     "text": "Dừng! Dấu giày anh Khơi, còn mới!",
+     "text": "Dừng lại! Dấu giày anh Phong, còn mới!",
      "x": 42,
      "y": 6
     },
     {
      "who": "tep",
      "type": "shout",
-     "text": "Xuồng này có thắng đâu mà dừng!",
+     "text": "Xuồng buồm làm gì có thắng mà dừng!",
      "x": 80,
      "y": 17,
      "off": true
@@ -145,14 +145,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trớn quá, xuồng lướt qua Vạch Đỏ, vô rừng san hô mới dừng. Hai đứa núp sau xuồng Kình.",
+     "text": "Hai đứa chạy tuốt qua Vạch Đỏ, vào rừng san hô, núp sau xuồng của Kình.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Ủa, có mình chị Kình. Vậy đêm qua chị chở chú Bảy đi đâu?",
+     "text": "Đêm nay có mình chị Kình. Chị bỏ chú Hậu ở đâu rồi?",
      "x": 46,
      "y": 91
     }
@@ -183,16 +183,9 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Kình — đội trưởng đội canh Vạch Đỏ",
-     "x": 50,
-     "y": 2
-    },
-    {
      "who": "kinh",
      "type": "say",
-     "text": "Khỏi núp nữa. Tôi thấy hai người rồi.",
+     "text": "Ra đi. Khỏi núp.",
      "x": 53,
      "y": 12,
      "than": 70
@@ -219,7 +212,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bị lộ, hai đứa đẩy xuồng ra, bỏ chạy. Kình rượt theo.",
+     "text": "Bị lộ, hai đứa quay xuồng bỏ chạy. Kình đuổi theo.",
      "x": 50,
      "y": 2
     }
@@ -315,7 +308,7 @@
     {
      "who": "hen",
      "type": "shout",
-     "text": "Anh tôi đâu?! Chú Bảy đâu?!",
+     "text": "Anh tôi đâu?! Chú Hậu đâu?!",
      "x": 70,
      "y": 6,
      "than": 60
@@ -323,7 +316,7 @@
     {
      "who": "kinh",
      "type": "say",
-     "text": "Cô còn theo nữa là anh cô hết đường về đó.",
+     "text": "Theo nữa là anh cô hết đường về.",
      "x": 34,
      "y": 90
     }
@@ -352,7 +345,15 @@
    "action_en": "the face of KINH: her hard eyes flicker for one moment, almost sorry",
    "background_en": "a forest of tall dead white coral branching like bare trees on dark mud at night, narrow winding paths between",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Yến sững người. Vậy là Kình biết anh Phong còn sống.",
+     "x": 50.0,
+     "y": 2.0
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -387,14 +388,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Đèn — giữ tháp, thổi tù và",
-     "x": 50,
-     "y": 2
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Tù và lần hai: ba mươi phút nữa nước lên.",
+     "text": "Trên đảo, tiếng tù và thứ hai vang lên. Ba mươi phút nữa nước lên.",
      "x": 50,
      "y": 98
     }
@@ -404,7 +398,7 @@
      "text": "TÙ… TÙ…",
      "size": "L",
      "x": 30,
-     "y": 86,
+     "y": 70,
      "rotate": -6
     }
    ],
@@ -482,7 +476,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Xuồng mất lái, đâm thẳng vô cây san hô.",
+     "text": "Xuồng mất lái, đâm thẳng vào cây san hô.",
      "x": 50,
      "y": 2
     }
@@ -523,7 +517,7 @@
     {
      "who": "kinh",
      "type": "say",
-     "text": "Ham theo lắm hả? Vậy ở đây mà chờ nước.",
+     "text": "Thích theo thì ở lại đây mà chờ nước lên.",
      "x": 50,
      "y": 88
     }
@@ -549,7 +543,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Buồm rách, cách bờ bảy cây số. Chạy bộ là nước đuổi kịp.",
+     "text": "Buồm rách, cách bờ bảy cây số. Chưa đầy nửa tiếng nữa nước lên.",
      "x": 50,
      "y": 2
     }
@@ -594,14 +588,14 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Vậy cũng phải chạy!",
+     "text": "Không chết ở đây được! Chị Kình biết anh tôi ở đâu mà!",
      "x": 22,
      "y": 12
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Tui chạy bộ dở lắm. Để tui vá buồm.",
+     "text": "Vậy bà chạy trước đi. Tui chạy dở lắm, để tui vá buồm.",
      "x": 68,
      "y": 88
     }
@@ -634,14 +628,14 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Bà nhớ gió nước không? Đón trúng gió đó, xuồng chạy lẹ hơn nước.",
+     "text": "Bà còn đứng đó hả? Nhớ gió nước không? Đón trúng là nhanh hơn nước đó.",
      "x": 58,
      "y": 83
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Cha tui thử rồi không về. Giờ tới tui thử.",
+     "text": "Cha tui thử rồi không về. Giờ tới lượt tui.",
      "x": 58,
      "y": 94
     }
@@ -680,14 +674,14 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Vá xong sao chưa đi? Ngồi chờ nước hả?!",
+     "text": "Vá xong rồi thì đi! Nước tới sát rồi kìa!",
      "x": 30,
      "y": 9
     },
     {
      "who": "tep",
      "type": "say",
-     "text": "Nước tới gần mới có gió. Im, để tui nghe gió.",
+     "text": "Nước tới gần thì mới có gió. Im cho tui nghe.",
      "x": 72,
      "y": 91
     }
@@ -746,7 +740,7 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Khoan… gió chưa tới. Căng buồm sớm là hụt gió, lật xuồng đó…",
+     "text": "Khoan… gió chưa tới. Căng buồm sớm là hụt gió đó…",
      "x": 60,
      "y": 90
     }
@@ -779,7 +773,7 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Có gió rồi! Gió nước tới rồi, Tép!",
+     "text": "Có gió rồi! Gió nước tới rồi, Xu ơi!",
      "x": 45,
      "y": 91
     }
@@ -878,7 +872,7 @@
     {
      "who": "tep",
      "type": "yell",
-     "text": "CHA ƠI! NHANH HƠN NƯỚC THIỆT NÈ!!!",
+     "text": "CHA ƠI! XUỒNG NHANH HƠN NƯỚC THẬT NÈ!!!",
      "x": 36,
      "y": 89
     }
@@ -904,7 +898,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Gần tới bến thì xuồng hụt gió!",
+     "text": "Gần tới bến thì xuồng hụt gió.",
      "x": 50,
      "y": 2
     }
@@ -958,14 +952,14 @@
     {
      "who": "tep",
      "type": "say",
-     "text": "Tại tui run tay, căng buồm sớm một nhịp nên mới hụt gió. Chắc cha tui hồi đó cũng vậy.",
+     "text": "Tại tui run, căng buồm sớm một nhịp nên mới hụt gió. Chắc cha tui cũng vậy.",
      "x": 34,
      "y": 73
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Mà cha ông tính đúng đó Tép. Xuồng lẹ hơn nước thiệt!",
+     "text": "Mà cha Xu tính đúng rồi đó. Xuồng nhanh hơn nước thật!",
      "x": 70,
      "y": 90
     }
@@ -998,7 +992,7 @@
     {
      "who": "kinh",
      "type": "say",
-     "text": "Hai đứa này vượt Vạch Đỏ. Từ nay cấm xuống biển!",
+     "text": "Hai đứa này qua Vạch Đỏ. Cấm xuống biển!",
      "x": 56,
      "y": 90
     }
@@ -1031,14 +1025,14 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Chị cắt dây buồm, bỏ tụi tôi chết ngoài đó! Hôm kia tôi còn thấy chị chở chú Bảy!",
+     "text": "Chị cắt dây buồm, bỏ tụi tôi chết! Chị chở chú Hậu đi đâu?!",
      "x": 46,
      "y": 82
     },
     {
      "who": "kinh",
      "type": "say",
-     "text": "Tôi quay lại đón thì hai đứa chạy mất rồi. Còn chú Bảy bị nước cuốn.",
+     "text": "Tôi có quay lại đón. Còn chú Hậu chết rồi.",
      "x": 80,
      "y": 95,
      "off": true
@@ -1065,14 +1059,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cả bến nín thinh. Về nhà, Hến vẽ lại dấu giày anh Khơi.",
+     "text": "Cả bến không ai nói gì. Về nhà, Yến vẽ lại dấu giày anh Phong.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Ba lần thấy dấu mới, lần nào cũng từ đảo đi ra. Không lần nào đi vô.",
+     "text": "Ba đêm, ba hàng dấu giày. Hàng nào cũng từ đảo đi ra.",
      "x": 74,
      "y": 13,
      "off": true
@@ -1106,14 +1100,14 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Lần nào anh cũng từ đảo đi ra. Vậy ban ngày anh trốn ngay trên đảo này!",
+     "text": "Từ đảo đi ra, vậy ban ngày anh phải ở ngay trên đảo này!",
      "x": 50,
      "y": 7
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Ba năm trời, anh không ghé nhà lấy một lần.",
+     "text": "Ba năm trời, anh không ghé thăm em lấy một lần.",
      "x": 50,
      "y": 91
     }

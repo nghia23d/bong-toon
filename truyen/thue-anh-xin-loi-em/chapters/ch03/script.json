@@ -1,7 +1,7 @@
 {
  "n": 3,
  "title": "Cái gì em cũng nghe ra.",
- "hook": "Câu làm Ngân đau cũng có trong sổ của Tín. Anh gập sổ lại, không dò tên người mua.",
+ "hook": "Ngôn sợ chính mình đã viết câu làm Khuê đau. Thứ Năm tới, anh có dám nói với cô không?",
  "panels": [
   {
    "id": "ch03-p01",
@@ -27,7 +27,15 @@
    "action_en": "no faces and no upper bodies in this picture; in the middle, large and sharp, NGAN's brown ankle boot, reaching out low through a gap only 20 cm wide between the two sky-blue plank gate leaves, is stamped flat on the plum-red back of NGAN's phone, which lies face down on the wet stone step; a spider-web crack runs across the plum-red back and small glass splinters fly out from under its edges; the hem of her cream trouser leg just above the boot; from the LEFT edge TIN's open RIGHT hand in its dark brown fingerless knit glove, teal velvet cuff, violet ink on the thumb tip and the index fingertip, has stopped a hand's width from the boot",
    "background_en": "close view of the two tall solid plank gate leaves painted faded sky blue, worn to pale wood along the edges, open one hand-span (about 20 cm) in the middle with a thin steel chain across the gap at chest height; a rough grey stone post on the right with a small round white enamel lamp, lit; ochre-yellow plaster wall; white fog, bare thin branches from the upper left",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ngôn vừa cúi xuống nhặt máy, chân cô đã tới trước.",
+     "x": 50.0,
+     "y": 2.0
+    }
+   ],
    "sfx": [
     {
      "text": "RẮC",
@@ -70,14 +78,14 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Cô… đạp bể máy rồi.",
+     "text": "Cô… đạp bể điện thoại của cô rồi.",
      "x": 26,
      "y": 6
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "Kệ nó. Tôi đang nghe anh.",
+     "text": "Kệ nó. Tôi đang nghe anh nói.",
      "x": 53,
      "y": 57,
      "than": 72
@@ -124,7 +132,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Không. Một người nói nhiều.",
+     "text": "Không. Một người nói nhiều lắm.",
      "x": 64,
      "y": 90
     }
@@ -157,14 +165,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Thứ Năm tuần sau, mưa. Hồi trưa khách nhắn:",
+     "text": "Thứ Năm sau, trời mưa. Ngôn leo dốc, nhớ tin khách nhắn hồi trưa:",
      "x": 50,
      "y": 2
     },
     {
      "who": "khach",
      "type": "sms",
-     "text": "Hôm tôi làm sai cũng là thứ Năm.",
+     "text": "Hôm tôi có lỗi với cô ấy cũng là thứ Năm.",
      "x": 34,
      "y": 14
     },
@@ -252,7 +260,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Đẹp. Mà không thấy ai đau.",
+     "text": "Câu thì đẹp. Mà nghe không thấy ai đau.",
      "x": 50,
      "y": 90
     }
@@ -389,14 +397,14 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Sao cô không gọi thẳng cho ảnh, chửi một trận?",
+     "text": "Sao cô không gọi thẳng người thuê tôi, chửi một trận?",
      "x": 32,
      "y": 8
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "Ảnh có biết mình sai chỗ nào đâu.",
+     "text": "Người có lỗi với tôi còn chưa biết mình sai nữa kìa.",
      "x": 56,
      "y": 91,
      "than": 66
@@ -430,7 +438,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Biết chứ. Ảnh trả tiền cho tôi mà.",
+     "text": "Biết chứ. Biết nên mới trả tiền cho tôi.",
      "x": 50,
      "y": 90
     }
@@ -463,7 +471,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Có người từng gửi tôi cả xấp thẻ chia tay. Có tấm ghi:",
+     "text": "Ba năm trước, có người gửi tôi mười tấm thẻ chia tay. Có tấm ghi:",
      "x": 44,
      "y": 8
     },
@@ -509,7 +517,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Câu đó nghe quen quá! Bữa nay quên đeo găng, tay còn dính mực gõ thẻ.",
+     "text": "Câu đó nghe quen quá… Hình như chính tay mình gõ. Giấu tay đi đã.",
      "x": 50,
      "y": 92,
      "than": 74
@@ -653,7 +661,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Cổng mở rồi. Mà chân tôi không dám bước vô.",
+     "text": "Cổng mở rồi. Mà chân mình không dám bước vô.",
      "x": 50,
      "y": 90
     }
@@ -692,14 +700,14 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Cô dọn đi đâu hả?",
+     "text": "Cô sắp dọn đi đâu hả?",
      "x": 30,
      "y": 8
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "Hết tháng Một tôi vô Sài Gòn. Có nhà hát kiếm thợ lên dây.",
+     "text": "Hết tháng Một tôi vô Sài Gòn. Có nhà hát đang kiếm thợ lên dây.",
      "x": 60,
      "y": 84
     }
@@ -732,7 +740,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Họ thiếu thợ chính. Mà tôi… chỉ dám xin làm phụ.",
+     "text": "Họ thiếu thợ chính. Mà tôi chỉ dám xin làm thợ phụ.",
      "x": 54,
      "y": 90
     }
@@ -765,7 +773,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Đủ mười thứ Năm là hết tháng Một. Lúc đó cổ đi rồi.",
+     "text": "Đủ mười thứ Năm là vừa hết tháng Một. Rồi cô ấy đi luôn.",
      "x": 50,
      "y": 9
     }
@@ -818,7 +826,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "…Ngân.",
+     "text": "…Khuê. Mộc Khuê.",
      "x": 72,
      "y": 92
     }
@@ -882,7 +890,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Nhà tôi có cây đàn, ba mua để xin lỗi má. Mười bảy năm má chưa mở lần nào.",
+     "text": "Nhà tôi có cây đàn ba mua để xin lỗi má. Má chưa mở lần nào.",
      "x": 18,
      "y": 8,
      "than": 38
@@ -890,7 +898,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Ngân coi giùm được không?",
+     "text": "Khuê tới coi giùm được không?",
      "x": 18,
      "y": 80,
      "than": 36
@@ -898,7 +906,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Đàn phủ khăn không?",
+     "text": "Đàn có phủ khăn không?",
      "x": 52,
      "y": 93,
      "than": 66
@@ -938,7 +946,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Ủa, sao Ngân biết?",
+     "text": "Ủa, sao Khuê biết?",
      "x": 20,
      "y": 8,
      "than": 28
@@ -986,7 +994,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Ai ôm giỏ trái cây lấp ló dòm cổng vậy? Hay ông khách thuê mình?",
+     "text": "Xách giỏ trái cây mà không dám vô cổng… Chắc người thuê mình rồi!",
      "x": 30,
      "y": 91
     }
@@ -1026,7 +1034,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Gói chia tay, mười câu, tôi viết. Hồi đó bán chạy nhất tiệm.",
+     "text": "Gói chia tay mười tấm, mình viết sẵn. Hồi đó bán chạy nhất tiệm.",
      "x": 50,
      "y": 17
     },
@@ -1067,7 +1075,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Bốn mươi mốt người mua.",
+     "text": "Có bốn mươi mốt người mua gói này.",
      "x": 42,
      "y": 8,
      "than": 22
@@ -1075,7 +1083,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "…Chắc gì tấm của cổ là từ tiệm mình.",
+     "text": "…Chắc gì thẻ của Khuê là từ tiệm mình.",
      "x": 50,
      "y": 91
     }

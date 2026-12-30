@@ -8,7 +8,7 @@ settings:
     merge: true # giữ các khóa không khai báo ở cấp ngoài cùng của file
 
 components:
-  # Một chương: chapters/chXX/script.json (Gió Ngược) và truyen/<slug>/chapters/chXX/script.json (các truyện sau)
+  # Một chương: chapters/chXX/script.json (Ai Nhốt Gió?) và truyen/<slug>/chapters/chXX/script.json (các truyện sau)
   khung:
     label: Khung
     type: object
@@ -151,7 +151,7 @@ content:
           - { name: voice, label: Cách nói, type: text }
 
   - name: gio-nguoc-chuong
-    label: "Gió Ngược: kịch bản chương"
+    label: "Ai Nhốt Gió?: kịch bản chương"
     type: collection
     path: chapters
     exclude: [out, done.txt]
@@ -181,11 +181,11 @@ content:
 
   # Thuật ngữ: sửa thẳng JSON (khóa tự do nên không làm biểu mẫu được). Khóa _cam = từ cấm → từ đúng, npm run build tự chặn.
   - name: gio-nguoc-thuat-ngu
-    label: "Gió Ngược: thuật ngữ"
+    label: "Ai Nhốt Gió?: thuật ngữ"
     type: file
     path: glossary.json
   # Thuật ngữ truyện khác (bỏ dấu # khi file đã có trên GitHub):
   # - name: huong-cuoi-thuat-ngu
-  #   label: "Hương Cuối: thuật ngữ"
+  #   label: "Tin Nhắn Lúc 23 Giờ 11: thuật ngữ"
   #   type: file
   #   path: truyen/huong-cuoi/glossary.json

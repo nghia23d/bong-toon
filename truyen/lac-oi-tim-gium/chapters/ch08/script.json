@@ -1,7 +1,7 @@
 {
  "n": 8,
  "title": "Mất trí nhớ",
- "hook": "Ba mươi bảy hũ để kính ở đâu, một cái hũ rỗng, và một chiếc dép con nít.",
+ "hook": "Lạc tìm ra chủ rồi. Giờ cậu chỉ muốn hỏi ông một câu.",
  "panels": [
   {
    "id": "ch08-p01",
@@ -17,11 +17,11 @@
     {
      "who": "can",
      "type": "say",
-     "text": "“Những thứ ông Tư quên, hồi nằm viện.” Cả một kệ luôn.",
+     "text": "“Những thứ ông Hiền quên từ lúc đổ bệnh.” Cả một kệ luôn!",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     }
    ],
    "sfx": [],
@@ -52,14 +52,14 @@
     {
      "who": "can",
      "type": "say",
-     "text": "“Để kính ở đâu.” Hũ này cũng “để kính ở đâu”. Hũ này nữa…",
+     "text": "“Quên để kính ở đâu.” Hũ này cũng vậy. Hũ này cũng vậy…",
      "x": 50,
      "y": 8
     },
     {
      "who": "can",
      "type": "say",
-     "text": "Ba mươi bảy hũ để kính ở đâu!",
+     "text": "Ba mươi bảy hũ, toàn quên để kính ở đâu!",
      "x": 50,
      "y": 90
     }
@@ -85,11 +85,11 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Ông toàn để trên đầu.",
+     "text": "Kính ông toàn để trên đầu.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -120,14 +120,14 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "“Ăn cơm rồi hay chưa.” Mười hai hũ!",
+     "text": "“Quên là mình ăn cơm rồi.” Mười hai hũ!",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "Hèn chi bữa nào bà cũng xới lại lần nữa.",
+     "text": "Hèn chi bữa nào bà cũng xới cho ông lần nữa.",
      "x": 50,
      "y": 90
     }
@@ -160,11 +160,11 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Hũ đó ghi “tên con mèo”.",
+     "text": "Hũ đó ghi “quên tên con mèo”.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     },
     {
      "who": "mit",
@@ -203,7 +203,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cười tới chảy nước mắt.",
+     "text": "Ba đứa cười tới chảy nước mắt.",
      "x": 50,
      "y": 2
     }
@@ -236,7 +236,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Có một đứa không cười.",
+     "text": "Chỉ có Lạc không cười.",
      "x": 50,
      "y": 2
     }
@@ -269,7 +269,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Người mà mất kiểu đó… thì ở đâu?",
+     "text": "Người mất kiểu đó… thì ở đâu hả Trí?",
      "x": 50,
      "y": 8
     },
@@ -280,7 +280,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -304,20 +304,20 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Hũ bự nhất nè. Ghi có một chữ.",
+     "text": "Hũ bự nhất nè. Trên thẻ ghi có một chữ.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     },
     {
      "who": "can",
      "type": "say",
-     "text": "“Nhớ.”",
+     "text": "“Trí.”",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     }
    ],
    "sfx": [],
@@ -348,14 +348,14 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Rỗng.",
+     "text": "Hũ nào cũng còn đồ bên trong. Hũ tên tui thì trống trơn.",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "Vậy là ông quên con thiệt.",
+     "text": "Chắc ông quên tui tới mức không còn gì hết.",
      "x": 50,
      "y": 90
     }
@@ -388,14 +388,14 @@
     {
      "who": "mit",
      "type": "say",
-     "text": "Ông đâu có quên. Ông làm mất.",
+     "text": "Ông đâu có bỏ anh Hai. Ông chỉ làm mất thôi.",
      "x": 50,
      "y": 8
     },
     {
      "who": "mit",
      "type": "say",
-     "text": "Làm mất khác mà.",
+     "text": "Làm mất thì người ta đi tìm lại mà.",
      "x": 50,
      "y": 90
     }
@@ -421,20 +421,20 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Khoan. Cái nắp này bật từ bên trong ra.",
+     "text": "Khoan. Nắp hũ này bị đẩy ra từ bên trong.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     },
     {
      "who": "can",
      "type": "say",
-     "text": "Vậy là ông nhớ lại rồi. Nó tự chui ra, về với ông.",
+     "text": "Đồ trong hũ tự chui về với ông. Vậy là ông nhớ lại Trí rồi!",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     }
    ],
    "sfx": [],
@@ -458,11 +458,11 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Còn một hũ khác, nhỏ xíu: “Một câu ông nói. Chưa ai nghe ra.”",
+     "text": "Còn một hũ nhỏ xíu: “Một câu ông nói. Chưa ai hiểu.”",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     }
    ],
    "sfx": [],
@@ -493,7 +493,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Đem về. Cả nhà cùng nghe.",
+     "text": "Tui đem hũ này về cho cả nhà cùng nghe.",
      "x": 50,
      "y": 8
     }
@@ -516,6 +516,13 @@
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Có người tìm tới, nên kệ lại cao lên.",
+     "x": 50.0,
+     "y": 2.0
+    },
     {
      "who": "mit",
      "type": "yell",
@@ -555,11 +562,11 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Dưới cùng còn một chiếc dép. Dép con nít.",
+     "text": "Dưới cùng còn một chiếc dép con nít nè.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     }
    ],
    "sfx": [],
@@ -590,14 +597,14 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Nhãn gần phai hết… “Dép trái.”",
+     "text": "Chữ gần phai hết… “Dép trái.”",
      "x": 50,
      "y": 8
     },
     {
      "who": "can",
      "type": "say",
-     "text": "“Tư. Sáu tuổi.”",
+     "text": "“Chủ: bé Hiền, sáu tuổi.”",
      "x": 50,
      "y": 90
     }
@@ -682,7 +689,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày hội làng, hơn sáu chục năm trước.",
+     "text": "Ngày hội làng, hơn sáu mươi năm trước.",
      "x": 50,
      "y": 2
     }
@@ -777,7 +784,7 @@
     {
      "who": "nho",
      "type": "inner",
-     "text": "Tròn. Ông kêu nó là Tròn.",
+     "text": "Tròn. Ông đặt tên cho bong bóng là Tròn.",
      "x": 50,
      "y": 8
     }
@@ -800,6 +807,13 @@
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Trí nhớ lại hồi ông nằm viện.",
+     "x": 50.0,
+     "y": 2.0
+    },
     {
      "who": "ong",
      "type": "say",
@@ -836,14 +850,14 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Con là Nhớ mà ông.",
+     "text": "Con là Trí mà ông.",
      "x": 50,
      "y": 8
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Đó là lần cuối Nhớ vô thăm.",
+     "text": "Đó là lần cuối Trí vào thăm ông.",
      "x": 50,
      "y": 98
     }
@@ -869,7 +883,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sợi dây đỏ. Đôi ủng nặng. Cái mặt tròn.",
+     "text": "Cổ tay Lạc cột dây đỏ. Chân mang ủng sắt cho khỏi bay.",
      "x": 50,
      "y": 2
     }
@@ -906,7 +920,7 @@
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],

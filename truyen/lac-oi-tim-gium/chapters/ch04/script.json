@@ -1,7 +1,7 @@
 {
  "n": 4,
  "title": "Mất thời gian",
- "hook": "Ba mươi chín tiếng của Nhớ, và ba tiếng của một người khác.",
+ "hook": "Trong kho còn một món nữa của ông nội. Món này biết nói.",
  "panels": [
   {
    "id": "ch04-p01",
@@ -24,7 +24,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Năm phút nữa thôi.",
+     "text": "Chơi năm phút nữa thôi.",
      "x": 50,
      "y": 8
     },
@@ -61,7 +61,7 @@
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     },
     {
      "who": "",
@@ -92,7 +92,7 @@
     {
      "who": "me",
      "type": "say",
-     "text": "Bài văn chưa làm, phòng chưa dọn! Con phí thời gian vừa thôi!",
+     "text": "Bài văn tả gia đình chưa làm, phòng chưa dọn! Con phí thời gian vừa thôi!",
      "x": 50,
      "y": 8
     }
@@ -125,14 +125,14 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Chiều nay nộp rồi… Phải chi có thêm mấy tiếng.",
+     "text": "Chiều nay nộp bài văn rồi… Phải chi có thêm mấy tiếng nữa.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Có chớ!",
+     "text": "Có chứ!",
      "x": 50,
      "y": 92,
      "off": true,
@@ -167,7 +167,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Giờ của Nhớ mất chất đầy trong kho kìa. Chật cả lối đi.",
+     "text": "Giờ nào Trí phí, kho giữ hết đó. Chất chật cả lối đi!",
      "x": 50,
      "y": 8
     }
@@ -189,7 +189,15 @@
    "action_en": "no humans, dynamic, from front, {@kho} background. About thirty tiny round colorful alarm clocks with little feet jump out of an open door like happy puppies.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hai đứa vừa lẻn vào kho, cả đàn đồng hồ nhảy ra.",
+     "x": 50.0,
+     "y": 2.0
+    }
+   ],
    "sfx": [
     {
      "text": "RENG RENG RENG",
@@ -233,7 +241,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Nó mừng chủ đó.",
+     "text": "Giờ của Trí hết đó. Tụi nó mừng chủ!",
      "x": 50,
      "y": 92,
      "off": true,
@@ -268,14 +276,14 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Chơi game: ba mươi hai tiếng.",
+     "text": "Giờ chơi game: ba mươi hai tiếng.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Ngồi trong nhà cầu đọc truyện: bảy tiếng.",
+     "text": "Giờ ngồi nhà vệ sinh đọc truyện: bảy tiếng.",
      "x": 50,
      "y": 90
     }
@@ -308,14 +316,14 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Vặn một cái là thêm một giờ. Ai cầm đồng hồ mới nhúc nhích được.",
+     "text": "Vặn một cái là cả thế giới đứng im một tiếng.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Không có thì phải nắm tay người cầm. Buông ra là đứng im!",
+     "text": "Ai cầm đồng hồ mới cử động được. Không có thì nắm tay người cầm.",
      "x": 50,
      "y": 90
     }
@@ -341,7 +349,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Tui xài giờ của tui. Để dành lâu dữ lắm!",
+     "text": "Buông tay ra là đứng im luôn đó. Vặn nha!",
      "x": 50,
      "y": 8,
      "off": true,
@@ -381,7 +389,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -412,7 +420,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Không ai nhúc nhích luôn!",
+     "text": "Không ai nhúc nhích. Khỏi ai hối tui luôn!",
      "x": 50,
      "y": 8
     }
@@ -438,11 +446,11 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Đổi cái micro của ổng nè. Hí hí.",
+     "text": "Tui đổi micro của ông karaoke thành trái chuối rồi. Hí hí.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -473,7 +481,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Dán nhãn cho Cẩn! Ghi gì?",
+     "text": "Dán nhãn cho Chi Li luôn! Ghi gì giờ?",
      "x": 50,
      "y": 8,
      "off": true,
@@ -482,11 +490,11 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "“Đồ dễ vỡ.”",
+     "text": "“Hàng dễ vỡ, xin nhẹ tay.”",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -510,7 +518,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Sún răng nè! Mà… ủa, đủ hai chiếc dép.",
+     "text": "Thằng này sún răng nè! Ủa, mà đi đủ hai chiếc dép.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -519,11 +527,11 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Chủ của Lạc khó kiếm ghê.",
+     "text": "Chủ của Lạc khó tìm ghê.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -554,9 +562,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tiếng thứ tám: xong bài văn. Tiếng thứ hai mươi: ăn hết nồi chè.",
+     "text": "Tiếng thứ tám, Trí viết xong bài văn. Đoạn tả ông nội, cậu bỏ trống.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tiếng thứ hai mươi, ăn hết nồi chè.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -620,7 +635,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Có thêm giờ. Mà cả xóm đứng im, Lạc cũng ngủ gục.",
+     "text": "Cả xóm đứng im. Lạc cũng ngủ gục rồi. Không còn ai để chơi.",
      "x": 50,
      "y": 2
     }
@@ -650,7 +665,7 @@
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -681,7 +696,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tiếng thứ ba mươi chín, tiếng cuối cùng, Nhớ xếp đồ cho mẹ. Tiếng đó không phí.",
+     "text": "Tiếng thứ ba mươi chín, tiếng cuối cùng, Trí xếp đồ cho mẹ. Tiếng này không phí.",
      "x": 50,
      "y": 2
     }
@@ -714,14 +729,14 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Lạc. Vặn ngược được không?",
+     "text": "Lạc nè. Đồng hồ này vặn ngược được không?",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "Về ba tháng trước.",
+     "text": "Tui muốn về ba tháng trước.",
      "x": 50,
      "y": 90
     }
@@ -754,7 +769,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Không. Giờ mất rồi thì xài tiếp được, chớ không lùi được.",
+     "text": "Không được đâu. Đồng hồ chỉ cho thêm giờ, không cho quay lại.",
      "x": 50,
      "y": 8
     }
@@ -784,7 +799,7 @@
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [
@@ -823,7 +838,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Ba tháng trước có cái gì vậy?",
+     "text": "Ba tháng trước có chuyện gì vậy?",
      "x": 50,
      "y": 8
     },
@@ -834,7 +849,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -862,6 +877,13 @@
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hết giờ, cả xóm cử động lại.",
+     "x": 50.0,
+     "y": 2.0
+    },
     {
      "who": "can",
      "type": "yell",
@@ -899,7 +921,7 @@
     {
      "who": "bay",
      "type": "say",
-     "text": "Micro bữa nay… ngọt?",
+     "text": "Ủa, micro bữa nay sao ngọt vậy?",
      "x": 50,
      "y": 8
     }
@@ -923,9 +945,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Quay lại kho, hai đứa thấy sót một cái đồng hồ.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "lac",
      "type": "say",
-     "text": "Còn một cái nè. Không phải của Nhớ. Nó không chạy ra đón.",
+     "text": "Cái này không phải của Trí. Nó không chạy ra đón.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -960,14 +989,14 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "“Ba tiếng. Chiều thứ bảy. Ngồi chờ ở cửa sổ bệnh viện.”",
+     "text": "“Ba tiếng. Chiều thứ Bảy. Ngồi chờ ở cửa sổ bệnh viện.”",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "“Chủ… ông Tư.”",
+     "text": "“Chủ: ông Hiền.”",
      "x": 50,
      "y": 90
     }
@@ -1000,9 +1029,16 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Ông nội của Nhớ hả! Đè tay lên chữ là thấy ổng ngồi chờ đó!",
+     "text": "Của ông nội Trí hả? Đè tay lên chữ là thấy lúc ông ngồi chờ đó!",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "lac",
+     "type": "say",
+     "text": "Thẻ của tui thì tui đè hoài không thấy gì. Chắc phải là người mới thấy.",
+     "x": 50.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -1026,11 +1062,11 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "…Thôi.",
+     "text": "…Thôi. Tui không dám coi.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -1061,7 +1097,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "…Về với con nha.",
+     "text": "Về đi. Về với ông đi.",
      "x": 50,
      "y": 8
     }
@@ -1120,7 +1156,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Lạ ta. Đồ nào cũng biết đường về mà.",
+     "text": "Lạ ta. Món nào nghe “Về đi” cũng bay về với chủ mà.",
      "x": 50,
      "y": 8
     }
@@ -1187,7 +1223,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chờ ai thì không ghi.",
+     "text": "Trên thẻ không ghi ông chờ ai. Nhưng Trí nghĩ là mình biết.",
      "x": 50,
      "y": 2
     }

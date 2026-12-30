@@ -1,7 +1,7 @@
 {
  "n": 3,
  "title": "Mất mặt",
- "hook": "Mặt dày ba phân thì nói gì cũng được. Kể cả câu giấu ba tháng nay.",
+ "hook": "Trí chỉ ước quay lại được ba tháng trước. Trong kho có cả đống đồng hồ.",
  "panels": [
   {
    "id": "ch03-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng thứ hai. Cả trường xếp hàng dưới sân.",
+     "text": "Sáng thứ Hai, cả trường xếp hàng chào cờ.",
      "x": 50,
      "y": 2
     }
@@ -50,15 +50,16 @@
     {
      "who": "co",
      "type": "say",
-     "text": "Tuyên dương em Nhớ! Tuần qua em tìm lại mười hai món đồ cho cả xóm.",
+     "text": "Tuyên dương em Lê Đăng Trí! Em đã giúp cả xóm tìm lại mười hai món đồ!",
      "x": 50,
      "y": 8,
-     "off": true
+     "off": true,
+     "ten": "Cô giáo"
     },
     {
      "who": "nho",
      "type": "inner",
-     "text": "Bốn trăm người. Bốn trăm cặp mắt.",
+     "text": "Bốn trăm người đang nhìn mình…",
      "x": 50,
      "y": 8
     }
@@ -84,7 +85,7 @@
     {
      "who": "co",
      "type": "say",
-     "text": "Em có muốn cảm ơn ai không nào?",
+     "text": "Em có muốn nói gì với cô và các bạn không?",
      "x": 50,
      "y": 8
     }
@@ -117,7 +118,7 @@
     {
      "who": "nho",
      "type": "yell",
-     "text": "DẠ CON CẢM ƠN MẸ!",
+     "text": "DẠ, CON CẢM ƠN MẸ!",
      "x": 50,
      "y": 8
     }
@@ -177,7 +178,7 @@
     {
      "who": "hs",
      "type": "yell",
-     "text": "NÓ KÊU CÔ BẰNG MẸ KÌA!!!",
+     "text": "ĐÃNG TRÍ KÊU CÔ BẰNG MẸ KÌA!!!",
      "x": 50,
      "y": 8
     }
@@ -210,7 +211,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Người lớn gọi cái này là “mất mặt”.",
+     "text": "Cái này gọi là “mất mặt”.",
      "x": 50,
      "y": 2
     }
@@ -242,9 +243,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ra chơi, hai đứa lén cô Thủ Kho chui vào kho tìm cái mặt bị mất.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "lac",
      "type": "say",
-     "text": "Mặt của Nhớ nè. Còn nóng hổi!",
+     "text": "Mặt của Trí nè. Còn nóng hổi!",
      "x": 50,
      "y": 8,
      "off": true,
@@ -253,11 +261,11 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Khỏi! Cất nó đi! Tui không cần mặt đó!",
+     "text": "Thôi cất đi! Đeo vô mắc cỡ lắm!",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -294,7 +302,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Kiếm cho tui cái nào không biết mắc cỡ á.",
+     "text": "Tìm cho tui cái mặt nào không biết mắc cỡ đi!",
      "x": 30,
      "y": 8
     }
@@ -327,14 +335,14 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Có! Mặt dày. Đo rồi, dày ba phân.",
+     "text": "Có! Mặt dày nè. Tui đo rồi, dày ba phân!",
      "x": 50,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Mới mất tuần trước. Đồ xịn.",
+     "text": "Đeo vô là hết biết mắc cỡ, nghĩ gì nói nấy đó nha!",
      "x": 50,
      "y": 90
     }
@@ -367,7 +375,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Ê. Nhẹ người ghê.",
+     "text": "Ê, hết mắc cỡ liền! Nhẹ người ghê.",
      "x": 50,
      "y": 8
     }
@@ -415,7 +423,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sân trường, giờ ra chơi.",
+     "text": "Năm phút sau, giữa sân trường.",
      "x": 50,
      "y": 98
     }
@@ -448,7 +456,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Cho qua coi. Tui đói hơn mấy bạn nhiều.",
+     "text": "Cho tui mua trước coi. Tui đói hơn mấy bạn nhiều.",
      "x": 50,
      "y": 8
     }
@@ -488,7 +496,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Dạ tại em lười. Không có lý do nào khác.",
+     "text": "Dạ, tại em lười. Không có lý do nào khác.",
      "x": 30,
      "y": 92
     }
@@ -514,7 +522,7 @@
     {
      "who": "thay",
      "type": "say",
-     "text": "Hai chục năm dạy học… lần đầu có đứa nói thiệt.",
+     "text": "Thầy dạy hai mươi năm… lần đầu có đứa nói thật.",
      "x": 50,
      "y": 8
     }
@@ -553,7 +561,7 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Tui tính thi hát. Bữa trước ông nghe tui tập rồi, thấy sao?",
+     "text": "Tui tính thi hát. Bữa trước Trí nghe tui tập rồi đó. Thấy sao?",
      "x": 30,
      "y": 8
     }
@@ -586,7 +594,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Nghe như cưa cây. Mà cưa đều.",
+     "text": "Nghe như cưa cây. Được cái cưa đều.",
      "x": 50,
      "y": 8
     }
@@ -619,7 +627,7 @@
     {
      "who": "can",
      "type": "say",
-     "text": "…Ờ. Cảm ơn đã nói thiệt.",
+     "text": "…Ờ. Cảm ơn Trí đã nói thật.",
      "x": 50,
      "y": 8
     }
@@ -649,6 +657,13 @@
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Chiều đó, Lạc lại tưởng tìm ra chủ.",
+     "x": 50.0,
+     "y": 2.0
+    },
     {
      "who": "lac",
      "type": "yell",
@@ -683,18 +698,18 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dan",
-     "type": "say",
-     "text": "Tám mươi tám tuổi rồi cháu ơi. Răng rụng hết chớ sún gì.",
-     "x": 70,
-     "y": 8
-    },
-    {
      "who": "lac",
      "type": "say",
-     "text": "Dạ, vậy lớn hơn có chút xíu.",
+     "text": "Dạ, vậy là lớn hơn chủ con có chút xíu.",
      "x": 30,
      "y": 92
+    },
+    {
+     "who": "bacu",
+     "type": "say",
+     "text": "Bà tám mươi tám tuổi rồi con ơi. Răng rụng hết chứ sún gì!",
+     "x": 70.0,
+     "y": 8.0
     }
    ],
    "sfx": [],
@@ -718,17 +733,18 @@
     {
      "who": "bay",
      "type": "say",
-     "text": "Dạ… cho tui xin cọng hành… Phiền quá hà…",
+     "text": "Dạ… cho tui xin cọng hành… Phiền bà quá…",
      "x": 50,
      "y": 8
     },
     {
-     "who": "dan",
+     "who": "bacu",
      "type": "say",
-     "text": "Ông Bảy mất cái gì hả? Bình thường mặt dày lắm, hát rung nóc nhà mà?",
-     "x": 50,
-     "y": 92,
-     "off": true
+     "text": "Ông hát karaoke rung nóc nhà mà, sao cả tuần nay mắc cỡ dữ vậy?",
+     "x": 50.0,
+     "y": 92.0,
+     "off": true,
+     "ten": "Bà cụ móm"
     }
    ],
    "sfx": [],
@@ -752,7 +768,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bữa cơm tối. Cái mặt dày vẫn còn dính trên mặt Nhớ.",
+     "text": "Bữa cơm tối. Trí vẫn quên tháo cái mặt dày ra.",
      "x": 50,
      "y": 2
     }
@@ -785,7 +801,7 @@
     {
      "who": "banoi",
      "type": "say",
-     "text": "Nhớ nè. Hồi đó sao tự nhiên con thôi vô thăm ông?",
+     "text": "Trí nè. Hồi ông nằm viện, sao tự nhiên con thôi vô thăm?",
      "x": 70,
      "y": 8
     }
@@ -818,14 +834,14 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Tại ông kêu con bằng tên khác. Con chán.",
+     "text": "Tại ông kêu con bằng tên khác. Con chán nên thôi vô.",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "Con nói con bận. Con ở nhà chơi game.",
+     "text": "Con nói con bận. Thật ra con ở nhà chơi game.",
      "x": 50,
      "y": 90
     }
@@ -877,7 +893,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cái mặt dày chịu hết nổi, tự rớt ra.",
+     "text": "Tới cái mặt dày cũng chịu hết nổi, tự rớt ra.",
      "x": 50,
      "y": 2
     }
@@ -972,14 +988,14 @@
     {
      "who": "banoi",
      "type": "say",
-     "text": "Mấy bữa cuối ổng cứ hỏi “vô chưa, vô chưa”.",
+     "text": "Mấy bữa cuối ổng cứ hỏi hoài: “Vô chưa? Vô chưa?”",
      "x": 50,
      "y": 8
     },
     {
      "who": "banoi",
      "type": "say",
-     "text": "Chắc chai nước biển nhỏ chậm, ổng sốt ruột.",
+     "text": "Chắc ổng hỏi chai nước biển vô hết chưa. Nó chảy chậm quá mà.",
      "x": 50,
      "y": 90
     }
@@ -1012,7 +1028,7 @@
     {
      "who": "mit",
      "type": "say",
-     "text": "Bà nói ông ở trên trời. Anh Lạc leo lên lấy được không?",
+     "text": "Bà nói ông ở trên trời. Anh Lạc leo lên tìm được không?",
      "x": 50,
      "y": 8
     },
@@ -1054,7 +1070,7 @@
     {
      "who": "mit",
      "type": "say",
-     "text": "Ủa. Bữa nay anh Lạc thấp hơn hôm kia. Cây viết em hư hả?",
+     "text": "Ủa, anh Lạc thấp hơn hôm kia nè. Hay cây viết của em hư?",
      "x": 50,
      "y": 8
     }
@@ -1087,7 +1103,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Về đi. Tui không xài mày nữa đâu.",
+     "text": "Mặt dày ơi, về đi. Tui hết dám xài rồi.",
      "x": 50,
      "y": 8
     }
@@ -1120,10 +1136,11 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Trời ơi, ổng khoẻ lại rồi…",
+     "text": "Trời ơi, ông karaoke trở lại rồi…",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Hàng xóm"
     }
    ],
    "sfx": [
@@ -1193,7 +1210,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Nhớ mất cái gì vậy?",
+     "text": "Trí mất cái gì mà buồn vậy?",
      "x": 68,
      "y": 8
     },

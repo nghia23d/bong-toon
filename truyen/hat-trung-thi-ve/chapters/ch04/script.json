@@ -1,7 +1,7 @@
 {
  "n": 4,
  "title": "Con Gương",
- "hook": "Bến đò, nửa đêm, có người chèo hoài không nghỉ.",
+ "hook": "Nửa đêm, có chiếc đò chèo hoài không tới bờ. Sơn Ca đang ngồi trên đó.",
  "panels": [
   {
    "id": "ch04-p01",
@@ -15,13 +15,20 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Cả lớp chưa ai biết: đứa ngồi đó là Sơn Ca giả.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "ho",
      "type": "say",
      "text": "Ủa. Ai ngồi chỗ tui vậy?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Hò"
+     "ten": "Sơn Ca"
     }
    ],
    "sfx": [],
@@ -85,7 +92,7 @@
     {
      "who": "ho",
      "type": "yell",
-     "text": "Áaaa! Tui kìa!",
+     "text": "Áaaa! Sao có tới hai tui?",
      "x": 50,
      "y": 8
     }
@@ -111,7 +118,7 @@
     {
      "who": "co",
      "type": "say",
-     "text": "Khoan. Bên nào là bên có tui?",
+     "text": "Khoan. Tui đang nằm trên áo đứa nào vậy?",
      "x": 50,
      "y": 8
     }
@@ -137,7 +144,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tới trưa, cả dãy hành lang ai cũng giống Hò.",
+     "text": "Con Gương chui vô một đứa, rồi cả trường lần lượt biến thành Sơn Ca.",
      "x": 50,
      "y": 2
     }
@@ -163,7 +170,7 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Hông hiểu sao sáng nay tui thấy mặc vầy mới hợp!",
+     "text": "Tui ghé trường chút thôi, tự nhiên thấy mặc vầy mới hợp!",
      "x": 50,
      "y": 8
     }
@@ -196,7 +203,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Tui còn không ưa nổi tui. Mắc gì bắt chước?",
+     "text": "Tui còn không ưa nổi tui, mắc gì mọi người bắt chước?",
      "x": 50,
      "y": 8
     }
@@ -229,7 +236,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Có một đứa bắt chước kỹ nhất. Coi cổ tay nó kìa.",
+     "text": "Đứa ngồi chỗ Sơn Ca hồi sáng kìa. Cổ tay nó đeo gì vậy?",
      "x": 50,
      "y": 8
     }
@@ -255,7 +262,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trên tay nó có sợi chỉ đỏ. Hò cũng từng có một sợi.",
+     "text": "Sợi chỉ đỏ. Hồi nhỏ, Sơn Ca với bạn thân mỗi đứa đeo một sợi.",
      "x": 50,
      "y": 2
     }
@@ -288,14 +295,14 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Ngà?",
+     "text": "Én? Là Én hả?",
      "x": 50,
      "y": 8
     },
     {
      "who": "co",
      "type": "say",
-     "text": "Ai vậy?",
+     "text": "Én nào? Sao chưa kể tui nghe?",
      "x": 50,
      "y": 90,
      "off": true,
@@ -323,7 +330,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngà — bạn thân nhất của Hò, hồi trước",
+     "text": "Én — bạn thân nhất hồi nhỏ của Sơn Ca",
      "x": 50,
      "y": 2
     }
@@ -356,7 +363,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "♪ Soi gương sao thấy mặt người, chắc là ganh tị nên cười giống nhau...",
+     "text": "♪ Tóc ai cắt giống tóc mình, chắc là ganh tị nên rình học theo...",
      "x": 50,
      "y": 8
     }
@@ -382,7 +389,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trật.",
+     "text": "Trật rồi. Trong gương có người bật khóc.",
      "x": 50,
      "y": 2
     }
@@ -416,7 +423,7 @@
     {
      "who": "nga",
      "type": "say",
-     "text": "♪ Chắc là ganh tị... Ganh tị hả?",
+     "text": "Ganh tị hả? Sơn Ca nghĩ tui ganh tị hả?",
      "x": 50,
      "y": 8
     }
@@ -449,14 +456,14 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Khoan... tui ____... tui muốn nói là ____ ____...",
+     "text": "Khoan, Én ơi! Tui muốn ____ ____ Én mà!",
      "x": 50,
      "y": 8
     },
     {
      "who": "co",
      "type": "say",
-     "text": "Chết. Nó ăn chữ “xin lỗi”.",
+     "text": "Gương soi một thành hai, nên nó ăn luôn hai chữ: “xin lỗi”!",
      "x": 50,
      "y": 90,
      "off": true,
@@ -517,7 +524,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Hồi đó ai nghỉ chơi ai trước?",
+     "text": "Hồi đó, giữa hai đứa, ai nghỉ chơi trước?",
      "x": 50,
      "y": 8
     }
@@ -550,7 +557,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "...Tui. Sau đêm đó tui nghỉ chơi với hết thảy.",
+     "text": "...Tui. Sau đêm bà mất tiếng, tui nghỉ chơi với hết mọi người.",
      "x": 50,
      "y": 8
     }
@@ -576,7 +583,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày nào Ngà cũng tới gõ cửa. Suốt một tháng.",
+     "text": "Suốt một tháng, ngày nào Én cũng tới gõ cửa. Sơn Ca không mở.",
      "x": 50,
      "y": 2
     }
@@ -609,7 +616,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "♪ Mượn luôn mái tóc người ta, để coi bạn có nhận ra tui không...",
+     "text": "♪ Én mang mái tóc Sơn Ca, sợ không giống bạn thì xa nhau hoài...",
      "x": 50,
      "y": 8
     }
@@ -635,7 +642,7 @@
     {
      "who": "nga",
      "type": "say",
-     "text": "Tui tưởng giống bà thì bà hết bỏ tui.",
+     "text": "Tui tưởng giống Sơn Ca thì Sơn Ca không bỏ tui nữa.",
      "x": 50,
      "y": 8
     }
@@ -694,7 +701,7 @@
     {
      "who": "ho",
      "type": "yell",
-     "text": "Xin lỗi! Xin lỗi! Trời ơi có lại chữ rồi! Xin lỗi!",
+     "text": "Xin lỗi! Nói được rồi! Én ơi, tui xin lỗi!",
      "x": 50,
      "y": 8
     }
@@ -720,11 +727,11 @@
     {
      "who": "nga",
      "type": "say",
-     "text": "Hồi đó đứng ngoài cửa, tui nghe bà hát lén vô lu nước đó nha.",
+     "text": "Hồi nghỉ chơi, tui vẫn rình nghe Sơn Ca chui đầu vô lu nước hát lén đó.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Ngà"
+     "ten": "Én"
     }
    ],
    "sfx": [],
@@ -781,7 +788,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bà Sáu đếm: bốn lá. Bà gõ mõ. Vẫn ba tiếng.",
+     "text": "Bà Phượng đếm được bốn lá. Rồi bà gõ mõ, vẫn đúng ba tiếng.",
      "x": 50,
      "y": 2
     }

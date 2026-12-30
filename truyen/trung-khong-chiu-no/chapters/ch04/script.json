@@ -1,7 +1,7 @@
 {
  "n": 4,
  "title": "Đêm nước lên",
- "hook": "Trong vỏ, có đứa nghe hết.",
+ "hook": "Vì sao nó phải trốn? Chuyện bắt đầu từ hai năm trước, bên trong vỏ trứng.",
  "panels": [
   {
    "id": "ch04-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nửa đêm. Đê vỡ.",
+     "text": "Nửa đêm, đê vỡ. Lò ấp nhà Út Đậu nằm ngoài đồng, ngập trước tiên.",
      "x": 50,
      "y": 2
     }
@@ -51,7 +51,7 @@
     {
      "who": "ma",
      "type": "yell",
-     "text": "Đậu! Mười ngàn trứng! Đem hết lên gác!",
+     "text": "Út! Mười ngàn hột vịt! Đem hết lên gác!",
      "x": 50,
      "y": 8
     }
@@ -84,7 +84,7 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Dạ! Má chạy đi kêu người, để con!",
+     "text": "Dạ! Má đi kêu người tới giúp, để con bưng!",
      "x": 50,
      "y": 8
     }
@@ -117,7 +117,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Một mình, sáu mươi giỏ.",
+     "text": "Một mình Út Đậu bưng sáu mươi giỏ trứng lên gác.",
      "x": 50,
      "y": 2
     }
@@ -231,7 +231,15 @@
    "action_en": "1boy, solo, from above, indoors, night, dark water. The boy: {dau.nua}, lying in shallow dark water, his legs under one huge wooden beam, eyes closed, wet hair.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cây xà gãy xuống, đè cứng hai chân cậu.",
+     "x": 50.0,
+     "y": 2.0
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
@@ -253,7 +261,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nước lên từng gang tay.",
+     "text": "Nước lên từng gang tay. Cậu vẫn chưa tỉnh.",
      "x": 50,
      "y": 2
     }
@@ -357,7 +365,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Gai cắm vô gỗ, gỡ hoài không ra.",
+     "text": "Gai nó cắm ngập vào gỗ, chắc như đinh. Cây xà nhích lên.",
      "x": 50,
      "y": 2
     }
@@ -383,11 +391,11 @@
     {
      "who": "dieu",
      "type": "yell",
-     "text": "Đậu! Má ông kêu tui tới nè!",
+     "text": "Út Đậu! Má cậu kêu tôi tới cứu đây!",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Diều"
+     "ten": "Nga"
     }
    ],
    "sfx": [],
@@ -443,7 +451,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Gỡ được gai ra, nó kê liền cái chiếu ở giữa. Sợ đâm trúng người ta.",
+     "text": "Nó kê cuộn chiếu đỡ đầu Út Đậu, sợ gai mình đâm trúng cậu.",
      "x": 50,
      "y": 2
     }
@@ -538,7 +546,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cơm nếp dán vỏ. Coi bộ quen tay lắm.",
+     "text": "Nó chui lại vào vỏ, lấy nắm xôi giấu sẵn dán kín. Làm hoài nên quen tay.",
      "x": 50,
      "y": 2
     }
@@ -571,7 +579,7 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Cục đâu?",
+     "text": "Cục Cưng đâu rồi?",
      "x": 50,
      "y": 8
     }
@@ -604,7 +612,7 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "Đây. Nó... nó nằm yên chỗ cũ.",
+     "text": "Trứng của cậu đây. Nó... nó nằm yên trên kệ, thật đó.",
      "x": 50,
      "y": 8
     }
@@ -637,7 +645,7 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "May quá. Tui tưởng mất mày rồi.",
+     "text": "May quá. Tui tưởng mất Cục Cưng rồi.",
      "x": 50,
      "y": 8
     }
@@ -663,20 +671,20 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "Ông biết trong đó là con gì không?",
+     "text": "Cậu có biết trong đó là con gì không?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Diều"
+     "ten": "Nga"
     },
     {
      "who": "dau",
      "type": "say",
-     "text": "Trứng mà.",
+     "text": "Thì là trứng mà.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Đậu"
+     "ten": "Út Đậu"
     }
    ],
    "sfx": [],
@@ -700,7 +708,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Lạ ghê. Nước rút lẹ như có ai đứng chắn vậy.",
+     "text": "Lạ ghê. Nước tới chân Hòn Trứng là đứng lại hết.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -735,7 +743,7 @@
     {
      "who": "ma",
      "type": "say",
-     "text": "Cây đà bự vậy, ai nhấc nổi mà cứu nó?",
+     "text": "Cây xà bự vậy, ai nhấc nổi mà cứu thằng Út?",
      "x": 50,
      "y": 8,
      "off": true,
@@ -744,11 +752,11 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "Dạ... con Sa.",
+     "text": "Dạ... Kẹo Bông nhà con. Nó... khỏe lắm.",
      "x": 60,
      "y": 90,
      "off": true,
-     "ten": "Diều"
+     "ten": "Nga"
     }
    ],
    "sfx": [],
@@ -779,14 +787,14 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "Tui không nói ai hết. Tui hứa.",
+     "text": "Tôi hứa không nói ai hết. Nhà tôi hứa là giữ lời.",
      "x": 50,
      "y": 8
     },
     {
      "who": "dieu",
      "type": "say",
-     "text": "Mà... sao mày trốn?",
+     "text": "Mà sao Cục Cưng phải trốn?",
      "x": 50,
      "y": 90
     }

@@ -1,7 +1,7 @@
 {
   "n": 2,
-  "title": "Dấu sáp mười năm",
-  "hook": "Một bàn tay đeo găng đen giật phong thư khỏi ống.",
+  "title": "Lá thư không tên",
+  "hook": "Ai vừa giật lá thư? Hắn cần nó để làm gì?",
   "panels": [
     {
       "id": "ch02-p01",
@@ -25,7 +25,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Dấu sáp kéo lá thư về phía người nhận. Càng gần, dấu càng sáng.",
+          "text": "Dấu sáp trên thư kéo Nagi về phía người nhận. Càng gần, nó càng sáng.",
           "x": 50,
           "y": 98
         }
@@ -72,7 +72,7 @@
         {
           "who": "vy",
           "type": "inner",
-          "text": "Được. Dẫn đường đi.",
+          "text": "Được rồi, kéo từ từ thôi. Ta đi đây.",
           "x": 60,
           "y": 10
         }
@@ -105,7 +105,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Gió cả thành bị khóa. Tín sứ chỉ còn chút sức gió dự trữ.",
+          "text": "Hết gió, thuyền bay chở gạo không về được. Người ta đồn có kẻ nhốt gió.",
           "x": 50,
           "y": 2
         }
@@ -138,9 +138,16 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Phong Tín Đường, hội tín sứ.",
+          "text": "Lá thư kéo về phía vực sâu. Không bay qua được, Nagi ghé hội đưa thư hỏi.",
           "x": 50,
           "y": 2
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Không ai biết dấu sáp này. Họ chỉ cô tới gặp bà Ume.",
+          "x": 50.0,
+          "y": 98.0
         }
       ],
       "sfx": [],
@@ -177,14 +184,14 @@
         {
           "who": "seller",
           "type": "yell",
-          "text": "Cáo của cô ăn bánh! Ba đồng!",
+          "text": "Cáo của cô ăn vụng bánh! Ba đồng!",
           "x": 19,
           "y": 10
         },
         {
           "who": "vy",
           "type": "say",
-          "text": "Nó không phải của ta.",
+          "text": "Cáo nào? Ta có thấy con cáo nào đâu.",
           "x": 30,
           "y": 88
         }
@@ -249,7 +256,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Tối đó, dấu sáp dẫn Vy tới một trà quán cũ.",
+          "text": "Tối đó, Nagi tìm tới quán trà của bà Ume.",
           "x": 50,
           "y": 98
         }
@@ -286,25 +293,25 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Bà Ume — chủ quán trà, từng là tín sứ nổi tiếng.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
           "who": "batu",
           "type": "say",
-          "text": "Quán nghỉ rồi. Mai quay lại.",
+          "text": "Quán đóng cửa rồi. Mai quay lại.",
           "x": 32,
           "y": 12
         },
         {
           "who": "vy",
           "type": "say",
-          "text": "Ta tìm người nhận thư.",
+          "text": "Ta không khát. Ta tới hỏi về một dấu sáp.",
           "x": 72,
           "y": 24
-        },
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Bà Tư — chủ trà quán, từng là tín sứ.",
-          "x": 50,
-          "y": 2
         }
       ],
       "sfx": [],
@@ -360,7 +367,7 @@
         {
           "who": "batu",
           "type": "inner",
-          "text": "Dấu sáp này… Tưởng bão nuốt mất rồi chứ.",
+          "text": "Lá thư đó! Tưởng bão cuốn mất từ đời nào rồi chứ…",
           "x": 50,
           "y": 10
         }
@@ -399,14 +406,14 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Bỏ xuống, nha đầu. Vì lá thư đó, lão nương mất một chân.",
+          "text": "Bỏ lá thư đó đi, nhóc. Vì nó mà già này mất một chân.",
           "x": 64,
           "y": 10
         },
         {
           "who": "vy",
           "type": "say",
-          "text": "Thư đã nhận là thư phải tới.",
+          "text": "Mất cả cái chân rồi mà thư chưa tới thì uổng lắm.",
           "x": 32,
           "y": 88
         }
@@ -439,9 +446,9 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Bà biết lá thư này. Gửi cho ai?",
-          "x": 40,
-          "y": 10
+          "text": "Bà biết thư này gửi cho ai, đúng không?",
+          "x": 38.0,
+          "y": 89.0
         }
       ],
       "sfx": [],
@@ -480,7 +487,7 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Gửi lão Trấn, người giữ gió ở tầng chín Tháp Phong.",
+          "text": "…Thôi được. Thư gửi lão Genzo, người trông gió trên Tháp Gió.",
           "x": 50,
           "y": 88
         }
@@ -513,7 +520,7 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Vậy ta lên tầng chín.",
+          "text": "Tháp Gió à? Nhìn cũng gần. Không bay được thì ta đi bộ.",
           "x": 50,
           "y": 12
         }
@@ -546,7 +553,7 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Chín tầng. Nha đầu định leo bộ?",
+          "text": "Đi bộ? Lão ở tận tầng chín, giữa trời đó nhóc.",
           "x": 55,
           "y": 88
         }
@@ -580,7 +587,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Sói bão — đàn sói mây giông canh tháp cho lão Trấn.",
+          "text": "Sói bão — đàn sói mây giông canh Tháp Gió, đang lùng thứ gì đó.",
           "x": 50,
           "y": 98
         }
@@ -609,7 +616,15 @@
       "action_en": "BA TU setting the teapot down, face hardening",
       "background_en": "carved lattice windows, lanterns",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "batu",
+          "type": "say",
+          "text": "Sói bão tới cửa sổ rồi. Muốn giao thư thì chạy ngay lối này, nhóc!",
+          "x": 56.0,
+          "y": 87.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -658,7 +673,7 @@
         {
           "who": "batu",
           "type": "inner",
-          "text": "Lão nương nợ lão ấy một lời… mười năm chưa dám nói.",
+          "text": "Mười năm rồi, mình vẫn chưa dám lên xin lỗi lão Genzo.",
           "x": 18,
           "y": 84
         }
@@ -728,7 +743,7 @@
         {
           "who": "vy",
           "type": "shout",
-          "text": "Ngươi!",
+          "text": "Kẻ nào?!",
           "x": 30,
           "y": 88
         }

@@ -12,10 +12,10 @@ Nét chốt 28/12/2026 sau khi so bốn kiểu: viền đậm sạch, tô mảng
 ## 2. Xưng hô
 | Ai | Xưng / gọi |
 | --- | --- |
-| Mun | tui hoặc tôi – cậu (Hạc); con – thầy, bác, cô |
-| Hạc | tôi – cậu; con – cha, mẹ |
-| Thầy Dù | thầy – con; tao – mày (Lặng) |
-| Lặng | ta – ngươi khi đeo mặt nạ, tao – mày khi bỏ mặt nạ |
+| Haru | tui – cậu (Rin); con – thầy, bác, cô; tui – ông (Shiro) |
+| Rin | tôi – cậu; con – cha, mẹ |
+| Thầy Kumo | thầy – con; tao – mày (Shiro) |
+| Shiro (trước chương 5 gọi là Mặt Nạ Trắng) | tao – mày; với Yuki: anh Hai – em |
 | Trưởng làng | ta – các người, cậu; cha – con |
 
 Đúng giọng: "Thấy chưa? Đèn thấp, bóng dài." Sai giọng: "Bổn tọa…", "Cậu ấy thật là tuyệt vời quá đi!".
@@ -33,4 +33,4 @@ A đêm, một đèn vàng, sương · B ngày sáng, hài · C trong nhà ấm 
 Avoid: any text, letters, numbers, watermark, photorealism, 3D render look, headbands with metal plates, ninja masks, hand seals, blood, gore, nudity, extra limbs, cluttered background.
 
 ## 7. SFX và giới hạn
-CỐC… CỐC CỐC (chữ ký của truyện) · XOẸT · VÙ · KENG · RẦM · KẸT… Không máu: Mun bị thương thì lem than, người khác bị thương thì chỉ thấy đau. Không ai chết trên trang.
+CỐC… CỐC CỐC (chữ ký của truyện) · XOẸT · VÙ · KENG · RẦM · KẸT… Không máu: Haru bị thương thì lem than, người khác bị thương thì chỉ thấy đau. Không ai chết trên trang.

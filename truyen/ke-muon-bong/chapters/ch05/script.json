@@ -1,7 +1,7 @@
 {
  "n": 5,
  "title": "Dưới cây dù",
- "hook": "Bóng của thầy chỉ còn đôi chân. Ai đã cắt bóng thầy?",
+ "hook": "Bóng của thầy chỉ còn đôi chân. Thầy đã giấu Haru chuyện gì suốt mười sáu năm?",
  "panels": [
   {
    "id": "ch05-p01",
@@ -24,7 +24,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn bốn ngày nữa là Ngày Trời Tắt.",
+     "text": "Mặt Nạ Trắng rút đi rồi. Còn bốn ngày nữa là Ngày Trời Tắt.",
      "x": 50.0,
      "y": 4.0
     },
@@ -106,7 +106,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Ăn xong ra sân. Tôi dạy cậu né.",
+     "text": "Hắn thế nào cũng quay lại. Ra sân liền, tôi dạy cậu né.",
      "x": 50.0,
      "y": 94.0
     }
@@ -182,7 +182,7 @@
     {
      "who": "mun",
      "type": "shout",
-     "text": "Cậu ném hay cậu trả thù vậy?",
+     "text": "Cậu dạy né hay cậu trả thù vậy?",
      "x": 50.0,
      "y": 91.0
     }
@@ -217,11 +217,11 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Ếch ơi, cho mượn cái bóng nha!",
+     "text": "Khỏi né! Ếch ơi, cho tui mượn bóng nha!",
      "x": 50.0,
      "y": 90.0,
      "off": true,
-     "ten": "Mun"
+     "ten": "Haru"
     }
    ],
    "sfx": [],
@@ -259,7 +259,7 @@
     {
      "who": "mun",
      "type": "shout",
-     "text": "Trời, tui nhảy cao dữ thần luôn!",
+     "text": "Nhảy cao cỡ này, hắn chém sao tới!",
      "x": 50.0,
      "y": 95.0
     }
@@ -293,9 +293,24 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bóng ếch để nhảy. Bóng diều để lượn. Mỗi thứ một chiêu.",
+     "text": "Mượn thêm bóng diều, Haru bay luôn.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Haru hết cười. Cậu nhảy xuống, đứng cho Rin ném tiếp.",
      "x": 50.0,
      "y": 94.0
+    },
+    {
+     "who": "hac",
+     "type": "shout",
+     "text": "Bay cao mà làm gì? Hắn chém trúng là con ếch đau thay cậu đó!",
+     "x": 30.0,
+     "y": 72.0,
+     "off": true
     }
    ],
    "sfx": [],
@@ -327,7 +342,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn né đá thì không bóng nào né giùm.",
+     "text": "Bị ném tới chiều, Haru mới né được loạt đầu tiên.",
      "x": 50.0,
      "y": 4.0
     },
@@ -386,16 +401,23 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Chiều hôm sau. Mặt Nạ Trắng vẫn chưa quay lại.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "hac",
      "type": "say",
-     "text": "Hôm nay chín lỗi. Bữa đầu ba chục. Khá hơn rồi.",
+     "text": "Hôm nay chín lỗi. Hôm qua ba chục. Khá hơn rồi.",
      "x": 72.0,
      "y": 5.0
     },
     {
      "who": "mun",
      "type": "inner",
-     "text": "Cổ mới khen mình kìa! Cộc nghe chưa?",
+     "text": "Rin mới khen mình kìa! Cộc nghe chưa?",
      "x": 28.0,
      "y": 70.0
     },
@@ -429,25 +451,18 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tối đó, phòng mẹ Hạc.",
+     "text": "Tối đó, trong phòng mẹ Rin. Mất bóng tám năm, bà nhìn con như người lạ.",
      "x": 24.0,
      "y": 4.0
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Mẹ. Đây là Mun. Nó… bạn con.",
+     "text": "Mẹ, đây là Haru. Cậu ấy là… bạn con.",
      "x": 50.0,
      "y": 64.0,
      "off": true,
-     "ten": "Hạc"
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Mẹ Hạc — mất bóng đã tám năm",
-     "x": 50.0,
-     "y": 98.0
+     "ten": "Rin"
     }
    ],
    "sfx": [],
@@ -479,7 +494,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Dạ con chào cô. Bữa nào Hạc cũng đếm coi con mắc mấy lỗi.",
+     "text": "Dạ con chào cô. Ngày nào Rin cũng đếm coi con có mấy lỗi.",
      "x": 62.0,
      "y": 93.0
     }
@@ -519,7 +534,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Cô mau khoẻ rồi rầy Hạc giùm con.",
+     "text": "Cô mau khoẻ rồi la Rin giùm con nha.",
      "x": 40.0,
      "y": 93.0
     }
@@ -559,7 +574,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tám năm nay, lần đầu Hạc cười trong phòng mẹ.",
+     "text": "Tám năm nay, lần đầu Rin cười trong phòng mẹ.",
      "x": 50.0,
      "y": 93.0
     }
@@ -586,7 +601,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn hai ngày. Trong làng bắt đầu có lời đồn.",
+     "text": "Còn hai ngày. Có người nói Haru giống Mặt Nạ Trắng, cả làng đồn cậu là con hắn.",
      "x": 50.0,
      "y": 4.0
     },
@@ -627,7 +642,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Nói bậy! Tui bị bỏ rơi, cha là ai tui còn không biết.",
+     "text": "Đâu có! Cha tui là ai tui còn không biết, sao mấy người biết?",
      "x": 50.0,
      "y": 92.0
     }
@@ -654,21 +669,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Có ông lão đứng lại, nhìn Mun thật lâu.",
+     "text": "Có ông lão đứng lại, nhìn Haru thật lâu.",
      "x": 50.0,
      "y": 4.0
     },
     {
      "who": "dan",
      "type": "say",
-     "text": "Mặt mày… y chang một đứa hồi xưa, lúc nó mười sáu. Nó tên Lặng.",
+     "text": "Mày giống y thằng Shiro làng mình, hồi nó mười sáu tuổi.",
      "x": 50.0,
      "y": 46.0
     },
     {
      "who": "dan",
      "type": "say",
-     "text": "Tám năm trước, tao thấy tận mặt nó vác lưỡi hái. Kẻ cắt bóng chính là nó.",
+     "text": "Nó chính là Mặt Nạ Trắng. Tám năm trước, tao đã thấy mặt thật của nó.",
      "x": 50.0,
      "y": 94.0
     }
@@ -702,7 +717,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mun chạy một mạch về tìm thầy.",
+     "text": "Haru chạy một mạch về tìm thầy.",
      "x": 50.0,
      "y": 98.0
     }
@@ -742,7 +757,7 @@
     {
      "who": "mun",
      "type": "shout",
-     "text": "Thầy! Lặng là cha con hả?",
+     "text": "Thầy! Shiro là cha con hả?",
      "x": 31.0,
      "y": 95.0
     }
@@ -810,14 +825,14 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Lặng không phải cha con… Sao mặt con y chang ổng?",
+     "text": "Không phải cha, sao người ta nói con giống hắn như đúc?",
      "x": 50.0,
      "y": 76.0
     },
     {
      "who": "mun",
      "type": "say",
-     "text": "Vậy con là cái gì hả thầy?",
+     "text": "Vậy rốt cuộc con là ai hả thầy?",
      "x": 50.0,
      "y": 92.0
     }
@@ -851,7 +866,7 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Con là… Thôi, vô nhà đã. Thầy đứng không nổi nữa.",
+     "text": "Con là… là… Chắc tối nay mưa…",
      "x": 50.0,
      "y": 90.0
     }
@@ -878,7 +893,7 @@
     {
      "who": "mun",
      "type": "inner",
-     "text": "Thầy… vừa buông dù?!",
+     "text": "Cây dù! Có bao giờ thầy buông nó ra đâu!",
      "x": 50.0,
      "y": 9.0,
      "off": true
@@ -921,7 +936,7 @@
     {
      "who": "mun",
      "type": "inner",
-     "text": "Bóng của thầy… chỉ còn đôi chân. Nửa trên bị ai cắt mất, mép thẳng băng!",
+     "text": "Bóng của thầy chỉ còn đôi chân! Nửa trên bị ai cắt mất rồi!",
      "x": 50.0,
      "y": 93.6,
      "off": true
@@ -1045,14 +1060,14 @@
     {
      "who": "mun",
      "type": "inner",
-     "text": "Mười sáu năm, vô tới nhà rồi thầy vẫn che dù. Thì ra là để giấu cái này.",
+     "text": "Ở trong nhà thầy cũng che dù. Thì ra là để giấu cái bóng.",
      "x": 50.0,
      "y": 80.0
     },
     {
      "who": "mun",
      "type": "inner",
-     "text": "Ai? Ai cắt bóng thầy?!",
+     "text": "Hay Mặt Nạ Trắng cắt? Vậy sao thầy giấu con?",
      "x": 50.0,
      "y": 94.0
     }

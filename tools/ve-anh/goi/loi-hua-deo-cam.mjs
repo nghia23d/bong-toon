@@ -1,4 +1,4 @@
-// Gói tuyết và lời hứa: truyện Sói Không Thất Hứa, vẽ bằng Anima trên máy Mac (thẻ nét ở truyen/soi-khong-that-hua/world.json → anime).
+// Gói tuyết và lời hứa: truyện Đừng Hứa Với Sói, vẽ bằng Anima trên máy Mac (thẻ nét ở truyen/soi-khong-that-hua/world.json → anime).
 // Bản dưới dùng khi chấm ảnh, hoặc khi phải nhờ Codex/klein vẽ bù.
 export const ROLE = 'an original Vietnamese fantasy road-trip webtoon in snowy mountains';
 export const STYLE = 'Original fantasy adventure webtoon, full color 2D anime illustration for phone reading. Thin elegant ink lineart with fine hatching, soft grey wash shading, limited palette of snow white, muted grey blue and one deep red accent, beautiful expressive eyes, bright fair faces. Old wooden mountain towns under heavy snow.';

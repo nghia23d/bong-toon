@@ -1,7 +1,7 @@
 {
   "n": 3,
-  "title": "Lá vông",
-  "hook": "Đêm đó, có người rải hạt vào cỏ của Bạch.",
+  "title": "Đừng cho hổ thắng",
+  "hook": "Quyên nhảy xuống xem. Ngay lúc đó, Bờm cầm đèn bước tới.",
   "panels": [
     {
       "id": "ch03-p01",
@@ -31,14 +31,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Còn 26 ngày tới đấu xuân.",
+          "text": "Còn 26 ngày. Nhân lúc Tể tướng hỏi chuyện Hoạch, Quyên lén cho hổ ăn lá vông.",
           "x": 50,
           "y": 2
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Phụ chính Đoàn Khiêm — người giữ ấn, cầm quyền cả triều đình",
+          "text": "Tể tướng Đoàn Khiêm — người nắm hết quyền thay vua trẻ",
           "x": 50,
           "y": 98
         }
@@ -102,7 +102,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Gầy rồi. Tốt.",
+          "text": "Gầy, lại lờ đờ. Tốt.",
           "x": 42,
           "y": 54
         }
@@ -141,7 +141,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Ngươi là con gái lão Lãnh?",
+          "text": "Ngươi là con gái lão Đỗ nuôi hổ?",
           "x": 45,
           "y": 8,
           "than": 66
@@ -215,7 +215,7 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Bốn năm trước, ba trăm quan cũ mất đầu. Nhờ vậy ông ta mới lên giữ ấn.",
+          "text": "Bốn năm trước ba trăm quan mất đầu, nhờ vậy ông ta mới lên làm Tể tướng.",
           "x": 50,
           "y": 88
         }
@@ -262,7 +262,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Ngày cắt vuốt, lão phu sẽ tự tới đếm móng.",
+          "text": "Ngày cắt vuốt, lão phu sẽ tới đếm từng cái móng.",
           "x": 80,
           "y": 7,
           "than": 64
@@ -308,7 +308,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Ổng tới, bên voi tụi tui cũng nín thở.",
+          "text": "Ông ấy tới, bên chuồng voi tụi tui cũng nín thở.",
           "x": 66,
           "y": 8,
           "than": 40
@@ -316,7 +316,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Riêng Mun thì vẫn ngáp.",
+          "text": "Riêng Hổ Phách thì ngáp.",
           "x": 25,
           "y": 62,
           "than": 30
@@ -364,7 +364,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Thịt bên Nha Lễ phát có trộn lá vông. Ăn vào là hổ ngủ.",
+          "text": "Thịt bộ Lễ phát có trộn lá vông. Hổ ăn vào là ngủ.",
           "x": 24,
           "y": 24,
           "than": 30
@@ -398,7 +398,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Hổ ngủ thì voi thắng. Năm nào cũng rứa.",
+          "text": "Hèn chi ba năm nay voi thắng dễ rứa.",
           "x": 50,
           "y": 8
         }
@@ -449,9 +449,16 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Chiều, Thừa dắt Bạch sang chơi.",
-          "x": 50,
-          "y": 98
+          "text": "Chiều hôm đó.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
+          "who": "cam",
+          "type": "say",
+          "text": "Voi với hổ, lần nào cũng phải có con chết sao?",
+          "x": 52.0,
+          "y": 54.0
         }
       ],
       "sfx": [],
@@ -488,7 +495,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Bà tui kể: đời Thánh Tổ, có lần voi với hổ đứng yên hết ba hồi trống.",
+          "text": "Có một lần không con nào chết! Bà tui kể, chuyện hai trăm năm trước.",
           "x": 33,
           "y": 14,
           "than": 40
@@ -496,7 +503,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Không con nào đụng con nào.",
+          "text": "Hết ba hồi trống, voi với hổ không thèm đụng nhau.",
           "x": 32,
           "y": 82,
           "than": 36
@@ -523,7 +530,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Quan coi điềm tâu: “Trời không nói.” Nghĩa là trời không chọn bên nào. Cả hai được thả về núi.",
+          "text": "Quan đánh trống tâu: “Trời không nói!” Không bên nào thắng, cả hai được thả về núi.",
           "x": 50,
           "y": 98
         }
@@ -602,7 +609,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Đêm, Cẩm nhặt hết lá vông khỏi thịt của Mun.",
+          "text": "Đêm đó, Quyên nhặt sạch lá vông ra khỏi thịt.",
           "x": 50,
           "y": 2
         }
@@ -635,7 +642,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Cô gói lại một ít lá, giữ làm bằng chứng.",
+          "text": "Cô gói lại một ít, để dành làm bằng chứng.",
           "x": 50,
           "y": 98
         }
@@ -674,7 +681,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Cô muốn thằng Mun thắng hả?",
+          "text": "Cô muốn hổ thắng voi của tui hả?",
           "x": 68,
           "y": 14,
           "than": 42
@@ -708,7 +715,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Đừng cho nó thắng, Cẩm à. Có chuyện cô chưa biết đâu.",
+          "text": "Đừng cho nó thắng, cô Quyên à. Hổ thắng là có người chết.",
           "x": 50,
           "y": 8
         }
@@ -741,7 +748,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Cẩm ngẩng lên. Thừa đi mất, chỉ còn thấy vạt khăn.",
+          "text": "Quyên ngẩng lên thì Bờm đã đi mất.",
           "x": 50,
           "y": 98
         }
@@ -780,7 +787,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Canh ba. Cẩm ngồi canh trên bờ tường.",
+          "text": "Nửa đêm, Quyên không ngủ được, lên bờ tường ngồi.",
           "x": 50,
           "y": 2
         }
@@ -856,7 +863,7 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Có kẻ rải gì vào cỏ của Bạch!",
+          "text": "Có kẻ rải gì đó vào cỏ của Ngà!",
           "x": 50,
           "y": 90
         }

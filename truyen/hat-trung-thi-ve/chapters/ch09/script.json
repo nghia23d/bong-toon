@@ -1,7 +1,7 @@
 {
  "n": 9,
  "title": "Ba tiếng mõ",
- "hook": "Trong hộp còn một lá. Lá trắng.",
+ "hook": "Lá Trắng còn trốn trong Sơn Ca. Không dám hát, cô bé sẽ mất sạch mọi chữ.",
  "panels": [
   {
    "id": "ch09-p01",
@@ -22,20 +22,27 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Trong nhà bà Phượng, khói vừa tan.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "ho",
      "type": "say",
-     "text": "Đêm đó nào?",
+     "text": "Bà gõ ba tiếng? Đêm nào?",
      "x": 50,
      "y": 8
     },
     {
      "who": "vang",
      "type": "say",
-     "text": "Đêm Hò lên hô. Hò bịt tai chạy, đâu có nghe.",
+     "text": "Đêm Sơn Ca lên hát đó. Sơn Ca bịt tai chạy nên đâu có nghe.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Vang"
+     "ten": "Chòe"
     }
    ],
    "sfx": [],
@@ -59,14 +66,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Câu của Hò vừa dứt thì pháo nổ. Cả sân không ai nghe gì nữa.",
+     "text": "Sơn Ca vừa hát xong thì pháo nổ. Cả sân không nghe được gì nữa.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Chỉ có Vang đang tựa trống, sát bên bà.",
+     "text": "Chỉ có Chích Chòe ngồi sát sân khấu, ngay cạnh bà, là nghe.",
      "x": 50,
      "y": 98
     }
@@ -144,7 +151,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Rồi tai Vang tắt.",
+     "text": "Tiếng thứ ba vừa dứt, tai Chích Chòe không nghe được nữa.",
      "x": 50,
      "y": 2
     }
@@ -185,7 +192,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Ba tiếng rõ ràng. Năm năm nay tui cứ tưởng mình sốt nên nghe lộn.",
+     "text": "Ba tiếng, tui đếm rõ ràng. Vậy mà cứ tưởng mình sốt nên nghe lộn.",
      "x": 50,
      "y": 8
     }
@@ -218,9 +225,16 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Ba tiếng là... trúng rồi.",
+     "text": "Gõ ba tiếng là... hát trúng rồi mà.",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hồi đó bài chưa ăn chữ ai. Trúng hay trật, chỉ biết nhờ tiếng mõ.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -244,7 +258,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Giấy bác sĩ giấu trong khăn, đề năm năm trước. Mười ngày trước đêm Hò hô.",
+     "text": "Trong khăn là giấy khám bệnh, viết từ mười ngày trước đêm Sơn Ca hát.",
      "x": 50,
      "y": 2
     }
@@ -277,7 +291,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "“Cổ họng hư nặng. Qua Tết là không nói được nữa.”",
+     "text": "“Thanh quản tổn thương nặng. Vài tuần nữa có thể mất tiếng hẳn.”",
      "x": 50,
      "y": 8
     }
@@ -310,14 +324,14 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Bà biết trước mà giấu, sợ con buồn?",
+     "text": "Bà bệnh từ trước, mà bà giấu vì sợ con buồn hả?",
      "x": 50,
      "y": 8
     },
     {
      "who": "ho",
      "type": "say",
-     "text": "“Quấn chiếc khăn len... giấu quen một mình.” Con hát trúng hả bà?",
+     "text": "“Cười mà không nói, đã quen giấu rồi...” Vậy là con hát trúng hả bà?",
      "x": 50,
      "y": 90
     }
@@ -375,7 +389,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm nào bà cũng ngồi bên này vách.",
+     "text": "Đêm đó Sơn Ca trốn trong mền. Sáng ra, bà không nói được nữa.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Năm năm nay, đêm nào bà cũng ngồi sát vách, gõ cho Sơn Ca nghe.",
      "x": 50,
      "y": 2
     }
@@ -416,7 +437,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bên kia, Hò trùm mền khóc. Ban ngày bà chìa mõ ra, Hò lại quay đi.",
+     "text": "Bên kia, Sơn Ca trùm mền khóc. Ban ngày, hễ thấy bà đưa mõ là quay đi.",
      "x": 50,
      "y": 2
     }
@@ -442,7 +463,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trúng rồi. Trúng rồi. Không phải tại con. Năm năm, đêm nào cũng nói.",
+     "text": "Đêm nào tiếng mõ cũng nói một câu: “Con hát trúng rồi. Không phải tại con.”",
      "x": 50,
      "y": 2
     }
@@ -475,7 +496,7 @@
     {
      "who": "ho",
      "type": "yell",
-     "text": "Sao con hổng hỏi! Sao con hổng hỏi bà một lần!",
+     "text": "Sao con không hỏi! Sao con không hỏi bà một lần!",
      "x": 50,
      "y": 8
     }
@@ -534,7 +555,7 @@
     {
      "who": "co",
      "type": "say",
-     "text": "Khóc hả?",
+     "text": "Cô ơi, Chích Chòe đứng ngoài kia khóc kìa!",
      "x": 50,
      "y": 8,
      "off": true,
@@ -542,10 +563,10 @@
     },
     {
      "who": "vang",
-     "type": "say",
-     "text": "Có nghe gì đâu mà khóc.",
-     "x": 50,
-     "y": 90
+     "type": "inner",
+     "text": "Ai mà khóc. Tại trăng sáng quá, chói mắt mình thôi.",
+     "x": 50.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -569,7 +590,7 @@
     {
      "who": "tam",
      "type": "say",
-     "text": "Chị Sáu... em xin lỗi chị. Năm năm rồi.",
+     "text": "Chị Phượng... em xin lỗi chị. Năm năm rồi em mới dám qua.",
      "x": 50,
      "y": 90,
      "off": true,
@@ -597,11 +618,11 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Bài một nha bà. Chữ này là “bà”.",
+     "text": "Con dạy bà viết nha. Bài một: chữ “bà”.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Hò"
+     "ten": "Sơn Ca"
     }
    ],
    "sfx": [],
@@ -625,7 +646,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bảy chục tuổi, bà Sáu viết chữ đầu tiên. Bà không viết chữ “bà”.",
+     "text": "Bảy mươi tuổi, bà Phượng viết chữ đầu tiên. Mà không phải chữ “bà”.",
      "x": 50,
      "y": 2
     }
@@ -658,7 +679,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bà viết chữ “Hò”. Thiếu dấu.",
+     "text": "Bà viết: “Son Ca”. Chữ ơ thiếu mất cái râu.",
      "x": 50,
      "y": 2
     }
@@ -684,7 +705,7 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Tám lá nằm hết trên áo rồi! Còn một lá nữa đâu ta?",
+     "text": "Tám lá nằm đủ trên áo rồi! Còn lá thứ chín đâu ta?",
      "x": 50,
      "y": 8,
      "off": true,
@@ -712,7 +733,7 @@
     {
      "who": "co",
      "type": "say",
-     "text": "Lá trắng. Chưa ai thấy hình nó bao giờ.",
+     "text": "Là Lá Trắng đó. Nó chảnh hơn cả tui, chưa ai thấy hình nó bao giờ.",
      "x": 50,
      "y": 90,
      "off": true,
@@ -772,7 +793,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Hò. Nó ở sau lưng Hò. Giấy trắng trên áo trắng, ai mà thấy!",
+     "text": "Nó trốn sau lưng Sơn Ca kìa. Giấy trắng trên áo trắng, ai mà thấy!",
      "x": 50,
      "y": 8
     }

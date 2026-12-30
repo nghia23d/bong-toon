@@ -1,7 +1,7 @@
 {
  "n": 1,
- "title": "Một rưỡi",
- "hook": "Cả núi chỉ có một con sói, mà nó đã thất hứa. Đó là cha của Rưỡi.",
+ "title": "Nửa con sói",
+ "hook": "Đường lên Đèo Câm phải ghé quán trọ của yêu quái. Ở đó, lỡ miệng một câu là thành tượng đá.",
  "panels": [
   {
    "id": "ch01-p01",
@@ -51,14 +51,14 @@
     {
      "who": "mo",
      "type": "shout",
-     "text": "Bùa trừ yêu đây! Dán một tấm, yêu quái chạy ba làng!",
+     "text": "Bùa trừ yêu đây! Dán một tấm, yêu quái chạy mất dép!",
      "x": 50.0,
      "y": 78.0
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Mơ — 17 tuổi, bán bùa",
+     "text": "Suzu — 17 tuổi, bán bùa",
      "x": 50.0,
      "y": 94.0
     }
@@ -92,7 +92,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Bùa thiệt không đó con?",
+     "text": "Bùa thật không đó con?",
      "x": 50.0,
      "y": 80.0,
      "off": true,
@@ -175,7 +175,7 @@
      "y": 5.0
     },
     {
-     "who": "dan",
+     "who": "linh",
      "type": "say",
      "text": "Thùng này của ai? Trong đó có gì?",
      "x": 50.0,
@@ -250,7 +250,7 @@
      "y": 4.0
     },
     {
-     "who": "dan",
+     "who": "linh",
      "type": "say",
      "text": "Heo mà biết nói?!",
      "x": 50.0,
@@ -261,7 +261,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Có heo thiệt. Có tui nữa, tại chú chưa hỏi tới.",
+     "text": "Heo thật nè. Tui đi ké thùng heo. Chú hỏi có gì, đâu hỏi có ai.",
      "x": 50.0,
      "y": 94.0
     }
@@ -288,7 +288,7 @@
     {
      "who": "dan",
      "type": "shout",
-     "text": "Tai sói! Yêu xuống núi!",
+     "text": "Tai sói kìa! Yêu quái xuống núi!",
      "x": 50.0,
      "y": 7.0
     },
@@ -336,14 +336,14 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Khoan! Tui đâu phải sói hết!",
+     "text": "Khoan! Tui là người mà! Chỉ dư thêm nửa con sói thôi!",
      "x": 50.0,
      "y": 80.0
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Tui là người nguyên con, dư thêm nửa con sói. Một rưỡi. Kêu tui là Rưỡi.",
+     "text": "Tui tên Kai! Đừng có chĩa nữa, nhột lắm!",
      "x": 50.0,
      "y": 93.0
     }
@@ -377,7 +377,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tối đó, heo con được thả. Rưỡi thì bị nhốt giữa sân trấn.",
+     "text": "Tối đó, heo con được thả. Kai thì bị nhốt giữa sân trấn.",
      "x": 50.0,
      "y": 3.0
     },
@@ -425,7 +425,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Ê, sói thiệt hả? Đứng kế tao một buổi, bùa bán gấp đôi.",
+     "text": "Sói thật hả? Đứng kế tao một buổi đi, bùa bán gấp đôi.",
      "x": 50.0,
      "y": 79.0
     },
@@ -436,7 +436,7 @@
      "x": 50.0,
      "y": 93.0,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     }
    ],
    "sfx": [],
@@ -468,16 +468,16 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Bánh bao đó, ăn từ từ. Mày xuống đây làm gì?",
+     "text": "Bánh bao đó, ăn từ từ. Mày tới trấn này làm gì?",
      "x": 50.0,
      "y": 80.0,
      "off": true,
-     "ten": "Mơ"
+     "ten": "Suzu"
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Kiếm cha. Kiếm ra thì đấm ổng một cái.",
+     "text": "Kiếm cha. Cha bỏ mẹ con tao mười bảy năm, gặp là tao đấm.",
      "x": 50.0,
      "y": 93.0
     }
@@ -566,18 +566,18 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mơ liều mạng dán một tấm bùa lên mũi nó.",
+     "text": "Suzu liều mạng dán một tấm bùa lên mũi heo.",
      "x": 50.0,
      "y": 5.0
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "…Chắc dán ngược.",
+     "text": "Sao nó không chạy? Chắc dán ngược.",
      "x": 50.0,
      "y": 92.0,
      "off": true,
-     "ten": "Mơ"
+     "ten": "Suzu"
     }
    ],
    "sfx": [],
@@ -636,7 +636,7 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Mở cửa! Tao ra chặn nó!",
+     "text": "Mở cửa! Để tao ra chặn nó!",
      "x": 50.0,
      "y": 72.0
     },
@@ -647,7 +647,7 @@
      "x": 50.0,
      "y": 83.0,
      "off": true,
-     "ten": "Mơ"
+     "ten": "Suzu"
     },
     {
      "who": "ruoi",
@@ -686,7 +686,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mơ chạy tới cạy ổ khoá.",
+     "text": "Suzu chạy tới cạy ổ khoá.",
      "x": 50.0,
      "y": 4.0
     },
@@ -697,7 +697,7 @@
      "x": 50.0,
      "y": 92.0,
      "off": true,
-     "ten": "Mơ"
+     "ten": "Suzu"
     }
    ],
    "sfx": [
@@ -737,7 +737,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Rưỡi nhảy ra, đứng chắn trước con heo.",
+     "text": "Kai nhảy ra, đứng chắn trước con heo.",
      "x": 68.0,
      "y": 5.0
     }
@@ -786,7 +786,7 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Ai nghe thì đáp một tiếng đi!",
+     "text": "Có ai nghe không? Đáp giùm tui một tiếng đi!",
      "x": 50.0,
      "y": 94.0
     }
@@ -854,7 +854,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Yêu quái mà hứa, có người đáp “nghe rồi” là mạnh lên gấp bội.",
+     "text": "Yêu quái hứa mà có người đáp “nghe rồi” thì mạnh gấp bội, đủ sức giữ lời.",
      "x": 50.0,
      "y": 93.0
     }
@@ -949,11 +949,11 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mày chạy cái gì mà dữ vậy?",
+     "text": "Ủa, sao mày run dữ vậy?",
      "x": 50.0,
      "y": 5.0,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     },
     {
      "who": "",
@@ -992,14 +992,14 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Nó không phá. Nó chạy trốn.",
+     "text": "Nó đâu muốn phá trấn. Nó đang chạy trốn.",
      "x": 64.0,
      "y": 7.0
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Trên núi có cái gì đó.",
+     "text": "Trên núi có cái gì làm nó sợ lắm.",
      "x": 62.0,
      "y": 94.0
     }
@@ -1033,16 +1033,16 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Xong rồi. Vô nhà đi.",
+     "text": "Heo chịu thua rồi. Vô nhà đi.",
      "x": 50.0,
      "y": 80.0,
      "off": true,
-     "ten": "Mơ"
+     "ten": "Suzu"
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Không vô được. Tao lỡ hứa đứng tới sáng rồi.",
+     "text": "Không được. Tao hứa đứng tới sáng mà. Bỏ đi là hoá đá.",
      "x": 50.0,
      "y": 94.0
     }
@@ -1076,7 +1076,7 @@
     {
      "who": "mo",
      "type": "shout",
-     "text": "Lại coi sói thiệt nè! Hai đồng một lượt!",
+     "text": "Lại coi sói thật nè! Hai đồng một lượt!",
      "x": 50.0,
      "y": 94.0
     }
@@ -1118,7 +1118,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mơ… tao mắc tè.",
+     "text": "Ê, bán bùa… tao mắc tè.",
      "x": 50.0,
      "y": 95.0
     }
@@ -1150,27 +1150,27 @@
      "y": 3.0
     },
     {
-     "who": "dan",
+     "who": "linh",
      "type": "say",
      "text": "Ăn đi cậu. Hôm qua tui… xin lỗi.",
      "x": 50.0,
      "y": 11.0
     },
     {
-     "who": "dan",
+     "who": "linh",
      "type": "say",
-     "text": "Con Mơ nói cậu kiếm cha. Cha cậu là ai?",
+     "text": "Con Suzu nói cậu đi kiếm cha. Cha cậu là ai?",
      "x": 50.0,
      "y": 87.0
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Chỉ biết ổng là sói, sống trên núi này.",
+     "text": "Tui chỉ biết cha là sói, sống trên núi này.",
      "x": 50.0,
      "y": 95.5,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     }
    ],
    "sfx": [],
@@ -1193,14 +1193,14 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dan",
+     "who": "linh",
      "type": "say",
      "text": "Trên núi này chỉ có một con sói thôi.",
      "x": 50.0,
      "y": 84.0
     },
     {
-     "who": "dan",
+     "who": "linh",
      "type": "say",
      "text": "Kia kìa.",
      "x": 50.0,
@@ -1261,16 +1261,16 @@
      "y": 5.0
     },
     {
-     "who": "dan",
+     "who": "onglao",
      "type": "say",
-     "text": "Mười bảy năm trước, con sói đó hứa chặn thần Mùa Đông. Thần vẫn xuống, đóng băng nửa trấn.",
+     "text": "Mười bảy năm trước, con sói đó hứa chặn thần Mùa Đông cho trấn này.",
      "x": 50.0,
      "y": 80.0
     },
     {
-     "who": "dan",
+     "who": "onglao",
      "type": "say",
-     "text": "Sáng ra nó đứng trên kia, hoá đá. Yêu quái thất hứa là vậy đó.",
+     "text": "Vậy mà thần vẫn xuống, đóng băng nửa trấn. Nó thất hứa nên hoá đá.",
      "x": 50.0,
      "y": 93.0
     }
@@ -1335,9 +1335,9 @@
      "y": 80.0
     },
     {
-     "who": "dan",
+     "who": "onglao",
      "type": "say",
-     "text": "Cậu lên làm gì? Ổng hoá đá rồi, biết gì nữa đâu.",
+     "text": "Cậu lên làm gì? Cha cậu hoá đá rồi, đâu còn biết gì.",
      "x": 50.0,
      "y": 93.0,
      "off": true,
@@ -1373,7 +1373,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Đấm ổng một cái.",
+     "text": "Để đấm cha một cái.",
      "x": 50.0,
      "y": 91.0
     }

@@ -1,7 +1,7 @@
 {
  "n": 5,
  "title": "Bao nhiêu?",
- "hook": "Bèo chưa ký tờ giấy nào. Lụa nhìn cái khăn ăn: “Cô ấy ký rồi.”",
+ "hook": "Một dấu tay dính nước sốt thì làm được gì? Đủ để cả biển quay lưng với Bèo.",
  "panels": [
   {
    "id": "ch05-p01",
@@ -57,7 +57,7 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Mày vô xưởng kiếm ba má tụi nhỏ. Tao giữ bè.",
+     "text": "Bèo lo ăn, mày vô xưởng kiếm ba má tụi nhỏ. Tao giữ bè.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -214,12 +214,13 @@
      "text": "Con chim này bao nhiêu?",
      "x": 50,
      "y": 8,
-     "off": true
+     "off": true,
+     "ten": "Lụa"
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Nó đâu có bán.",
+     "text": "Cà Mèn đâu có bán, chú.",
      "x": 50,
      "y": 80,
      "off": true,
@@ -228,10 +229,11 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Cái muỗng nó vừa nuốt thì hai trăm.",
+     "text": "Còn cái muỗng nó vừa nuốt giá hai trăm.",
      "x": 50,
      "y": 94,
-     "off": true
+     "off": true,
+     "ten": "Lụa"
     }
    ],
    "sfx": [],
@@ -255,7 +257,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Cờ của tụi tui nè! Đẹp hông?",
+     "text": "Cờ của tụi con nè! Đẹp không chú?",
      "x": 50,
      "y": 8,
      "off": true,
@@ -267,7 +269,8 @@
      "text": "Đẹp. Bao nhiêu?",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Lụa"
     }
    ],
    "sfx": [],
@@ -298,7 +301,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Không bán.",
+     "text": "Con không bán.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -340,7 +343,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Xin thì tui cho. Mua thì không.",
+     "text": "Xin thì cho. Mua thì không.",
      "x": 50,
      "y": 8
     }
@@ -406,7 +409,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Ông xin mà mắt ông đang tính tiền.",
+     "text": "Chú xin mà mắt chú đang tính tiền.",
      "x": 50,
      "y": 8
     }
@@ -442,12 +445,13 @@
      "text": "Cờ còn trống một ô.",
      "x": 50,
      "y": 8,
-     "off": true
+     "off": true,
+     "ten": "Lụa"
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Ô đó của thằng Chỉ.",
+     "text": "Ô đó con chừa cho thằng Gòn.",
      "x": 50,
      "y": 78,
      "off": true,
@@ -459,7 +463,8 @@
      "text": "…Vậy à.",
      "x": 50,
      "y": 93,
-     "off": true
+     "off": true,
+     "ten": "Lụa"
     }
    ],
    "sfx": [],
@@ -490,14 +495,14 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Miếng trắng ở giữa. Cô lấy ở đâu?",
+     "text": "Miếng trắng ở giữa, cô lấy ở đâu ra?",
      "x": 50,
      "y": 8
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Của má tui. Tui trôi vô bờ với nó.",
+     "text": "Của má con. Hồi nhỏ con trôi vô bờ, quấn nó trên người.",
      "x": 50,
      "y": 80,
      "off": true,
@@ -539,7 +544,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Gió mà cũng bán. Sao ông không cho luôn?",
+     "text": "Gió mà chú cũng bán. Sao không cho người ta luôn?",
      "x": 50,
      "y": 6,
      "off": true,
@@ -555,7 +560,7 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Có đứa nhỏ sốt, ba nó chèo ba ngày mới tới thầy thuốc. Trễ mất nửa ngày.",
+     "text": "Có đứa nhỏ bị sốt. Ba nó chèo ba ngày mới tới thầy thuốc, không kịp.",
      "x": 50,
      "y": 92
     }
@@ -588,7 +593,7 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Tôi bán gió, nửa ngày là tới. Tôi sai chỗ nào, cô chỉ giùm.",
+     "text": "Thuê buồm của tôi thì nửa ngày là tới. Cô nói xem, tôi sai chỗ nào?",
      "x": 50,
      "y": 8
     }
@@ -621,14 +626,14 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "…Tui không biết cãi sao.",
+     "text": "…Con không biết cãi sao.",
      "x": 50,
      "y": 8
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Mà sao thuê buồm của ông xong, bà Năm phải cắt tay áo trả lãi?",
+     "text": "Mà sao thuê buồm của chú xong, bà Năm phải cắt tay áo trả lãi?",
      "x": 50,
      "y": 88
     }
@@ -661,7 +666,7 @@
     {
      "who": "chi",
      "type": "inner",
-     "text": "Khuya vầy mà xưởng vẫn còn may.",
+     "text": "Tối mịt rồi mà xưởng vẫn còn may.",
      "x": 50,
      "y": 8
     }
@@ -713,11 +718,11 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Ai là ba má con Tí, Đảo Con Nít?",
+     "text": "Ở đây ai là ba má của Tí, Đảo Con Nít?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     },
     {
      "who": "dan",
@@ -733,7 +738,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     }
    ],
    "sfx": [],
@@ -757,7 +762,7 @@
     {
      "who": "lanh",
      "type": "say",
-     "text": "Chỉ đó hả con? Cái ghế của con còn trống nè.",
+     "text": "Gòn đó hả con? Ghế của con còn trống nè.",
      "x": 50,
      "y": 8
     }
@@ -794,15 +799,16 @@
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     },
     {
      "who": "lanh",
      "type": "say",
-     "text": "Buồm Lành. Miếng vải y chang cái áo bà hồi mới vô. Chắc áo giống áo.",
+     "text": "Buồm Lành, tấm mới. Vải y chang cái áo bà đưa Hãng trả lãi. Chắc giống thôi.",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Bà thợ may"
     }
    ],
    "sfx": [],
@@ -833,7 +839,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Xưởng cấm hỏi tên nhau… Bà ơi, bà tên gì?",
+     "text": "Con biết xưởng cấm hỏi tên… Mà bà tên gì vậy bà?",
      "x": 50,
      "y": 8
     },
@@ -843,7 +849,8 @@
      "text": "Bà tên Lành. Trùng tên cái buồm, vui ghê ha.",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Bà thợ may"
     }
    ],
    "sfx": [],
@@ -874,14 +881,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Buồm Lành. Buồm Út Mót. Buồm Tám Nhỏ. Buồm Hai Sương.",
+     "text": "Buồm Lành. Buồm Út Mót. Buồm Hai Sương. Cả trăm tấm, tấm nào cũng có tên.",
      "x": 50,
      "y": 2
     },
     {
      "who": "chi",
      "type": "inner",
-     "text": "Mình cứ tưởng tên buồm. Thì ra là tên người.",
+     "text": "Mình cứ tưởng đó là tên buồm. Thì ra toàn là tên người.",
      "x": 50,
      "y": 88
     }
@@ -914,7 +921,7 @@
     {
      "who": "chi",
      "type": "inner",
-     "text": "Vải của mấy trăm người này… chính tay mình may.",
+     "text": "Áo của mấy trăm người thiếu nợ… chính tay mình may thành buồm.",
      "x": 50,
      "y": 8
     }
@@ -947,7 +954,7 @@
     {
      "who": "chi",
      "type": "yell",
-     "text": "BÈO! Gió đó là của người ta! Của mấy người thiếu nợ!",
+     "text": "BÈO! Hãng lấy áo người thiếu nợ may buồm! Gió đó là của họ!",
      "x": 50,
      "y": 8
     }
@@ -1028,7 +1035,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Lấy gió của người ta… rồi bắt người ta thuê lại.",
+     "text": "Ông lấy gió của người ta, rồi bắt chính người ta trả tiền thuê.",
      "x": 50,
      "y": 8
     }
@@ -1061,7 +1068,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Cơm ngon thiệt. Mà tui nuốt không vô nữa.",
+     "text": "Cơm ngon thật. Mà tui nuốt không vô nữa.",
      "x": 50,
      "y": 8
     }
@@ -1140,7 +1147,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hai đứa chạy chưa tới cổng.",
+     "text": "Hai đứa chưa chạy tới cổng, ông Lụa đã mở cuốn sổ ghi tên buồm.",
      "x": 50,
      "y": 2
     },
@@ -1154,7 +1161,7 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Lành. Út Mót. Tám Nhỏ.",
+     "text": "Buồm Lành. Buồm Út Mót. Buồm Hai Sương.",
      "x": 50,
      "y": 92
     }
@@ -1180,7 +1187,7 @@
     {
      "who": "linh",
      "type": "yell",
-     "text": "LÀNH! ÚT MÓT! TÁM NHỎ! HAI SƯƠNG!",
+     "text": "LÀNH! ÚT MÓT! HAI SƯƠNG!",
      "x": 50,
      "y": 8,
      "off": true,
@@ -1288,10 +1295,11 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "…Cuốn sổ.",
+     "text": "…Cuốn sổ của tôi.",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Lụa"
     }
    ],
    "sfx": [
@@ -1323,14 +1331,14 @@
     {
      "who": "linh",
      "type": "say",
-     "text": "Có bốn cái tên, hô hoài khan cổ rồi! Còn ai nữa?",
+     "text": "Mất sổ rồi! Tao nhớ có ba tên, mấy buồm kia tên gì?",
      "x": 50,
      "y": 8
     },
     {
      "who": "linh",
      "type": "say",
-     "text": "Mấy trăm tên kia toàn coi sổ mà đọc, ai nhớ nổi!",
+     "text": "Mấy trăm tên lận, ai mà nhớ nổi!",
      "x": 50,
      "y": 88
     }
@@ -1466,10 +1474,11 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Cô ấy ký rồi.",
+     "text": "Dấu tay rõ lắm. Cô ấy ký rồi.",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Lụa"
     }
    ],
    "sfx": [],

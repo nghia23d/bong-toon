@@ -6,10 +6,10 @@
 
 | Truyện | Cách vẽ |
 | --- | --- |
-| Gió Ngược, Hương Cuối, Mười Ngày Hưu Thư, Hổ Phải Thua, Thuê Anh Xin Lỗi Em | A. Codex (tốn credit gói ChatGPT) |
-| Chạy Trước Biển, truyện mới có nét riêng | B. Máy Mac (miễn phí) |
+| Ai Nhốt Gió?, Tin Nhắn Lúc 23 Giờ 11, Mười Ngày Cuối Làm Vợ Chàng, Hổ Phải Thua, Thuê Anh Xin Lỗi Em | A. Codex (tốn credit gói ChatGPT) |
+| Dấu Giày Dưới Đáy Biển, truyện mới có nét riêng | B. Máy Mac (miễn phí) |
 
-Nét vẽ (STYLE, MOOD, AVOID) của mỗi gói: `docs/the-loai/<gói>.md`, bản máy đọc `tools/ve-anh/goi/<gói>.mjs`. Truyện chọn bằng `TRUYEN=<slug>` trước lệnh; không đặt là Gió Ngược.
+Nét vẽ (STYLE, MOOD, AVOID) của mỗi gói: `docs/the-loai/<gói>.md`, bản máy đọc `tools/ve-anh/goi/<gói>.mjs`. Truyện chọn bằng `TRUYEN=<slug>` trước lệnh; không đặt là Ai Nhốt Gió?.
 
 ## A. Vẽ bằng Codex
 
@@ -68,7 +68,7 @@ nohup caffeinate -is bash tools/ve-anh/hang-ve.sh >> .may-ve/ve.log 2>&1 &    # 
   6. Bản turbo không đọc câu cấm (`am`): muốn bỏ thứ gì thì tả thứ thay vào.
   7. Áo quần càng đơn giản càng ít lệch giữa các khung.
   8. Khung chỉ có bàn tay, bàn chân: ghi `only her two hands visible` ở `expression`, trình tạo sẽ bỏ hết chữ tả mặt, tóc.
-  9. **Nét đã được chủ web duyệt (24/12/2026): anime Nhật**, mắt đẹp, tóc mảnh, màu dịu. Bộ thẻ ở `world.json → anime.dau` của Chạy Trước Biển. Đã thử và bị chê "kỳ kỳ, dị dị": nét nửa giống người thật (`semi-realistic, realistic proportions`), dù người chấm máy cho nét đó điểm tự nhiên cao hơn. Mắt chủ web quyết định.
+  9. **Nét đã được chủ web duyệt (24/12/2026): anime Nhật**, mắt đẹp, tóc mảnh, màu dịu. Bộ thẻ ở `world.json → anime.dau` của Dấu Giày Dưới Đáy Biển. Đã thử và bị chê "kỳ kỳ, dị dị": nét nửa giống người thật (`semi-realistic, realistic proportions`), dù người chấm máy cho nét đó điểm tự nhiên cao hơn. Mắt chủ web quyết định.
   10. **Máy hay đặt nắng phía sau** nên mặt xám. Vẽ xong chạy `tools/ve-anh/sang.py` (mức 1.0 cảnh ngày, 0.7 cảnh đêm): sáng mặt, thêm quầng sáng nhẹ, đổi nét đen thành nâu tím. Không tả màu rực: khăn `dusty orange`, áo `cream`, trời `pale sky`.
   11. Chân dung lấy từ ngực trở lên, `hands out of frame`: bàn tay là chỗ hỏng nhiều nhất.
   12. **Soát lời tả trước khi vẽ cả chương** (24/12/2026: 272 trên 374 khung phải viết lại; trình tạo chỉ ghép chữ, không hiểu cảnh). Giao một agent mỗi hai chương, đưa kịch bản cạnh lời tả, soát theo mấy điều:

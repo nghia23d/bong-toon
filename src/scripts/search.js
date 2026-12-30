@@ -1,6 +1,6 @@
 // Tìm truyện: (1) ô tìm nhanh trong header (dialog #srch, dữ liệu /tim.json tải khi mở lần đầu),
 // (2) trang Khám phá: tìm + lọc + sắp xếp ngay trên trình duyệt, ghi trạng thái lên địa chỉ để gửi link được.
-// So chữ không phân biệt dấu và hoa thường: "gio nguoc" khớp "Gió Ngược".
+// So chữ không phân biệt dấu và hoa thường: "ho phai thua" khớp "Hổ Phải Thua".
 const d = document.documentElement, B = d.dataset.base || '', $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 export const fold = (t) => String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'd').toLowerCase().trim();
 // mọi từ trong câu tìm đều phải có trong chữ của truyện

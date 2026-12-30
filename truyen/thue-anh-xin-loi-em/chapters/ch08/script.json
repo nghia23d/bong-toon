@@ -1,7 +1,7 @@
 {
  "n": 8,
  "title": "Rồi em cũng quên thôi.",
- "hook": "Phong bì mười bảy năm nằm trong túi áo Tín. Ba má đang ngồi hai bên anh.",
+ "hook": "Ngôn thôi nói hộ rồi. Giờ anh có dám đưa ra lá thư giấu mười bảy năm không?",
  "panels": [
   {
    "id": "ch08-p01",
@@ -29,6 +29,13 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Nhà Ngôn. Khuê vội giấu phong bì đi.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "dieu",
      "type": "say",
      "text": "Dưới đó có gì không con?",
@@ -45,7 +52,7 @@
     {
      "who": "ngan",
      "type": "inner",
-     "text": "Cái này, tôi phải hỏi anh trước.",
+     "text": "Phong bì này phải hỏi Ngôn trước đã.",
      "x": 50,
      "y": 92
     }
@@ -78,21 +85,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười giờ đêm. Đúng chuyến xe ba năm trước Ngân lỡ.",
+     "text": "Mười giờ đêm. Ngôn lên đúng chuyến xe Khuê lỡ ba năm trước.",
      "x": 50,
      "y": 2
     },
     {
      "who": "tin",
      "type": "inner",
-     "text": "Tin thoại của ông thợ, cổ không dám nghe.",
+     "text": "Khuê không dám nghe tin nhắn thoại, chắc sợ ông thợ giận.",
      "x": 40,
      "y": 16
     },
     {
      "who": "tin",
      "type": "inner",
-     "text": "Vậy để tôi vô nhà hát hỏi.",
+     "text": "Vậy để mình vô nhà hát hỏi cho ra.",
      "x": 46,
      "y": 91
     }
@@ -186,7 +193,7 @@
     {
      "who": "bagac",
      "type": "say",
-     "text": "Thấy cục gạch này không? Bữa đó ổng…",
+     "text": "Thấy cục gạch này không? Bữa đó ông thợ già…",
      "x": 50,
      "y": 90,
      "off": true
@@ -251,21 +258,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tối đó, Tín chạy thẳng tới cổng.",
+     "text": "Tối đó về tới Đà Lạt, Ngôn chạy thẳng tới cổng xanh.",
      "x": 50,
      "y": 2
     },
     {
      "who": "barau",
      "type": "say",
-     "text": "Kiếm con Ngân hả? Nó đi Bảo Lộc lên dây đàn rồi.",
+     "text": "Kiếm con Khuê hả? Nó đi Bảo Lộc lên dây đàn rồi.",
      "x": 66,
      "y": 14
     },
     {
      "who": "barau",
      "type": "say",
-     "text": "Tuần sau mới về.",
+     "text": "Tuần sau mới về. Nó nói nó hết đợi cậu rồi.",
      "x": 70,
      "y": 90
     }
@@ -305,14 +312,14 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Đèn tắt. Chắc cổ chưa về.",
+     "text": "Đèn tắt. Khuê chưa về, hay hết đợi mình thật rồi?",
      "x": 34,
      "y": 17
     },
     {
      "who": "tin",
      "type": "inner",
-     "text": "Chuyện cục gạch phải nói tận mặt. Nhắn không được.",
+     "text": "Chuyện ông thợ, phải nói tận mặt. Tối nay mình lại ra bến xe ngóng.",
      "x": 42,
      "y": 91
     }
@@ -345,7 +352,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngân về hồi trưa. Bật đèn cổng lên, rồi lại tắt.",
+     "text": "Khuê về hồi trưa rồi. Ngôn vừa đi khuất, cô bật đèn, rồi lại tắt.",
      "x": 50,
      "y": 2
     },
@@ -359,7 +366,7 @@
     {
      "who": "ngan",
      "type": "inner",
-     "text": "Để đèn là lại ngồi đợi.",
+     "text": "Mở đèn là tôi lại ngồi đợi. Không mở nữa.",
      "x": 52,
      "y": 90
     }
@@ -412,7 +419,7 @@
     {
      "who": "banve",
      "type": "say",
-     "text": "Còn. Mà con quen cậu kia không? Đêm nào cậu cũng ra ngóng xe Bảo Lộc, ngồi lẩm bẩm.",
+     "text": "Còn. Mà con quen cậu kia không? Đêm nào cũng ra ngóng xe Bảo Lộc, ngồi lẩm bẩm.",
      "x": 14,
      "y": 72,
      "than": 28
@@ -452,7 +459,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Ngân, tôi… Không. Ngân à… Không.",
+     "text": "Khuê, tôi… Không. Khuê à… Không.",
      "x": 38,
      "y": 9
     },
@@ -499,7 +506,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Tôi vô nhà hát hỏi rồi.",
+     "text": "Tôi vô nhà hát hỏi chuyện của cô rồi.",
      "x": 32,
      "y": 9
     },
@@ -546,14 +553,14 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Bà gác cửa nói vầy, tôi không thêm chữ nào.",
+     "text": "Bà gác cửa kể vầy, tôi không thêm chữ nào.",
      "x": 50,
      "y": 9
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "“Bữa đó ổng lấy cục gạch chèn cửa, để mở tới trưa.”",
+     "text": "“Bữa đó ông thợ chèn cửa bằng cục gạch, để mở tới trưa đợi cô.”",
      "x": 50,
      "y": 90
     }
@@ -619,7 +626,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Vậy tin này… đâu phải để mắng tôi.",
+     "text": "Vậy tin nhắn này đâu phải để mắng tôi.",
      "x": 50,
      "y": 9
     }
@@ -649,6 +656,13 @@
    "background_en": "the back door of an old city theatre at noon, seen straight from the alley: two tall plain dark-brown wooden door leaves in a wide pale-grey stucco wall with simple old mouldings, the LEFT leaf closed, the RIGHT leaf wide open; two wide worn stone steps in front; on the RIGHT a round white enamel wall lamp on a curved black iron bracket, on the LEFT a tall potted frangipani; through the doorway a dim corridor with ropes and stage flats",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Tin nhắn thoại của ông thợ, ba năm trước.",
+     "x": 50.0,
+     "y": 2.0
+    },
     {
      "who": "ongtho",
      "type": "say",
@@ -807,7 +821,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "“…biết tấm thẻ là của cô rồi.” Mà tôi gập sổ, không nói. Tôi hèn.",
+     "text": "“…nghi thẻ của cô do tôi viết, mà không dám nói.” Tôi hèn.",
      "x": 42,
      "y": 91
     }
@@ -846,7 +860,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Vậy câu “cây đàn phủ khăn” là anh viết về nhà anh. Đâu phải về tôi.",
+     "text": "Câu “cây đàn phủ khăn” là viết về đàn nhà anh. Đâu phải về tôi.",
      "x": 64,
      "y": 9
     },
@@ -892,7 +906,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Tôi ghi vô sổ anh nè: Ngân, ba năm trước, lỡ xe.",
+     "text": "Tôi ghi vô sổ của anh nè: “Khuê, ba năm trước, lỡ xe.”",
      "x": 58,
      "y": 9
     },
@@ -945,14 +959,14 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Cô đưa cho má giùm tôi…",
+     "text": "Cô đưa lá thư này cho má tôi giùm…",
      "x": 32,
      "y": 9
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "Cái này tôi không làm hộ. Anh tự đưa.",
+     "text": "Cái này tôi không đưa hộ. Anh tự đưa.",
      "x": 64,
      "y": 90
     }
@@ -985,7 +999,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Gửi trả Ngân hết tiền công, Tín kẹt tiền thuê tiệm. Anh bán máy chữ.",
+     "text": "Gửi lại hết tiền công cho Khuê rồi, Ngôn phải bán máy chữ đóng tiền thuê tiệm.",
      "x": 50,
      "y": 2
     },
@@ -1000,7 +1014,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Thẻ cũ còn sót trong ngăn. Câu này tôi bán cho bốn mươi mốt người rồi.",
+     "text": "Tấm treo trên bảng, mặt trước là câu này. Mình bán bốn mươi mốt lần rồi.",
      "x": 44,
      "y": 93
     }
@@ -1033,7 +1047,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Ngoài Ngân còn bốn mươi người. Tôi viết tay xin lỗi từng người. Lá nào cũng dở.",
+     "text": "Còn bốn mươi người nhận thẻ. Mình viết tay xin lỗi từng người. Lá nào cũng dở.",
      "x": 50,
      "y": 91
     }
@@ -1066,14 +1080,14 @@
     {
      "who": "chikhach",
      "type": "say",
-     "text": "Tôi nhận được thư của anh rồi.",
+     "text": "Tôi nhận được thư xin lỗi của anh rồi.",
      "x": 66,
      "y": 7
     },
     {
      "who": "chikhach",
      "type": "say",
-     "text": "Mấy tấm này chồng tôi tặng. Ảnh qua đời rồi, tôi giữ làm lời cuối.",
+     "text": "Hồi chồng tôi bệnh nặng, anh ấy gửi mười tấm này cho tôi dễ quên.",
      "x": 66,
      "y": 20
     }
@@ -1099,14 +1113,14 @@
     {
      "who": "chikhach",
      "type": "say",
-     "text": "Hôm qua tôi còn mười tấm chồng viết cho tôi.",
+     "text": "Anh ấy mất rồi. Tới hôm qua, tôi vẫn tưởng đây là lời cuối của anh ấy.",
      "x": 50,
      "y": 9
     },
     {
      "who": "chikhach",
      "type": "say",
-     "text": "Đọc thư anh xong, tôi không còn tấm nào của ảnh.",
+     "text": "Đọc thư anh, tôi mới biết chồng tôi không viết tấm nào.",
      "x": 50,
      "y": 90
     }
@@ -1139,7 +1153,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chị để lại cả chồng thẻ. Tấm trên cùng ghi:",
+     "text": "Chị để lại hết mười tấm. Tấm trên cùng ghi:",
      "x": 50,
      "y": 2
     },
@@ -1178,16 +1192,23 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm đó, nhà Ngôn.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "tin",
      "type": "inner",
-     "text": "Nhét phong bì lại là xong. Nhà vẫn yên.",
+     "text": "Nhét phong bì lại chỗ cũ là xong. Nhà vẫn yên.",
      "x": 32,
      "y": 9
     },
     {
      "who": "tin",
      "type": "inner",
-     "text": "…Va li của ba?",
+     "text": "…Va li của ba? Ba tính bỏ đi hả?",
      "x": 30,
      "y": 91
     }
@@ -1232,14 +1253,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trưa hai mươi mốt tháng Một. Phong bì vẫn trong túi áo Tín.",
+     "text": "Trưa thứ Năm, hai mươi mốt tháng Một. Phong bì vẫn trong túi áo Ngôn.",
      "x": 50,
      "y": 2
     },
     {
      "who": "dieu",
      "type": "say",
-     "text": "Nói với ba con, cái va li đó hư bánh, kéo không xa đâu.",
+     "text": "Ngôn, nói với ba con: va li đó hư bánh, kéo không xa đâu.",
      "x": 34,
      "y": 14
     }

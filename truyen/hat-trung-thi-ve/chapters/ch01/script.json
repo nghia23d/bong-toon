@@ -1,7 +1,7 @@
 {
  "n": 1,
- "title": "Bộ bài bỏ đi",
- "hook": "Còn tám lá nữa.",
+ "title": "Bộ bài bỏ nhà đi",
+ "hook": "Ai đó vừa nuốt một lá bài. Sáng mai, cả phố sẽ biết là ai.",
  "panels": [
   {
    "id": "ch01-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Phố Cò, đêm giao thừa.",
+     "text": "Phố Lồng Đèn, đêm giao thừa.",
      "x": 50,
      "y": 2
     }
@@ -43,16 +43,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hồi trước, tết nào cũng hô bài. Người hô hát câu đố, đoán trúng chuyện người nghe đang giấu.",
+     "text": "Ngày trước, Tết nào phố cũng chơi hát đố.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Trúng thì người nghe gõ mõ ba tiếng.",
+     "text": "Rút một lá bài làm đề, hát một câu đoán điều người nghe đang giấu.",
      "x": 50,
      "y": 98
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Hát trúng thì người nghe gõ mõ ba tiếng.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -83,7 +90,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bà Sáu. Hồi trước bà hô hay nhất phố. Năm năm nay bà mất tiếng.",
+     "text": "Bà Phượng từng hát đố hay nhất phố. Năm năm nay, bà bị mất tiếng.",
      "x": 50,
      "y": 2
     }
@@ -116,14 +123,14 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Con không hô đâu.",
+     "text": "Bà đừng đưa mõ cho con nữa. Con không hát đâu!",
      "x": 50,
      "y": 8
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Hò — cháu bà Sáu",
+     "text": "Sơn Ca — cháu bà Phượng",
      "x": 50,
      "y": 98
     }
@@ -154,16 +161,9 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Hò quay mặt đi.",
-     "x": 50,
-     "y": 2
-    },
-    {
      "who": "ho",
      "type": "inner",
-     "text": "Tại mình hô trật nên bà mới mất tiếng.",
+     "text": "Năm năm trước, mình vừa hát trật xong thì bà mất tiếng. Chắc tại mình.",
      "x": 50,
      "y": 90
     }
@@ -189,7 +189,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bà nghỉ hô, bộ bài nằm luôn trong hộp.",
+     "text": "Từ đó không ai chơi hát đố nữa. Bộ bài chín lá nằm im trong hộp.",
      "x": 50,
      "y": 2
     }
@@ -223,7 +223,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Giao thừa, bộ bài giận, bỏ đi.",
+     "text": "Đúng giao thừa năm nay, bộ bài giận quá, bỏ nhà đi.",
      "x": 50,
      "y": 2
     }
@@ -290,14 +290,14 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Pháo bông gì. Bài bay đó!",
+     "text": "Đâu phải pháo bông! Bộ bài bay mất rồi kìa!",
      "x": 50,
      "y": 8
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Vang — đánh trống cho hội",
+     "text": "Chích Chòe — đánh trống hội",
      "x": 50,
      "y": 98
     }
@@ -323,7 +323,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lá cuối cùng bay ngang mặt Hò: con Cò.",
+     "text": "Lá cuối cùng bay ngang mặt Sơn Ca: Con Cò.",
      "x": 50,
      "y": 2
     }
@@ -364,7 +364,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hò giật mình, buột miệng hô.",
+     "text": "Sơn Ca hoảng quá, quên luôn chuyện mình đã thề không hát nữa.",
      "x": 50,
      "y": 2
     },
@@ -397,9 +397,16 @@
     {
      "who": "co",
      "type": "yell",
-     "text": "HÔ TRẬT! Tui ăn của cô một chữ!",
+     "text": "HÁT TRẬT! Dám đuổi tui hả? Tui ăn một chữ của cô!",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ngày trước bài hiền, không ăn chữ ai. Giờ bài giận, hát trật là mất một chữ.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [
@@ -438,14 +445,14 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Ê! Trả đây! Tui có làm gì đâu mà... Tui ____ có...",
+     "text": "Ê! Trả đây! Tui ____ cố ý mà!",
      "x": 50,
      "y": 8
     },
     {
      "who": "ho",
      "type": "say",
-     "text": "____? ____!",
+     "text": "Ủa? Sao nói ____ được?",
      "x": 50,
      "y": 90
     }
@@ -478,7 +485,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Hò bị ăn mất chữ “không” rồi. Nói “hổng” thử coi?",
+     "text": "Nó ăn mất chữ “không” của Sơn Ca rồi!",
      "x": 50,
      "y": 8
     },
@@ -489,12 +496,12 @@
      "x": 50,
      "y": 78,
      "off": true,
-     "ten": "Hò"
+     "ten": "Sơn Ca"
     },
     {
      "who": "vang",
      "type": "say",
-     "text": "“Hổng” cũng bay luôn.",
+     "text": "Vậy là hết đường từ chối ai luôn.",
      "x": 50,
      "y": 92
     }
@@ -520,14 +527,14 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Hò! Con là cháu bà Sáu! Con đi gọi bài về giùm phố nghen?",
+     "text": "Bà Phượng mất tiếng rồi, chỉ còn con biết hát đố! Con hát gọi bài về nha?",
      "x": 50,
      "y": 8
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Ông trưởng phố",
+     "text": "Ông trưởng phố — người giữ hộp bài",
      "x": 50,
      "y": 98
     }
@@ -560,7 +567,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Con ____ biết hô! Con ____ đi đâu!",
+     "text": "Con ____ biết hát! Con ____ đi!",
      "x": 50,
      "y": 8
     }
@@ -586,7 +593,7 @@
     {
      "who": "truong",
      "type": "yell",
-     "text": "Nó nói “đi” kìa! Nó chịu rồi bà con ơi!",
+     "text": "Nó nói nó biết hát! Nó nói nó đi! Bà con ơi!",
      "x": 50,
      "y": 8
     }
@@ -619,7 +626,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Tui đâu có chịu...",
+     "text": "Bao nhiêu chữ, sao lại mất đúng chữ này...",
      "x": 50,
      "y": 8
     }
@@ -645,14 +652,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngoài sông, lá Cò đậu ở đó từ hồi nào.",
+     "text": "Con Cò vẫn còn đậu ngoài sông.",
      "x": 50,
      "y": 98
     },
     {
      "who": "co",
      "type": "say",
-     "text": "Đi luôn đó nha. Đi thiệt đó.",
+     "text": "Hứ! Tui đi luôn đó nha! Tui đi thật đó!",
      "x": 50,
      "y": 8
     }
@@ -685,7 +692,7 @@
     {
      "who": "ho",
      "type": "inner",
-     "text": "Miệng đòi đi, mà chân đứng hoài.",
+     "text": "Nó đòi đi, mà sao cứ đứng hoài vậy?",
      "x": 50,
      "y": 8
     }
@@ -718,14 +725,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Vang theo ra hồi nào không hay.",
+     "text": "Chích Chòe theo ra từ lúc nào không hay.",
      "x": 50,
      "y": 2
     },
     {
      "who": "vang",
      "type": "say",
-     "text": "Nó ngoái lại bốn lần rồi. Tui đếm.",
+     "text": "Nó ngoái lại nhìn bốn lần rồi. Tui đếm đó.",
      "x": 50,
      "y": 90
     }
@@ -758,7 +765,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "♪ Con gì chân đứng ao sâu, miệng kêu đi mất mà đầu ngoái trông...",
+     "text": "♪ Cò đòi đi mất từ lâu, sao còn đứng đó, ngoái đầu chờ ai?",
      "x": 50,
      "y": 8
     }
@@ -784,7 +791,7 @@
     {
      "who": "co",
      "type": "say",
-     "text": "...Phải có người kêu, tui mới về chớ.",
+     "text": "...Phải có người kêu thì tui mới về chứ. Hứ!",
      "x": 50,
      "y": 90
     }
@@ -810,7 +817,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ba tiếng gõ. Trúng rồi!",
+     "text": "Con Cò gõ lên cọc đủ ba tiếng. Vậy là hát trúng rồi!",
      "x": 50,
      "y": 98
     }
@@ -851,7 +858,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trúng thì lá bài về, in lên áo Hò. Chữ bị ăn cũng về.",
+     "text": "Hát trúng thì lá bài về, in lên áo Sơn Ca. Chữ bị ăn cũng được trả lại.",
      "x": 50,
      "y": 2
     }
@@ -910,7 +917,7 @@
     {
      "who": "co",
      "type": "say",
-     "text": "Trễ rồi. Cả phố đi ngủ hết trơn.",
+     "text": "Trễ rồi cô ơi. Cả phố ngủ hết, ai mà nghe.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -919,9 +926,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bộ bài chín lá. Tám lá kia rớt xuống phố, mỗi lá chui vào một người.",
+     "text": "Tám lá bài còn lại rơi xuống phố, mỗi lá chui vào một người.",
      "x": 50,
      "y": 98
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Muốn bài về, phải hát trúng điều người đó đang giấu.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],

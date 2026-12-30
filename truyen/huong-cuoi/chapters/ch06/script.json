@@ -1,7 +1,7 @@
 {
   "n": 6,
-  "title": "Hương giữa",
-  "hook": "Tin nhắn tới lúc cả hai tay Lục đều đang ở trước mặt Vãn. \"Không phải anh. Vậy ai đang nhắn cho tôi?\"",
+  "title": "Đêm pha nước hoa",
+  "hook": "Bách không nhắn. Vậy ai đang dùng số điện thoại của anh?",
   "thumb": "14",
   "panels": [
     {
@@ -32,21 +32,21 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Sáng thứ Bảy.",
+          "text": "Sáng thứ Bảy. Còn ba ngày nữa là họp bán tiệm.",
           "x": 50,
           "y": 2
         },
         {
           "who": "giang",
           "type": "say",
-          "text": "Họp xong, mình đi biển nghỉ vài hôm nhé.",
+          "text": "Bán tiệm cho công ty Hoa Thịnh xong, mình đi biển nghỉ nhé em.",
           "x": 70,
           "y": 12
         },
         {
           "who": "van",
           "type": "say",
-          "text": "Ừ.",
+          "text": "Ừ... để em nghĩ đã.",
           "x": 30,
           "y": 86
         }
@@ -103,14 +103,14 @@
         {
           "who": "man",
           "type": "say",
-          "text": "Chị pha cho ai mà hương cuối toàn tuyết tùng vậy?",
+          "text": "Chị pha chai này cho ai mà toàn mùi tuyết tùng vậy?",
           "x": 70,
           "y": 12
         },
         {
           "who": "van",
           "type": "say",
-          "text": "Cho... chính chị.",
+          "text": "Cho... cho chị chứ cho ai.",
           "x": 30,
           "y": 86
         }
@@ -188,14 +188,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Vãn nhắn vào số riêng trên danh thiếp của Lục.",
+          "text": "Quỳnh không tin Khiêm. Cô nhắn vào số riêng trên danh thiếp của Bách.",
           "x": 50,
           "y": 2
         },
         {
           "who": "van",
           "type": "sms",
-          "text": "Tối nay anh rảnh không? Tôi cần một cái mũi không dị ứng gỗ.",
+          "text": "Tối nay anh rảnh không? Tới xưởng ngửi giúp tôi một mùi.",
           "x": 78,
           "y": 30
         },
@@ -241,7 +241,7 @@
         {
           "who": "man",
           "type": "say",
-          "text": "Trả lời sau mười giây! Còn số kia, chị hỏi mãi chẳng thấy trả lời!",
+          "text": "Nhắn số này, anh Bách trả lời liền! Sao nhắn số lạ kia thì im re?",
           "x": 50,
           "y": 86
         }
@@ -288,7 +288,7 @@
         {
           "who": "man",
           "type": "say",
-          "text": "Em... em về trước! Hai người pha hương vui vẻ!",
+          "text": "Em... em về trước nha! Hai người cứ từ từ mà pha!",
           "x": 30,
           "y": 86
         }
@@ -354,7 +354,15 @@
       "action_en": "reuse crop of ch06-p08: VAN turning, surprised, staring at the bottle in his hand",
       "background_en": "warm lamplight, beakers glowing",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "van",
+          "type": "say",
+          "text": "Sao anh biết tôi cần lọ này?",
+          "x": 65.0,
+          "y": 86.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -420,7 +428,15 @@
       "action_en": "VAN holding the small amber bottle he handed her, eyes narrowing at LUC off-panel, a blotter strip behind her left ear; both arms clearly hers, no other arms or hands in frame; her nose bridge and brow are smooth and clean: no white lines, scratches, cracks, X shapes or marks anywhere on her face, expression shown only through the eyes, brows and mouth",
       "background_en": "warm lamplight, beakers glowing",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "van",
+          "type": "say",
+          "text": "Vậy xe đen hay tới đón tôi là xe của anh?",
+          "x": 48.0,
+          "y": 88.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -445,7 +461,15 @@
       "action_en": "reuse crop of ch06-p10: LUC silent, looking away",
       "background_en": "soft lamplight, bokeh",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "luc",
+          "type": "say",
+          "text": "Ừ. Cô hay quên giờ về.",
+          "x": 50.0,
+          "y": 88.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -478,7 +502,15 @@
       "action_en": "VAN spraying the finished perfume from the square bottle with the olive-green stopper onto the inside of her wrist, a fine mist sparkling in the lamplight; VAN's face clean: freckles only, no line, crease, scratch or X mark on her nose",
       "background_en": "dark studio, warm glow",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Chai nước hoa mẹ làm dở, đêm nay đã xong.",
+          "x": 50.0,
+          "y": 2.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",
@@ -513,7 +545,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Tuyết tùng.",
+          "text": "Hương cuối là tuyết tùng.",
           "x": 30,
           "y": 12
         }
@@ -552,7 +584,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Tôi chưa từng thích tuyết tùng. Vậy mà tôi lại chọn nó.",
+          "text": "Tôi đâu có thích tuyết tùng. Vậy mà tôi lại chọn nó.",
           "x": 50,
           "y": 86
         }
@@ -638,7 +670,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Vãn.",
+          "text": "Quỳnh.",
           "x": 62,
           "y": 86
         }
@@ -750,7 +782,7 @@
         {
           "who": "nguoila",
           "type": "sms",
-          "text": "Bằng chứng ở chỗ mẹ cất hương quý nhất.",
+          "text": "Bằng chứng cứu được tiệm nằm ở chỗ mẹ cất hương quý nhất.",
           "x": 20,
           "y": 50
         }
@@ -783,14 +815,14 @@
         {
           "who": "van",
           "type": "inner",
-          "text": "Hai tay anh ấy đều ở đây.",
+          "text": "Anh ấy đứng ngay đây, đâu có cầm điện thoại.",
           "x": 50,
           "y": 58
         },
         {
           "who": "van",
           "type": "say",
-          "text": "Hay anh nhờ người khác gửi?",
+          "text": "Hay anh nhờ người khác nhắn cho tôi?",
           "x": 50,
           "y": 86
         }
@@ -823,7 +855,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Không. Tôi chưa từng gửi tin nào cho cô từ số đó.",
+          "text": "Không. Tới nước này tôi nói thẳng: tôi chưa từng gửi tin nào từ số đó.",
           "x": 50,
           "y": 86
         }
@@ -869,7 +901,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Vậy thì ai đang nhắn cho tôi?",
+          "text": "Vậy ai đang nhắn cho tôi?",
           "x": 76,
           "y": 88
         }

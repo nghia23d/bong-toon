@@ -1,6 +1,6 @@
 # Gói ngôn tình hiện đại (truyện tình đô thị kiểu manhua Trung, bản dịch Việt)
 
-Dành cho: tình cảm đô thị hiện đại, phong vị ngôn tình Trung Quốc (tên Hán Việt, thành phố lớn, tập đoàn, gia tộc), có thể có bí ẩn, cú lật. 16+, không cảnh nóng. Đang dùng: Hương Cuối (`huong-cuoi`).
+Dành cho: tình cảm đô thị hiện đại, phong vị ngôn tình Trung Quốc (tên Hán Việt, thành phố lớn, tập đoàn, gia tộc), có thể có bí ẩn, cú lật. 16+, không cảnh nóng. Đang dùng: Tin Nhắn Lúc 23 Giờ 11 (`huong-cuoi`, từ 30/12/2026 dùng tên Việt).
 Bản máy đọc của mục 4–6: `tools/ve-anh/goi/ngon-tinh-hien-dai.mjs` (sửa ở đây thì sửa cả ở đó).
 
 ## 1. Giọng kể
@@ -15,21 +15,21 @@ Bản máy đọc của mục 4–6: `tools/ve-anh/goi/ngon-tinh-hien-dai.mjs` (
 
 | Quan hệ | Xưng / gọi |
 | --- | --- |
-| Người yêu, vợ chồng sắp cưới | anh – em; gọi thân bằng tên lặp ("Vãn Vãn") |
-| Mới quen, đối đầu, công việc | tôi – cô / tôi – anh; trang trọng: "Lục tổng", "Tô tiểu thư", "Giám đốc Giang" |
+| Người yêu, vợ chồng sắp cưới | anh – em; gọi thân bằng tên ("Quỳnh à") |
+| Mới quen, đối đầu, công việc | tôi – cô / tôi – anh; trang trọng: "chủ tịch Bách", "cô Quỳnh" |
 | Chị em thân, đồng nghiệp nhỏ tuổi | chị – em |
-| Bác sĩ, nhân viên với khách | tôi – cô / anh; "Cô Tô", "Thưa Lục tổng" |
+| Bác sĩ, nhân viên với khách | tôi – cô / anh; "Cô Quỳnh", "chủ tịch" |
 | Bạn rất thân cùng tuổi | tao – mày (chỉ khi cả hai thân, không dùng với người lớn hơn) |
 
 - Đổi xưng hô = quan hệ đổi (tôi → anh/em là mốc tình cảm). Chỉ đổi đúng chương đã ghi trong `voice.json`.
-- Đúng giọng: "Tô tiểu thư, cô định ký à?" · "Em không cần anh hiểu. Em cần anh tránh ra." Sai giọng: "Ủa chị ơi ký hông?" · "Ta không cho phép ngươi đi."
+- Đúng giọng: "Tôi tới để dặn cô đừng ký bán tiệm." · "Em không cần anh hiểu. Em cần anh tránh ra." Sai giọng: "Ủa chị ơi ký hông?" · "Ta không cho phép ngươi đi."
 
 ## 3. Từ ngữ
 
-- Tên người, tên công ty theo Hán Việt (Lục Thị, Tô Vãn); thoại dùng từ hiện đại thường ngày. Không Hán Việt cổ (ngươi, ta, tại hạ).
+- Tên người, tên công ty là tên Việt có hình ảnh (Dạ Quỳnh, Hoàng Bách, Hương Xưa); thoại dùng từ hiện đại thường ngày. Không Hán Việt cổ (ngươi, ta, tại hạ).
 - Từ ngoại thông dụng được dùng vừa phải (cà phê, email, camera). Thuật ngữ nghề phải dịch dễ hiểu và ghi `glossary.json`.
 - Tiếng lóng nhẹ chỉ cho nhân vật trẻ ("trời ơi", "xỉu", "thôi xong"); không teencode, không emoji, không chửi tục.
-- Từ cấm ghi ở `glossary.json → _cam` (ví dụ "tổng tài": nghe sáo, dùng "Lục tổng").
+- Từ cấm ghi ở `glossary.json → _cam` (ví dụ "tổng tài": nghe sáo, dùng "chủ tịch").
 
 ## 4–6. Nét vẽ
 

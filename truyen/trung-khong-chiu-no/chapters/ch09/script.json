@@ -1,7 +1,7 @@
 {
  "n": 9,
  "title": "Cho núi duỗi chân",
- "hook": "Chung kết. Không ai còn nhớ tới cái vỏ.",
+ "hook": "Thấy nhau rồi. Mà cả người nó toàn gai, ôm sao đây?",
  "panels": [
   {
    "id": "ch09-p01",
@@ -15,9 +15,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Trời vừa sáng, cả trái núi rung lên.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "dan",
      "type": "yell",
-     "text": "Hòn Trứng động rồi!",
+     "text": "Hòn Trứng nhúc nhích kìa! Chạy!",
      "x": 50,
      "y": 8
     }
@@ -58,7 +65,7 @@
     {
      "who": "anh",
      "type": "say",
-     "text": "Trứng to nhất thế gian. Trăm năm rồi, giờ nó muốn ra!",
+     "text": "Quả trứng bự nhất xứ mình muốn nở rồi!",
      "x": 50,
      "y": 8
     }
@@ -84,7 +91,7 @@
     {
      "who": "anh",
      "type": "say",
-     "text": "Đem búa của ông nội cô ra. Gõ dưới chân núi thôi.",
+     "text": "Bà con xuống hết chưa? Đem búa khổng lồ ra, đập dưới chân núi!",
      "x": 50,
      "y": 8,
      "off": true,
@@ -93,7 +100,7 @@
     {
      "who": "anh",
      "type": "say",
-     "text": "Lần này cô không tới trễ.",
+     "text": "Ông nội tôi nói nó kẹt trăm năm rồi. Lần này tôi không tới trễ nữa.",
      "x": 50,
      "y": 90,
      "off": true,
@@ -161,7 +168,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đậu áp tai vào vách núi.",
+     "text": "Út Đậu áp tai vào vách núi.",
      "x": 50,
      "y": 2
     }
@@ -194,14 +201,14 @@
     {
      "who": "dau",
      "type": "inner",
-     "text": "Tiếng này mình biết.",
+     "text": "Tiếng thở này tui biết.",
      "x": 50,
      "y": 8
     },
     {
      "who": "dau",
      "type": "inner",
-     "text": "Tiếng của đứa đang ráng... nằm im.",
+     "text": "Đây là tiếng của đứa đang ráng nằm im.",
      "x": 50,
      "y": 90
     }
@@ -234,7 +241,7 @@
     {
      "who": "dau",
      "type": "yell",
-     "text": "Nó đâu có kẹt! Nó đang nhịn!",
+     "text": "Đừng đập! Nó đâu có kẹt! Nó không dám nhúc nhích thôi!",
      "x": 50,
      "y": 8
     }
@@ -366,14 +373,14 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Cục, chỉ có Cục hỏi được nó thôi.",
+     "text": "Tui là người, gõ chắc nó sợ. Cục Cưng ra gõ hỏi giùm tui nha.",
      "x": 50,
      "y": 8
     },
     {
      "who": "dau",
      "type": "say",
-     "text": "Tui không nhìn đâu. Tui biểu bà con khỏi nhìn luôn.",
+     "text": "Tui không nhìn đâu. Để tui kêu bà con quay lưng luôn.",
      "x": 50,
      "y": 90
     }
@@ -432,11 +439,11 @@
     {
      "who": "ti",
      "type": "say",
-     "text": "Ai quay lại tui méc má người đó nha!",
+     "text": "Ai nhìn lén là tui méc má người đó nha!",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Tí Trâu"
+     "ten": "Khoai"
     }
    ],
    "sfx": [],
@@ -467,7 +474,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chỉ có một người quên quay lưng.",
+     "text": "Chỉ có cô Ánh quên quay lưng.",
      "x": 50,
      "y": 2
     }
@@ -526,7 +533,7 @@
     {
      "who": "anh",
      "type": "say",
-     "text": "Nó... tự mở được. Từ đó tới giờ.",
+     "text": "Nó tự mở vỏ được... Vậy là nó đâu có kẹt.",
      "x": 50,
      "y": 8
     }
@@ -578,7 +585,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Im re.",
+     "text": "Trái núi im re.",
      "x": 50,
      "y": 2
     }
@@ -630,7 +637,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hai đứa nói chuyện bằng gõ. Gõ lâu lắm.",
+     "text": "Hai đứa gõ qua gõ lại, nói chuyện lâu lắm.",
      "x": 50,
      "y": 2
     }
@@ -656,11 +663,11 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "Nó nói núi bị... tê chân!",
+     "text": "Tôi lỡ liếc một cái thôi. Nó ra dấu: núi bị... tê chân!",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Diều"
+     "ten": "Nga"
     }
    ],
    "sfx": [],
@@ -691,7 +698,7 @@
     {
      "who": "tu",
      "type": "say",
-     "text": "Trăm năm không dám nhúc nhích. Sợ bể nhà người ta!",
+     "text": "Trăm năm nó không dám nhúc nhích, vì sợ sập nhà tụi mình!",
      "x": 50,
      "y": 8
     }
@@ -724,7 +731,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Riêng Đậu đi thụt lùi, không dám ngó.",
+     "text": "Út Đậu đi thụt lùi sau chót, để khỏi thấy Cục Cưng.",
      "x": 50,
      "y": 98
     }
@@ -795,12 +802,12 @@
      "x": 40,
      "y": 8,
      "off": true,
-     "ten": "Tí Trâu"
+     "ten": "Khoai"
     },
     {
      "who": "dan",
      "type": "say",
-     "text": "Hèn gì bữa lụt, nước tới chân nó là đứng!",
+     "text": "Hèn gì bữa lụt nước không lên được. Chân nó nằm chắn sẵn đó!",
      "x": 60,
      "y": 92,
      "off": true,
@@ -828,7 +835,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nó ngáp một cái. Rồi nằm xuống, khẽ thiệt khẽ, y chỗ cũ.",
+     "text": "Nó ngáp một cái, rồi nằm xuống thật khẽ, đúng chỗ cũ.",
      "x": 50,
      "y": 2
     }
@@ -861,18 +868,18 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Cục ơi... Giờ tui quay lại được chưa?",
+     "text": "Cục Cưng ơi... Giờ tui quay lại được chưa?",
      "x": 50,
      "y": 8
     },
     {
      "who": "dieu",
      "type": "say",
-     "text": "Quay đi! Tụi tui... chưa ai thấy gì hết á!",
+     "text": "Tụi tôi không thấy gì hết nha! Để Cục Cưng trả lời.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Diều"
+     "ten": "Nga"
     }
    ],
    "sfx": [],
@@ -892,7 +899,15 @@
    "action_en": "hands focus, close-up, day, golden light. A tiny pink paw knocks twice on the back of a blue padded jacket.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "“Núi bự vậy mà không ai chê. Gai của mình chắc cũng không sao.”",
+     "x": 50.0,
+     "y": 2.0
+    }
+   ],
    "sfx": [
     {
      "text": "CỘC CỘC",
@@ -929,7 +944,7 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Trời đất ơi. Cục đẹp dữ vậy!",
+     "text": "Trời đất ơi. Cục Cưng đẹp dữ vậy!",
      "x": 50,
      "y": 8
     }

@@ -1,7 +1,7 @@
 {
  "n": 1,
  "title": "Đứng yên, đây là xin!",
- "hook": "Ngoài khơi, có người ngửi thấy mùi bún. Gió này, ông ta đâu có bán.",
+ "hook": "Có gió rồi, nhưng Bèo khan tiếng là gió tắt. Mà tàu Hãng Gió đang đuổi theo.",
  "panels": [
   {
    "id": "ch01-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Biển Lặng. Trăm năm trước, lá cờ trên Cột Cờ biến mất. Từ đó biển hết gió.",
+     "text": "Trăm năm trước, lá cờ trên Cột Cờ biến mất. Từ đó, Biển Lặng không còn gió.",
      "x": 50.0,
      "y": 8.0
     }
@@ -51,7 +51,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Muốn chạy buồm phải thuê của Hãng Gió. Buồm nào cũng có tên, gọi đúng tên mới có gió.",
+     "text": "Muốn có gió phải thuê buồm của Hãng Gió. Mỗi buồm có một tên, gọi đúng mới có gió.",
      "x": 50.0,
      "y": 93.0
     }
@@ -85,14 +85,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bèo có một miếng vải mà không biết nó tên gì. Sáng nào Bèo cũng đoán thử.",
+     "text": "Bèo có một miếng vải trắng, sáng nào cũng gọi thử một cái tên, mong nó nổi gió.",
      "x": 34.0,
      "y": 4.0
     },
     {
      "who": "beo",
      "type": "yell",
-     "text": "MÀY TÊN LAN PHẢI KHÔNG?!",
+     "text": "MÀY TÊN HUỆ PHẢI KHÔNG?!",
      "x": 24.0,
      "y": 62.0
     }
@@ -126,7 +126,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "…Im re. Vậy là mày không tên Lan.",
+     "text": "…Im re. Vậy là mày không tên Huệ.",
      "x": 50.0,
      "y": 92.0,
      "off": true,
@@ -162,21 +162,21 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Mận, Đào, Cúc, Lan. Trật hết. Thôi, mai đoán tiếp.",
+     "text": "Mận, Đào, Cúc, Huệ. Trật hết. Thôi, mai đoán tiếp.",
      "x": 28.0,
      "y": 56.0
     },
     {
      "who": "beo",
      "type": "shout",
-     "text": "Túi! Than bếp đó, nhả ra!",
+     "text": "Cà Mèn! Than bếp đó, nhả ra!",
      "x": 30.0,
      "y": 74.0
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Túi — bồ nông, gặp gì cũng nuốt",
+     "text": "Cà Mèn — bồ nông, gặp gì cũng nuốt",
      "x": 50.0,
      "y": 98.0
     }
@@ -237,11 +237,9 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Lại cái gì nữa đây, Bèo?",
+     "text": "Trời đất, lại con Bèo nữa hả?!",
      "x": 50.0,
-     "y": 92.0,
-     "off": true,
-     "ten": "Khách"
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -280,7 +278,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Cho con xin miếng vải nào bà không xài nữa nha.",
+     "text": "Bà Năm ơi, cho con xin miếng vải nào bà không xài nữa nha.",
      "x": 56.0,
      "y": 80.0
     },
@@ -348,7 +346,7 @@
     {
      "who": "nam",
      "type": "say",
-     "text": "Ủa, con xin vải, sao lại vá ghe cho bà?",
+     "text": "Xin có miếng vải mà bữa nào cũng vá ghe cho bà. Chi vậy con?",
      "x": 64.0,
      "y": 5.0,
      "off": true,
@@ -399,14 +397,14 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Miếng vải của con gọi hoài không trúng tên. Con tính xin miếng khác về thử.",
+     "text": "Con muốn chiếc bè có gió. Mà miếng vải của con gọi hoài không trúng tên.",
      "x": 50.0,
      "y": 74.0
     },
     {
      "who": "nam",
      "type": "say",
-     "text": "Vải thường gọi sao ra gió được. Chỉ buồm của Hãng mới có tên.",
+     "text": "Vải thường gọi tên gì cũng không có gió. Chỉ buồm của Hãng mới có.",
      "x": 50.0,
      "y": 91.0,
      "off": true,
@@ -435,7 +433,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tàu thu nợ của Hãng Gió. Buồm này tên Lành, lính phải gọi tên nó liên tục.",
+     "text": "Tàu thu nợ của Hãng Gió, buồm tên Lành. Lính phải gọi “Lành” hoài, ngừng là gió tắt.",
      "x": 50.0,
      "y": 6.0,
      "off": true
@@ -568,7 +566,7 @@
     {
      "who": "nam",
      "type": "say",
-     "text": "Tháng trước tui cắt áo rồi, mấy ông còn bắt tui cám ơn! Cắt nữa lấy gì mặc?",
+     "text": "Tháng trước cắt tay áo trả lãi, còn phải cám ơn mấy ông. Cắt nữa lấy gì mặc?",
      "x": 58.0,
      "y": 72.0
     },
@@ -611,7 +609,7 @@
     {
      "who": "beo",
      "type": "shout",
-     "text": "Đứng yên! Đây là xin! Xin cho bà khất bữa nay!",
+     "text": "Đứng yên! Đây là xin! Xin cho bà Năm khất nợ!",
      "x": 50.0,
      "y": 64.0
     }
@@ -638,7 +636,7 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "Xin? Trên biển này làm gì có ai cho không. Lính đâu, lên thu!",
+     "text": "Xin? Trên biển này làm gì có ai cho không. Lính đâu, lên thu buồm!",
      "x": 50.0,
      "y": 79.0
     },
@@ -680,7 +678,7 @@
     {
      "who": "nam",
      "type": "say",
-     "text": "Bèo. Cầm miếng giẻ này đi con. Đồ gia truyền nhà bà đó.",
+     "text": "Bèo, cầm miếng giẻ này đi con. Đồ gia truyền nhà bà đó.",
      "x": 50.0,
      "y": 6.0
     },
@@ -720,7 +718,7 @@
     {
      "who": "nam",
      "type": "say",
-     "text": "Hồi xưa bà cố có dặn một câu dài lắm. Bà nhớ được đúng hai chữ đầu: “Chừng nào…”",
+     "text": "Bà cố có dặn kèm một câu dài lắm. Bà nhớ được có hai chữ đầu: “Chừng nào…”",
      "x": 50.0,
      "y": 93.0
     }
@@ -754,7 +752,7 @@
     {
      "who": "beo",
      "type": "inner",
-     "text": "Người ta cho thì phải cám ơn. Mà cám ơn thì phải cám ơn cho đàng hoàng.",
+     "text": "Người ta cho thì phải cám ơn. Mà phải cám ơn thật to, mới đàng hoàng.",
      "x": 50.0,
      "y": 92.0
     }
@@ -915,11 +913,9 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Ủa? Cám ơn đúng tên người cho là có gió hả?!",
+     "text": "Ủa? Vải người ta cho, kêu đúng tên người cho là có gió hả?!",
      "x": 50.0,
-     "y": 94.0,
-     "off": true,
-     "ten": "Bèo"
+     "y": 94.0
     }
    ],
    "sfx": [
@@ -1043,9 +1039,7 @@
      "type": "say",
      "text": "Cho con thêm nồi nữa…",
      "x": 66.0,
-     "y": 17.0,
-     "off": true,
-     "ten": "Lính"
+     "y": 17.0
     }
    ],
    "sfx": [],
@@ -1106,7 +1100,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Vải nhà bả làm gì có gió?",
+     "text": "Vải nhà bà Năm làm sao có gió được?",
      "x": 50.0,
      "y": 80.0
     },
@@ -1208,7 +1202,7 @@
     {
      "who": "nam",
      "type": "shout",
-     "text": "Chạy đi con! Tụi lính ăn bún của bà rồi, tụi nó không nỡ bắt bà đâu!",
+     "text": "Con chạy đi, đừng lo cho bà! Lính ăn bún rồi, không nỡ bắt bà đâu!",
      "x": 50.0,
      "y": 92.0
     }
@@ -1242,7 +1236,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bèo nhảy xuống bè, cột miếng giẻ lên cột buồm.",
+     "text": "Bèo nhảy xuống chiếc bè của mình, buộc miếng giẻ lên cột buồm.",
      "x": 38.0,
      "y": 3.5
     },
@@ -1276,7 +1270,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tàu Hãng rượt theo, bị gió quật nghiêng. Một cái thùng rớt xuống biển.",
+     "text": "Tàu Hãng đuổi theo, bị gió quật nghiêng. Một cái thùng gỗ rơi xuống biển.",
      "x": 50.0,
      "y": 5.0
     }
@@ -1318,7 +1312,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sóng hất cái thùng lên trời. Thùng bể tung. Trong thùng có người!",
+     "text": "Sóng hất cái thùng lên trời, thùng vỡ tung. Trong thùng có người!",
      "x": 35.0,
      "y": 4.5
     },
@@ -1367,7 +1361,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Người đó rớt trúng bè của Bèo.",
+     "text": "Cậu ta rơi trúng ngay chiếc bè.",
      "x": 50.0,
      "y": 4.0
     },
@@ -1381,7 +1375,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chỉ — 17 tuổi, thợ may của Hãng, ngủ quên trong thùng",
+     "text": "Bông Gòn — 17 tuổi, thợ may, đang trốn khỏi Hãng Gió",
      "x": 50.0,
      "y": 98.0
     }
@@ -1455,7 +1449,7 @@
     {
      "who": "chi",
      "type": "yell",
-     "text": "Có miếng giẻ mà kéo cái bè bay luôn?! CHO TUI XUỐNG!!!",
+     "text": "Có miếng giẻ mà kéo chiếc bè bay luôn?! CHO TUI XUỐNG!!!",
      "x": 50.0,
      "y": 92.0
     }
@@ -1497,7 +1491,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Giữa biển lặng, cách đó nửa ngày đường.",
+     "text": "Cùng lúc đó, ngoài khơi, cách cảng nửa ngày đường.",
      "x": 50.0,
      "y": 4.0
     },
@@ -1538,7 +1532,7 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Mùi bún. Có gió.",
+     "text": "Có gió. Lại thơm mùi bún.",
      "x": 50.0,
      "y": 79.0
     },

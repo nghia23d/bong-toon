@@ -1,7 +1,7 @@
 {
   "n": 4,
-  "title": "Mộc Điểu",
-  "hook": "Phía trước là tường bão. Chưa ai vượt qua.",
+  "title": "Chim Gỗ",
+  "hook": "Sét đánh thẳng vào Chim Gỗ. Thứ gọi sét tới lại nằm trong áo Nagi.",
   "panels": [
     {
       "id": "ch04-p01",
@@ -43,23 +43,23 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Không có gió thì tự tạo đà. Bánh đà giữ sức đẩy.",
-          "x": 24,
-          "y": 10
+          "text": "Tiền mái nhà tính sau. Hết gió, gạo trong thành chỉ đủ bảy ngày.",
+          "x": 18.0,
+          "y": 8.0
         },
         {
           "who": "vy",
           "type": "say",
-          "text": "Bay được bao xa?",
-          "x": 76,
-          "y": 80
+          "text": "Vậy phải lên tháp gấp. Bằng con chim gỗ này à?",
+          "x": 76.0,
+          "y": 80.0
         },
         {
           "who": "khoa",
           "type": "say",
-          "text": "Đủ lên tầng chín. Nếu không gãy giữa đường.",
-          "x": 26,
-          "y": 90
+          "text": "Ừ. Miễn là nó không gãy giữa đường.",
+          "x": 26.0,
+          "y": 90.0
         }
       ],
       "sfx": [],
@@ -90,7 +90,7 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Hừ. Ván gỗ có cánh mà đòi lên tầng chín?",
+          "text": "Quanh tháp toàn bão! Mà ta phải ngồi mấy tấm ván này à?!",
           "x": 50,
           "y": 88
         }
@@ -137,7 +137,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Lần thử thứ nhất.",
+          "text": "Ngày thứ nhất. Gỗ trong xưởng đủ ráp mười lần.",
           "x": 50,
           "y": 2
         }
@@ -170,7 +170,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Máy gãy sau ba nhịp thở.",
+          "text": "Lần một: gãy sau ba nhịp thở.",
           "x": 50,
           "y": 98
         }
@@ -217,14 +217,14 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Ha! Tân binh biết bay rồi kìa!",
+          "text": "Ha ha! Tân binh biết bay rồi kìa!",
           "x": 40,
           "y": 10
         },
         {
           "who": "vy",
           "type": "shout",
-          "text": "Câm!",
+          "text": "Gỡ ta xuống rồi hãy cười!",
           "x": 75,
           "y": 85
         }
@@ -257,14 +257,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Lần thứ bảy.",
+          "text": "Ngày thứ tư. Lần thứ bảy.",
           "x": 30,
           "y": 2
         },
         {
           "who": "khoa",
           "type": "say",
-          "text": "Nổ đẹp hơn lần sáu.",
+          "text": "Nổ đẹp hơn lần thứ sáu.",
           "x": 60,
           "y": 88
         }
@@ -313,7 +313,15 @@
       "action_en": "outside the workshop at dusk: a heap of snapped wing ribs, torn canvas and burnt gears piled against the wall, LOC perched on top of the pile; VY sitting on the ground with a bandaged hand; KHOA beside her sketching a new wing on a plank with charcoal (shapes only)",
       "background_en": "workshop wall with hanging pulleys, the roof hole, dusk sky over tiled roofs",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Ngày thứ năm, cả thành bắt đầu phải ăn cháo.",
+          "x": 50.0,
+          "y": 2.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -343,8 +351,8 @@
           "who": "sam",
           "type": "inner",
           "text": "Không có gió… hạng nhất cũng chỉ là kẻ chạy bộ.",
-          "x": 50,
-          "y": 10
+          "x": 24.0,
+          "y": 9.0
         }
       ],
       "sfx": [],
@@ -371,7 +379,15 @@
       "action_en": "SAM's LEFT hand, forearm wrapped in a white bandage, navy sleeve, gripping one of his yellow-hilted sabres; a small gem core set in the guard glows faintly and lets off one weak spark of wind",
       "background_en": "moonlit roof tiles, dark sky",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "sam",
+          "type": "inner",
+          "text": "Ngọc trong đao còn chút gió. Đủ cho một người bay khỏi thành.",
+          "x": 30.0,
+          "y": 89.0
+        }
+      ],
       "sfx": [
         {
           "text": "tách",
@@ -420,14 +436,14 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Hỏng chín lần rồi. Sao ngươi chưa bỏ?",
+          "text": "Hỏng chín lần rồi. Gỗ còn ráp được mấy lần?",
           "x": 79,
           "y": 10
         },
         {
           "who": "khoa",
           "type": "say",
-          "text": "Hỏng chín lần, còn lần thứ mười.",
+          "text": "Một lần.",
           "x": 32,
           "y": 86
         }
@@ -460,7 +476,7 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Ta mất tay vì tin nhầm người. Máy móc thì không phản bội ta.",
+          "text": "Bạn ta ráp ẩu, máy rơi, ta mất cánh tay này. Từ đó ta chỉ tin tay mình.",
           "x": 6,
           "y": 12
         }
@@ -503,7 +519,15 @@
       "action_en": "VY lowering her cup of cold tea and looking straight at KHOA, whose bronze mechanical shoulder and leather apron strap are cut off at the left edge",
       "background_en": "broken wings, blue pre-dawn light through the roof hole",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "say",
+          "text": "Vậy ta cũng tin tay ngươi. Mà Rai đi đâu mất rồi?",
+          "x": 62.0,
+          "y": 91.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -544,14 +568,14 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Lõi ngọc chứa sức gió. Thợ, lắp vào đi.",
+          "text": "Ngọc trong đao ta còn chút gió. Lắp vào máy đi!",
           "x": 75,
           "y": 10
         },
         {
           "who": "sam",
           "type": "say",
-          "text": "Đừng hiểu lầm. Ta ghét phải chờ tân binh.",
+          "text": "Nhìn gì?! Ta không quen ngồi chờ thôi!",
           "x": 64,
           "y": 88
         }
@@ -590,7 +614,7 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Tháo lõi ra, đao ngươi chỉ còn là sắt thường.",
+          "text": "Gỡ ngọc ra thì đao của ngươi thành sắt thường đấy.",
           "x": 55,
           "y": 10
         }
@@ -631,7 +655,7 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Con cáo chạm vào, ngọc sáng gấp ba. Lạ thật.",
+          "text": "Con cáo vừa chạm vào, ngọc sáng gấp ba. Lạ thật.",
           "x": 95,
           "y": 85
         }
@@ -690,7 +714,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Lần thứ mười. Mộc Điểu, máy bay gỗ của Khoa.",
+          "text": "Ngày thứ sáu. Lần thứ mười, cũng là lần cuối.",
           "x": 50,
           "y": 2
         }
@@ -729,7 +753,7 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Một lá thư. Lên tháp.",
+          "text": "Ai sợ rơi thì ở lại. Không ai à? Đi thôi.",
           "x": 50,
           "y": 88
         }
@@ -782,7 +806,7 @@
         {
           "who": "vy",
           "type": "shout",
-          "text": "Lên rồi!",
+          "text": "Bay rồi!",
           "x": 50,
           "y": 85
         }
@@ -860,14 +884,14 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Tường bão quanh tháp. Từ khi gió bị khóa, chưa ai vượt qua.",
+          "text": "Tường bão đấy. Gió bị hút về tháp, dồn lại rồi xoáy thành bão.",
           "x": 95,
           "y": 10
         },
         {
           "who": "vy",
           "type": "say",
-          "text": "Vậy ta sẽ là người đầu tiên.",
+          "text": "Bão cũng hơi to nhỉ. Bay thẳng vào đi.",
           "x": 50,
           "y": 88
         }

@@ -1,7 +1,7 @@
 {
  "n": 1,
  "title": "Mất áo mưa",
- "hook": "Khách đầu tiên của tiệm cao chưa tới một mét, và mất một món không ai dám nói.",
+ "hook": "Trí biết ông nội không nằm trong cái kho nào hết. Làm sao nói cho Lạc hiểu đây?",
  "panels": [
   {
    "id": "ch01-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tan học. Mưa.",
+     "text": "Tan học thì trời đổ mưa.",
      "x": 50,
      "y": 2
     }
@@ -57,7 +57,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nhớ — 11 tuổi. Tên Nhớ, mà quên đủ thứ.",
+     "text": "Lê Đăng Trí — 11 tuổi, biệt danh “Đãng Trí”",
      "x": 50,
      "y": 98
     }
@@ -90,14 +90,14 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Cái thứ bảy rồi đó. Đồ của tui dán nhãn hết, chưa mất cái nào.",
+     "text": "Áo mưa thứ bảy rồi đó, Đãng Trí! Đồ tui dán nhãn hết, chưa mất gì bao giờ.",
      "x": 50,
      "y": 8
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Cẩn — lớp trưởng",
+     "text": "Chi Li — lớp trưởng",
      "x": 50,
      "y": 98
     }
@@ -123,20 +123,20 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Còn chiếc dép kia?",
+     "text": "Còn chiếc dép bên phải đâu?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "…Cũng mất rồi.",
+     "text": "Ờ… cũng mất rồi.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -160,7 +160,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cuối hành lang có cái tủ đồ thất lạc. Lâu lắm rồi không ai mở.",
+     "text": "Cuối hành lang có một cái tủ đựng đồ thất lạc. Lâu lắm rồi không ai mở.",
      "x": 50,
      "y": 2
     }
@@ -197,7 +197,7 @@
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -269,7 +269,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Dép… Toàn chiếc trái. Tui mất chiếc phải mà!",
+     "text": "Cả một núi dép! Mà toàn chiếc trái. Tui mất chiếc phải mà!",
      "x": 50,
      "y": 8
     }
@@ -310,7 +310,7 @@
     {
      "who": "nho",
      "type": "inner",
-     "text": "Cái tủ gì mà bự dữ vậy trời…",
+     "text": "Trong cái tủ mà rộng cỡ này hả trời…",
      "x": 50,
      "y": 8
     }
@@ -336,11 +336,11 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Sao cái hũ này… ngáy?",
+     "text": "Sao cái hũ này biết ngáy?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [
@@ -412,14 +412,14 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Răng sún. Dép một bên. Đúng rồi mà ta…",
+     "text": "Sún răng nè. Dép một bên nè. Đúng chủ tui rồi!",
      "x": 50,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Ủa. Mà sao cao vậy? Chủ tui có sáu tuổi à.",
+     "text": "Ủa, mà sao cao vậy? Chủ tui mới sáu tuổi thôi mà.",
      "x": 50,
      "y": 88
     }
@@ -452,7 +452,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Chủ nào? Đây là đâu? Ông là ai?",
+     "text": "Chủ nào? Bạn là ai? Mà đây là đâu?",
      "x": 50,
      "y": 8
     }
@@ -485,18 +485,18 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Kho Đồ Mất! Trên đời ai mất cái gì là rớt về đây hết!",
+     "text": "Đây là Kho Đồ Mất! Ai mất cái gì, cái đó cũng rớt về đây.",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "Leo thang mà mang ủng sắt chi vậy?",
+     "text": "Leo thang mà mang ủng sắt chi cho nặng vậy?",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -520,7 +520,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Mất dép, mất dù. Mất ngủ, mất giọng, mất thời gian…",
+     "text": "Mất dép, mất dù nè. Mất ngủ, mất giọng, mất thời gian cũng về đây luôn.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -564,18 +564,18 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Áo mưa hả? Có thằng cha nào mất tới bảy cái nè!",
+     "text": "Bạn tìm áo mưa hả? Có đứa nào mất tới bảy cái nè!",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "…Thằng cha đó là tui.",
+     "text": "…Đứa đó là tui.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -646,7 +646,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Ưm! Ưm ưm ưm!",
+     "text": "Khoan khoan! Ướt hết người tui rồi!",
      "x": 50,
      "y": 8
     }
@@ -680,7 +680,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Ui. Nước văng ướt cái thẻ của tui rồi.",
+     "text": "Ui, nước mưa văng ướt cái thẻ của tui rồi.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -693,7 +693,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -724,14 +724,14 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Món nào cũng có thẻ ghi tên chủ. Sờ vô chữ là thấy hồi nó bị mất ra sao.",
+     "text": "Trên thẻ có ghi tên tui với tên chủ. Mà tui không biết chữ.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Tui không biết chữ. Đọc giùm coi!",
+     "text": "Bạn đọc giùm tui đi!",
      "x": 50,
      "y": 88
     }
@@ -764,14 +764,14 @@
     {
      "who": "nho",
      "type": "inner",
-     "text": "Toàn là nước… Có tiếng con nít khóc.",
+     "text": "Ủa, mới đụng vô chữ mà thấy nước chảy trước mắt… Ai khóc vậy?",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "Nhoè hết rồi. Còn có một chữ… “Lạc”.",
+     "text": "Chữ nhoè hết rồi. Còn đọc được đúng một chữ “Lạc”.",
      "x": 50,
      "y": 88
     }
@@ -811,7 +811,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chắc là chữ “thất lạc”. Mà thấy nó mừng quá, Nhớ không nỡ nói.",
+     "text": "Chắc là chữ “thất lạc”. Nhưng thấy Lạc mừng quá, Trí không nỡ nói.",
      "x": 50,
      "y": 98
     }
@@ -837,7 +837,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Chủ còn kiếm thì kệ còn cao. Chủ thôi kiếm là kệ lún.",
+     "text": "Kệ của tui đó. Hồi trước cao nhất kho, ba tháng nay tự nhiên lún.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -846,7 +846,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Hồi đó kệ tui cao nhất kho. Ba tháng nay tự nhiên nó lún.",
+     "text": "Chủ còn tìm thì kệ mới cao. Kệ lún là chủ hết tìm rồi.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -881,7 +881,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Tự kêu “Về đi” cho mình thì không linh. Chắc chủ quên tui rồi. Tui phải ra ngoài kiếm ổng.",
+     "text": "Tui tự hô “Về đi” hoài mà đâu có về được. Chắc chủ quên tui rồi.",
      "x": 50,
      "y": 8
     }
@@ -914,27 +914,27 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Mà khoan. Ông là món gì vậy?",
+     "text": "Khoan. Lạc cũng là đồ bị mất hả? Đồ gì vậy?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Quên rồi. Mà nhớ chủ nè: sáu tuổi, sún răng. Dễ nhận lắm!",
+     "text": "Tui quên rồi. Nhưng tui nhớ chủ sáu tuổi, sún răng, đi dép một bên!",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "…Ông ở đây bao lâu rồi?",
+     "text": "Trời, vậy mà cả lớp kêu tui là Đãng Trí.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -965,14 +965,14 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Tui đi ngoài đường suốt. Tui kiếm chủ cho.",
+     "text": "Tui tên Trí. Để tui dẫn Lạc ra ngoài tìm chủ.",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "Đổi lại, tui mất gì ông kiếm giùm. Tui mất hơi nhiều.",
+     "text": "Đổi lại, tui mất gì thì Lạc tìm giùm. Tui mất hơi nhiều.",
      "x": 50,
      "y": 88
     }
@@ -1011,7 +1011,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -1035,7 +1035,7 @@
     {
      "who": "thukho",
      "type": "say",
-     "text": "Thủ kho đây! Kho đóng cửa lúc năm giờ. Mượn đồ phải ghi vào mẫu số bốn.",
+     "text": "Thủ Kho đây! Kho đóng cửa rồi. Ai lấy đồ phải điền mẫu số bốn.",
      "x": 50,
      "y": 8
     }
@@ -1076,16 +1076,16 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Tháo đôi ủng ra cho lẹ! Cửa tủ kìa!",
+     "text": "Cửa tủ kìa! Tháo đôi ủng ra chạy cho lẹ!",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Không được! Tháo ra là phiền lắm!",
+     "text": "Không được! Tháo ra là có chuyện lớn đó!",
      "x": 50,
      "y": 92
     }
@@ -1126,7 +1126,7 @@
     {
      "who": "thukho",
      "type": "yell",
-     "text": "Đứng lại! Món có thẻ không được ra khỏi kho!",
+     "text": "Đứng lại! Đồ có thẻ không được ra khỏi kho!",
      "x": 50,
      "y": 8,
      "off": true,
@@ -1161,7 +1161,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Ra rồi! Về tới trường rồi!",
+     "text": "Ra rồi! Tự nhiên thấy thương cái trường này ghê!",
      "x": 50,
      "y": 8
     },
@@ -1204,14 +1204,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bà nội Nhớ bán xôi trước cổng trường.",
+     "text": "Bà nội Trí bán xôi trước cổng trường.",
      "x": 50,
      "y": 2
     },
     {
      "who": "banoi",
      "type": "say",
-     "text": "Bạn thằng Nhớ hả con? Coi cái mặt tròn chưa kìa.",
+     "text": "Bạn thằng Trí hả con? Coi cái mặt tròn chưa kìa.",
      "x": 50,
      "y": 88
     },
@@ -1251,13 +1251,20 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Tối đó, Trí xin cho Lạc ở lại. Bà nội gật liền.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "me",
      "type": "say",
-     "text": "Ba má đi làm xa hả? Thôi ở đây chơi. Coi kìa, trăng bữa nay tròn ghê.",
+     "text": "Cái quạt hư tròn một tháng rồi mà chưa ai sửa.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Mẹ Nhớ"
+     "ten": "Mẹ Trí"
     },
     {
      "who": "lac",
@@ -1269,7 +1276,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "…Ủa. Trong câu đó có chữ gì mà nghe là tui dạ liền. Ngộ ghê.",
+     "text": "Ủa, sao tui dạ? Có ai kêu tui đâu.",
      "x": 50,
      "y": 92
     }
@@ -1295,7 +1302,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Ông này là ai? Bóng đẹp ghê.",
+     "text": "Ông này là ai? Bong bóng đẹp ghê.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -1304,11 +1311,11 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "…Ông nội tui.",
+     "text": "…Ông nội tui. Ông Hiền.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -1339,7 +1346,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nhớ không nói thêm gì nữa.",
+     "text": "Trí không nói thêm gì nữa.",
      "x": 50,
      "y": 98
     }
@@ -1379,7 +1386,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mít — em gái Nhớ, 5 tuổi, đo hết mọi thứ",
+     "text": "Mít — em gái Trí, 5 tuổi, gặp ai cũng đo",
      "x": 50,
      "y": 98
     }
@@ -1405,14 +1412,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lạc tìm đồ giỏi quá, hai đứa mở tiệm luôn. Tìm một món, lấy công hai ngàn.",
+     "text": "Hôm sau, hai đứa mở tiệm tìm đồ mất, mong chủ của Lạc ghé qua.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Công hai ngàn một món.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [
     {
-     "text": "MẤT GÌ CŨNG TÌM",
+     "text": "TIỆM MẤT GÌ CŨNG TÌM",
      "size": "M",
      "x": 50,
      "y": 40,
@@ -1446,7 +1460,7 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Có giấy phép chưa mà bày bán? Tui dán giấy nhắc nhở nha.",
+     "text": "Có giấy phép chưa mà bày bán? Không có là tui dán giấy phạt đó!",
      "x": 50,
      "y": 8
     }
@@ -1479,7 +1493,7 @@
     {
      "who": "mit",
      "type": "say",
-     "text": "Em mướn.",
+     "text": "Em có hai ngàn. Em nhờ tìm đồ.",
      "x": 50,
      "y": 8
     },
@@ -1490,7 +1504,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],

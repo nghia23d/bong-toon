@@ -1,7 +1,7 @@
 {
  "n": 4,
  "title": "Người canh tủ",
- "hook": "Có người đêm nào cũng ngồi canh ba cái chuông. Và sáng nào cũng mua báo coi Lỳ thua ai.",
+ "hook": "Ba chục người đang lùng một cái chuông. Nó nằm trong nồi cơm của một con bé tám tuổi.",
  "panels": [
   {
    "id": "ch04-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nhà của Trụ. Cái gì cũng thẳng.",
+     "text": "Nhà Trụ. Cái gì cũng thẳng.",
      "x": 50,
      "y": 2
     }
@@ -50,7 +50,7 @@
     {
      "who": "dan",
      "type": "yell",
-     "text": "SỔ VÕ ĐÂY! LỲ LẠI THUA NỮA RỒI!",
+     "text": "BÁO SỔ VÕ ĐÂY! CÙ LÌ LẠI THUA NỮA RỒI!",
      "x": 50,
      "y": 8,
      "off": true
@@ -58,7 +58,7 @@
     {
      "who": "tru",
      "type": "say",
-     "text": "…Một tờ.",
+     "text": "…Bán ta một tờ.",
      "x": 50,
      "y": 90
     }
@@ -91,7 +91,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trận 341. Lỳ gặp con ngỗng. Con ngỗng thắng.",
+     "text": "Trận 341: Cù Lì gặp con ngỗng. Con ngỗng thắng.",
      "x": 50,
      "y": 2
     }
@@ -176,14 +176,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ mười lăm.",
+     "text": "Ngày thứ mười lăm thầy Lăn ở đây.",
      "x": 50,
      "y": 2
     },
     {
      "who": "lan",
      "type": "say",
-     "text": "Đọc nha Trụ!",
+     "text": "Đọc thư nha Trụ!",
      "x": 50,
      "y": 92,
      "off": true,
@@ -211,14 +211,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lá thứ mười hai. Mười một lá kia, mỗi năm một lá.",
+     "text": "Năm nào thầy cũng gửi một lá thư. Đây là lá thứ mười hai.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Chưa lá nào được mở.",
+     "text": "Trụ chưa mở lá nào.",
      "x": 50,
      "y": 96
     }
@@ -244,7 +244,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cùng lúc đó, cách ba ngọn núi.",
+     "text": "Cùng lúc đó, ngoài ruộng. Cái mái nhà kia là cái nón.",
      "x": 50,
      "y": 2
     }
@@ -270,9 +270,16 @@
     {
      "who": "non",
      "type": "say",
-     "text": "…xin lỗi… tui cản nắng hả…",
+     "text": "…xin lỗi hoa nha… tui che hết nắng hả…",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Chị Xíu — chưởng môn Phái Nhẹ Tay, giữ con dấu thứ ba.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -303,7 +310,7 @@
     {
      "who": "ghi",
      "type": "yell",
-     "text": "CHỊ NÓI GÌ?!",
+     "text": "CHỊ NÓI GÌ TUI KHÔNG NGHE!",
      "x": 50,
      "y": 8
     }
@@ -355,7 +362,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chín năm trước, chị bắt tay một người. Tay người ta gãy ba chỗ.",
+     "text": "Chín năm trước, chị bắt tay một người. Người đó gãy tay ba chỗ.",
      "x": 50,
      "y": 2
     }
@@ -381,14 +388,14 @@
     {
      "who": "non",
      "type": "say",
-     "text": "Anh Trụ tới, tui đứng yên cho ảnh đánh.",
+     "text": "Anh Trụ tới lấy chuông, tui đứng yên cho anh đánh.",
      "x": 50,
      "y": 8
     },
     {
      "who": "non",
      "type": "say",
-     "text": "Đánh xong, ảnh nhìn buồn lắm.",
+     "text": "Thắng rồi mà mặt anh buồn lắm.",
      "x": 50,
      "y": 90
     }
@@ -447,18 +454,18 @@
     {
      "who": "non",
      "type": "say",
-     "text": "Không được! Gãy đó!",
+     "text": "Không được! Gãy xương đó!",
      "x": 50,
      "y": 8
     },
     {
      "who": "ly",
      "type": "say",
-     "text": "Một cái búng thôi.",
+     "text": "Chị búng một cái thôi.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],
@@ -582,7 +589,7 @@
     {
      "who": "ly",
      "type": "yell",
-     "text": "LẠI ĐI CHỊ! MẠNH HƠN CHÚT!",
+     "text": "LÀM LẠI ĐI CHỊ! MẠNH HƠN CHÚT!",
      "x": 50,
      "y": 8
     }
@@ -608,7 +615,7 @@
     {
      "who": "non",
      "type": "say",
-     "text": "…Đứng dậy rồi?",
+     "text": "…Không gãy xương hả?",
      "x": 50,
      "y": 8
     }
@@ -641,14 +648,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm đó. Trụ ngồi canh.",
+     "text": "Đêm đó, Trụ ngồi canh ba cái chuông.",
      "x": 50,
      "y": 2
     },
     {
      "who": "tru",
      "type": "inner",
-     "text": "Hai cái đã kêu. Hai chỗ đó, thằng Lỳ đều mới ghé.",
+     "text": "Hai cái đã kêu. Thằng Cù Lì ghé nhà nào, chuông nhà đó kêu.",
      "x": 50,
      "y": 94
     }
@@ -688,7 +695,7 @@
     {
      "who": "tru",
      "type": "say",
-     "text": "Ta hỏi chuông ở đâu. Nhắc hôm đó nữa là ta đuổi.",
+     "text": "Ta giữ ông để hỏi chuông ông cho ai. Nhắc hôm đó nữa là ta đuổi.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -716,16 +723,9 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng sau. Vẫn ngoài ruộng.",
-     "x": 50,
-     "y": 97
-    },
-    {
-     "who": "non",
-     "type": "yell",
-     "text": "LẦN HAI MƯƠI!",
-     "x": 50,
-     "y": 8
+     "text": "Sáng hôm sau, ngoài ruộng. Cú thứ hai mươi, chị Xíu hết sợ rồi.",
+     "x": 50.0,
+     "y": 2.0
     }
    ],
    "sfx": [
@@ -764,7 +764,7 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Té Lia Thia.",
+     "text": "Té Lướt! Vui ghê chị ơi!",
      "x": 50,
      "y": 8
     }
@@ -798,7 +798,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chín năm nay cô mới cười ra tiếng.",
+     "text": "Chín năm rồi, chị mới cười ra tiếng.",
      "x": 50,
      "y": 2
     }
@@ -832,7 +832,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đánh như giỡn. Tới tối.",
+     "text": "Đánh từ sáng tới tối. Cù Lì té ba mươi chín lần rồi.",
      "x": 50,
      "y": 2
     }
@@ -865,14 +865,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lần thứ bốn mươi.",
+     "text": "Lần thứ bốn mươi. Bút Sa hết chép nổi, mà đất thì vẫn đếm.",
      "x": 50,
      "y": 2
     },
     {
      "who": "ly",
      "type": "inner",
-     "text": "Đất bữa nay… sao rung rung vậy ta?",
+     "text": "Sao đất dưới lưng mình rung rung vậy?",
      "x": 50,
      "y": 92
     }
@@ -957,18 +957,18 @@
     {
      "who": "ghi",
      "type": "yell",
-     "text": "CHỊ NON VỪA LÙI MỘT BƯỚC?!",
+     "text": "CHỊ XÍU VỪA LÙI MỘT BƯỚC?!",
      "x": 50,
      "y": 8
     },
     {
      "who": "ly",
      "type": "say",
-     "text": "Thầy nói té hoài thì đất mắc nợ mình. Có ngày đất trả. Tui tưởng thầy giỡn.",
+     "text": "Thầy nói té nhiều thì đất nợ mình, có ngày đất trả. Tui tưởng thầy giỡn.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],
@@ -992,7 +992,7 @@
     {
      "who": "non",
      "type": "say",
-     "text": "…kêu rồi…",
+     "text": "…chuông tui kêu rồi… tui phục em quá, Cù Lì ơi…",
      "x": 50,
      "y": 8
     }
@@ -1058,14 +1058,14 @@
     {
      "who": "tru",
      "type": "inner",
-     "text": "Bà Chảo, Cãi Cọ, Cô Non, ta thắng hết. Chuông im.",
+     "text": "Ta thắng cả ba nhà, mà chuông nằm im.",
      "x": 50,
      "y": 8
     },
     {
      "who": "tru",
      "type": "inner",
-     "text": "Nó làm gì mà ba cái đều kêu?",
+     "text": "Thằng Cù Lì toàn thua mà chuông kêu hết. Ta sai ở đâu?",
      "x": 50,
      "y": 92
     }
@@ -1091,7 +1091,7 @@
     {
      "who": "non",
      "type": "say",
-     "text": "…luật trên Đài… em biết…",
+     "text": "…luật trên Đài… em biết chưa…",
      "x": 50,
      "y": 8,
      "off": true
@@ -1103,7 +1103,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Ghi"
+     "ten": "Bút Sa"
     }
    ],
    "sfx": [
@@ -1135,11 +1135,11 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Bùn trôi hết rồi hả? Nó hư chỗ nào?",
+     "text": "Cái chuông ở chân tui sạch bùn rồi đó. Coi giùm hư chỗ nào?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],
@@ -1170,7 +1170,7 @@
     {
      "who": "ghi",
      "type": "inner",
-     "text": "Rỗng ruột. Vậy hồi giờ… cái gì làm nó kêu?",
+     "text": "Bên trong không có viên bi… Trời, chuông thật! Đúng cái anh Trụ đang tìm!",
      "x": 50,
      "y": 8
     }
@@ -1203,7 +1203,7 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "…Hư thiệt. Để tui lấy vải quấn lại cho. Ngủ đi.",
+     "text": "…Hư rồi. Để tui lấy vải quấn lại cho. Ngủ đi.",
      "x": 50,
      "y": 8
     }
@@ -1236,14 +1236,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cái thứ bảy. Trụ cũng là người giữ chuông.",
-     "x": 50,
-     "y": 8
-    },
-    {
-     "who": "tru",
-     "type": "say",
-     "text": "Còn mày?",
+     "text": "Còn đây là chuông của chính Trụ. Anh phục ai thì nó mới kêu.",
      "x": 50,
      "y": 8
     }
@@ -1269,7 +1262,7 @@
     {
      "who": "tru",
      "type": "say",
-     "text": "Mười một năm. Mày chờ ai?",
+     "text": "Còn mày. Mười một năm không kêu. Mày chờ ai?",
      "x": 50,
      "y": 90,
      "off": true,

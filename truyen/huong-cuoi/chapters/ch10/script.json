@@ -1,7 +1,7 @@
 {
   "n": 10,
   "title": "Hương cuối",
-  "hook": "(Hết) Vãn hẹn giờ một tin nhắn mới cho chính mình, phòng khi có ngày lại quên.",
+  "hook": "Hết. Tin nhắn mới đã viết sẵn, mong là không bao giờ phải gửi.",
   "thumb": "16b",
   "panels": [
     {
@@ -26,7 +26,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Thứ Ba, 10 giờ. Họp hội đồng Vãn Hương.",
+          "text": "Thứ Ba, 10 giờ. Buổi họp bán tiệm Hương Xưa.",
           "x": 50,
           "y": 2
         }
@@ -59,21 +59,21 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Ông Hà — đại diện tập đoàn Hoa Thịnh",
+          "text": "Người của Hoa Thịnh — bên muốn mua tiệm",
           "x": 50,
           "y": 2
         },
         {
           "who": "khach",
           "type": "say",
-          "text": "Cô Tô tới chưa? Hoa Thịnh không chờ lâu được.",
+          "text": "Cô Quỳnh tới chưa? Chúng tôi không chờ lâu được đâu.",
           "x": 70,
           "y": 12
         },
         {
           "who": "giang",
           "type": "say",
-          "text": "Cô ấy tới ngay. Cô ấy hứa với tôi rồi.",
+          "text": "Cô ấy sắp tới rồi. Hôm nay cô ấy sẽ ký bán.",
           "x": 30,
           "y": 86
         }
@@ -139,7 +139,15 @@
       "action_en": "reuse crop of ch10-p02: GIANG's smile, relieved, pen held out",
       "background_en": "white light, glossy table reflections",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "giang",
+          "type": "say",
+          "text": "Em tới rồi. Ký vào đây là xong nhé.",
+          "x": 45.0,
+          "y": 12.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -183,7 +191,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Nhưng là phương án gia hạn nợ, Lục Thị đã ký sẵn. Vãn Hương không bán.",
+          "text": "Nhưng là giấy gia hạn nợ với anh Bách. Hương Xưa không bán.",
           "x": 48,
           "y": 86
         }
@@ -216,7 +224,7 @@
         {
           "who": "khach",
           "type": "say",
-          "text": "Cô Tô, thế này là sao?",
+          "text": "Cô Quỳnh, thế này là sao? Cậu Khiêm hứa bán rồi mà!",
           "x": 40,
           "y": 12
         }
@@ -249,7 +257,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Giọng Giang trong bút ghi âm:",
+          "text": "Cây bút ghi âm của Quỳnh phát ra giọng Khiêm:",
           "x": 50,
           "y": 98
         }
@@ -289,17 +297,17 @@
       "dialogue": [
         {
           "who": "giang",
-          "type": "say",
-          "text": "Trà của cô ấy, uống vào là quên.",
-          "x": 40,
-          "y": 12
+          "type": "vong",
+          "text": "(Ghi âm) Tối nào uống trà tôi pha, sáng ra cô ấy cũng quên sạch.",
+          "x": 36.0,
+          "y": 9.0
         },
         {
           "who": "giang",
-          "type": "say",
-          "text": "Thứ Ba sau tiệc, cô ấy ký xong, chia tiền như đã hứa.",
-          "x": 40,
-          "y": 86
+          "type": "vong",
+          "text": "(Ghi âm) Cô ấy ký xong, các anh chia tiền cho tôi như đã hứa.",
+          "x": 40.0,
+          "y": 86.0
         }
       ],
       "sfx": [],
@@ -441,7 +449,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Tránh ra, Giang Dật.",
+          "text": "Bỏ tay ra, Gia Khiêm.",
           "x": 70,
           "y": 12
         }
@@ -486,7 +494,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Cảnh sát đang đợi dưới sảnh.",
+          "text": "Công an đang đợi anh dưới sảnh.",
           "x": 40,
           "y": 86
         }
@@ -529,7 +537,22 @@
       "action_en": "two uniformed police officers leading GIANG out through the doors, his cardigan rumpled, looking back over his shoulder; VAN in the foreground with her back to him",
       "background_en": "white light, empty corridor",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Sau này Khiêm khai: đêm đó anh ta giật điện thoại của Quỳnh tìm đoạn ghi âm, làm cô ngã.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Camera chỉ quay được lúc Bách tới đỡ, nên anh ta đổ cho Bách.",
+          "x": 50.0,
+          "y": 98.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",
@@ -564,14 +587,14 @@
         {
           "who": "man",
           "type": "shout",
-          "text": "Chị ngầu quá! Còn hơn nữ chính trong truyện!",
+          "text": "Chị ngầu quá! Ngầu hơn cả nữ chính trong truyện!",
           "x": 30,
           "y": 12
         },
         {
           "who": "van",
           "type": "say",
-          "text": "Nữ chính trong truyện có kịch bản. Chị chỉ có tin nhắn.",
+          "text": "Nữ chính có tác giả lo. Chị phải tự nhắn tin cho mình.",
           "x": 70,
           "y": 86
         }
@@ -610,7 +633,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Đêm đó, sân thượng Vãn Hương.",
+          "text": "Đêm đó, trên sân thượng của tiệm.",
           "x": 50,
           "y": 2
         }
@@ -695,14 +718,14 @@
         {
           "who": "van",
           "type": "sms",
-          "text": "Nếu cô đọc được tin này mà vẫn bình an,",
+          "text": "Cô đọc tới tin này thì chắc mọi chuyện ổn rồi.",
           "x": 22,
           "y": 38
         },
         {
           "who": "van",
           "type": "sms",
-          "text": "thì giờ để anh ấy nói.",
+          "text": "Giờ thì để người có mùi tuyết tùng nói.",
           "x": 22,
           "y": 56
         }
@@ -741,7 +764,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Anh tên là Lục Cảnh Thâm.",
+          "text": "Anh tên là Hoàng Bách.",
           "x": 48,
           "y": 86
         }
@@ -807,14 +830,14 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Anh yêu em từ tháng Chín.",
+          "text": "Anh yêu em từ tháng Chín. Em bảo anh chờ em hủy cưới đã.",
           "x": 48,
           "y": 12
         },
         {
           "who": "luc",
           "type": "say",
-          "text": "Tuần này, anh lại yêu em từ đầu.",
+          "text": "Cả tuần nay, coi như anh được theo đuổi em thêm lần nữa.",
           "x": 48,
           "y": 86
         }
@@ -892,21 +915,21 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Ba tháng sau.",
+          "text": "Ba tháng sau, nước hoa \"Dạ Quỳnh\" bán chạy. Tiệm sắp trả hết nợ.",
           "x": 50,
           "y": 2
         },
         {
           "who": "van",
           "type": "sms",
-          "text": "Nếu có ngày cô lại quên: cứ yêu anh ấy lại từ đầu.",
+          "text": "Nếu có ngày cô lại quên, cứ yêu anh ấy lại từ đầu.",
           "x": 78,
           "y": 60
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Hẹn giờ: 23 giờ 11.",
+          "text": "Lưu nháp. Nếu cần, gửi lúc 23 giờ 11.",
           "x": 50,
           "y": 98
         }
@@ -945,14 +968,14 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Gửi cho anh một bản.",
+          "text": "Gửi anh một bản với.",
           "x": 70,
           "y": 12
         },
         {
           "who": "van",
           "type": "say",
-          "text": "Anh thì không được quên.",
+          "text": "Anh khỏi cần. Anh đâu được phép quên.",
           "x": 30,
           "y": 86
         }

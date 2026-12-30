@@ -1,6 +1,6 @@
 # Gói ngôn tình cổ trang (truyện tình cổ đại kiểu manhua Trung, bản dịch Việt)
 
-Dành cho: tình cảm cổ trang (phủ quan, hậu viện, nha môn, cung đình), tên Hán Việt, có thể có bí ẩn, cú lật, đấu trí. 13+, không cảnh nóng. Đang dùng: Mười Ngày Hưu Thư (`muoi-ngay-huu-thu`).
+Dành cho: tình cảm cổ trang (phủ quan, hậu viện, nha môn, cung đình), tên Hán Việt, có thể có bí ẩn, cú lật, đấu trí. 13+, không cảnh nóng. Đang dùng: Mười Ngày Cuối Làm Vợ Chàng (`muoi-ngay-huu-thu`).
 Bản máy đọc của mục 4–6: `tools/ve-anh/goi/ngon-tinh-co-trang.mjs` (sửa ở đây thì sửa cả ở đó).
 
 ## 1. Giọng kể
@@ -17,8 +17,8 @@ Bản máy đọc của mục 4–6: `tools/ve-anh/goi/ngon-tinh-co-trang.mjs` (
 | --- | --- |
 | Vợ chồng | chồng: ta – nàng; vợ: thiếp – chàng; gọi cả họ tên khi giận |
 | Mẹ chồng – con dâu | ta – cô / "Khúc thị"; con – mẫu thân |
-| Quan, người ngoài lịch sự | tại hạ – phu nhân / cô nương; "Thôi đại nhân", "Bùi đại nhân" |
-| Bạn đồng liêu | ta – huynh / đệ ("Diễn đệ", "Thôi huynh") |
+| Quan, người ngoài lịch sự | tại hạ – phu nhân / cô nương; "Mạc đại nhân", "Bùi đại nhân" |
+| Bạn đồng liêu | ta – huynh / đệ ("Diễn đệ", "Mạc huynh") |
 | Sư tỷ đệ, người thân nhỏ tuổi | tỷ – đệ, "sư tỷ" |
 | Gia nhân với chủ | tiểu nhân / nô tỳ – đại nhân, thiếu phu nhân, lão phu nhân |
 

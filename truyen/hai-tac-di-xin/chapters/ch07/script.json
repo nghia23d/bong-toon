@@ -1,7 +1,7 @@
 {
  "n": 7,
  "title": "Mình đi trả",
- "hook": "Chỉ ráp mép vải lại, tái mặt: đây đâu phải bảy miếng giẻ.",
+ "hook": "Treo lá cờ lên là cả biển có gió. Nhưng có một người trên bè không muốn treo.",
  "panels": [
   {
    "id": "ch07-p01",
@@ -20,7 +20,15 @@
    "action_en": "1boy, solo, sitting, upper body, early morning, thick grey fog, detailed background. The old man: {bakhia.nua}, looking at someone silently, sad eyes, big hands on his knees.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Sáng đó, giữa Biển Chết. Cờ phai hết màu, bè gãy đôi, không còn chút gió.",
+     "x": 50.0,
+     "y": 2.0
+    }
+   ],
    "sfx": [],
    "gap_after": "mid",
    "reuse": null,
@@ -49,7 +57,7 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Dơ thì dơ. Kêu tao đi.",
+     "text": "Cái khăn mày xin bữa trước, tao đâu có tiếc.",
      "x": 50,
      "y": 8
     }
@@ -82,14 +90,14 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Ông nói khăn ông dơ mà…",
+     "text": "Con nhớ mà. Ông nói khăn dơ.",
      "x": 50,
      "y": 8
     },
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Đâu phải dơ mồ hôi.",
+     "text": "Ừ, dơ. Mà đâu phải dơ mồ hôi.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -190,7 +198,7 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Sương mù, tao chỉ thấy một cái thúng trôi. Rồi nghe có người đứng dưới nước kêu.",
+     "text": "Sương mù dày lắm. Tao thấy một cái thúng trôi, xa xa có người đứng dưới nước.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -199,7 +207,7 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Có một chữ thôi. Mà người đó kéo dài tới hết hơi.",
+     "text": "Người đó kêu đúng một chữ, kéo dài tới hết hơi.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -234,14 +242,14 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Gió đưa cái thúng đi mất. Rồi im re.",
+     "text": "Gió nổi lên, đẩy cái thúng đi mất. Rồi người đó im luôn.",
      "x": 50,
      "y": 8
     },
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Sáng ra tao bỏ nghề. Tao không dám hỏi người đó là ai.",
+     "text": "Sáng ra, không ai thấy người đó lên bờ. Tao bỏ nghề từ bữa đó.",
      "x": 50,
      "y": 88
     }
@@ -274,14 +282,14 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "…Kêu tiếng gì vậy ông?",
+     "text": "…Người đó kêu tiếng gì vậy ông?",
      "x": 50,
      "y": 8
     },
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Xa quá. Tao nghe không ra.",
+     "text": "Xa quá, tao nghe không rõ.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -316,7 +324,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Vậy là… hồi đó có người kêu gió cho con thiệt.",
+     "text": "Cái thúng đó chở con. Người kêu gió cho con… là má.",
      "x": 50,
      "y": 8
     }
@@ -349,14 +357,14 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Mày kêu tao hay không cũng được. Khăn này tao cho.",
+     "text": "Ừ. Đêm đó tao lái tàu đuổi theo má mày. Khăn dơ vì vậy. Giờ tao cho.",
      "x": 50,
      "y": 8
     },
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Bà cố tao có dặn: “…thì ráp tao lại…”. Ráp cái gì thì tao chịu.",
+     "text": "À, cái khăn đó, bà cố tao có dặn: “…thì ráp tao lại…” Tao chịu, không hiểu.",
      "x": 50,
      "y": 88
     }
@@ -389,7 +397,7 @@
     {
      "who": "beo",
      "type": "inner",
-     "text": "Giận thì để đó. Giờ phải sống đã.",
+     "text": "Mình giận lắm. Nhưng để sau. Giờ phải sống đã.",
      "x": 50,
      "y": 8
     },
@@ -435,16 +443,16 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Chậm… quá vậy ông.",
+     "text": "Gió gì mà… chậm quá vậy ông?",
      "x": 50,
      "y": 80,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     },
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Chậm. Mà có ai cản được đâu.",
+     "text": "Chậm, mà không ai cản được.",
      "x": 50,
      "y": 93,
      "off": true,
@@ -498,12 +506,12 @@
      "x": 50,
      "y": 80,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Trả hết. Vải của ai trả người nấy.",
+     "text": "Trả vải. Ai hết muốn cho thì mình đem trả lại.",
      "x": 50,
      "y": 93
     }
@@ -543,7 +551,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Còn cái bè. Ờ… nửa cái.",
+     "text": "Còn chiếc bè. Ờ… nửa chiếc.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -578,14 +586,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Gió hình con trâu, ai cũng thấy. Cảng Nợ Gió bị vây kín.",
+     "text": "Đêm xuống. Cảng Nợ Gió bị tàu Hãng vây kín.",
      "x": 50,
      "y": 2
     },
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Có gió là tụi nó thấy liền. Chèo tay. Đừng ai lên tiếng.",
+     "text": "Kêu gió là lộ liền. Chèo tay đi, đừng ai lên tiếng.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -697,7 +705,7 @@
     {
      "who": "chi",
      "type": "inner",
-     "text": "Nín. Tui lạy mày.",
+     "text": "Nín đi Cà Mèn. Tui lạy mày.",
      "x": 50,
      "y": 8
     }
@@ -723,7 +731,7 @@
     {
      "who": "chi",
      "type": "inner",
-     "text": "Nó nuốt ngược cục nấc vô rồi.",
+     "text": "Nó nuốt luôn cục nấc rồi.",
      "x": 50,
      "y": 92,
      "off": true
@@ -748,18 +756,9 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "linh",
-     "type": "say",
-     "text": "…Chắc cá quẫy.",
-     "x": 50,
-     "y": 10,
-     "off": true,
-     "ten": "Lính"
-    },
-    {
      "who": "",
      "type": "narr",
-     "text": "Lọt.",
+     "text": "Lính tưởng là cá quẫy. Gần sáng, cả nhóm lọt được vào cảng.",
      "x": 50,
      "y": 2
     }
@@ -792,7 +791,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Bà Năm. Con tới trả.",
+     "text": "Bà Năm. Con đem giẻ tới trả.",
      "x": 50,
      "y": 8
     }
@@ -851,14 +850,14 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Con không có bán. Bán rồi thì sao con còn giữ?",
+     "text": "Con không có bán. Dấu tay đó là con dính nước sốt lúc ăn cơm.",
      "x": 50,
      "y": 8
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Bà coi miếng giẻ đi. Rồi bà lấy lại.",
+     "text": "Bán rồi thì sao con còn giữ? Bà coi kỹ miếng giẻ đi.",
      "x": 50,
      "y": 88
     }
@@ -891,7 +890,7 @@
     {
      "who": "nam",
      "type": "say",
-     "text": "…Vá hồi nào vậy?",
+     "text": "…Ai vá kỹ vậy?",
      "x": 50,
      "y": 8,
      "off": true,
@@ -900,11 +899,11 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Bữa đầu tiên. Nó biểu con vá, nói đồ người ta cho phải giữ kỹ.",
+     "text": "Con vá từ bữa đầu. Bèo dặn đồ người ta cho phải giữ kỹ.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     }
    ],
    "sfx": [],
@@ -928,11 +927,11 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Cuốn sổ tên của Hãng! Hèn gì nó nấc cục cả đêm!",
+     "text": "Cuốn sổ tên buồm của Hãng! Hèn gì nó nấc cả đêm!",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     }
    ],
    "sfx": [
@@ -971,7 +970,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "“Buồm Lành: bà Lành, xóm Dưới. Buồm Út Mót: Út Mót, bán than. Trả lãi bằng một ống tay áo.”",
+     "text": "“Buồm Út Mót: may bằng tay áo của Út Mót, bán than, ở Cảng Nợ Gió.”",
      "x": 50,
      "y": 8
     }
@@ -1004,7 +1003,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Hèn chi lính hô hoài! Tui cứ tưởng trùng tên!",
+     "text": "Tui đưa áo để trả lãi, đâu biết Hãng lấy gió của tui cho thuê!",
      "x": 50,
      "y": 88
     }
@@ -1037,7 +1036,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Mấy buồm đó tui may. Tui không biết. Tui xin lỗi.",
+     "text": "Buồm đó con may. Con không biết là áo của bà con. Con xin lỗi.",
      "x": 50,
      "y": 8
     }
@@ -1070,7 +1069,7 @@
     {
      "who": "nam",
      "type": "say",
-     "text": "Nguội rồi thì để bà hâm lại.",
+     "text": "Gió nguội rồi thì để bà hâm lại!",
      "x": 50,
      "y": 88
     }
@@ -1105,7 +1104,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Út Mót hết muốn cho Hãng mượn gió. Vòng vây hở một lỗ, bè chui ra.",
+     "text": "Út Mót hết muốn cho. Tàu chạy buồm Út Mót mất gió, vòng vây hở ra.",
      "x": 50,
      "y": 2
     }
@@ -1138,7 +1137,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Rồi bè đi từng đảo.",
+     "text": "Cả nhóm chui qua chỗ hở, đi trả vải từng đảo.",
      "x": 50,
      "y": 2
     },
@@ -1154,7 +1153,7 @@
     {
      "who": "sau",
      "type": "say",
-     "text": "Ờ. Cầm lại đi con. Ngủ một giấc là hết buồn… khò…",
+     "text": "Ờ. Con cầm lại đi. Ông ngủ một giấc là hết buồn… khò…",
      "x": 50,
      "y": 92
     }
@@ -1206,17 +1205,18 @@
     {
      "who": "gung",
      "type": "say",
-     "text": "Hồi đó con đem trả cô tận tay. Đứa vậy mà đi bán cái gì!",
+     "text": "Đáng lẽ cô phải biết. Con từng trả vải tận tay cô mà! Cô xin lỗi.",
      "x": 50,
      "y": 8
     },
     {
      "who": "mat",
      "type": "say",
-     "text": "Cầm lại đi Bèo. Lần này hai chị em cho chung.",
+     "text": "Cầm lại đi Bèo. Lần này hai chị em cô cho chung.",
      "x": 50,
      "y": 90,
-     "off": true
+     "off": true,
+     "ten": "Cô Mật"
     }
    ],
    "sfx": [],
@@ -1245,9 +1245,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ai cũng cho lại, được năm miếng. Thêm miếng của má và khăn Ba Khía là bảy.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "chi",
      "type": "inner",
-     "text": "Mép cong này… khớp mép cong kia.",
+     "text": "Đủ bảy miếng mới thấy hàng lỗ xỏ dây… Vải này để treo lên cột!",
      "x": 50,
      "y": 8
     }
@@ -1280,14 +1287,14 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Bèo… Đây đâu phải bảy miếng giẻ.",
+     "text": "Bèo… Tui biết tấm vải này là gì rồi.",
      "x": 50,
      "y": 8
     },
     {
      "who": "chi",
      "type": "say",
-     "text": "Nó là lá cờ trên Cột Cờ. Lá cờ mất trăm năm nay.",
+     "text": "Là lá cờ trên Cột Cờ. Lá cờ mất trăm năm nay.",
      "x": 50,
      "y": 88
     }

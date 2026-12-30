@@ -1,7 +1,7 @@
 {
  "n": 7,
  "title": "Mất tích",
- "hook": "Có một câu, giấu Mít ba tháng, giấu Lạc một tháng. Tối đó Nhớ phải nói.",
+ "hook": "Trên kệ của ông có một cái hũ ghi tên Trí. Cái hũ đó rỗng.",
  "panels": [
   {
    "id": "ch07-p01",
@@ -15,20 +15,27 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dan",
-     "type": "yell",
-     "text": "MÍT ƠI! MÍT ƠIII!",
-     "x": 50,
-     "y": 8
+     "who": "",
+     "type": "narr",
+     "text": "Tối đó, cả xóm đi tìm Mít.",
+     "x": 50.0,
+     "y": 2.0
     },
     {
      "who": "banoi",
      "type": "say",
-     "text": "Hồi chiều nó còn ngồi cạnh nồi xôi mà…",
+     "text": "Hồi chiều nó còn ngồi cạnh nồi xôi của tui mà…",
      "x": 50,
      "y": 92,
      "off": true,
      "ten": "Bà nội"
+    },
+    {
+     "who": "baut",
+     "type": "yell",
+     "text": "MÍT ƠI! RA ĐÂY BÀ ÚT CHO BÁNH BÈO NÈ!",
+     "x": 50.0,
+     "y": 8.0
     }
    ],
    "sfx": [],
@@ -77,7 +84,7 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Tui đi với. Hai ông có bao giờ nhớ đường đâu.",
+     "text": "Cho tui đi với. Trí với Lạc có bao giờ nhớ đường đâu.",
      "x": 50,
      "y": 8
     }
@@ -107,6 +114,13 @@
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ba đứa chui qua tủ vào kho.",
+     "x": 50.0,
+     "y": 2.0
+    },
     {
      "who": "lac",
      "type": "yell",
@@ -171,14 +185,14 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Cái tủ thả mình xuống đúng chỗ món mình kiếm. Mít kiếm ông…",
+     "text": "Mít tìm ông, nên tủ thả xuống chỗ đồ của ông, tận dưới đáy.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Đáy là chỗ… không còn ai tìm nữa.",
+     "text": "Mình tìm Mít, mà Mít đâu phải đồ nên tủ không thả tới. Đi bộ thôi!",
      "x": 50,
      "y": 90
     }
@@ -204,7 +218,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tầng một. Tầng ồn nhất.",
+     "text": "Ba đứa đi xuống. Trí sợ ra giọng ông nên vẫn không nói.",
      "x": 50,
      "y": 2
     }
@@ -228,14 +242,6 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "radio",
-     "type": "yell",
-     "text": "NHÌN GÌ MÀ NHÌN! ĐI CHỖ KHÁC CHƠI!",
-     "x": 50,
-     "y": 10,
-     "off": true
-    },
-    {
      "who": "lac",
      "type": "say",
      "text": "Hũ “mất nết” đó. Đừng chọc nó.",
@@ -243,6 +249,15 @@
      "y": 92,
      "off": true,
      "ten": "Lạc"
+    },
+    {
+     "who": "hu",
+     "type": "yell",
+     "text": "NHÌN GÌ MÀ NHÌN! ĐI CHỖ KHÁC CHƠI!",
+     "x": 50.0,
+     "y": 10.0,
+     "off": true,
+     "ten": "Hũ mất nết"
     }
    ],
    "sfx": [],
@@ -278,12 +293,13 @@
      "y": 8
     },
     {
-     "who": "radio",
+     "who": "hu",
      "type": "say",
      "text": "…Dạ.",
-     "x": 50,
-     "y": 92,
-     "off": true
+     "x": 50.0,
+     "y": 92.0,
+     "off": true,
+     "ten": "Hũ mất nết"
     }
    ],
    "sfx": [],
@@ -307,16 +323,16 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Núi “mất công”. Thẻ ghi… “Mẹ thằng Nhớ. Dọn phòng cho nó.”",
+     "text": "Còn đây là núi “mất công”. “Chủ: mẹ Trí. Dọn phòng cho Trí.”",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Cao ghê ha.",
+     "text": "Núi cao dữ ha, Trí.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -369,7 +385,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Rồi tới đáy. Không còn tiếng gì hết.",
+     "text": "Rồi ba đứa xuống tới đáy, chỗ của đồ không còn ai tìm. Im phăng phắc.",
      "x": 50,
      "y": 2
     }
@@ -395,9 +411,18 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Đồ ở đây nhãn phai hết. Không còn tên chủ, kho cũng hết biết đường đón.",
+     "text": "Đồ ở đây, thẻ phai hết tên chủ rồi. Kho không biết trả về đâu nữa.",
      "x": 50,
      "y": 8,
+     "off": true,
+     "ten": "Lạc"
+    },
+    {
+     "who": "lac",
+     "type": "say",
+     "text": "Giống cái thẻ của tui ghê…",
+     "x": 50.0,
+     "y": 92.0,
      "off": true,
      "ten": "Lạc"
     }
@@ -430,7 +455,7 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Trừ cái giọng, tui chưa mất gì h…",
+     "text": "May quá. Ngoài cái giọng, tui chưa mất gì h…",
      "x": 50,
      "y": 8
     }
@@ -456,11 +481,11 @@
     {
      "who": "can",
      "type": "say",
-     "text": "“Cẩn với Nhớ. Lớp ba.”",
+     "text": "“Vòng tay đôi bạn thân. Chi Li với Trí, lớp ba.”",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     }
    ],
    "sfx": [],
@@ -491,7 +516,7 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Bữa đó không thấy Nhớ đeo nữa, tui tưởng Nhớ bỏ. Tui tháo, rồi mất hồi nào không hay.",
+     "text": "Hồi đó thấy Trí hết đeo, tui tưởng Trí nghỉ chơi. Tui cũng tháo ra luôn.",
      "x": 50,
      "y": 8
     }
@@ -524,11 +549,11 @@
     {
      "who": "can",
      "type": "say",
-     "text": "“Tui làm mất. Tui sợ bà giận, nên không dám nói.”",
+     "text": "Trí viết: “Tui làm mất. Sợ Chi Li giận nên không dám nói.”",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     }
    ],
    "sfx": [],
@@ -559,7 +584,7 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Đồ ngốc. Lần sau dán nhãn vô.",
+     "text": "Khờ quá. Lần sau nhớ dán nhãn vô.",
      "x": 50,
      "y": 8
     }
@@ -626,7 +651,7 @@
     {
      "who": "lac",
      "type": "yell",
-     "text": "Kệ còn lún nữa! Bám chặt!",
+     "text": "Kệ lún nữa rồi! Bám chặt vô!",
      "x": 50,
      "y": 92,
      "off": true,
@@ -722,7 +747,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nhớ buông tay Lạc, để chụp tay em.",
+     "text": "Trí buông tay Lạc để chụp tay Mít.",
      "x": 50,
      "y": 2
     }
@@ -799,7 +824,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     }
    ],
    "sfx": [],
@@ -823,11 +848,11 @@
     {
      "who": "can",
      "type": "say",
-     "text": "“Lê Văn Tư”… Kệ của ông nội Nhớ nè.",
+     "text": "“Lê Văn Hiền”… Đây là kệ của ông nội Trí nè.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     }
    ],
    "sfx": [],
@@ -858,7 +883,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Giọng của ông về đúng chỗ. Giọng của Nhớ mới chịu quay lại.",
+     "text": "Trí trả giọng ông lên kệ. Giọng của Trí quay lại.",
      "x": 50,
      "y": 2
     }
@@ -898,7 +923,7 @@
     {
      "who": "mit",
      "type": "say",
-     "text": "Mà sao không có ông?",
+     "text": "Mà sao không thấy ông đâu?",
      "x": 50,
      "y": 90
     }
@@ -971,7 +996,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "“Mất” này là… không về nữa.",
+     "text": "Ông mất rồi là… ông không về nữa, Mít ơi.",
      "x": 50,
      "y": 90
     }

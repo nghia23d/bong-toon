@@ -1,7 +1,7 @@
 {
  "n": 1,
  "title": "Trứng đâu có chân",
- "hook": "Vậy hai năm nay, ai nằm trong đó?",
+ "hook": "Con gì đang trốn trong vỏ? Sao tới Út Đậu nó cũng giấu?",
  "panels": [
   {
    "id": "ch01-p01",
@@ -17,14 +17,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Xứ Gò. Nhà cất trên Hòn Trứng, trái núi tròn vo.",
+     "text": "Xứ Gò xây nhà trên Hòn Trứng, một trái núi tròn vo.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ở đây, đứa trẻ nào cũng được phát một quả trứng.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Ở đây ai cũng có một con thú đi theo.",
+     "text": "Trứng nở ra một con thú, theo chủ suốt đời.",
      "x": 50,
      "y": 98
     }
@@ -57,7 +64,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đậu mười bốn tuổi. Đậu có một cục trứng.",
+     "text": "Bạn bè ai cũng có thú. Út Đậu mười bốn tuổi, vẫn chỉ có một cục trứng.",
      "x": 50,
      "y": 2
     }
@@ -83,9 +90,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hội Ruộng. Hai con thú xuống ruộng. Chân con nào ra khỏi bờ trước thì thua.",
+     "text": "Hội Ruộng, hội đấu thú lớn nhất xứ.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Luật: chân con nào ra ngoài bờ ruộng trước thì thua.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [
@@ -117,7 +131,7 @@
     {
      "who": "coi",
      "type": "say",
-     "text": "Thú của em đâu?",
+     "text": "Thú của con đâu?",
      "x": 50,
      "y": 8
     },
@@ -128,7 +142,7 @@
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Đậu"
+     "ten": "Út Đậu"
     }
    ],
    "sfx": [],
@@ -152,14 +166,14 @@
     {
      "who": "ti",
      "type": "yell",
-     "text": "Trời ơi! Nó đem trứng đi đấu kìa!",
+     "text": "Trời ơi! Út Đậu đem trứng đi đấu kìa!",
      "x": 50,
      "y": 8
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Tí — chủ con trâu nghé",
+     "text": "Khoai — chủ con trâu nghé",
      "x": 50,
      "y": 98
     }
@@ -282,7 +296,7 @@
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Tí Trâu"
+     "ten": "Khoai"
     }
    ],
    "sfx": [],
@@ -350,7 +364,7 @@
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Đậu"
+     "ten": "Út Đậu"
     }
    ],
    "sfx": [],
@@ -374,16 +388,16 @@
     {
      "who": "ti",
      "type": "say",
-     "text": "Ê! Ai cho mày nhảy lên bờ ăn mừng?",
+     "text": "Ê! Ai cho mày nhảy ra ngoài ăn mừng?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Tí Trâu"
+     "ten": "Khoai"
     },
     {
      "who": "coi",
      "type": "say",
-     "text": "Trâu có bốn chân. Trâu thua!",
+     "text": "Trâu thì có bốn chân. Trâu thua!",
      "x": 50,
      "y": 90,
      "off": true,
@@ -418,7 +432,7 @@
     {
      "who": "anh",
      "type": "say",
-     "text": "Đậu. Hai năm rồi, trứng của con vẫn chưa nở.",
+     "text": "Út Đậu. Hai năm rồi, trứng của con vẫn chưa nở.",
      "x": 50,
      "y": 8
     },
@@ -451,18 +465,20 @@
     {
      "who": "anh",
      "type": "say",
-     "text": "Trứng khỏe bảy ngày là nở. Để lâu quá, con thú ngộp trong đó.",
+     "text": "Trứng khỏe thì bảy ngày là nở. Để lâu, con thú chết ngộp trong đó.",
      "x": 50,
      "y": 8,
-     "off": true
+     "off": true,
+     "ten": "Cô Ánh"
     },
     {
      "who": "anh",
      "type": "say",
-     "text": "Con năn nỉ nên cô chờ tới giờ. Để cô gõ vỏ, giúp nó ra.",
+     "text": "Thấy con năn nỉ nên cô mới chờ. Giờ để cô đập vỏ, cứu nó ra.",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Cô Ánh"
     }
    ],
    "sfx": [],
@@ -500,7 +516,7 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Con ghi tên thi rồi. Luật Hội: thú đang thi, không ai được đụng.",
+     "text": "Nó đang thi Hội Ruộng. Luật nói thú đang thi thì cấm ai đụng tới.",
      "x": 50,
      "y": 88
     }
@@ -533,14 +549,14 @@
     {
      "who": "anh",
      "type": "say",
-     "text": "Ừ. Còn thắng thì còn thi.",
+     "text": "Ừ. Nó còn thắng thì cô còn chờ.",
      "x": 50,
      "y": 8
     },
     {
      "who": "anh",
      "type": "say",
-     "text": "Ngày nào nó thua, cô tới.",
+     "text": "Ngày nào nó thua, cô tới đập vỏ.",
      "x": 50,
      "y": 90
     }
@@ -573,9 +589,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Diều — con nhà vô địch ba đời. Con Sa của nhỏ đẹp nhất xứ.",
+     "text": "Thiên Nga — con nhà vô địch ba đời",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Nhà này chưa thua trận nào. Con nai Kẹo Bông được chải lông ngày ba bữa.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -606,7 +629,7 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "Ôm hai năm mà không chán hả? Gặp con Sa của tui là thua chắc đó.",
+     "text": "Cậu ôm trứng hai năm, không chán sao? Gặp Kẹo Bông nhà tôi là thua chắc.",
      "x": 50,
      "y": 8
     }
@@ -639,14 +662,14 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Ôm trứng đã lắm. Trơn láng, ấm ơi là ấm.",
+     "text": "Ôm nó đã lắm. Trơn láng, ấm ơi là ấm.",
      "x": 50,
      "y": 8
     },
     {
      "who": "dau",
      "type": "say",
-     "text": "Lỡ nở ra con có gai là hết ôm.",
+     "text": "Lỡ nở ra mà có gai là tui hết ôm.",
      "x": 50,
      "y": 90
     }
@@ -677,6 +700,13 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Mười — bán hột vịt lộn dạo",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "tu",
      "type": "say",
      "text": "Hột vịt lộn đây! Ê nhóc, trứng đó bán không?",
@@ -690,12 +720,12 @@
      "x": 50,
      "y": 80,
      "off": true,
-     "ten": "Đậu"
+     "ten": "Út Đậu"
     },
     {
      "who": "tu",
      "type": "say",
-     "text": "Bự vầy mà luộc, cả xóm ăn mới hết.",
+     "text": "Trứng bự vậy mà luộc, cả xóm ăn mới hết.",
      "x": 50,
      "y": 94
     }
@@ -721,7 +751,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tối, lò ấp trứng vịt nhà Đậu.",
+     "text": "Tối đó, ở lò ấp trứng vịt ngoài đồng của nhà Út Đậu.",
      "x": 50,
      "y": 2
     }
@@ -747,7 +777,7 @@
     {
      "who": "ma",
      "type": "say",
-     "text": "Xôi má để đây nha. Ai đời đan vớ cho trứng?",
+     "text": "Út, xôi má để đây nha. Ai đời đi đan vớ cho trứng?",
      "x": 50,
      "y": 8,
      "off": true,
@@ -756,11 +786,11 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Cho nó đỡ lạnh chớ má.",
+     "text": "Cho nó đỡ lạnh mà má.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Đậu"
+     "ten": "Út Đậu"
     }
    ],
    "sfx": [],
@@ -784,18 +814,18 @@
     {
      "who": "ma",
      "type": "say",
-     "text": "Sao tới hai chiếc?",
+     "text": "Trứng có chân đâu mà đan tới hai chiếc?",
      "x": 50,
      "y": 8
     },
     {
      "who": "dau",
      "type": "say",
-     "text": "Đan vớ thì phải đan cho đủ đôi chớ má.",
+     "text": "Thì vớ phải đủ đôi chứ má.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Đậu"
+     "ten": "Út Đậu"
     }
    ],
    "sfx": [],
@@ -817,22 +847,27 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dau",
-     "type": "say",
+     "who": "",
+     "type": "narr",
      "text": "Ở Xứ Gò, gõ một cái là hỏi: có đó không?",
-     "x": 50,
-     "y": 8,
-     "off": true,
-     "ten": "Đậu"
+     "x": 50.0,
+     "y": 2.0
     },
     {
      "who": "dau",
      "type": "say",
-     "text": "Bên trong gõ lại hai cái là: có đây.",
+     "text": "Cục Cưng ơi, ngủ chưa?",
      "x": 50,
-     "y": 92,
+     "y": 8,
      "off": true,
-     "ten": "Đậu"
+     "ten": "Út Đậu"
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Gõ lại hai cái là trả lời: có đây.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [
@@ -871,7 +906,7 @@
     {
      "who": "dau",
      "type": "say",
-     "text": "Hai năm rồi, đêm nào tui cũng gõ. Chưa nghe gõ lại.",
+     "text": "Hai năm, đêm nào tui cũng gõ. Cục Cưng chưa gõ lại lần nào.",
      "x": 50,
      "y": 8
     }
@@ -973,7 +1008,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nở rồi.",
+     "text": "Trứng nở rồi.",
      "x": 50,
      "y": 2
     },

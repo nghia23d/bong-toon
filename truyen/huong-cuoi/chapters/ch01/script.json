@@ -1,7 +1,7 @@
 {
   "n": 1,
-  "title": "Tin nhắn lúc 23 giờ 11",
-  "hook": "Ngoài cửa kính phòng bệnh, một người đàn ông cao mặc măng tô đứng nhìn cô, để lại mùi tuyết tùng.",
+  "title": "Bốn tháng biến mất",
+  "hook": "Sáng mai, người đàn ông có mùi tuyết tùng sẽ tự bước vào phòng bệnh của Quỳnh.",
   "thumb": "19",
   "panels": [
     {
@@ -26,7 +26,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Đêm ra mắt nước hoa của nhà hương Vãn Hương.",
+          "text": "Đêm ra mắt nước hoa mới của tiệm Hương Xưa.",
           "x": 50,
           "y": 2
         }
@@ -175,14 +175,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Giang Dật — hôn phu của Tô Vãn, giám đốc tài chính Vãn Hương",
+          "text": "Gia Khiêm — chồng sắp cưới của Quỳnh, quản lý tiền bạc cho tiệm",
           "x": 50,
           "y": 2
         },
         {
           "who": "giang",
           "type": "say",
-          "text": "Vãn Vãn, em tỉnh rồi. Ơn trời.",
+          "text": "Quỳnh à, em tỉnh rồi. Ơn trời.",
           "x": 62,
           "y": 14
         }
@@ -221,14 +221,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Tô Vãn — điều hương sư, chủ nhà hương Vãn Hương",
+          "text": "Dạ Quỳnh — chủ tiệm Hương Xưa, người pha nước hoa",
           "x": 50,
           "y": 98
         },
         {
           "who": "van",
           "type": "inner",
-          "text": "Anh ấy có mùi trà hoa cúc. Như mọi khi.",
+          "text": "Khiêm lúc nào cũng có mùi trà hoa cúc.",
           "x": 38,
           "y": 22
         }
@@ -321,7 +321,7 @@
         {
           "who": "bacsi",
           "type": "say",
-          "text": "Hôm nay là ngày mười lăm tháng Mười Hai.",
+          "text": "Hôm nay là mười lăm tháng Mười Hai. Cú ngã làm cô mất một phần trí nhớ rồi.",
           "x": 74,
           "y": 84
         }
@@ -362,14 +362,14 @@
         {
           "who": "van",
           "type": "inner",
-          "text": "Bốn tháng ký ức. Biến mất.",
+          "text": "Tháng Mười Hai? Bốn tháng vừa rồi, tôi không nhớ gì hết.",
           "x": 48,
           "y": 12
         },
         {
           "who": "van",
           "type": "inner",
-          "text": "Mẹ cũng bắt đầu quên như thế.",
+          "text": "Hồi mẹ tôi phát bệnh, mẹ cũng bắt đầu quên như thế này.",
           "x": 48,
           "y": 86
         }
@@ -408,14 +408,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Hạ Tiểu Mạn — thợ học việc của Vãn Hương",
+          "text": "Vani — cô thợ học việc của Hương Xưa",
           "x": 50,
           "y": 2
         },
         {
           "who": "man",
           "type": "shout",
-          "text": "Chị Vãn! Chị còn nhớ em là ai không?!",
+          "text": "Chị Quỳnh! Chị còn nhớ em là ai không?!",
           "x": 40,
           "y": 86
         }
@@ -448,7 +448,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Mạn. Chị còn nợ em ba tháng lương.",
+          "text": "Vani chứ ai. Đứa chị đang nợ lương nè.",
           "x": 50,
           "y": 86
         }
@@ -494,9 +494,16 @@
         {
           "who": "man",
           "type": "say",
-          "text": "Mà chị ơi... Lục Thị vừa mua khoản nợ của Vãn Hương.",
+          "text": "Mà nguy rồi chị ơi! Chủ tịch Hoàng Bách vừa mua hết nợ của tiệm mình.",
           "x": 42,
           "y": 21
+        },
+        {
+          "who": "man",
+          "type": "say",
+          "text": "Mình không trả nổi là anh ta lấy tiệm luôn đó!",
+          "x": 42.0,
+          "y": 88.0
         }
       ],
       "sfx": [],
@@ -560,9 +567,16 @@
         {
           "who": "giang",
           "type": "say",
-          "text": "Lục Cảnh Thâm, chủ tịch Lục Thị. Anh ta ở cạnh em lúc em ngã.",
+          "text": "Em nhớ cẩn thận với Hoàng Bách nhé.",
           "x": 48,
           "y": 12
+        },
+        {
+          "who": "giang",
+          "type": "say",
+          "text": "Lúc em ngã cầu thang, chỉ có anh ta ở cạnh em.",
+          "x": 48.0,
+          "y": 88.0
         }
       ],
       "sfx": [],
@@ -606,7 +620,7 @@
         {
           "who": "giang",
           "type": "say",
-          "text": "Trà trước khi ngủ, như mọi tối. Uống đi em, nhé.",
+          "text": "Trà hoa cúc như mọi tối. Em uống cho dễ ngủ nhé.",
           "x": 62,
           "y": 14
         }
@@ -639,7 +653,7 @@
         {
           "who": "van",
           "type": "inner",
-          "text": "Hoa cúc. Và một chút gì đắng.",
+          "text": "Mùi hoa cúc... Sao hôm nay lại hơi đắng?",
           "x": 48,
           "y": 12
         }
@@ -819,7 +833,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "23 giờ 40. Không có hồi âm.",
+          "text": "23 giờ 40. Người lạ vẫn không trả lời.",
           "x": 50,
           "y": 98
         }
@@ -852,7 +866,7 @@
         {
           "who": "van",
           "type": "shout",
-          "text": "Ai đấy?",
+          "text": "Ai ngoài đó?",
           "x": 48,
           "y": 86
         }
@@ -911,7 +925,7 @@
         {
           "who": "van",
           "type": "inner",
-          "text": "Cửa hé mở. Còn vương mùi gỗ... Tuyết tùng.",
+          "text": "Người ngoài cửa có mùi gỗ tuyết tùng. Hay đó chính là người vừa nhắn tin?",
           "x": 40,
           "y": 86
         }

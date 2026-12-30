@@ -1,7 +1,7 @@
 {
   "n": 8,
-  "title": "Diều Tín",
-  "hook": "Dây đứt khi cửa gió chỉ còn cách một sải tay.",
+  "title": "Diều Thư",
+  "hook": "Dây đứt giữa trời. Ai đỡ được Nagi?",
   "panels": [
     {
       "id": "ch08-p01",
@@ -35,18 +35,18 @@
       "technique": null,
       "dialogue": [
         {
-          "who": "vy",
-          "type": "shout",
-          "text": "Cho ta mượn thư dán diều. Ta hứa trả từng lá!",
-          "x": 50,
-          "y": 10
-        },
-        {
           "who": "",
           "type": "narr",
-          "text": "Sáng hôm sau, trên đỉnh núi đối diện Tháp Phong.",
+          "text": "Sáng hôm sau, trên đỉnh núi đối diện Tháp Gió.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
+          "who": "vy",
+          "type": "shout",
+          "text": "Cho ta mượn thư dán diều! Ta lên tháp đòi gió về!",
           "x": 50,
-          "y": 98
+          "y": 10
         }
       ],
       "sfx": [],
@@ -66,7 +66,22 @@
       "action_en": "the crowd hesitating, clutching their letters",
       "background_en": "stone square on a cliff edge, the black pagoda across the gap, its ninth storey above a ring of storm cloud",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Gạo trong thành chỉ còn đủ ăn hôm nay.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Nagi hứa sẽ trả lại đủ từng lá.",
+          "x": 50.0,
+          "y": 98.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -103,7 +118,7 @@
         {
           "who": "old",
           "type": "say",
-          "text": "Thư của vợ ta đây. Mất một góc thì liệu hồn, dân tầng đáy.",
+          "text": "Thư của vợ ta đây. Rách một góc là ngươi biết tay ta!",
           "x": 35,
           "y": 10
         }
@@ -136,7 +151,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Cả thành dán thư chưa gửi lên cánh diều.",
+          "text": "Cả thành dán thư của mình lên cánh diều.",
           "x": 50,
           "y": 2
         }
@@ -169,7 +184,7 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Chồng mép như vảy cá!",
+          "text": "Dán lá sau đè lên mép lá trước!",
           "x": 55,
           "y": 88
         }
@@ -210,14 +225,14 @@
         {
           "who": "grandma",
           "type": "say",
-          "text": "Thư tình của bà. Dán cho đẹp vào, công tử.",
+          "text": "Thư tình của bà đó. Dán cho đẹp nha, cháu!",
           "x": 72,
           "y": 10
         },
         {
           "who": "sam",
           "type": "say",
-          "text": "Hừ…",
+          "text": "D… dạ.",
           "x": 22,
           "y": 88
         }
@@ -276,7 +291,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Hàng nghìn lá thư góp sức đưa một lá thư tới nơi.",
+          "text": "Hàng nghìn lá thư, để đưa một lá thư tới nơi.",
           "x": 50,
           "y": 98
         }
@@ -322,7 +337,7 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Ba trăm. Ta giữ tời, mọi người kéo dây chạy lấy đà.",
+          "text": "Ba trăm. Ai cũng nắm dây mà chạy thì diều mới lên.",
           "x": 30,
           "y": 90
         }
@@ -361,14 +376,14 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Nha đầu. Lần này, đừng để mất.",
+          "text": "Nhóc, đừng để mất thư như già này, nghe chưa.",
           "x": 30,
           "y": 10
         },
         {
           "who": "vy",
           "type": "say",
-          "text": "Không mất.",
+          "text": "Mất thì bà cứ lấy tẩu gõ đầu ta.",
           "x": 70,
           "y": 86
         }
@@ -442,7 +457,7 @@
         {
           "who": "vy",
           "type": "inner",
-          "text": "Lốc. Chờ ta.",
+          "text": "Cao hơn tường bão rồi. Mochi ơi, chờ ta.",
           "x": 40,
           "y": 10
         }
@@ -481,14 +496,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Tầng chín Tháp Phong.",
+          "text": "Tầng chín Tháp Gió.",
           "x": 50,
           "y": 2
         },
         {
           "who": "tran",
           "type": "say",
-          "text": "Chặn lại.",
+          "text": "Chặn nó lại.",
           "x": 30,
           "y": 14
         }
@@ -554,9 +569,9 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Lực kéo tụt ba phần.",
-          "x": 40,
-          "y": 12
+          "text": "Sói đang cắn dây. Dây bốn lớp, đứt ba rồi.",
+          "x": 40.0,
+          "y": 91.0
         }
       ],
       "sfx": [],
@@ -587,14 +602,14 @@
         {
           "who": "batu",
           "type": "shout",
-          "text": "Lão nương chưa chết đâu!",
+          "text": "Già này chưa chết đâu!",
           "x": 40,
           "y": 10
         },
         {
           "who": "batu",
           "type": "say",
-          "text": "Mười năm chưa tung cước… một cước này là hết sức.",
+          "text": "Lâu quá mới đá lại một cú… hết hơi rồi.",
           "x": 60,
           "y": 88
         }
@@ -641,16 +656,16 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Hạng nhất, không có gió, ngươi lên đó kiểu gì?",
-          "x": 28,
-          "y": 10
+          "text": "Dây còn đúng một lớp. Ngươi định lên đó kiểu gì?",
+          "x": 30.0,
+          "y": 5.0
         },
         {
           "who": "sam",
           "type": "say",
-          "text": "Có dây làm đường rồi, thợ. Ta chạy lên.",
-          "x": 66,
-          "y": 88
+          "text": "Thì chạy bộ! Có dây làm đường rồi.",
+          "x": 66.0,
+          "y": 88.0
         }
       ],
       "sfx": [],

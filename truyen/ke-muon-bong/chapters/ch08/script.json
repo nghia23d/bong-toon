@@ -1,7 +1,7 @@
 {
  "n": 8,
  "title": "Gõ cổng",
- "hook": "Trưa mai trời tắt. Người tan trước tiên là Mun.",
+ "hook": "Trưa mai trời tắt. Người tan trước tiên là Haru.",
  "panels": [
   {
    "id": "ch08-p01",
@@ -28,9 +28,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Rạng sáng, trong rừng. Rin mất bóng nên quên hết mọi người.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "mun",
      "type": "shout",
-     "text": "Hạc! Mun nè! Đếm lỗi tui đi! Đếm bao nhiêu cũng được!",
+     "text": "Rin! Haru nè! Đếm lỗi tui đi! Đếm bao nhiêu cũng được!",
      "x": 50,
      "y": 8
     }
@@ -63,21 +70,21 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Mày phải tự chịu về thì mới dính lại được.",
+     "text": "Mày phải tự nguyện thì bóng mới dính lại được.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lang",
      "type": "say",
-     "text": "Trưa mai trời tắt, tao tới. Mày chịu về, tao trả bóng con nhỏ.",
+     "text": "Trưa mai trời tắt, tao tới làng. Mày về với tao, tao trả bóng cho con nhỏ.",
      "x": 50,
      "y": 18
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Cộc gõ vô thân cây mấy tiếng. Hắn khựng lại một chút, rồi vẫn đi.",
+     "text": "Cộc gõ vào thân cây: cốc… cốc cốc. Shiro khựng lại, rồi vẫn đi.",
      "x": 50,
      "y": 98
     }
@@ -116,14 +123,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn một ngày.",
+     "text": "Còn một ngày. Haru cõng Rin về làng.",
      "x": 50,
      "y": 2
     },
     {
      "who": "mun",
      "type": "say",
-     "text": "Không sao. Để tui nhớ giùm. Cậu tên Hạc. Cậu ghét ăn hành.",
+     "text": "Không sao, để tui nhớ giùm. Cậu tên Rin. Cậu ghét ăn hành.",
      "x": 50,
      "y": 88
     }
@@ -160,9 +167,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Haru kêu cứu hoài mà trong rừng không ai đáp.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "mun",
      "type": "say",
-     "text": "Trưa rồi nên tui hơi yếu. Chờ chút… chút thôi nha.",
+     "text": "Trưa rồi, tui đuối quá. Nghỉ chút… chút xíu thôi nha.",
      "x": 50,
      "y": 8
     }
@@ -207,7 +221,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cõng Hạc, Mun đi một đoạn nghỉ một đoạn. Tới cổng thì trời vừa tối.",
+     "text": "Haru cõng Rin, đi một đoạn lại nghỉ. Về tới cổng thì trời vừa tối.",
      "x": 50,
      "y": 2
     }
@@ -240,7 +254,7 @@
     {
      "who": "mun",
      "type": "shout",
-     "text": "Mở cổng! Hạc mất bóng rồi! Mở cổng đi!",
+     "text": "Mở cổng! Rin mất bóng rồi! Mở cổng đi!",
      "x": 50,
      "y": 8
     }
@@ -281,7 +295,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Mình còn không biết nó là thứ gì…",
+     "text": "Nó là con của Mặt Nạ Trắng. Lỡ nó gạt mình thì sao?",
      "x": 50,
      "y": 88
     }
@@ -314,14 +328,14 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Ta cho người tìm nó cả ngày…",
+     "text": "Ta tìm Rin cả ngày. Giờ con bé ở ngay sau cánh cổng này…",
      "x": 50,
      "y": 8
     },
     {
      "who": "truong",
      "type": "say",
-     "text": "Mở ra, lỡ mất cả làng thì sao. Tắt nắng là đóng. Con ta… cũng vậy.",
+     "text": "Mà mở ra là mất cả làng. Dù là con ta… cũng không mở.",
      "x": 50,
      "y": 88
     }
@@ -361,7 +375,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Mở cho Hạc thôi. Nó lạnh lắm.",
+     "text": "Mở cho Rin thôi. Rin lạnh lắm rồi.",
      "x": 50,
      "y": 88
     }
@@ -420,14 +434,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười sáu năm trước cũng một đứa nhỏ, cũng cái cổng này.",
+     "text": "Mười sáu năm trước, cũng có một đứa nhỏ gõ cổng như vậy.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Cũng chừng này người, đứng nghe.",
+     "text": "Cũng chừng này người đứng nghe.",
      "x": 50,
      "y": 98
     }
@@ -453,7 +467,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Hồi đó… tôi có nghe.",
+     "text": "Đêm thằng Yuki gõ cổng… tôi có nghe.",
      "x": 50,
      "y": 8
     }
@@ -479,7 +493,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Tôi cũng có. Cả nhà tôi đều nghe.",
+     "text": "Tôi cũng nghe. Cả nhà tôi đều nghe.",
      "x": 50,
      "y": 8
     }
@@ -551,14 +565,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Thầy Dù vịn cổng đứng lên.",
+     "text": "Thầy Kumo vịn cổng đứng lên.",
      "x": 50,
      "y": 2
     },
     {
      "who": "truong",
      "type": "say",
-     "text": "Cha mở đây, Hạc.",
+     "text": "Cha mở đây, Rin.",
      "x": 50,
      "y": 88
     }
@@ -584,7 +598,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cả làng xách đèn ra một lượt. Bóng hoang không dám bước tới.",
+     "text": "Cả làng kéo then, đứng sát nhau giơ đèn. Bóng hoang không có chỗ chui vào.",
      "x": 50,
      "y": 2
     }
@@ -656,7 +670,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Con không phải người. Con là cái bóng chú Lặng cắt bỏ.",
+     "text": "Con không phải người. Con là cái bóng mà ông Shiro cắt bỏ.",
      "x": 50,
      "y": 8
     },
@@ -761,14 +775,14 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Đêm đó ta cấm mở cổng. Rồi mười sáu năm, ta cứ đổ cho luật.",
+     "text": "Đêm Yuki gõ cổng, chính ta cấm mở. Rồi ta đổ hết cho luật.",
      "x": 50,
      "y": 8
     },
     {
      "who": "truong",
      "type": "say",
-     "text": "Mai xong việc, ta trả cây gậy này lại cho làng.",
+     "text": "Mai xong việc, ta thôi làm trưởng làng.",
      "x": 50,
      "y": 88
     }
@@ -801,23 +815,16 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Trời tắt thì bóng tuột. Chỉ lửa Đèn Mẹ mới níu được.",
+     "text": "Mai trời tắt, chỉ lửa Đèn Mẹ níu được bóng của bà con.",
      "x": 50,
      "y": 8
     },
     {
      "who": "du",
      "type": "say",
-     "text": "Lấy lửa đó thắp nến. Có bao nhiêu đem hết ra sân.",
+     "text": "Lấy lửa đó thắp nến. Nhà nào có bao nhiêu nến, đem hết ra sân!",
      "x": 50,
      "y": 18
-    },
-    {
-     "who": "du",
-     "type": "say",
-     "text": "Còn Cộc… thằng Tí, nó đợi anh Hai nó gọi.",
-     "x": 50,
-     "y": 90
     }
    ],
    "sfx": [],
@@ -841,7 +848,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm đó, Làng Nến mới đúng là Làng Nến.",
+     "text": "Đêm đó, Làng Nến sáng như ban ngày.",
      "x": 50,
      "y": 2
     }
@@ -887,7 +894,7 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Nến chỉ giữ được bóng còn dính chân người.",
+     "text": "…Chắc mai mưa.",
      "x": 50,
      "y": 88
     }
@@ -920,14 +927,14 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Hay nhờ cả làng gọi tên con thử?",
+     "text": "Hễ thầy nói chuyện mưa là có chuyện. Thầy nói thật đi.",
      "x": 50,
      "y": 8
     },
     {
      "who": "du",
      "type": "say",
-     "text": "Phải ruột thịt gọi trước. Ruột thịt con chỉ có hắn, mà lòng hắn trống trơn.",
+     "text": "Nến chỉ giữ được bóng dính vào chân người. Con thì không dính vào ai.",
      "x": 50,
      "y": 74,
      "off": true
@@ -935,7 +942,7 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Thầy tìm cách mười sáu năm rồi con.",
+     "text": "Trời tắt là con tan.",
      "x": 50,
      "y": 92,
      "off": true
@@ -969,14 +976,14 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Đêm thường thì không sao. Nhưng Ngày Trời Tắt, bóng người sống mà rời chân là tan.",
+     "text": "Muốn có bóng, phải có người ruột thịt gọi tên con trước.",
      "x": 50,
      "y": 8
     },
     {
      "who": "du",
      "type": "say",
-     "text": "Mà con… đâu có dính chân ai.",
+     "text": "Ruột thịt của con chỉ có Shiro. Lòng hắn trống trơn, hắn gọi cũng vô ích.",
      "x": 50,
      "y": 88
     }
@@ -1015,7 +1022,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "…Dạ. Vậy mai con đứng kế thầy nghen.",
+     "text": "…Dạ. Vậy mai con đứng kế thầy nha.",
      "x": 50,
      "y": 8
     }

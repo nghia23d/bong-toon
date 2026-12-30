@@ -1,7 +1,7 @@
 {
   "n": 2,
   "title": "Mùi tuyết tùng",
-  "hook": "Giang đưa giấy ủy quyền cho Vãn ký; cô xin đọc trước, và nụ cười của anh khựng lại.",
+  "hook": "Khiêm đã bắt đầu nghi. Mà đêm nay, số lạ lại hẹn Quỳnh tới một quán cà phê.",
   "panels": [
     {
       "id": "ch02-p01",
@@ -70,14 +70,14 @@
         {
           "who": "man",
           "type": "say",
-          "text": "Chị nghe lời cái tin nhắn lạ đó thật à?",
+          "text": "Chị đổ trà của anh Khiêm, chỉ vì một tin nhắn lạ thôi á?",
           "x": 50,
           "y": 12
         },
         {
           "who": "man",
           "type": "say",
-          "text": "Hỏi gì cũng không thèm trả lời. Kiêu ghê!",
+          "text": "Chị hỏi là ai mà người ta không thèm trả lời. Chảnh ghê!",
           "x": 50,
           "y": 86
         }
@@ -114,7 +114,15 @@
       "action_en": "VAN in the hospital bed shrugging one shoulder and sipping water from a paper cup, eyes half closed, totally unbothered; the empty cream thermos and the potted pothos with dark wet soil beside her",
       "background_en": "bright morning window",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "van",
+          "type": "say",
+          "text": "Cẩn thận vẫn hơn. Chị uống nước lọc được rồi.",
+          "x": 55.0,
+          "y": 90.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -143,7 +151,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Lục Cảnh Thâm — chủ tịch tập đoàn Lục Thị",
+          "text": "Hoàng Bách — chủ tịch tập đoàn Hoàng Bách",
           "x": 50,
           "y": 2
         }
@@ -246,7 +254,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Tô tiểu thư. Lục Thị đang giữ khoản nợ của Vãn Hương.",
+          "text": "Chào cô Quỳnh. Tôi đang giữ khoản nợ của Hương Xưa.",
           "x": 48,
           "y": 12
         }
@@ -279,7 +287,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Nghe nói anh muốn nuốt Vãn Hương.",
+          "text": "Vậy anh tới để lấy tiệm của tôi?",
           "x": 48,
           "y": 86
         }
@@ -312,7 +320,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Tôi muốn cô đừng ký bán nó.",
+          "text": "Không. Tôi tới coi cô đã khỏe chưa.",
           "x": 41,
           "y": 86
         }
@@ -359,7 +367,7 @@
         {
           "who": "van",
           "type": "inner",
-          "text": "Tuyết tùng. Và mùi mưa.",
+          "text": "Mùi tuyết tùng, lẫn mùi mưa. Đúng là người ngoài cửa tối qua.",
           "x": 30,
           "y": 12
         }
@@ -398,7 +406,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Cô vẫn ngửi người như vậy.",
+          "text": "Cô vẫn hay ngửi người ta như vậy.",
           "x": 50,
           "y": 86
         }
@@ -464,7 +472,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "\"Vẫn\"? Chúng ta quen nhau à?",
+          "text": "\"Vẫn\"? Tôi với anh quen nhau à?",
           "x": 60,
           "y": 12
         }
@@ -505,21 +513,21 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Tay anh bị sao vậy?",
+          "text": "Không chịu nói hả? Còn tay anh bị sao?",
           "x": 76,
           "y": 12
         },
         {
           "who": "luc",
           "type": "say",
-          "text": "Mảnh chai.",
+          "text": "Mảnh chai cắt, lúc tôi đỡ cô dậy.",
           "x": 28,
           "y": 30
         },
         {
           "who": "van",
           "type": "say",
-          "text": "Hôm tôi ngã... anh có ở cầu thang không?",
+          "text": "Đỡ tôi? Vậy anh có thấy ai làm tôi ngã không?",
           "x": 74,
           "y": 88
         }
@@ -552,7 +560,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Có.",
+          "text": "Không. Lúc tôi tới, cô đã nằm đó rồi.",
           "x": 47,
           "y": 86
         }
@@ -597,7 +605,7 @@
         {
           "who": "giang",
           "type": "say",
-          "text": "Lục tổng. Vợ sắp cưới của tôi cần nghỉ ngơi.",
+          "text": "Chào chủ tịch Bách. Vợ sắp cưới của tôi cần nghỉ ngơi.",
           "x": 30,
           "y": 12
         }
@@ -630,21 +638,21 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Thứ Ba tới họp hội đồng. Đừng ký bán Vãn Hương.",
+          "text": "Thứ Ba tuần sau, Khiêm mở họp để bán tiệm. Cô không ký thì không ai bán được.",
           "x": 48,
           "y": 12
         },
         {
           "who": "luc",
           "type": "say",
-          "text": "Vãn...",
+          "text": "Quỳnh...",
           "x": 48,
           "y": 50
         },
         {
           "who": "luc",
           "type": "say",
-          "text": "...Tô tiểu thư. Tôi không nói dối cô.",
+          "text": "...Cô Quỳnh. Tôi không nói dối cô.",
           "x": 48,
           "y": 86
         }
@@ -707,9 +715,16 @@
         {
           "who": "giang",
           "type": "say",
-          "text": "Đừng tin anh ta, nhé. Anh ta muốn Vãn Hương, không phải em.",
-          "x": 35,
-          "y": 86
+          "text": "Em đừng tin anh ta. Chính em đồng ý bán tiệm mà, em quên thôi.",
+          "x": 38.0,
+          "y": 10.0
+        },
+        {
+          "who": "van",
+          "type": "inner",
+          "text": "Tôi mà chịu bán tiệm của mẹ sao?",
+          "x": 72.0,
+          "y": 88.0
         }
       ],
       "sfx": [],
@@ -762,14 +777,14 @@
         {
           "who": "van",
           "type": "sms",
-          "text": "Anh là Lục Cảnh Thâm?",
+          "text": "Anh là Hoàng Bách?",
           "x": 78,
           "y": 58
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Lại không có hồi âm.",
+          "text": "Lại không ai trả lời.",
           "x": 50,
           "y": 98
         }
@@ -815,7 +830,7 @@
         {
           "who": "giang",
           "type": "say",
-          "text": "Em ký giấy ủy quyền này, cuộc họp để anh lo thay, nhé.",
+          "text": "Em ký giấy ủy quyền này đi. Hôm họp anh quyết thay em nhé.",
           "x": 30,
           "y": 12
         }
@@ -879,7 +894,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Để em đọc đã.",
+          "text": "Khoan. Ký cái này là anh tự bán tiệm được luôn hả?",
           "x": 40,
           "y": 86
         }
@@ -914,7 +929,15 @@
       "action_en": "reuse crop of ch02-p23: GIANG's glasses glinting, smile not reaching his eyes",
       "background_en": "window glare on his lenses",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "giang",
+          "type": "say",
+          "text": "Trước giờ em có đọc bao giờ đâu. Ai dặn em vậy?",
+          "x": 55.0,
+          "y": 12.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",

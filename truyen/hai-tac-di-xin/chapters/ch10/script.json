@@ -1,7 +1,7 @@
 {
  "n": 10,
  "title": "Cho xin một miếng",
- "hook": "Bè lại trơ cột. Bèo nhảy lên một chiếc ghe lạ: “Đứng yên! Cho xin miếng vải!”",
+ "hook": "Hết truyện rồi đó. Nhà bạn còn miếng vải nào không xài nữa không?",
  "panels": [
   {
    "id": "ch10-p01",
@@ -43,7 +43,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sóng đánh hai người trôi tuốt ra xa. Bèo khan tiếng, hết kêu gió nổi.",
+     "text": "Sóng đẩy hai người trôi thật xa. Chiếc bè và mọi người đều khuất hẳn.",
      "x": 50,
      "y": 2
     }
@@ -83,7 +83,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Xin mà.",
+     "text": "Tui xin mà.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -118,7 +118,7 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Người ta xin tôi bớt tiền. Chưa ai xin tôi cái gì của tôi.",
+     "text": "Ai gặp tôi cũng xin bớt nợ. Có mình cô xin một miếng vải cũ.",
      "x": 50,
      "y": 8
     }
@@ -151,7 +151,7 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Đêm đó má cô chỉ lấy lại miếng vải của mình. Tôi biểu người ta đuổi theo.",
+     "text": "Má cô chỉ lấy lại vải của mình. Tôi cho tàu đuổi theo. Bà ấy mất đêm đó.",
      "x": 50,
      "y": 8
     }
@@ -191,7 +191,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Tui chưa tha ông. Chắc còn lâu lắm.",
+     "text": "Tui chưa tha cho ông. Chắc còn lâu lắm.",
      "x": 50,
      "y": 88
     }
@@ -224,7 +224,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Tui xin ông.",
+     "text": "Nhưng tui xin ông miếng vải đó.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -259,10 +259,11 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Cái này tôi định giá hoài không ra. Hai chục năm.",
+     "text": "Hai chục năm nay, tôi định giá miếng này hoài không ra.",
      "x": 50,
      "y": 8,
-     "off": true
+     "off": true,
+     "ten": "Lụa"
     },
     {
      "who": "lua",
@@ -270,7 +271,8 @@
      "text": "Cho rồi, tôi còn gì?",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Lụa"
     }
    ],
    "sfx": [],
@@ -301,7 +303,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Của má ông hả? Ông kêu lại lần nào chưa?",
+     "text": "Ai cho ông vậy? Má ông hả? Ông kêu tên má lần nào chưa?",
      "x": 50,
      "y": 8
     }
@@ -334,14 +336,14 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Kêu một lần, bữa tôi bỏ nhà đi. Gió nổi. Tôi mới biết gió ở đâu ra.",
+     "text": "Một lần, bữa bỏ nhà đi. Có gió thật, nên tôi mới nghĩ ra Hãng Gió.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lua",
      "type": "say",
-     "text": "Rồi má mất. Tôi không dám nữa. Lỡ kêu mà nó im.",
+     "text": "Rồi má mất. Tôi không dám kêu nữa, sợ kêu mà nó im.",
      "x": 50,
      "y": 88
     }
@@ -374,14 +376,14 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Người mất rồi thì đâu có đổi ý.",
+     "text": "Người mất rồi đâu có đổi ý. Gió má cho ông vẫn còn mà.",
      "x": 50,
      "y": 8
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Kêu thử đi. Rồi hãy cho.",
+     "text": "Má ông tên gì? Kêu thử đi, rồi hãy cho.",
      "x": 50,
      "y": 88
     }
@@ -414,14 +416,14 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "…Thơm.",
+     "text": "…Thơm. Má tôi tên Thơm.",
      "x": 50,
      "y": 8
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Kêu vậy ai mà nghe.",
+     "text": "Nhỏ xíu vậy sao má nghe? Kêu to lên!",
      "x": 50,
      "y": 92,
      "off": true,
@@ -489,7 +491,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Gió nhẹ. Có mùi cơm mới chín, y như bữa ông bỏ nhà đi.",
+     "text": "Gió nhẹ, thơm mùi cơm mới chín. Y như cái hôm ông bỏ nhà đi.",
      "x": 50,
      "y": 2
     }
@@ -548,10 +550,11 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Má tôi có dặn một khúc: “…gió trời về.” Tôi cứ tưởng bả nói cho vui.",
+     "text": "Má có dặn một khúc: “…gió trời về.” Tôi cứ tưởng má nói cho vui.",
      "x": 50,
      "y": 8,
-     "off": true
+     "off": true,
+     "ten": "Lụa"
     },
     {
      "who": "lua",
@@ -559,7 +562,8 @@
      "text": "Tôi cho cô.",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Lụa"
     }
    ],
    "sfx": [],
@@ -746,7 +750,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Gió Giẻ rón rén đẩy tấm ván về tới tận bè.",
+     "text": "Cơn gió rón rén đó đẩy tấm ván về tới tận chiếc bè.",
      "x": 50,
      "y": 2
     }
@@ -779,11 +783,11 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Khít.",
+     "text": "Khít rồi. Đủ tám miếng!",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     }
    ],
    "sfx": [],
@@ -807,7 +811,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hãng hết gió, cửa xưởng mở. Ba Khía cầm lái, rước từng người về.",
+     "text": "Hãng hết gió, cửa xưởng mở. Ba Khía rước mọi người tới Cột Cờ.",
      "x": 50,
      "y": 2
     },
@@ -976,7 +980,7 @@
     {
      "who": "tre",
      "type": "yell",
-     "text": "MÁ NÓI BA THÁNG MÀ! CON GẠCH BẢY TRĂM MẤY GẠCH LẬN ĐÓ!",
+     "text": "MÁ NÓI BA THÁNG MÀ! CON GẠCH HƠN BẢY TRĂM VẠCH RỒI!",
      "x": 50,
      "y": 8
     },
@@ -1017,7 +1021,7 @@
     {
      "who": "chi",
      "type": "yell",
-     "text": "BÈO! Tui leo lên coi lại mũi chỉ nè! Trong mép miếng trắng có thêu!",
+     "text": "BÈO! Miếng trắng bung một bên mép rồi! Bên trong có thêu nè!",
      "x": 50,
      "y": 8
     }
@@ -1054,7 +1058,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     }
    ],
    "sfx": [],
@@ -1085,7 +1089,7 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Một chữ… Đúng một chữ đó.",
+     "text": "Sen… Một chữ, kéo dài. Đúng tiếng tao nghe đêm đó rồi!",
      "x": 50,
      "y": 8
     }
@@ -1125,7 +1129,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Con đoán trật không biết bao nhiêu buổi sáng.",
+     "text": "Con đoán trật biết bao nhiêu buổi sáng, má ơi.",
      "x": 50,
      "y": 88
     }
@@ -1184,7 +1188,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm đó, má đứng dưới nước tự kêu tên mình, kêu tới hết hơi, cho gió đẩy cái thúng đi.",
+     "text": "Mười sáu năm trước, má kêu tên mình tới hết hơi, để gió đẩy cái thúng vào bờ.",
      "x": 50,
      "y": 2
     },
@@ -1224,7 +1228,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Gió bồng nó xuống, đưa nôi. Mười sáu năm rồi vẫn còn y nguyên.",
+     "text": "Gió bế Bèo xuống, ru như đưa nôi. Gió má cho vẫn còn nguyên.",
      "x": 50,
      "y": 2
     }
@@ -1261,7 +1265,7 @@
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     },
     {
      "who": "beo",
@@ -1299,11 +1303,11 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Giờ miếng đó là Bèo cho. Vậy kêu ai?",
+     "text": "Miếng đó Bèo cho cả biển rồi. Vậy giờ kêu tên ai?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     }
    ],
    "sfx": [],
@@ -1360,7 +1364,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chưa ai thấy gió của Bèo bao giờ. Nó ồn, nó ấm, nó ôm từng người một.",
+     "text": "Chưa ai từng thấy gió của Bèo. Nó ồn ào mà ấm, ôm từng người một.",
      "x": 50,
      "y": 2
     }
@@ -1477,7 +1481,8 @@
      "text": "…Bao nhiêu?",
      "x": 50,
      "y": 78,
-     "off": true
+     "off": true,
+     "ten": "Lụa"
     },
     {
      "who": "sau",
@@ -1515,7 +1520,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hãng Gió đóng cửa. Áo của ai trả người nấy. Giẻ ngồi vá, chắc vá tới già.",
+     "text": "Hãng Gió đóng cửa, áo trả lại cho từng người. Ông Giẻ ngồi vá, chắc vá tới già.",
      "x": 50,
      "y": 2
     },
@@ -1550,7 +1555,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn cái bè thì lại trơ cột.",
+     "text": "Vải treo hết lên Cột Cờ rồi. Chiếc bè lại trơ cột, nên…",
      "x": 50,
      "y": 2
     }

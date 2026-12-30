@@ -65,7 +65,7 @@ Cách làm: khung kế cuối im lặng hoặc `gap_after: "long"`, khung cuối
 - `"off": true` (tùy chọn) = người nói **không có trong khung**: đuôi bong bóng quay ra mép khung gần nó (`x` < 50 là mép trái), khỏi chỉ nhầm vào người đang đứng đó.
 - `"ten": "An"` (tùy chọn, đi kèm `off`) = thẻ tên nhỏ trong bong bóng. Người nói không có trong khung mà thiếu thẻ này thì người đọc luôn hỏi "ai nói vậy?", nên cứ `off` là ghi `ten`.
 - `"than": <x%>` (tùy chọn) = **thân** bong bóng nằm ở chỗ khác, đuôi vẫn chỉ vào `x`: dùng khi đặt ngay trên người nói thì che mặt. Đừng xa quá nửa bề ngang bong bóng.
-- `"nhoe": true` = **chữ nhòe**: vẫn ghi lời thật vào `text`, web làm nhòe để thấy có người nói mà nhân vật chính không nghe được (Chạy Trước Biển chương 14). Đừng để bong bóng trống: người đọc tưởng web lỗi chữ.
+- `"nhoe": true` = **chữ nhòe**: vẫn ghi lời thật vào `text`, web làm nhòe để thấy có người nói mà nhân vật chính không nghe được (Dấu Giày Dưới Đáy Biển chương 14). Đừng để bong bóng trống: người đọc tưởng web lỗi chữ.
 - `x`, `y`: theo % khung. **`x` = vị trí ngang của người nói trong tranh** (đuôi bong bóng chỉ vào đó; web tự dịch thân bong bóng cho vừa khung). Viết trước khi vẽ thì chỉ là ước lượng: vẽ xong phải đối chiếu tranh và sửa lại. Bong bóng đặt ở dải trên (y ≈ 8–20) hoặc dải dưới (y ≈ 80–92); `narr` đặt y = 2 hoặc 98. Câu cùng hàng bị đè thì web tự tách (`src/scripts/bubbles.js`), nhưng vẫn nên đặt so le.
 - `gap_after`: `short` cùng cảnh · `mid` đổi góc · `long` thời gian trôi / chuyển cảnh.
 - `ne` (tùy chọn): `[trái, trên, rộng, cao]` theo %, vùng có chi tiết quan trọng mà dấu chìm không được đè lên.
@@ -122,7 +122,7 @@ Prompt cho cả ba lượt có trong `5-cham-diem.md`.
 - [ ] Chính tả, dấu tiếng Việt
 - [ ] Đổi thuật ngữ nào thì đã đổi cả `src/data/<slug>.json`, `world.json`, `story/outline.md`, tên chương
 
-## Ba lỗi hay làm người đọc bỏ truyện (rút từ Mười Ngày Hưu Thư, Ngày Mai Có Án)
+## Ba lỗi hay làm người đọc bỏ truyện (rút từ Mười Ngày Cuối Làm Vợ Chàng, Ngày Mai Có Án)
 
 - **Đừng mở chương bằng màn giới thiệu từng người.** Năm khung thẻ tên liền nhau là người đọc lướt. Mở bằng chuyện đã xảy ra (câu "Bức này là giả" ở khung hai), ai chen vào chuyện thì lúc đó mới gắn thẻ tên.
 - **Nhân vật chính phải cãi lại được, tìm ra được một thứ trong mỗi cảnh.** Cảnh chỉ nghe kẻ kia nói rồi đi về là cảnh chán. Hết cảnh mà không có gì đổi thì bỏ cảnh.

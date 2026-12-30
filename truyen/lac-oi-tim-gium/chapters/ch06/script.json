@@ -1,7 +1,7 @@
 {
  "n": 6,
  "title": "Mất đà",
- "hook": "Trên bàn có tờ giấy vẽ ba thứ: Mít, ông nội, và một cái tủ.",
+ "hook": "Mít mới năm tuổi, và em đã chui vào cái tủ đó một mình.",
  "panels": [
   {
    "id": "ch06-p01",
@@ -24,14 +24,14 @@
     {
      "who": "ong",
      "type": "say",
-     "text": "Ờ… hèm. A. A.",
+     "text": "A… a… Ủa, sao còn giọng ông?",
      "x": 50,
      "y": 8
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Giọng ông vẫn còn trong cổ Nhớ.",
+     "text": "Sáng hôm sau, giọng ông vẫn còn trong cổ Trí.",
      "x": 50,
      "y": 98
     }
@@ -57,7 +57,7 @@
     {
      "who": "me",
      "type": "say",
-     "text": "…Ba?",
+     "text": "…Ba? Giọng của ba mà!",
      "x": 50,
      "y": 8
     }
@@ -98,7 +98,7 @@
     {
      "who": "nho",
      "type": "inner",
-     "text": "Từ giờ không được mở miệng. Một tiếng cũng không.",
+     "text": "Mình mở miệng là cả nhà nghe giọng ông. Không được nói nữa.",
      "x": 50,
      "y": 8
     }
@@ -138,7 +138,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nó không về.",
+     "text": "Nói bao nhiêu lần, giọng ông vẫn không chịu đi.",
      "x": 50,
      "y": 98
     }
@@ -171,7 +171,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Con cá? Cái bàn ủi? …Nhớ mắc cầu hả?",
+     "text": "Con gà hả? Con vịt hả? …Hay Trí mắc xương?",
      "x": 50,
      "y": 92,
      "off": true,
@@ -206,7 +206,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Đã nói tui không biết chữ mà. Chữ này nhìn giống con giun ghê.",
+     "text": "Tui đâu có biết chữ. Nhìn giống mấy con giun quá.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -234,7 +234,7 @@
     {
      "who": "thukho",
      "type": "say",
-     "text": "Một giọng nói chưa khai báo. Một món bỏ kệ đi chơi. Vi phạm điều ba, điều bảy.",
+     "text": "Cậu Trí lấy giọng nói không khai báo. Cậu Lạc trốn kệ đi chơi. Phạt!",
      "x": 50,
      "y": 8
     }
@@ -268,14 +268,14 @@
     {
      "who": "thukho",
      "type": "say",
-     "text": "Giọng này hết chủ để về. Cậu phải đem đặt đúng kệ của nó.",
+     "text": "Chủ của giọng này không còn, nói “Về đi” vô ích. Phải đem nó đặt lên kệ.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Sao mà hết chủ?",
+     "text": "Không còn là sao?",
      "x": 50,
      "y": 92,
      "off": true,
@@ -336,7 +336,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Tui không về đâu! Tui chưa kiếm được chủ!",
+     "text": "Tui không về kho đâu! Tui chưa tìm được chủ mà!",
      "x": 50,
      "y": 8
     }
@@ -395,7 +395,7 @@
     {
      "who": "thukho",
      "type": "say",
-     "text": "Cấm chạy trong khu dân cư. Tôi chỉ đi bộ. Đi bộ hơi nhanh.",
+     "text": "Nội quy cấm chạy. Tôi chỉ đi bộ hơi nhanh thôi.",
      "x": 50,
      "y": 8
     }
@@ -428,7 +428,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Hũ này của mấy người mất đà. Bám chặt nghen!",
+     "text": "Người ta chạy mất đà, đà nằm trong hũ này nè. Bám chặt!",
      "x": 50,
      "y": 8
     }
@@ -492,12 +492,13 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dan",
+     "who": "muaca",
      "type": "say",
-     "text": "Cá tươi hôm nay có tặng kèm con nít hả?",
-     "x": 50,
-     "y": 8,
-     "off": true
+     "text": "Ủa, mua cá bữa nay được tặng con nít hả?",
+     "x": 50.0,
+     "y": 8.0,
+     "off": true,
+     "ten": "Người mua cá"
     }
    ],
    "sfx": [
@@ -560,18 +561,18 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dan",
+     "who": "baut",
      "type": "yell",
-     "text": "Dép tui! Mất từ hồi đám cưới!",
-     "x": 50,
-     "y": 6
+     "text": "Chiếc dép của tui! Mất từ hồi đám cưới!",
+     "x": 50.0,
+     "y": 6.0
     },
     {
-     "who": "nho",
-     "type": "inner",
-     "text": "Bà Út bánh bèo kìa! Bà là em ruột ông nội mình.",
-     "x": 50,
-     "y": 94
+     "who": "",
+     "type": "narr",
+     "text": "Bà Út bánh bèo — em gái của ông nội Trí",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [
@@ -603,7 +604,7 @@
     {
      "who": "thukho",
      "type": "say",
-     "text": "Điều mười chín. Ném dép vào nhân viên kho.",
+     "text": "Điều mười chín: cấm ném dép vào nhân viên kho.",
      "x": 50,
      "y": 8
     }
@@ -636,7 +637,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Ha ha ha! Cái dép! Ha ha ha ha!",
+     "text": "Ha ha ha! Chiếc dép dính trên đầu cô kìa! Ha ha!",
      "x": 50,
      "y": 8
     }
@@ -662,7 +663,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Ha ha… Ủa?",
+     "text": "Thôi rồi! Cười nhiều quá, ủng sắt cũng giữ tui không nổi!",
      "x": 50,
      "y": 8,
      "off": true,
@@ -690,7 +691,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, jumping, dynamic, from above, sunset, market street background. The boy: {nho.ca}, jumping up and catching a thin red string that hangs down from two floating rubber boots above him, shocked eyes.",
+   "action_en": "1boy, solo, jumping, dynamic, from above, sunset, market street background. The boy: {nho.ca}, jumping up and catching a thin red string that hangs down from two floating heavy iron boots above him, shocked eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -730,7 +731,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Ui da. Kim ở đâu mà nhiều vậy nè.",
+     "text": "Ui da! Sạp vải gì mà nhiều kim quá vậy!",
      "x": 50,
      "y": 8
     }
@@ -771,7 +772,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Tiếng gì xì xì vậy ta? Ở đâu ra?",
+     "text": "Ủa, tiếng gì xì xì vậy ta?",
      "x": 50,
      "y": 8
     }
@@ -797,19 +798,20 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Chết! Lỡ mở cái hũ cúp điện!",
+     "text": "Chết! Tui lỡ mở nhầm hũ mất điện rồi!",
      "x": 50,
      "y": 8,
      "off": true,
      "ten": "Lạc"
     },
     {
-     "who": "dan",
+     "who": "banhang",
      "type": "say",
      "text": "Trời ơi, đang tính tiền mà!",
-     "x": 50,
-     "y": 92,
-     "off": true
+     "x": 50.0,
+     "y": 92.0,
+     "off": true,
+     "ten": "Người bán hàng"
     }
    ],
    "sfx": [
@@ -838,6 +840,13 @@
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Chạy về tới nhà thì cô Thủ Kho đã đứng sẵn.",
+     "x": 50.0,
+     "y": 2.0
+    },
     {
      "who": "thukho",
      "type": "say",
@@ -874,14 +883,14 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Mít ơi! Đo cho anh coi, bữa nay cao lên chưa!",
+     "text": "Lêu lêu, tới nhà rồi nha cô! Mít ơi, ra đo cho anh coi!",
      "x": 50,
      "y": 8
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Lạc chạy vô nhà trước.",
+     "text": "Lạc chạy vào nhà trước.",
      "x": 50,
      "y": 98
     }
@@ -907,10 +916,11 @@
     {
      "who": "thukho",
      "type": "say",
-     "text": "Cậu coi đi. Mỗi tuần hụt một khúc.",
+     "text": "Vạch đo của Lạc đây. Lần đo nào cũng thấp hơn lần trước.",
      "x": 50,
      "y": 8,
-     "off": true
+     "off": true,
+     "ten": "Cô Thủ Kho"
     }
    ],
    "sfx": [],
@@ -934,14 +944,14 @@
     {
      "who": "thukho",
      "type": "say",
-     "text": "Được tìm lâu quá, đồ mọc chân, tự đi tìm chủ. Thằng Lạc ở kệ cao nhất, sáu chục năm.",
+     "text": "Có người tìm Lạc suốt sáu mươi năm. Nhờ vậy món đồ mới mọc tay mọc chân.",
      "x": 50,
      "y": 8
     },
     {
      "who": "thukho",
      "type": "say",
-     "text": "Trong kho thì không sao. Ở ngoài này lâu, nó nhỏ dần tới lúc không còn gì.",
+     "text": "Nhưng ra khỏi kho là nó nhỏ dần. Để lâu, nó biến mất.",
      "x": 50,
      "y": 90
     }
@@ -974,10 +984,11 @@
     {
      "who": "thukho",
      "type": "say",
-     "text": "Chủ nó là ai thì tôi chịu. Hồi thẻ còn rõ, kệ cao quá, tôi leo không tới.",
+     "text": "Cậu đừng nhìn tôi vậy. Tôi cũng không biết chủ nó là ai.",
      "x": 50,
      "y": 8,
-     "off": true
+     "off": true,
+     "ten": "Cô Thủ Kho"
     }
    ],
    "sfx": [],
@@ -1001,21 +1012,21 @@
     {
      "who": "thukho",
      "type": "say",
-     "text": "Món trốn kho mà về luôn, nội quy bắt khoá tủ tới mùa mưa năm sau.",
+     "text": "Về kệ thì nó khoẻ lại. Nhưng tủ sẽ khoá một năm, nội quy phạt vậy.",
      "x": 50,
      "y": 6
     },
     {
      "who": "thukho",
      "type": "say",
-     "text": "Nội quy cấm tôi nói với nó. Không cấm cậu.",
+     "text": "Nội quy cấm tôi nói cho Lạc biết. Cậu thì không bị cấm.",
      "x": 50,
      "y": 20
     },
     {
      "who": "thukho",
      "type": "say",
-     "text": "…Nó hay cười quá, ha.",
+     "text": "…Nó hay cười quá. Tôi cũng không muốn nó buồn.",
      "x": 50,
      "y": 90
     }
@@ -1048,7 +1059,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nói thì ra giọng ông. Nhớ viết, quên béng là Lạc không biết chữ.",
+     "text": "Mở miệng là ra giọng ông nên Trí viết thư. Cậu quên mất Lạc không biết chữ.",
      "x": 50,
      "y": 2
     }
@@ -1081,7 +1092,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Nhớ viết thư cho tui hả? Hồi giờ chưa ai viết thư cho tui hết!",
+     "text": "Trí viết thư cho tui hả? Hồi giờ chưa ai viết thư cho tui hết!",
      "x": 50,
      "y": 8
     }
@@ -1114,7 +1125,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Để dành. Chừng nào biết chữ tui đọc.",
+     "text": "Tui để dành. Chừng nào biết chữ tui đọc liền.",
      "x": 50,
      "y": 8
     }
@@ -1162,7 +1173,15 @@
    "action_en": "no humans, extreme close-up, night, lamp light, wooden table. A child's crayon drawing on paper: a small girl with two pigtails, an old man with white hair, and a big green cabinet with two doors.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Trên bàn là tờ giấy Mít vẽ: Mít, ông nội, và cái tủ ở trường.",
+     "x": 50.0,
+     "y": 98.0
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,

@@ -1,7 +1,7 @@
 {
   "n": 7,
   "title": "Trà nguội",
-  "hook": "Còn một đường lên tầng chín: Diều Tín.",
+  "hook": "Ngày mai là hết gạo. Diều dán bằng thư có bay nổi không?",
   "panels": [
     {
       "id": "ch07-p01",
@@ -41,25 +41,25 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Bầy sói ngoạm cả ba qua bão, quẳng về phố. Họ tới quán bà Ume.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
           "who": "vy",
           "type": "say",
-          "text": "Ông ta thả chúng ta. Nhưng giữ Lốc.",
+          "text": "Mất Mochi, mất máy. Gạo thì còn đúng một ngày.",
           "x": 34,
           "y": 16
         },
         {
           "who": "khoa",
           "type": "say",
-          "text": "Mộc Điểu gãy cánh khi đáp. Lõi ngọc còn mắc trong máy.",
+          "text": "Chim Gỗ gãy cánh rồi. Ngọc của Rai cũng kẹt trong đó.",
           "x": 66,
           "y": 88
-        },
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Đêm ấy, cả ba trở lại trà quán.",
-          "x": 50,
-          "y": 2
         }
       ],
       "sfx": [],
@@ -115,7 +115,7 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Hừ. Lần sau, ta chém trước khi lão kịp nhấc gậy.",
+          "text": "Lần sau, ta chém trước khi lão kịp nhấc gậy!",
           "x": 50,
           "y": 10
         }
@@ -156,7 +156,7 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Phong thư đó lạc là tại lão nương.",
+          "text": "Khoan chém. Lão nhốt gió là tại già này.",
           "x": 50,
           "y": 10
         }
@@ -193,7 +193,15 @@
       "action_en": "KHOA staring at the bronze leg in silence, his own bronze hand on his knee",
       "background_en": "amber lanterns",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "Vậy sáu ngày nay bà ngồi im làm gì?",
+          "x": 56.0,
+          "y": 88.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -230,14 +238,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Mười năm trước, con gái lão Trấn chuẩn bị rời Vân Đô.",
+          "text": "Mười năm trước, lão Genzo cấm con gái đi xa. Cô lén lên thuyền.",
           "x": 50,
           "y": 2
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Nó nhờ Bà Tư mang thư về cho cha.",
+          "text": "Trước khi đi, cô nhờ bà Ume đưa cha một lá thư.",
           "x": 50,
           "y": 98
         }
@@ -270,7 +278,7 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Yên tâm. Thư sẽ tới tay cha cô.",
+          "text": "Cô yên tâm. Thư sẽ tới tận tay cha cô.",
           "x": 50,
           "y": 10
         }
@@ -301,18 +309,11 @@
       "technique": null,
       "dialogue": [
         {
-          "who": "",
-          "type": "narr",
-          "text": "Bão cuốn mất ống thư. Bà Tư cũng mất một chân.",
-          "x": 50,
-          "y": 98
-        },
-        {
           "who": "batu",
           "type": "say",
-          "text": "Vậy mà mười năm sau, lá thư lại tìm được người đưa.",
-          "x": 50,
-          "y": 10
+          "text": "Giữa đường gặp bão. Già này mất lá thư, mất luôn một chân.",
+          "x": 34.0,
+          "y": 90.0
         }
       ],
       "sfx": [
@@ -340,7 +341,15 @@
       "action_en": "flashback: the cream envelope with the dark red spiral seal tumbling away into churning black storm cloud, swallowed out of sight",
       "background_en": "black cloud, hand-drawn lightning, heavy grain",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Thư trôi theo gió mười năm. Gió bị nhốt, Mochi mới tha thư đi cầu cứu.",
+          "x": 50.0,
+          "y": 98.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",
@@ -369,7 +378,7 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Mỗi lần chuông gió kêu, lão nương lại tưởng lão ấy tới hỏi thư.",
+          "text": "Lão tưởng con gái quên cha. Già này biết không phải, mà không dám nói.",
           "x": 30,
           "y": 88
         }
@@ -402,16 +411,16 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Mười năm, lão nương không dám lên tháp nhận lỗi.",
-          "x": 50,
-          "y": 88
+          "text": "Già này sợ lão. Giờ sợ cả ánh mắt mấy đứa đang nhìn đây.",
+          "x": 50.0,
+          "y": 10.0
         },
         {
           "who": "batu",
           "type": "say",
-          "text": "Gặp lão, nói giùm: lão nương xin lỗi.",
-          "x": 50,
-          "y": 10
+          "text": "Gặp lão, nhóc nói giùm già này một tiếng xin lỗi.",
+          "x": 50.0,
+          "y": 88.0
         }
       ],
       "sfx": [],
@@ -450,14 +459,14 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Lá thư đã chờ đủ lâu.",
+          "text": "Ta nói giùm. Nhưng trước hết phải lên được tầng chín.",
           "x": 34,
           "y": 10
         },
         {
           "who": "vy",
           "type": "shout",
-          "text": "Lần này ta giao tận tay!",
+          "text": "Lão không nhận thư thì ta nhét tận tay!",
           "x": 60,
           "y": 88
         }
@@ -490,7 +499,7 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Lão nương cũng từng hứa vậy, nha đầu…",
+          "text": "Hồi đó già này cũng hứa y như vậy, nhóc…",
           "x": 50,
           "y": 88
         }
@@ -529,14 +538,14 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Hừ. Tính cả ta. Hội tín sứ không thể ngồi nhìn…",
+          "text": "Ta cũng đi! Đâu thể đứng nhìn cả thành chịu đói…",
           "x": 62,
           "y": 10
         },
         {
           "who": "khoa",
           "type": "say",
-          "text": "Trà ba ấm. Ai trả?",
+          "text": "Tiền trà đây. Chia ba nhé.",
           "x": 24,
           "y": 90
         }
@@ -575,7 +584,7 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Ngươi… phá câu hay nhất đời ta.",
+          "text": "Ngươi… cắt ngang đúng câu hay nhất đời ta.",
           "x": 60,
           "y": 12
         }
@@ -608,14 +617,14 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Diều Tín, diều đưa thư đời cũ. Thả từ đỉnh đối diện, nó tới được tầng chín.",
+          "text": "Diều của tín sứ ngày xưa, bay cao hơn cả bão. Già này giấu tới giờ.",
           "x": 50,
           "y": 10
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Cổng dưới đã đóng. Cửa tầng chín là đường còn lại.",
+          "text": "Cổng tháp đóng rồi. Lối vào duy nhất là cửa tròn ở tầng chín.",
           "x": 50,
           "y": 98
         }
@@ -693,7 +702,7 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Lụa bọc diều mục chín phần mười. Bay không nổi.",
+          "text": "Vải diều mục hết rồi. May lại phải mất năm ngày.",
           "x": 18,
           "y": 90
         }
@@ -759,7 +768,7 @@
         {
           "who": "vy",
           "type": "inner",
-          "text": "Lụa mục thì… lấy thư mà dán.",
+          "text": "Khỏi may. Cả thành đang kẹt đầy thư, lấy thư mà dán.",
           "x": 50,
           "y": 10
         }

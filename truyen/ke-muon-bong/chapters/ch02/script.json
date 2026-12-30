@@ -1,7 +1,7 @@
 {
  "n": 2,
  "title": "Đèn thấp, bóng dài",
- "hook": "Cả làng biết Mun giống ai. Chỉ có Mun là không biết.",
+ "hook": "Cả làng biết Haru giống ai. Chỉ mình Haru không biết, mà mai đã thi rồi.",
  "panels": [
   {
    "id": "ch02-p01",
@@ -22,9 +22,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Nửa đêm, cổng Làng Nến. Haru vừa mở cửa cho một cái bóng nhỏ.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "mun",
      "type": "say",
-     "text": "Ủa. Cậu có… đông anh em quá ha.",
+     "text": "Ủa… nhóc dắt theo đông anh em vậy hả?",
      "x": 22.0,
      "y": 62.0
     }
@@ -51,9 +58,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bóng hoang. Bóng của người chết ngoài rừng, không còn ai gọi tên.",
+     "text": "Bóng hoang là bóng của người chết, không còn ai gọi tên.",
      "x": 50.0,
      "y": 3.0
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Chúng tìm chân người sống mà bám. Bị bám là mất bóng.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [
@@ -61,7 +75,7 @@
      "text": "ÀO",
      "size": "XL",
      "x": 50.0,
-     "y": 90.0,
+     "y": 74.0,
      "rotate": -10
     }
    ],
@@ -208,7 +222,7 @@
     {
      "who": "mun",
      "type": "inner",
-     "text": "Bóng chổi xài được có một cái. Tiêu rồi.",
+     "text": "Bóng cây chổi xài một cái là gãy. Tiêu rồi!",
      "x": 50.0,
      "y": 92.0
     }
@@ -245,6 +259,13 @@
      "text": "Ai mở cổng?",
      "x": 78.0,
      "y": 9.0
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Rin dùng võ bóng: bóng của cô đứng dậy thành chim hạc.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [
@@ -292,11 +313,11 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Cậu mở cổng ban đêm hả? Tội này bằng mười tội!",
+     "text": "Cậu mở cổng ban đêm hả? Lỗi này tính bằng mười lỗi!",
      "x": 62.0,
      "y": 92.0,
      "off": true,
-     "ten": "Hạc"
+     "ten": "Rin"
     }
    ],
    "sfx": [],
@@ -328,7 +349,7 @@
     {
      "who": "hac",
      "type": "inner",
-     "text": "Bóng mình ngắn quá, với không tới tụi nó!",
+     "text": "Bóng mình ngắn quá, đánh không tới tụi nó!",
      "x": 34.0,
      "y": 90.0
     }
@@ -423,7 +444,7 @@
     {
      "who": "mun",
      "type": "shout",
-     "text": "Hạc! Đứng yên đó!",
+     "text": "Rin! Đứng yên đó!",
      "x": 27.0,
      "y": 92.0,
      "than": 40.0
@@ -466,9 +487,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đèn rớt sát đất. Bóng hạc dài ra gấp mười.",
+     "text": "Đèn nằm sát đất, bóng của Rin dài ra gấp mười.",
      "x": 50.0,
      "y": 3.0
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bóng càng dài, đánh càng mạnh.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -536,7 +564,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bóng hoang chạy sạch ra rừng.",
+     "text": "Bóng hoang chạy hết ra rừng.",
      "x": 50.0,
      "y": 96.0
     }
@@ -659,7 +687,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng hôm sau. Còn sáu ngày tới Ngày Trời Tắt.",
+     "text": "Sáng hôm sau, Haru bị đem ra xử. Còn sáu ngày nữa là Ngày Trời Tắt.",
      "x": 50.0,
      "y": 4.0
     }
@@ -720,7 +748,7 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Cái mặt đó… Y như hồi…",
+     "text": "Lại đứa nhỏ gõ cửa… Mà mặt thằng Haru giống y cái thằng…",
      "x": 28.0,
      "y": 10.0
     },
@@ -761,17 +789,10 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Mở cổng ban đêm là đuổi khỏi làng.",
+     "text": "Cổng đóng thì bóng hoang không vào được. Ai mở cổng ban đêm phải rời làng.",
      "x": 38.0,
      "y": 74.0,
      "than": 50.0
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Trưởng làng — người giữ luật",
-     "x": 50.0,
-     "y": 96.0
     }
    ],
    "sfx": [],
@@ -803,17 +824,10 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Tôi coi nó không kỹ. Phạt thì phạt tôi.",
+     "text": "Tại tôi coi nó không kỹ. Muốn phạt thì phạt tôi.",
      "x": 26.0,
      "y": 6.0,
      "than": 52.0
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Thầy Dù — thầy của Mun",
-     "x": 50.0,
-     "y": 96.0
     }
    ],
    "sfx": [],
@@ -845,7 +859,7 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Mai thi Giữ Lửa. Đậu thì ở lại.",
+     "text": "Mai thi Giữ Lửa. Cậu đậu thì được ở lại.",
      "x": 38.0,
      "y": 73.0
     },
@@ -892,23 +906,23 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Nhóc tên gì? Không nói được hả? Vậy kêu là Cộc nha.",
+     "text": "Nhóc chỉ biết gõ cốc cốc thôi hả? Vậy tên là Cộc nha.",
      "x": 50.0,
-     "y": 70.0
+     "y": 66.0
     },
     {
      "who": "mun",
      "type": "say",
      "text": "Có ai tới thì chui vô áo tui.",
      "x": 50.0,
-     "y": 83.0
+     "y": 79.0
     },
     {
      "who": "",
      "type": "narr",
      "text": "Cộc gõ để trả lời: một cái là ừ, hai cái là không.",
      "x": 50.0,
-     "y": 96.0
+     "y": 98.0
     }
    ],
    "sfx": [
@@ -916,7 +930,7 @@
      "text": "CỐC",
      "size": "S",
      "x": 80.0,
-     "y": 60.0,
+     "y": 50,
      "rotate": -8
     }
    ],
@@ -948,7 +962,7 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "Dù, ta nể cậu lần này thôi. Nó rớt thì đừng trách ta.",
+     "text": "Kumo, ta nể cậu lần này thôi. Nó mà rớt thì đừng trách ta.",
      "x": 66.0,
      "y": 56.0,
      "than": 50.0

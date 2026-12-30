@@ -1,7 +1,7 @@
 {
   "n": 5,
   "title": "Voi sợ lửa",
-  "hook": "Mười ngày sau, chỉ còn 12 ngày tới trận đấu. Hôm nay, họ tới cắt vuốt của Mun.",
+  "hook": "Mười ngày sau, Tể tướng tới đếm móng. Còn Quyên thì định giấu vuốt của Hổ Phách.",
   "panels": [
     {
       "id": "ch05-p01",
@@ -29,9 +29,16 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Ngà trúng độc, Bờm tin là Quyên làm.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
           "who": "cam",
           "type": "say",
-          "text": "Hạt này tôi nhặt trong cỏ của Bạch.",
+          "text": "Hạt này tôi nhặt trong cỏ của Ngà, lúc anh bắt gặp tôi.",
           "x": 76,
           "y": 11,
           "than": 70
@@ -39,7 +46,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Rứa sao nó lại nằm trước cửa chuồng Mun?",
+          "text": "Vậy sao trước cửa chuồng Hổ Phách cũng có?",
           "x": 30,
           "y": 90,
           "than": 34
@@ -73,14 +80,14 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Có kẻ gài tôi, muốn anh nghi tôi.",
+          "text": "Có kẻ thả hạt ở đó để anh nghi tôi.",
           "x": 50,
           "y": 7
         },
         {
           "who": "cam",
           "type": "say",
-          "text": "Bạch còn thở là tôi còn cứu được!",
+          "text": "Ngà còn thở là tôi còn cứu được!",
           "x": 50,
           "y": 88
         }
@@ -113,7 +120,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Cẩm chìa lệnh bài, mua thuốc giải độc.",
+          "text": "Nhờ lệnh bài vua cho, Quyên ra phố mua được thuốc giải độc.",
           "x": 50,
           "y": 98
         }
@@ -158,7 +165,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Ba đêm liền, hai người đổ thuốc cho Bạch.",
+          "text": "Ba đêm liền, hai người đổ thuốc cho Ngà.",
           "x": 50,
           "y": 2
         }
@@ -203,7 +210,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Còn 22 ngày nữa tới trận đấu.",
+          "text": "Còn 22 ngày tới trận đấu.",
           "x": 50,
           "y": 98
         },
@@ -303,7 +310,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Hồi nhỏ, Bạch kẹt trong cháy rừng. Tai nó còn sẹo đây.",
+          "text": "Hồi nhỏ, Ngà bị kẹt trong đám cháy rừng. Tai nó còn sẹo đây.",
           "x": 26,
           "y": 27,
           "than": 30
@@ -374,7 +381,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Từ đó, thấy lửa là nó chạy. Không ai giữ nổi.",
+          "text": "Từ đó, hễ thấy lửa là nó chạy, không ai giữ nổi.",
           "x": 24,
           "y": 62,
           "than": 30
@@ -408,7 +415,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Mà voi chạy khỏi vòng là hổ thắng. Nên tui sợ lửa hơn cả nó.",
+          "text": "Voi chạy khỏi đấu trường là hổ thắng. Nên tui còn sợ lửa hơn nó.",
           "x": 54,
           "y": 62
         }
@@ -441,7 +448,7 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Muốn Mun sống thì Bạch phải chạy. Bạch sợ lửa thật không?",
+          "text": "Muốn Hổ Phách sống, Ngà phải bỏ chạy. Ta chỉ thử một lần thôi...",
           "x": 50,
           "y": 86
         }
@@ -480,7 +487,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Đêm đó, Cẩm lén cầm đuốc tới gần Bạch.",
+          "text": "Đêm đó, Quyên lén giơ đuốc về phía chuồng voi.",
           "x": 50,
           "y": 2
         }
@@ -539,7 +546,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Ngoài cổng, có kẻ đứng nhìn.",
+          "text": "Ngoài cổng, có kẻ đang đứng nhìn.",
           "x": 50,
           "y": 98
         }
@@ -578,7 +585,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Thừa tháo khăn trên đầu, bịt mắt Bạch.",
+          "text": "Bờm giật khăn trên đầu, bịt mắt Ngà.",
           "x": 50,
           "y": 98
         }
@@ -617,7 +624,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Không thấy lửa thì em hết sợ. Ngoan nào.",
+          "text": "Hết thấy lửa rồi, đừng sợ nữa. Có tui đây.",
           "x": 40,
           "y": 11
         }
@@ -751,7 +758,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Voi chạy khỏi vòng thì quản tượng bị chém.",
+          "text": "Người nuôi voi bị chém cùng ngày với cha cô, là cha tui!",
           "x": 50,
           "y": 82
         }
@@ -777,7 +784,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Bốn năm trước, voi bỏ chạy. Cha Thừa bị chém cùng ngày với cha Cẩm.",
+          "text": "Năm đó voi bỏ chạy. Theo lệ, người nuôi voi bị chém đầu.",
           "x": 50,
           "y": 98
         }
@@ -816,7 +823,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Bạch chạy thì tui chết. Cô còn muốn thử nữa không?",
+          "text": "Ngà mà chạy thì tui chết. Cô còn muốn thử nữa không?",
           "x": 42,
           "y": 14,
           "than": 36
@@ -883,7 +890,7 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Cứu Mun, hay cứu Thừa?",
+          "text": "Hổ Phách thắng thì anh Bờm chết. Thua thì Hổ Phách chết.",
           "x": 34,
           "y": 8
         }

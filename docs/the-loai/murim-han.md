@@ -1,6 +1,6 @@
 # Gói murim Hàn (võ hiệp / huyền huyễn, manhwa màu)
 
-Dành cho: truyện cổ trang võ hiệp, huyền huyễn kiểu webtoon Hàn dịch sang tiếng Việt, 16+. Đang dùng: Gió Ngược.
+Dành cho: truyện cổ trang võ hiệp, huyền huyễn kiểu webtoon Hàn dịch sang tiếng Việt, 16+. Đang dùng: Ai Nhốt Gió?.
 Bản máy đọc của mục 4–6: `tools/ve-anh/goi/murim-han.mjs` (sửa ở đây thì sửa cả ở đó).
 
 ## 1. Giọng kể
@@ -20,7 +20,7 @@ Bản máy đọc của mục 4–6: `tools/ve-anh/goi/murim-han.mjs` (sửa ở
 ## 3. Từ ngữ
 
 - Hán Việt vừa đủ (nội công, chân khí, giang hồ, môn phái…), mỗi từ một nghĩa, ghi vào glossary.json. Không hai từ Hán Việt hiếm trong một câu.
-- Trong thoại ưu tiên từ thuần dễ hiểu (Gió Ngược: "dòng gió" thay "phong mạch"). Từ cấm ghi ở `glossary.json → _cam`.
+- Trong thoại ưu tiên từ thuần dễ hiểu (Ai Nhốt Gió?: "dòng gió" thay "phong mạch"). Từ cấm ghi ở `glossary.json → _cam`.
 - Cảnh hài được chen "Hả?!", "Cái quái gì…", "Khoan đã!". Không teencode, không emoji.
 
 ## 4–6. Nét vẽ

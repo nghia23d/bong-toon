@@ -1,7 +1,7 @@
 {
   "n": 8,
   "title": "Trà hoa cúc",
-  "hook": "Nửa đêm, đèn xưởng Vãn Hương đang sáng. Giang đang lục đàn hương của mẹ cô.",
+  "hook": "Khiêm đang lục tủ hương của mẹ. Quỳnh chỉ còn đêm nay để mở ngăn thứ bảy.",
   "panels": [
     {
       "id": "ch08-p01",
@@ -21,7 +21,15 @@
       "action_en": "VAN's nose over the tea cup, steam curling, her eyes open and focused above the rim",
       "background_en": "soft dark blur",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Đêm Chủ nhật. Quỳnh ngửi kỹ ly trà Khiêm vừa rót.",
+          "x": 50.0,
+          "y": 2.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -75,14 +83,14 @@
         {
           "who": "van",
           "type": "inner",
-          "text": "Hoa cúc. Mật ong.",
+          "text": "Đầu tiên là hoa cúc. Rồi tới mật ong.",
           "x": 50,
           "y": 12
         },
         {
           "who": "van",
           "type": "inner",
-          "text": "Hương cuối: đắng. Như thuốc.",
+          "text": "Cuối cùng là mùi đắng, y như mùi thuốc.",
           "x": 50,
           "y": 86
         }
@@ -160,7 +168,7 @@
         {
           "who": "giang",
           "type": "say",
-          "text": "Thứ Ba cô ấy sẽ ký. Chuẩn bị tiền đi.",
+          "text": "Thứ Ba cô ấy ký bán cho Hoa Thịnh. Các anh nhớ chia phần cho tôi.",
           "x": 32,
           "y": 12
         }
@@ -200,14 +208,14 @@
         {
           "who": "man",
           "type": "say",
-          "text": "Đặc vụ Tiểu Mạn nhận nhiệm vụ!",
+          "text": "Đặc vụ Vani nhận nhiệm vụ!",
           "x": 48,
           "y": 14
         },
         {
           "who": "man",
           "type": "say",
-          "text": "Bạn em làm phòng xét nghiệm. Chiều có kết quả.",
+          "text": "Em nhờ bạn xét nghiệm mẫu trà này. Chiều là có kết quả.",
           "x": 48,
           "y": 86
         }
@@ -253,7 +261,7 @@
         {
           "who": "man",
           "type": "say",
-          "text": "Chị... trong trà có thuốc ngủ.",
+          "text": "Chị ơi... trong trà có thuốc ngủ.",
           "x": 70,
           "y": 12
         }
@@ -290,6 +298,13 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Một mảnh ký ức chợt quay về.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
           "who": "giang",
           "type": "say",
           "text": "Em lại quên nữa rồi. Giống mẹ em quá.",
@@ -299,7 +314,7 @@
         {
           "who": "van",
           "type": "inner",
-          "text": "Những buổi tối tôi quên... có lẽ không phải vì tôi giống mẹ.",
+          "text": "Trước khi ngã, tôi đã hay quên. Là do trà này, đâu phải bệnh giống mẹ.",
           "x": 50,
           "y": 86
         }
@@ -325,14 +340,14 @@
         {
           "who": "van",
           "type": "inner",
-          "text": "Cuốn sổ trên bàn ăn, mép xếp thẳng hàng... Chắc anh ta đã đọc lời giải.",
+          "text": "Sáng thứ Bảy, cuốn sổ nằm ngay ngắn sát mép bàn. Đúng tật của Khiêm.",
           "x": 50,
           "y": 12
         },
         {
           "who": "van",
           "type": "inner",
-          "text": "Kẻ bỏ thuốc vào trà, sao lại dặn tôi ngửi trà?",
+          "text": "Anh ta đọc trộm sổ, rồi nhận bừa mình là người nhắn tin.",
           "x": 50,
           "y": 86
         }
@@ -386,14 +401,14 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Ừ. Nhưng kết quả này chưa chứng minh được anh ta bỏ thuốc.",
+          "text": "Ừ. Nhưng chỉ có mẫu trà thì Khiêm sẽ chối.",
           "x": 72,
           "y": 50
         },
         {
           "who": "van",
           "type": "say",
-          "text": "Anh ta cứ lùng một cây bút ghi âm. Trong đó chắc có thứ anh ta sợ.",
+          "text": "Hôm trước Khiêm hỏi cây bút ghi âm. Chắc trong đó có thứ anh ta sợ.",
           "x": 72,
           "y": 88
         }
@@ -471,7 +486,7 @@
         {
           "who": "man",
           "type": "say",
-          "text": "Lý do kinh điển!",
+          "text": "Chủ tịch mà thiếu áo mặc hả? Nhớ người ta thì nói đại đi!",
           "x": 50,
           "y": 86
         }
@@ -673,7 +688,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Bốn tháng trước, chúng ta là gì của nhau?",
+          "text": "Trong bốn tháng tôi quên, tôi với anh là gì của nhau?",
           "x": 50,
           "y": 86
         }
@@ -737,7 +752,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Tôi đã hứa. Tôi tin cô sẽ tự tìm ra.",
+          "text": "Cô sắp tự tìm ra rồi. Tôi chờ được.",
           "x": 50,
           "y": 86
         }
@@ -774,9 +789,16 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Tối hôm đó, Quỳnh vẫn về nhà, giả bộ không biết gì để Khiêm khỏi nghi.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
           "who": "giang",
           "type": "say",
-          "text": "Em ngủ sớm đi. Anh qua công ty làm nốt hồ sơ, nhé.",
+          "text": "Em ngủ sớm đi nhé. Anh ra ngoài lo nốt giấy tờ.",
           "x": 40,
           "y": 12
         }
@@ -816,14 +838,14 @@
         {
           "who": "nguoila",
           "type": "sms",
-          "text": "Đàn hương của mẹ. Ngăn thứ bảy.",
+          "text": "Bằng chứng nằm trong tủ hương của mẹ, ngăn thứ bảy.",
           "x": 20,
           "y": 38
         },
         {
           "who": "nguoila",
           "type": "sms",
-          "text": "Mã là ngày của mẹ.",
+          "text": "Mã khóa là ngày của mẹ.",
           "x": 20,
           "y": 54
         }
@@ -856,7 +878,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Nửa đêm.",
+          "text": "Nửa đêm, Quỳnh chạy tới tiệm. Trong xưởng đang có người.",
           "x": 50,
           "y": 2
         }

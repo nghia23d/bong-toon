@@ -1,4 +1,4 @@
-export const meta = { name: 'soat-anh-ctb', description: 'Soát tranh mới Chạy Trước Biển từng chương, viết lại lời tả khung hỏng, đặt bong bóng', phases: [{ title: 'Soát' }] }
+export const meta = { name: 'soat-anh-ctb', description: 'Soát tranh mới Dấu Giày Dưới Đáy Biển từng chương, viết lại lời tả khung hỏng, đặt bong bóng', phases: [{ title: 'Soát' }] }
 const Q = { type: 'object', required: ['da_xem', 've_lai', 'bong', 'nhan_xet'], properties: {
   da_xem: { type: 'integer', description: 'số thẻ đã đọc' },
   ve_lai: { type: 'array', items: { type: 'object', required: ['khung', 'loi', 'ta_moi', 'nang'], properties: { khung: { type: 'string' }, loi: { type: 'string', description: 'một câu tiếng Việt' }, nang: { type: 'integer', description: '3 = sai chuyện hoặc hỏng nặng, 2 = thấy ngay, 1 = nên sửa' }, ta_moi: { type: 'string', description: 'lời tả mới tiếng Anh, hoặc rỗng' } } } },

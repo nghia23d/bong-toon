@@ -10,7 +10,7 @@ Biển trăm năm không có gió. Bèo đi xin vải may buồm, và vải ngư
 Luật gió, sự thật, lá cờ tám ô, gieo và trả: `truyen/hai-tac-di-xin/story/outline.md`. Lời thoại: `chapters/chNN/script.json`.
 
 ## Nhân vật (thiết kế theo `docs/quy-trinh/2b-stylist.md`)
-Bèo (lùn, áo vải vụn quá khổ, cái vá), Chỉ (cây kim), Ba Khía (cái tủ, râu càng cua), Lụa (tấm lụa không nếp nhăn), bồ nông Túi. Hồ sơ: `characters/*/bible.json`.
+Bèo (lùn, áo vải vụn quá khổ, cái vá), Bông Gòn (id `chi`, gọi Gòn; cây kim), Ba Khía (cái tủ, râu càng cua), Lụa (tấm lụa không nếp nhăn), bồ nông Cà Mèn. Hồ sơ: `characters/*/bible.json`.
 
 ## Tranh
 - Nét: viền dày tròn, màu phẳng tươi. Xanh ngọc, vàng nắng, san hô.

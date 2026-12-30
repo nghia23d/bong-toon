@@ -1,7 +1,7 @@
 {
   "n": 8,
-  "title": "Hạt sen",
-  "hook": "Bốn năm trước ai trộm dao, chỉ con hổ còn nhớ.",
+  "title": "Ai nói dối?",
+  "hook": "Đêm cuối trước trận đấu, vua lại tới. Và ngài lỡ miệng một câu.",
   "panels": [
     {
       "id": "ch08-p01",
@@ -28,6 +28,13 @@
       "background_en": "a Hue garden house at night: a dark wooden nha ruong study with carved wooden wall panels and columns, a low writing table with an oil lamp and a small bowl of dried lotus seeds, sliding wooden doors open onto a lotus pond and areca palms",
       "technique": null,
       "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Hoạch đã đi báo tin. Quyên phải hỏi tội Tể tướng cho thật nhanh.",
+          "x": 50.0,
+          "y": 2.0
+        },
         {
           "who": "phuchinh",
           "type": "say",
@@ -64,7 +71,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Dao của cha nô tì! Vua nói lục được trong nhà ngài.",
+          "text": "Đây là dao của cha nô tì! Vua nói tìm thấy trong nhà ngài.",
           "x": 50,
           "y": 90
         }
@@ -97,7 +104,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Dao ấy lão phu chưa từng thấy.",
+          "text": "Nhà lão phu chưa từng có con dao này. Vua nói dối ngươi.",
           "x": 50,
           "y": 6
         }
@@ -136,7 +143,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Đêm mất dao, có kẻ cầm cây trúc buộc tua lẻn vào chuồng hổ. Là ngài!",
+          "text": "Đêm mất dao, có kẻ cầm cây trúc có tua lẻn vào. Là ngài!",
           "x": 26,
           "y": 7
         }
@@ -175,14 +182,14 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Gậy lão phu đâu có tua. Mà bốn năm trước, lão phu chưa phải chống gậy.",
+          "text": "Bốn năm trước, lão phu đi còn vững, đâu cần chống gậy.",
           "x": 77,
           "y": 5
         },
         {
           "who": "cam",
           "type": "say",
-          "text": "Nhưng chính ngài ký án cha nô tì!",
+          "text": "Nhưng chính ngài ký án chém cha nô tì!",
           "x": 26,
           "y": 17
         }
@@ -215,7 +222,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Phải. Mạnh khai cha ngươi không chịu cắt vuốt. Nha Lễ trình lên, lão phu đã tin.",
+          "text": "Phải. Hoạch khai cha ngươi cố tình không cắt vuốt, và lão phu đã tin.",
           "x": 50,
           "y": 8
         }
@@ -248,7 +255,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Ký oan một người. Đó là lỗi của lão phu.",
+          "text": "Lão phu ký một chữ, một người chết oan. Lỗi đó là của lão phu.",
           "x": 44,
           "y": 91
         }
@@ -281,7 +288,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Mạnh khai gian! Nha Lễ sai hắn!",
+          "text": "Hoạch khai gian! Bộ Lễ sai hắn!",
           "x": 58,
           "y": 9,
           "than": 68
@@ -289,7 +296,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Năm đó, ai đứng đầu Nha Lễ?",
+          "text": "Mà bộ Lễ là người của ngài!",
           "x": 50,
           "y": 88
         }
@@ -330,7 +337,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Thái giám Lộc. Nay hắn hầu bên Hoàng thượng.",
+          "text": "Nay thì phải. Còn năm đó, đứng đầu bộ Lễ là thái giám Tỵ.",
           "x": 60,
           "y": 8,
           "off": true
@@ -372,7 +379,7 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Chuỗi hạt đen tua vàng! Kẻ bỏ độc vào cỏ của Bạch cũng là hắn!",
+          "text": "Chuỗi đen tua vàng của Tỵ! Đúng là hắn bỏ độc Ngà!",
           "x": 50,
           "y": 8,
           "off": true
@@ -414,14 +421,14 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Con dao này cũng do Lộc đưa cho ngươi, phải không?",
+          "text": "Dao cũng do Tỵ đưa, đúng không? Hắn theo vua từ hồi vua còn là thái tử.",
           "x": 54,
           "y": 8
         },
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Tự ngươi xét xem ai nói dối.",
+          "text": "Lão phu chưa tố ngươi, vì muốn biết ai đứng sau.",
           "x": 52,
           "y": 90,
           "than": 74
@@ -461,14 +468,14 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Nhưng vua hứa rồi. Hổ thắng thì thả Mun!",
+          "text": "Nhưng vua hứa rồi. Hổ thắng thì thả Hổ Phách!",
           "x": 28,
           "y": 8
         },
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Không thả đâu. Hổ thắng, vua phải tự tay chém nó mới thay được triều.",
+          "text": "Không đâu. Hổ thắng thì vua phải tự tay chém nó tế trời, mới thay được quan.",
           "x": 66,
           "y": 21,
           "than": 74
@@ -502,7 +509,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Còn lá vông này? Ngài sai người trộn vào thịt cho Mun ngủ gục!",
+          "text": "Còn lá vông này? Ngài cho trộn vào thịt để Hổ Phách ngủ gục!",
           "x": 46,
           "y": 8,
           "than": 28
@@ -536,7 +543,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Phải. Lão phu biết ngươi nộp móng cũ. Hổ còn vuốt, không ngủ thì nó thắng mất.",
+          "text": "Phải. Năm đó hổ thắng, ba trăm quan chống thái tử đều mất đầu.",
           "x": 45,
           "y": 6
         }
@@ -569,7 +576,7 @@
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Mất một con hổ mà cứu được ba trăm mạng người.",
+          "text": "Thà mất một con hổ, còn hơn mất thêm ba trăm mạng người.",
           "x": 60,
           "y": 8,
           "off": true
@@ -603,7 +610,7 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Khoan. Anh Thừa từng kể, có lần voi với hổ không đánh nhau...",
+          "text": "Khoan. Anh Bờm từng kể, có lần voi với hổ không đánh nhau...",
           "x": 46,
           "y": 10,
           "than": 64
@@ -611,7 +618,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Nô tì nghe có lệ thả cả voi lẫn hổ. Nay còn không?",
+          "text": "Đâu cần con nào phải chết! Còn lệ “trời không nói”, thả cả hai con!",
           "x": 46,
           "y": 90
         }
@@ -642,16 +649,23 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Ngoài cổng có tiếng đập cửa. Hoạch dẫn lính của thái giám Tỵ tới rồi!",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
           "who": "phuchinh",
           "type": "say",
-          "text": "Còn. Lệ “trời không nói”: ba hồi trống không chạm nhau thì thả cả hai.",
+          "text": "Đúng là còn lệ đó. Hết ba hồi trống không chạm nhau thì thả cả hai.",
           "x": 55,
           "y": 1
         },
         {
           "who": "phuchinh",
           "type": "say",
-          "text": "Không ai phải chết. Nhưng hai trăm năm nay chưa ai làm được.",
+          "text": "Nhưng hai trăm năm nay chưa ai làm được. Ngươi đi cửa sau, mau!",
           "x": 56,
           "y": 73
         }
@@ -684,7 +698,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Vậy nô tì sẽ làm. Mun sống, Bạch sống, ba trăm người cũng sống.",
+          "text": "Hổ Phách làm được! Nó thấy tay nô tì là nằm yên.",
           "x": 50,
           "y": 90
         }
@@ -725,7 +739,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Còn 4 ngày. Cẩm không cho Mun ăn thịt Nha Lễ phát nữa.",
+          "text": "Tể tướng nói không gặp ai, lính đành về. Còn 6 ngày để dạy Hổ Phách.",
           "x": 50,
           "y": 2
         }
@@ -764,7 +778,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Mun phải nằm yên đủ ba hồi trống. Cẩm gõ nồi, tập cho nó quen tiếng ồn.",
+          "text": "Quyên gõ nồi giả làm trống. Hổ Phách giật mình, chồm dậy!",
           "x": 50,
           "y": 2
         }
@@ -811,7 +825,7 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Dù ồn cỡ nào, ta ra hiệu là nó phải nằm.",
+          "text": "Đừng sợ tiếng ồn. Nhìn tay ta thôi. Nằm.",
           "x": 22,
           "y": 25
         }
@@ -850,7 +864,7 @@
         {
           "who": "cam",
           "type": "inner",
-          "text": "Đêm vua tới, Mun gầm dữ. Có thật là tại mùi trầm?",
+          "text": "Đêm vua tới, nó gầm dữ lắm. Có thật là tại mùi trầm?",
           "x": 43,
           "y": 15
         }
@@ -883,7 +897,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Ngửi khói trầm, Mun chỉ ngáp.",
+          "text": "Quyên đốt trầm thử. Hổ Phách chỉ ngáp.",
           "x": 50,
           "y": 2
         }
@@ -920,15 +934,7 @@
       "action_en": "CAM stares at the calm tiger, the incense stick burning down in her fingers FIX: A tiger (MUN) lies calmly in the frame and CAM looks at it. CAM: curved knife in brown sheath on her RIGHT hip, meat pouch on LEFT hip, leather guard on LEFT forearm only. FIX: CAM: knife in brown sheath ONLY on her RIGHT hip, meat pouch ONLY on her LEFT hip (opposite sides), leather guard on her LEFT forearm only.",
       "background_en": "the royal tiger yard: a row of heavy wooden tiger cages with thick square bars and beams lacquered deep cinnabar red, under a low roof of old dark-ochre clay tiles in the Hue style, a packed red-earth yard, a stone water trough, iron chains on posts, a high mossy brick wall on one side; beyond it the round earthen wall of the arena and a calm river",
       "technique": null,
-      "dialogue": [
-        {
-          "who": "cam",
-          "type": "inner",
-          "text": "Vậy không phải tại mùi trầm.",
-          "x": 25,
-          "y": 90
-        }
-      ],
+      "dialogue": [],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -957,7 +963,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Vậy mà đêm vua tới, nó gầm như gặp lại kẻ thù.",
+          "text": "Vậy là nó gầm vì gặp lại kẻ từng chém mình.",
           "x": 50,
           "y": 2
         }
@@ -1006,7 +1012,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Đêm Mun gầm, có hai người vừa tới: Lộc và vua.",
+          "text": "Đêm nó gầm, chỉ có hai người tới chuồng: thái giám Tỵ và vua.",
           "x": 50,
           "y": 98
         }
@@ -1047,7 +1053,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Nó gầm vì ai?",
+          "text": "Nó chưa từng gầm với thái giám Tỵ. Vậy chỉ còn một người.",
           "x": 50,
           "y": 2
         }

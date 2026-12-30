@@ -1,7 +1,7 @@
 {
  "n": 5,
- "title": "Ngọn đèn giữ giùm",
- "hook": "Ba mươi năm bà thắp đèn cho một ông chồng bằng đá.",
+ "title": "Ngọn đèn ba mươi năm",
+ "hook": "Quạ băng ở Cầu Treo thấy gì bọc kín là xé ra coi. Cái bọc của Suzu sắp hết giấu được rồi.",
  "panels": [
   {
    "id": "ch05-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn ba ngày. Bão.",
+     "text": "Còn ba ngày. Giữa đường, bão tuyết ập tới.",
      "x": 50,
      "y": 2
     }
@@ -43,7 +43,7 @@
     {
      "who": "ba",
      "type": "say",
-     "text": "Khách! Trời đất, vô lẹ! Kéo luôn cái xe vô cho ấm!",
+     "text": "Trời đất, có khách! Vô lẹ! Kéo luôn cái xe vô cho ấm!",
      "x": 50,
      "y": 8
     }
@@ -69,19 +69,20 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Bà ơi, kêu ông vô đi. Đứng đây lạnh lắm.",
+     "text": "Bà ơi, kêu ông này vô đi. Đứng ngoài này lạnh lắm.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     },
     {
      "who": "ba",
      "type": "say",
-     "text": "Ông nhà bà đó con.",
+     "text": "Ông nhà bà đó con. Ông hoá đá rồi.",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Bà cụ"
     }
    ],
    "sfx": [],
@@ -118,10 +119,11 @@
     {
      "who": "ba",
      "type": "say",
-     "text": "Cái bọc trong xe là gì vậy con?",
+     "text": "Cái bọc trên xe là gì vậy con?",
      "x": 50,
      "y": 8,
-     "off": true
+     "off": true,
+     "ten": "Bà cụ"
     },
     {
      "who": "mo",
@@ -163,7 +165,7 @@
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     },
     {
      "who": "mo",
@@ -285,21 +287,21 @@
     {
      "who": "ba",
      "type": "say",
-     "text": "Con trai bà cãi với ổng, bỏ xuống trấn làm lính.",
+     "text": "Con trai bà cãi với cha, bỏ xuống trấn làm lính.",
      "x": 50,
      "y": 6
     },
     {
      "who": "ba",
      "type": "say",
-     "text": "Ông nhà bà hứa với con yêu Gió Bấc: đèn này không tắt tới khi thằng con về.",
+     "text": "Ông hứa giữ đèn sáng tới khi nó về. Ai dè yêu quái Gió Bấc đáp “nghe rồi”.",
      "x": 50,
      "y": 20
     },
     {
      "who": "ba",
      "type": "say",
-     "text": "Yêu nghe rồi nên ổng thức mấy tháng không mệt. Tới bữa sốt, ngủ quên.",
+     "text": "Ông canh đèn mấy tháng. Rồi một đêm ông sốt, ngủ quên.",
      "x": 50,
      "y": 92
     }
@@ -339,10 +341,11 @@
     {
      "who": "ba",
      "type": "say",
-     "text": "Ừ. Nên bà thắp tiếp. Lời ổng dở dang thì bà giữ giùm.",
+     "text": "Ừ. Nên bà thắp tiếp, giữ lời giùm ông. Mà đêm nay Gió Bấc lại tới…",
      "x": 50,
      "y": 88,
-     "off": true
+     "off": true,
+     "ten": "Bà cụ"
     }
    ],
    "sfx": [],
@@ -373,17 +376,18 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Con trai bà có biết không?",
+     "text": "Con trai bà có biết ông hoá đá không?",
      "x": 50,
      "y": 8
     },
     {
      "who": "ba",
      "type": "say",
-     "text": "Nó thề không lên đây nữa. Bà cũng đâu dám nhắn, sợ nó tự trách cả đời.",
+     "text": "Không. Bà đâu dám nhắn, sợ nó tự trách mình cả đời.",
      "x": 50,
      "y": 90,
-     "off": true
+     "off": true,
+     "ten": "Bà cụ"
     }
    ],
    "sfx": [],
@@ -407,10 +411,11 @@
     {
      "who": "ba",
      "type": "say",
-     "text": "Hồi đầu tay ổng lạnh ngắt. Ba mươi năm, ấm được hai ngón rồi nè.",
+     "text": "Có người giữ lời giùm thì đá tan dần. Ba mươi năm, ấm được hai ngón rồi nè.",
      "x": 50,
      "y": 10,
-     "off": true
+     "off": true,
+     "ten": "Bà cụ"
     }
    ],
    "sfx": [],
@@ -441,17 +446,18 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Tay tui thì phủi hoài, tuyết cứ bám lại.",
+     "text": "Còn tay con phủi hoài mà tuyết cứ bám.",
      "x": 50,
      "y": 8
     },
     {
      "who": "ba",
      "type": "say",
-     "text": "Lời gãy thì đá lạnh. Lạnh thì tuyết mới bám.",
+     "text": "Đá của người thất hứa lạnh lắm, nên tuyết mới bám.",
      "x": 50,
      "y": 88,
-     "off": true
+     "off": true,
+     "ten": "Bà cụ"
     }
    ],
    "sfx": [],
@@ -482,14 +488,14 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mẹ tui cũng thắp đèn mỗi tối.",
+     "text": "Mẹ con cũng thắp đèn mỗi tối.",
      "x": 50,
      "y": 8
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Hỏi thắp cho ai, mẹ nói thắp cho đỡ tối.",
+     "text": "Con hỏi thắp cho ai, mẹ nói thắp cho đỡ tối.",
      "x": 50,
      "y": 88
     }
@@ -522,11 +528,11 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Có cái vạch trên cột. Năm nào mẹ cũng bắt tui đứng vô đo.",
+     "text": "Cột nhà con có một cái vạch. Năm nào mẹ cũng bắt con đứng vô đo.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     }
    ],
    "sfx": [],
@@ -550,20 +556,20 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Lạ cái là vạch đó khắc trước khi tui sinh.",
+     "text": "Mà lạ lắm, vạch đó có từ trước khi con sinh ra.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mùa thu vừa rồi, tui đứng vô vừa khít.",
+     "text": "Mùa thu vừa rồi, con đứng vô vừa khít.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     }
    ],
    "sfx": [],
@@ -591,7 +597,7 @@
      "x": 50,
      "y": 6,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     },
     {
      "who": "ruoi",
@@ -600,16 +606,16 @@
      "x": 50,
      "y": 20,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Đầu đông thì mẹ mất.",
+     "text": "Đầu đông, chưa kịp kể thì mẹ mất.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     }
    ],
    "sfx": [],
@@ -640,18 +646,18 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Vậy là mẹ mày biết trước mày cao tới đâu hả?",
+     "text": "Sao mẹ mày biết trước mày sẽ cao tới đó?",
      "x": 50,
      "y": 8
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Ờ ha. Sao biết ta?",
+     "text": "Ờ ha. Tao cũng đâu có biết.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     }
    ],
    "sfx": [],
@@ -682,7 +688,7 @@
     {
      "who": "mo",
      "type": "inner",
-     "text": "Khoan… “…tới khi con tao đứng ngang vai tao.”",
+     "text": "Khoan… “tới khi con tao đứng ngang vai tao”. Cái vạch là vai cha nó?",
      "x": 50,
      "y": 92,
      "off": true
@@ -735,7 +741,7 @@
     {
      "who": "ba",
      "type": "shout",
-     "text": "Gió Bấc! Năm nào nó cũng tới thổi tắt đèn của bà!",
+     "text": "Gió Bấc tới rồi! Năm nào nó cũng thổi tắt đèn của bà!",
      "x": 50,
      "y": 8
     }
@@ -768,7 +774,7 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Để con giữ! Đèn này không tắt tới sáng!",
+     "text": "Để con giữ! Con hứa đèn này không tắt tới sáng!",
      "x": 50,
      "y": 8
     }
@@ -808,11 +814,11 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Thì còn một tay!",
+     "text": "Thì tao còn một tay nữa!",
      "x": 50,
      "y": 78,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     },
     {
      "who": "ba",
@@ -820,7 +826,8 @@
      "text": "…Nghe rồi con!",
      "x": 50,
      "y": 93,
-     "off": true
+     "off": true,
+     "ten": "Bà cụ"
     }
    ],
    "sfx": [],
@@ -914,7 +921,7 @@
      "x": 50,
      "y": 88,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     }
    ],
    "sfx": [],
@@ -976,7 +983,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trời sáng. Đèn còn.",
+     "text": "Trời sáng. Đèn vẫn còn cháy.",
      "x": 50,
      "y": 2
     }
@@ -1027,7 +1034,7 @@
     {
      "who": "ba",
      "type": "say",
-     "text": "Ông… Ông nhúc nhích kìa…",
+     "text": "Ông ơi… Tay ông nhúc nhích kìa…",
      "x": 50,
      "y": 88
     }
@@ -1060,7 +1067,7 @@
     {
      "who": "mo",
      "type": "inner",
-     "text": "Vậy là… giữ giùm được.",
+     "text": "Vậy là… người hoá đá vẫn cứu được.",
      "x": 50,
      "y": 8
     }
@@ -1099,18 +1106,20 @@
     {
      "who": "ba",
      "type": "shout",
-     "text": "Cho cục gạo đắp mền kỹ vô nha!",
+     "text": "Nhớ đắp mền kỹ cho bao gạo nha!",
      "x": 50,
      "y": 8,
-     "off": true
+     "off": true,
+     "ten": "Bà cụ"
     },
     {
      "who": "ba",
      "type": "shout",
-     "text": "Con trai bà gác cổng dưới trấn. Kêu nó về ăn cơm, ổng hết giận lâu rồi!",
+     "text": "Con trai bà đang gác cổng dưới trấn! Nhắn nó về ăn cơm, cha nó hết giận rồi!",
      "x": 50,
      "y": 22,
-     "off": true
+     "off": true,
+     "ten": "Bà cụ"
     }
    ],
    "sfx": [],
@@ -1134,7 +1143,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cùng lúc đó, trên Đèo Câm.",
+     "text": "Trên Đèo Câm, tuyết phủ trắng hết. Chỉ Hòn Sói là đen trơ.",
      "x": 50,
      "y": 2
     }

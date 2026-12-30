@@ -1,7 +1,7 @@
 {
   "n": 3,
-  "title": "Lôi Điện",
-  "hook": "La bàn của Khoa chỉ thẳng lên Tháp Phong.",
+  "title": "Kẻ giật thư",
+  "hook": "Trên tháp chỉ có lão Genzo. Sao người trông gió lại đem nhốt gió?",
   "panels": [
     {
       "id": "ch03-p01",
@@ -25,9 +25,9 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Sấm — tín sứ hạng nhất, còn được gọi là Lôi Điện.",
-          "x": 50,
-          "y": 2
+          "text": "Rai — tín sứ hạng nhất, nhanh nhất Vân Đô.",
+          "x": 50.0,
+          "y": 98.0
         }
       ],
       "sfx": [],
@@ -58,14 +58,14 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Hừ. Nắp ống không khóa. Tân binh sơ ý quá.",
+          "text": "Nắp ống không khóa kìa, tân binh. Ai lấy chẳng được.",
           "x": 60,
           "y": 10
         },
         {
           "who": "sam",
           "type": "say",
-          "text": "Thư lên tháp à? Để hạng nhất lo.",
+          "text": "Ta nghe hết rồi. Thư lên Tháp Gió phải để hạng nhất giao.",
           "x": 40,
           "y": 88
         }
@@ -98,7 +98,7 @@
         {
           "who": "vy",
           "type": "shout",
-          "text": "Thư của ta. Trả!",
+          "text": "Đó là thư của ta. Trả đây!",
           "x": 34,
           "y": 10
         }
@@ -145,16 +145,16 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Hết gió mà cũng đuổi kịp?",
-          "x": 64,
-          "y": 10
+          "text": "Hả?! Hết gió mà ngươi vẫn đuổi kịp ta?!",
+          "x": 28.0,
+          "y": 8.0
         },
         {
           "who": "vy",
           "type": "say",
-          "text": "Ta lớn lên ở tầng đáy, không có gió. Chạy quen rồi.",
-          "x": 32,
-          "y": 88
+          "text": "Tầng đáy làm gì có gió. Ta chạy bộ từ bé.",
+          "x": 32.0,
+          "y": 88.0
         }
       ],
       "sfx": [],
@@ -232,7 +232,7 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Sói bão? Dám xuống tận phố?!",
+          "text": "Sói bão canh tháp mà dám xuống tận phố?!",
           "x": 36,
           "y": 10
         }
@@ -273,7 +273,7 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Cắn trúng hạng nhất. Xui cho chúng.",
+          "text": "Dám cắn ta à? Các ngươi tới số rồi!",
           "x": 45,
           "y": 12
         }
@@ -312,14 +312,14 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Chắc chúng đuổi theo thư.",
+          "text": "Chúng nhắm lá thư đấy. Trả ta, ta dụ chúng đi.",
           "x": 32,
           "y": 10
         },
         {
           "who": "sam",
           "type": "say",
-          "text": "Hừ. Bên trái ngươi!",
+          "text": "Nói ít thôi! Coi chừng bên trái!",
           "x": 66,
           "y": 88
         }
@@ -399,7 +399,15 @@
       "action_en": "VY cleaves a wolf apart with a rising crescent of wind while SAM cuts the other two with crossing lightning arcs",
       "background_en": "dark sky, speed lines",
       "technique": "Lưu Phong Trảm",
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Tín sứ còn giữ chút gió trong người: đủ chém, không đủ bay.",
+          "x": 50.0,
+          "y": 2.0
+        }
+      ],
       "sfx": [
         {
           "text": "XOẸT",
@@ -520,7 +528,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Khoa — thợ máy, chủ xưởng dưới mái nhà.",
+          "text": "Kaji — thợ máy, chủ của cái mái nhà vừa sập.",
           "x": 50,
           "y": 2
         }
@@ -594,14 +602,14 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Mái nhà ta. Lần thứ hai trong tuần.",
+          "text": "Mái nhà ta lại thủng. Lần thứ hai trong tuần.",
           "x": 50,
           "y": 10
         },
         {
           "who": "khoa",
           "type": "say",
-          "text": "Ai trả? Mười hai lượng.",
+          "text": "Mười hai lượng bạc. Ai trả?",
           "x": 50,
           "y": 88
         }
@@ -640,14 +648,14 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Nó.",
+          "text": "Nó trả!",
           "x": 30,
           "y": 10
         },
         {
           "who": "vy",
           "type": "say",
-          "text": "Hắn.",
+          "text": "Hắn trả!",
           "x": 70,
           "y": 10
         }
@@ -686,14 +694,14 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Thư nằm trong ống của ta. Luật hội: ta phải giao.",
+          "text": "Thư trong ống của ai thì người đó giao. Luật tín sứ mà.",
           "x": 27,
           "y": 10
         },
         {
           "who": "sam",
           "type": "say",
-          "text": "Hừ. Lần này thôi.",
+          "text": "Hừ. Nể cú chém ban nãy, lần này ta nhường.",
           "x": 66,
           "y": 88
         }
@@ -726,7 +734,7 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Nhớ đấy, tân binh. Hạng nhất không về nhì.",
+          "text": "Nhưng ta đi theo. Ngươi bỏ cuộc thì thư về tay ta.",
           "x": 65,
           "y": 88
         }
@@ -763,7 +771,15 @@
       "action_en": "KHOA holding up a bronze wind compass in his mechanical hand; the needle shudders and points straight up",
       "background_en": "dark gradient",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "khoa",
+          "type": "say",
+          "text": "La bàn này luôn chỉ về chỗ nhiều gió nhất.",
+          "x": 62.0,
+          "y": 91.0
+        }
+      ],
       "sfx": [
         {
           "text": "tách tách",
@@ -793,23 +809,16 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Kim này chỉ theo gió. Giờ nó chĩa thẳng vào tháp.",
+          "text": "Giờ nó chỉ thẳng lên Tháp Gió.",
           "x": 50,
           "y": 16
         },
         {
           "who": "khoa",
           "type": "say",
-          "text": "Gió không tắt. Có lẽ nó bị nhốt trên đó.",
+          "text": "Gió không tắt. Có người nhốt hết gió trên đó.",
           "x": 50,
           "y": 88
-        },
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Thư và gió, cùng một hướng: Tháp Phong.",
-          "x": 50,
-          "y": 2
         }
       ],
       "sfx": [],

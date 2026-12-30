@@ -1,7 +1,7 @@
 {
   "n": 5,
   "title": "Số đó là của tôi",
-  "hook": "Giang đọc được tin nhắn trên màn hình khóa, thử mở máy không được, rồi đặt điện thoại lại thẳng hàng như cũ.",
+  "hook": "Khiêm đã đọc trộm tin nhắn. Anh ta sẽ làm gì với nó?",
   "panels": [
     {
       "id": "ch05-p01",
@@ -18,7 +18,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Tòa Lục Thị. Sáng thứ Sáu.",
+          "text": "Sáng thứ Sáu, còn bốn ngày. Quỳnh tới công ty Hoàng Bách hỏi cho ra lẽ.",
           "x": 50,
           "y": 2
         }
@@ -51,14 +51,14 @@
         {
           "who": "letan",
           "type": "say",
-          "text": "Cô có hẹn với Lục tổng không ạ?",
+          "text": "Cô có hẹn với chủ tịch Bách không ạ?",
           "x": 72,
           "y": 12
         },
         {
           "who": "van",
           "type": "say",
-          "text": "Có. Hẹn từ bốn tháng trước. Chỉ là tôi quên.",
+          "text": "Có. Tối qua tôi nhắn là hôm nay tôi tới.",
           "x": 30,
           "y": 86
         }
@@ -84,7 +84,7 @@
         {
           "who": "letan",
           "type": "say",
-          "text": "Dạ... Lục tổng mời cô lên.",
+          "text": "Dạ... chủ tịch mời cô lên ạ.",
           "x": 40,
           "y": 86
         }
@@ -123,7 +123,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Tầng 52.",
+          "text": "Tầng 52, phòng chủ tịch.",
           "x": 50,
           "y": 2
         }
@@ -156,7 +156,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Số này. Của anh?",
+          "text": "Số lạ này là của anh, đúng không?",
           "x": 28,
           "y": 86
         }
@@ -247,7 +247,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Vậy những tin nhắn đó...",
+          "text": "Vậy đêm nào anh cũng nhắn tin cho tôi?",
           "x": 48,
           "y": 12
         }
@@ -280,7 +280,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Tôi không thể nói.",
+          "text": "Tôi đã hứa không nói chuyện đó.",
           "x": 50,
           "y": 86
         }
@@ -313,7 +313,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Anh bảo tôi đừng ký, mà không chịu nói lý do?",
+          "text": "Chuyện của tôi mà sao ai cũng giấu tôi vậy?",
           "x": 40,
           "y": 12
         }
@@ -354,7 +354,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Tôi mua khoản nợ để giữ Vãn Hương.",
+          "text": "Chuyện này thì tôi nói được: chính cô nhờ tôi mua nợ của tiệm.",
           "x": 50,
           "y": 86
         }
@@ -393,7 +393,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Hôm đó anh có đẩy tôi không?",
+          "text": "Tôi hỏi thẳng: đêm tôi ngã, có phải anh đẩy tôi không?",
           "x": 30,
           "y": 12
         },
@@ -433,7 +433,7 @@
         {
           "who": "van",
           "type": "inner",
-          "text": "Mùi không biết nói dối.",
+          "text": "Người nói dối thì mồ hôi đổi mùi. Mùi của anh ta vẫn y nguyên.",
           "x": 48,
           "y": 86
         }
@@ -466,7 +466,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Tôi tin anh.",
+          "text": "Được. Tôi tin anh.",
           "x": 50,
           "y": 86
         }
@@ -543,14 +543,14 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Anh đang mời tôi?",
+          "text": "Anh mời tôi đi ăn à?",
           "x": 30,
           "y": 50
         },
         {
           "who": "luc",
           "type": "say",
-          "text": "Tôi đang hỏi.",
+          "text": "Nếu cô chưa ăn.",
           "x": 70,
           "y": 86
         }
@@ -587,9 +587,16 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Tối hôm đó, ở nhà Quỳnh.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
           "who": "giang",
           "type": "say",
-          "text": "Camera khách sạn. Hắn là người cuối cùng ở cạnh em.",
+          "text": "Hình camera đêm em ngã đây. Nhìn đi, Bách đang ghì đầu em xuống.",
           "x": 70,
           "y": 12
         }
@@ -665,7 +672,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Còn anh ở đâu lúc đó?",
+          "text": "Vậy lúc đó anh ở đâu?",
           "x": 50,
           "y": 86
         }
@@ -704,7 +711,7 @@
         {
           "who": "giang",
           "type": "say",
-          "text": "Anh ở trong sảnh, tiếp khách.",
+          "text": "Anh tiếp khách trong sảnh. Chuyện đó em cũng quên rồi sao?",
           "x": 45,
           "y": 86
         }
@@ -738,7 +745,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "23 giờ 11.",
+          "text": "23 giờ 11. Quỳnh đang tắm, điện thoại để ngoài bếp.",
           "x": 50,
           "y": 2
         }
@@ -808,7 +815,15 @@
       "action_en": "GIANG's thumb tapping a code on the lock screen; the screen shakes to reject it",
       "background_en": "dark",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Khiêm thử mở máy. Sai mật khẩu.",
+          "x": 50.0,
+          "y": 98.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -833,7 +848,15 @@
       "action_en": "GIANG's hand only (cream cable-knit cardigan sleeve, bare wrist, NO bracelet, NO jewellery) setting VAN's white phone back on the kitchen island, nudging it until it lines up exactly with the counter edge, next to the cream tea cup whose handle is also perfectly aligned",
       "background_en": "dark, cold glow",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Rồi anh ta đặt máy lại y chỗ cũ, coi như chưa có gì.",
+          "x": 50.0,
+          "y": 98.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",

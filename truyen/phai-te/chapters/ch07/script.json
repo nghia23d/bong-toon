@@ -1,7 +1,7 @@
 {
  "n": 7,
  "title": "Ngày mưa",
- "hook": "Có một câu, một người giữ mười một năm, một người mười một năm không chịu nghe.",
+ "hook": "Trụ cấm ai nhắc chuyện hôm đó. Cù Lì phải nói cho hết một câu dài tám chữ.",
  "panels": [
   {
    "id": "ch07-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trên Đài. Cô Non gặp Trụ.",
+     "text": "Trên Đài, chị Xíu đấu với Trụ.",
      "x": 50,
      "y": 2
     },
@@ -83,7 +83,7 @@
     {
      "who": "tru",
      "type": "inner",
-     "text": "Phải dùng cả bàn tay…",
+     "text": "Ta phải dùng cả bàn tay…",
      "x": 50,
      "y": 90
     }
@@ -185,7 +185,7 @@
     {
      "who": "tru",
      "type": "inner",
-     "text": "Một ngón không đủ. Một bàn tay cũng không đủ!",
+     "text": "Một bàn tay cũng không đủ!",
      "x": 50,
      "y": 92
     }
@@ -260,11 +260,11 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Ông Trụ là con thầy.",
+     "text": "Anh Trụ nói anh là con của thầy.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],
@@ -299,12 +299,12 @@
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     },
     {
      "who": "lan",
      "type": "say",
-     "text": "Ừ. Năm đó nó mười bảy. Chung kết. Trời mưa.",
+     "text": "Năm đó Trụ mười bảy tuổi, vào chung kết Hội Đài. Trời mưa lớn.",
      "x": 50,
      "y": 90
     }
@@ -330,7 +330,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trụ, mười bảy tuổi.",
+     "text": "Hồi đó Trụ còn hay cười.",
      "x": 50,
      "y": 97
     }
@@ -364,14 +364,14 @@
     {
      "who": "bamam",
      "type": "say",
-     "text": "Khá lắm nhóc! Cú cuối nha!",
+     "text": "Khá lắm nhóc! Đánh cú cuối nha!",
      "x": 50,
      "y": 8
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Đối thủ: ba của Mầm.",
+     "text": "Đối thủ là ba của bé Quạu.",
      "x": 50,
      "y": 97
     }
@@ -393,7 +393,15 @@
    "action_en": "solo, child, sleeping, closed eyes, close-up, heavy rain, the edge of a round stone platform, fog below, detailed background. A small sleeping boy, 4 years old, short messy hair, only his face and one tiny hand stick out of an old rolled straw mat, one corner of the mat patched with faded blue cloth, the mat lies halfway over the stone edge and is about to fall.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ngay mép Đài, có một đứa nhỏ ngủ trong cuộn chiếu.",
+     "x": 50.0,
+     "y": 2.0
+    }
+   ],
    "sfx": [
     {
      "text": "SỘT…",
@@ -485,7 +493,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ôm đứa nhỏ, lăn ngược vô. Lưng chạm sàn.",
+     "text": "Trụ ôm đứa nhỏ lăn vào trong. Lưng chạm sàn, vậy là thua.",
      "x": 50,
      "y": 97
     }
@@ -518,7 +526,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mưa mù mịt. Ngồi xa chỉ thấy có vậy.",
+     "text": "Mưa mù mịt. Ngồi xa không ai thấy đứa nhỏ.",
      "x": 50,
      "y": 97
     }
@@ -610,14 +618,14 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Thầy thấy nó cứu đứa nhỏ. Mà ngàn người cười, thầy mắc cỡ, thầy mắng.",
+     "text": "Thầy thấy nó cứu đứa nhỏ. Mà cả ngàn người cười, thầy mắc cỡ nên mắng nó.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lan",
      "type": "say",
-     "text": "Tối đó nó bỏ đi.",
+     "text": "Tối đó nó bỏ nhà đi.",
      "x": 50,
      "y": 90
     }
@@ -650,14 +658,14 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Rồi thầy đem đứa nhỏ về.",
+     "text": "Còn đứa nhỏ đó thì sao thầy?",
      "x": 50,
      "y": 8
     },
     {
      "who": "lan",
      "type": "say",
-     "text": "Nó chui vô chiếu trú mưa, ngủ quên. Không ai tới nhận.",
+     "text": "Nó chui vô chiếu trú mưa rồi ngủ quên. Không ai tới nhận.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -692,25 +700,25 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Đứa đầu, thầy chỉ dạy thắng. Hư hết.",
+     "text": "Hồi đó thầy chỉ dạy Trụ phải thắng. Dạy vậy là thầy làm hư nó.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lan",
      "type": "say",
-     "text": "Nên đứa sau, thầy chỉ dám dạy té.",
+     "text": "Nên với con, thầy chỉ dám dạy té.",
      "x": 50,
      "y": 82
     },
     {
      "who": "ly",
      "type": "say",
-     "text": "Con cũng hư mà thầy.",
+     "text": "Nhờ vậy con té giỏi nhất nước đó thầy.",
      "x": 50,
      "y": 95,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],
@@ -782,7 +790,7 @@
     {
      "who": "tru",
      "type": "say",
-     "text": "Sao nó vẫn im?",
+     "text": "Sao chuông vẫn im? Cô ấy không phục ta à?",
      "x": 50,
      "y": 90
     }
@@ -815,18 +823,18 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Tui quay lại xin lỗi. Không phải để chép.",
+     "text": "Tui không tới để chép. Tui tới xin lỗi ông.",
      "x": 50,
      "y": 8
     },
     {
      "who": "ly",
      "type": "say",
-     "text": "Vô đi. Cơm còn nè.",
+     "text": "Vô đi. Còn cơm nè.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],
@@ -850,16 +858,16 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Trang mẹ chép: “…để đỡ đứa nhỏ. Chuông kêu.” Mất nửa trên, nên không ai tin.",
+     "text": "Mẹ tui chép: “…để đỡ đứa nhỏ. Chuông kêu.” Nửa trên mất rồi, không ai tin.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Ghi"
+     "ten": "Bút Sa"
     },
     {
      "who": "lan",
      "type": "say",
-     "text": "Mẹ con chép đúng. Cái kêu là chuông của thầy. Thầy hèn, nín mười một năm.",
+     "text": "Mẹ con chép đúng. Chuông của thầy kêu đó. Thầy hèn nên không dám nói.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -887,11 +895,11 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Đứa đó… là con hả thầy?",
+     "text": "Đứa nhỏ đó… là con hả thầy?",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],
@@ -955,7 +963,7 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Anh Trụ té vì tui.",
+     "text": "Anh Trụ té là để cứu con.",
      "x": 50,
      "y": 8
     }
@@ -988,14 +996,14 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Chuông này của thầy. Hôm đó nó kêu, mà ảnh đâu có biết.",
+     "text": "Chuông của thầy kêu, vậy là thầy phục anh Trụ. Mà anh đâu có biết.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lan",
      "type": "say",
-     "text": "Mưa to quá. Nó chỉ nghe tiếng cười.",
+     "text": "Ừ. Mưa to quá, nó chỉ nghe tiếng người ta cười.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -1030,14 +1038,14 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Để tui in lên Sổ Võ! Cả nước đọc, ảnh cũng đọc!",
+     "text": "Để tui in lên báo! Cả nước đọc, anh Trụ cũng đọc!",
      "x": 50,
      "y": 8
     },
     {
      "who": "lan",
      "type": "say",
-     "text": "Thấy chữ “hôm đó” là nó gấp báo. Mười hai lá thư, chưa mở lá nào.",
+     "text": "Chuyện hôm đó nó không chịu đọc đâu. Mười hai lá thư, chưa mở lá nào.",
      "x": 50,
      "y": 90,
      "off": true,
@@ -1072,7 +1080,7 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Vậy phải có người đứng trước mặt ảnh mà nói.",
+     "text": "Vậy phải có người đứng trước mặt anh Trụ mà nói.",
      "x": 50,
      "y": 8
     },
@@ -1105,7 +1113,7 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Thầy đi. Để thầy… Ủa. Chân thầy…",
+     "text": "Để thầy đi… Ủa. Chân thầy sao vậy?",
      "x": 50,
      "y": 8,
      "off": true,
@@ -1140,7 +1148,7 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Thầy ngồi khóc nãy giờ, tê chân rồi. Để con lên trước giữ chỗ.",
+     "text": "Thầy ngồi khóc lâu nên tê chân đó. Để con lên trước giữ chỗ.",
      "x": 50,
      "y": 8
     }
@@ -1199,7 +1207,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Không ai dám ho. Có người ngậm miếng bánh, không dám nuốt.",
+     "text": "Không ai dám lên nữa. Có người ngậm miếng bánh mà không dám nuốt.",
      "x": 50,
      "y": 2
     }
@@ -1243,7 +1251,7 @@
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],

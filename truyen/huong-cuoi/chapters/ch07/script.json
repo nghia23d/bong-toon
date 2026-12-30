@@ -1,7 +1,7 @@
 {
   "n": 7,
   "title": "Người thứ ba",
-  "hook": "Giang nhận mình là người nhắn tin. Đúng lúc anh rót trà, tin mới tới: \"Trà hoa cúc. Ngửi kỹ hương cuối.\"",
+  "hook": "Vì sao người lạ dặn phải ngửi kỹ ly trà của Khiêm? Quỳnh sắp biết trong trà có gì.",
   "panels": [
     {
       "id": "ch07-p01",
@@ -23,9 +23,16 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Số lạ là số của Bách, nhưng anh không phải người nhắn.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
           "who": "luc",
           "type": "say",
-          "text": "Tôi đưa cái điện thoại đó cho một người.",
+          "text": "Cái máy dùng số đó, tôi đưa cho một người rồi.",
           "x": 50,
           "y": 62
         }
@@ -64,14 +71,14 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Ai?",
+          "text": "Đưa cho ai?",
           "x": 30,
           "y": 12
         },
         {
           "who": "luc",
           "type": "say",
-          "text": "Người đó bắt tôi hứa không nói.",
+          "text": "Người đó dặn: cô có hỏi cũng đừng nói.",
           "x": 70,
           "y": 86
         }
@@ -110,7 +117,7 @@
         {
           "who": "van",
           "type": "say",
-          "text": "Một người phụ nữ?",
+          "text": "Dặn gì anh cũng nghe, chắc thân lắm. Là phụ nữ à?",
           "x": 55,
           "y": 86
         }
@@ -158,7 +165,7 @@
         {
           "who": "luc",
           "type": "say",
-          "text": "Tôi không nói dối cô. Nên tôi im lặng.",
+          "text": "Với tôi, người đó quan trọng hơn cả công ty.",
           "x": 48,
           "y": 86
         }
@@ -274,7 +281,7 @@
         {
           "who": "man",
           "type": "say",
-          "text": "Một người phụ nữ! Chắc chắn là bạch nguyệt quang của ông chủ tịch!",
+          "text": "Quan trọng hơn cả công ty? Chắc chắn là mối tình đầu của anh Bách!",
           "x": 40,
           "y": 30
         }
@@ -338,7 +345,7 @@
         {
           "who": "man",
           "type": "say",
-          "text": "Mối tình đầu không quên được! Trong truyện người ta toàn thế!",
+          "text": "Truyện nào cũng vậy! Nam chính có quên được tình đầu bao giờ đâu!",
           "x": 67,
           "y": 86
         }
@@ -381,7 +388,15 @@
       "action_en": "VAN absent-mindedly holding LUC's forgotten coat and sniffing its collar: the coat is LUC's long CHARCOAL-GREY wool overcoat exactly as on his character sheet (NOT camel, NOT brown); MAN pointing at her from behind with a huge grin",
       "background_en": "pastel, sparkles",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "man",
+          "type": "say",
+          "text": "Giận người ta mà ôm áo người ta ngửi kìa!",
+          "x": 28.0,
+          "y": 88.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -416,14 +431,14 @@
         {
           "who": "van",
           "type": "inner",
-          "text": "Chỗ mẹ cất hương quý nhất... Cái két này.",
+          "text": "Hương quý nhất mẹ hay cất trong két này. Vậy mà nó trống trơn.",
           "x": 30,
           "y": 12
         },
         {
           "who": "man",
           "type": "say",
-          "text": "Ai mở két vậy? Chìa chỉ có chị với anh Giang giữ mà!",
+          "text": "Két bị cạy rồi chị ơi! Ngoài mình ra, chỉ anh Khiêm biết chỗ này!",
           "x": 24,
           "y": 86
         }
@@ -468,7 +483,7 @@
         {
           "who": "giang",
           "type": "say",
-          "text": "Vãn Vãn. Mình nói chuyện riêng một chút nhé.",
+          "text": "Quỳnh à, tối nay mình nói chuyện riêng một chút nhé.",
           "x": 50,
           "y": 12
         }
@@ -505,16 +520,23 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Tối hôm đó, ở nhà Quỳnh.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
           "who": "giang",
           "type": "say",
-          "text": "Anh có chuyện phải thú nhận.",
+          "text": "Anh có chuyện phải thú nhận với em.",
           "x": 70,
           "y": 12
         },
         {
           "who": "giang",
           "type": "say",
-          "text": "Người nhắn tin cho em... là anh.",
+          "text": "Người nhắn tin cho em mỗi đêm... là anh.",
           "x": 70,
           "y": 86
         }
@@ -586,14 +608,14 @@
         {
           "who": "giang",
           "type": "say",
-          "text": "\"Đừng cho ai xem những tin này.\" Anh viết đó.",
+          "text": "Tin hôm thứ Sáu: \"Đừng cho ai xem những tin này.\" Anh viết đó.",
           "x": 50,
           "y": 12
         },
         {
           "who": "giang",
           "type": "say",
-          "text": "Anh sợ em tin Lục tổng hơn tin anh.",
+          "text": "Anh sợ em tin Hoàng Bách hơn tin anh.",
           "x": 50,
           "y": 86
         }
@@ -659,7 +681,7 @@
         {
           "who": "giang",
           "type": "say",
-          "text": "Anh bảo em đừng ký gì cả.",
+          "text": "Thì... anh dặn em phải cẩn thận. Anh đâu nhớ từng chữ.",
           "x": 50,
           "y": 86
         }
@@ -698,14 +720,14 @@
         {
           "who": "giang",
           "type": "say",
-          "text": "Còn đêm thứ Năm: hương giữa của \"Vãn\" thiếu vỏ cam đắng.",
+          "text": "Nhưng đêm thứ Năm, anh nhắn em: hương giữa là vỏ cam đắng.",
           "x": 62,
           "y": 12
         },
         {
           "who": "giang",
           "type": "say",
-          "text": "Ngoài em ra, còn ai biết chuyện đó?",
+          "text": "Chuyện nước hoa của em, người ngoài sao mà biết được?",
           "x": 62,
           "y": 86
         }
@@ -734,7 +756,15 @@
       "action_en": "reuse crop of ch07-p16: VAN's eyes wide, shaken",
       "background_en": "cool city light on one side of her face",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "van",
+          "type": "inner",
+          "text": "Người giữ điện thoại là phụ nữ mà. Với lại, mồ hôi Khiêm đổi mùi rồi.",
+          "x": 50.0,
+          "y": 11.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",
@@ -777,14 +807,14 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Gần 23 giờ.",
+          "text": "23 giờ 10.",
           "x": 50,
           "y": 2
         },
         {
           "who": "giang",
           "type": "say",
-          "text": "Uống chút trà đi em. Thứ Ba ký xong là hết lo, nhé.",
+          "text": "Uống chút trà đi em. Thứ Ba ký bán tiệm xong là hết lo rồi.",
           "x": 70,
           "y": 86
         }
@@ -903,7 +933,7 @@
         {
           "who": "nguoila",
           "type": "sms",
-          "text": "Trà hoa cúc. Ngửi kỹ hương cuối.",
+          "text": "Trước khi uống trà hoa cúc, ngửi kỹ mùi ở lại sau cùng.",
           "x": 20,
           "y": 86
         }
@@ -943,7 +973,7 @@
         {
           "who": "van",
           "type": "inner",
-          "text": "Anh vừa rót trà... lại vừa nhắn tôi ngửi nó?",
+          "text": "Tay Khiêm đang rót trà mà tin vẫn tới. Đúng là anh ta nói dối.",
           "x": 48,
           "y": 86
         }

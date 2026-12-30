@@ -1,7 +1,7 @@
 {
  "n": 5,
  "title": "Câu đó, để bữa khác.",
- "hook": "Người mua thẻ chia tay năm đó đang đứng dưới đèn cổng. Thứ Năm tới, Tín đã hứa kể hết.",
+ "hook": "Người gửi thẻ chia tay cho Khuê đang đứng ngay cổng. Ngôn còn kịp tự mình kể với cô không?",
  "panels": [
   {
    "id": "ch05-p01",
@@ -25,28 +25,28 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chiều hai mươi bốn tháng Mười Hai.",
+     "text": "Chiều Noel, hai mươi bốn tháng Mười Hai.",
      "x": 50,
      "y": 2
     },
     {
      "who": "khach",
      "type": "sms",
-     "text": "Chưa cho trả đơn. Tuần này nghỉ.",
+     "text": "Anh khoan nghỉ đã. Tuần này khỏi xin lỗi hộ.",
      "x": 34,
      "y": 30
     },
     {
      "who": "khach",
      "type": "sms",
-     "text": "Câu xin lỗi thứ năm để sau.",
+     "text": "Câu kế tiếp tôi tự viết, bữa khác gửi.",
      "x": 34,
      "y": 46
     },
     {
      "who": "tin",
      "type": "sms",
-     "text": "Dạ. Mà câu thứ năm là câu nào vậy anh?",
+     "text": "Dạ. Câu gì vậy anh?",
      "x": 66,
      "y": 62
     }
@@ -85,7 +85,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Sao đèn còn sáng?",
+     "text": "Sao đèn cổng vẫn sáng?",
      "x": 30,
      "y": 9
     },
@@ -125,7 +125,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Còn bận đầm chi vậy?",
+     "text": "Khuê mặc đầm chi vậy?",
      "x": 26,
      "y": 12,
      "off": true
@@ -219,7 +219,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Mà đi đằng này với tôi cái đã.",
+     "text": "Mà ở đây tôi không nói được. Đi với tôi.",
      "x": 52,
      "y": 90
     }
@@ -254,7 +254,15 @@
    "action_en": "the RIGHT gate leaf is left standing two thirds open and the gateway is empty; in the lower half of the picture TIN on the LEFT and NGAN on the RIGHT walk down the lane toward us side by side, both seen from the front, an arm's length of air between them, the open gateway visible between their heads, their long shadows falling toward us; his LEFT hand is in his trouser pocket, and the edge of the red felt patch on his LEFT elbow shows on the side next to NGAN",
    "background_en": "the sky-blue garden gate seen from the street, locked-off camera: straight frontal view at adult eye level, about five metres back, gate exactly centred in the frame. Two tall solid plank leaves painted faded sky blue, worn to pale wood along the lower edges, one plain black iron ring handle on each leaf, a little taller than a tall man, hung between two square rough grey stone posts; low wall of old ochre-yellow plaster on both sides. RIGHT post: a round white enamel lamp on a short curved black iron bracket near the top, and a small dented grey tin mailbox at chest height under it. LEFT side: one old highland cherry tree growing just inside the wall, forked trunk, branches arching over the top of the gate from left to right. In front of the gate two wide worn stone steps going down to a sloping cobbled lane. Behind and above the gate, on a raised terrace: a small one-storey old hill villa with cream-yellow walls, a steep dark brown tiled roof, one brick chimney on the left, a narrow wooden veranda, a brown front door, and one wide window to the right of the door; dark pine tops behind the roof. STATE: the RIGHT leaf is left standing open about two thirds, the LEFT leaf closed, the gateway empty; NGAN and TIN come down the lane toward us side by side in the lower half of the frame with an arm's length between them; enamel lamp lit; the first five or six single pink blossoms; veranda: only stacked cardboard boxes; the window bare. Clear cold dusk",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "ngan",
+     "type": "say",
+     "text": "Chuyện gì mà phải đi xa mới nói được?",
+     "x": 64.0,
+     "y": 9.0
+    }
+   ],
    "sfx": [],
    "inset_portrait": null,
    "gap_after": "long",
@@ -287,9 +295,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Nhà kính trồng cúc của ba Ngôn.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "tin",
      "type": "say",
-     "text": "Ngân đứng yên đó nha.",
+     "text": "Khuê đứng yên đó nha.",
      "x": 14,
      "y": 5
     }
@@ -367,7 +382,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Thắp cho cúc tưởng trời chưa tối. Để nó đừng nở trước Tết.",
+     "text": "Thắp đèn để cúc tưởng trời chưa tối, khỏi nở trước Tết.",
      "x": 42,
      "y": 8,
      "than": 64
@@ -375,14 +390,14 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Hoa mà cũng bị gạt. Gạt lâu vậy, nở nổi không?",
+     "text": "Hoa mà cũng bị gạt. Gạt lâu vậy còn nở nổi không?",
      "x": 62,
      "y": 79
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "Nổi. Trễ thôi.",
+     "text": "Nở chứ. Trễ chút thôi.",
      "x": 24,
      "y": 93
     }
@@ -427,7 +442,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Ba tôi đang núp.",
+     "text": "Chuyện kia để lát tôi nói. Ba tôi đang núp kìa.",
      "x": 28,
      "y": 8
     },
@@ -479,14 +494,14 @@
     {
      "who": "lam",
      "type": "say",
-     "text": "Đàn đó… còn kêu được hả con?",
+     "text": "Đàn đó… để lâu quá rồi, còn đàn được không con?",
      "x": 64,
      "y": 9
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "Dạ được.",
+     "text": "Dạ được. Chỉ còn đợi bác gái mở thôi.",
      "x": 30,
      "y": 90
     }
@@ -564,7 +579,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Rồi, chuyện gì?",
+     "text": "Ba anh đi rồi. Giờ nói được chưa?",
      "x": 68,
      "y": 9
     },
@@ -675,14 +690,14 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Hồi chín tuổi, má biểu: ở nhà đợi má chút.",
+     "text": "Hồi tôi chín tuổi, má dặn: ở nhà đợi má chút.",
      "x": 54,
      "y": 9
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "Tôi mở đèn cổng, ngồi đợi tới sáng.",
+     "text": "Tôi mở đèn cổng, ngồi đợi tới sáng. Má không về.",
      "x": 50,
      "y": 90
     }
@@ -728,7 +743,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Mà thôi, Noel. Để tôi hát cho nghe.",
+     "text": "Thôi, Noel mà. Để tôi hát anh nghe.",
      "x": 66,
      "y": 91
     }
@@ -808,7 +823,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "…Lạc tông hết rồi.",
+     "text": "…Khuê hát lạc tông hết rồi.",
      "x": 30,
      "y": 90
     }
@@ -880,7 +895,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Xin lỗi. Suýt đụng tóc Ngân mà chưa hỏi.",
+     "text": "Xin lỗi. Tóc Khuê dính lá, tôi chưa hỏi đã đưa tay.",
      "x": 36,
      "y": 9
     }
@@ -913,7 +928,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "…Câu đó được.",
+     "text": "…Câu này thì được.",
      "x": 50,
      "y": 88
     }
@@ -983,14 +998,14 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Chuyện hồi nãy, có vậy thôi hả?",
+     "text": "Chuyện thẻ chia tay, có vậy thôi hả?",
      "x": 66,
      "y": 9
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "…Còn. Mà bữa nay vui quá, tôi không nỡ.",
+     "text": "…Còn nữa. Mà bữa nay vui quá, tôi không nỡ nói.",
      "x": 36,
      "y": 78
     },
@@ -1100,14 +1115,14 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Anh thuê tôi phải không? Tôi là Tín, tiệm Nói Hộ.",
+     "text": "Anh thuê tôi phải không? Tôi là Ngôn, tiệm Nói Hộ.",
      "x": 36,
      "y": 9
     },
     {
      "who": "quan",
      "type": "say",
-     "text": "…Phải. Hồi đó tôi có thuê anh viết thẻ chia tay.",
+     "text": "Thì… hồi đó tôi có mua gói thẻ chia tay của anh…",
      "x": 64,
      "y": 90
     }
@@ -1146,7 +1161,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Đứng ngay cổng này… Vậy gói thẻ đó là gửi cho Ngân.",
+     "text": "Anh này đứng trước cổng Khuê… Vậy mười tấm thẻ của Khuê đúng là mình viết rồi.",
      "x": 34,
      "y": 91
     }

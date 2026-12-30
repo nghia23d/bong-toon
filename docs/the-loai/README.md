@@ -4,11 +4,11 @@
 
 | Gói | Dành cho | Trạng thái |
 | --- | --- | --- |
-| `murim-han.md` | Võ hiệp / huyền huyễn kiểu manhwa Hàn, màu, cuộn dọc | Đã dùng cho Gió Ngược, đã chỉnh qua 10 chương |
-| `ngon-tinh-hien-dai.md` | Ngôn tình hiện đại kiểu manhua Trung (đô thị, tên Hán Việt), màu, cuộn dọc, 16+ | Đã dùng cho Hương Cuối |
-| `ngon-tinh-co-trang.md` | Ngôn tình cổ trang kiểu manhua Trung (phủ quan, hậu viện, nha môn), màu, cuộn dọc, 13+ | Đã dùng cho Mười Ngày Hưu Thư |
+| `murim-han.md` | Võ hiệp / huyền huyễn kiểu manhwa Hàn, màu, cuộn dọc | Đã dùng cho Ai Nhốt Gió?, đã chỉnh qua 10 chương |
+| `ngon-tinh-hien-dai.md` | Ngôn tình hiện đại kiểu manhua Trung (đô thị, tên Hán Việt), màu, cuộn dọc, 16+ | Đã dùng cho Tin Nhắn Lúc 23 Giờ 11 |
+| `ngon-tinh-co-trang.md` | Ngôn tình cổ trang kiểu manhua Trung (phủ quan, hậu viện, nha môn), màu, cuộn dọc, 13+ | Đã dùng cho Mười Ngày Cuối Làm Vợ Chàng |
 | `cung-dinh-viet.md` | Cổ trang Việt, cung đình / triều đấu (phỏng theo Huế thế kỷ 19), bảng màu sơn mài trên nét webtoon sạch, 13+ | Đã dùng cho Hổ Phải Thua |
-| `phieu-luu-bien.md` | Phiêu lưu – hành động biển, làng chài hư cấu, đêm xanh đèn cam, vẽ bằng máy Mac, 13+ | Đang dùng cho Chạy Trước Biển |
+| `phieu-luu-bien.md` | Phiêu lưu – hành động biển, làng chài hư cấu, đêm xanh đèn cam, vẽ bằng máy Mac, 13+ | Đang dùng cho Dấu Giày Dưới Đáy Biển |
 | `ngon-tinh-pho-nui.md` | Tình cảm hiện đại Việt, phố núi mùa lạnh, ấm và trong, màu, cuộn dọc, vẽ bằng Codex, 16+ | Đã dùng cho Thuê Anh Xin Lỗi Em |
 | `trinh-tham-ga-dem.md` | Trinh thám hiện đại Việt, nhà ga đêm mưa, xanh mực và đèn đồng, mỗi vụ một mánh, vẽ bằng Codex, 16+ | Đang dùng cho Ngày Mai Có Án |
 | `vo-bong-lang-nen.md` | Thiếu niên hành động, võ phép bằng cái bóng, làng cổ hư cấu, vẽ bằng máy Mac, 13+ | Đang dùng cho Kẻ Mượn Bóng |

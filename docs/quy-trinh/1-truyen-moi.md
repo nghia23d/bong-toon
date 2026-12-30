@@ -2,7 +2,7 @@
 
 Đọc khi: bắt đầu một truyện từ con số 0. Đọc `1a-nhanh-va-chuan.md` trước: bảy cửa phải qua, kèm lý do.
 
-**Mọi file của truyện mới nằm trong `truyen/<slug>/`.** Bộ file ở gốc repo là của Gió Ngược, ghi vào đó là đè mất.
+**Mọi file của truyện mới nằm trong `truyen/<slug>/`.** Bộ file ở gốc repo là của Ai Nhốt Gió?, ghi vào đó là đè mất.
 
 ## Trước khi bắt đầu, chốt 4 thứ với chủ dự án
 
@@ -13,7 +13,7 @@
 
 ## Nhân vật đẹp trước, rồi mới viết truyện (Nghĩa chốt 24/12/2026)
 
-Bản đầu của Chạy Trước Biển có cốt truyện hay mà Nghĩa không muốn đọc, vì nhân vật xấu, nhân vật chính nhìn không ra nam hay nữ. Từ nay:
+Bản đầu của Dấu Giày Dưới Đáy Biển có cốt truyện hay mà Nghĩa không muốn đọc, vì nhân vật xấu, nhân vật chính nhìn không ra nam hay nữ. Từ nay:
 
 1. Có ý tưởng một câu là lên danh sách **mọi nhân vật có tên**: vai chính, phản diện, người già, trẻ con, vai phụ. Viết ngoại hình theo mục "Thiết kế nhân vật" bên dưới.
 2. **Codex vẽ** mỗi người một tờ mẫu và một chân dung có ánh sáng, bối cảnh của truyện. Không dùng model trên máy cho tờ mẫu.
@@ -36,13 +36,13 @@ Vai phản diện cũng phải đẹp: lạnh, nguy hiểm, có sức hút. Ngư
 | 5 | Vẽ chương 1, chọn ảnh chuẩn nét | `chapters/ch01/out/`, `style/anchor-A…E.png` | Chủ dự án xem chương 1 trước khi vẽ tiếp. |
 | 6 | Vẽ các chương còn lại | Viết lời tả theo `3a-mau-prompt.md` (mục 2 làm ngay từ bước 1), rồi `3-ve-anh.md`: Codex (phần A) hoặc máy Mac (phần B) | Xem tờ tổng hợp mọi khung sau mỗi chương; khung lệch thì xóa và vẽ lại. |
 | 7 | Đưa lên web | `src/data/<slug>.json` (`draft`, `ra`: xem `4-web.md`), bìa (`ve-bia.mjs`), chân dung mọi người trong `cast` (`ve-bia.mjs`, hoặc cắt từ khung đẹp bằng `cat-chan-dung.py`), `story/da-ke.json` cho đọc thử, thêm dòng ở bảng "Truyện đang có" của `docs/README.md` và ở `README.md`; `npm run build`, `npm run deploy` | Xem `4-web.md`: chụp 390 và 1440, không tràn, không đè chữ. |
-| 8 | Chấm cuối + báo cáo | | Đạt theo bảng ngưỡng ở `5-cham-diem.md`; nhân vật và bối cảnh phải ổn mới duyệt vẽ. Chuẩn mẫu: Gió Ngược (Nghĩa đã ưng), truyện mới không được kém hơn. Cập nhật `docs/truyen/<slug>.md` và `bai-hoc.md`. |
+| 8 | Chấm cuối + báo cáo | | Đạt theo bảng ngưỡng ở `5-cham-diem.md`; nhân vật và bối cảnh phải ổn mới duyệt vẽ. Chuẩn mẫu: Ai Nhốt Gió? (Nghĩa đã ưng), truyện mới không được kém hơn. Cập nhật `docs/truyen/<slug>.md` và `bai-hoc.md`. |
 
 Điểm DỪNG xin duyệt: sau bước 1 (gửi ảnh cả dàn nhân vật kèm điểm), sau bước 2, sau chương 1 (bước 5). **Chủ dự án giao việc buổi tối / nói "làm full" / "tự quyết" thì không dừng: làm trọn gói chữ + ảnh + soát + deploy, sáng gửi báo cáo** (ghi rõ các quyết định đã tự chọn). Truyện phải mạch lạc, logic; mỗi chương có móc cuối (`2-kich-ban.md`).
 
 ## Cốt truyện phải hay (làm trước mọi thứ khác)
 
-Chủ dự án chê Gió Ngược "làng nhàng": một chuyến giao thư qua từng chặng, trở ngại nào cũng vượt được, cái giá không đủ đau, không có cú lật. Truyện mới phải **đặc biệt, ấn tượng**:
+Chủ dự án chê Ai Nhốt Gió? "làng nhàng": một chuyến giao thư qua từng chặng, trở ngại nào cũng vượt được, cái giá không đủ đau, không có cú lật. Truyện mới phải **đặc biệt, ấn tượng**:
 - **Ý tưởng một câu phải lạ**: đọc logline là muốn biết tiếp. Nếu dùng mô-típ quen (mất trí nhớ, hợp đồng hôn nhân, báo thù…) thì phải bẻ nó theo cách chưa ai làm.
 - **Plot twist khi hợp**: một cú lật làm người đọc nhìn lại mọi chương trước; manh mối gieo công bằng từ sớm. Có thể thêm một cú lật cảm xúc gần cuối.
 - **Cái giá thật**: nhân vật mất thứ quan trọng, lựa chọn nào cũng đau; phản diện có lý do riêng.

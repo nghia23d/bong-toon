@@ -1,7 +1,7 @@
 {
  "n": 1,
  "title": "Tui mới té thôi",
- "hook": "Thua ba trăm mười một trận, kỷ lục cả nước. Vậy mà có người phải lùi nửa bước vì nó.",
+ "hook": "Muốn thi Hội Đài phải xin đủ ba con dấu. Người giữ con dấu đầu tiên… bán bánh xèo.",
  "panels": [
   {
    "id": "ch01-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Dốc Té. Con dốc dốc nhất nước.",
+     "text": "Dốc Té, con dốc đứng nhất nước.",
      "x": 50,
      "y": 2
     }
@@ -61,6 +61,13 @@
      "text": "Á. Á. Á. Á.",
      "x": 50,
      "y": 8
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cù Lì — 15 tuổi, đang té.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -91,7 +98,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trận 311: Lỳ đấu với con dốc. Con dốc thắng.",
+     "text": "Sổ Võ, trận 311: Cù Lì đấu với con dốc. Con dốc thắng.",
      "x": 50,
      "y": 2
     }
@@ -132,7 +139,7 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Thua trận thứ ba trăm mười một. Kỷ lục cả nước.",
+     "text": "Vậy là thua trận thứ 311. Kỷ lục cả nước!",
      "x": 50,
      "y": 8
     },
@@ -143,7 +150,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],
@@ -174,7 +181,7 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Tui là Ghi, chép Sổ Võ. Trận nào tui thấy, mai cả nước biết.",
+     "text": "Tui là Bút Sa, viết báo Sổ Võ. Bút tui sa là gà chết!",
      "x": 50,
      "y": 8
     },
@@ -252,16 +259,16 @@
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Ghi"
+     "ten": "Bút Sa"
     },
     {
      "who": "ly",
      "type": "say",
-     "text": "Thầy cột hồi nhỏ. Để tui té ở đâu thầy biết đường kiếm.",
+     "text": "Thầy cột cho tui hồi nhỏ, để tui té ở đâu thầy cũng tìm ra.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],
@@ -333,14 +340,14 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Hà hà hà! Cú này đẹp!",
+     "text": "Hà hà hà! Cú té này đẹp!",
      "x": 50,
      "y": 8
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Thầy Lăn. Chưởng môn Phái Té. Học trò: một.",
+     "text": "Thầy Lăn Quay — chưởng môn Phái Té. Có đúng một học trò.",
      "x": 50,
      "y": 98
     }
@@ -373,7 +380,7 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Phái Té? Người ta học đánh. Ai đời đi học té?",
+     "text": "Phái Té? Người ta học đánh, ai đời đi học té?",
      "x": 50,
      "y": 8
     }
@@ -413,14 +420,14 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Đánh trúng thì vui được một bữa.",
+     "text": "Học đánh thì cả năm xài được một hai lần.",
      "x": 50,
      "y": 88
     },
     {
      "who": "lan",
      "type": "say",
-     "text": "Té đúng thì xài cả đời!",
+     "text": "Học té thì ngày nào cũng xài!",
      "x": 50,
      "y": 90
     }
@@ -453,7 +460,7 @@
     {
      "who": "lan",
      "type": "yell",
-     "text": "Bốn nhịp! Đọc!",
+     "text": "Té có bốn nhịp! Con đọc đi!",
      "x": 50,
      "y": 6,
      "off": true,
@@ -510,7 +517,7 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Con té bao nhiêu, đất nợ con bấy nhiêu. Có ngày nó trả!",
+     "text": "Mỗi lần con té là đất thiếu con một món nợ. Có ngày đất trả!",
      "x": 50,
      "y": 92,
      "off": true,
@@ -546,11 +553,11 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Bìa ghi một trăm lẻ tám thế té. Sao bên trong có một trăm lẻ bảy?",
+     "text": "Bìa sách ghi 108 thế té. Sao bên trong chỉ có 107?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Ghi"
+     "ten": "Bút Sa"
     },
     {
      "who": "ly",
@@ -559,7 +566,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],
@@ -649,7 +656,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trụ. Hai mươi tám tuổi. Mười một năm nay chưa thua, chưa té.",
+     "text": "Nghiêm Trụ — 28 tuổi. Mười một năm nay chưa thua, chưa té.",
      "x": 50,
      "y": 98
     }
@@ -682,7 +689,7 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Nhà… nhà vô địch! Đánh ai cũng bằng một ngón tay!",
+     "text": "Chết rồi, nhà vô địch đó! Búng một ngón tay là bay luôn!",
      "x": 50,
      "y": 8
     }
@@ -715,14 +722,14 @@
     {
      "who": "tru",
      "type": "say",
-     "text": "Bảy cái chuông của bảy cao thủ, ta lấy ba cái rồi.",
+     "text": "Bảy cao thủ giữ bảy cái chuông. Ta lấy được ba cái rồi.",
      "x": 50,
      "y": 8
     },
     {
      "who": "tru",
      "type": "say",
-     "text": "Cái của ông đâu?",
+     "text": "Chuông của ông đâu?",
      "x": 50,
      "y": 90
     }
@@ -755,14 +762,14 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Cho rồi.",
+     "text": "Cho người ta rồi.",
      "x": 50,
      "y": 8
     },
     {
      "who": "tru",
      "type": "say",
-     "text": "Cho ai?",
+     "text": "Quên thật không?",
      "x": 50,
      "y": 88,
      "off": true,
@@ -771,7 +778,7 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Già rồi, quên.",
+     "text": "Cho ai thì quên rồi.",
      "x": 50,
      "y": 20
     }
@@ -804,14 +811,14 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Người giữ mà phục ai thì chuông tự kêu.",
+     "text": "Chuông đó lắc không kêu. Chủ nó phục ai, nó mới tự kêu.",
      "x": 50,
      "y": 8
     },
     {
      "who": "ghi",
      "type": "say",
-     "text": "Ảnh đánh thắng, lấy chuông về. Mà chưa cái nào kêu.",
+     "text": "Anh Trụ đánh thắng rồi lấy chuông về, mà chưa cái nào kêu.",
      "x": 50,
      "y": 90
     }
@@ -844,7 +851,7 @@
     {
      "who": "tru",
      "type": "say",
-     "text": "Vậy ông theo ta. Tới khi nhớ ra.",
+     "text": "Vậy ông về nhà ta. Khi nào nhớ ra mới được đi.",
      "x": 50,
      "y": 8
     }
@@ -1018,7 +1025,7 @@
     {
      "who": "ly",
      "type": "say",
-     "text": "Dạ. Rồi, hồi nãy nói tới đâu rồi?",
+     "text": "Dạ. Rồi, hồi nãy mình nói tới đâu?",
      "x": 50,
      "y": 90
     }
@@ -1059,7 +1066,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lần thứ tư.",
+     "text": "Lần té thứ tư.",
      "x": 50,
      "y": 2
     }
@@ -1100,14 +1107,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lần thứ tám. Văng tuốt vô bụi gai.",
+     "text": "Lần thứ tám. Văng vào bụi gai.",
      "x": 50,
      "y": 2
     },
     {
      "who": "ly",
      "type": "say",
-     "text": "Trời ơi, gai không. Chờ tui nhổ chút.",
+     "text": "Trời ơi, toàn là gai. Chờ tui nhổ chút.",
      "x": 50,
      "y": 90
     }
@@ -1255,7 +1262,7 @@
     {
      "who": "tru",
      "type": "say",
-     "text": "Kêu leng keng hoài. Cái ở cổ chân mày là đồ chơi. Chuông thiệt lắc không kêu.",
+     "text": "Leng keng là có viên bi bên trong, đồ chơi thôi. Chuông thật không có bi.",
      "x": 50,
      "y": 8
     }
@@ -1281,7 +1288,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trụ nhìn cuộn chiếu trên lưng Lỳ, lâu hơn nhìn người.",
+     "text": "Trụ nhìn mãi cuộn chiếu trên lưng Cù Lì.",
      "x": 50,
      "y": 2
     }
@@ -1321,7 +1328,7 @@
     {
      "who": "tru",
      "type": "say",
-     "text": "Đừng.",
+     "text": "Đừng nhắc.",
      "x": 50,
      "y": 90,
      "off": true,
@@ -1356,7 +1363,7 @@
     {
      "who": "lan",
      "type": "say",
-     "text": "Thầy đi trả nợ. Trả xong thầy về.",
+     "text": "Thầy đi trả một món nợ cũ. Trả xong thầy về.",
      "x": 50,
      "y": 8
     },
@@ -1422,18 +1429,18 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Ba mươi ngày nữa đấu Hội Đài. Ai hạ được Trụ thì được đòi ảnh một chuyện.",
+     "text": "Ba mươi ngày nữa là thi võ Hội Đài. Thắng anh Trụ thì đòi gì cũng được.",
      "x": 50,
      "y": 8
     },
     {
      "who": "ly",
      "type": "say",
-     "text": "Vậy tui xin lại thầy.",
+     "text": "Vậy tui đòi lại thầy.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],
@@ -1464,18 +1471,18 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Mỗi lần té tính một trận. Ông thua ba trăm hai mươi ba trận rồi đó.",
+     "text": "Hồi nãy ông té mười hai lần, tui tính mười hai trận. Thua 323 trận rồi đó!",
      "x": 50,
      "y": 8
     },
     {
      "who": "ly",
      "type": "say",
-     "text": "Ừ. Mà thầy thì tui có một ông.",
+     "text": "Thua bao nhiêu cũng được. Thầy thì tui có một ông thôi.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Lỳ"
+     "ten": "Cù Lì"
     }
    ],
    "sfx": [],
@@ -1506,11 +1513,11 @@
     {
      "who": "ghi",
      "type": "say",
-     "text": "Khoan, kỷ lục của tui! Chờ tui ghi xong trận này đã!",
+     "text": "Khoan! Ông đi rồi thì ai thua cho tui chép? Chờ với!",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Ghi"
+     "ten": "Bút Sa"
     }
    ],
    "sfx": [],
@@ -1541,7 +1548,7 @@
     {
      "who": "ghi",
      "type": "inner",
-     "text": "Lần thứ mười hai…",
+     "text": "Lần té thứ mười hai…",
      "x": 50,
      "y": 8
     }

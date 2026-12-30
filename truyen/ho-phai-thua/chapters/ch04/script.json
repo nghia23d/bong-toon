@@ -1,7 +1,7 @@
 {
   "n": 4,
-  "title": "Chuỗi trầm",
-  "hook": "Hạt độc được tìm thấy ngay cửa chuồng hổ.",
+  "title": "Vua tới lúc nửa đêm",
+  "hook": "Muốn Bờm tin mình, Quyên phải cứu sống con voi của anh.",
   "panels": [
     {
       "id": "ch04-p01",
@@ -21,7 +21,15 @@
       "action_en": "CAM drops from the high wall into the dark elephant yard; the hooded figure is already gone, only the fodder pile and the sleeping shed",
       "background_en": "the royal elephant yard at night: a huge open shed on thick ironwood posts, piles of fodder grass and sugarcane, a muddy pool reflecting the moon, one hanging paper lantern",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Quyên nhảy xuống chuồng voi. Kẻ rải hạt đã chạy mất.",
+          "x": 50.0,
+          "y": 2.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -87,7 +95,7 @@
         {
           "who": "thua",
           "type": "shout",
-          "text": "Cô làm chi trong chuồng Bạch?",
+          "text": "Cô làm chi trong chuồng con Ngà?",
           "x": 32,
           "y": 8,
           "than": 40
@@ -127,7 +135,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Nó chảy dãi, run cả người! Cô cho nó ăn cái chi?",
+          "text": "Nó chảy dãi, run cả người! Cô cho nó ăn cái gì?",
           "x": 42,
           "y": 14
         }
@@ -205,14 +213,14 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Có người rải hạt. Tôi xuống để…",
+          "text": "Có kẻ bỏ hạt độc vào cỏ! Chắc hắn bỏ mấy đêm nay rồi!",
           "x": 18,
           "y": 30
         },
         {
           "who": "thua",
           "type": "shout",
-          "text": "Cô hại nó để Mun thắng! Ra khỏi đây!",
+          "text": "Cô hại nó để hổ thắng! Ra khỏi đây!",
           "x": 60,
           "y": 64
         }
@@ -238,7 +246,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Cùng đêm đó, có kẻ nấp sau cửa chuồng Mun, thả xuống mấy hạt y hệt.",
+          "text": "Cùng lúc đó, có kẻ thả mấy hạt y hệt trước cửa chuồng Hổ Phách.",
           "x": 50,
           "y": 2
         }
@@ -284,7 +292,7 @@
         {
           "who": "caidoi",
           "type": "say",
-          "text": "Đêm qua mi trèo sang chuồng voi! Lính thấy hết.",
+          "text": "Đêm qua mày trèo sang chuồng voi! Lính thấy hết rồi!",
           "x": 34,
           "y": 16,
           "than": 38
@@ -330,14 +338,14 @@
         {
           "who": "loc",
           "type": "say",
-          "text": "Buông ra. Hoàng thượng cần con bé này.",
+          "text": "Buông ra. Nhốt nó thì ai cho hổ ăn? Ngươi à?",
           "x": 72,
           "y": 9
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Thái giám Lộc — người hầu của vua",
+          "text": "Thái giám Tỵ — người đưa mật lệnh hôm trước",
           "x": 50,
           "y": 98
         }
@@ -376,14 +384,14 @@
         {
           "who": "loc",
           "type": "say",
-          "text": "Canh hai đêm nay. Đừng ngủ.",
+          "text": "Ngoan, đêm nay đừng ngủ. Có người muốn gặp ngươi.",
           "x": 34,
           "y": 8
         },
         {
           "who": "cam",
           "type": "inner",
-          "text": "Chuỗi hạt đen... Kẻ rải độc cũng đeo một chuỗi.",
+          "text": "Chuỗi đen có tua vàng... Kẻ bỏ độc đêm qua cũng đeo y như vậy!",
           "x": 66,
           "y": 90
         }
@@ -422,7 +430,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Canh hai.",
+          "text": "Khuya hôm đó.",
           "x": 50,
           "y": 2
         }
@@ -501,14 +509,14 @@
         {
           "who": "vua",
           "type": "say",
-          "text": "Dữ thật. Tốt.",
+          "text": "Dữ thật. Trẫm thích.",
           "x": 31,
           "y": 16
         },
         {
           "who": "cam",
           "type": "inner",
-          "text": "Vua cũng cầm chuỗi hạt. Trong cung ai cũng có, biết nghi ai?",
+          "text": "Thái giám của vua mà lại bỏ độc voi sao? Hay ta nhìn lầm?",
           "x": 62,
           "y": 90
         }
@@ -555,7 +563,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Bẩm, nó ghét mùi trầm.",
+          "text": "Tâu Hoàng thượng, chắc nó ghét mùi gỗ trầm trên chuỗi hạt.",
           "x": 74,
           "y": 90
         }
@@ -600,7 +608,7 @@
         {
           "who": "vua",
           "type": "say",
-          "text": "Mùi trầm thì trẫm đâu bỏ được.",
+          "text": "Vậy thì khó. Chuỗi này trẫm không rời tay bao giờ.",
           "x": 34,
           "y": 88
         }
@@ -664,14 +672,14 @@
         {
           "who": "vua",
           "type": "say",
-          "text": "Cha ngươi chết oan. Dao của ông ấy nằm trong nhà Phụ chính, ai hại thì rõ rồi.",
+          "text": "Cha ngươi chết oan. Con dao nằm trong nhà ai, ngươi biết rồi đấy.",
           "x": 45,
           "y": 9
         },
         {
           "who": "cam",
           "type": "say",
-          "text": "Nô tì biết. Chính ông ta ký án.",
+          "text": "Nhà Tể tướng. Chính ông ta ký án.",
           "x": 76,
           "y": 88
         }
@@ -704,7 +712,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Sao Hoàng thượng nói với nô tì chuyện này?",
+          "text": "Sao Hoàng thượng muốn hổ thắng?",
           "x": 50,
           "y": 86
         }
@@ -737,7 +745,7 @@
         {
           "who": "vua",
           "type": "say",
-          "text": "Phụ chính ôm ấn không trả trẫm. Hổ thắng là ý trời, ông ta hết cãi.",
+          "text": "Vì Tể tướng đang nắm quyền của trẫm. Hổ thắng, trẫm mới đòi lại được.",
           "x": 50,
           "y": 57
         }
@@ -776,7 +784,7 @@
         {
           "who": "vua",
           "type": "say",
-          "text": "Lệnh bài này cho ngươi đi lại ban đêm.",
+          "text": "Cầm lệnh bài này, ban đêm lính không dám cản ngươi.",
           "x": 36,
           "y": 8,
           "than": 58
@@ -810,7 +818,7 @@
         {
           "who": "cam",
           "type": "say",
-          "text": "Bẩm, voi trắng trúng độc. Xin cho thầy thuốc tới cứu.",
+          "text": "Tâu Hoàng thượng, voi trắng bị bỏ độc. Xin cho thầy thuốc tới cứu.",
           "x": 46,
           "y": 11
         }
@@ -843,14 +851,14 @@
         {
           "who": "vua",
           "type": "say",
-          "text": "Trẫm cho thầy thuốc tới thì Phụ chính sinh nghi.",
+          "text": "Trẫm mà cho người tới cứu, Tể tướng sẽ sinh nghi.",
           "x": 60,
           "y": 55
         },
         {
           "who": "vua",
           "type": "say",
-          "text": "Voi là của phe ông ta. Cứ để ông ta lo.",
+          "text": "Con voi là phe ông ta. Cứ để ông ta lo.",
           "x": 64,
           "y": 90
         }
@@ -883,7 +891,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Mun chưa bao giờ gầm dữ như vậy. Chỉ vì mùi trầm thôi sao?",
+          "text": "Hổ Phách chưa bao giờ gầm dữ như vậy. Chỉ tại mùi trầm thôi sao?",
           "x": 50,
           "y": 98
         }
@@ -936,7 +944,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Vua đi khuất. Cẩm thấy có bóng người bên chòi của mình.",
+          "text": "Vua đi rồi. Quyên thấy có bóng người bên chòi của mình.",
           "x": 50,
           "y": 98
         }
@@ -975,7 +983,7 @@
         {
           "who": "thua",
           "type": "say",
-          "text": "Cũng hạt này, nằm ngay cửa chuồng hổ của cô. Còn chối nữa không?",
+          "text": "Hạt độc này nằm ngay cửa chuồng hổ của cô. Cô còn chối nữa không?",
           "x": 26,
           "y": 14,
           "than": 36

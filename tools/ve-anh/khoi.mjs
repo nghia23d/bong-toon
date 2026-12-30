@@ -1,5 +1,5 @@
 // Khối dùng chung cho mọi script vẽ: chọn truyện, gói thể loại, dữ liệu thế giới và nhân vật.
-// Truyện chọn bằng biến môi trường TRUYEN=<slug> (dữ liệu ở truyen/<slug>/); không đặt thì là truyện ở gốc repo (Gió Ngược).
+// Truyện chọn bằng biến môi trường TRUYEN=<slug> (dữ liệu ở truyen/<slug>/); không đặt thì là truyện ở gốc repo (Ai Nhốt Gió?).
 // Gói thể loại (STYLE/MOOD/AVOID) ở tools/ve-anh/goi/<goi>.mjs, tên gói lấy từ <R>/truyen.json → goi.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 const T = process.env.TRUYEN;

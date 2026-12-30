@@ -1,7 +1,7 @@
 {
  "n": 5,
  "title": "Con Đò",
- "hook": "Sáng ra, cả phố không còn một tiếng động.",
+ "hook": "Sáng hôm sau, cả phố không ai nghe thấy gì nữa.",
  "panels": [
   {
    "id": "ch05-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sông Cò rộng ba chục sải tay. Đêm nay chèo hoài không tới bờ.",
+     "text": "Con sông trước phố, mọi hôm chèo năm phút là qua. Đêm nay chèo hoài không tới bờ.",
      "x": 50,
      "y": 2
     }
@@ -50,7 +50,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Tui đi có chút xíu qua mua nước mắm thôi mà...",
+     "text": "Tui chỉ qua sông mua chai nước mắm thôi mà...",
      "x": 50,
      "y": 8
     }
@@ -83,7 +83,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Hai tiếng rồi. Cây dừa đó đi ngang lần thứ ba.",
+     "text": "Hai tiếng rồi. Khúc cây trôi đó mình đi ngang tới ba lần.",
      "x": 50,
      "y": 8
     }
@@ -107,9 +107,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Cô Nhàn — chèo đò",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "suong",
      "type": "say",
-     "text": "Ngồi yên. Khách bên kia chưa kêu đò.",
+     "text": "Ngồi yên đi con. Bên kia chưa có ai kêu đò.",
      "x": 50,
      "y": 8
     }
@@ -135,7 +142,7 @@
     {
      "who": "co",
      "type": "say",
-     "text": "Con Đò. Bả càng chờ, sông càng rộng.",
+     "text": "Con Đò làm đó! Cô Nhàn còn chờ thì sông còn rộng, khỏi về luôn!",
      "x": 50,
      "y": 8
     }
@@ -168,18 +175,18 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Cô Sương chờ ai vậy?",
+     "text": "Cô Nhàn chờ ai vậy?",
      "x": 50,
      "y": 8
     },
     {
      "who": "vang",
      "type": "say",
-     "text": "Con trai. Đi mười năm, nói mai mốt về.",
+     "text": "Chờ con trai. Đi mười năm rồi, chưa thấy về lần nào.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Vang"
+     "ten": "Chòe"
     }
    ],
    "sfx": [],
@@ -203,7 +210,7 @@
     {
      "who": "suong",
      "type": "say",
-     "text": "Nó kêu một tiếng là cô qua rước liền.",
+     "text": "Con cô kêu một tiếng là cô qua rước liền.",
      "x": 50,
      "y": 8
     }
@@ -262,7 +269,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trật. Mà còn dở nữa.",
+     "text": "Vừa trật, vừa dở.",
      "x": 50,
      "y": 2
     }
@@ -303,18 +310,18 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Ủa? Chừng nào mình ____ tới nhà... Ê! ____ đâu rồi?",
+     "text": "Khuya rồi, chừng nào mình mới ____ nhà đây?",
      "x": 50,
      "y": 8
     },
     {
      "who": "ho",
      "type": "say",
-     "text": "Chữ “về” đó! Vừa lòng ông chưa?",
+     "text": "Mất chữ “về” rồi đó! Vừa lòng Chích Chòe chưa?",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Hò"
+     "ten": "Sơn Ca"
     }
    ],
    "sfx": [],
@@ -334,7 +341,15 @@
    "action_en": "no humans, scenery, very wide shot, night, fog. The river becomes even wider like a sea, the small boat with a lantern is only a dot.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Sông rộng ra như biển.",
+     "x": 50.0,
+     "y": 2.0
+    }
+   ],
    "sfx": [
     {
      "text": "Ù...",
@@ -371,7 +386,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Dưới chỗ ngồi của cổ có cái hộp thiếc. Cổ sờ nó hoài.",
+     "text": "Dưới chỗ cô Nhàn có cái hộp thiếc. Cô sờ nó bảy lần rồi.",
      "x": 50,
      "y": 8
     }
@@ -397,11 +412,11 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Thư của ảnh hả cô? Sao còn dán kín vậy?",
+     "text": "Thư của con trai cô hả? Sao còn dán kín vậy cô?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Hò"
+     "ten": "Sơn Ca"
     }
    ],
    "sfx": [],
@@ -425,14 +440,14 @@
     {
      "who": "suong",
      "type": "say",
-     "text": "Cô không biết chữ.",
+     "text": "Ờ... tại cô bận chèo đò mà.",
      "x": 50,
      "y": 8
     },
     {
      "who": "suong",
      "type": "say",
-     "text": "Mà nhờ người ta đọc... lỡ nó viết là không về nữa thì sao?",
+     "text": "Với lại cô không biết chữ. Nhờ người ta đọc thì... cô ngại.",
      "x": 50,
      "y": 90
     }
@@ -465,7 +480,7 @@
     {
      "who": "ho",
      "type": "inner",
-     "text": "Bà mình cũng không biết chữ.",
+     "text": "Tay cô run dữ vậy. Chắc cô muốn biết trong thư viết gì lắm.",
      "x": 50,
      "y": 8
     }
@@ -498,14 +513,14 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "“Má. Con có về hai lần.”",
+     "text": "Để con đọc cho cô nghe nha. “Má ơi, con về hai lần rồi...”",
      "x": 50,
      "y": 8
     },
     {
      "who": "ho",
      "type": "say",
-     "text": "“Con đứng bên kia sông. Con không dám kêu đò.”",
+     "text": "“Con đứng bên kia sông mà không dám kêu đò.”",
      "x": 50,
      "y": 90
     }
@@ -531,7 +546,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "“Con thua hết rồi, mắc cỡ lắm. Ra Giêng, đêm nào con cũng đứng bến kia.”",
+     "text": "“Con làm ăn thua lỗ, mắc cỡ lắm. Tết này, đêm nào con cũng ra bến chờ.”",
      "x": 50,
      "y": 2
     }
@@ -557,7 +572,7 @@
     {
      "who": "suong",
      "type": "say",
-     "text": "Trời đất. Nó đứng đó... mà tôi ngồi đây chờ nó kêu.",
+     "text": "Trời đất! Nó đứng bên đó... mà tui ngồi đây chờ nó kêu!",
      "x": 50,
      "y": 8
     }
@@ -590,7 +605,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "♪ Thư con dán kín, má lo, bến kia con cũng chờ đò, không kêu...",
+     "text": "♪ Má không dám mở thư con, sợ trong thư nói chẳng còn về đâu...",
      "x": 50,
      "y": 8
     }
@@ -668,7 +683,7 @@
     {
      "who": "con",
      "type": "say",
-     "text": "Đò ơi! Má ơi! Con về lần này là lần thứ ba!",
+     "text": "Má ơi! Con về rồi! Nghe má kêu, con mới dám lên tiếng!",
      "x": 50,
      "y": 8
     }
@@ -720,7 +735,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sông Cò rộng đúng ba chục sải tay.",
+     "text": "Sáng ra, sông lại hẹp như cũ, chèo năm phút là qua.",
      "x": 50,
      "y": 2
     }
@@ -753,18 +768,18 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Bà cũng có hộp thư nào không ta?",
+     "text": "Bữa trước Chích Chòe kể dở chuyện tiếng mõ. Kể nốt nghe coi!",
      "x": 50,
      "y": 8
     },
     {
      "who": "vang",
      "type": "say",
-     "text": "Bà Sáu thì nói bằng mõ. Chắc khó đọc hơn.",
+     "text": "Chuyện đó hả? Chắc tui nghe lộn thôi. Đêm đó tui sốt cao lắm.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Vang"
+     "ten": "Chòe"
     }
    ],
    "sfx": [],
@@ -791,7 +806,15 @@
    "action_en": "1boy, solo, close-up, dawn, soft light, detailed background. The boy: {vang.nua}, smiling as always, but behind him one small round white cotton ball spirit with two black dot eyes floats over his shoulder.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Không ai để ý có cục bông ló ra sau vai Chích Chòe.",
+     "x": 50.0,
+     "y": 98.0
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,

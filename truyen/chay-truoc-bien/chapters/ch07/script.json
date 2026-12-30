@@ -1,7 +1,7 @@
 {
  "n": 7,
  "title": "Năm mét",
- "hook": "Đêm nào em cũng chạy ra tìm anh. Đêm nào anh cũng chạy về tìm em.",
+ "hook": "Hai đêm nữa bánh xe gãy. Trên đảo, ai sẽ tin lời Yến?",
  "panels": [
   {
    "id": "ch07-p01",
@@ -25,14 +25,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn 2 đêm tới Hội Cạn. Nước lên lúc 3 giờ 55.",
+     "text": "Còn 2 đêm tới Hội Cạn.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Hến kẹt trong hang dưới biển, với những người cả đảo tưởng đã chết.",
+     "text": "Yến kẹt trong hang dưới biển, giữa những người cả đảo tưởng đã chết.",
      "x": 50,
      "y": 98
     }
@@ -71,16 +71,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Vách hang khắc tên những người chết vì đẩy bánh xe.",
+     "text": "Trên vách hang khắc tên những người đã chết vì đẩy bánh xe.",
      "x": 50,
      "y": 2
     },
     {
-     "who": "",
-     "type": "narr",
-     "text": "Tên trên cùng là Sáng, con trai ông Đèn.",
-     "x": 50,
-     "y": 98
+     "who": "hen",
+     "type": "say",
+     "text": "Anh Sáng con ông Đèn?! Cả đảo nói anh đi ghe xa rồi chìm mà!",
+     "x": 42.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -102,11 +102,12 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Mười hai năm trước, cả đảo đánh bắt riết, biển hết cá. Nhà nào cũng đói.",
-     "x": 50,
-     "y": 2
+     "who": "nham",
+     "type": "say",
+     "text": "Nghe tôi đếm. Một: mười hai năm trước biển hết cá, cả đảo sắp chết đói.",
+     "x": 50.0,
+     "y": 8.0,
+     "off": true
     }
    ],
    "sfx": [],
@@ -135,25 +136,20 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Ông Đèn — giữ tháp, nuôi Hến",
-     "x": 50,
-     "y": 2
+     "who": "nham",
+     "type": "say",
+     "text": "Hai: ông Đèn tìm ra Cửa đá này. Cửa mở thì biển cạn, có đồ ăn.",
+     "x": 50.0,
+     "y": 7.0,
+     "off": true
     },
     {
-     "who": "",
-     "type": "narr",
-     "text": "Một đêm nước ròng, ông nghe đá rít, lần ra Cửa đá dưới đáy biển.",
-     "x": 50,
-     "y": 13
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Cửa mở thì biển rút, cả đảo xuống kiếm ăn.",
-     "x": 50,
-     "y": 98
+     "who": "hen",
+     "type": "say",
+     "text": "Vậy là ông cứu cả đảo mà!",
+     "x": 72.0,
+     "y": 88.0,
+     "off": true
     }
    ],
    "sfx": [],
@@ -177,16 +173,17 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng — con trai ông Đèn, xung phong trước nhất",
+     "text": "Anh Sáng — con trai ông Đèn, xung phong đầu tiên",
      "x": 50,
      "y": 2
     },
     {
-     "who": "",
-     "type": "narr",
-     "text": "Phải có người đẩy bánh xe, Cửa mới mở. 24 người xuống, sợ nhà níu, nói là đi ghe xa.",
-     "x": 50,
-     "y": 98
+     "who": "nham",
+     "type": "say",
+     "text": "Ba: phải có người đẩy bánh xe. 24 người đi, nói dối nhà là đi ghe xa.",
+     "x": 50.0,
+     "y": 88.0,
+     "off": true
     }
    ],
    "sfx": [],
@@ -215,18 +212,19 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Đẩy được tám năm, họ kiệt sức chết gần hết. Ông cần người thay.",
-     "x": 50,
-     "y": 2
-    },
-    {
      "who": "den",
      "type": "say",
      "text": "Có ai chịu đi giữ biển không?",
      "x": 52,
      "y": 92
+    },
+    {
+     "who": "nham",
+     "type": "say",
+     "text": "Tám năm sau, 24 người còn có hai. Ông phải lên đảo xin người thay.",
+     "x": 50.0,
+     "y": 6.0,
+     "off": true
     }
    ],
    "sfx": [],
@@ -263,23 +261,31 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nhâm — lớp đầu xuống đẩy, giờ còn mình anh",
+     "text": "Thạch — chồng của Kình, một trong hai người còn lại",
      "x": 50,
      "y": 2
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Kình kể, lần đó không ai giơ tay.",
+     "text": "Vợ tôi kể, hôm đó không ai giơ tay.",
      "x": 40,
      "y": 13
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Mà cũng không ai hỏi: “Giữ biển là làm gì?”",
-     "x": 50,
-     "y": 92
+     "text": "Mà cũng không ai hỏi: giữ biển là làm gì?",
+     "x": 42.0,
+     "y": 83.0
+    },
+    {
+     "who": "hen",
+     "type": "say",
+     "text": "Hôm đó tôi cũng có mặt. Tôi cũng không hỏi.",
+     "x": 66.0,
+     "y": 94.0,
+     "off": true
     }
    ],
    "sfx": [],
@@ -316,21 +322,21 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Từ đó ông Đèn tự chọn người đem xuống, rồi nói với đảo là nước cuốn.",
+     "text": "Từ đó ông tự chọn người. Chọn xong, ông nói với đảo là nước cuốn.",
      "x": 72,
      "y": 5
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Hèn chi ổng chỉ chỗ cho chú Bảy… Rồi ai chở xuống?",
+     "text": "Không phải! Ông Đèn nuôi tôi mà! Ngày nào ông cũng nấu cháo cho tôi!",
      "x": 26,
      "y": 14
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Kình, vợ tôi. Bả vớt thằng Khơi rồi chở xuống luôn. Thiếu người đẩy, bả sợ tôi kiệt sức.",
+     "text": "Chú Hậu cũng bị ông gài đó. Kình chở chú xuống đẩy phụ tôi.",
      "x": 60,
      "y": 90
     }
@@ -369,21 +375,21 @@
     {
      "who": "utluom",
      "type": "say",
-     "text": "Cô Kình nói xạo là chị chết rồi. Mấy bữa sau em mới dám nói thiệt với anh Khơi.",
+     "text": "Cô Kình gạt anh Phong là chị chết rồi. Nhờ em xuống kể, anh mới biết chị còn sống!",
      "x": 70,
      "y": 5
     },
     {
      "who": "utluom",
      "type": "say",
-     "text": "Từ đó đêm nào ảnh cũng chạy về, để thư dưới cây đèn nhà chị mà.",
+     "text": "Vậy là đêm nào anh cũng chạy về, để thư dưới cây đèn nhà chị.",
      "x": 68,
      "y": 14
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Thư nào, Lượm? Chị có thấy đâu.",
+     "text": "Thư nào? Chị có thấy lá thư nào đâu.",
      "x": 26,
      "y": 23
     }
@@ -416,14 +422,14 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Hồi đó anh không về… là vì tưởng em chết rồi sao?",
+     "text": "Ba năm anh không về… là vì tưởng em chết rồi.",
      "x": 50,
      "y": 6
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Chắc ông Đèn lấy thư rồi! Thổi tù và xong là ổng ghé nhà, mình còn đang chạy về.",
+     "text": "Ngày nào ông Đèn cũng qua nhà trước khi mình về. Ông lấy hết thư rồi!",
      "x": 50,
      "y": 92
     }
@@ -462,21 +468,21 @@
     {
      "who": "hen",
      "type": "say",
-     "text": "Sao mọi người không trốn về luôn?",
+     "text": "Vậy sao mọi người không bỏ hết mà về?!",
      "x": 72,
      "y": 5
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Ban ngày nước ngập, hết đường về. Đêm thì phải đẩy, buông ra là bà con ngoài bãi chết hết.",
+     "text": "Ban ngày nước ngập. Còn ban đêm, buông tay là bà con trên bãi chết hết.",
      "x": 30,
      "y": 14
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Khơi lén về thì tụi tôi đẩy bù. Kình đem gạo tới, biết mà làm ngơ, miễn đừng lộ.",
+     "text": "Chỉ có thằng Phong đủ sức chạy đi chạy về. Nó chịu quay lại, Kình mới xoá dấu giùm.",
      "x": 40,
      "y": 92
     }
@@ -515,21 +521,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Dưới vực không thấy trời, nghe tù và mới đẩy, trụ hết nổi mới buông. Sai giờ, Cửa đứng im.",
+     "text": "Đêm xuống, thuỷ triều hạ, bánh xe ló khỏi nước. Nghe tù và là họ ra đẩy.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "say",
-     "text": "Sao cứ nhịp thứ ba là nghe yếu xìu vậy anh Nhâm?",
+     "text": "Sao cứ tới nhịp thứ ba là yếu xìu vậy anh Thạch?",
      "x": 30,
      "y": 11
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Nhịp ba là tới chân trái tôi. Cụt một ngón nên đạp không nổi.",
+     "text": "Cả đám bước theo tôi. Nhịp ba trúng bàn chân cụt ngón của tôi.",
      "x": 70,
      "y": 19
     }
@@ -629,7 +635,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hến gọi khẽ: “Bác Nhơn?”",
+     "text": "Yến gọi nhỏ: “Bác Nhơn?”",
      "x": 50,
      "y": 94
     }
@@ -687,7 +693,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bác Nhơn kiệt sức mà mất. Hến phải đẩy luôn phần bác.",
+     "text": "Bác Nhơn kiệt sức, mất rồi. Yến phải đẩy luôn phần của bác.",
      "x": 50,
      "y": 2
     },
@@ -753,14 +759,14 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Bánh xe nứt cả tuần nay, mỗi đêm toạc thêm, nên nước lên sớm dần. Tới Hội là gãy!",
+     "text": "Bánh xe mỗi đêm nứt thêm, nên nước lên sớm dần. Hai đêm nữa là gãy!",
      "x": 38,
      "y": 6
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm Hội, cả đảo ba trăm bốn mươi người sẽ ở dưới đáy biển.",
+     "text": "Hai đêm nữa là Hội Cạn. Ba trăm bốn mươi người sẽ ở dưới đáy biển.",
      "x": 50,
      "y": 94
     }
@@ -793,21 +799,21 @@
     {
      "who": "nham",
      "type": "say",
-     "text": "Cô chạy nhanh nhất đảo. Về báo mọi người đừng xuống biển!",
+     "text": "Tôi bảo đêm Hội nghỉ đẩy. Mà trong hang ai cũng sợ vợ con trên đảo đói.",
      "x": 42,
      "y": 5
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Kình chỉ đem gạo tới miệng vực, chưa biết chuyện nứt. Bả biết là lôi tôi lên, rồi ai đẩy?",
+     "text": "Kình chưa biết bánh xe nứt. Biết là cô ấy lôi tôi lên, rồi ai đẩy?",
      "x": 50,
      "y": 15
     },
     {
      "who": "nham",
      "type": "say",
-     "text": "Tụi tôi mà nghỉ là cả đảo đói. Nghỉ hay đẩy tiếp, để bà con quyết.",
+     "text": "Cô chạy nhanh nhất đảo. Về báo mọi người đừng xuống biển!",
      "x": 52,
      "y": 93
     }
@@ -852,7 +858,7 @@
     {
      "who": "utluom",
      "type": "say",
-     "text": "Phần chị để tụi em chia nhau! Chạy đi!",
+     "text": "Phần của chị để tụi em đẩy! Chị chạy đi!",
      "x": 32,
      "y": 6
     },
@@ -892,7 +898,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lên tới miệng vực, Hến núp vội: có chiếc xuồng vừa ghé vô.",
+     "text": "Vừa lên khỏi vực, Yến vội núp: có chiếc xuồng đang ghé vào.",
      "x": 50,
      "y": 2
     }
@@ -926,14 +932,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Người trên xuồng gác chân lên mạn. Hai đế giày chĩa thẳng về phía Hến.",
+     "text": "Người trên xuồng gác chân lên mạn, đế giày chĩa về phía Yến.",
      "x": 50,
      "y": 2
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Chữ X mình vá… Giày anh Khơi!",
+     "text": "Chữ X mình vá… Giày anh Phong!",
      "x": 26,
      "y": 13,
      "off": true
@@ -973,7 +979,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ba năm đi tìm anh.",
+     "text": "Ba năm đi tìm. Giờ anh ở ngay kia.",
      "x": 50,
      "y": 98
     }
@@ -1012,14 +1018,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng nay Khơi đòi đi kiếm Hến, bị ông Đèn nhốt tới tối. Giờ mới đi xuồng ra vực.",
+     "text": "Hồi sáng anh Phong đòi đi tìm em, bị ông Đèn nhốt. Giờ Kình mới chở anh ra.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Anh thả chân xuống bùn. Chỉ cách Hến năm mét.",
+     "text": "Anh bước xuống bùn, chỉ cách Yến năm mét.",
      "x": 50,
      "y": 98
     }
@@ -1052,14 +1058,14 @@
     {
      "who": "hen",
      "type": "inner",
-     "text": "Muốn kêu quá. Mà thấy mình ở đây, anh đâu chịu để mình chạy về một mình.",
+     "text": "Muốn gọi quá! Mà gặp được em rồi, anh đâu chịu xuống đó đẩy nữa.",
      "x": 44,
      "y": 6
     },
     {
      "who": "hen",
      "type": "inner",
-     "text": "Bác Nhơn mất rồi. Thiếu thêm anh là nước ập xuống, chết cả hang.",
+     "text": "Dưới kia đang thiếu người đẩy. Thiếu thêm anh là chết cả hang.",
      "x": 50,
      "y": 92
     }
@@ -1092,9 +1098,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khơi đi về phía miệng vực. Hến cắn răng, không dám khóc ra tiếng.",
+     "text": "Anh Phong đi về phía miệng vực. Yến cắn răng, không dám khóc ra tiếng.",
      "x": 50,
      "y": 89
+    },
+    {
+     "who": "hen",
+     "type": "inner",
+     "text": "Đêm nào anh cũng chạy về tìm em. Đêm nào em cũng chạy ra tìm anh.",
+     "x": 28.0,
+     "y": 8.0
     }
    ],
    "sfx": [],
@@ -1125,7 +1138,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bánh xe nứt, nước phụt lên quanh miệng vực. Hến chạy thẳng về đảo.",
+     "text": "Bánh xe nứt làm nước phun lên quanh vực. Yến chạy thẳng về đảo.",
      "x": 50,
      "y": 2
     }
@@ -1180,7 +1193,7 @@
     {
      "who": "khoi",
      "type": "inner",
-     "text": "Dấu giày nhỏ xíu, mới tinh… Hến hả em?",
+     "text": "Dấu giày nhỏ xíu, mới tinh… Yến hả em?",
      "x": 34,
      "y": 92
     }
@@ -1219,14 +1232,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chú Bảy — lên miệng vực gọi Khơi xuống đẩy",
+     "text": "Chú Hậu — hàng xóm của Yến, lên gọi anh Phong xuống đẩy",
      "x": 50,
      "y": 2
     },
     {
      "who": "bay",
      "type": "say",
-     "text": "Khơi! Hến nó xuống tận đây tìm con đó.",
+     "text": "Phong! Con Yến xuống tận đây tìm con đó.",
      "x": 30,
      "y": 13
     },
@@ -1266,14 +1279,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Dưới vực, Nhâm kêu vọng lên.",
+     "text": "Dưới vực, Thạch kêu vọng lên.",
      "x": 50,
      "y": 2
     },
     {
      "who": "nham",
      "type": "yell",
-     "text": "KHƠI ƠI!!! THIẾU NGƯỜI ĐẨY!!!",
+     "text": "PHONG ƠI!!! THIẾU NGƯỜI ĐẨY!!!",
      "x": 32,
      "y": 12,
      "off": true
@@ -1281,7 +1294,7 @@
     {
      "who": "khoi",
      "type": "inner",
-     "text": "Anh phải xuống đẩy. Mai anh về nghen, Hến.",
+     "text": "Lại trễ nữa rồi… Anh xuống đẩy đã. Mai anh về nha, Yến.",
      "x": 56,
      "y": 93,
      "off": true

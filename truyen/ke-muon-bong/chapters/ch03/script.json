@@ -1,7 +1,7 @@
 {
  "n": 3,
  "title": "Giữ lửa",
- "hook": "Bác gác cổng vẫn đứng đó, vẫn thở. Chỉ có cái bóng là không còn.",
+ "hook": "Có kẻ đã lẻn vào làng cắt bóng. Đêm nay hắn vẫn còn ở đây.",
  "panels": [
   {
    "id": "ch03-p01",
@@ -17,14 +17,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn năm ngày. Cuộc thi Giữ Lửa.",
+     "text": "Hôm nay thi Giữ Lửa. Rớt là Haru phải rời làng.",
      "x": 50.0,
      "y": 3.0
     },
     {
      "who": "truong",
      "type": "say",
-     "text": "Đi theo cặp. Mang nến từ suối lên đền trên đỉnh. Tắt nến là rớt.",
+     "text": "Đi từng cặp, mang nến từ suối lên đền trên đỉnh núi. Nến tắt là rớt.",
      "x": 50.0,
      "y": 14.0,
      "off": true,
@@ -60,7 +60,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Ai còn lẻ cặp không? Ghép với tui nè! Tui đi lẹ lắm!",
+     "text": "Ai chưa có cặp không? Đi với tui nè! Tui lẹ lắm!",
      "x": 50.0,
      "y": 91.0
     }
@@ -125,12 +125,12 @@
      "x": 50.0,
      "y": 9.0,
      "off": true,
-     "ten": "Mun"
+     "ten": "Haru"
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Tôi hay bắt lỗi. Tụi nó ngán.",
+     "text": "Tôi hay bắt lỗi. Không ai dám đi chung.",
      "x": 50.0,
      "y": 90.0
     }
@@ -177,7 +177,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Chưa xin mà đã bị từ chối luôn?",
+     "text": "Tui chưa xin mà đã bị từ chối luôn?",
      "x": 28.0,
      "y": 94.0
     }
@@ -215,7 +215,7 @@
      "x": 50.0,
      "y": 80.0,
      "off": true,
-     "ten": "Hạc"
+     "ten": "Rin"
     },
     {
      "who": "mun",
@@ -247,7 +247,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trưa đứng bóng. Bóng Hạc co lại, còn chút xíu dưới chân. Võ bóng gần như vô dụng.",
+     "text": "Giữa trưa, bóng Rin co lại còn chút xíu. Bóng ngắn thì võ bóng yếu hẳn.",
      "x": 50.0,
      "y": 94.0
     }
@@ -274,11 +274,11 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Đường tắt. Qua hang này là tới đền.",
+     "text": "Cậu đuối quá. Luật không cấm đường tắt, qua hang này là tới đền.",
      "x": 50.0,
      "y": 90.0,
      "off": true,
-     "ten": "Hạc"
+     "ten": "Rin"
     }
    ],
    "sfx": [],
@@ -339,7 +339,15 @@
    "action_en": "no humans, dark cave, black rock wall, from below. Three huge tall black shadow ghosts with long arms and round glowing white eyes come out of the black rock wall, faint pale light on the wet rocks, long claws on the ceiling.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Không ai ngờ, ban ngày bóng hoang trốn trong hang.",
+     "x": 50.0,
+     "y": 2.0
+    }
+   ],
    "sfx": [
     {
      "text": "KHÈ…",
@@ -377,7 +385,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Phải để nến sát đất thì bóng mình mới dài. Mà đặt xuống là gió thổi tắt!",
+     "text": "Để nến sát đất thì bóng tôi mới dài. Mà đặt xuống là gió thổi tắt!",
      "x": 58.0,
      "y": 92.0
     }
@@ -411,7 +419,7 @@
     {
      "who": "mun",
      "type": "shout",
-     "text": "Hạc! Cho tui mượn bóng! Tui chặn tụi nó, cậu giữ nến!",
+     "text": "Rin! Cho tui mượn bóng! Tui chặn tụi nó, cậu giữ nến!",
      "x": 50.0,
      "y": 93.0
     }
@@ -452,7 +460,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Mẹ tôi mất bóng. Tôi không đưa bóng cho ai hết!",
+     "text": "Mẹ tôi đã mất bóng rồi. Tôi không đưa bóng cho ai hết!",
      "x": 50.0,
      "y": 91.0
     }
@@ -513,7 +521,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mun giành lấy cây nến, che gió.",
+     "text": "Haru giành lấy cây nến, lấy tay che gió.",
      "x": 50.0,
      "y": 5.0
     },
@@ -558,7 +566,7 @@
      "x": 50.0,
      "y": 76.0,
      "off": true,
-     "ten": "Hạc"
+     "ten": "Rin"
     },
     {
      "who": "mun",
@@ -566,7 +574,7 @@
      "text": "Buông là tắt! Chạy ra chỗ nắng!",
      "x": 50.0,
      "y": 92.0,
-     "ten": "Mun"
+     "ten": "Haru"
     }
    ],
    "sfx": [],
@@ -598,7 +606,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hai đứa chạy ra tới nắng. Bóng hoang thôi đuổi, lửa vẫn còn cháy.",
+     "text": "Ra tới nắng, bóng hoang không dám đuổi nữa. Lửa vẫn còn cháy.",
      "x": 50.0,
      "y": 3.0
     }
@@ -632,14 +640,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tới đền trên đỉnh.",
+     "text": "Đền trên đỉnh núi, buổi chiều.",
      "x": 50.0,
      "y": 3.0
     },
     {
      "who": "truong",
      "type": "say",
-     "text": "Mấy cặp kia tắt hết rồi. Còn mỗi cây này cháy. Hai đứa đậu.",
+     "text": "Nến của mấy cặp kia tắt hết rồi. Chỉ hai đứa đậu.",
      "x": 50.0,
      "y": 94.0
     }
@@ -707,11 +715,11 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Lửa táp thì phải đỏ chứ. Sao tay cậu đen như than?",
+     "text": "Bị phỏng thì phải đỏ chứ. Sao tay cậu đen như than?",
      "x": 50.0,
      "y": 82.0,
      "off": true,
-     "ten": "Hạc"
+     "ten": "Rin"
     },
     {
      "who": "mun",
@@ -720,7 +728,7 @@
      "x": 50.0,
      "y": 95.0,
      "off": true,
-     "ten": "Mun"
+     "ten": "Haru"
     }
    ],
    "sfx": [],
@@ -786,23 +794,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chiều đó, Mun chạy đi khoe thầy Dù.",
+     "text": "Chiều đó, Haru chạy đi khoe thầy Kumo.",
      "x": 50.0,
      "y": 2.5
     },
     {
      "who": "mun",
      "type": "say",
-     "text": "Thầy ơi, lúc cả làng gọi tên, con đứng đâu cho oai?",
+     "text": "Con được canh Đèn Mẹ rồi! Lúc cả làng gọi tên, con đứng đâu cho oai?",
      "x": 50.0,
      "y": 10.0,
      "off": true,
-     "ten": "Mun"
+     "ten": "Haru"
     },
     {
      "who": "du",
      "type": "say",
-     "text": "Đâu cũng được. Miễn đứng cho thẳng.",
+     "text": "Đứng đâu cũng được. Con cười là chỗ đó sáng rồi.",
      "x": 50.0,
      "y": 92.0
     }
@@ -829,16 +837,16 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Bác Tư! Con đậu rồi nè!",
+     "text": "Bác ơi! Con đậu rồi nè!",
      "x": 50.0,
      "y": 9.0,
      "off": true,
-     "ten": "Mun"
+     "ten": "Haru"
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Trời tối, Mun ghé khoe bác Tư gác cổng. Ngày nào hai bác cháu cũng gặp nhau.",
+     "text": "Trời tối, Haru chạy ra khoe bác gác cổng. Ngày nào hai bác cháu cũng gặp.",
      "x": 50.0,
      "y": 93.0
     }
@@ -892,7 +900,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bác Tư đứng dậy. Cái ghế có bóng. Bác thì không.",
+     "text": "Bác gác cổng đứng dậy. Cái ghế có bóng. Bác thì không.",
      "x": 40.0,
      "y": 6.0
     }

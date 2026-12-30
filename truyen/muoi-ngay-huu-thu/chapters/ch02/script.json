@@ -1,7 +1,7 @@
 {
  "n": 2,
- "title": "Mùi lê",
- "hook": "Bức Bến Xuân thật giờ ở đâu? Cả kinh thành, chỉ một nơi dám cầm nó.",
+ "title": "Nhân chứng duy nhất",
+ "hook": "Chồng nàng đem tranh đi đâu? Cả kinh thành, chỉ một tiệm dám nhận đồ trộm.",
  "panels": [
   {
    "id": "ch02-p01",
@@ -31,14 +31,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngày thứ hai. Tiên lẻn đi tìm người đã nói tranh giả.",
+     "text": "Ngày thứ hai. Sợ chồng cản, Yên Chi lẻn ra bằng cửa sau.",
      "x": 50,
      "y": 2
     },
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Hắn ngủ say như heo, sư tỷ!",
+     "text": "Lính canh ngủ say như heo kìa sư tỷ! Đi mau!",
      "x": 26,
      "y": 42
     }
@@ -89,25 +89,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Viện tranh của triều đình. Nàng tới gặp Mạc Vân Tùng, người nói tranh giả.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "hac",
      "type": "say",
-     "text": "Phu nhân gan thật. Cả kinh thành đang nói phu nhân trộm tranh.",
+     "text": "Phu nhân gan thật. Cả kinh thành đang đồn phu nhân trộm tranh vua.",
      "x": 70,
      "y": 8
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Vậy đại nhân nói đi. Dựa vào đâu mà bảo tranh giả?",
+     "text": "Ta không trộm. Hôm qua ta nói rồi, lụa trắng là do ta rửa!",
      "x": 29,
      "y": 74
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Họa viện, nơi Thôi Vân Hạc xét tranh cho triều đình.",
-     "x": 50,
-     "y": 98
     }
    ],
    "sfx": [],
@@ -144,9 +144,16 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Lụa trắng quá. Tranh ba mươi năm không trắng vậy.",
+     "text": "Rửa một lần thì lụa không trắng tới vậy. Thứ lỗi, tại hạ khó tin.",
      "x": 44,
      "y": 7
+    },
+    {
+     "who": "dongqua",
+     "type": "say",
+     "text": "Thuốc ho gì mà hôi dữ vậy...",
+     "x": 82.0,
+     "y": 60.0
     }
    ],
    "sfx": [],
@@ -177,7 +184,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Lụa trắng vì ta rửa tranh ba lần nước! Đại nhân xét tranh cả đời mà không biết?",
+     "text": "Ta rửa tới ba lần nước, từ tối tới sáng mới xong!",
      "x": 55,
      "y": 88
     }
@@ -210,7 +217,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Tại hạ nhầm thì đã sao? Họa viện toàn học trò tại hạ, ai dám cãi?",
+     "text": "Tại hạ cũng mong mình nhìn lầm. Nhưng nói miệng thì không ai tin.",
      "x": 48,
      "y": 64
     },
@@ -250,7 +257,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Có. Chồng ta. Chàng cầm đèn suốt đêm.",
+     "text": "Có! Chồng ta. Chàng đứng cầm đèn cho ta cả đêm.",
      "x": 50,
      "y": 86
     }
@@ -304,14 +311,14 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Chàng cứ soi đèn. Rách đâu thiếp vá đó.",
+     "text": "Chàng cứ soi đèn cho thiếp. Ố thì rửa, rách thì vá, có gì đâu.",
      "x": 34,
      "y": 22
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Chàng cầm đèn cho nàng tới sáng, không nói một câu.",
+     "text": "Bùi Diễn đứng cầm đèn tới sáng, không nói một câu.",
      "x": 50,
      "y": 98
     }
@@ -350,14 +357,14 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Chồng phu nhân vừa viết hưu thư giữa tiệc. Hắn không làm chứng đâu.",
+     "text": "Nhưng ngài ấy vừa bỏ phu nhân giữa tiệc. Ngài ấy chịu làm chứng sao?",
      "x": 36,
      "y": 8
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Khoan. Tay đại nhân lem son gì vậy?",
+     "text": "Chàng là quan xử án. Chàng phải nói thật chứ!",
      "x": 70,
      "y": 90
     }
@@ -390,7 +397,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Son đóng dấu thôi mà. Phu nhân tinh mắt thật.",
+     "text": "Vậy tại hạ chờ. Có người làm chứng, tại hạ sẽ xin lỗi phu nhân.",
      "x": 58,
      "y": 88
     }
@@ -429,14 +436,14 @@
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Sư tỷ nhìn tay người ta chi vậy?",
+     "text": "Bùi đại nhân mà chịu nói giúp, đệ nhịn bánh bao một ngày luôn!",
      "x": 32,
      "y": 20
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Son rẻ, gặp nước là lem. Quan lớn mà dùng thứ đó, lạ thật.",
+     "text": "Vậy lo nhịn đi. Chàng đã cầm đèn cho ta cả đêm mà.",
      "x": 66,
      "y": 33
     }
@@ -469,14 +476,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chập tối, Tây viện.",
+     "text": "Chập tối, Yên Chi về tới phòng. Bùi Diễn đã ngồi đợi sẵn.",
      "x": 50,
      "y": 2
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Nàng tới Họa viện.",
+     "text": "Nàng vừa tới viện tranh.",
      "x": 30,
      "y": 88
     }
@@ -515,14 +522,14 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Đêm đó chàng cầm đèn. Chàng biết tranh là thật mà!",
+     "text": "Đêm đó chàng cầm đèn, chàng biết tranh là thật mà! Làm chứng cho thiếp đi.",
      "x": 74,
      "y": 10
     },
     {
      "who": "dien",
      "type": "say",
-     "text": "Chồng làm chứng cho vợ, chẳng ai tin.",
+     "text": "Chồng làm chứng cho vợ, sẽ không ai tin.",
      "x": 40,
      "y": 90
     }
@@ -555,18 +562,18 @@
     {
      "who": "dien",
      "type": "say",
-     "text": "Lần sau đừng lẻn cửa sau. Cứ đi cửa chính.",
+     "text": "Lần sau đừng lẻn cửa sau nữa. Cứ đi cửa chính.",
      "x": 53,
      "y": 50
     },
     {
      "who": "tien",
      "type": "say",
-     "text": "Chàng sợ thiếp trốn?",
+     "text": "Chàng sợ thiếp trốn à?",
      "x": 24,
      "y": 66,
      "off": true,
-     "ten": "Tiên"
+     "ten": "Yên Chi"
     },
     {
      "who": "dien",
@@ -610,7 +617,7 @@
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Ơ, đại nhân rớt gói kẹo kìa!",
+     "text": "Ơ, đại nhân làm rớt gói kẹo kìa!",
      "x": 34,
      "y": 80
     }
@@ -690,21 +697,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm ngày thứ hai.",
+     "text": "Khuya. Có gì quan trọng, Yên Chi đều ghi lại, giắt vào búi tóc.",
      "x": 50,
      "y": 2
     },
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Nhạn lại gửi thư kìa sư tỷ! Thơm mùi lê, y như cây lê viện đại nhân!",
+     "text": "Nhạn lại gửi thư kìa! Thơm y như cây lê trước phòng Bùi đại nhân!",
      "x": 27,
      "y": 20
     },
     {
      "who": "tien",
      "type": "inner",
-     "text": "Mùi lê viện chàng... Lẽ nào Nhạn là chàng?",
+     "text": "Cây lê trước phòng chồng ta... Lẽ nào Nhạn là chàng? Vậy sao lại dặn đừng tin chàng?",
      "x": 62,
      "y": 90
     }
@@ -730,7 +737,7 @@
     {
      "who": "nhan",
      "type": "narr",
-     "text": "Thư của Nhạn: “Đêm trước tiệc, có người lẻn vào từ đường, nơi treo Bến Xuân. Đông Qua thấy đấy.”",
+     "text": "Nhạn viết: “Đêm trước tiệc, có người lẻn vào nhà thờ tổ lấy tranh. Hỏi Màn Thầu đi.”",
      "x": 50,
      "y": 2
     }
@@ -763,7 +770,7 @@
     {
      "who": "tien",
      "type": "say",
-     "text": "Đông Qua, đệ trốn đi đâu đó? Đêm đó đệ thấy gì?",
+     "text": "Màn Thầu, đệ đứng lại. Đêm trước tiệc, đệ thấy gì?",
      "x": 46,
      "y": 86
     }
@@ -804,14 +811,14 @@
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Đệ sợ nên không dám nói...",
+     "text": "Đệ sợ quá nên không dám nói...",
      "x": 40,
      "y": 8
     },
     {
      "who": "dongqua",
      "type": "say",
-     "text": "Đệ thấy Bùi đại nhân ôm một cuộn tranh ra khỏi từ đường.",
+     "text": "Đệ thấy Bùi đại nhân ôm một cuộn tranh ra khỏi nhà thờ tổ.",
      "x": 52,
      "y": 90
     }

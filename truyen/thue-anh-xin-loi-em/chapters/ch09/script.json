@@ -1,7 +1,7 @@
 {
  "n": 9,
  "title": "Em không có lỗi gì.",
- "hook": "Hai chữ “Đừng đi” gõ xong rồi, ngón tay Tín còn dừng trên nút gửi. Xe mười giờ vừa lăn bánh.",
+ "hook": "Bấm gửi hai chữ “Đừng đi” là Khuê lại lỡ xe lần nữa. Ngôn có gửi không?",
  "panels": [
   {
    "id": "ch09-p01",
@@ -37,14 +37,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ngay sau đó.",
+     "text": "Ngay sau đó, Ngôn đặt phong bì lên giữa bàn.",
      "x": 50,
      "y": 2
     },
     {
      "who": "lam",
      "type": "say",
-     "text": "Thư này bà đọc từ hồi đó rồi mà.",
+     "text": "Đây là thư tôi xin lỗi bà. Bà đọc từ hồi đó rồi mà.",
      "x": 70,
      "y": 13
     },
@@ -91,7 +91,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Hồi đó má không có nói “để từ từ”. Con nói.",
+     "text": "Hồi đó con giấu thư. Câu má trả lời “để từ từ” là con bịa.",
      "x": 50,
      "y": 90
     }
@@ -176,7 +176,7 @@
     {
      "who": "tinnho",
      "type": "inner",
-     "text": "Má đang khóc. Lỡ đọc thư xong má bỏ đi luôn thì sao? Thôi, con giấu.",
+     "text": "Má đang khóc. Đọc thư ba, má giận thêm rồi bỏ đi thì sao? Thôi, mình giấu.",
      "x": 46,
      "y": 8
     }
@@ -255,7 +255,7 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "“Tha thì bà mở nắp đàn. Tôi nghe là biết.”",
+     "text": "“Tha cho tôi thì bà mở nắp đàn. Tôi nghe là biết.”",
      "x": 50,
      "y": 9
     }
@@ -300,21 +300,21 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "Vậy bữa con Ngân bấm một tiếng đàn…",
+     "text": "Vậy bữa con Khuê bấm một tiếng đàn…",
      "x": 32,
      "y": 9
     },
     {
      "who": "lam",
      "type": "say",
-     "text": "Tôi tưởng bà tha rồi. Nó nói không phải, tôi mới soạn va li.",
+     "text": "Tôi tưởng bà tha rồi. Thằng Ngôn nói không phải, tôi mới soạn va li.",
      "x": 70,
      "y": 20
     },
     {
      "who": "dieu",
      "type": "say",
-     "text": "Bữa đó tôi tính nói rồi. Thằng Tín nói hớt.",
+     "text": "Bữa đó tôi tính trả lời ông rồi. Nó giành nói trước.",
      "x": 36,
      "y": 90
     }
@@ -390,7 +390,7 @@
     {
      "who": "lam",
      "type": "say",
-     "text": "Sáng nào ba đặt hoa, con cũng thấy, phải không?",
+     "text": "Sáng nào ba đặt hoa lên đàn, con cũng thấy, phải không?",
      "x": 38,
      "y": 9
     },
@@ -444,7 +444,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Tôi đợi một tiếng “Ờ”. Ba không ờ.",
+     "text": "Mình đợi một tiếng “Ờ”. Ba không ờ.",
      "x": 50,
      "y": 90
     }
@@ -523,14 +523,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Năm giờ chiều. Đèn cổng sáng lại.",
+     "text": "Năm giờ chiều. Đèn cổng nhà Khuê sáng lại.",
      "x": 50,
      "y": 2
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "Cổng đâu có khóa.",
+     "text": "Cổng đâu có khóa, sao anh không vô?",
      "x": 66,
      "y": 34,
      "off": true
@@ -571,7 +571,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "…Kêu Ngân được rồi.",
+     "text": "…Thôi, anh kêu tên tôi lại được rồi đó.",
      "x": 50,
      "y": 90
     }
@@ -610,7 +610,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Nói rồi hả?",
+     "text": "Anh nói với ba má rồi hả?",
      "x": 66,
      "y": 9
     },
@@ -624,7 +624,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Tôi ôm Ngân được không?",
+     "text": "Tôi ôm Khuê được không?",
      "x": 36,
      "y": 90
     }
@@ -657,14 +657,14 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Khoan. Coi cái này đã.",
+     "text": "Khoan. Anh coi mấy thứ này đã.",
      "x": 50,
      "y": 9
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "Tấm này viết câu “cây đàn phủ khăn”. Nhà anh cần hơn tôi, anh giữ đi.",
+     "text": "Tấm “cây đàn phủ khăn” nè. Nhà anh cần nó hơn tôi.",
      "x": 50,
      "y": 90
     }
@@ -697,14 +697,14 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Mỗi tuần tôi mở thêm một gang, cho anh tưởng tôi xiêu lòng.",
+     "text": "Mỗi tuần tôi mở cổng thêm một gang tay, cho anh tưởng tôi xiêu lòng.",
      "x": 56,
      "y": 9
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "Tôi tính lần thứ mười bắt anh đọc to mấy tấm này, rồi khóa anh ở ngoài.",
+     "text": "Tới tuần thứ mười, tôi tính khóa anh ở ngoài, cho anh biết đợi là sao.",
      "x": 54,
      "y": 90
     }
@@ -744,7 +744,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Tôi để anh hiểu lầm mình.",
+     "text": "Anh hiểu lầm tôi, mà tôi cứ để vậy.",
      "x": 50,
      "y": 90
     }
@@ -783,14 +783,14 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Bữa Ngân mở cổng thêm một gang, cũng là tính hả?",
+     "text": "Vậy bữa Khuê đòi sữa bớt đường, mở cổng thêm, cũng là tính trước hả?",
      "x": 62,
      "y": 9
     },
     {
      "who": "ngan",
      "type": "say",
-     "text": "…Tôi tự nhủ là tính thôi. Thiệt ra không phải.",
+     "text": "…Tôi tự nhủ là tính trước thôi. Thật ra không phải.",
      "x": 28,
      "y": 24
     }
@@ -823,7 +823,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Bữa đó tôi mừng cả tuần. Mừng hụt.",
+     "text": "Bữa đó tôi mừng cả tuần. Giờ hết biết là mừng thật hay mừng hụt.",
      "x": 50,
      "y": 90
     }
@@ -909,14 +909,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáu đêm liền, Ngân để đèn, mở cổng.",
+     "text": "Sáu đêm liền, Khuê vẫn bật đèn, mở cổng.",
      "x": 50,
      "y": 2
     },
     {
      "who": "tin",
      "type": "inner",
-     "text": "Chắc cổ quên tắt.",
+     "text": "Chắc Khuê quên tắt.",
      "x": 42,
      "y": 90
     }
@@ -949,7 +949,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Thứ Tư. Nhà hát gọi. Mai là lần thứ mười.",
+     "text": "Chiều thứ Tư, nhà hát gọi. Mai là thứ Năm cuối cùng.",
      "x": 50,
      "y": 2
     },
@@ -1003,7 +1003,7 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "Mười bảy năm cúc trắng, ông cúng tôi hả?",
+     "text": "Mười bảy năm đặt cúc trắng, ông cúng tôi hả?",
      "x": 34,
      "y": 9
     },
@@ -1050,7 +1050,7 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "Bán cây đàn, ông cũng có hỏi đâu.",
+     "text": "Bán cây đàn của tôi, ông cũng có hỏi đâu.",
      "x": 50,
      "y": 90
     }
@@ -1089,7 +1089,7 @@
     {
      "who": "lam",
      "type": "say",
-     "text": "Vậy giờ tôi hỏi. Bà mở không?",
+     "text": "Vậy giờ tôi hỏi. Bà chịu mở đàn không?",
      "x": 68,
      "y": 9
     },
@@ -1188,7 +1188,7 @@
     {
      "who": "dieu",
      "type": "say",
-     "text": "Nói chi trễ vậy.",
+     "text": "Trễ vậy mới chịu nói hả con.",
      "x": 70,
      "y": 92
     }
@@ -1277,7 +1277,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "“Tha thì bà mở nắp đàn. Tôi nghe là biết.”",
+     "text": "“Tha cho tôi thì bà mở nắp đàn. Tôi nghe là biết.”",
      "x": 50,
      "y": 2
     }
@@ -1431,7 +1431,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Đèn cổng tắt rồi.",
+     "text": "Đèn cổng tắt rồi! Khuê đi chuyến mười giờ tối nay sao?",
      "x": 50,
      "y": 90
     }
@@ -1461,6 +1461,13 @@
    "background_en": "the sky-blue garden gate seen from the street, locked-off camera: straight frontal view at adult eye level, about five metres back, gate exactly centred in the frame. Two tall solid plank leaves painted faded sky blue, worn to pale wood along the lower edges, one plain black iron ring handle on each leaf, a little taller than a tall man, hung between two square rough grey stone posts; low wall of old ochre-yellow plaster on both sides. RIGHT post: a round white enamel lamp on a short curved black iron bracket near the top, and a small dented grey tin mailbox at chest height under it. LEFT side: one old highland cherry tree growing just inside the wall, forked trunk, branches arching over the top of the gate from left to right. In front of the gate two wide worn stone steps going down to a sloping cobbled lane. Behind and above the gate, on a raised terrace: a small one-storey old hill villa with cream-yellow walls, a steep dark brown tiled roof, one brick chimney on the left, a narrow wooden veranda, a brown front door, and one wide window to the right of the door; dark pine tops behind the roof. STATE (night): both leaves closed tight, a new brass padlock hanging on the OUTSIDE from the hasp in the middle; the enamel lamp is OFF; the cherry tree almost fully in bloom, pale pink-grey in the dark; empty veranda, dark bare window; TIN from behind in front of the steps, the glow of the phone in his hand the only near light; far city glow, stars, no moon",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ngôn gõ hai chữ, chưa dám bấm gửi.",
+     "x": 50.0,
+     "y": 2.0
+    },
     {
      "who": "tin",
      "type": "sms",

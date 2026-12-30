@@ -1,7 +1,7 @@
 {
  "n": 3,
- "title": "Mặt hồ nhớ tiếng",
- "hook": "Đứa nhỏ gọi “chị Hai” trên mặt hồ là ai?",
+ "title": "Tiếng gọi sau lưng",
+ "hook": "Suzu đang giấu ai? Còn phía trước, Zen bày sẵn một ván cược: đứng yên tới khi ông ta đếm đủ một trăm.",
  "panels": [
   {
    "id": "ch03-p01",
@@ -30,7 +30,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn chín ngày. Hồ Nhớ.",
+     "text": "Còn chín ngày. Đường lên đèo phải băng qua Hồ Nhớ.",
      "x": 50.0,
      "y": 7.0
     }
@@ -64,14 +64,14 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Ai từng nói gì trên hồ, nó nhớ hết. Lâu lâu nó nói lại.",
+     "text": "Ai nói gì ở đây, hồ nhớ hết. Lâu lâu hồ nói lại.",
      "x": 50.0,
      "y": 66.0
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Nghe tiếng mà quay đầu lại là cá thần dưới hồ trồi lên nuốt.",
+     "text": "Nghe tiếng gọi mà quay đầu là cá thần dưới hồ trồi lên nuốt.",
      "x": 50.0,
      "y": 80.0
     },
@@ -114,21 +114,21 @@
      "type": "shout",
      "text": "Dễ ẹc! Tao không quay đầu tới khi qua bờ bên kia!",
      "x": 50.0,
-     "y": 70.5
+     "y": 66.0
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "…Rồi, nghe rồi.",
+     "text": "Lại hứa nữa rồi… Thôi, nghe rồi.",
      "x": 50.0,
-     "y": 84.0,
+     "y": 80.0,
      "off": true,
-     "ten": "Mơ"
+     "ten": "Suzu"
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Câu đáp vừa dứt, một vòng sáng siết quanh cổ Rưỡi.",
+     "text": "Câu đáp vừa dứt, một vòng sáng quấn quanh cổ Kai.",
      "x": 50.0,
      "y": 98.0
     }
@@ -168,14 +168,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tiếng cũ dưới hồ vọng lên.",
+     "text": "Hồ nhắc lại lời những người từng đi ngang.",
      "x": 50.0,
      "y": 2.5
     },
     {
      "who": "hovang",
      "type": "vong",
-     "text": "Ông thiếu tui con vịt! Từ hồi Tết!",
+     "text": "Ông còn thiếu tui con vịt từ hồi Tết!",
      "x": 25.0,
      "y": 13.4,
      "off": true
@@ -183,7 +183,7 @@
     {
      "who": "hovang",
      "type": "vong",
-     "text": "Vịt nào? Vịt đó tự bay!",
+     "text": "Vịt đó tự bay mất, tui có bắt đâu!",
      "x": 73.5,
      "y": 23.0,
      "off": true
@@ -253,11 +253,11 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Hai đứa mà sao mày mua tới ba phần?",
+     "text": "Có hai đứa mà sao mày mua tới ba phần bánh?",
      "x": 30.0,
      "y": 5.0,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     },
     {
      "who": "mo",
@@ -316,7 +316,7 @@
     {
      "who": "hovang",
      "type": "vong",
-     "text": "Rưỡi ơi… nín đi con. Mình về nhà.",
+     "text": "Kai ơi… nín đi con. Mình về nhà.",
      "x": 50.0,
      "y": 73.0
     }
@@ -350,7 +350,7 @@
     {
      "who": "ruoi",
      "type": "inner",
-     "text": "Tiếng mẹ.",
+     "text": "Tiếng mẹ… Mẹ mất rồi mà.",
      "x": 15.0,
      "y": 92.0
     }
@@ -390,7 +390,7 @@
     {
      "who": "hovang",
      "type": "vong",
-     "text": "Qua khỏi hồ, mẹ kể con nghe. Cha con…",
+     "text": "Chừng nào con lớn, mẹ kể con nghe chuyện cha. Cha con…",
      "x": 77.0,
      "y": 6.0,
      "off": true
@@ -398,7 +398,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lời hứa ghì cổ Rưỡi lại, không cho quay.",
+     "text": "Lời hứa ghì cổ Kai lại, không cho quay đầu.",
      "x": 50.0,
      "y": 94.0
     }
@@ -533,18 +533,18 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mơ quay đầu lại.",
+     "text": "Suzu quay đầu lại.",
      "x": 50.0,
      "y": 4.0
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mơ? Mơ! Sao mày im re vậy?",
+     "text": "Suzu? Mày nhìn đi đâu vậy?",
      "x": 50.0,
      "y": 92.0,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     }
    ],
    "sfx": [],
@@ -569,10 +569,10 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Thôi chết! Tao lỡ quay đầu rồi! Nó nuốt hai đứa mình luôn đó!",
+     "text": "Chết rồi! Tao lỡ quay đầu! Cá sắp trồi lên đó!",
      "x": 46.0,
      "y": 38.0,
-     "ten": "Mơ",
+     "ten": "Suzu",
      "than": 28.0
     }
    ],
@@ -646,7 +646,7 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Cái gì sau lưng tao vậy?! Tao không quay đầu được!",
+     "text": "Nó ở đâu rồi?! Tao không quay đầu lại được!",
      "x": 50.0,
      "y": 93.0
     }
@@ -680,7 +680,7 @@
     {
      "who": "mo",
      "type": "shout",
-     "text": "Bên trái! Cúi xuống!",
+     "text": "Đuôi nó quật bên trái! Cúi xuống!",
      "x": 56.0,
      "y": 90.0,
      "than": 26.0
@@ -749,23 +749,23 @@
     {
      "who": "mo",
      "type": "shout",
-     "text": "Nó tới! Đá ra sau, hết sức!",
+     "text": "Nó tới sau lưng mày! Đá ra sau, hết sức!",
      "x": 50.0,
      "y": 72.0
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mày nói thiệt không đó?!",
+     "text": "Mày nói thật không đó?!",
      "x": 50.0,
      "y": 85.0,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     },
     {
      "who": "mo",
      "type": "shout",
-     "text": "THIỆT!",
+     "text": "THẬT!",
      "x": 50.0,
      "y": 95.5
     }
@@ -872,7 +872,7 @@
     {
      "who": "mo",
      "type": "shout",
-     "text": "Bờ kìa!",
+     "text": "Bờ kìa! Chạy lẹ!",
      "x": 76.0,
      "y": 8.0
     }
@@ -912,14 +912,14 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Lần đầu mày nói thiệt đó.",
+     "text": "Lần đầu tao thấy mày nói thật đó.",
      "x": 74.0,
      "y": 7.0
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Đừng có quen.",
+     "text": "Đừng có quen. Lần sau nói thật là tao tính tiền.",
      "x": 26.0,
      "y": 15.0,
      "than": 24.0
@@ -960,7 +960,7 @@
     {
      "who": "hovang",
      "type": "vong",
-     "text": "Mình ơi, con trong bụng đạp trúng tay tui nè! Ha ha!",
+     "text": "Mình ơi, sói con trong bụng vừa đạp tay anh nè! Ha ha!",
      "x": 50.0,
      "y": 5.0,
      "off": true
@@ -995,14 +995,14 @@
     {
      "who": "ruoi",
      "type": "inner",
-     "text": "…Là tiếng cha.",
+     "text": "Sói con là mình chứ ai… Vậy đây là tiếng cha.",
      "x": 24.0,
      "y": 5.0
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "…Ổng cười lớn dữ ha.",
+     "text": "…Cha cười lớn dữ.",
      "x": 50.0,
      "y": 91.0
     }
@@ -1036,21 +1036,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bìa rừng bên kia hồ. Khế đợi sẵn.",
+     "text": "Bìa rừng bên kia hồ. Zen đợi sẵn.",
      "x": 50.0,
      "y": 3.0
     },
     {
      "who": "khe",
      "type": "say",
-     "text": "Muốn nghe nốt câu cha cậu hứa không?",
+     "text": "Cậu có muốn biết thêm về cha mình không?",
      "x": 50.0,
      "y": 79.0
     },
     {
      "who": "khe",
      "type": "say",
-     "text": "Muốn thì nói theo tôi: “Tôi sẽ không bao giờ…”",
+     "text": "Muốn thì nói theo tôi: “Tôi sẽ không bao giờ khóc nữa.”",
      "x": 50.0,
      "y": 93.0
     }
@@ -1090,14 +1090,14 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Tui sẽ không bao gi—",
+     "text": "Tui sẽ không bao giờ khóc nữ…",
      "x": 24.0,
      "y": 8.0
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Ổng gài mày hứa đó.",
+     "text": "Ông ta gài mày đó! Sau này khóc một lần là hoá đá!",
      "x": 79.0,
      "y": 91.0,
      "than": 71.0
@@ -1108,7 +1108,7 @@
      "text": "KENGGG",
      "size": "XL",
      "x": 53.0,
-     "y": 32.0,
+     "y": 37.0,
      "rotate": -5
     }
    ],
@@ -1146,16 +1146,16 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Câu đó bị chuông cắt ngang rồi. Hứa nửa chừng thì đâu có tính, ha ông Khế?",
+     "text": "Chuông cắt ngang rồi. Hứa chưa hết câu thì đâu có tính, phải không ông Zen?",
      "x": 50.0,
      "y": 73.0,
      "off": true,
-     "ten": "Mơ"
+     "ten": "Suzu"
     },
     {
      "who": "khe",
      "type": "say",
-     "text": "…Cô lanh thật.",
+     "text": "…Phải. Cô lanh thật.",
      "x": 50.0,
      "y": 91.0
     }
@@ -1195,14 +1195,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đêm. Khế đi mất từ hồi nào.",
+     "text": "Đêm xuống. Zen đi mất từ lúc nào.",
      "x": 50.0,
      "y": 4.0
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mơ. Đứa nhỏ kêu “chị Hai” là ai vậy?",
+     "text": "Suzu nè. Đứa nhỏ kêu “chị Hai” trên hồ là ai vậy?",
      "x": 27.0,
      "y": 90.0
     }
@@ -1236,7 +1236,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Ai biết. Chắc con nít nhà ai đi ngang.",
+     "text": "Ai biết. Tao đâu có em.",
      "x": 50.0,
      "y": 92.0
     }

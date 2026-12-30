@@ -1,7 +1,7 @@
 {
  "n": 7,
  "title": "Buổi trưa mười sáu năm trước",
- "hook": "Hạc cho Mun mượn bóng. Giờ cô không biết Mun là ai.",
+ "hook": "Rin không còn nhớ Haru là ai. Muốn đòi lại bóng cho cô, phải trả giá gì?",
  "panels": [
   {
    "id": "ch07-p01",
@@ -15,9 +15,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Trong rừng, Mặt Nạ Trắng kể lại chuyện cũ. Hắn tên thật là Shiro.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "lang",
      "type": "narr",
-     "text": "Mười sáu năm trước, tao với Vọng cùng mười sáu. Bạn thân.",
+     "text": "Mười sáu năm trước, tao với Kumo là bạn thân, cùng mười sáu tuổi.",
      "x": 50.0,
      "y": 6.0
     }
@@ -44,7 +51,7 @@
     {
      "who": "lang",
      "type": "narr",
-     "text": "Tao có đứa em, bảy tuổi. Tên Tí.",
+     "text": "Tao có đứa em bảy tuổi, tên Yuki.",
      "x": 50.0,
      "y": 4.0
     },
@@ -62,7 +69,7 @@
      "x": 62.0,
      "y": 93.0,
      "off": true,
-     "ten": "Mun"
+     "ten": "Haru"
     }
    ],
    "sfx": [
@@ -95,7 +102,7 @@
     {
      "who": "lang",
      "type": "narr",
-     "text": "Một đêm tao về trễ. Nó ra ngoài cổng đón, mà hai anh em lạc nhau.",
+     "text": "Một đêm tao về trễ. Nó ra ngoài rừng đón tao, không gặp.",
      "x": 50.0,
      "y": 6.0
     },
@@ -136,10 +143,10 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Không một ai hết hả?",
+     "text": "Trời… không một nhà nào mở cho nó hả?",
      "x": 50.0,
      "y": 88.0,
-     "ten": "Mun"
+     "ten": "Haru"
     }
    ],
    "sfx": [],
@@ -164,7 +171,7 @@
     {
      "who": "lang",
      "type": "narr",
-     "text": "Sáng tao về tới, nó lạnh ngắt rồi.",
+     "text": "Sáng tao về, nó nằm trước cổng, lạnh ngắt.",
      "x": 50.0,
      "y": 2.0
     },
@@ -178,7 +185,7 @@
     {
      "who": "lang",
      "type": "narr",
-     "text": "Đêm đó Vọng gác cổng. Vọng nói Vọng ngủ quên.",
+     "text": "Đêm đó Kumo gác cổng. Kumo nói mình ngủ quên.",
      "x": 50.0,
      "y": 94.0
     }
@@ -205,7 +212,7 @@
     {
      "who": "lang",
      "type": "narr",
-     "text": "Tao đau chịu không nổi. Mà cái đau nó nằm trong bóng.",
+     "text": "Tao đau không chịu nổi. Mà cái đau đó nằm trong cái bóng của tao.",
      "x": 32.0,
      "y": 2.0
     }
@@ -232,7 +239,7 @@
     {
      "who": "lang",
      "type": "narr",
-     "text": "Nên tao cắt.",
+     "text": "Nên đúng trưa hôm đó, tao cắt bỏ cái bóng.",
      "x": 30.0,
      "y": 10.0
     }
@@ -267,21 +274,21 @@
     {
      "who": "lang",
      "type": "narr",
-     "text": "Trưa đứng bóng, bóng có chút xíu. Nên hồi đó mày chỉ bằng đứa nhỏ mới sanh.",
+     "text": "Nguyên cái bóng ôm hết nỗi đau của tao, rớt xuống đất thành đứa nhỏ biết khóc.",
      "x": 50.0,
      "y": 66.0
     },
     {
      "who": "lang",
      "type": "narr",
-     "text": "Ai tự cắt trọn bóng mình, cái bóng đó thành người. Tao cắt xong bỏ đi liền, đâu có hay.",
+     "text": "Đứa nhỏ đó là mày.",
      "x": 50.0,
      "y": 79.0
     },
     {
      "who": "lang",
      "type": "narr",
-     "text": "Ai dè Vọng lượm về nuôi.",
+     "text": "Kumo lượm mày về nuôi mà giấu tao. Bữa thấy mặt mày, tao mới biết.",
      "x": 50.0,
      "y": 93.0
     }
@@ -315,7 +322,7 @@
     {
      "who": "mun",
      "type": "inner",
-     "text": "Hèn gì đêm nào nghe gõ mình cũng thấy đau. Mình đau giùm ổng.",
+     "text": "Hèn gì nghe tiếng gõ là ngực mình nhói. Cái đau của hắn nằm trong mình.",
      "x": 50.0,
      "y": 3.0
     }
@@ -355,7 +362,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Bị người ta cắt thì quên. Tự cắt thì nhớ hết, mà lòng trống trơn.",
+     "text": "Tao tự tay cắt, nên không quên như người ta.",
      "x": 58.0,
      "y": 3.0,
      "than": 36.0
@@ -363,7 +370,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Vọng cắt mà còn chừa lại một mẩu, nên Vọng còn biết thương.",
+     "text": "Tao vẫn nhớ Yuki. Mà nhớ tới nó, tao không buồn được.",
      "x": 58.0,
      "y": 12.0,
      "than": 36.0
@@ -371,7 +378,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Tao mượn bóng người ta, ấm được vài bữa lại trống. Thà đau như hồi đó còn hơn.",
+     "text": "Thà đau như hồi đó còn hơn.",
      "x": 58.0,
      "y": 21.0,
      "than": 36.0
@@ -406,14 +413,14 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Ngày Trời Tắt, bóng cắt rồi cũng dính lại được. Về với tao đi.",
+     "text": "Ngày Trời Tắt, bóng bị cắt sẽ dính lại được. Mày về làm bóng của tao đi.",
      "x": 50.0,
      "y": 58.0
     },
     {
      "who": "lang",
      "type": "say",
-     "text": "Vọng khỏi phải cắt bóng nuôi mày nữa. Vọng sẽ khoẻ lại.",
+     "text": "Về thì Kumo khỏi phải cắt bóng nuôi mày nữa.",
      "x": 50.0,
      "y": 93.0
     }
@@ -453,14 +460,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cộc lách qua khe cổng, chạy một mạch về nhà thầy.",
+     "text": "Ở làng, thầy Kumo vừa tỉnh lại thì Cộc chạy về tới.",
      "x": 50.0,
      "y": 4.0
     },
     {
      "who": "du",
      "type": "say",
-     "text": "Kiểu gõ này… Cộc, em là bóng của Tí hả? Mười sáu năm, anh cứ ráng tin đó là gió.",
+     "text": "Kiểu gõ này… Em là Yuki hả? Vậy mà anh cứ nói là gió.",
      "x": 40.0,
      "y": 61.0
     }
@@ -508,23 +515,30 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Tí ơi, anh Vọng nè. Tối đó… anh có nghe.",
+     "text": "Yuki ơi, anh Kumo nè. Đêm đó… anh có nghe.",
      "x": 50.0,
      "y": 5.0
     },
     {
      "who": "du",
      "type": "say",
-     "text": "Trưởng làng dặn không được mở. Anh không dám cãi.",
+     "text": "Trưởng làng không cho mở cổng. Anh không dám cãi.",
      "x": 50.0,
      "y": 62.0
     },
     {
      "who": "du",
      "type": "say",
-     "text": "Em kêu anh đi rước anh Lặng về hả?",
+     "text": "Em về kêu cứu hả? Haru đi gặp Shiro rồi phải không?",
      "x": 50.0,
      "y": 74.0
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Cộc gõ một tiếng: ừ.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [
@@ -570,14 +584,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hạc với cha đứng ngoài cửa từ nãy giờ.",
+     "text": "Rin và cha đứng ngoài cửa, nghe hết từ nãy giờ.",
      "x": 50.0,
      "y": 3.0
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Cha. Hồi đó cha ra lệnh đóng cổng?",
+     "text": "Cha. Đêm đó cha ra lệnh không mở cổng?",
      "x": 38.0,
      "y": 12.0,
      "than": 27.0
@@ -585,7 +599,7 @@
     {
      "who": "truong",
      "type": "say",
-     "text": "…Ta sợ bóng hoang tràn vô. Ta đã sợ.",
+     "text": "Cha sợ bóng hoang tràn vô làng… Cha sợ quá, Rin à.",
      "x": 76.0,
      "y": 51.0
     }
@@ -626,7 +640,7 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Cái cổng này đáng lẽ phải mở từ mười sáu năm trước rồi.",
+     "text": "Cổng này đáng lẽ phải mở từ mười sáu năm trước.",
      "x": 50.0,
      "y": 21.0
     }
@@ -674,7 +688,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cùng lúc đó, trong rừng, Mun đưa tay ra.",
+     "text": "Cùng lúc đó, trong rừng, Haru đưa tay ra.",
      "x": 50.0,
      "y": 3.0
     },
@@ -689,7 +703,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Tao nhớ. Còn mày tan mất rồi, lấy gì mà nhớ.",
+     "text": "Không. Mày sẽ tan vào tao. Chỉ còn tao nhớ.",
      "x": 67.0,
      "y": 60.0
     }
@@ -723,7 +737,7 @@
     {
      "who": "hac",
      "type": "yell",
-     "text": "MUN!",
+     "text": "HARU!",
      "x": 61.0,
      "y": 9.0,
      "than": 76.0
@@ -758,7 +772,7 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Đừng lại đây! Tui không phải người. Tui là cái bóng thôi!",
+     "text": "Đừng lại đây! Tui đâu phải người. Tui là cái bóng của hắn!",
      "x": 56.0,
      "y": 90.0
     }
@@ -799,14 +813,14 @@
     {
      "who": "hac",
      "type": "say",
-     "text": "Tôi đâu có cho cái bóng nào mượn.",
+     "text": "Cậu là người hay bóng, tôi không quan tâm.",
      "x": 50.0,
      "y": 72.0
     },
     {
      "who": "hac",
      "type": "say",
-     "text": "Tôi cho Mun mượn.",
+     "text": "Tôi cho Haru mượn bóng. Cậu là Haru.",
      "x": 50.0,
      "y": 86.0
     }
@@ -875,7 +889,7 @@
     {
      "who": "mun",
      "type": "shout",
-     "text": "Tui không về đâu!",
+     "text": "Tui không về với ông đâu!",
      "x": 50.0,
      "y": 9.0
     }
@@ -923,7 +937,7 @@
     {
      "who": "mun",
      "type": "inner",
-     "text": "Né. Không để Hạc trúng thêm vết nào!",
+     "text": "Phải né. Không để Rin đau thêm lần nào nữa!",
      "x": 66.0,
      "y": 88.0
     }
@@ -957,7 +971,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Mày né giỏi đó. Còn con nhỏ kia né được không?",
+     "text": "Mày né giỏi. Còn con nhỏ kia thì không.",
      "x": 49.0,
      "y": 8.0,
      "than": 70.0
@@ -965,7 +979,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Nó cho mày mượn bóng, mà gót nó còn dính một sợi kìa.",
+     "text": "Gót nó còn dính với cánh mày một sợi. Đứt sợi đó là nó mất bóng.",
      "x": 30.0,
      "y": 92.0
     }
@@ -999,11 +1013,11 @@
     {
      "who": "mun",
      "type": "yell",
-     "text": "HẠC!",
+     "text": "RIN!",
      "x": 28.0,
      "y": 88.0,
      "off": true,
-     "ten": "Mun"
+     "ten": "Haru"
     }
    ],
    "sfx": [
@@ -1036,18 +1050,18 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bóng vừa đứt, cây đèn của Lặng hút liền.",
+     "text": "Sợi vừa đứt, cái lồng đèn của Shiro hút luôn bóng của Rin.",
      "x": 50.0,
      "y": 2.4
     },
     {
      "who": "mun",
      "type": "yell",
-     "text": "Bóng của Hạc!",
+     "text": "Trả bóng lại cho Rin!",
      "x": 50.0,
      "y": 93.0,
      "off": true,
-     "ten": "Mun"
+     "ten": "Haru"
     }
    ],
    "sfx": [],

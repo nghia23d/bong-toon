@@ -3,8 +3,8 @@
 Web đọc truyện tranh cuộn dọc tiếng Việt, nhiều truyện, nhiều thể loại. Astro 7, web tĩnh, không backend, deploy GitHub Pages.
 
 - Web: https://nghia23d.github.io/bong-toon/
-- Truyện: Gió Ngược, Hương Cuối, Chạy Trước Biển, Mười Ngày Hưu Thư, Hổ Phải Thua, Thuê Anh Xin Lỗi Em (trọn bộ).
-- Kịch bản do AI viết theo quy trình trong `docs/`. Tranh do Codex vẽ, riêng Chạy Trước Biển vẽ bằng model chạy trên máy Mac.
+- Truyện: Ai Nhốt Gió?, Tin Nhắn Lúc 23 Giờ 11, Dấu Giày Dưới Đáy Biển, Mười Ngày Cuối Làm Vợ Chàng, Hổ Phải Thua, Thuê Anh Xin Lỗi Em (trọn bộ).
+- Kịch bản do AI viết theo quy trình trong `docs/`. Tranh do Codex vẽ, riêng Dấu Giày Dưới Đáy Biển vẽ bằng model chạy trên máy Mac.
 
 ```bash
 npm install

@@ -1,7 +1,7 @@
 {
   "n": 1,
   "title": "Ngày gió tắt",
-  "hook": "Phong thư không tên người nhận bỗng phát sáng.",
+  "hook": "Lá thư không tên cứ sáng dần lên. Nó đang tìm ai?",
   "panels": [
     {
       "id": "ch01-p01",
@@ -18,9 +18,16 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Vân Đô. Tín sứ cưỡi đao theo dòng gió, đưa thư và hàng đi khắp thành.",
+          "text": "Vân Đô, thành phố trên đỉnh núi. Người đưa thư cưỡi đao, bay theo dòng gió.",
           "x": 50,
           "y": 2
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Người ta gọi họ là tín sứ.",
+          "x": 50.0,
+          "y": 98.0
         }
       ],
       "sfx": [],
@@ -51,7 +58,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Vy — tín sứ tập sự, dân tầng đáy, nơi gió không thổi tới.",
+          "text": "Nagi — tín sứ tập sự, lớn lên ở tầng đáy thành phố, nơi không có gió.",
           "x": 50,
           "y": 2
         }
@@ -84,14 +91,14 @@
         {
           "who": "old",
           "type": "say",
-          "text": "Dân tầng đáy mà cũng được lên sân phóng à?",
+          "text": "Dân tầng đáy mà cũng đòi làm tín sứ à?",
           "x": 62,
           "y": 16
         },
         {
           "who": "vy",
           "type": "say",
-          "text": "Ừ. Tránh ra.",
+          "text": "Ừ. Đứng xa ra kẻo đổ trà. Ta bay đây.",
           "x": 30,
           "y": 88
         }
@@ -150,7 +157,7 @@
         {
           "who": "vy",
           "type": "inner",
-          "text": "Chuyến thử đầu tiên. Mười bảy thư, nửa canh giờ.",
+          "text": "Giao xong mười bảy lá thư này, ta sẽ là tín sứ chính thức.",
           "x": 32,
           "y": 10
         }
@@ -227,7 +234,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Rồi những dòng gió giữa các đỉnh núi… tắt ngấm.",
+          "text": "Đột nhiên, mọi dòng gió trong thành tắt ngấm.",
           "x": 50,
           "y": 98
         }
@@ -260,14 +267,14 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Cái gì…?",
+          "text": "Gió đâu rồi?!",
           "x": 30,
           "y": 10
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Không còn dòng gió nâng đao, Vy rơi.",
+          "text": "Không còn gió nâng đao, Nagi rơi thẳng xuống.",
           "x": 50,
           "y": 98
         }
@@ -326,7 +333,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Cùng lúc, tín sứ khắp thành rơi khỏi trời.",
+          "text": "Cùng lúc đó, tín sứ khắp thành cũng rơi theo.",
           "x": 50,
           "y": 2
         }
@@ -423,18 +430,18 @@
       "technique": null,
       "dialogue": [
         {
-          "who": "vy",
-          "type": "inner",
-          "text": "Gió chưa từng tắt. Chưa một lần.",
-          "x": 34,
-          "y": 10
-        },
-        {
           "who": "",
           "type": "narr",
-          "text": "Bám theo vách đá, Vy leo được lên mái nhà.",
-          "x": 50,
-          "y": 98
+          "text": "Nagi bám vách đá, leo được lên một mái nhà.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
+          "who": "vy",
+          "type": "inner",
+          "text": "Gió ở Vân Đô chưa từng tắt. Chưa một lần.",
+          "x": 34.0,
+          "y": 89.0
         }
       ],
       "sfx": [],
@@ -465,7 +472,7 @@
         {
           "who": "vy",
           "type": "inner",
-          "text": "Giờ thì cả thành cũng giống dưới đó.",
+          "text": "Giờ cả thành phải tập đi bộ như dân tầng đáy rồi.",
           "x": 50,
           "y": 88
         }
@@ -568,21 +575,21 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Ống thư của ta. Ngươi chui vào lúc nào?",
+          "text": "Cáo? Sao ngươi chui được vào ống thư của ta?",
           "x": 68,
           "y": 10
         },
         {
           "who": "vy",
           "type": "say",
-          "text": "…Ngươi ăn tem à?",
+          "text": "Ngươi ăn cả tem thư của ta à?",
           "x": 30,
           "y": 24
         },
         {
           "who": "vy",
           "type": "say",
-          "text": "Nhanh như lốc. Từ giờ gọi ngươi là Lốc.",
+          "text": "Trắng, mềm, mà lì. Từ nay tên ngươi là Mochi.",
           "x": 50,
           "y": 88
         }
@@ -648,7 +655,7 @@
         {
           "who": "vy",
           "type": "inner",
-          "text": "Thư này… không có trong sổ.",
+          "text": "Còn lá thư này ở đâu ra? Ta đâu có nhận nó.",
           "x": 36,
           "y": 10
         }
@@ -687,14 +694,14 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Không tên người nhận…",
+          "text": "Dấu sáp tự sáng? Cũng không ghi tên người nhận…",
           "x": 30,
           "y": 10
         },
         {
           "who": "vy",
           "type": "inner",
-          "text": "Vậy ta giao cho ai?",
+          "text": "Thư nằm trong ống của ta thì ta phải giao. Nhưng giao cho ai?",
           "x": 64,
           "y": 88
         }

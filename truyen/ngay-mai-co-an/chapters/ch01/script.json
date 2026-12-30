@@ -1,7 +1,7 @@
 {
  "n": 1,
  "title": "Cặp kính nứt",
- "hook": "Cả hai cặp kính vẫn nằm trong ngăn kéo của An. Vậy cặp dưới đất là của ai?",
+ "hook": "Đêm đó có ba người ở gần tiệm đèn. Một trong ba người đang nói dối.",
  "panels": [
   {
    "id": "ch01-p01",
@@ -25,7 +25,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ga Vân, thứ Năm đầu tháng Mười Hai, mưa.",
+     "text": "Ga Vân, chiều thứ Năm, mùng 3 tháng Mười Hai. Trời mưa.",
      "x": 50,
      "y": 2
     },
@@ -39,7 +39,7 @@
     {
      "who": "tho",
      "type": "say",
-     "text": "Từ tốn thôi. Đồng hồ này chạy sớm. Cô còn kịp.",
+     "text": "Từ tốn thôi. Đồng hồ này tôi để nhanh mấy phút. Cô còn kịp.",
      "x": 62,
      "y": 80
     }
@@ -86,7 +86,7 @@
     {
      "who": "loc",
      "type": "say",
-     "text": "Tôi bỏ quên cây gậy đen. Mà sao ở đây tới ba cây lận?",
+     "text": "Tôi bỏ quên cây gậy đen. Sao ở đây có tới ba cây giống nhau?",
      "x": 28,
      "y": 12
     },
@@ -96,6 +96,13 @@
      "text": "Bác cho con coi bàn tay.",
      "x": 68,
      "y": 84
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Bửu — chủ một nhà hát",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -132,7 +139,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Bác hay xoa ngón cái. Cây này mòn đúng chỗ đó.",
+     "text": "Ngón cái bác có vết chai. Cây này mòn đúng chỗ ngón cái.",
      "x": 50,
      "y": 8
     },
@@ -191,7 +198,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Kỳ An. Không dấu sắc.",
+     "text": "Dạ, Kỳ An. “An” không có dấu sắc nha bác.",
      "x": 82,
      "y": 9
     },
@@ -237,21 +244,21 @@
     {
      "who": "tho",
      "type": "say",
-     "text": "Đọc đồ giỏi hơn ông rồi đó. Nè, găng mới.",
+     "text": "Nhìn đồ mà đoán ra người, con giỏi hơn ông rồi. Găng mới nè.",
      "x": 30,
      "y": 8
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Ông dạy mà. Năm nào ông cũng cho găng.",
+     "text": "Ông dạy con mà. Năm nào ông cũng tặng con găng mới.",
      "x": 70,
      "y": 19
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Thọ — trưởng quầy, cuối tháng về hưu",
+     "text": "Ông Ngọ — trưởng quầy, cuối tháng về hưu",
      "x": 20,
      "y": 97
     }
@@ -303,14 +310,14 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Con Loa học câu “làm lại từ đầu” ở đâu vậy ông?",
+     "text": "Mỏ Cam học câu “làm lại từ đầu” ở đâu vậy ông?",
      "x": 24,
      "y": 83
     },
     {
      "who": "tho",
      "type": "say",
-     "text": "Chắc của đoàn hát. Họ hay ghé.",
+     "text": "Nó nghe gì nhại nấy. Chắc học lỏm đoàn hát, họ hay ghé mua đồ cũ.",
      "x": 74,
      "y": 93
     }
@@ -336,9 +343,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hơn sáu giờ. Ông Thọ hết ca, vào buồng sau nghỉ.",
+     "text": "Hơn sáu giờ tối. Ông Ngọ hết ca, về buồng sau quầy, nơi ông ở.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Khe nhận đồ kêu tách. Ai nhặt được đồ thì thả vào đây.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [
@@ -377,14 +391,14 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Trong lớp giấy gói còn một tờ lịch xé.",
+     "text": "Giấy gói là một tờ lịch xé, ngày mùng 4.",
      "x": 50,
      "y": 7
     },
     {
      "who": "an",
      "type": "inner",
-     "text": "Tờ lịch của ngày mai.",
+     "text": "Hôm nay mới mùng 3. Đây là tờ lịch của ngày mai.",
      "x": 78,
      "y": 63
     }
@@ -468,18 +482,18 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Kỳ Yên, chị gái An. Nhiều năm trước.",
+     "text": "Kỳ Phương — chị gái của An, nhiều năm trước",
      "x": 50,
      "y": 2
     },
     {
      "who": "yen",
      "type": "say",
-     "text": "Cột chỉ đỏ vô là biết đồ của chị. Khỏi lạc.",
+     "text": "Đồ của chị, chị cột chỉ đỏ. Nhìn vào là biết, khỏi lạc.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Kỳ Yên"
+     "ten": "Kỳ Phương"
     }
    ],
    "sfx": [],
@@ -516,7 +530,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Ai vừa bỏ gói này vô?",
+     "text": "Ai vừa thả gói này? Sao lại cột chỉ đỏ giống chị Phương?",
      "x": 50,
      "y": 6
     }
@@ -549,25 +563,25 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Tháo chỉ ra coi. Dây đồng xanh này quấn bằng tay, không ai bán.",
+     "text": "Bản lề quấn dây đồng xanh bằng tay. Không tiệm nào bán kiểu này.",
      "x": 50,
      "y": 6
     },
     {
      "who": "an",
      "type": "inner",
-     "text": "Gọng dính bụi xà nhà. Nó rơi từ trên cao.",
+     "text": "Tròng nứt, gọng dính bụi đen trên xà nhà. Chắc người đeo ngã từ trên cao xuống.",
      "x": 50,
      "y": 72
     },
     {
      "who": "bach",
      "type": "shout",
-     "text": "Cậu ơi! Cho bác xin cây dù! Tuần nào bác cũng quên!",
+     "text": "Con ơi! Cho bác xin lại cây dù! Tuần nào bác cũng bỏ quên!",
      "x": 10,
      "y": 91,
      "off": true,
-     "ten": "Bác Bách"
+     "ten": "Bác Rạng"
     }
    ],
    "sfx": [],
@@ -635,21 +649,21 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Bác… có hai cặp y vậy hả?",
+     "text": "Bác… có hai cặp kính giống hệt nhau hả?",
      "x": 26,
      "y": 7
     },
     {
      "who": "bach",
      "type": "say",
-     "text": "Làm gì có! Dây xanh này bác tự quấn. Cả thành phố một cặp!",
+     "text": "Làm gì có! Dây xanh này bác tự quấn. Cả thành phố chỉ có một cặp!",
      "x": 70,
      "y": 18
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Bách — bán đèn cổ ở phố Hạ",
+     "text": "Bác Rạng — bán đèn cổ ở phố Hạ",
      "x": 82,
      "y": 97
     }
@@ -688,21 +702,21 @@
     {
      "who": "bach",
      "type": "say",
-     "text": "Ủa, y chang! Ai khéo tay dữ vậy?",
+     "text": "Ủa, y chang kính của bác! Ai khéo tay dữ vậy?",
      "x": 68,
      "y": 7
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Bác hay leo cao không bác?",
+     "text": "Bác có hay leo trèo không bác?",
      "x": 28,
      "y": 18
     },
     {
      "who": "bach",
      "type": "say",
-     "text": "Treo đèn mà con. Leo thang suốt ngày!",
+     "text": "Bác bán đèn mà con. Leo thang treo đèn suốt ngày!",
      "x": 68,
      "y": 88
     }
@@ -732,6 +746,13 @@
    "background_en": "deep ink teal, soft shelf shapes",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Kính nứt. Tờ lịch của ngày mai. An sợ ngày mai bác sẽ ngã.",
+     "x": 50.0,
+     "y": 2.0
+    },
     {
      "who": "an",
      "type": "say",
@@ -774,7 +795,7 @@
     {
      "who": "bach",
      "type": "shout",
-     "text": "Hà hà! Cậu coi bói hả?",
+     "text": "Hà hà! Con coi bói hả?",
      "x": 32,
      "y": 8
     },
@@ -851,14 +872,14 @@
     {
      "who": "bach",
      "type": "say",
-     "text": "Vậy kính này bác gửi con. Nằm đây thì lấy gì mà vỡ!",
+     "text": "Vậy kính này bác gửi con giữ. Nằm ở đây thì lấy gì mà vỡ!",
      "x": 60,
      "y": 7
     },
     {
      "who": "bach",
      "type": "say",
-     "text": "Bác đeo đỡ cặp vuông cũ. Mờ mờ mà xài được.",
+     "text": "Bác đeo tạm cặp vuông cũ. Mờ thì bác thắp thêm đèn!",
      "x": 60,
      "y": 90
     }
@@ -897,7 +918,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Cuống phiếu bác giữ. Thứ Bảy tới lấy lại nha bác.",
+     "text": "Bác giữ nửa tờ phiếu này. Thứ Bảy bác tới lấy kính nha.",
      "x": 50,
      "y": 8
     }
@@ -961,21 +982,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tối hôm sau, gần chín giờ.",
+     "text": "Tối hôm sau, thứ Sáu, gần chín giờ.",
      "x": 50,
      "y": 2
     },
     {
      "who": "an",
      "type": "say",
-     "text": "Con dặn bác Bách rồi. Mà cứ thấy chưa đủ.",
+     "text": "Con dặn bác Rạng rồi. Mà con kẹt trực, không chạy qua coi được, lo quá.",
      "x": 28,
      "y": 14
     },
     {
      "who": "tho",
      "type": "say",
-     "text": "Nhắc được thì nhắc. Còn lại là việc của họ, con à.",
+     "text": "Mình nhắc được tới đó thôi. Còn lại là việc của họ, con à.",
      "x": 70,
      "y": 86
     }
@@ -1014,14 +1035,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười rưỡi.",
+     "text": "Mười rưỡi đêm.",
      "x": 50,
      "y": 2
     },
     {
      "who": "an",
      "type": "inner",
-     "text": "Ông lại nói chuyện với con Loa rồi…",
+     "text": "Trong buồng sau, ông lại nói chuyện với Mỏ Cam rồi…",
      "x": 30,
      "y": 88
     }
@@ -1101,21 +1122,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bảo Uyên — trung úy điều tra",
+     "text": "Bảo Trâm — trung úy điều tra",
      "x": 82,
      "y": 3
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Anh trực quầy này? Ông Bách bán đèn, anh biết không?",
+     "text": "Anh trực quầy này hả? Anh biết ông Rạng bán đèn không?",
      "x": 29,
      "y": 9
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Ông ấy ngã thang hồi chín giờ. Mất rồi.",
+     "text": "Chín giờ tối nay ông ấy ngã thang. Mất rồi.",
      "x": 62,
      "y": 88
     }
@@ -1173,14 +1194,14 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Kính nằm ngay dưới người ông ấy.",
+     "text": "Cặp kính này nằm ngay dưới người ông ấy.",
      "x": 50,
      "y": 7
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Còn đây là phiếu trong túi ổng: nhận giữ một cặp kính tròn.",
+     "text": "Trong túi thì có phiếu gửi kính ở quầy anh.",
      "x": 50,
      "y": 90
     }
@@ -1219,7 +1240,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Kính ở hiện trường rồi. Vậy anh đang giữ cái gì?",
+     "text": "Mà kính của ông ấy nằm ở hiện trường rồi. Vậy anh đang giữ cái gì?",
      "x": 66,
      "y": 8
     }
@@ -1252,14 +1273,14 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Cả hai cặp đều ở đây.",
+     "text": "Cặp nứt, cặp lành, cả hai đều ở đây.",
      "x": 50,
      "y": 5
     },
     {
      "who": "an",
      "type": "inner",
-     "text": "Vậy cặp dưới đất… là của ai?",
+     "text": "Vậy cặp dưới người bác Rạng… là của ai?",
      "x": 50,
      "y": 92
     }

@@ -1,7 +1,7 @@
 {
  "n": 7,
- "title": "Trả",
- "hook": "Khế trả đúng thứ hắn nợ. Không thiếu, không dư.",
+ "title": "Trả đúng thứ đã hứa",
+ "hook": "Kai giận cha mười bảy năm. Giờ Hòn Sói ở ngay trước mặt, còn cậu thì có sẵn một nắm tay bằng đá.",
  "panels": [
   {
    "id": "ch07-p01",
@@ -30,7 +30,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Thứ em cô để lại chỗ tôi. Tôi trả đây.",
+     "text": "Thứ em gái cô để lại, giờ tôi trả cô đây.",
      "x": 50,
      "y": 8
     }
@@ -63,7 +63,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Trả… trả con Mầm lại cho tui hả?!",
+     "text": "Ông… ông cho con Hana sống lại hả?!",
      "x": 50,
      "y": 8
     }
@@ -128,11 +128,11 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Lời của cô bé. “Em không khóc tới khi chị về.”",
+     "text": "Tờ giấy ghi lời hứa của cô bé. “Em không khóc tới khi chị về.”",
      "x": 50,
      "y": 88,
      "off": true,
-     "ten": "Khế"
+     "ten": "Ông Zen"
     }
    ],
    "sfx": [],
@@ -196,7 +196,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Tôi hứa trả “thứ em cô để lại”. Đâu có hứa trả em cô.",
+     "text": "Tôi hứa trả “thứ em gái cô để lại”. Tôi không hề hứa trả em cô.",
      "x": 50,
      "y": 8
     },
@@ -254,7 +254,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khuya. Dốc cuối lên đèo.",
+     "text": "Khuya. Kai một mình leo con dốc cuối lên đèo.",
      "x": 50,
      "y": 2
     }
@@ -287,7 +287,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Lạnh dữ… Ngồi nghỉ chút…",
+     "text": "Lạnh dữ… Đói dữ… Ngồi nghỉ chút…",
      "x": 50,
      "y": 8
     }
@@ -320,7 +320,7 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Không! Ngồi là ngủ. Ngủ là chết queo!",
+     "text": "Không được! Ngồi là ngủ, ngủ là chết cóng!",
      "x": 50,
      "y": 8
     }
@@ -353,14 +353,14 @@
     {
      "who": "ruoi",
      "type": "yell",
-     "text": "TUI KHÔNG NGỒI XUỐNG TỚI KHI THẤY MẶT ÔNG!",
+     "text": "TUI KHÔNG NGỒI XUỐNG TỚI KHI THẤY MẶT CHA!",
      "x": 50,
      "y": 8
     },
     {
      "who": "ruoi",
      "type": "say",
-     "text": "…Có ai nghe không?",
+     "text": "…Có ai nghe không? Đáp giùm một tiếng!",
      "x": 50,
      "y": 88
     }
@@ -441,7 +441,15 @@
    "action_en": "no humans, wide shot, dynamic, night, dark blue sky, snowstorm. {@trau} charges down a steep mountain ridge toward the viewer.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Bầy trâu tuyết của thần Mùa Đông tràn xuống.",
+     "x": 50.0,
+     "y": 2.0
+    }
+   ],
    "sfx": [
     {
      "text": "ĐÙNG ĐÙNG ĐÙNG",
@@ -478,7 +486,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Hèn gì bữa đó mày chạy xuống trấn. Trên này có thứ còn bự hơn.",
+     "text": "Thì ra bữa đó mày chạy xuống trấn là để trốn tụi này.",
      "x": 50,
      "y": 8
     },
@@ -488,7 +496,8 @@
      "text": "Ụt.",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Heo tuyết"
     }
    ],
    "sfx": [],
@@ -552,7 +561,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Quỳ cũng không… Ngồi cũng không…",
+     "text": "Không ngồi… Nhất định không ngồi…",
      "x": 50,
      "y": 8
     }
@@ -585,7 +594,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Ê, heo. Mày chạy đi. Tao đứng.",
+     "text": "Ê, heo. Mày chạy, tao đứng trên lưng. Đâu có tính là ngồi!",
      "x": 50,
      "y": 8
     },
@@ -595,7 +604,8 @@
      "text": "Ụt?",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Heo tuyết"
     }
    ],
    "sfx": [],
@@ -667,7 +677,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Tới đây được rồi. Mày xuống rước con Mơ giùm tao.",
+     "text": "Tới đây được rồi. Mày xuống rước Suzu giùm tao.",
      "x": 50,
      "y": 8
     },
@@ -705,6 +715,13 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Cùng lúc đó, dưới chân dốc.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "khe",
      "type": "say",
      "text": "Cô khóc xong chưa? Tôi muốn hỏi một câu.",
@@ -740,20 +757,20 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Đêm bão đó tôi đứng ngoài nhà bà cụ. Gió to quá, nghe sót chuyện cái vạch.",
+     "text": "Đêm bão ở nhà bà cụ, tôi có đứng ngoài nghe. Gió to, nghe câu được câu mất.",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Khế"
+     "ten": "Ông Zen"
     },
     {
      "who": "khe",
      "type": "say",
-     "text": "Cậu ấy đứng tới vạch chưa? Cô nói thật nhé.",
+     "text": "Cậu ấy đã cao tới cái vạch trên cột chưa? Cô nói thật nhé.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Khế"
+     "ten": "Ông Zen"
     }
    ],
    "sfx": [],
@@ -784,7 +801,7 @@
     {
      "who": "mo",
      "type": "inner",
-     "text": "Chả hỏi cái vạch… Chả ngán thằng Rưỡi cao tới đó.",
+     "text": "Cha Kai hứa tới khi con đứng ngang vai. Ông Zen sợ Kai cao tới đó rồi!",
      "x": 50,
      "y": 8
     }
@@ -810,11 +827,11 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mùa thu vừa rồi, tui đứng vô vừa khít.",
+     "text": "Mùa thu vừa rồi, con đứng vô vừa khít.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     }
    ],
    "sfx": [],
@@ -852,7 +869,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Đứng vô cái vạch mẹ nó khắc, còn thiếu cả gang.",
+     "text": "Đứng vô cái vạch mẹ nó khắc, còn thiếu cả gang tay.",
      "x": 50,
      "y": 88
     }
@@ -950,14 +967,14 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Ổng tin liền! Yêu đâu biết nói dối, nên ổng quen tin người ta rồi.",
+     "text": "Tin liền kìa! Chắc tưởng mình khóc hết hơi rồi, không còn sức xạo.",
      "x": 50,
      "y": 8
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Câu hỏi để dành, tao cũng còn nguyên.",
+     "text": "Mà câu hỏi để dành của mình còn nguyên.",
      "x": 50,
      "y": 88
     }
@@ -990,14 +1007,14 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Cách cứu em, bà cụ chỉ chị rồi. Khỏi cần tới ổng.",
+     "text": "Bà cụ nói rồi, có người giữ lời giùm thì em sẽ sống lại.",
      "x": 50,
      "y": 8
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Mầm. Mình đi đòi nợ.",
+     "text": "Đi, Hana. Chị em mình lên hỏi tội ông cáo.",
      "x": 50,
      "y": 92
     }
@@ -1027,7 +1044,7 @@
      "x": 50,
      "y": 6,
      "off": true,
-     "ten": "Mơ"
+     "ten": "Suzu"
     },
     {
      "who": "heo",
@@ -1039,11 +1056,11 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "…Cái thằng khùng đó.",
+     "text": "…Thằng Kai kêu hả? Cái đồ khùng.",
      "x": 50,
      "y": 94,
      "off": true,
-     "ten": "Mơ"
+     "ten": "Suzu"
     }
    ],
    "sfx": [],

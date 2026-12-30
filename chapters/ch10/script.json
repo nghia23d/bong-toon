@@ -1,7 +1,7 @@
 {
   "n": 10,
   "title": "Gió về",
-  "hook": "Hết phần một.",
+  "hook": "Gió đã về. Nagi lại có thêm một lá thư phải giao.",
   "panels": [
     {
       "id": "ch10-p01",
@@ -37,21 +37,21 @@
         {
           "who": "tran",
           "type": "say",
-          "text": "Con vẫn nhớ ta. Lão phu đã trách gió oan.",
+          "text": "Con bé chờ lão phu viết trước, còn lão phu thì chờ nó…",
           "x": 30,
           "y": 8
         },
         {
           "who": "tran",
           "type": "shout",
-          "text": "Cổng gió, mở!",
+          "text": "Cổng gió, mở ra!",
           "x": 24,
           "y": 26
         },
         {
           "who": "tran",
           "type": "say",
-          "text": "Thả con cáo đi.",
+          "text": "Lão phu đổ oan cho gió rồi. Con cáo kia, đi đi.",
           "x": 30,
           "y": 90
         }
@@ -175,16 +175,9 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Vân Đô thở lại.",
+          "text": "Gió lại thổi khắp Vân Đô.",
           "x": 50,
           "y": 2
-        },
-        {
-          "who": "",
-          "type": "narr",
-          "text": "Từng lá thư được nhặt lại, đi nốt đường của nó.",
-          "x": 50,
-          "y": 98
         }
       ],
       "sfx": [],
@@ -204,7 +197,15 @@
       "action_en": "the portly old courier (grey topknot, headband, drooping moustache, brown robe) launches on his flying sabre along a reborn wind stream with a fat bundle of letters under his arm; the gust blows the tea straight out of the cup in his other hand into his face",
       "background_en": "glowing wind stream, pagoda roofs",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Thư dán diều cũng theo gió bay về, không thiếu lá nào.",
+          "x": 50.0,
+          "y": 2.0
+        }
+      ],
       "sfx": [
         {
           "text": "phụt",
@@ -239,18 +240,18 @@
       "technique": null,
       "dialogue": [
         {
-          "who": "sam",
-          "type": "say",
-          "text": "Hừ. Lần này… coi như hòa.",
-          "x": 50,
-          "y": 88
-        },
-        {
           "who": "",
           "type": "narr",
-          "text": "Gió về kịp đỡ lấy Sấm.",
+          "text": "Gió về vừa kịp đỡ lấy Rai.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
+          "who": "sam",
+          "type": "say",
+          "text": "Ha ha! Ta đỡ tân binh, gió đỡ lại ta. Huề nhé!",
           "x": 50,
-          "y": 2
+          "y": 88
         }
       ],
       "sfx": [],
@@ -287,7 +288,7 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Đi đi. Nhà ngươi ở ngoài đó.",
+          "text": "Đi đi. Bầy của ngươi kìa. Ta hết tem cho ngươi gặm rồi.",
           "x": 72,
           "y": 8
         }
@@ -359,7 +360,7 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Đồ lì. Giống ai không biết.",
+          "text": "Đồ lì. Không biết giống ai nữa.",
           "x": 40,
           "y": 88
         }
@@ -438,7 +439,7 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Gió về rồi. Vá cánh xong, Mộc Điểu bay tiếp được.",
+          "text": "Bốn mươi thuyền gạo đang về. Giờ tính tiền mái nhà được rồi.",
           "x": 50,
           "y": 88
         }
@@ -464,7 +465,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Chiều hôm đó, hẻm Chuông Gió.",
+          "text": "Lão Genzo xuống phố xin lỗi cả thành. Chiều đó, lão tới quán bà Ume.",
           "x": 50,
           "y": 2
         }
@@ -511,14 +512,14 @@
         {
           "who": "batu",
           "type": "say",
-          "text": "Lão nương tới muộn. Muộn mười năm.",
+          "text": "Lá thư tới trễ là tại già này. Xin lỗi ông.",
           "x": 74,
           "y": 8
         },
         {
           "who": "tran",
           "type": "say",
-          "text": "Lão phu cũng có lỗi. Mười năm, chỉ biết trách gió.",
+          "text": "Bà mất một chân vì nó. Lão phu mới phải xin lỗi.",
           "x": 24,
           "y": 20
         },
@@ -593,7 +594,15 @@
       "action_en": "on a low table two cups of hot tea side by side, steam curling; TRAN's tall black gauze hat set down beside them; BA TU's hand in a dark sleeve pours, TRAN's long hands in wide black sleeves hold a cup",
       "background_en": "warm wooden table, lantern light",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Uống trà xong, lão Genzo ngồi viết thư trả lời con gái.",
+          "x": 50.0,
+          "y": 2.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "long",
@@ -640,7 +649,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Vy qua chuyến thử. Tín sứ chính thức, tuyến Bắc.",
+          "text": "Giao xong lá thư khó nhất, Nagi thành tín sứ chính thức.",
           "x": 50,
           "y": 2
         }
@@ -706,7 +715,7 @@
         {
           "who": "sam",
           "type": "say",
-          "text": "Tín sứ. Đuổi kịp ta đi.",
+          "text": "Giỏi thì đuổi kịp hạng nhất đi, tín sứ!",
           "x": 75,
           "y": 88
         }
@@ -751,9 +760,16 @@
       "technique": null,
       "dialogue": [
         {
+          "who": "",
+          "type": "narr",
+          "text": "Một tháng sau, con gái lão Genzo gửi thư về cho cha.",
+          "x": 50.0,
+          "y": 2.0
+        },
+        {
           "who": "vy",
           "type": "inner",
-          "text": "Một dấu sáp lạ nữa. Ai đang đợi?",
+          "text": "Đi thôi, Mochi. Lá thư này không được trễ ngày nào.",
           "x": 40,
           "y": 10
         },

@@ -4,7 +4,7 @@ Thể loại: hành động, võ phép, tình bạn · Gói văn phong: `docs/th
 > Có lộ cốt truyện. Đừng kể lại cho chủ dự án trong chat: chủ dự án muốn tự đọc.
 
 ## Một câu
-Mun là đứa duy nhất trong Làng Nến không có bóng. Nó chỉ mạnh khi có người gật đầu cho mượn bóng, mà cả làng không ai chịu cho.
+Haru là đứa duy nhất trong Làng Nến không có bóng. Nó chỉ mạnh khi có người gật đầu cho mượn bóng, mà cả làng không ai chịu cho.
 
 ## Nguồn duy nhất
 Luật về bóng, sự thật, bảng giờ, ai biết gì, gieo và trả, mười chương: `truyen/ke-muon-bong/story/outline.md`. Đọc file đó trước khi sửa chương nào.
@@ -14,9 +14,9 @@ Năm người với một cái bóng nhỏ (Cộc). Hồ sơ và bộ chữ vẽ
 
 ## Tranh
 - Lời tả từng khung: `truyen/ke-muon-bong/ta-anh.json`. Thẻ nét, đồ vật cố định: `world.json → anime`.
-- Mun và Lặng không bao giờ có bóng dưới chân. Thầy Dù ra ngoài trời là che dù, trừ sau khi ngã ở chương 5.
-- Áo đỏ của Mun: có từ chương 1 tới giữa chương 6, chương 6 (từ khung 6) tới chương 8 chỉ áo đen cổ cao, chương 9 mặc lại.
-- Mặt nạ của Lặng: tháo ở cuối chương 6, từ đó để mặt trần.
+- Haru và Shiro không bao giờ có bóng dưới chân. Thầy Kumo ra ngoài trời là che dù, trừ sau khi ngã ở chương 5.
+- Áo đỏ của Haru: có từ chương 1 tới giữa chương 6, chương 6 (từ khung 6) tới chương 8 chỉ áo đen cổ cao, chương 9 mặc lại.
+- Mặt nạ của Shiro: tháo ở cuối chương 6, từ đó để mặt trần.
 - Trăng: gần Ngày Trời Tắt nên chỉ có trăng lưỡi liềm hoặc không trăng, không vẽ trăng tròn.
 - Ảnh gốc PNG ở `chapters/*/out/` không lên git.
 

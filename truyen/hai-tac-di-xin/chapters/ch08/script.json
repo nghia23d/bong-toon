@@ -1,7 +1,7 @@
 {
  "n": 8,
  "title": "Thiếu một",
- "hook": "Lính thưa: cờ đó thiếu một miếng. Lụa đặt tay lên túi áo: “Tôi biết.”",
+ "hook": "Trăm tàu Hãng vây kín. Còn một thứ gió chưa ai thử: gió của Gòn.",
  "panels": [
   {
    "id": "ch08-p01",
@@ -22,6 +22,13 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Gòn ghép các khúc lời dặn lại thành một câu.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "chi",
      "type": "say",
      "text": "“Chừng nào… tụi bây… chịu đem thứ mình quý… cho nhau…”",
@@ -31,7 +38,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "“…mà không tính tiền… thì ráp tao lại…” Còn hụt khúc cuối.",
+     "text": "“…mà không tính tiền… thì ráp tao lại…” Còn thiếu khúc cuối.",
      "x": 50,
      "y": 88
     }
@@ -64,14 +71,14 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Cờ Đầu Tiên. Hồi xưa treo trên Cột Cờ, gió trời thổi cho cả biển.",
+     "text": "Hồi xưa cờ này treo trên Cột Cờ. Gió trời thổi cho cả biển.",
      "x": 50,
      "y": 8
     },
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Ai cũng nói nó mất rồi. Ai dè mấy nhà giành nhau, giành tới rách.",
+     "text": "Ai cũng tưởng nó chìm mất. Chắc hồi đó mấy nhà giành nhau rồi xé ra.",
      "x": 50,
      "y": 88
     }
@@ -104,7 +111,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Vậy là tụi mình ôm nó nãy giờ mà không hay hả?",
+     "text": "Vậy là mấy bữa nay mình treo nó trên bè mà không hay?",
      "x": 50,
      "y": 8
     }
@@ -137,7 +144,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Treo lên là ai cũng có gió! Khỏi ai thuê của ai nữa!",
+     "text": "Treo nó lên Cột Cờ là cả biển có gió! Khỏi ai phải thuê nữa!",
      "x": 50,
      "y": 8
     }
@@ -170,7 +177,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "…Treo luôn hả?",
+     "text": "…Treo lên rồi… là để luôn trên đó hả?",
      "x": 50,
      "y": 8
     }
@@ -277,11 +284,11 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Hụt có một ô, chắc trời bỏ qua ha?",
+     "text": "Thiếu có một ô, chắc trời bỏ qua ha?",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     }
    ],
    "sfx": [],
@@ -340,21 +347,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hạ cờ xuống coi lại.",
+     "text": "Cả nhóm hạ cờ xuống xem lại.",
      "x": 50,
      "y": 2
     },
     {
      "who": "chi",
      "type": "say",
-     "text": "Miếng trắng này… đường kim này đâu phải của tui.",
+     "text": "Miếng trắng này… đường kim đâu phải của tui.",
      "x": 50,
      "y": 76
     },
     {
      "who": "chi",
      "type": "say",
-     "text": "Vải bao gối mà.",
+     "text": "Đây là vải bao gối mà!",
      "x": 50,
      "y": 93
     }
@@ -387,7 +394,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Tui gỡ ra hồi hôm.",
+     "text": "Miếng thật ở đây. Đêm qua tui lén gỡ ra.",
      "x": 50,
      "y": 8
     }
@@ -493,7 +500,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "…Hồi đó má cho gió một mình tui.",
+     "text": "Hồi đó má kêu gió cho một mình tui.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -502,7 +509,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Giờ có cả biển đang chèo tay.",
+     "text": "Mà giờ cả biển đang cần gió. May lại đi, Gòn.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -537,7 +544,7 @@
     {
      "who": "bakhia",
      "type": "say",
-     "text": "Vẫn im. Hay là chuyện xưa nói xạo?",
+     "text": "Vẫn im. Hay mấy lời dặn hồi xưa là xạo?",
      "x": 50,
      "y": 92,
      "off": true,
@@ -572,7 +579,7 @@
     {
      "who": "chi",
      "type": "inner",
-     "text": "Ô trống. Tại mình chưa cho.",
+     "text": "Còn ô trống kia. Tại mình chưa dám cho miếng của mình…",
      "x": 50,
      "y": 8
     }
@@ -650,14 +657,14 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Hôm ăn tối tôi đã ngờ nó là lá cờ. Tưởng vải bạc hết là xong.",
+     "text": "Hôm mời cô ăn tối, tôi đã nhận ra lá cờ xưa. Tôi tưởng nó phai màu là xong.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lua",
      "type": "say",
-     "text": "Bao nhiêu cũng được. Cô nói số đi.",
+     "text": "Tôi mua. Bao nhiêu cũng được, cô nói số đi.",
      "x": 50,
      "y": 88
     }
@@ -730,7 +737,7 @@
     {
      "who": "lua",
      "type": "say",
-     "text": "Tôi đốt.",
+     "text": "Mua xong, tôi đốt.",
      "x": 50,
      "y": 88
     }
@@ -929,7 +936,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Kêu gió là thằng Chỉ bay mất! Ăn đỡ cái vá nha!",
+     "text": "Kêu gió thì thằng Gòn rớt mất! Ăn đỡ cái vá nha!",
      "x": 50,
      "y": 8
     }
@@ -1123,11 +1130,11 @@
     {
      "who": "chi",
      "type": "yell",
-     "text": "TUI CÓ NHÌN XUỐNG ĐÂU NGHE!!!",
+     "text": "TUI VẪN KHÔNG CÓ NHÌN XUỐNG NHA!!!",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     }
    ],
    "sfx": [],
@@ -1151,14 +1158,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trên tàu Hãng, buồm lại trở chứng.",
+     "text": "Chuyện Hãng lấy gió của dân đồn tới xưởng may. Buồm Hãng cũng bắt đầu phai màu.",
      "x": 50,
      "y": 2
     },
     {
      "who": "linh",
      "type": "say",
-     "text": "Sơn trắng lại lẹ lên! Buồm bà Lành bạc nữa rồi!",
+     "text": "Bà Lành hết muốn cho rồi! Sơn che lại lẹ lên!",
      "x": 50,
      "y": 76
     },
@@ -1191,7 +1198,7 @@
     {
      "who": "linh",
      "type": "say",
-     "text": "Thưa Đô Đốc, cờ đó thiếu một miếng. Hình vầy nè.",
+     "text": "Thưa Đô Đốc, cờ đó còn thiếu một miếng, hình dạng như vầy ạ.",
      "x": 50,
      "y": 8
     }
@@ -1231,7 +1238,7 @@
     {
      "who": "lua",
      "type": "inner",
-     "text": "Miếng đó, hai chục năm nay mình đốt không nỡ. Nên phải đốt mấy miếng kia.",
+     "text": "Miếng đó trong túi mình. Không nỡ đốt nó, đành đốt lá cờ cho khỏi đủ bộ.",
      "x": 50,
      "y": 92
     }

@@ -10,7 +10,7 @@ Nghĩa Toon: web đọc truyện tranh cuộn dọc tiếng Việt, nhiều truy
 3. Dễ hiểu trước, hay sau: người đọc lướt trên điện thoại phải hiểu ngay.
 4. AI vẽ không vẽ chữ vào ảnh; mọi chữ là HTML. Không bịa lượt đọc, đánh giá, xếp hạng. Không đưa `tools/ve-anh/mau-net/`, `mau-ui/` lên git (repo công khai).
 5. Giao diện là của nền tảng nhiều truyện. Màu, họa tiết riêng của truyện chỉ nằm trong trang của truyện đó.
-6. Việc lớn xong: **tự soát trước** (từng khung so `action_en` + thoại; logic, mốc thời gian), sửa xong mới cho agent Claude khác chấm (`docs/quy-trinh/5-cham-diem.md`), tối đa 3 vòng. Codex chỉ vẽ, không chấm. Chữ truyện mới > 9; ảnh nhất quán ≥ 8,5 và chung ≥ 8. Chuẩn mẫu: Gió Ngược.
+6. Việc lớn xong: **tự soát trước** (từng khung so `action_en` + thoại; logic, mốc thời gian), sửa xong mới cho agent Claude khác chấm (`docs/quy-trinh/5-cham-diem.md`), tối đa 3 vòng. Codex chỉ vẽ, không chấm. Chữ truyện mới > 9; ảnh nhất quán ≥ 8,5 và chung ≥ 8. Chuẩn mẫu: Ai Nhốt Gió?.
 7. Trước việc nặng (vẽ, build, sao chép) xem `df -h /System/Volumes/Data`: build cần > 3 GB, vẽ bằng máy cần > 12 GB. Không tạo bản sao repo đầy đủ.
 8. Trước khi push: `npm run build` xanh; chụp 390px và 1440px không tràn, không lỗi console, bong bóng không đè nhau.
 9. Đẩy `main` không làm web đổi: lên web bằng `npm run deploy`.

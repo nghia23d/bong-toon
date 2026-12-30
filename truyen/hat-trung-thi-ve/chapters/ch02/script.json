@@ -1,7 +1,7 @@
 {
  "n": 2,
  "title": "Con Ầm",
- "hook": "Đêm nào bà cũng gõ ba tiếng.",
+ "hook": "Sáng đi học lại, cả lớp ngủ gục. Lay cỡ nào cũng không ai dậy.",
  "panels": [
   {
    "id": "ch02-p01",
@@ -15,13 +15,20 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Sáng mùng một Tết.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "bay",
      "type": "yell",
      "text": "BÀ NÓ ƠI!!! ĂN SÁNG CHƯA!!!",
      "x": 50,
      "y": 60,
      "off": true,
-     "ten": "Ông Bảy"
+     "ten": "Ông Két"
     }
    ],
    "sfx": [
@@ -60,7 +67,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Mùng một Tết mà ổng la gì dữ vậy trời!",
+     "text": "Trời ơi, ngói nhà mình bay hết rồi! Ai la dữ vậy?",
      "x": 50,
      "y": 8
     }
@@ -86,14 +93,14 @@
     {
      "who": "co",
      "type": "say",
-     "text": "Có lá bài trong bụng ổng đó. Con Ầm.",
+     "text": "Ông Két la đó! Lá bài Con Ầm chui vô bụng ông. Tui ghét nó nhất!",
      "x": 50,
      "y": 8
     },
     {
      "who": "co",
      "type": "say",
-     "text": "Bài chui vô ai thì điều người đó giấu phình to ra.",
+     "text": "Bài chui vô ai thì quậy theo đúng chuyện người đó đang giấu.",
      "x": 50,
      "y": 90
     }
@@ -117,9 +124,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Ông Két — thợ sửa xe đạp",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "bay",
      "type": "yell",
-     "text": "MUA GÌ!!! NÓI LỚN LÊN!!!",
+     "text": "SỬA GÌ!!! NÓI LỚN LÊN!!!",
      "x": 50,
      "y": 8
     }
@@ -193,7 +207,7 @@
     {
      "who": "ho",
      "type": "inner",
-     "text": "Hễ có người nghe là cổ mình cứng ngắc.",
+     "text": "Không hát là sập nhà mất! Mà hát trước mặt người ta, cổ mình cứng ngắc.",
      "x": 50,
      "y": 8
     }
@@ -252,7 +266,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trật.",
+     "text": "Trật. Con Ầm ăn mất một chữ, rồi rống to hơn.",
      "x": 50,
      "y": 2
     }
@@ -300,11 +314,11 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Mất chữ “trời” rồi hả? Chữ bà xài nhiều nhất luôn.",
+     "text": "Mất chữ “trời” rồi. Trúng ngay chữ Sơn Ca xài nhiều nhất luôn!",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Vang"
+     "ten": "Chòe"
     }
    ],
    "sfx": [],
@@ -335,7 +349,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Ổng la vậy mà tui ngủ ngon ghê.",
+     "text": "Ông Két la vậy mà sáng nay tui ngủ ngon ghê.",
      "x": 50,
      "y": 8
     }
@@ -368,7 +382,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Cả phố bể kính, mà ông ngủ được?",
+     "text": "Cả phố bể kính mà Chích Chòe vẫn ngủ được hả?",
      "x": 50,
      "y": 8
     }
@@ -401,14 +415,14 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Tui có nghe đâu. Từ năm mười một tuổi lận.",
+     "text": "Tui điếc năm năm rồi. Ai hỏi tui cũng cười trừ, nên ít ai biết.",
      "x": 50,
      "y": 8
     },
     {
      "who": "vang",
      "type": "say",
-     "text": "Nói chuyện với tui thì đừng quay mặt đi là được.",
+     "text": "Tui nhìn miệng là biết Sơn Ca nói gì. Đừng quay mặt đi là được.",
      "x": 50,
      "y": 90
     }
@@ -441,7 +455,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Vậy... tui hát, ông cũng...",
+     "text": "Vậy tui hát, Chích Chòe cũng đâu có nghe...",
      "x": 50,
      "y": 8
     }
@@ -474,7 +488,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Hát đi! Tui là khán giả dễ nhất phố này.",
+     "text": "Hát đi! Hát dở cỡ nào tui cũng đâu có biết!",
      "x": 50,
      "y": 8
     }
@@ -500,7 +514,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Vang chỉ. Hò nhìn qua khe cửa.",
+     "text": "Chích Chòe chỉ vào tiệm: ông Két đang lắc chuông sát bên tai.",
      "x": 50,
      "y": 2
     }
@@ -526,11 +540,11 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Bả kêu ba lần rồi. Ổng không quay lại.",
+     "text": "Vợ ông kêu ba lần rồi. Ông vẫn không quay lại.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Vang"
+     "ten": "Chòe"
     }
    ],
    "sfx": [],
@@ -561,7 +575,7 @@
     {
      "who": "ho",
      "type": "inner",
-     "text": "Ổng đâu có giận. Ổng...",
+     "text": "Ông Két đâu có giận. Tai ông nghe không rõ nữa!",
      "x": 50,
      "y": 8
     }
@@ -594,7 +608,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "♪ Ai la vỡ ngói rung nhà, tai không còn rõ, sợ bà nó hay...",
+     "text": "♪ Ai la vỡ ngói rung nhà, tai nghe không rõ, giấu bà kẻo lo...",
      "x": 50,
      "y": 8
     }
@@ -627,7 +641,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Vang đọc môi Hò, rồi múa tay diễn lại: ngói vỡ, lỗ tai, bà vợ.",
+     "text": "Sợ ông Két nghe không rõ, Chích Chòe múa tay diễn lại câu hát.",
      "x": 50,
      "y": 2
     }
@@ -653,7 +667,7 @@
     {
      "who": "bay",
      "type": "say",
-     "text": "Tui sợ bả biết... rồi bả lo.",
+     "text": "Tui không dám nói. Sợ bà nó biết rồi bà nó lo.",
      "x": 50,
      "y": 8
     }
@@ -705,9 +719,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "“Ông già ơi. Tui biết lâu rồi. Tui chờ ông nói.”",
+     "text": "Vợ ông Két nói thật chậm, cho ông nhìn miệng kịp.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "vo",
+     "type": "say",
+     "text": "Tui biết lâu rồi ông ơi. Tui chờ ông nói thôi.",
+     "x": 50.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -738,7 +759,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Bài một: “Ăn cơm chưa”. Khỏi la, khỏi bể kính.",
+     "text": "Con dạy ông nói bằng tay nha. Bài một: “Ăn cơm chưa?”",
      "x": 50,
      "y": 8
     }
@@ -771,7 +792,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Trời ơi! Trời! Trời! Trời! Đã ghê!",
+     "text": "Trời ơi! Trời! Lấy lại được chữ “trời” rồi!",
      "x": 50,
      "y": 8
     }
@@ -804,7 +825,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tối. Sau vách, bà Sáu lại gõ mõ.",
+     "text": "Đêm xuống. Bên kia vách, bà Phượng lại gõ mõ ba tiếng, như mọi đêm.",
      "x": 50,
      "y": 2
     }
@@ -845,7 +866,7 @@
     {
      "who": "ho",
      "type": "inner",
-     "text": "Bà lại mơ thấy hồi còn hô bài. Tại con hết.",
+     "text": "Đêm nào bà cũng gõ ba tiếng... Mà ba tiếng là báo hát trúng. Bà gõ cho ai?",
      "x": 50,
      "y": 8
     }

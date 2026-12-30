@@ -1,7 +1,7 @@
 {
  "n": 2,
- "title": "Nửa câu",
- "hook": "Trên xe chỉ có một cái bọc. Mơ đang nói chuyện với ai?",
+ "title": "Nửa câu hứa",
+ "hook": "Trong cái bọc có gì mà Suzu phải dỗ? Còn trước mặt là Hồ Nhớ: nghe tiếng gọi mà quay đầu là bị nuốt.",
  "panels": [
   {
    "id": "ch02-p01",
@@ -30,21 +30,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Còn mười một ngày.",
+     "text": "Suzu nhận dẫn Kai lên Đèo Câm. Còn mười một ngày nữa là đông chí.",
      "x": 50.0,
      "y": 4.0
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Leo dốc thẳng thì một đêm là tới. Mà đóng băng rồi, leo không nổi.",
+     "text": "Đường thẳng lên đèo đóng băng rồi, leo không nổi.",
      "x": 25.0,
      "y": 15.0
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Nên phải đi vòng, mười ngày. Tiền dẫn đường hai chục, cho mày nợ.",
+     "text": "Phải đi vòng mười ngày. Công dẫn đường hai chục đồng, cho mày nợ.",
      "x": 30.0,
      "y": 94.0
     }
@@ -71,11 +71,11 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Nặng dữ ha. Để tao kéo cho.",
+     "text": "Xe nặng dữ. Để tao kéo cho.",
      "x": 50.0,
      "y": 8.0,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     }
    ],
    "sfx": [],
@@ -107,7 +107,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Đừng rờ.",
+     "text": "Đừng rờ!",
      "x": 50.0,
      "y": 90.0
     }
@@ -141,7 +141,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "…Bùa nằm trong bọc đó. Người lạ rờ vô là hết linh.",
+     "text": "…Trong bọc toàn là bùa. Người lạ rờ vô là hết linh.",
      "x": 50.0,
      "y": 78.0
     },
@@ -152,7 +152,7 @@
      "x": 50.0,
      "y": 93.0,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     }
    ],
    "sfx": [],
@@ -177,7 +177,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Quán trọ lưng chừng núi. Khách nào cũng phải ghé.",
+     "text": "Chập tối, hai người ghé một quán trọ lưng chừng núi.",
      "x": 50.0,
      "y": 6.0
     }
@@ -204,11 +204,11 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Chủ quán mê tượng ghê.",
+     "text": "Chủ quán mê tượng đá ghê.",
      "x": 50.0,
      "y": 94.0,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     }
    ],
    "sfx": [],
@@ -267,7 +267,7 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Thơm quá! Tao ăn hết nồi này!",
+     "text": "Cháo thơm quá! Tao ăn hết nồi này cho coi!",
      "x": 50.0,
      "y": 91.0
     }
@@ -335,11 +335,11 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Mày vừa hứa đó.",
+     "text": "Trời ơi! Nói chắc nịch vậy là thành hứa rồi đó!",
      "x": 50.0,
      "y": 76.0,
      "off": true,
-     "ten": "Mơ"
+     "ten": "Suzu"
     },
     {
      "who": "ruoi",
@@ -369,7 +369,7 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dan",
+     "who": "chuquan",
      "type": "say",
      "text": "Trăm người ăn đó con.",
      "x": 76.0,
@@ -397,16 +397,16 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dan",
+     "who": "chuquan",
      "type": "say",
-     "text": "Quán bà có lệ: ai mạnh miệng là cả quán đáp “nghe rồi”.",
+     "text": "Quán này có lệ, ai mạnh miệng là cả quán đáp “nghe rồi”.",
      "x": 50.0,
      "y": 73.0
     },
     {
-     "who": "dan",
+     "who": "chuquan",
      "type": "say",
-     "text": "Ăn không hết là hoá đá, ra đứng với mấy người kia.",
+     "text": "Con ăn không hết là hoá đá, ra đứng chung với mấy người kia.",
      "x": 50.0,
      "y": 92.0
     }
@@ -431,9 +431,9 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "dan",
+     "who": "chuquan",
      "type": "say",
-     "text": "Mấy người đó là người thường đó con.",
+     "text": "Mấy bức tượng đó hồi trước là người thật đó con.",
      "x": 50.0,
      "y": 60.0,
      "off": true,
@@ -446,12 +446,12 @@
      "x": 50.0,
      "y": 76.0,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     },
     {
-     "who": "dan",
+     "who": "chuquan",
      "type": "say",
-     "text": "Yêu quái mà đáp “nghe rồi” thì người thường nuốt lời cũng hoá đá.",
+     "text": "Ừ. Người hứa mà có yêu quái đáp “nghe rồi” thì cũng dính luật y vậy.",
      "x": 50.0,
      "y": 92.0,
      "off": true,
@@ -596,7 +596,7 @@
     {
      "who": "mo",
      "type": "inner",
-     "text": "…Lạnh ngắt.",
+     "text": "Hoá đá rồi… có còn nghe được gì không?",
      "x": 76.0,
      "y": 7.0
     }
@@ -657,14 +657,14 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Cậu ăn giỏi thật.",
+     "text": "Cậu ăn giỏi thật. Tôi cứ tưởng quán sắp có thêm một bức tượng.",
      "x": 50.0,
      "y": 80.0
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Khế — giữ sổ hứa",
+     "text": "Zen — giữ cuốn sổ ghi lời hứa",
      "x": 50.0,
      "y": 98.0
     }
@@ -710,14 +710,14 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mùi cáo.",
+     "text": "Ông có mùi cáo.",
      "x": 24.0,
      "y": 13.0
     },
     {
      "who": "khe",
      "type": "say",
-     "text": "Phải. Còn cậu có mùi con sói trên Đèo Câm.",
+     "text": "Phải, tôi là cáo. Còn cậu có mùi của con sói trên Đèo Câm.",
      "x": 72.0,
      "y": 66.0
     }
@@ -799,7 +799,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Đêm ông ấy hứa, tôi là người nghe.",
+     "text": "Đêm cha cậu hứa, chính tôi là người đáp “nghe rồi”.",
      "x": 70.0,
      "y": 82.0
     }
@@ -833,23 +833,23 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Ổng hứa cái gì?",
+     "text": "Cha tui hứa cái gì?",
      "x": 24.0,
      "y": 5.0,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     },
     {
      "who": "khe",
      "type": "say",
-     "text": "Lời ông ấy hứa có ghi trong sổ. Tôi bán cho cậu một nửa.",
+     "text": "Trong sổ này có ghi. Tôi bán cho cậu nửa câu.",
      "x": 50.0,
      "y": 63.0
     },
     {
      "who": "khe",
      "type": "say",
-     "text": "Giá là cậu hứa với tôi: tới Đèo Câm trước khi hết đêm đông chí.",
+     "text": "Đổi lại, cậu hứa tới Đèo Câm trước khi hết đêm đông chí.",
      "x": 50.0,
      "y": 93.0
     }
@@ -883,16 +883,16 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mơ, mày thấy sao?",
+     "text": "Suzu, mày thấy sao?",
      "x": 72.0,
      "y": 78.0,
      "off": true,
-     "ten": "Rưỡi"
+     "ten": "Kai"
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Mơ cắn bánh, không nhìn Rưỡi.",
+     "text": "Suzu cắn bánh, không nhìn Kai.",
      "x": 50.0,
      "y": 95.0
     }
@@ -926,7 +926,7 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Trễ là tao hoá đá y mấy người này đó.",
+     "text": "Tới trễ là tao hoá đá y mấy người này đó.",
      "x": 64.0,
      "y": 20.5
     },
@@ -937,14 +937,7 @@
      "x": 17.0,
      "y": 50.0,
      "off": true,
-     "ten": "Mơ"
-    },
-    {
-     "who": "ruoi",
-     "type": "say",
-     "text": "Ừ. Với lại tao muốn biết ổng hứa cái gì.",
-     "x": 66.0,
-     "y": 84.0
+     "ten": "Suzu"
     }
    ],
    "sfx": [],
@@ -987,7 +980,7 @@
      "x": 50.0,
      "y": 93.0,
      "off": true,
-     "ten": "Khế"
+     "ten": "Ông Zen"
     }
    ],
    "sfx": [],
@@ -1016,7 +1009,7 @@
      "x": 50.0,
      "y": 88.0,
      "off": true,
-     "ten": "Khế"
+     "ten": "Ông Zen"
     }
    ],
    "sfx": [],
@@ -1047,15 +1040,8 @@
    "dialogue": [
     {
      "who": "ruoi",
-     "type": "inner",
-     "text": "Tới khi con tao đứng ngang vai tao…",
-     "x": 50.0,
-     "y": 76.0
-    },
-    {
-     "who": "ruoi",
      "type": "say",
-     "text": "Tức là hứa nuôi tui tới lớn. Vậy mà ổng bỏ đi.",
+     "text": "Tức là cha hứa nuôi tui tới lớn. Vậy mà cha bỏ đi.",
      "x": 50.0,
      "y": 93.0
     }
@@ -1089,7 +1075,7 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Đó là cậu tự suy ra. Tôi không nói vậy.",
+     "text": "Đó là cậu tự suy ra, tôi không nói vậy. Yêu quái đâu biết nói dối.",
      "x": 32.0,
      "y": 91.0
     }
@@ -1123,7 +1109,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Khoan. Câu này cụt đầu. Nửa trước đâu?",
+     "text": "Không nói dối, nhưng nói thiếu! Đọc nửa câu đầu ra, không là tui khỏi dẫn!",
      "x": 74.0,
      "y": 84.0
     }
@@ -1163,21 +1149,21 @@
     {
      "who": "khe",
      "type": "say",
-     "text": "Nửa đó không bán. Hỏi mấy lần cũng vậy.",
+     "text": "Nửa đó tôi không bán, hỏi mấy lần cũng vậy.",
      "x": 30.0,
      "y": 64.0
     },
     {
      "who": "khe",
      "type": "say",
-     "text": "Bù lại, cô hỏi câu khác đi. Tôi trả lời hết, không thiếu chữ nào.",
+     "text": "Cô cứ dẫn đường. Hôm nào cô hỏi một câu khác, tôi trả lời không giấu chữ nào.",
      "x": 32.0,
      "y": 79.0
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Ờ, nghe rồi. Để dành đó.",
+     "text": "Ờ, nghe rồi. Câu đó tui để dành.",
      "x": 78.0,
      "y": 92.0
     }
@@ -1211,7 +1197,7 @@
     {
      "who": "khe",
      "type": "inner",
-     "text": "…Khoan. Mình vừa hứa?",
+     "text": "Khoan. Mình vừa hứa sao?",
      "x": 64.0,
      "y": 82.0
     }
@@ -1252,18 +1238,10 @@
     {
      "who": "khe",
      "type": "inner",
-     "text": "Mình lỡ hứa trả lời hết, cô ấy đáp “nghe rồi” mất…",
+     "text": "Cô ta đáp “nghe rồi” mất rồi. Vậy là phải trả lời cho đủ.",
      "x": 58.0,
      "y": 14.5,
      "than": 80.0
-    },
-    {
-     "who": "khe",
-     "type": "inner",
-     "text": "Mình mà cũng có ngày lỡ miệng.",
-     "x": 40.0,
-     "y": 91.0,
-     "than": 22.0
     }
    ],
    "sfx": [],
@@ -1295,18 +1273,18 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Mơ. Mày hứa dẫn tao tới nơi nha.",
+     "text": "Suzu, mày hứa dẫn tao tới nơi nha.",
      "x": 50.0,
      "y": 70.0
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Dẫn thì dẫn. Chứ chữ “hứa” là tao không nói với ai bao giờ.",
+     "text": "Dẫn thì dẫn. Còn chữ “hứa” thì tao không nói với ai hết.",
      "x": 50.0,
      "y": 90.0,
      "off": true,
-     "ten": "Mơ"
+     "ten": "Suzu"
     }
    ],
    "sfx": [],
@@ -1345,7 +1323,7 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Ráng chút nữa thôi nha.",
+     "text": "Ráng chờ chút nữa thôi nha.",
      "x": 67.0,
      "y": 14.5
     }

@@ -1,7 +1,7 @@
 {
   "n": 5,
-  "title": "Mắt bão",
-  "hook": "Dưới chân tháp, một bóng người cao gầy đã đứng chờ.",
+  "title": "Trong mắt bão",
+  "hook": "Người nhận thư đây rồi. Nhưng thứ lão muốn lại là Mochi.",
   "panels": [
     {
       "id": "ch05-p01",
@@ -40,6 +40,13 @@
           "text": "Giữ thăng bằng!",
           "x": 50,
           "y": 10
+        },
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Tường bão quanh tháp dày hơn họ tưởng nhiều.",
+          "x": 50.0,
+          "y": 98.0
         }
       ],
       "sfx": [
@@ -156,16 +163,16 @@
         {
           "who": "sam",
           "type": "shout",
-          "text": "Nó hoảng lên là sét kéo tới!",
-          "x": 34,
-          "y": 10
+          "text": "Con cáo hoảng lên là sét kéo tới!",
+          "x": 76.0,
+          "y": 7.0
         },
         {
           "who": "khoa",
           "type": "say",
-          "text": "Bánh đà quá tải. Ba mươi nhịp thở nữa là hỏng.",
-          "x": 66,
-          "y": 88
+          "text": "Máy sắp cháy rồi. Ba mươi nhịp thở nữa là rơi.",
+          "x": 66.0,
+          "y": 88.0
         }
       ],
       "sfx": [],
@@ -196,7 +203,7 @@
         {
           "who": "sam",
           "type": "shout",
-          "text": "Đưa nó ra xa bánh đà!",
+          "text": "Nagi, mau dỗ nó đi!",
           "x": 40,
           "y": 88
         }
@@ -276,7 +283,7 @@
         {
           "who": "vy",
           "type": "say",
-          "text": "Nhìn ta. Ta không buông ngươi. Thở đi.",
+          "text": "Mochi, ta đây. Đừng sợ. Ta không buông ngươi đâu.",
           "x": 50,
           "y": 10
         }
@@ -309,7 +316,7 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Ngươi lái. Ta tin ngươi đúng một lần.",
+          "text": "Ta ra gỡ cần lái. Ngươi giữ máy. Tới lượt ta tin ngươi.",
           "x": 50,
           "y": 88
         }
@@ -387,7 +394,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Họ vượt qua tường bão, vào khoảng lặng giữa cơn giông.",
+          "text": "Họ qua được tường bão. Bên trong yên lặng lạ thường.",
           "x": 50,
           "y": 2
         }
@@ -416,7 +423,15 @@
       "action_en": "LOC watching the fox-shaped wisps drift toward the pagoda",
       "background_en": "shaft of golden light, floating dust",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "",
+          "type": "narr",
+          "text": "Hàng trăm con cáo mờ đang bị hút về tháp. Con nào cũng giống Mochi.",
+          "x": 50.0,
+          "y": 2.0
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "mid",
@@ -459,14 +474,14 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Kim chỉ vào cáo. Có lẽ nó cũng mang sức gió.",
+          "text": "Giờ la bàn lại chỉ vào Mochi. Nó với đàn cáo kia đều là gió!",
           "x": 69,
           "y": 10
         },
         {
           "who": "sam",
           "type": "say",
-          "text": "Bọn sói săn lá thư hay con cáo?",
+          "text": "Hèn gì bầy sói cứ nhào vào nó!",
           "x": 14,
           "y": 36
         }
@@ -499,7 +514,7 @@
         {
           "who": "vy",
           "type": "inner",
-          "text": "Trên mái nhà, chúng lao vào ngươi trước. Chúng săn ngươi sao?",
+          "text": "Mochi trốn khỏi tháp, thấy ống thư ta không khóa nắp thì chui vào.",
           "x": 50,
           "y": 10
         }
@@ -528,7 +543,16 @@
       "action_en": "LOC looking up toward the distant pagoda",
       "background_en": "soft gold",
       "technique": null,
-      "dialogue": [],
+      "dialogue": [
+        {
+          "who": "vy",
+          "type": "inner",
+          "text": "Lá thư lạ hiện ra cùng lúc với Mochi. Chính Mochi tha nó tới.",
+          "x": 50.0,
+          "y": 89.0,
+          "off": true
+        }
+      ],
       "sfx": [],
       "inset_portrait": null,
       "gap_after": "short",
@@ -572,8 +596,8 @@
           "who": "sam",
           "type": "yell",
           "text": "Nó nôn lên giày ta!",
-          "x": 42,
-          "y": 10
+          "x": 78.0,
+          "y": 7.0
         }
       ],
       "sfx": [
@@ -612,7 +636,7 @@
         {
           "who": "khoa",
           "type": "say",
-          "text": "Tem hai đồng. Phí của.",
+          "text": "Một con tem hai đồng đấy. Nhai nát thế này, phí thật.",
           "x": 65,
           "y": 88
         }
@@ -665,7 +689,7 @@
         {
           "who": "",
           "type": "narr",
-          "text": "Mộc Điểu kiệt sức. Họ đáp xuống chân Tháp Phong.",
+          "text": "Chim Gỗ kiệt sức, rơi xuống chân Tháp Gió.",
           "x": 50,
           "y": 98
         }
@@ -774,14 +798,14 @@
         {
           "who": "tran",
           "type": "say",
-          "text": "Sói bão báo có kẻ mang mảnh gió tới.",
+          "text": "Con cáo đó là gió của lão phu.",
           "x": 50,
           "y": 10
         },
         {
           "who": "",
           "type": "narr",
-          "text": "Lão Trấn — người coi gió ở Tháp Phong, người nhận lá thư.",
+          "text": "Lão Genzo — người trông gió, cũng là người nhận lá thư.",
           "x": 50,
           "y": 98
         }

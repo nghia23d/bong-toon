@@ -1,7 +1,7 @@
 {
  "n": 3,
  "title": "Xin hụt",
- "hook": "Cái chai trôi tới, chữ con nít: “Cấm người lớn. Lên là treo.”",
+ "hook": "Bèo mười sáu, Gòn mười bảy. Lên đảo này, đứa nào bị tính là người lớn?",
  "panels": [
   {
    "id": "ch03-p01",
@@ -17,9 +17,16 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Đảo Gừng. Đảo Mật. Cách nhau đúng một cây cầu gãy.",
+     "text": "Đảo Gừng và Đảo Mật ghét nhau, mỗi bên thuê một tàu Hãng canh bên kia.",
      "x": 50,
      "y": 2
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Luật ở đây: chơi với bên này là kẻ thù của bên kia.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -50,23 +57,23 @@
     {
      "who": "beo",
      "type": "yell",
-     "text": "BÀ TƯƯƯ! …Không phải.",
+     "text": "THẮMMM! …Không phải.",
      "x": 50,
      "y": 8
     },
     {
      "who": "chi",
      "type": "say",
-     "text": "Tên thứ ba mươi chín rồi. Sao bà không đọc một lèo cho lẹ?",
+     "text": "Trật nữa rồi! Nhỏ tiếng thôi, tàu Hãng canh ngay kia kìa!",
      "x": 50,
      "y": 84,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Kêu má mà kêu đại vậy, coi sao được.",
+     "text": "Kêu má mà kêu nhỏ, sao má nghe?",
      "x": 50,
      "y": 88
     }
@@ -158,7 +165,7 @@
     {
      "who": "gung",
      "type": "say",
-     "text": "Xin vải kêu gió hả? Nghe đồn rồi! Cho! Miễn đừng xin con Mật bên kia!",
+     "text": "Xin vải hả? Cho! Mà lấy của cô rồi thì cấm xin con Mật!",
      "x": 50,
      "y": 8
     }
@@ -184,7 +191,7 @@
     {
      "who": "mat",
      "type": "say",
-     "text": "Cho! Cho liền! Miễn đừng xin bà Gừng bên đó!",
+     "text": "Cô cho liền! Mà lấy của cô rồi thì cấm xin bà Gừng!",
      "x": 50,
      "y": 8
     }
@@ -217,11 +224,11 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Cùng một miếng. Xé đôi.",
+     "text": "Bà dám lấy cả hai bên?! Mà coi nè, hai nửa của một miếng!",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     }
    ],
    "sfx": [],
@@ -252,7 +259,7 @@
     {
      "who": "beo",
      "type": "shout",
-     "text": "Hai cô giận nhau chuyện gì vậy?",
+     "text": "Con lỡ xin cả hai bên rồi nè! Mà hai cô giận nhau chuyện gì vậy?",
      "x": 50,
      "y": 8
     }
@@ -278,7 +285,7 @@
     {
      "who": "gung",
      "type": "say",
-     "text": "Nó giành miếng vải của má.",
+     "text": "Nó giành miếng vải má để lại!",
      "x": 50,
      "y": 8
     }
@@ -304,14 +311,14 @@
     {
      "who": "mat",
      "type": "say",
-     "text": "Bả xé miếng vải của má.",
+     "text": "Chị Hai xé miếng vải má để lại!",
      "x": 50,
      "y": 8
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Hồi nào?",
+     "text": "Chuyện hồi nào vậy cô?",
      "x": 50,
      "y": 80,
      "off": true,
@@ -353,14 +360,14 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Vậy tui trả lại hai cô.",
+     "text": "Vậy con trả lại hai cô.",
      "x": 50,
      "y": 8
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Cho để chọc tức nhau thì tui không dám lấy.",
+     "text": "Cho để chọc tức nhau thì con không dám lấy.",
      "x": 50,
      "y": 88
     }
@@ -426,7 +433,7 @@
     {
      "who": "beo",
      "type": "say",
-     "text": "Xin hụt rồi. Quê ghê.",
+     "text": "Hai bên đều cho, vậy mà về tay không. Quê ghê.",
      "x": 50,
      "y": 8
     }
@@ -459,16 +466,16 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Hụt rồi còn vá cầu cho người ta chi?",
+     "text": "Giờ cả hai đảo đều giận bà. Bà còn sửa cầu cho họ hả?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Cầu gãy mà.",
+     "text": "Có cầu thì hai cô chửi nhau khỏi rát cổ.",
      "x": 50,
      "y": 8
     }
@@ -502,7 +509,7 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "Cô Gừng, tiền tàu canh em gái tháng này gấp ba nha.",
+     "text": "Cô Gừng, tiền thuê tàu canh cô Mật, tháng này tăng gấp ba nha.",
      "x": 50,
      "y": 8
     }
@@ -535,7 +542,7 @@
     {
      "who": "quan",
      "type": "say",
-     "text": "Không có tiền thì lấy đảo. Dọn đồ ra.",
+     "text": "Không có tiền thì Hãng lấy đảo. Dọn đồ đi cô.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -563,14 +570,14 @@
     {
      "who": "linh",
      "type": "say",
-     "text": "Ê, bên đó siết xong chưa?",
+     "text": "Ê, bên đó lấy đảo xong chưa?",
      "x": 50,
      "y": 8
     },
     {
      "who": "linh",
      "type": "say",
-     "text": "Xong rồi! Bên bà Mật cũng hết tiền!",
+     "text": "Xong! Bà Mật cũng hết tiền rồi!",
      "x": 50,
      "y": 88
     }
@@ -596,7 +603,7 @@
     {
      "who": "gung",
      "type": "yell",
-     "text": "Ê! Nhà con Mật mà tụi bây dám rờ hả?!",
+     "text": "Ê! Đảo của em tao mà tụi bây dám lấy hả?!",
      "x": 50,
      "y": 8
     }
@@ -648,23 +655,23 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cầu thì chưa qua được.",
+     "text": "Cầu chưa sửa xong, hai chị em không qua được với nhau.",
      "x": 50,
      "y": 2
     },
     {
      "who": "chi",
      "type": "say",
-     "text": "Kêu ông Sáu cho tụi nó ngủ đi!",
+     "text": "Kêu gió ông Sáu cho lính ngủ đi!",
      "x": 50,
      "y": 74,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     },
     {
      "who": "beo",
      "type": "say",
-     "text": "Hai đảo ngủ theo thì ai giữ nhà?",
+     "text": "Cả đảo hít cũng ngủ theo, ai giữ nhà?",
      "x": 50,
      "y": 92,
      "off": true,
@@ -751,7 +758,7 @@
     {
      "who": "beo",
      "type": "shout",
-     "text": "Vầy mới là cho!",
+     "text": "Vậy mới là cho!",
      "x": 50,
      "y": 8
     }
@@ -893,11 +900,11 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Dính nhau luôn rồi. Khỏi may.",
+     "text": "Dính nhau cứng ngắc. Tui may cũng không chặt bằng.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Chỉ"
+     "ten": "Gòn"
     }
    ],
    "sfx": [
@@ -929,17 +936,18 @@
     {
      "who": "quan",
      "type": "yell",
-     "text": "Tui về mách Đô Đốc cho coi!",
+     "text": "Tui về mách Đô Đốc! Ông ấy mà ra tay, con Bèo hết đường xin!",
      "x": 50,
      "y": 8
     },
     {
      "who": "gung",
      "type": "say",
-     "text": "Mách giùm luôn: hai đảo hết thuê canh rồi nha!",
+     "text": "Mách luôn giùm: hai đảo hết thuê tàu rồi nha!",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Cô Gừng"
     }
    ],
    "sfx": [],
@@ -973,7 +981,8 @@
      "text": "…Lo nhà chị đi.",
      "x": 50,
      "y": 80,
-     "off": true
+     "off": true,
+     "ten": "Cô Mật"
     },
     {
      "who": "gung",
@@ -1011,7 +1020,7 @@
     {
      "who": "mat",
      "type": "say",
-     "text": "Hồi đó má dặn mỗi đứa nửa câu. Chị khúc đầu, tui khúc sau.",
+     "text": "Câu má dặn hồi đó, chị giữ khúc đầu, tui khúc sau. Chị còn nhớ không?",
      "x": 50,
      "y": 90
     }
@@ -1047,7 +1056,8 @@
      "text": "“…cho nhau…”",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Cô Mật"
     }
    ],
    "sfx": [],
@@ -1071,7 +1081,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cầu chưa sửa xong. Nhưng mỗi bên đã kê một cái ghế, ngó qua bên kia.",
+     "text": "Từ đó hai đảo bỏ luật. Mỗi bên kê một cái ghế nhìn sang bên kia.",
      "x": 50,
      "y": 2
     }
@@ -1104,7 +1114,7 @@
     {
      "who": "chi",
      "type": "say",
-     "text": "Khít luôn. Mà lạ, mép ngoài của miếng nào cũng cong cong.",
+     "text": "Cũng khít! Hay là hồi xưa có một tấm vải lớn, bị xé chia cho mỗi nhà?",
      "x": 50,
      "y": 8
     }
@@ -1163,7 +1173,7 @@
     {
      "who": "tre",
      "type": "say",
-     "text": "CẤM NGƯỜI LỚN. LÊN LÀ TREO.",
+     "text": "ĐẢO CẤM NGƯỜI LỚN. LÊN ĐẢO LÀ TREO.",
      "x": 50,
      "y": 8
     },

@@ -1,7 +1,7 @@
 {
  "n": 7,
- "title": "Con Mõ",
- "hook": "Nhà bà Sáu bốc khói, mà không có lửa.",
+ "title": "Con Xì Xào",
+ "hook": "Khói bay ra từ phòng bà. Ai hít phải là bắt đầu quên.",
  "panels": [
   {
    "id": "ch07-p01",
@@ -15,9 +15,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Bà Tám — chủ tiệm tạp hóa",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "tam",
      "type": "say",
-     "text": "Nghe tui nói nè, mà đừng nói ai nghen.",
+     "text": "Tui nói cái này, đừng có kể ai nghe nha!",
      "x": 50,
      "y": 8
     }
@@ -43,14 +50,14 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Con Hò hô trật...",
+     "text": "Con Sơn Ca hát trật...",
      "x": 50,
      "y": 8
     },
     {
      "who": "dan",
      "type": "say",
-     "text": "...ăn mất giọng bà nó luôn đó!",
+     "text": "...làm bà nó mất tiếng luôn đó!",
      "x": 50,
      "y": 90
     }
@@ -91,7 +98,7 @@
     {
      "who": "ho",
      "type": "inner",
-     "text": "Sáu lá rồi. Vậy mà sao ai cũng né mình?",
+     "text": "Mình gọi về sáu lá rồi mà. Sao ai cũng né mình?",
      "x": 50,
      "y": 8
     }
@@ -115,16 +122,23 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Lá Con Xì Xào hóa thành bầy cá gỗ, lượm lời đồn rải khắp phố.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "mocon",
      "type": "say",
-     "text": "Hô trật! Hô trật! Mất giọng! Mất giọng!",
+     "text": "Hát trật! Hát trật! Bà mất tiếng! Bà mất tiếng!",
      "x": 50,
      "y": 8
     }
    ],
    "sfx": [
     {
-     "text": "CỐC CỐC",
+     "text": "XÌ XÀO XÌ XÀO",
      "size": "M",
      "x": 70,
      "y": 70,
@@ -158,7 +172,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Mười ba cái miệng, nói cùng một câu.",
+     "text": "Mười ba cái miệng, nói y chang một câu!",
      "x": 50,
      "y": 8
     }
@@ -184,7 +198,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Lời đồn mọc lên cả trên tường.",
+     "text": "Lời đồn bò lên kín cả tường.",
      "x": 50,
      "y": 2
     }
@@ -217,7 +231,7 @@
     {
      "who": "ho",
      "type": "inner",
-     "text": "Thì ra ai cũng biết. Hồi đó tới giờ, không ai nói với mình.",
+     "text": "Thì ra ai cũng biết tại mình. Vậy mà năm năm nay không ai nói.",
      "x": 50,
      "y": 8
     }
@@ -243,7 +257,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Giao thừa năm năm trước. Lần đầu Hò lên hô.",
+     "text": "Giao thừa năm năm trước, Sơn Ca lên hát đố lần đầu. Người nghe là bà.",
      "x": 50,
      "y": 2
     }
@@ -269,7 +283,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "♪ Bà tui quấn chiếc khăn len, cười ru cháu ngủ, giấu quen một mình...",
+     "text": "♪ Bà tui quấn chiếc khăn len, cười mà không nói, đã quen giấu rồi...",
      "x": 50,
      "y": 2
     }
@@ -295,7 +309,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Không ai vỗ tay. Rồi pháo giao thừa nổ đùng đùng.",
+     "text": "Không ai vỗ tay. Pháo giao thừa nổ đùng đùng, chẳng nghe tiếng mõ nào.",
      "x": 50,
      "y": 2
     }
@@ -321,7 +335,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hò bịt tai chạy về. Sáng ra, bà không nói được nữa.",
+     "text": "Không có mõ tức là trật. Sơn Ca bịt tai chạy về. Sáng ra, bà mất tiếng.",
      "x": 50,
      "y": 2
     }
@@ -354,7 +368,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "♪ Miệng ai rảnh quá sinh hư, thấy người buồn khổ thì như trúng mùa...",
+     "text": "♪ Miệng ai rảnh quá sinh hư, thấy người đau khổ mừng như trúng mùa...",
      "x": 50,
      "y": 8
     }
@@ -380,7 +394,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trật. Lần này nó ăn một lúc bảy chữ.",
+     "text": "Lại trật. Cả bầy Xì Xào xúm vô, ăn một lúc bảy chữ.",
      "x": 50,
      "y": 2
     }
@@ -421,7 +435,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "____ ____ hát ____ ____ mà ____ ____...",
+     "text": "Chích Chòe ơi... tui mất ____ ____ chữ rồi...",
      "x": 50,
      "y": 8
     }
@@ -454,7 +468,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Hò giận nên hát điều của Hò. Đâu phải điều của bà Tám.",
+     "text": "Hát để chửi thì trật là phải. Sơn Ca thử đoán bà Tám giấu gì đi.",
      "x": 50,
      "y": 8
     }
@@ -480,7 +494,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tối. Bà Tám đóng cửa tiệm, lấy ra một hũ mật ong.",
+     "text": "Tối đó, bà Tám đóng cửa tiệm, lấy ra một hũ mật ong.",
      "x": 50,
      "y": 2
     }
@@ -506,7 +520,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Năm hũ. Mỗi năm một hũ. Chưa hũ nào dám đem đi.",
+     "text": "Trên kệ có đủ năm hũ. Mỗi Tết, bà Tám làm một hũ mà không dám đem cho.",
      "x": 50,
      "y": 2
     }
@@ -539,7 +553,7 @@
     {
      "who": "ho",
      "type": "inner",
-     "text": "Mật ong... là để trị giọng.",
+     "text": "Mật ong để trị mất tiếng... Bà Tám làm cho bà mình!",
      "x": 50,
      "y": 8
     }
@@ -572,7 +586,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "♪ Lỡ lời một tiếng hôm xưa, năm năm gặp chị vẫn chưa dám nhìn...",
+     "text": "♪ Lỡ lời một tiếng hôm xưa, năm năm hũ mật vẫn chưa dám mời...",
      "x": 50,
      "y": 8
     }
@@ -598,7 +612,7 @@
     {
      "who": "tam",
      "type": "say",
-     "text": "Năm năm trước tui lỡ nói một câu. Giờ lá bài nói hoài không ngưng.",
+     "text": "Hồi đó bà lỡ miệng đổ tội cho con. Hối hận lắm, mà lá bài bắt nói hoài!",
      "x": 50,
      "y": 8
     }
@@ -650,7 +664,7 @@
     {
      "who": "tam",
      "type": "say",
-     "text": "Mà lạ lắm con. Giọng bà con khàn từ trước Tết đó lận.",
+     "text": "Mà lạ lắm con. Giọng chị Phượng khàn từ trước cái Tết đó rồi.",
      "x": 50,
      "y": 8
     }
@@ -683,7 +697,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "...Trước Tết?",
+     "text": "...Trước cả đêm con hát?",
      "x": 50,
      "y": 8
     }
@@ -716,7 +730,7 @@
     {
      "who": "co",
      "type": "say",
-     "text": "Khoan! Hô trật thì tụi tui ăn chữ người hô. Đâu có ăn giọng bà Sáu!",
+     "text": "Cô nghĩ coi! Hồi đó tụi tui còn hiền khô, có ăn tiếng của ai đâu!",
      "x": 50,
      "y": 90,
      "off": true,
@@ -742,9 +756,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Nhà bà Phượng bốc khói trắng, mà không có lửa.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "co",
      "type": "say",
-     "text": "Hò... Áo trống trơn rồi. Tui đâu mất rồi?",
+     "text": "Sơn Ca ơi... Tui đang mờ dần nè. Khói gì lạ quá!",
      "x": 50,
      "y": 90,
      "off": true,

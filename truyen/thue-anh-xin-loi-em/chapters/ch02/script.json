@@ -1,7 +1,7 @@
 {
  "n": 2,
  "title": "Em khó quá.",
- "hook": "Tín mà lật chiếc máy đó lên, anh sẽ thấy tin nhắn của chính mình.",
+ "hook": "Màn hình còn sáng tin nhắn của chính Ngôn. Cô có kịp cản anh lật máy lên không?",
  "panels": [
   {
    "id": "ch02-p01",
@@ -31,21 +31,21 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Thứ Năm tuần sau, nhà Tín.",
+     "text": "Sáng thứ Năm tuần sau, nhà Ngôn.",
      "x": 50,
      "y": 2
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Bà Diệu — má Tín",
+     "text": "Bà Diệu — má Ngôn",
      "x": 14,
      "y": 14
     },
     {
      "who": "dieu",
      "type": "say",
-     "text": "Nói với ba con, đôi ủng đó quăng đi.",
+     "text": "Ngôn, nói với ba con: đôi ủng đó quăng đi.",
      "x": 40,
      "y": 90
     }
@@ -84,14 +84,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ông Lâm — ba Tín, ngồi kế bên",
+     "text": "Ông Lâm — ba Ngôn, ngồi sát bên má",
      "x": 14,
      "y": 3
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "Ba, má... khen ủng ba bền.",
+     "text": "Ba ơi, má khen… đôi ủng của ba bền lắm.",
      "x": 66,
      "y": 14
     },
@@ -135,16 +135,23 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Mười bảy năm nay, ba má chỉ nói với nhau qua Ngôn.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "lam",
      "type": "say",
-     "text": "Hỏi má con… chiều có ra coi cúc không.",
+     "text": "Hỏi má con… chiều có ra coi vườn cúc không.",
      "x": 66,
      "y": 9
     },
     {
      "who": "dieu",
      "type": "say",
-     "text": "Để từ từ.",
+     "text": "Nói với ba con: để từ từ.",
      "x": 32,
      "y": 88
     }
@@ -177,7 +184,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Dưới khăn là cây đàn ba mua cho má. Từ hồi Tín mười hai, má không đàn nữa.",
+     "text": "Dưới tấm khăn là cây đàn ba mua cho má. Má chưa đàn lần nào.",
      "x": 50,
      "y": 2,
      "off": true
@@ -185,7 +192,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Sáng nào ba cũng đặt lên đó một bình cúc.",
+     "text": "Sáng nào ba cũng đặt lên đó một bình cúc trắng.",
      "x": 50,
      "y": 98,
      "off": true
@@ -226,7 +233,7 @@
     {
      "who": "tin",
      "type": "inner",
-     "text": "Máy già rồi. Chữ m nào gõ ra cũng đỏ lè, lại còn tụt dòng.",
+     "text": "Máy chữ già rồi. Chữ m nào gõ ra cũng đỏ, lại còn tụt dòng.",
      "x": 50,
      "y": 90
     }
@@ -273,7 +280,7 @@
     {
      "who": "khach",
      "type": "sms",
-     "text": "Người đó không dễ khóc đâu. Đừng viết kiểu mùi mẫn.",
+     "text": "Cô đó không dễ khóc đâu. Đừng viết mùi mẫn quá.",
      "x": 34,
      "y": 8,
      "than": 74
@@ -281,7 +288,7 @@
     {
      "who": "tin",
      "type": "sms",
-     "text": "Dạ. Chớ người đó là người ra sao anh?",
+     "text": "Dạ. Vậy tính cô ấy sao anh?",
      "x": 68,
      "y": 44,
      "than": 29
@@ -289,7 +296,7 @@
     {
      "who": "khach",
      "type": "sms",
-     "text": "Người nghe kỹ lắm.",
+     "text": "Cô ấy nghe kỹ lắm. Câu nào giả là biết liền.",
      "x": 34,
      "y": 90
     }
@@ -322,7 +329,7 @@
     {
      "who": "khachong",
      "type": "say",
-     "text": "Cậu ơi, bả còn giận. Bán tôi câu nữa đi.",
+     "text": "Cậu ơi, bà xã tôi còn giận. Bán tôi câu nữa đi.",
      "x": 36,
      "y": 10
     },
@@ -362,14 +369,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ông khách ngó lên bảng.",
+     "text": "Chú hói ngó lên bảng.",
      "x": 50,
      "y": 3
     },
     {
      "who": "khachong",
      "type": "say",
-     "text": "Thẻ này ghi 'Cảm ơn anh đã viết đàng hoàng.' Khách khen hả?",
+     "text": "Tấm này ghi “Cảm ơn anh đã viết đàng hoàng.” Khách khen hả?",
      "x": 34,
      "y": 15,
      "off": true
@@ -377,14 +384,14 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Dạ khen. Mà khen câu chia tay.",
+     "text": "Dạ khen. Mà khen thẻ chia tay tôi viết.",
      "x": 72,
      "y": 66
     },
     {
      "who": "tin",
      "type": "inner",
-     "text": "Chia tay giùm người ta mà còn được cảm ơn, kỳ lắm. Từ đó tôi nghỉ viết thẻ chia tay.",
+     "text": "Viết lời chia tay mà được cảm ơn. Nhột quá nên hồi đó mình nghỉ bán luôn.",
      "x": 50,
      "y": 91
     }
@@ -417,7 +424,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Năm giờ chiều. Tín ghé mua thêm ly sữa đậu nành.",
+     "text": "Năm giờ chiều. Ngôn ghé mua thêm ly sữa đậu nành.",
      "x": 50,
      "y": 3
     }
@@ -498,7 +505,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Câu sau, anh đọc mà đầu nghĩ tới tiền.",
+     "text": "Câu sau, miệng anh đọc mà đầu nghĩ tới tiền.",
      "x": 62,
      "y": 91
     }
@@ -570,14 +577,14 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Luật tiệm cấm tôi tự thêm chữ.",
+     "text": "Luật tiệm cấm tôi thêm lời của mình.",
      "x": 32,
      "y": 7
     },
     {
      "who": "tin",
      "type": "say",
-     "text": "Chớ đâu có cấm tặng sữa đậu nành.",
+     "text": "Nhưng đâu có cấm tặng sữa đậu nành.",
      "x": 34,
      "y": 92
     }
@@ -632,7 +639,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Chưa.",
+     "text": "Chưa đúng.",
      "x": 66,
      "y": 91
     }
@@ -671,7 +678,7 @@
     {
      "who": "ngan",
      "type": "say",
-     "text": "Người nghe là ai, anh có biết không?",
+     "text": "Anh có biết anh đang xin lỗi ai không?",
      "x": 60,
      "y": 8,
      "than": 66
@@ -679,7 +686,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Luật tiệm không hỏi tên người nhận.",
+     "text": "Dạ không. Luật tiệm cấm hỏi tên người nhận.",
      "x": 30,
      "y": 78
     },
@@ -745,7 +752,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Tôi đọc, cô chê. Tôi đem sữa, cô hỏi khó.",
+     "text": "Tôi đọc thì cô chê. Tôi đem sữa thì cô hỏi khó.",
      "x": 54,
      "y": 8
     },
@@ -785,7 +792,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ba năm trước, cô từng nhận một tấm thẻ.",
+     "text": "Ba năm trước, có người gửi cô tấm thẻ này:",
      "x": 50,
      "y": 3
     },
@@ -969,14 +976,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Cô đã trả ly, uống sạch trơn.",
+     "text": "Cô uống cạn ly sữa. Ngôn nhắn khoe với khách:",
      "x": 50,
      "y": 3
     },
     {
      "who": "tin",
      "type": "sms",
-     "text": "Anh ơi, cổ hé cổng thêm một gang!",
+     "text": "Anh ơi, cô ấy mở cổng thêm một gang tay rồi!",
      "x": 66,
      "y": 90
     }
@@ -1048,7 +1055,7 @@
     {
      "who": "tin",
      "type": "say",
-     "text": "Rớt máy kìa. Để tôi lượm cho.",
+     "text": "Cô rớt điện thoại kìa. Để tôi lượm cho.",
      "x": 30,
      "y": 9
     }

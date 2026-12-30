@@ -33,7 +33,7 @@ Mọi lượt chấm ảnh đều làm y như sau, không tự chế lệnh khá
 
 ## SOÁT MẠCH: trước khi chấm ảnh
 
-Người chấm từng khung không thấy lỗi nối giữa các khung (Hến lún bùn tới bụng, khung sau áo trắng tinh). Lần đầu soát 11 chương Chạy Trước Biển ra 16 lỗi thật mà mọi vòng chấm trước đều bỏ qua.
+Người chấm từng khung không thấy lỗi nối giữa các khung (Hến lún bùn tới bụng, khung sau áo trắng tinh). Lần đầu soát 11 chương Dấu Giày Dưới Đáy Biển ra 16 lỗi thật mà mọi vòng chấm trước đều bỏ qua.
 
 1. `TRUYEN=<slug> .may-ve/venv/bin/python tools/ve-anh/xuong/soat-mach.py <chương…>` → `tools/ve-anh/out/mach/<slug>/`: lời từng khung, lưới tranh, `lenh.txt`. Một agent ôm tối đa 6 chương.
 2. Giao **agent Sonnet mới** đúng một câu: `Đọc <đường dẫn lenh.txt> và làm đúng từng bước. Không sửa file nào.` Thiếu dòng `ĐÃ XEM: …` thì bài không tính.
@@ -41,7 +41,7 @@ Người chấm từng khung không thấy lỗi nối giữa các khung (Hến 
 
 ## ĐỌC THỬ: bắt buộc trước khi đăng mỗi chương
 
-Người chấm đã biết truyện luôn thấy dễ hiểu, nên điểm của họ không tính (Nghĩa từng chê chương 1 Chạy Trước Biển khó hiểu trong khi người chấm cho 8,2).
+Người chấm đã biết truyện luôn thấy dễ hiểu, nên điểm của họ không tính (Nghĩa từng chê chương 1 Dấu Giày Dưới Đáy Biển khó hiểu trong khi người chấm cho 8,2).
 
 1. Ghi tóm tắt chương vừa xong vào `<truyện>/story/da-ke.json` (`{"1": "...", "2": "..."}`), chỉ gồm điều người đọc đã biết, không lộ bí mật.
 2. `TRUYEN=<slug> node tools/ve-anh/doc-thu.mjs <chương>` → mỗi ảnh là một, hai khung nguyên vẹn (nét gấp đôi màn hình điện thoại), tờ ghép `to-*.jpg` sáu ảnh một tờ, `lenh.txt`. **Tự soi từng khung cỡ lớn trước, gom hết lỗi sửa một lượt rồi mới gọi người chấm**: bong bóng chỉ đúng người, không che mặt, lời khớp tranh, mặt nhân vật giống nhau giữa các khung, tay chân, đồ vật đúng thời, đúng luật của truyện. Chữ tràn mép, bóng đè nhau thì để máy dò: `TRUYEN=<slug> DA_DUNG=1 node tools/ve-anh/soat-bong.mjs <chương>`.

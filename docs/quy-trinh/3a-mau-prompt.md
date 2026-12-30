@@ -2,7 +2,7 @@
 
 Đọc khi: viết lời tả cho bất kỳ khung nào, truyện nào. Một trang này là đủ để viết; muốn biết vì sao có từng luật thì xem các điều ở `3b-anime-may-mac.md`.
 
-Rút ra từ 14 chương Chạy Trước Biển (hơn 380 khung, vẽ lại nhiều lượt). Phần lớn lỗi đến từ lời tả, không phải từ máy vẽ.
+Rút ra từ 14 chương Dấu Giày Dưới Đáy Biển (hơn 380 khung, vẽ lại nhiều lượt). Phần lớn lỗi đến từ lời tả, không phải từ máy vẽ.
 
 ## 1. Khung câu lệnh
 

@@ -1,7 +1,7 @@
 {
  "n": 5,
  "title": "Mất giọng",
- "hook": "Mít nghe tiếng ông trong điện thoại. Từ bữa đó, bàn cơm dư một cái chén.",
+ "hook": "Mượn giọng ông thì dễ. Sáng hôm sau, Trí trả không được.",
  "panels": [
   {
    "id": "ch05-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Thứ sáu. Còn một tiếng nữa là thi hát cấp trường.",
+     "text": "Thứ Sáu. Một tiếng nữa là tới giờ thi hát của trường.",
      "x": 50,
      "y": 2
     }
@@ -83,11 +83,11 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "“Tui mất giọng. Đã điền sẵn đơn. Đây là hai ngàn.”",
+     "text": "Bảng ghi: “Tui mất giọng rồi. Đơn đây, điền sẵn. Công hai ngàn.”",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -118,7 +118,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Ủa, bà nói bà chưa mất gì bao giờ mà?",
+     "text": "Ủa, Chi Li nói chưa mất gì bao giờ mà?",
      "x": 50,
      "y": 8
     }
@@ -151,11 +151,11 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "“Im.” …Dạ.",
+     "text": "“Im.” Dạ, im liền.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -179,25 +179,27 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Kệ giọng nói, chỗ ồn nhất kho.",
+     "text": "Trong kho, kệ giọng nói là chỗ ồn nhất.",
      "x": 50,
      "y": 2
     },
     {
-     "who": "radio",
+     "who": "banhgio",
      "type": "say",
      "text": "Bánh giò đâyyy…",
-     "x": 26,
-     "y": 46,
-     "off": true
+     "x": 26.0,
+     "y": 46.0,
+     "off": true,
+     "ten": "Giọng bán bánh giò"
     },
     {
-     "who": "radio",
+     "who": "thuloa",
      "type": "say",
      "text": "A lô một hai ba bốn…",
-     "x": 72,
-     "y": 84,
-     "off": true
+     "x": 72.0,
+     "y": 84.0,
+     "off": true,
+     "ten": "Giọng thử loa"
     }
    ],
    "sfx": [],
@@ -228,18 +230,18 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Nhiều quá! Kiếm tới tối mới ra!",
+     "text": "Nhiều giọng quá! Tìm tới tối mới ra!",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "Năm phút nữa tới lượt Cẩn rồi!",
+     "text": "Năm phút nữa là tới lượt Chi Li hát rồi!",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -270,7 +272,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Giọng này to, khoẻ, mới tinh! Mượn đỡ một bài!",
+     "text": "Mượn đỡ giọng này đi! To, khoẻ, có điều nó hay nói leo.",
      "x": 50,
      "y": 8
     }
@@ -334,11 +336,11 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "radio",
+     "who": "blv",
      "type": "yell",
      "text": "VÀOOOOOO!!!",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 8.0
     }
    ],
    "sfx": [
@@ -368,12 +370,13 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "radio",
+     "who": "blv",
      "type": "yell",
      "text": "CÚ SÚT KHÔNG THỂ TIN NỔI, THƯA QUÝ VỊ!",
-     "x": 50,
-     "y": 8,
-     "off": true
+     "x": 50.0,
+     "y": 8.0,
+     "off": true,
+     "ten": "Giọng bình luận viên"
     }
    ],
    "sfx": [],
@@ -402,11 +405,11 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "radio",
+     "who": "blv",
      "type": "say",
      "text": "Phạt góc! Nguy hiểm! Nguy hiểm quá bà con ơi!",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 8.0
     }
    ],
    "sfx": [],
@@ -430,10 +433,11 @@
     {
      "who": "dan",
      "type": "say",
-     "text": "Ti vi hư hả? Đập cho nó một cái coi!",
+     "text": "Ủa, bình luận viên bị mất giọng hả? Nãy giờ ti vi im re!",
      "x": 50,
      "y": 92,
-     "off": true
+     "off": true,
+     "ten": "Hàng xóm"
     }
    ],
    "sfx": [],
@@ -457,7 +461,7 @@
     {
      "who": "hs",
      "type": "yell",
-     "text": "CẨN! CẨN! VÀO! VÀO!",
+     "text": "CHI LI! CHI LI! VÀO! VÀO!",
      "x": 50,
      "y": 8
     }
@@ -490,7 +494,7 @@
     {
      "who": "nho",
      "type": "inner",
-     "text": "Từ hồi lớp ba tới giờ mới thấy Cẩn cười vậy.",
+     "text": "Từ hồi lớp ba tới giờ mới thấy Chi Li cười vậy.",
      "x": 50,
      "y": 92,
      "off": true
@@ -515,22 +519,29 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Thi xong, ba đứa quay lại kho.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "lac",
      "type": "say",
-     "text": "Đây rồi! Dán tới mười hai cái nhãn, chỉ có của Cẩn!",
+     "text": "Đây rồi! Hũ của Chi Li dán tới mười hai cái nhãn, còn biết ra lệnh!",
      "x": 50,
      "y": 8,
      "off": true,
      "ten": "Lạc"
     },
     {
-     "who": "can",
+     "who": "hugiong",
      "type": "say",
-     "text": "Xếp hàng! Đứng ngay hàng coi!",
-     "x": 50,
-     "y": 92,
+     "text": "Mấy hũ kia, xếp hàng ngay ngắn coi!",
+     "x": 50.0,
+     "y": 92.0,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Hũ giọng của Chi Li"
     }
    ],
    "sfx": [],
@@ -561,18 +572,18 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Kho bự vầy mà không có mục lục hả? …Cảm ơn.",
+     "text": "Kho bự vậy mà không có mục lục hả? …Cảm ơn.",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
-     "text": "Xin lỗi vụ cưa cây nha. Mà bà vừa nói gì? Nói lại coi?",
+     "text": "Bữa đó tui chê Chi Li hát như cưa cây… Xin lỗi nha.",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -601,20 +612,29 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "can",
-     "type": "say",
-     "text": "Tui nói cảm ơn tròn một lần. Không nói lần hai.",
-     "x": 50,
-     "y": 8
-    },
-    {
      "who": "lac",
      "type": "say",
-     "text": "Dạ!",
+     "text": "Dạ! …Ủa, sao tui lại dạ nữa?",
      "x": 50,
      "y": 92,
      "off": true,
      "ten": "Lạc"
+    },
+    {
+     "who": "nho",
+     "type": "say",
+     "text": "Mà hồi nãy cảm ơn gì, nói lại coi?",
+     "x": 50.0,
+     "y": 6.0,
+     "off": true,
+     "ten": "Trí"
+    },
+    {
+     "who": "can",
+     "type": "say",
+     "text": "Tha rồi đó. Còn cảm ơn, tui nói tròn vành rõ chữ rồi, không nói lần hai.",
+     "x": 50.0,
+     "y": 20.0
     }
    ],
    "sfx": [],
@@ -645,7 +665,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Quầy đồ chờ xếp. Có món nằm đây ba tháng rồi.",
+     "text": "Trên đường ra là quầy đồ chưa xếp. Có món nằm đó đã ba tháng.",
      "x": 50,
      "y": 2
     }
@@ -671,11 +691,11 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "“Giọng nói. Chủ: ông Tư.”",
+     "text": "“Giọng nói. Chủ: ông Hiền.”",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -702,7 +722,15 @@
    "action_en": "1boy, solo, close-up, amber light on his face, dark background. The boy: {nho.nua}, eyes wide, holding his breath.",
    "background_en": "",
    "technique": null,
-   "dialogue": [],
+   "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Giọng của ông nội.",
+     "x": 50.0,
+     "y": 98.0
+    }
+   ],
    "sfx": [],
    "gap_after": "long",
    "reuse": null,
@@ -769,9 +797,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Chiều hôm sau, bên cái máy điện thoại công cộng cuối cùng còn xài được.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "nho",
      "type": "inner",
-     "text": "Một câu thôi. Cho nó vui một câu thôi.",
+     "text": "Mượn giọng ông nói một câu thôi. Cho Mít vui.",
      "x": 50,
      "y": 8
     }
@@ -804,14 +839,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nuốt cái hũ vô, miệng Nhớ ra giọng của ông.",
+     "text": "Trí nuốt làn khói trong hũ. Giờ cậu nói bằng giọng của ông.",
      "x": 50,
      "y": 4
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Giọng này nằm im lâu rồi. Nhớ nói gì, nó nói nấy.",
+     "text": "Giọng ông không nói leo. Trí nói gì, nó nói đúng câu đó.",
      "x": 50,
      "y": 96
     }
@@ -976,7 +1011,7 @@
     {
      "who": "nho",
      "type": "inner",
-     "text": "Bà cầm máy rồi. Cúp đi. Cúp liền đi.",
+     "text": "Chết rồi, bà cầm máy. Cúp đi, cúp liền đi.",
      "x": 50,
      "y": 8
     },
@@ -1089,12 +1124,13 @@
      "text": "Sao dư một cái chén vậy?",
      "x": 50,
      "y": 8,
-     "off": true
+     "off": true,
+     "ten": "Mẹ của Trí"
     },
     {
      "who": "mit",
      "type": "say",
-     "text": "Của ông.",
+     "text": "Dạ, chén của ông.",
      "x": 50,
      "y": 92,
      "off": true,
@@ -1129,7 +1165,7 @@
     {
      "who": "mit",
      "type": "say",
-     "text": "Em chờ cửa cho ông.",
+     "text": "Em ngồi đây chờ ông về.",
      "x": 50,
      "y": 8
     }

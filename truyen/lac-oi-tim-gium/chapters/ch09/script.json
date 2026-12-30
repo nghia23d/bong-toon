@@ -1,7 +1,7 @@
 {
  "n": 9,
  "title": "Mất dấu",
- "hook": "Cái nút cột đúng kiểu của ông. Vậy mà gió giật một cái là tuột.",
+ "hook": "Chiếc dép cũ của ông còn giữ câu trả lời cho Lạc.",
  "panels": [
   {
    "id": "ch09-p01",
@@ -14,6 +14,13 @@
    "background_en": "",
    "technique": null,
    "dialogue": [
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Gần sáng, Trí đưa được Mít về.",
+     "x": 50.0,
+     "y": 2.0
+    },
     {
      "who": "banoi",
      "type": "say",
@@ -50,14 +57,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Nhớ định kêu Lạc ở lại trong kho, mà nói không ra.",
+     "text": "Trí muốn kêu Lạc ở lại kho, mà nói không ra.",
      "x": 50,
      "y": 4
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Bước ra khỏi tủ, Lạc thấp đi một gang.",
+     "text": "Vừa bước ra khỏi tủ, Lạc thấp đi một gang tay.",
      "x": 50,
      "y": 98
     }
@@ -98,14 +105,14 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chiều hôm đó.",
+     "text": "Chiều hôm đó, ngoài sân trường.",
      "x": 50,
      "y": 2
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Vậy tui là cái bong bóng hả?",
+     "text": "Vậy tui là cái bong bóng của ông hả?",
      "x": 50,
      "y": 8
     },
@@ -116,7 +123,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -147,7 +154,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Hèn chi tui ghét kim.",
+     "text": "Hèn chi tui sợ kim.",
      "x": 50,
      "y": 8
     }
@@ -180,7 +187,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Chủ tui là ông của Nhớ. Mà ông của Nhớ mất rồi. Mất kiểu kia.",
+     "text": "Chủ tui là ông của Trí. Mà ông mất rồi. Mất kiểu không về nữa.",
      "x": 50,
      "y": 8
     },
@@ -191,7 +198,7 @@
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -222,7 +229,7 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Bong bóng xẹp thì bơm! Có gì đâu mà khóc!",
+     "text": "Bong bóng xẹp thì bơm! Có gì đâu mà rầu!",
      "x": 50,
      "y": 8
     }
@@ -321,7 +328,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Hơi lạ… Bụng tui không chịu…",
+     "text": "Hơi này lạ quá. Bụng tui chỉ chịu hơi cũ thôi…",
      "x": 50,
      "y": 8
     }
@@ -354,7 +361,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Cẩn đọc giùm tui đi. Thư của Nhớ đó.",
+     "text": "Chi Li đọc giùm tui đi. Thư của Trí đó.",
      "x": 50,
      "y": 8
     }
@@ -387,14 +394,14 @@
     {
      "who": "can",
      "type": "say",
-     "text": "“Lạc ơi. Về kho đi. Ở ngoài này Lạc nhỏ lại.”",
+     "text": "“Lạc ơi, về kho đi. Ở ngoài này Lạc cứ nhỏ dần.”",
      "x": 50,
      "y": 8
     },
     {
      "who": "can",
      "type": "say",
-     "text": "“Tui không muốn Lạc hết.”",
+     "text": "“Tui không muốn Lạc biến mất.”",
      "x": 50,
      "y": 90
     }
@@ -460,14 +467,14 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Mà tui chưa về. Tui còn một câu muốn hỏi ổng.",
+     "text": "Tui chưa về đâu. Tui muốn lên trời hỏi ông một câu.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Sao bữa đó ổng buông tui.",
+     "text": "Sao bữa đó ông lại buông tui?",
      "x": 50,
      "y": 90
     }
@@ -500,7 +507,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Ông không ở trên trời thiệt đâu Lạc. Người ta nói vậy cho đỡ buồn thôi.",
+     "text": "Ông không ở trên trời thật đâu. Người ta nói vậy cho đỡ buồn thôi.",
      "x": 50,
      "y": 8
     }
@@ -533,14 +540,14 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Cho tui lên coi một lần. Không có thì tui về kho liền.",
+     "text": "Cho tui lên coi một lần thôi. Không có ông thì tui về kho liền.",
      "x": 50,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
-     "text": "Cầm dây giùm tui nha.",
+     "text": "Trí cầm dây giùm tui nha.",
      "x": 50,
      "y": 90
     }
@@ -566,7 +573,7 @@
     {
      "who": "mit",
      "type": "say",
-     "text": "Tết ông cột vầy nè. Hai vòng, một cái nơ.",
+     "text": "Tết nào ông cũng cột bong bóng cho anh Hai vậy nè. Hai vòng, một cái nơ.",
      "x": 50,
      "y": 8,
      "off": true,
@@ -619,7 +626,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Nhẹ ghê…",
+     "text": "Nhẹ ghê… Tui bay được rồi nè!",
      "x": 50,
      "y": 8
     }
@@ -645,7 +652,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Cao hơn cái kệ của tui luôn!",
+     "text": "Cao hơn cả cái kệ của tui luôn!",
      "x": 50,
      "y": 16,
      "off": true,
@@ -654,11 +661,11 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Đủ rồi! Xuống đi!",
+     "text": "Đủ rồi! Lạc xuống đi!",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Nhớ"
+     "ten": "Trí"
     }
    ],
    "sfx": [],
@@ -777,14 +784,14 @@
     {
      "who": "thukho",
      "type": "say",
-     "text": "Thẻ nó nhoè tên chủ! Mất cũng không có đường về kho!",
+     "text": "Thẻ của nó nhoè tên chủ rồi! Kho không kéo nó về được!",
      "x": 50,
      "y": 8
     },
     {
      "who": "thukho",
      "type": "say",
-     "text": "Nó cứ trôi, trôi tới hết hơi. Mà tôi không biết bay.",
+     "text": "Nó sẽ trôi tới lúc hết hơi. Mà tôi thì không biết bay.",
      "x": 50,
      "y": 90
     }
@@ -817,7 +824,7 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Tên: Tròn, tức là Lạc. Chủ: để trống. Nhớ điền!",
+     "text": "Thẻ mới nè: “Tròn, tức là Lạc.” Ông mất rồi, Trí điền tên chủ mới đi!",
      "x": 50,
      "y": 8
     }
@@ -843,11 +850,11 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Nó ngang tháp nước bên kia sông! Phải vòng bờ ruộng, xe đạp chịu thua, đi bộ hai tiếng rưỡi!",
+     "text": "Lạc trôi tới tháp nước bên kia sông rồi! Chạy lẹ cũng hai tiếng rưỡi!",
      "x": 50,
      "y": 92,
      "off": true,
-     "ten": "Cẩn"
+     "ten": "Chi Li"
     }
    ],
    "sfx": [],
@@ -878,14 +885,14 @@
     {
      "who": "nho",
      "type": "inner",
-     "text": "Cái đồng hồ của ông. Ba tiếng.",
+     "text": "Đồng hồ của ông có ba tiếng.",
      "x": 50,
      "y": 8
     },
     {
      "who": "nho",
      "type": "inner",
-     "text": "Vặn nó, cả thế giới đứng im chờ mình.",
+     "text": "Vặn nó, cả thế giới sẽ đứng im chờ mình.",
      "x": 50,
      "y": 90
     }
@@ -919,7 +926,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Vội quá, ngón tay đè trúng thẻ. Mọi thứ hiện ra trong một chớp mắt.",
+     "text": "Vội quá, Trí đè tay trúng chữ trên thẻ. Cậu thấy chiều thứ Bảy hôm đó.",
      "x": 50,
      "y": 2
     }
@@ -945,7 +952,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Chiều thứ bảy đó, ông chải tóc, ngồi chờ.",
+     "text": "Ông chải tóc gọn gàng, ngồi chờ bên cửa sổ.",
      "x": 50,
      "y": 2
     }
@@ -1005,7 +1012,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hễ cửa mở là ông quay đầu. Ba tiếng đồng hồ.",
+     "text": "Suốt ba tiếng, hễ cửa mở là ông quay lại nhìn.",
      "x": 50,
      "y": 2
     }
@@ -1064,7 +1071,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ba tiếng ông ngồi chờ. Giờ ông cho Nhớ.",
+     "text": "Ba tiếng ông ngồi chờ, giờ ông cho Trí.",
      "x": 50,
      "y": 2
     }
@@ -1098,7 +1105,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tiếng thứ nhất. Cẩn nắm tay Nhớ, chạy chung.",
+     "text": "Tiếng thứ nhất. Chi Li nắm tay Trí, chạy cùng.",
      "x": 50,
      "y": 2
     }
@@ -1131,14 +1138,14 @@
     {
      "who": "can",
      "type": "say",
-     "text": "Leo phải có hai tay! Buông tui ra đi!",
+     "text": "Leo thang phải có hai tay! Buông tui ra đi!",
      "x": 50,
      "y": 8
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Hai tiếng rưỡi.",
+     "text": "Đã hết hai tiếng rưỡi.",
      "x": 50,
      "y": 98
     }
@@ -1171,7 +1178,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Buông tay ra là Cẩn cũng đứng im.",
+     "text": "Không nắm tay Trí nữa, Chi Li cũng đứng im.",
      "x": 50,
      "y": 2
     }
@@ -1204,7 +1211,7 @@
     {
      "who": "nho",
      "type": "say",
-     "text": "Ba trăm lẻ một… Ba trăm lẻ hai…",
+     "text": "Bậc ba trăm lẻ một… ba trăm lẻ hai…",
      "x": 50,
      "y": 8
     }
@@ -1263,7 +1270,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Vừa hết ba tiếng.",
+     "text": "Trí chụp được sợi dây, vừa lúc hết ba tiếng.",
      "x": 50,
      "y": 2
     }
@@ -1304,7 +1311,7 @@
     {
      "who": "lac",
      "type": "say",
-     "text": "Trên này cũng không có ổng.",
+     "text": "Trên này cũng không có ông.",
      "x": 50,
      "y": 8
     }

@@ -1,7 +1,7 @@
 {
  "n": 3,
  "title": "Con Gối",
- "hook": "Hôm sau, trong lớp có hai con Hò.",
+ "hook": "Sáng hôm sau, có một Sơn Ca khác ngồi vào chỗ của Sơn Ca.",
  "panels": [
   {
    "id": "ch03-p01",
@@ -17,7 +17,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Hết Tết. Ngày đầu đi học lại.",
+     "text": "Hết Tết, ngày đầu đi học lại. Còn bảy lá bài chưa về.",
      "x": 50,
      "y": 2
     }
@@ -76,7 +76,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Mới tiết một mà?",
+     "text": "Mới tiết một mà cả lớp ngủ hết rồi?",
      "x": 50,
      "y": 8
     }
@@ -135,7 +135,7 @@
     {
      "who": "co",
      "type": "say",
-     "text": "Con Gối đó. Coi chừng... oáp... lây.",
+     "text": "Con Gối làm đó. Còn tui á, tui đâu có thèm ngủ... oáp...",
      "x": 50,
      "y": 90,
      "off": true,
@@ -170,7 +170,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Tui đâu có nghe tiếng ngáy. Nên tui tỉnh queo.",
+     "text": "Nghe tiếng ngáy mới buồn ngủ. Tui có nghe đâu!",
      "x": 50,
      "y": 8
     }
@@ -196,11 +196,11 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Lá bài ở thằng Phệ chứ ai! Vua ngủ gật mà.",
+     "text": "Lá bài chui vô vua ngủ gật này chứ ai! Đem cả gối đi học kìa!",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Hò"
+     "ten": "Sơn Ca"
     }
    ],
    "sfx": [],
@@ -257,7 +257,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trật.",
+     "text": "Con Gối hé một mắt, táp mất một chữ, rồi ngủ tiếp.",
      "x": 50,
      "y": 2
     }
@@ -305,11 +305,11 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Chữ “tui”. Từ giờ bà hết là ai luôn.",
+     "text": "Mất chữ “tui” rồi. Có một câu mà trống tới ba chỗ.",
      "x": 50,
      "y": 90,
      "off": true,
-     "ten": "Vang"
+     "ten": "Chòe"
     }
    ],
    "sfx": [],
@@ -331,9 +331,16 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Oanh — lớp trưởng",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "na",
      "type": "say",
-     "text": "Trật tự. Để mình chép bài giùm mấy bạn.",
+     "text": "Suỵt, cứ ngủ đi. Để mình chép bài giùm mấy bạn.",
      "x": 50,
      "y": 8
     }
@@ -366,7 +373,7 @@
     {
      "who": "ho",
      "type": "inner",
-     "text": "Cả lớp ngủ, mà người thiếu ngủ nhất lại thức.",
+     "text": "Mắt Oanh thâm quầng. Thiếu ngủ nhất lớp, mà sao lại thức?",
      "x": 50,
      "y": 8
     }
@@ -399,7 +406,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Áo nhỏ có mùi khói. Mùi nếp. Giống gói xôi này.",
+     "text": "Khoan. Áo Oanh có mùi y như cục xôi tui đang ăn.",
      "x": 50,
      "y": 8
     }
@@ -425,7 +432,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Ba giờ sáng hôm sau.",
+     "text": "Ba giờ sáng hôm sau, hai đứa đi rình.",
      "x": 50,
      "y": 2
     }
@@ -451,7 +458,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Má Na bệnh từ trước Tết. Nồi xôi không ai nấu thay.",
+     "text": "Lớp trưởng Oanh đang nấu xôi bán. Bốn tiếng nữa là vô học.",
      "x": 50,
      "y": 2
     }
@@ -477,7 +484,7 @@
     {
      "who": "na",
      "type": "say",
-     "text": "Dạ, có bụi bay vô mắt thôi ạ.",
+     "text": "Dạ, má con còn bệnh nên con nấu thay. Con có mệt gì đâu ạ!",
      "x": 50,
      "y": 8
     }
@@ -510,7 +517,7 @@
     {
      "who": "co",
      "type": "say",
-     "text": "Hát đi. Nhỏ nghe kìa, thì sao?",
+     "text": "Hát lẹ đi cô! Đứng đây hoài, cẳng tui lạnh hết rồi!",
      "x": 50,
      "y": 8,
      "off": true,
@@ -519,7 +526,7 @@
     {
      "who": "ho",
      "type": "inner",
-     "text": "Lỡ trật nữa thì sao?",
+     "text": "Hát trước mặt người ta là cổ mình cứng ngắc. Lỡ trật nữa thì sao?",
      "x": 50,
      "y": 90
     }
@@ -552,7 +559,7 @@
     {
      "who": "vang",
      "type": "say",
-     "text": "Nhìn tui nè. Hát cho tui thôi.",
+     "text": "Cứ nhìn tui. Coi như hát cho một người nghe thôi. Mà người đó điếc.",
      "x": 50,
      "y": 8
     }
@@ -611,7 +618,7 @@
     {
      "who": "na",
      "type": "say",
-     "text": "Mình là lớp trưởng mà. Đâu có được mệt.",
+     "text": "Đêm nào mình cũng dậy từ một giờ. Mà lớp trưởng thì đâu dám than mệt.",
      "x": 50,
      "y": 8
     }
@@ -661,13 +668,20 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Đêm hôm sau, cả lớp kéo tới nấu xôi phụ Oanh.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "phe",
      "type": "say",
-     "text": "Tui ngủ đủ cho cả lớp rồi. Đưa đây tui nấu!",
+     "text": "Vua ngủ gật đây! Ngủ dư rồi, để tui canh nồi cho!",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Phệ"
+     "ten": "Vua ngủ gật"
     }
    ],
    "sfx": [],
@@ -722,13 +736,20 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Gần sáng, hai đứa ra bờ sông.",
+     "x": 50.0,
+     "y": 2.0
+    },
+    {
      "who": "ho",
      "type": "say",
-     "text": "Tiếng cuối cùng ông nghe là tiếng gì?",
+     "text": "Hồi chưa điếc, tiếng cuối cùng Chích Chòe nghe được là gì vậy?",
      "x": 50,
      "y": 8,
      "off": true,
-     "ten": "Hò"
+     "ten": "Sơn Ca"
     },
     {
      "who": "vang",
@@ -766,7 +787,7 @@
     {
      "who": "ho",
      "type": "say",
-     "text": "Mõ thì đêm nào phố này chẳng có. Thôi tui về ngủ!",
+     "text": "Đêm nào tui cũng nghe tiếng mõ... oáp... Ủa, trời sáng rồi! Trễ học, đi lẹ!",
      "x": 50,
      "y": 8
     }
@@ -799,7 +820,7 @@
     {
      "who": "vang",
      "type": "inner",
-     "text": "Ba tiếng lận.",
+     "text": "Chưa kể hết mà. Đêm cuối trước khi điếc, mình nghe đúng ba tiếng mõ.",
      "x": 50,
      "y": 8
     }

@@ -4,7 +4,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { STYLE, MOOD, AVOID, BIBLE, R, ROLE, WORLD } from './khoi.mjs';
 const P = R === '.' ? '' : R + '/', BIA = R === '.' ? 'tools/ve-anh/ref/bia.png' : `${R}/ref/bia.png`;
-const meta = existsSync(`${P}truyen.json`) ? JSON.parse(readFileSync(`${P}truyen.json`, 'utf8')) : { title: 'Gió Ngược' };
+const meta = existsSync(`${P}truyen.json`) ? JSON.parse(readFileSync(`${P}truyen.json`, 'utf8')) : { title: 'Ai Nhốt Gió?' };
 const people = Object.values(BIBLE).filter((b) => b.id !== 'hound' && !existsSync(`${P}characters/${b.id}/portrait.png`));
 // nhân vật lên bìa: --main=vy,sam,... hoặc truyen.json → main; thiếu thì lấy 4 nhân vật đầu (theo tên thư mục, dễ sai)
 const mainIds = (process.argv.find((a) => a.startsWith('--main='))?.slice(7) || [meta.main || []].flat().join(',')).split(',').filter(Boolean);

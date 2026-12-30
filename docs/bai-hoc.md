@@ -13,7 +13,7 @@ Chỉ ghi điều sẽ lặp lại ở truyện khác. Đã thành luật trong 
 
 ## Hình
 - Tả chung chung ("đẹp", "ngầu") ra tranh bóng bẩy kiểu quảng cáo → dùng STYLE cố định và ảnh chuẩn nét.
-- Dùng lại ảnh quá tay làm truyện chán (Hương Cuối từng 44%) → tối đa 25%, mỗi ảnh nguồn một lần. Vẽ xong soát mọi khung `reuse`: hay sai nơi hoặc cắt trượt người.
+- Dùng lại ảnh quá tay làm truyện chán (Tin Nhắn Lúc 23 Giờ 11 từng 44%) → tối đa 25%, mỗi ảnh nguồn một lần. Vẽ xong soát mọi khung `reuse`: hay sai nơi hoặc cắt trượt người.
 - Khung điện thoại: tả "front screen facing viewer, no camera lenses"; nhắc tới ốp lưng là model vẽ mặt sau.
 - Nhân vật quay lưng hoặc nhìn thẳng: ghi "viewer's LEFT / RIGHT" cho sẹo, dao, vòng tay.
 - Đặc điểm đổi theo diễn biến (tháo vòng cổ từ chương 10) phải ghi vào từng khung.

@@ -2,7 +2,7 @@
 
 Đọc khi: sắp làm một truyện mới, đọc trước cả `1-truyen-moi.md`. File đó nói **làm gì**, trang này nói **chốt gì trước** để khỏi làm lại.
 
-Rút từ Chạy Trước Biển (14 chương, vẽ bằng máy Mac, 12/2026). Số liệu chốt khi xong cả 14 chương.
+Rút từ Dấu Giày Dưới Đáy Biển (14 chương, vẽ bằng máy Mac, 12/2026). Số liệu chốt khi xong cả 14 chương.
 
 ## 1. Tiền công đã mất ở đâu
 
@@ -44,7 +44,7 @@ Cửa 1 tới 5 chỉ tốn chữ. Từ cửa 6 mới tốn giờ máy hoặc cr
 
 ## 3. Mức nhắm cho truyện sau
 
-| | Chạy Trước Biển | Nhắm |
+| | Dấu Giày Dưới Đáy Biển | Nhắm |
 | --- | --- | --- |
 | Bản vẽ một khung | 4,1 | dưới 1,5; hai chương cuối là 1,5 và 1,7 |
 | Lượt chấm một chương | 1 tới 7 | 1 tới 2, nhờ sửa hết ở bản chữ và bản phác trước khi vẽ. Dưới 8 là chưa đăng |
@@ -115,7 +115,7 @@ The girl pulls the boy toward a {@xuong-tep}.
 
 - Một việc lạ chỉ giải thích **một lần**, ở đúng một khung. Vừa có lời dẫn vừa có lời nhân vật giải thích cùng một chuyện bằng hai cách nói thì người đọc tưởng là hai chuyện.
 
-**Vẽ bằng máy Mac, rút từ Sói Không Thất Hứa và Hải Tặc Đi Xin (29/12)**
+**Vẽ bằng máy Mac, rút từ Đừng Hứa Với Sói và Hải Tặc Đi Xin (29/12)**
 - Vá hai lượt mà cột tranh vẫn 7 thì ngừng vá. Chọn bốn, năm khung yếu nhất, đổi hẳn ý khung rồi vẽ lại, khung một người là chắc nhất.
 - Bản nháp bị loại vì sai màu thì giữ lại. Bố cục đẹp mà sai màu, tô lại vài phút là dùng được; vẽ mới chưa chắc có bố cục đó.
 - Chi tiết theo nhân vật suốt truyện (bím tóc, sợi dây, nốt ruồi) thì cắt một mẫu chuẩn từ khung đẹp nhất, dán mẫu đó cho mọi khung bị thiếu. Vẽ tay riêng từng khung là mỗi khung một kiểu.
@@ -145,7 +145,7 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Khung hai người hay hỏng: cho máy ra ba, bốn bản một người và ba, bốn bản hai người, lấy mỗi loại một bản làm hai khung. Vừa có khung rộng vừa có khung gần.
 - Người đọc đã cho đủ 8 thì chỉ sửa đúng mấy chỗ họ nêu rồi đăng, đừng mở thêm vòng.
 
-**Dàn dựng trước khi vẽ, rút từ Sói Không Thất Hứa chương 2 (30/12)**
+**Dàn dựng trước khi vẽ, rút từ Đừng Hứa Với Sói chương 2 (30/12)**
 - Mười vòng chấm cột tranh kẹt 7 đến 7,5 vì hai điều vá không hết: nhân vật đứng yên nhìn thẳng ở quá nhiều khung, và cùng một người mà mỗi khung một kiểu mặt. Dàn dựng lại bảy khung, vẽ mới 14 tấm (17 phút máy) là cả hai người đọc thôi chê ngay vòng sau.
 - **Trước khi xếp hàng vẽ**, đếm khung tĩnh: lời tả có `upper body`, `from front`, `close-up` mà không có góc máy hay động tác. Quá một phần tư chương thì viết lại. Mỗi khung chọn một trong các góc: `from side, profile` · `from above, high angle` · `from below, low angle` · `dutch angle, dynamic pose` · `foreshortening` (tay đưa về phía người đọc) · `from behind`.
 - Câu nói phải có việc làm đi kèm: "Đừng rờ" thì xoè tay chặn, "Mày thấy sao?" thì người kia cắn bánh ngó chỗ khác, "Trăm người ăn" thì vẽ bà chủ bé xíu đứng trên cái vạc khổng lồ. Tranh nói được điều đó thì lời ngắn đi một nửa.
@@ -158,7 +158,7 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Câu giải thích luật mà tám người đọc đều vấp thì đừng sửa chữ nữa: tách thành hỏi và đáp, cho nhân vật hỏi giùm người đọc.
 - Bong bóng có tên người nói từng rộng quá mức vì đo nhầm cả khối tên (đã sửa trong `bubbles.js`). Bóng che mặt thì xem lại bề rộng trước khi dời chỗ.
 
-**Khung khó thì vẽ rời rồi ghép, rút từ Sói Không Thất Hứa chương 3 (30/12)**
+**Khung khó thì vẽ rời rồi ghép, rút từ Đừng Hứa Với Sói chương 3 (30/12)**
 - Người cạnh thứ khổng lồ, đòn đánh trúng đích, hai người chạm tay: máy không vẽ nổi trong một tấm. Vẽ từng thứ riêng, thứ nào cũng thêm `simple white background`, mỗi thứ ba bản. Tách bằng `tach_nen()` trong `va_anh.py`, ghép tỉ lệ tuỳ ý, chỗ chạm nhau đặt đúng từng điểm. Nền trời, vệt gió, băng vỡ vẽ bằng tính toán.
 - `On the left… On the right…` chỉ chắc ăn khi đi cùng `wide shot, from side, full body`. Nhìn thẳng (`from front`), nhìn từ trên hay cận nửa người (`upper body`) thì máy hay **chẻ đôi khung** bằng một vạch dọc: thử 12 tấm, chẻ 9. Lỡ chẻ đôi mà hai nửa đều đẹp: bỏ vạch, đổi nền về một màu, cho người bên này đè lên mép người bên kia, hoặc chèn một khoảng nền ở giữa và đặt đồ vật phía xa vào đó cho ra chiều sâu.
 - Cảnh đi đường vẽ ngang (1248×832), nới thêm trời phía trên cho hai bóng thoại. Bóng che đầu thì `noi_tren()` nới trời trước, đừng dời bóng vào người.
@@ -187,7 +187,7 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Khung khó (hai người ôm nhau, đám đông, đồ vật lạ) viết lời tả theo khung gần, nửa người. Ba hạt chỉ dành cho loại này.
 - Hàng vẽ thấy tên ảnh đã có là bỏ qua, không báo. Mỗi lượt sửa đặt một tên mới.
 - Khung đã sửa tay thì cất bản gốc, viết script chạy lại được. Dựng lại chương là mất hết vết sửa tay.
-- Chương nào đủ mọi cột từ 8 thì đăng chương đó bằng một lệnh. Chương 13, 14 Chạy Trước Biển từng đăng khi cột tranh mới 6,5, Nghĩa không chịu, phải làm lại cả đêm: vội một lượt mà tốn thêm một đêm.
+- Chương nào đủ mọi cột từ 8 thì đăng chương đó bằng một lệnh. Chương 13, 14 Dấu Giày Dưới Đáy Biển từng đăng khi cột tranh mới 6,5, Nghĩa không chịu, phải làm lại cả đêm: vội một lượt mà tốn thêm một đêm.
 
 ## 6. Bộ công cụ dùng lại cho mọi truyện
 

@@ -1,7 +1,7 @@
 {
  "n": 8,
  "title": "Sớm bốn phút",
- "hook": "Trên tấm thẻ là tên của An. Tờ lịch là của ngày mai.",
+ "hook": "Ông Ngọ cho An một ngày để bỏ đi. An sẽ không đi.",
  "panels": [
   {
    "id": "ch08-p01",
@@ -31,7 +31,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Bệnh viện, hai giờ sáng.",
+     "text": "Hai giờ sáng, ở bệnh viện. Khải vẫn trong phòng mổ.",
      "x": 50,
      "y": 2
     }
@@ -64,7 +64,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Dây trong gói mảnh hơn dây đèn chùm. Tôi thấy mà bỏ qua, nên anh Khải mới bị thương.",
+     "text": "Dây trong gói mảnh hơn dây đèn chùm. Tôi thấy mà bỏ qua. Lỗi tại tôi.",
      "x": 50,
      "y": 7
     },
@@ -75,7 +75,7 @@
      "x": 72,
      "y": 90,
      "off": true,
-     "ten": "Uyên"
+     "ten": "Trâm"
     }
    ],
    "sfx": [],
@@ -112,7 +112,7 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Cô giữ giùm cái thẻ này. Tôi không phá án nữa.",
+     "text": "Thẻ của quầy đây, cô giữ giùm. Tôi không phá án nữa.",
      "x": 50,
      "y": 8
     }
@@ -189,7 +189,7 @@
     {
      "who": "uyen",
      "type": "say",
-     "text": "Đồ anh Khải gửi là để cứu người. Anh nghỉ thì ai đọc ra?",
+     "text": "Người nói trong loa vẫn chưa bị bắt. Anh nghỉ thì ai bắt cho anh Khải?",
      "x": 66,
      "y": 90
     }
@@ -234,28 +234,28 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Khải giữ được mạng, nhưng chưa tỉnh.",
+     "text": "Khải giữ được mạng nhưng chưa tỉnh. Sáng đó, ở nhà hát.",
      "x": 50,
      "y": 2
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Hồi hôm tôi chỉ coi tay anh Khải. Quên coi tay người khác.",
+     "text": "Tối qua tôi chỉ lo còng anh Khải, quên nhìn tay người khác.",
      "x": 26,
      "y": 9
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Đồng hồ này, hung thủ nào cũng được phát. Trong rạp còn ai đeo?",
+     "text": "Hung thủ nào cũng được phát đồng hồ dây đen. Ở đây ai đeo?",
      "x": 24,
      "y": 74
     },
     {
      "who": "nha",
      "type": "say",
-     "text": "Ông Lộc kìa. Đồ xịn không đeo, đeo cái đó, quê thấy ghê.",
+     "text": "Ông Bửu kìa. Giàu vậy mà đeo cái đồng hồ quê thấy ghê.",
      "x": 58,
      "y": 91,
      "ten": "Nhã"
@@ -292,21 +292,21 @@
     {
      "who": "loc",
      "type": "say",
-     "text": "Rạp có người chết thì phải đóng cửa. Đóng cửa tôi mới bán đất được.",
+     "text": "Cô tìm ra con dao rồi thì tôi hết chối. Tôi cần bán miếng đất này.",
      "x": 50,
      "y": 7
     },
     {
      "who": "loc",
      "type": "say",
-     "text": "Báo rao Hộp thư 44, tôi viết tới đó. Ít bữa sau, có người gửi cho tôi cái loa.",
+     "text": "Đoàn hát còn hợp đồng, tôi đâu đuổi được. Có người chết thì mới đóng cửa.",
      "x": 50,
      "y": 84
     },
     {
      "who": "",
      "type": "narr",
-     "text": "Cảnh sát moi trong túi ông ta ra con dao còn dính xơ dây đèn.",
+     "text": "Ông Bửu cũng viết thư tới hộp 44, rồi làm theo giọng nói trong loa.",
      "x": 50,
      "y": 97
     }
@@ -346,27 +346,20 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "",
-     "type": "narr",
-     "text": "Nhã — diễn viên chính",
-     "x": 22,
-     "y": 97
-    },
-    {
      "who": "loc",
      "type": "say",
-     "text": "Cái loa biểu tôi giết cô Nhã.",
+     "text": "Giọng trong loa bảo tôi giết cô Nhã.",
      "x": 66,
      "y": 8,
-     "ten": "Lộc"
+     "ten": "Ông Bửu"
     },
     {
      "who": "loc",
      "type": "say",
-     "text": "Tối thứ Năm cái loa đổi ý, biểu tôi giết thằng Khải.",
+     "text": "Tới tối thứ Năm, giọng đó đổi ý, bảo tôi giết thằng Khải.",
      "x": 78,
      "y": 90,
-     "ten": "Lộc",
+     "ten": "Ông Bửu",
      "than": 66
     }
    ],
@@ -389,28 +382,34 @@
    "technique": null,
    "dialogue": [
     {
-     "who": "an",
-     "type": "say",
-     "text": "Ba cái này đều chạy sai.",
-     "x": 36,
-     "y": 6,
-     "ten": "An"
+     "who": "",
+     "type": "narr",
+     "text": "Tối thứ Ba, ở phòng làm việc của Trâm.",
+     "x": 50.0,
+     "y": 2.0
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Đồng hồ của hai vụ trước, tôi tưởng hàng dỏm nên không so giờ.",
+     "text": "Hai cái trước tôi tưởng đồ dỏm nên không so với giờ đúng.",
      "x": 64,
      "y": 80,
-     "ten": "Uyên"
+     "ten": "Trâm"
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Giờ so mới thấy sai y như nhau: sớm đúng bốn phút.",
+     "text": "Giờ so mới thấy: cả ba cùng chạy nhanh đúng bốn phút!",
      "x": 64,
      "y": 92,
-     "ten": "Uyên"
+     "ten": "Trâm"
+    },
+    {
+     "who": "an",
+     "type": "say",
+     "text": "Đồng hồ của ba hung thủ đều chạy sai.",
+     "x": 36.0,
+     "y": 13.0
     }
    ],
    "sfx": [],
@@ -448,14 +447,14 @@
     {
      "who": "an",
      "type": "say",
-     "text": "Ông Lộc canh theo đồng hồ này. Đèn rơi sớm, anh Khải lùi không kịp.",
+     "text": "Ông Bửu canh theo đồng hồ này. Nên đèn rơi sớm, anh Khải không kịp tránh.",
      "x": 30,
      "y": 7
     },
     {
      "who": "uyen",
      "type": "say",
-     "text": "Một người chỉnh cả ba. Vặn sớm, như sợ tụi nó làm trễ.",
+     "text": "Một người chỉnh cả ba. Chỉnh nhanh cho họ khỏi trễ, như chỉnh đồng hồ cho khách đi tàu.",
      "x": 70,
      "y": 90
     }
@@ -488,7 +487,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "“Mỗi tối, cậu kể chuyện phá án cho ai nghe?”",
+     "text": "“Mỗi tối cậu kể chuyện phá án cho ai?”",
      "x": 50,
      "y": 90
     }
@@ -527,7 +526,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Tối thứ Ba. Quầy đồ thất lạc.",
+     "text": "Nửa tiếng sau, ở quầy đồ thất lạc.",
      "x": 50,
      "y": 2
     },
@@ -567,7 +566,7 @@
     {
      "who": "tho",
      "type": "say",
-     "text": "Con cực quá rồi. Có gì cứ kể ông nghe.",
+     "text": "Con cực quá rồi. Có gì con cứ kể ông nghe.",
      "x": 50,
      "y": 7
     }
@@ -661,9 +660,16 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Câu đó… là câu của người trong loa.",
+     "text": "“Làm lại từ đầu” là câu trong loa. “Từ tốn thôi” là câu của ông.",
      "x": 50,
      "y": 5
+    },
+    {
+     "who": "an",
+     "type": "inner",
+     "text": "Mà Mỏ Cam nhại cả hai bằng cùng một giọng: giọng của ông.",
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -700,14 +706,14 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Đêm nào tôi cũng nghe ông nói chuyện với con nhồng.",
+     "text": "Đêm nào mình cũng nghe ông nói chuyện với Mỏ Cam trong buồng sau.",
      "x": 50,
      "y": 4
     },
     {
      "who": "an",
      "type": "inner",
-     "text": "Mà con nhồng ngủ ngay sau lưng tôi. Vậy ông nói với ai?",
+     "text": "Mà Mỏ Cam ngủ ngay sau lưng mình. Vậy ông nói với ai?",
      "x": 50,
      "y": 96
     }
@@ -748,7 +754,7 @@
     {
      "who": "tho",
      "type": "say",
-     "text": "Con chim này, học đâu ra không biết.",
+     "text": "Con chim này, không biết học ở đâu ra.",
      "x": 50,
      "y": 7
     },
@@ -823,7 +829,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Ông hay nói với khách: “Đồng hồ này chạy sớm. Cô còn kịp.”",
+     "text": "Ông hay nói với khách: “Đồng hồ này tôi để nhanh mấy phút. Cô còn kịp.”",
      "x": 50,
      "y": 3
     }
@@ -857,7 +863,7 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Đồng hồ ga cũng sớm đúng bốn phút. Người chỉnh ba cái kia ở ngay đây.",
+     "text": "Đồng hồ ga cũng nhanh đúng bốn phút. Ông chỉnh hết. Ông là người trong loa.",
      "x": 50,
      "y": 90
     }
@@ -896,14 +902,14 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Con kể ông nghe hết. Tối thứ Năm, con kể tới nhà hát.",
+     "text": "Chuyện gì mình cũng kể ông nghe. Tối thứ Năm, mình kể người gửi đồ ở nhà hát.",
      "x": 50,
      "y": 5
     },
     {
      "who": "an",
      "type": "inner",
-     "text": "Chính con dắt ông tới chỗ anh Khải.",
+     "text": "Nghe vậy, ông đoán ra người gửi đồ là anh Khải. Tại mình hết.",
      "x": 50,
      "y": 95
     }
@@ -929,7 +935,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười một rưỡi đêm. Lần này khe nhận đồ không kêu.",
+     "text": "Mười một rưỡi đêm. Khe không kêu, mà trên quầy đã có sẵn một gói.",
      "x": 50,
      "y": 2
     }
@@ -965,14 +971,14 @@
     {
      "who": "an",
      "type": "inner",
-     "text": "Tờ lịch ngày mai. Mười sáu tháng Mười Hai.",
+     "text": "Tờ lịch ngày mai, mười sáu tháng Mười Hai. Đúng ngày chị mất.",
      "x": 50,
      "y": 7
     },
     {
      "who": "an",
      "type": "inner",
-     "text": "Chỉ đen.",
+     "text": "Chỉ đen. Gói này không phải của anh Khải.",
      "x": 50,
      "y": 91
     }
@@ -1005,7 +1011,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Trên thẻ, nét chữ ngay ngắn: “Kỳ An”.",
+     "text": "Trên thẻ là nét chữ của ông Ngọ: “Kỳ An”.",
      "x": 50,
      "y": 3
     },
