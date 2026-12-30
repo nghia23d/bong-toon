@@ -44,6 +44,14 @@ def doi_mat(a,ps,ab,Lf=1.,sat=1.):
     L,C,_=_sac(a); z=np.zeros(a.shape[:2],np.float32)
     for x,y,rx,ry,g in ps: m=np.zeros_like(z); cv2.ellipse(m,(int(x*8),int(y*8)),(int(rx*8),int(ry*8)),g,0,360,1.,-1,cv2.LINE_AA,3); z=np.maximum(z,m)
     d=np.array(ab,np.float32)/np.hypot(*ab); N=L.copy(); N[...,0]=L[...,0]*Lf; N[...,1]=C*sat*d[0]; N[...,2]=C*sat*d[1]; return _tron(a,bgr(N),cv2.GaussianBlur((z*np.clip((C-9)/6,0,1)).astype(np.float32),(0,0),.5))
+def tach_nen(a,mam,tol=5,them=()):
+    """Tách hình vẽ trên nền trắng (lời tả có `simple white background`): loang màu nền từ các điểm `mam`, thêm `them` cho chỗ nền bị vây kín. Trả ảnh có kênh trong suốt, dán lên cảnh khác bằng dat_vat hoặc tự ghép."""
+    H,W=a.shape[:2]; mk=np.zeros((H+2,W+2),np.uint8); b=a.copy()
+    for x,y in list(mam)+list(them): cv2.floodFill(b,mk,(int(x),int(y)),0,(tol,)*3,(tol,)*3,4|cv2.FLOODFILL_MASK_ONLY|(255<<8))
+    n=cv2.dilate((mk[1:-1,1:-1]>0).astype(np.uint8),np.ones((3,3),np.uint8)); al=1-cv2.GaussianBlur(n.astype(np.float32),(0,0),.7); return np.dstack([a.astype(np.float32),al*255]).clip(0,255).astype(np.uint8)
+def noi_tren(a,n):
+    """Nới thêm n điểm trời trơn phía trên để bong bóng thoại khỏi che đầu nhân vật. Mép trên phải là trời hay tuyết trống; có chỗ sẫm thì lấy màu nền chung thay vào."""
+    W=a.shape[1]; h=a[:3].astype(np.float32).mean(0); sg=h.min(1)>232; h=np.where(sg[:,None],h,np.median(h[sg],0) if sg.sum()>40 else h); h=cv2.GaussianBlur(h[None],(0,0),sigmaX=26,sigmaY=.1); a=a.copy(); u=np.linspace(0,1,10)[:,None,None]; a[:10]=(np.repeat(h,10,0)*(1-u)+a[:10]*u).astype(np.uint8); return np.vstack([np.repeat(h,n,0).clip(0,255).astype(np.uint8),a])
 def cat_vat(a,vien,ra):
     """Cắt một đồ vật đẹp thành vật mẫu nền trong suốt (ra: .png) để đặt vào mọi khung, khỏi mỗi khung một kiểu. vien: đa giác khoanh sát viền ngoài."""
     H,W=a.shape[:2]; p=vung((H,W),[vien]); o=lambda n:np.ones((n,n),np.uint8); g=np.full((H,W),cv2.GC_BGD,np.uint8); g[cv2.dilate(p,o(13))>0]=cv2.GC_PR_BGD; g[p>0]=cv2.GC_PR_FGD; g[cv2.erode(p,o(17))>0]=cv2.GC_FGD

@@ -43,7 +43,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, standing on a small stage in front of a microphone, upper body, morning, {@san} background. The boy: {nho.nua}, very nervous, stiff, sweating, forced smile.",
+   "action_en": "1boy, solo, standing on a small stage in front of a microphone, from below, low angle, cowboy shot, morning, {@san} background. The boy: {nho.nua}, very nervous, stiff, sweating, forced smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -110,7 +110,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, morning, school yard background. The boy: {nho.nua}, eyes shut, shouting into a microphone, very sincere.",
+   "action_en": "1boy, solo, upper body, dutch angle, foreshortening, morning, school yard background. The boy: {nho.nua}, bent forward, eyes shut, shouting into a microphone, very sincere.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -279,9 +279,15 @@
      "version": "default",
      "position": "fg",
      "expression": ""
+    },
+    {
+     "id": "lac",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, {@kho} background. The boy: {nho.nua}, hands together, begging, desperate.",
+   "action_en": "2boys, wide shot, from side, full body, {@kho}, one continuous background. On the left the boy: {nho.ca}, on his knees, hands together, begging, desperate. On the right the other boy: {lac.ca}, standing on a small ladder, searching the shelf, looking back at him.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -289,7 +295,7 @@
      "who": "nho",
      "type": "say",
      "text": "Kiếm cho tui cái nào không biết mắc cỡ á.",
-     "x": 50,
+     "x": 30,
      "y": 8
     }
    ],
@@ -314,7 +320,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, {@kho} background. The boy: {lac.nua}, proudly holding up a very thick heavy smiling face mask, thick as a brick, with both arms.",
+   "action_en": "1boy, solo, upper body, foreshortening, {@kho} background. The boy: {lac.nua}, proudly holding up a very thick heavy smiling face mask, thick as a brick, with both arms.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -460,8 +466,15 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [],
-   "action_en": "1boy, solo, upper body, day, {@lop} background. {@thay}, holding an empty notebook, frowning at the viewer.",
+   "cast": [
+    {
+     "id": "nho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "2boys, wide shot, from side, full body, day, {@lop}, one continuous background. On the left the boy: {nho.ca}, standing beside his desk, chin up, arms behind his back, proud smug smile. On the right {@thay}, holding an empty notebook, frowning at the boy.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -469,17 +482,15 @@
      "who": "thay",
      "type": "say",
      "text": "Sao em không làm bài tập?",
-     "x": 50,
+     "x": 72,
      "y": 8
     },
     {
      "who": "nho",
      "type": "say",
      "text": "Dạ tại em lười. Không có lý do nào khác.",
-     "x": 50,
-     "y": 92,
-     "off": true,
-     "ten": "Nhớ"
+     "x": 30,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -527,9 +538,15 @@
      "version": "default",
      "position": "fg",
      "expression": ""
+    },
+    {
+     "id": "nho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
     }
    ],
-   "action_en": "1girl, solo, upper body, day, {@truong} background. The girl: {can.nua}, holding a sheet of music, a bit shy, looking to the side.",
+   "action_en": "1girl, 1boy, wide shot, from side, full body, day, {@truong}, long corridor, one continuous background. On the left the girl: {can.ca}, holding a sheet of music with both hands, a bit shy, looking down. On the right the boy: {nho.ca}, leaning on the wall, arms crossed, smug.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -537,7 +554,7 @@
      "who": "can",
      "type": "say",
      "text": "Tui tính thi hát. Bữa trước ông nghe tui tập rồi, thấy sao?",
-     "x": 50,
+     "x": 30,
      "y": 8
     }
    ],
@@ -653,8 +670,15 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [],
-   "action_en": "1girl, solo, sitting on a small chair, upper body, afternoon, {@xom} background. A tiny very old woman with no teeth, white hair, cone hat, laughing happily.",
+   "cast": [
+    {
+     "id": "lac",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, 1boy, wide shot, from side, full body, afternoon, {@xom}, one continuous background. On the left the boy: {lac.ca}, squatting, looking closely at her mouth with shining eyes. On the right a tiny very old woman with no teeth, white hair, cone hat, sitting on a small chair, laughing happily.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -662,17 +686,15 @@
      "who": "dan",
      "type": "say",
      "text": "Tám mươi tám tuổi rồi cháu ơi. Răng rụng hết chớ sún gì.",
-     "x": 50,
+     "x": 70,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
      "text": "Dạ, vậy lớn hơn có chút xíu.",
-     "x": 50,
-     "y": 92,
-     "off": true,
-     "ten": "Lạc"
+     "x": 30,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -748,8 +770,15 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [],
-   "action_en": "1girl, solo, upper body, evening, {@nha}. {@banoi}, picking fish with chopsticks, gentle, not looking up.",
+   "cast": [
+    {
+     "id": "nho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, 1boy, wide shot, from side, sitting at a round dinner table, evening, {@nha}, one continuous background. On the left the boy: {nho.ca}, frozen, chopsticks in the air. On the right {@banoi}, picking fish with chopsticks, gentle, not looking up.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -757,7 +786,7 @@
      "who": "banoi",
      "type": "say",
      "text": "Nhớ nè. Hồi đó sao tự nhiên con thôi vô thăm ông?",
-     "x": 50,
+     "x": 70,
      "y": 8
     }
    ],
@@ -976,7 +1005,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, child, upper body, evening, {@nha}. The little girl: {mit.nua}, one finger pointing up at the ceiling, serious.",
+   "action_en": "1girl, solo, child, upper body, from above, high angle, evening, {@nha}. The little girl: {mit.nua}, looking up, one finger pointing up at the ceiling, serious.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1149,9 +1178,15 @@
      "version": "default",
      "position": "fg",
      "expression": ""
+    },
+    {
+     "id": "nho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
     }
    ],
-   "action_en": "1boy, solo, sitting on a doorstep, upper body, night, moonlight, quiet alley background. The boy: {lac.nua}, leaning his head to look at the viewer, gentle, worried.",
+   "action_en": "2boys, wide shot, from side, full body, sitting side by side on a doorstep, night, moonlight, quiet {@xom}, one continuous background. On the left the boy: {nho.ca}, hugging his knees, red eyes, looking down. On the right the other boy: {lac.ca}, leaning his head to look at him, gentle, worried.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1159,15 +1194,15 @@
      "who": "lac",
      "type": "say",
      "text": "Nhớ mất cái gì vậy?",
-     "x": 50,
+     "x": 68,
      "y": 8
     },
     {
      "who": "lac",
      "type": "say",
      "text": "Nói đi. Tui tìm cho.",
-     "x": 50,
-     "y": 90
+     "x": 68,
+     "y": 92
     }
    ],
    "sfx": [],

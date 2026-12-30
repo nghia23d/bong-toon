@@ -643,6 +643,8 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .bb-inner.bb-t::before{top:calc(100% + .14em)}.bb-inner.bb-t::after{top:calc(100% + 1.05em)}
 .bb-inner.bb-b::before{bottom:calc(100% + .14em)}.bb-inner.bb-b::after{bottom:calc(100% + 1.05em)}
 .bb-inner.bb-off::before,.bb-inner.bb-off::after{display:none}
+/* vong = tiếng vọng, tiếng ma, tiếng cũ phát lại: viền lan ra như sóng nước, chữ nghiêng, không có đuôi vì không ai trong khung nói câu đó */
+.bb-vong{background:rgba(233,245,251,.96);border-color:#3F83A6;color:#0F3A52;font-style:italic;box-shadow:0 0 0 4px rgba(233,245,251,.62),0 0 0 5.5px rgba(63,131,166,.72),0 0 0 10px rgba(233,245,251,.4),0 0 0 11.2px rgba(63,131,166,.42)}
 /* card = câu nhân vật đọc từ tấm thẻ viết sẵn: thẻ giấy kem, chữ máy đánh chữ tím, chữ "m" dính mực đỏ và tụt hàng. Nhìn là biết không phải lời của chính người đó */
 .bb.bb-card{padding:.7em 1em;border-color:#8C7B57;border-radius:.3em;background:#FFF7E2;color:#4A2A86;font-family:"IBM Plex Mono",var(--f);font-weight:500;font-size:clamp(14px,2.3cqw,18px);line-height:1.4;text-transform:none;letter-spacing:-.02em}
 .bb-card i{position:relative;top:.11em;font-style:normal;color:#CF2F2A}

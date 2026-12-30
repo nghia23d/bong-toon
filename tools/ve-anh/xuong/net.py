@@ -11,8 +11,11 @@ class To:
     def el(s,x,y,rx,ry,g=0):
         m=np.zeros(s.L.shape[:2],np.uint8);cv2.ellipse(m,tuple(int(v) for v in s.pts([(x,y)])[0]),(int(rx*s.k*8),int(ry*s.k*8)),g,0,360,255,-1,cv2.LINE_AA,3);return m.astype(np.float32)/255
     def mem(s,m,r): return cv2.GaussianBlur(m,(0,0),r*s.k)
-    def mau(s,m,c):
-        c=np.array(c,np.float32);s.L=s.L*(1-m[...,None])+c*m[...,None]
+    def mau(s,m,c):   # chỉ tính trong khung bao của mặt nạ: ảnh ghép lớn vẽ trăm nét vẫn nhanh
+        r=np.flatnonzero(m.any(1))
+        if not len(r): return
+        y0,y1=r[0],r[-1]+1;k=np.flatnonzero(m[y0:y1].any(0));x0,x1=k[0],k[-1]+1;n=m[y0:y1,x0:x1,None]
+        s.L[y0:y1,x0:x1]=s.L[y0:y1,x0:x1]*(1-n)+np.array(c,np.float32)*n
     def nhan(s,m,c): s.L=s.L*(1-m[...,None])+s.L*np.array(c,np.float32)*m[...,None]
     def net(s,p,r0,r1=None,giua=None):   # nét thon: bề rộng r0→r1, hoặc phình ở giữa
         return s.da(s.vien(p,r0,r1,giua))

@@ -6,7 +6,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 const loi = [], CAMS = {};
 const truyen = ['.', ...(existsSync('truyen') ? readdirSync('truyen').filter((d) => existsSync(`truyen/${d}/truyen.json`)).map((d) => `truyen/${d}`) : [])];
 const THE_LOAI = ['Hành động', 'Bí ẩn', 'Tình cảm', 'Cổ trang', 'Kỳ ảo', 'Hài hước'];
-const NV_ALL = new Set(), TYPES = ['say', 'shout', 'yell', 'inner', 'narr', 'sms', 'card'];
+const NV_ALL = new Set(), TYPES = ['say', 'shout', 'yell', 'inner', 'narr', 'sms', 'card', 'vong'];
 for (const R of truyen) {
   const P = R === '.' ? '' : R + '/', META = existsSync(`${P}truyen.json`) ? JSON.parse(readFileSync(`${P}truyen.json`, 'utf8')) : {};
   if (!existsSync(`${P}chapters`)) continue;

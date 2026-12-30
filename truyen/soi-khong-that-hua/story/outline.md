@@ -11,7 +11,7 @@ Hành động kỳ ảo, 10 chương, 13+. Không lấy nhân vật, đồ vật
 5. Người thường hứa suông không sao. Người mà hứa với yêu, trước mặt yêu, thì dính luật như yêu, cũng có sức như yêu. (ch2 quán tượng, ch10 trấn)
 6. Đá thất hứa thì lạnh, phủi tuyết xong tuyết lại bám. (ch5)
 7. Lời vỡ rồi, có người khác giữ giùm cho trọn thì đá tan. (ch5 bà cụ)
-8. Nghe không trọn câu thì lời không thành. (ch3 Mơ gõ chiêng)
+8. Nghe không trọn câu thì lời không thành. (ch3 Mơ rung chuông)
 
 ## Người
 - RƯỠI, 17. "Một người, thêm nửa con sói. Vị chi là rưỡi." Thẳng, đói, không nói dối được. Muốn lên đèo đấm cha một cái. Hứa có nửa sức; vỡ thì hoá đá một phần.
@@ -30,7 +30,7 @@ Khế gài Mầm hứa "em không khóc tới khi chị về" đổi thuốc cho
 ## Mười chương (mỗi chương: một lời hứa, một trận, một trò hài sinh từ luật)
 1. MỘT RƯỠI. Trấn Chân Đèo. Mơ bán bùa. Lính hỏi "Trong thùng có ai?", Rưỡi: "Có heo." Bị nhốt cũi. Heo tuyết (chạy trốn thứ gì trên núi) ào xuống. Rưỡi: "Tao không lùi một bước, tới sáng!" Mơ: "Ờ, nghe rồi." Chặn được. Rồi đứng chôn chân tới sáng, Mơ bán vé cho coi. Người trấn chỉ lên đèo: "Đá kia kìa. Con sói duy nhất trong núi thất hứa." Rưỡi: "Cha tao đó." Móc: nó xin chỉ đường, để lên đấm ông một cái.
 2. CẬU HỎI SAI RỒI. Quán trọ đầy tượng dùng làm móc treo áo. Rưỡi buột miệng "Tao ăn hết nồi này", cả quán "Nghe rồi!": nồi cháo trăm người, ăn tới nửa đêm. Khế ngồi bàn bên. Bán nửa sau lời của cha: "…tới khi con tao đứng ngang vai tao." Rưỡi hiểu là hứa nuôi nó lớn rồi bỏ. Đổi lại nó hứa tới đèo trước đêm đông chí. Khế khoe: "Hỏi trúng thì tôi nói hết." Mơ buột miệng: "Nghe rồi." Hắn sững một nhịp. Móc: mấy cái tượng là khách quen.
-3. MẶT HỒ NHỚ TIẾNG. Hồ băng phát lại những câu từng nói thật trên đó. Lời hứa: qua hồ không quay đầu. Sau lưng có tiếng mẹ Rưỡi, tiếng một đứa nhỏ gọi chị, tiếng một người đàn ông: "Con tao đá bụng mẹ nó kìa!" Mơ ăn hai phần ăn trước mặt Rưỡi: "Tui ăn khoẻ." Khế dụ Rưỡi hứa thêm, Mơ gõ chiêng át chữ cuối. Móc: Rưỡi hỏi "Đứa nhỏ gọi chị là ai?"
+3. MẶT HỒ NHỚ TIẾNG. Hồ băng phát lại những câu từng nói thật trên đó. Lời hứa: qua hồ không quay đầu. Sau lưng có tiếng mẹ Rưỡi, tiếng một đứa nhỏ gọi chị, tiếng một người đàn ông: "Con tao đá bụng mẹ nó kìa!" Mơ ăn hai phần ăn trước mặt Rưỡi: "Tui ăn khoẻ." Khế dụ Rưỡi hứa thêm, Mơ rung chuông át chữ cuối. Móc: Rưỡi hỏi "Đứa nhỏ gọi chị là ai?"
 4. TRĂM TIẾNG ĐẾM. Khế cược: đứng trong vạch tới khi hắn đếm đủ trăm thì hắn chỉ đường tắt. Hắn đếm chậm. Tuyết lở, xe trượt của Mơ tuột xuống vực, Mơ lao theo. Đếm chín mươi tám. Rưỡi bước. Tay trái hoá đá. Khế cao thêm một khúc, thêm một cái đuôi. Móc: hắn viết một trang, nói "Cảm ơn."
 5. NGỌN ĐÈN GIỮ GIÙM. Nhà bà cụ. Trước hiên là tượng ông chồng, tay đá đã lấm tấm màu da: bà thắp đèn mỗi đêm giữ giùm lời ông hứa. Tay đá của Rưỡi phủi tuyết xong lại bám. Mẹ, cây đèn, cái vạch trên cột. Mơ kể năm phiên bản về cái xe. Khung cuối: hòn Sói trên đèo đen trơ, không một bông tuyết. Không ai nói gì.
 6. CÁI XE TRƯỢT. Vải tuột. Rưỡi thấy Mầm. Mơ thú thật: người của Khế. Không ai la. Rưỡi: "Sao mày không nói?" Mơ: "Mày có hỏi đâu." Nó tự thấy mình nói y giọng Khế. Tách nhau.

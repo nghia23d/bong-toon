@@ -13,6 +13,7 @@ def nap(s):
     os.environ['TRUYEN']=s; q=importlib.util.spec_from_file_location('ra_'+s,B+'tools/ve-anh/xuong/ra-hang.py'); m=importlib.util.module_from_spec(q); q.loader.exec_module(m); return m
 R={}; doi=bo=0
 for f in sorted(glob.glob(B+'.may-ve/viec/*.anime-turbo.jsonl')):
+    if os.path.basename(f).startswith('00-'): continue   # 00-…: lời tả viết tay cho một khung khó, để nguyên
     o=[]; cu=open(f).read()
     for l in cu.splitlines():
         d=json.loads(l); x=re.search(r'/ve-lai/(.*?)an(\d\d)/ch(\d\d)-(\w+)-h\d+\.png$',d['out'])

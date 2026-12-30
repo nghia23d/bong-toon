@@ -31,8 +31,8 @@
      "who": "",
      "type": "narr",
      "text": "Còn chín ngày. Hồ Nhớ.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 7.0
     }
    ],
    "sfx": [],
@@ -40,7 +40,8 @@
    "reuse": null,
    "image": "01",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p02",
@@ -64,22 +65,22 @@
      "who": "mo",
      "type": "say",
      "text": "Ai từng nói gì trên hồ, nó nhớ hết. Lâu lâu nó nói lại.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 66.0
     },
     {
      "who": "mo",
      "type": "say",
      "text": "Nghe tiếng mà quay đầu lại là cá thần dưới hồ trồi lên nuốt.",
-     "x": 50,
-     "y": 18
+     "x": 50.0,
+     "y": 80.0
     },
     {
      "who": "mo",
      "type": "say",
-     "text": "Bịt tai cũng vậy. Nó nói ngay trong đầu.",
-     "x": 50,
-     "y": 90
+     "text": "Bịt tai cũng vô ích. Tiếng hồ chui thẳng vô đầu.",
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [],
@@ -87,7 +88,8 @@
    "reuse": null,
    "image": "02",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p03",
@@ -111,17 +113,24 @@
      "who": "ruoi",
      "type": "shout",
      "text": "Dễ ẹc! Tao không quay đầu tới khi qua bờ bên kia!",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 70.5
     },
     {
      "who": "mo",
      "type": "say",
      "text": "…Rồi, nghe rồi.",
-     "x": 50,
-     "y": 92,
+     "x": 50.0,
+     "y": 84.0,
      "off": true,
      "ten": "Mơ"
+    },
+    {
+     "who": "",
+     "type": "narr",
+     "text": "Câu đáp vừa dứt, một vòng sáng siết quanh cổ Rưỡi.",
+     "x": 50.0,
+     "y": 98.0
     }
    ],
    "sfx": [],
@@ -129,7 +138,8 @@
    "reuse": null,
    "image": "03",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p04",
@@ -156,19 +166,26 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Tiếng cũ dưới hồ vọng lên.",
+     "x": 50.0,
+     "y": 2.5
+    },
+    {
      "who": "hovang",
-     "type": "say",
+     "type": "vong",
      "text": "Ông thiếu tui con vịt! Từ hồi Tết!",
-     "x": 72,
-     "y": 8,
+     "x": 25.0,
+     "y": 13.4,
      "off": true
     },
     {
      "who": "hovang",
-     "type": "say",
+     "type": "vong",
      "text": "Vịt nào? Vịt đó tự bay!",
-     "x": 28,
-     "y": 22,
+     "x": 73.5,
+     "y": 23.0,
      "off": true
     }
    ],
@@ -177,7 +194,8 @@
    "reuse": null,
    "image": "04",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p05",
@@ -201,8 +219,9 @@
      "who": "ruoi",
      "type": "say",
      "text": "Hồ này vui dữ!",
-     "x": 50,
-     "y": 8
+     "x": 60.0,
+     "y": 7.0,
+     "than": 74.0
     }
    ],
    "sfx": [],
@@ -210,7 +229,8 @@
    "reuse": null,
    "image": "05",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p06",
@@ -233,9 +253,9 @@
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Ủa, sao mày mua dư một phần?",
-     "x": 50,
-     "y": 8,
+     "text": "Hai đứa mà sao mày mua tới ba phần?",
+     "x": 30.0,
+     "y": 5.0,
      "off": true,
      "ten": "Rưỡi"
     },
@@ -243,8 +263,9 @@
      "who": "mo",
      "type": "say",
      "text": "Tao ăn khoẻ.",
-     "x": 50,
-     "y": 8
+     "x": 56.0,
+     "y": 15.0,
+     "than": 80.0
     }
    ],
    "sfx": [],
@@ -252,7 +273,8 @@
    "reuse": null,
    "image": "06",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p07",
@@ -277,7 +299,8 @@
    "reuse": null,
    "image": "07",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p08",
@@ -292,10 +315,10 @@
    "dialogue": [
     {
      "who": "hovang",
-     "type": "say",
+     "type": "vong",
      "text": "Rưỡi ơi… nín đi con. Mình về nhà.",
-     "x": 50,
-     "y": 40
+     "x": 50.0,
+     "y": 73.0
     }
    ],
    "sfx": [],
@@ -303,7 +326,8 @@
    "reuse": null,
    "image": "08",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p09",
@@ -327,8 +351,8 @@
      "who": "ruoi",
      "type": "inner",
      "text": "Tiếng mẹ.",
-     "x": 50,
-     "y": 8
+     "x": 15.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -336,7 +360,14 @@
    "reuse": null,
    "image": "09",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1,
+   "ne": [
+    10,
+    22,
+    75,
+    75
+   ]
   },
   {
    "id": "ch03-p10",
@@ -358,26 +389,26 @@
    "dialogue": [
     {
      "who": "hovang",
-     "type": "say",
-     "text": "Qua hồ rồi mẹ kể. Cha con…",
-     "x": 50,
-     "y": 8,
+     "type": "vong",
+     "text": "Qua khỏi hồ, mẹ kể con nghe. Cha con…",
+     "x": 77.0,
+     "y": 6.0,
      "off": true
     },
     {
      "who": "",
      "type": "narr",
      "text": "Lời hứa ghì cổ Rưỡi lại, không cho quay.",
-     "x": 50,
-     "y": 96
+     "x": 50.0,
+     "y": 94.0
     }
    ],
    "sfx": [
     {
      "text": "KÉÉT",
      "size": "M",
-     "x": 72,
-     "y": 66,
+     "x": 22.0,
+     "y": 66.0,
      "rotate": -8
     }
    ],
@@ -385,7 +416,8 @@
    "reuse": null,
    "image": "10",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p11",
@@ -415,8 +447,8 @@
      "who": "mo",
      "type": "shout",
      "text": "Nhìn tao nè! Nhìn thẳng!",
-     "x": 50,
-     "y": 8
+     "x": 27.0,
+     "y": 7.0
     }
    ],
    "sfx": [],
@@ -424,7 +456,8 @@
    "reuse": null,
    "image": "11",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p12",
@@ -439,10 +472,10 @@
    "dialogue": [
     {
      "who": "hovang",
-     "type": "say",
+     "type": "vong",
      "text": "Chị Hai ơi! Chị đi lẹ về lẹ nha!",
-     "x": 50,
-     "y": 40
+     "x": 50.0,
+     "y": 11.0
     }
    ],
    "sfx": [],
@@ -450,7 +483,8 @@
    "reuse": null,
    "image": "12",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p13",
@@ -475,7 +509,8 @@
    "reuse": null,
    "image": "13",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p14",
@@ -496,11 +531,18 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Mơ quay đầu lại.",
+     "x": 50.0,
+     "y": 4.0
+    },
+    {
      "who": "ruoi",
      "type": "say",
      "text": "Mơ? Mơ! Sao mày im re vậy?",
-     "x": 50,
-     "y": 90,
+     "x": 50.0,
+     "y": 92.0,
      "off": true,
      "ten": "Rưỡi"
     }
@@ -510,7 +552,8 @@
    "reuse": null,
    "image": "14",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p15",
@@ -519,26 +562,26 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "no humans, very wide shot, from above, day, clear blue ice with thin cracks. The gigantic dark shadow of a catfish glides under the thin blue ice, on the ice above it stands one very small wooden sled.",
+   "action_en": "no humans, very wide shot, from above, day, clear blue ice with thin cracks. One gigantic dark blurry silhouette of a long fish swims deep under the transparent blue ice, on top of the ice stands one very small wooden sled.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "mo",
      "type": "say",
-     "text": "Tao quay đầu mất rồi… Cá thần tới đó!",
-     "x": 50,
-     "y": 8,
-     "off": true,
-     "ten": "Mơ"
+     "text": "Thôi chết! Tao lỡ quay đầu rồi! Nó nuốt hai đứa mình luôn đó!",
+     "x": 46.0,
+     "y": 38.0,
+     "ten": "Mơ",
+     "than": 28.0
     }
    ],
    "sfx": [
     {
      "text": "RẮC… RẮC",
      "size": "L",
-     "x": 50,
-     "y": 80,
+     "x": 72.0,
+     "y": 90.0,
      "rotate": -4
     }
    ],
@@ -546,7 +589,14 @@
    "reuse": null,
    "image": "15",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1,
+   "ne": [
+    4,
+    42,
+    60,
+    48
+   ]
   },
   {
    "id": "ch03-p16",
@@ -561,10 +611,10 @@
    "dialogue": [],
    "sfx": [
     {
-     "text": "ẦM",
+     "text": "ÀOOO",
      "size": "XL",
-     "x": 50,
-     "y": 14,
+     "x": 82.0,
+     "y": 8.0,
      "rotate": -6
     }
    ],
@@ -572,7 +622,8 @@
    "reuse": null,
    "image": "16",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p17",
@@ -595,9 +646,9 @@
     {
      "who": "ruoi",
      "type": "shout",
-     "text": "Cái gì sau lưng tao vậy?! Tao quay đầu không được!",
-     "x": 50,
-     "y": 8
+     "text": "Cái gì sau lưng tao vậy?! Tao không quay đầu được!",
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -605,7 +656,8 @@
    "reuse": null,
    "image": "17",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p18",
@@ -629,8 +681,9 @@
      "who": "mo",
      "type": "shout",
      "text": "Bên trái! Cúi xuống!",
-     "x": 50,
-     "y": 8
+     "x": 56.0,
+     "y": 90.0,
+     "than": 26.0
     }
    ],
    "sfx": [],
@@ -638,7 +691,8 @@
    "reuse": null,
    "image": "18",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p19",
@@ -654,7 +708,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, action shot, dynamic pose, crouching low, day, frozen lake, detailed background. The boy: {ruoi.ca}, ducking low with closed eyes while a giant pale blue catfish tail sweeps over his head, ice splinters.",
+   "action_en": "1boy, solo, action shot, dynamic pose, crouching low, day, frozen lake, detailed background. The boy: {ruoi.ca}, ducking low with closed eyes while a giant grey blue fish tail sweeps over his head, ice splinters.",
    "background_en": "",
    "technique": null,
    "dialogue": [],
@@ -662,8 +716,8 @@
     {
      "text": "VÙÙ",
      "size": "L",
-     "x": 30,
-     "y": 16,
+     "x": 24.0,
+     "y": 7.0,
      "rotate": -8
     }
    ],
@@ -671,7 +725,8 @@
    "reuse": null,
    "image": "19",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p20",
@@ -695,15 +750,15 @@
      "who": "mo",
      "type": "shout",
      "text": "Nó tới! Đá ra sau, hết sức!",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 72.0
     },
     {
      "who": "ruoi",
      "type": "say",
      "text": "Mày nói thiệt không đó?!",
-     "x": 50,
-     "y": 82,
+     "x": 50.0,
+     "y": 85.0,
      "off": true,
      "ten": "Rưỡi"
     },
@@ -711,8 +766,8 @@
      "who": "mo",
      "type": "shout",
      "text": "THIỆT!",
-     "x": 50,
-     "y": 95
+     "x": 50.0,
+     "y": 95.5
     }
    ],
    "sfx": [],
@@ -720,7 +775,8 @@
    "reuse": null,
    "image": "20",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p21",
@@ -744,8 +800,8 @@
     {
      "text": "BỐP!!",
      "size": "XL",
-     "x": 70,
-     "y": 18,
+     "x": 82.0,
+     "y": 11.0,
      "rotate": -6
     }
    ],
@@ -753,7 +809,14 @@
    "reuse": null,
    "image": "21",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1,
+   "ne": [
+    0,
+    2,
+    62,
+    80
+   ]
   },
   {
    "id": "ch03-p22",
@@ -770,8 +833,8 @@
     {
      "text": "ÙMMM",
      "size": "L",
-     "x": 50,
-     "y": 24,
+     "x": 24.0,
+     "y": 14.0,
      "rotate": -8
     }
    ],
@@ -779,7 +842,8 @@
    "reuse": null,
    "image": "22",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p23",
@@ -809,8 +873,8 @@
      "who": "mo",
      "type": "shout",
      "text": "Bờ kìa!",
-     "x": 50,
-     "y": 8
+     "x": 76.0,
+     "y": 8.0
     }
    ],
    "sfx": [],
@@ -818,7 +882,8 @@
    "reuse": null,
    "image": "23",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p24",
@@ -848,15 +913,16 @@
      "who": "ruoi",
      "type": "say",
      "text": "Lần đầu mày nói thiệt đó.",
-     "x": 50,
-     "y": 8
+     "x": 74.0,
+     "y": 7.0
     },
     {
      "who": "mo",
      "type": "say",
      "text": "Đừng có quen.",
-     "x": 50,
-     "y": 88
+     "x": 26.0,
+     "y": 15.0,
+     "than": 24.0
     }
    ],
    "sfx": [],
@@ -864,7 +930,14 @@
    "reuse": null,
    "image": "24",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1,
+   "ne": [
+    8,
+    26,
+    84,
+    56
+   ]
   },
   {
    "id": "ch03-p25",
@@ -886,10 +959,10 @@
    "dialogue": [
     {
      "who": "hovang",
-     "type": "say",
-     "text": "Nó đạp kìa! Con tui đạp trong bụng mẹ nó kìa! Ha ha!",
-     "x": 50,
-     "y": 12,
+     "type": "vong",
+     "text": "Mình ơi, con trong bụng đạp trúng tay tui nè! Ha ha!",
+     "x": 50.0,
+     "y": 5.0,
      "off": true
     }
    ],
@@ -898,7 +971,8 @@
    "reuse": null,
    "image": "25",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p26",
@@ -920,10 +994,17 @@
    "dialogue": [
     {
      "who": "ruoi",
+     "type": "inner",
+     "text": "…Là tiếng cha.",
+     "x": 24.0,
+     "y": 5.0
+    },
+    {
+     "who": "ruoi",
      "type": "say",
      "text": "…Ổng cười lớn dữ ha.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 91.0
     }
    ],
    "sfx": [],
@@ -931,7 +1012,8 @@
    "reuse": null,
    "image": "26",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p27",
@@ -952,11 +1034,25 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Bìa rừng bên kia hồ. Khế đợi sẵn.",
+     "x": 50.0,
+     "y": 3.0
+    },
+    {
      "who": "khe",
      "type": "say",
-     "text": "Muốn nghe nốt câu cha cậu hứa không? Nói theo tôi: tôi sẽ không bao giờ…",
-     "x": 50,
-     "y": 8
+     "text": "Muốn nghe nốt câu cha cậu hứa không?",
+     "x": 50.0,
+     "y": 79.0
+    },
+    {
+     "who": "khe",
+     "type": "say",
+     "text": "Muốn thì nói theo tôi: “Tôi sẽ không bao giờ…”",
+     "x": 50.0,
+     "y": 93.0
     }
    ],
    "sfx": [],
@@ -964,7 +1060,8 @@
    "reuse": null,
    "image": "27",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p28",
@@ -986,24 +1083,32 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, cowboy shot, dynamic pose, dusk, purple sky, snowy background. The girl: {mo.nua}, holding up a small round bronze gong in one hand and striking it hard with a wooden stick, impact lines, sharp eyes, closed mouth.",
+   "action_en": "1girl, solo, cowboy shot, dynamic pose, dusk, purple sky, snowy background. The girl: {mo.nua}, one hand raised high shakes one golden brass handbell with a loop handle hard, ringing, sound lines around the bell, sharp eyes, closed mouth.",
    "background_en": "",
    "technique": null,
    "dialogue": [
     {
      "who": "ruoi",
      "type": "say",
-     "text": "Tui sẽ không bao gi…",
-     "x": 50,
-     "y": 8
+     "text": "Tui sẽ không bao gi—",
+     "x": 24.0,
+     "y": 8.0
+    },
+    {
+     "who": "mo",
+     "type": "say",
+     "text": "Ổng gài mày hứa đó.",
+     "x": 79.0,
+     "y": 91.0,
+     "than": 71.0
     }
    ],
    "sfx": [
     {
      "text": "KENGGG",
      "size": "XL",
-     "x": 60,
-     "y": 70,
+     "x": 53.0,
+     "y": 32.0,
      "rotate": -5
     }
    ],
@@ -1011,7 +1116,8 @@
    "reuse": null,
    "image": "28",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p29",
@@ -1025,6 +1131,12 @@
      "version": "default",
      "position": "fg",
      "expression": ""
+    },
+    {
+     "id": "mo",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
     }
    ],
    "action_en": "1boy, solo, from side, upper body, dusk, purple sky, snowy pine trees background. The man: {khe.nua}, plugging one ear with his finger, one eye closed, one eyebrow raised, thin smile.",
@@ -1034,9 +1146,9 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Nghe không trọn câu thì lời không thành. Phải không, ông Khế?",
-     "x": 50,
-     "y": 8,
+     "text": "Câu đó bị chuông cắt ngang rồi. Hứa nửa chừng thì đâu có tính, ha ông Khế?",
+     "x": 50.0,
+     "y": 73.0,
      "off": true,
      "ten": "Mơ"
     },
@@ -1044,8 +1156,8 @@
      "who": "khe",
      "type": "say",
      "text": "…Cô lanh thật.",
-     "x": 50,
-     "y": 8
+     "x": 50.0,
+     "y": 91.0
     }
    ],
    "sfx": [],
@@ -1053,7 +1165,8 @@
    "reuse": null,
    "image": "29",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p30",
@@ -1083,15 +1196,15 @@
      "who": "",
      "type": "narr",
      "text": "Đêm. Khế đi mất từ hồi nào.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 4.0
     },
     {
      "who": "ruoi",
      "type": "say",
      "text": "Mơ. Đứa nhỏ kêu “chị Hai” là ai vậy?",
-     "x": 50,
-     "y": 88
+     "x": 27.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -1099,7 +1212,8 @@
    "reuse": null,
    "image": "30",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch03-p31",
@@ -1122,9 +1236,9 @@
     {
      "who": "mo",
      "type": "say",
-     "text": "Ai biết. Chắc người ta đi ngang.",
-     "x": 50,
-     "y": 8
+     "text": "Ai biết. Chắc con nít nhà ai đi ngang.",
+     "x": 50.0,
+     "y": 92.0
     }
    ],
    "sfx": [],
@@ -1132,7 +1246,8 @@
    "reuse": null,
    "image": "31",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   }
  ]
 }

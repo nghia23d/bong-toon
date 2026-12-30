@@ -74,7 +74,7 @@ for v in viec:
     if nguoi_dung() or cang():  # đang ôm model mà máy căng thì nhả bộ nhớ, thoát 75 để hàng vẽ thử lại sau; ngồi chờ là giữ luôn 3 GB của máy
         print(time.strftime("%H:%M"), "máy đang bận, nghỉ", flush=True)
         sys.exit(75)
-    t0, w, h, hat, cfg = time.time(), v.get("rong", 832), v.get("cao", 1216), int(v.get("hat", 7)), v.get("cfg", CFG)
+    t0, w, h, hat, cfg = time.time(), v.get("rong", 832) // 16 * 16, v.get("cao", 1216) // 16 * 16, int(v.get("hat", 7)), v.get("cfg", CFG)  # cỡ lẻ thì cắt xuống bội của 16, không thì cả gói chết
     sig = AnimaScheduler.compute_sigmas(v.get("buoc", BUOC))
     may = EulerA(sig, hat, v.get("eta", 1.0)) if v.get("may") == "euler_a" else AnimaSampler.make(v.get("may"), sig, hat)
     x = AnimaLatentCreator.create_noise(seed=hat, height=h, width=w)

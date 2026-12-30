@@ -17,7 +17,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, night, dark bedroom, moonlight. The boy: {nho.nua}, lying awake under a mint blanket, staring at the ceiling, worried.",
+   "action_en": "1boy, solo, upper body, from above, high angle, night, dark bedroom, moonlight. The boy: {nho.nua}, lying awake under a mint blanket, staring at the ceiling, worried.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -55,9 +55,15 @@
      "version": "default",
      "position": "fg",
      "expression": ""
+    },
+    {
+     "id": "lac",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, morning, {@xom} background. The boy: {nho.nua}, very serious, one hand raised to explain.",
+   "action_en": "2boys, from side, full body, walking to school, morning, {@xom}, one continuous background. On the left the boy: {nho.ca}, very serious, one hand raised to explain. On the right the other boy: {lac.ca}, walking ahead, looking far away, not listening.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -65,7 +71,7 @@
      "who": "nho",
      "type": "say",
      "text": "Lạc nè. Chuyện ông nội tui… thiệt ra…",
-     "x": 50,
+     "x": 30,
      "y": 8
     }
    ],
@@ -90,7 +96,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, full body, dynamic, morning, {@xom} background. The boy: {lac.ca}, pointing at something far away, excited, not listening.",
+   "action_en": "1boy, solo, full body, dynamic pose, foreshortening, from below, morning, {@xom} background. The boy: {lac.ca}, pointing at something far away, excited, not listening.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -116,7 +122,7 @@
    "scene_tint": "",
    "shot": "",
    "cast": [],
-   "action_en": "1boy, solo, sitting in a baby stroller, morning, {@xom} background. A chubby happy baby with one tiny tooth and one bare foot, looking up at the viewer, drooling.",
+   "action_en": "1boy, solo, sitting in a baby stroller, from above, high angle, morning, {@xom} background. A chubby happy baby with one tiny tooth and one bare foot, looking up at the viewer, drooling.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -158,9 +164,15 @@
      "version": "default",
      "position": "fg",
      "expression": ""
+    },
+    {
+     "id": "can",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, morning, {@xom} background. The boy: {nho.nua}, taking a deep breath, second try.",
+   "action_en": "1girl, 1boy, wide shot, from side, full body, morning, {@xom}, one continuous background. On the left the boy: {nho.nua}, mouth open, about to speak, one finger up. On the right the girl: {can.nua}, walking past quickly, hugging books, pointing at a test paper.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -168,17 +180,15 @@
      "who": "nho",
      "type": "say",
      "text": "Nghe tui nói nè. Ông nội tui…",
-     "x": 50,
+     "x": 28,
      "y": 8
     },
     {
      "who": "can",
      "type": "say",
      "text": "Nhớ! Bữa nay kiểm tra toán đó!",
-     "x": 50,
-     "y": 92,
-     "off": true,
-     "ten": "Cẩn"
+     "x": 72,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -275,7 +285,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, hanging outside a classroom window, upper body, day, {@lop} background. The boy: {lac.nua}, whispering, secretly holding out one {@hu} with a tiny glowing blue cloud inside.",
+   "action_en": "1boy, solo, hanging outside a classroom window, foreshortening, upper body, day, {@lop} background. The boy: {lac.nua}, leaning in through the window, whispering, secretly holding out toward the viewer one {@hu} with a tiny glowing blue cloud inside.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -313,9 +323,15 @@
      "version": "default",
      "position": "fg",
      "expression": ""
+    },
+    {
+     "id": "lac",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
     }
    ],
-   "action_en": "1boy, solo, upper body, day, {@lop} background. The boy: {nho.nua}, tempted, reaching for a glowing glass jar, sleepy eyes.",
+   "action_en": "2boys, wide shot, from side, full body, day, {@lop}, open window, one continuous background. On the left the boy: {nho.nua}, sitting at his desk, sleepy eyes, reaching for the jar. On the right the other boy: {lac.nua}, leaning in through the window, holding out one {@hu} with a tiny glowing blue cloud inside.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -330,10 +346,8 @@
      "who": "lac",
      "type": "say",
      "text": "Xài được một lần. Xong nói “Về đi” là nó tự về với chủ.",
-     "x": 50,
-     "y": 90,
-     "off": true,
-     "ten": "Lạc"
+     "x": 68,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -531,7 +545,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1girl, solo, sitting at a desk, upper body, day, {@lop} background. The girl: {can.nua}, hair messy for the first time, a pencil mark on her cheek, shocked, looking at a clock.",
+   "action_en": "1girl, solo, sitting at a desk, upper body, dutch angle, day, {@lop} background. The girl: {can.nua}, hair messy for the first time, a pencil mark on her cheek, shocked, looking at a clock.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -564,7 +578,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, hanging outside a classroom window, upper body, day, detailed background. The boy: {lac.nua}, proud, waving goodbye to a small glowing blue cloud that flies away into the sky.",
+   "action_en": "1boy, solo, from behind, from below, sitting on a window frame, upper body, day, big blue sky, detailed background. The boy: {lac.nua}, seen from behind, waving goodbye to a small glowing blue cloud that flies away into the sky.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -845,8 +859,15 @@
    "place": null,
    "scene_tint": "",
    "shot": "",
-   "cast": [],
-   "action_en": "1girl, solo, upper body, day, {@xom} background. A friendly middle-aged woman with a cone hat and a stack of lottery tickets, holding out a pink phone, surprised.",
+   "cast": [
+    {
+     "id": "nho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "1girl, 1boy, from side, full body, day, {@xom}, one continuous background. On the left the boy: {nho.ca}, panting, sweating, both hands stretched out. On the right a friendly middle-aged woman with a cone hat and a stack of lottery tickets, holding out a pink phone, surprised.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -854,17 +875,15 @@
      "who": "nho",
      "type": "yell",
      "text": "Cô ơi con mượn máy! Ba con sắp buồn ngủ!",
-     "x": 50,
-     "y": 8,
-     "off": true,
-     "ten": "Nhớ"
+     "x": 30,
+     "y": 8
     },
     {
      "who": "dan",
      "type": "say",
      "text": "Ba… sắp cái gì?",
-     "x": 50,
-     "y": 8
+     "x": 72,
+     "y": 90
     }
    ],
    "sfx": [],
@@ -888,7 +907,7 @@
      "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, day, {@xom} background. The boy: {nho.nua}, shouting into a pink phone with all his strength, tears in the corners of his eyes.",
+   "action_en": "1boy, solo, upper body, dutch angle, dynamic pose, day, {@xom} background. The boy: {nho.nua}, bent forward, shouting into a pink phone with all his strength, tears in the corners of his eyes.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1074,9 +1093,15 @@
      "version": "default",
      "position": "fg",
      "expression": ""
+    },
+    {
+     "id": "nho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
     }
    ],
-   "action_en": "1boy, solo, close-up, day, {@xom} background. The boy: {lac.nua}, ear near a pink phone, eyes closed, listening, gentle smile.",
+   "action_en": "2boys, wide shot, sitting side by side on the sidewalk, from front, full body, day, {@xom}, one continuous background. Two boys lean their heads together over one pink phone. On the left the boy: {nho.nua}, tired smile. On the right the other boy: {lac.nua}, eyes closed, listening, gentle smile.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1091,10 +1116,8 @@
      "who": "nho",
      "type": "say",
      "text": "Chở hàng. Kiếm tiền nuôi tụi tui.",
-     "x": 50,
-     "y": 92,
-     "off": true,
-     "ten": "Nhớ"
+     "x": 30,
+     "y": 92
     }
    ],
    "sfx": [],
@@ -1152,9 +1175,15 @@
      "version": "default",
      "position": "fg",
      "expression": ""
+    },
+    {
+     "id": "nho",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
     }
    ],
-   "action_en": "1girl, solo, child, upper body, evening, {@nha}. The little girl: {mit.nua}, chin on the table, looking straight at the viewer.",
+   "action_en": "1girl, 1boy, wide shot, child, from side, full body, evening, {@nha}, dinner table, one continuous background. On the left the little girl: {mit.nua}, chin on the table, looking up at her brother. On the right the boy: {nho.nua}, holding chopsticks, looking away, guilty.",
    "background_en": "",
    "technique": null,
    "dialogue": [
@@ -1169,10 +1198,8 @@
      "who": "nho",
      "type": "say",
      "text": "…Từ từ. Cái kho trong tủ trường anh bự lắm.",
-     "x": 50,
-     "y": 92,
-     "off": true,
-     "ten": "Nhớ"
+     "x": 70,
+     "y": 92
     }
    ],
    "sfx": [],

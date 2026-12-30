@@ -158,6 +158,24 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Câu giải thích luật mà tám người đọc đều vấp thì đừng sửa chữ nữa: tách thành hỏi và đáp, cho nhân vật hỏi giùm người đọc.
 - Bong bóng có tên người nói từng rộng quá mức vì đo nhầm cả khối tên (đã sửa trong `bubbles.js`). Bóng che mặt thì xem lại bề rộng trước khi dời chỗ.
 
+**Khung khó thì vẽ rời rồi ghép, rút từ Sói Không Thất Hứa chương 3 (30/12)**
+- Người cạnh thứ khổng lồ, đòn đánh trúng đích, hai người chạm tay: máy không vẽ nổi trong một tấm. Vẽ từng thứ riêng, thứ nào cũng thêm `simple white background`, mỗi thứ ba bản. Tách bằng `tach_nen()` trong `va_anh.py`, ghép tỉ lệ tuỳ ý, chỗ chạm nhau đặt đúng từng điểm. Nền trời, vệt gió, băng vỡ vẽ bằng tính toán.
+- `On the left… On the right…` chỉ chắc ăn khi đi cùng `wide shot, from side, full body`. Nhìn thẳng (`from front`), nhìn từ trên hay cận nửa người (`upper body`) thì máy hay **chẻ đôi khung** bằng một vạch dọc: thử 12 tấm, chẻ 9. Lỡ chẻ đôi mà hai nửa đều đẹp: bỏ vạch, đổi nền về một màu, cho người bên này đè lên mép người bên kia, hoặc chèn một khoảng nền ở giữa và đặt đồ vật phía xa vào đó cho ra chiều sâu.
+- Cảnh đi đường vẽ ngang (1248×832), nới thêm trời phía trên cho hai bóng thoại. Bóng che đầu thì `noi_tren()` nới trời trước, đừng dời bóng vào người.
+- Đồ vật đã lên chương trước thì mở ảnh **đã đăng** ra coi trước khi tả. Chương 1 vẽ cái chuông tay, chương 3 suýt thành cái chiêng.
+- Người trẻ trong cảnh nhớ lại đừng gọi nhân vật gốc kèm bộ đồ (`{ten.xua}`): lời tả gốc chen vào, ra một cậu bé vừa tóc đen vừa tóc trắng đeo mặt nạ. Tả thẳng tuổi, tóc, áo.
+- **Gom khung của từng nhân vật trước vòng chấm đầu** (`TRUYEN=<slug> $PY $X/gom.py <id> 1-3`), đặt cạnh các chương đã đăng. Chương này tôi để tới vòng ba mới gom, nhìn một lần là thấy bảy khung ra kiểu tóc khác. Ba vòng chấm trước đó chỉ nói "mặt mũi đổi giữa các khung" mà không chỉ được vì đâu.
+- Hồ sơ nhân vật phải tả **đường ngôi và mái tóc** (`parted in the middle, forehead visible, no bangs` hay `straight bangs`…). Bỏ trống thì mỗi hạt giống máy chọn một kiểu, mặt nhìn thành người khác.
+- Dấu hiệu phép thuật gắn trên người (vòng sáng, ấn, dây) thì vẽ **ôm sát** quần áo và có mặt suốt từ lúc bắt đầu tới lúc hết. Vòng tròn lơ lửng quanh cổ bị chê ba vòng liền.
+- Tiếng vọng, tiếng ma, tiếng cũ phát lại: dùng loại bóng `vong`, đừng dùng `say`. Người đọc nào cũng tưởng hai nhân vật trong khung đang cãi nhau.
+- **Cú va chạm vẽ cận cảnh hai món chạm nhau**, đừng vẽ cả người. Đá trúng con cá khổng lồ mà ghép người toàn thân thì bị chê ba vòng là "dán lên". Đổi thành đế ủng và cái cằm cá, mỗi món máy vẽ riêng cỡ lớn, chỗ chạm nổ tia trắng: hết chê, lại đã mắt hơn. Nhớ chiều bàn chân: đá ra sau thì mũi ủng chúc xuống, gót ở trên.
+- Người đứng trên nền nhìn từ trên xuống thì người cũng phải vẽ `from above, high angle`. Người vẽ ngang dán lên nền từ trên thì lần nào cũng bị nói như hình dán.
+- Con vật khổng lồ hiện nhiều khung: chốt một bộ vảy, gai, râu từ khung đầu. Phần thân ló ra (cái đuôi, cái lưng) để máy vẽ, đừng vá bằng đa giác.
+- Bím tóc, nốt ruồi, dải đeo chéo có bên trái bên phải. Khung nào lệch bên thì **lật cả ảnh** rồi đặt lại nốt ruồi, màu mắt, dải đeo, nhanh hơn vẽ lại.
+- Đang ở giữa hồ thì khung cận mặt cũng phải là giữa hồ. Máy hay tự thêm suối, cây; thay bằng nền một màu có vệt chụm là xong.
+- Bong bóng trong bảng đặt lời: số đầu là chỗ **đuôi** chỉ vào, số thứ ba là chỗ **thân** bóng. Hình người nhỏ thì thêm tên người nói (`ten`).
+- Tệp lệnh viết tay đặt tên `00-…`: `lam-moi-hang.py` để nguyên, không ghi đè.
+
 **Chấm**
 - Tự soát trước: soát mạch, gom nhân vật, bảng mặt, dò bóng thoại. Người chấm chỉ nên gặp lỗi về cảm xúc và mạch truyện.
 - Hai người chấm cùng một bản lệch nhau nửa tới một điểm. Sửa theo **câu họ chỉ ra**, đừng chạy theo con số. Chương 4 chấm bảy lượt mà điểm chỉ dao động quanh 7 tới 8.
