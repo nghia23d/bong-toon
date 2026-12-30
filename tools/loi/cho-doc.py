@@ -6,7 +6,7 @@ cs=[int(a) for a in sys.argv[1:]] or sorted(int(d[-2:]) for d in glob.glob(l.D+'
 web=l.doc(l.B+f'src/data/{l.SL}.json'); luat=open(l.B+'docs/quy-trinh/2c-ten-va-loi.md').read(); D_=luat.split('## D.')[1].split('\nĐạt:')[0]
 def sach(t):
     t=re.sub(r'(?m)^ch\d\d#title.*\n','',t); t=re.sub(r'(?m)^ch(\d\d)#hook \| ?(.*)$',r'(câu móc in ở CUỐI chương \1: "\2")',t); t=re.sub(r'(#\d+) \w+=',r'\1 ',t); return re.sub(r'(?m)( TRANH: .{230})\S*.*$',r'\1…',t)
-than=sach('\n'.join(l.in_chuong(n) for n in cs)); tr='\n'.join(f'Chương {k}: {v}' for k,v in ke.items() if str(k).isdigit() and int(k)<cs[0])
+than=sach('\n'.join(l.in_chuong(n) for n in cs)); tr='\n'.join(f'Chương {k}: {v}' for k,v in ke.items() if str(k).isdigit() and int(k)<cs[-1] and int(k) not in cs)
 ten='\n'.join(f"- {c['name']}: {c.get('role','')}" for c in web.get('cast',[]))
 o=f"""Bạn là một độc giả Việt 20 tuổi, hay đọc truyện tranh trên điện thoại, CHƯA TỪNG đọc truyện này. Bạn đọc nhanh, khó tính, không đoán hộ tác giả.
 Dưới đây là truyện tranh "{web.get('title','')}" ở dạng chữ. Mỗi khung có dòng TRANH (tiếng Anh, tả thứ thấy trong tranh) rồi tới các bóng thoại theo thứ tự đọc. "[ngoài khung]" là người nói không có mặt trong tranh (trên web có ghi tên cạnh bóng thoại). Chỉ đọc file này, đọc cho HẾT (dài thì đọc nhiều lượt), không mở file khác, không sửa gì.
