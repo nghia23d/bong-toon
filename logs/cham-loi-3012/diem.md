@@ -6,6 +6,7 @@ Thang đếm lỗi: `docs/quy-trinh/2c-ten-va-loi.md` mục D. Mỗi bản do m�
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | chay-truoc-bien | v1-a | 14 | 8.5 | 8.5 | 9 | 8.5 | ch3 dễ hiểu 8.5; ch7 dễ hiểu 8.5; ch9 cuốn 8.5; ch10 tự nhiên 8.5 |
 | chay-truoc-bien | v1-b | 14 | 8 | 9 | 8.5 | 8.5 | ch2 cuốn 8.5; ch3 hợp 8.5; ch7 dễ hiểu 8; ch7 cuốn 8.5; ch10 cuốn 8.5 |
+| chay-truoc-bien | v10-a | 7 | 9 | 8.5 | 9.5 | 8 | ch3 cuốn 8; ch4 cuốn 8.5; ch7 tự nhiên 8.5 |
 | chay-truoc-bien | v2-a | 14 | 8 | 9.5 | 9 | 8.5 | ch7 dễ hiểu 8; ch7 cuốn 8.5 |
 | chay-truoc-bien | v2-b | 14 | 8.5 | 9 | 9.5 | 8.5 | ch4 cuốn 8.5; ch10 dễ hiểu 8.5 |
 | chay-truoc-bien | v3-a | 14 | 8.5 | 9.5 | 8.5 | 8.5 | ch2 cuốn 8.5; ch7 dễ hiểu 8.5; ch14 hợp 8.5 |
