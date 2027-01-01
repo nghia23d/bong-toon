@@ -12,7 +12,7 @@ if (!process.env.DA_DUNG) execFileSync('npx', ['astro', 'build', '--outDir', DIS
 const { chromium } = createRequire(`${homedir()}/pt-coach/`)('playwright-core');
 const b = await chromium.launch({ executablePath: process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' });
 let loi = 0;
-for (const rong of [360, 390, 1280]) {
+await Promise.all([360, 390, 1280].map(async (rong) => {   // ba cỡ màn chạy cùng lúc
   const p = await b.newPage({ viewport: { width: rong, height: 844 }, reducedMotion: 'reduce', ...(rong < 700 && { isMobile: true, hasTouch: true }) });
   await p.route('**/*', (r) => { const u = new URL(r.request().url()), f = DIST + decodeURIComponent(u.pathname) + (u.pathname.endsWith('/') ? 'index.html' : ''); return u.host === 'localhost' && existsSync(f) ? r.fulfill({ path: f }) : r.fulfill({ status: 404, body: '' }); });
   for (const n of ch) {
@@ -21,9 +21,13 @@ for (const rong of [360, 390, 1280]) {
     const ra = await p.evaluate(() => [...document.querySelectorAll('.panel')].flatMap((k, i) => {
       const K = k.getBoundingClientRect(), o = [], hop = (e) => { const g = document.createRange(); g.selectNodeContents(e); const s = e.querySelector('.sr'); if (s && s === e.firstElementChild && !e.matches('.bb-tag')) g.setStartAfter(s); return g.getBoundingClientRect(); };
       // đo theo CHỮ (viền bầu của bong bóng lấn mép vài px là cố ý); chừa 5px kẻo chữ sát mép
-      const B = [...k.querySelectorAll('.bb,.sfx')].map((e) => ({ r: e.getBoundingClientRect(), c: hop(e), t: e.textContent.trim().slice(0, 28), s: e.classList.contains('sfx') }));
+      const B = [...k.querySelectorAll('.bb,.sfx')].map((e) => ({ r: e.getBoundingClientRect(), c: hop(e), t: e.textContent.trim().slice(0, 28), s: e.classList.contains('sfx'), e }));
       B.forEach((x, a) => {
         const le = x.s ? -5 : 5, d = Math.max(K.top - x.c.top, x.c.bottom - K.bottom, K.left - x.c.left, x.c.right - K.right) + le; if (d > 0) o.push([i, `chữ lấn mép ${Math.round(d)}px`, x.t]);
+        // góc từng dòng chữ phải nằm trong viền cong (bầu dục mà câu dài thì dòng đầu, dòng cuối lòi ra ngoài); chừa 1px
+        if (x.e.matches('.bb-say')) { const st = getComputedStyle(x.e), tinh = (v, d) => (v.endsWith('%') ? parseFloat(v) / 100 * d : parseFloat(v)), q = st.borderTopLeftRadius.split(' '), rx = tinh(q[0], x.r.width), ry = tinh(q[1] ?? q[0], x.r.height), g = document.createRange(); g.selectNodeContents(x.e);
+          const xa = Math.max(0, ...[...g.getClientRects()].filter((l) => l.width > 2).flatMap((l) => { const lui = l.height * .2; return [[l.left, l.top + lui], [l.right, l.top + lui], [l.left, l.bottom - lui], [l.right, l.bottom - lui]]; }).map(([px, py]) => { const dx = Math.max(0, x.r.left + rx - px, px - x.r.right + rx), dy = Math.max(0, x.r.top + ry - py, py - x.r.bottom + ry), h = Math.hypot(dx / rx, dy / ry); return dx && dy && h > 1 ? Math.hypot(dx, dy) * (1 - 1 / h) : 0; }));
+          if (xa > 1) o.push([i, `chữ lòi khỏi viền cong ${Math.round(xa)}px`, x.t]); }
         if (!x.s && x.r.bottom - K.bottom > 4) o.push([i, `đáy bóng bị cắt ${Math.round(x.r.bottom - K.bottom)}px`, x.t]);
         B.forEach((y, c) => { if (c === a) return; const w = Math.min(x.c.right, y.r.right) - Math.max(x.c.left, y.r.left), h = Math.min(x.c.bottom, y.r.bottom) - Math.max(x.c.top, y.r.top); if (w > 12 && h > 7) o.push([i, `bóng khác đè lên chữ ${Math.round(w)}×${Math.round(h)}px`, `${x.t} ← ${y.t}`]); });
       }); return o;
@@ -31,5 +35,5 @@ for (const rong of [360, 390, 1280]) {
     for (const [i, l, t] of ra) { loi++; console.log(`✗ ${rong}px ${n}:${P[i]?.image ?? '#' + (i + 1)} ${l}: ${t}`); }
   }
   await p.close();
-}
+}));
 await b.close(); console.log(loi ? `${loi} chỗ` : '✓ không bóng thoại nào tràn hay đè nhau');

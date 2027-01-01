@@ -56,8 +56,9 @@ Mỗi ảnh là một hoặc hai khung tranh trọn vẹn, ảnh sau nối liề
 Trả lời bằng tiếng Việt, đúng mẫu:
 ĐÃ ĐỌC: <số ảnh>
 1) KỂ LẠI: 8–10 câu, chuyện gì xảy ra theo thứ tự. Chỗ nào bạn phải đoán thì ghi "(đoán)".
-2) CÂU KHÓ HIỂU: chép nguyên câu, nói vì sao khó hiểu, đề nghị câu thay (ngắn, đúng giọng người nói). Không có thì ghi "không có".
-3) LỖI TRANH: ảnh số mấy, lỗi gì (tay chân sai, nhân vật đổi áo/tóc, bong bóng chỉ sai người, vật bay lơ lửng, tranh không khớp lời). Chỉ ghi lỗi nhìn thấy thật, xếp nặng trước nhẹ sau; trước khi ghi một lỗi thì mở lại đúng ảnh đó xem lần nữa cho chắc.
-4) ĐIỂM (thang 10, cho lẻ 0,5, chấm thẳng tay): Dễ hiểu / Lời thoại tự nhiên / Tranh / ${cuoi ? 'Cái kết có trọn vẹn không (đây là chương cuối cùng của truyện)' : 'Muốn đọc chương sau'}. Mỗi điểm một câu lý do.
+2) HỘI THOẠI, soi từng câu: câu nào khó hiểu, không giống người Việt nói, cụt ý, thừa, nhạt, sai giọng người nói, hay đáp không khớp câu trước thì chép nguyên câu, nói vì sao, đề nghị câu thay (ngắn, đúng giọng). Không có thì ghi "không có".
+3) BONG BÓNG, soi từng ảnh: không biết ai nói (đuôi chỉ sai hay không chỉ ai, người nói không có trong khung mà thiếu tên), đọc sai thứ tự (câu đáp nằm trên câu hỏi), che mặt, tay hay đồ quan trọng, chữ chật hoặc rớt một chữ xuống dòng, bóng quá to so với chữ, một khung nhồi quá nhiều bóng, bóng sát mép hay đè nhau. Ghi ảnh số mấy, bóng nào. Không có thì ghi "không có".
+4) LỖI TRANH: ảnh số mấy, lỗi gì (tay chân sai, nhân vật đổi áo/tóc, bong bóng chỉ sai người, vật bay lơ lửng, tranh không khớp lời). Chỉ ghi lỗi nhìn thấy thật, xếp nặng trước nhẹ sau; trước khi ghi một lỗi thì mở lại đúng ảnh đó xem lần nữa cho chắc.
+5) ĐIỂM (thang 10, cho lẻ 0,5, chấm thẳng tay; 9 là ngang webtoon hàng đầu, 7 là còn thấy gợn): Dễ hiểu / Lời thoại / Bong bóng / Tranh / ${cuoi ? 'Cái kết có trọn vẹn không (đây là chương cuối cùng của truyện)' : 'Muốn đọc chương sau'}. Mỗi điểm một câu lý do.
 `);
 console.log(`${O}/lenh.txt · ${man.length} màn · cao ${cao} · lỗi trang ${loi.length} ${loi[0] || ''}`);

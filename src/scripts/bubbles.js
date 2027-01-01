@@ -23,9 +23,9 @@ function fix(cap) {
     b.l += le; b.r += le; const dx = le + (b.l < H.left + E ? H.left + E - b.l : b.r > H.right - E ? H.right - E - b.r : 0);
     if (!dx) continue;
     const lim = el.offsetWidth / 2 - 18;
-    const tx = Math.max(-lim, Math.min(lim, -dx)), a = el.offsetWidth / 2;
+    const tx = Math.max(-lim, Math.min(lim, -dx)), bo = (parseFloat(getComputedStyle(el).borderTopLeftRadius) || 50) / 100, rx = bo * el.offsetWidth, u = Math.max(0, Math.abs(tx) - (el.offsetWidth / 2 - rx)) / rx;
     el.style.marginLeft = dx + 'px'; el.style.setProperty('--tx', tx + 'px');
-    if (el.matches('.bb-say:not(.bb-card)')) el.style.setProperty('--ty', (el.offsetHeight / 2) * (1 - Math.sqrt(1 - (tx / a) ** 2)) + 'px'); // bong bóng bầu dục: đuôi càng xa giữa càng phải nhích vào mới dính mép
+    if (el.matches('.bb-say:not(.bb-card)')) el.style.setProperty('--ty', bo * el.offsetHeight * (1 - Math.sqrt(1 - u ** 2)) + 'px'); // viền cong: đuôi rơi vào đoạn bo góc thì phải nhích vào mới dính mép; đoạn thẳng ở giữa thì không (câu dài bo 34–42%, câu ngắn 50% là bầu dục)
   }
   // lời dẫn, thẻ tên xếp trước ở mép khung (hai lời dẫn cùng chỗ thì xếp chồng); bong bóng thoại né quanh chúng
   const order = [...bs.filter((e) => e.classList.contains('bb-narr')), ...bs.filter((e) => !e.classList.contains('bb-narr'))];

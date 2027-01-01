@@ -176,6 +176,12 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Bong bóng trong bảng đặt lời: số đầu là chỗ **đuôi** chỉ vào, số thứ ba là chỗ **thân** bóng. Hình người nhỏ thì thêm tên người nói (`ten`).
 - Tệp lệnh viết tay đặt tên `00-…`: `lam-moi-hang.py` để nguyên, không ghi đè.
 
+**Ánh sáng và da, rút từ Kẻ Mượn Bóng chương 7 (01/01/2027)**
+- Cột tranh kẹt 7 nhiều vòng vì da nhân vật tối rồi bị kéo sáng bằng tay từng mảng, nhìn như đeo mặt nạ. Gốc là **nền cam** (`dawn`, `sunset`, `warm sky`): máy tô ngược sáng, cả khuôn mặt thành mảng bóng nâu, mà nền cũng trùng màu da nên không tách ra được.
+- Cảnh ngoài trời tả nền lạnh và nhạt: `early morning, pale misty forest, pale grey-blue sky, soft diffused daylight` · `bright daylight, clear pale blue sky`. Gỡ luôn `warm sky` khỏi thẻ nét của truyện.
+- Da còn sậm thì một lệnh là xong cả khung, không khoanh tay: `$PY $X/da_deu_khung.py vào.png ra.png 82`. Áo trắng xám gần màu da bị ửng hồng thì thêm ô mặt: `… 82 200,200,760,830`.
+- Đổi nền như vậy là vẽ mới, đừng vá ảnh cũ: 15 khung mất 35 phút máy, hơn sáu vòng vá.
+
 **Chấm**
 - Tự soát trước: soát mạch, gom nhân vật, bảng mặt, dò bóng thoại. Người chấm chỉ nên gặp lỗi về cảm xúc và mạch truyện.
 - Hai người chấm cùng một bản lệch nhau nửa tới một điểm. Sửa theo **câu họ chỉ ra**, đừng chạy theo con số. Chương 4 chấm bảy lượt mà điểm chỉ dao động quanh 7 tới 8.
@@ -188,6 +194,11 @@ The girl pulls the boy toward a {@xuong-tep}.
 - Hàng vẽ thấy tên ảnh đã có là bỏ qua, không báo. Mỗi lượt sửa đặt một tên mới.
 - Khung đã sửa tay thì cất bản gốc, viết script chạy lại được. Dựng lại chương là mất hết vết sửa tay.
 - Chương nào đủ mọi cột từ 8 thì đăng chương đó bằng một lệnh. Chương 13, 14 Dấu Giày Dưới Đáy Biển từng đăng khi cột tranh mới 6,5, Nghĩa không chịu, phải làm lại cả đêm: vội một lượt mà tốn thêm một đêm.
+- **Vẽ lại một khung giữa chương thì phải so với khung cũ trước khi đưa người đọc.** Ke-muon-bong chương 7 (31/12) thay sáu khung đẹp hơn hẳn mà điểm tranh lại tụt từ 7,5 còn 7: áo thêm nút, giày thành giày tây, da ngăm, nốt ruồi nằm sai bên, con vật to gấp ba. Đặt từng tấm mới cạnh khung cũ và soi năm thứ: áo và nút, giày, màu da, bên có nốt ruồi hay kẹp tóc, cỡ con vật.
+- **Vẽ lại thì sửa `ta-anh.json` rồi chạy `ra-hang.py <chương> <khung>=81,82,83`**, đừng chép lời tả cũ ra viết tay. Lời tả viết tay bỏ qua hồ sơ nhân vật: Haru từ áo đen cổ cao trơn thành áo cổ tàu cài nút, tóc mái rủ thành tóc dựng, hai vòng chấm liền bị chê "mỗi khung một áo". Trước khi giao người đọc, chạy `gom.py` cho từng nhân vật kèm hai chương trước.
+- **Khung hồi tưởng phai màu đều thì tóc đen ra nâu, mắt hổ phách ra xám**, người đọc nhìn ra người khác. Phai màu xong phải kéo tóc về đen, giữ màu mắt.
+- **Màu da đo bằng số**, đừng ước bằng mắt: lấy trung vị Lab ở má của ba khung cũ, kéo tấm mới về đúng số đó. Máy hay vẽ da tối khi nền ngược sáng, dù lời tả ghi "pale fair skin".
+- **Vá chỉ hợp với chỗ nhỏ** (nút áo, con mắt). Phải lấp cả mảng nền thì phóng to là lộ; cho máy vẽ lại, chừng 70 giây một tấm.
 
 ## 6. Bộ công cụ dùng lại cho mọi truyện
 
@@ -208,11 +219,28 @@ The girl pulls the boy toward a {@xuong-tep}.
 | Mọi khuôn mặt lớn | `$PY $X/bang_mat.py 1-3` |
 | **Sửa một chỗ trong tranh**: cắt ô, giao klein, dán lại đúng chỗ đúng màu | `$PY $X/sua_khung.py giao …` rồi `dan …` (cách gọi ở đầu file) |
 | **Vá bằng tính toán, không cần vẽ lại** (da sáng, mắt cùng màu, xoá bóng, nốt ruồi, băng vải, thay nền) | các hàm trong `$X/va_anh.py`, mỗi hàm có lời dặn. `xoabong(a, vùng)` tự đoán màu nền, `catbong` cắt bóng theo đường thẳng, `tach` tách người khỏi nền, `van` lấy vân sàn để vá mảng lớn, `khan` vẽ khăn quấn cổ, `cat_vat`, `dat_vat` dùng một vật mẫu cho mọi khung. Đo toạ độ ở ảnh gốc 832 × 1248 |
+| **Da sậm cả khung, nền lạnh** | `$PY $X/da_deu_khung.py vào.png ra.png 82 [x0,y0,x1,y1]` |
+| `xuong/mat_sang.py` | tròng trắng bị tô xám → trắng, mặt sáng hẳn lên. `rap-gon.py` tự làm khi world.json có `mat_trang: 1`. Mắt chỉ còn chấm đen thì gọi `ve_mat` vẽ lại con ngươi |
+| `xuong/hoi_tuong.py` | khung hồi tưởng về màu giấy cũ, viền mờ, tóc đen vẫn đen |
+| `xuong/noi_tren.py` | nối thêm trời phía trên để có chỗ đặt khung dẫn, khỏi che đầu |
+| `xuong/mac_quan.py` | máy quên vẽ quần cho người được cõng |
 | **Da mặt còn sậm** (cảnh ngược nắng, hoàng hôn, đêm) | cả chương: `$PY $X/do-da.py <ảnh…>` in độ sáng da từng mặt, khung sậm có dấu ✗; thêm `--sua <thư mục>` là tự làm sáng mặt và cổ. Máy dò sót thì `ảnh.png@x,y,rộng,cao`. Bàn tay: `da_deu(a, [đa giác])`, cảnh đêm da ngả tím thì `da_toi(a, [đa giác], [mắt, miệng], màu)`, đều trong `va_anh.py`. Xem lại bằng mắt, nâng quá tay là trắng bệch |
 | Lấy trọn bản klein mà giữ màu tranh gốc | `$PY $X/khop_mau.py goc.png klein.png ra.png "x0,y0,x1,y1"` |
 | Biển ở nền đêm thành đáy biển khô | `$PY $X/can_bien.py tranh.png ra.png <y chân trời> "x,y/x,y/x,y" […]` (khoanh đúng mảng biển) |
 | In lời, sửa lời | `python3 $X/loi.py 3`, `sua_loi.py` (cách gọi ở đầu file) |
 | Chụp khung có bóng thoại cỡ điện thoại | `XAY=1 node $X/chup-khung.mjs <thư mục> "3:05,08"` |
-| Dò bóng thoại tràn | `node tools/ve-anh/soat-bong.mjs 3` |
+| Dò bóng thoại tràn, chữ lòi khỏi viền cong | `node tools/ve-anh/soat-bong.mjs 3` |
 | Dấu chìm né mặt (`len.sh` tự chạy; mặt nào sót thì thêm `"ne"` vào khung) | `$PY $X/ne_mat.py` |
 | Đăng | `zsh tools/ve-anh/len.sh "lời ghi" deploy` |
+
+## Người đọc chê đi chê lại, kiểm trước khi gửi chấm (ch7, 8 Kẻ Mượn Bóng, 01/01/2027)
+
+- **Cùng một cảnh mà áo đổi cổ.** Tả áo bằng chữ máy hiểu đúng một kiểu: "closed high mandarin collar". "High-neck" ra áo len cổ lọ, "tunic" ra áo cài nút hở cổ.
+- **Nốt ruồi, kẹp tóc đổi bên.** Khung cận mặt không có chữ thì lật ngang cho khớp. Người khác không được có nốt ruồi của nhân vật chính.
+- **Chú thích nói một việc, tranh vẽ việc khác** (chú thích "Cộc gõ vào cây" mà Cộc đứng không). Sửa chú thích cho đúng tranh là nhanh nhất.
+- **Lời thú nhận quan trọng mà không biết ai nói.** Điền `ten` cho bong bóng khi trong khung chỉ thấy tay, lưng, hay đám đông.
+- **Câu trả lời mà không có câu hỏi** ("Không sao, để tui nhớ giùm"): thêm một câu ngắn của người kia.
+- **Cõng nhau** hay bị gộp áo hai người: tả nhìn từ trước, người cõng mặc "black clothes", người được cõng chỉ tả tay áo và mặt.
+- **Hai người ngồi cạnh nhau** hay bị chia đôi khung: thêm "from side, one continuous background" và một vật ở giữa (ngọn nến).
+- **Đám đông** hay cười như chụp hình: tả nét mặt và việc đang làm, đừng chỉ tả quần áo.
+

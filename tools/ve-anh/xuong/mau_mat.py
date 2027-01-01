@@ -12,7 +12,7 @@ def mat(a):  # các hộp mặt [x,y,w,h]
 
 def lab(o): return cv2.cvtColor(np.clip(o,0,255).astype(np.float32)/255,cv2.COLOR_BGR2Lab)
 def bgr(L): return cv2.cvtColor(L.astype(np.float32),cv2.COLOR_Lab2BGR)*255
-for t in sys.argv[1:]:
+for t in sys.argv[1:] if __name__=='__main__' else []:
     c,k,*i=t.split(':'); c=int(c); f=f'{B}truyen/chay-truoc-bien/chapters/ch{c:02d}/out/{k}.png'; d=f'{B}.may-ve/ve-lai/truoc-mat/ch{c:02d}'; os.makedirs(d,exist_ok=True); g0=f'{d}/{k}.png'
     dau=g0+'.md5'; md=lambda p: hashlib.md5(open(p,'rb').read()).hexdigest()
     if not os.path.exists(g0) or not os.path.exists(dau) or open(dau).read()!=md(f): shutil.copy(f,g0) # khung vừa dựng lại thì lấy bản mới làm gốc

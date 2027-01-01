@@ -612,6 +612,7 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .bb-nhap small{display:block;margin-top:.15em;font-size:.76em;font-weight:500;text-align:right;color:#A9C0FF}
 /* có JS: bong bóng đặt đúng chỗ người nói, bubbles.js tự dịch thân cho vừa khung và giữ đuôi chỉ vào người nói */
 .bb{position:absolute;transform:translate(-50%,-50%);max-width:52%;width:max-content;margin:0;padding:1em 1.5em;font-family:var(--talk);font-weight:600;font-size:clamp(14.6px,2.4cqw,19px);line-height:1.2;text-transform:uppercase;letter-spacing:.01em;text-align:center;color:#111318;background:#F6F6F8;border:1.5px solid #2A2C33;border-radius:50%;text-wrap:balance;box-shadow:0 2px 0 rgba(0,0,0,.08)} /* bong bóng elip trắng xám, chữ in hoa viết tay đậm, như truyện chính hiệu */
+.bb.bb-say.bb-vua{border-radius:42%}.bb.bb-say.bb-dai{border-radius:34%} /* câu 3 dòng, câu 4–5 dòng: bầu dục tròn quá thì dòng đầu, dòng cuối lòi ra ngoài viền */
 .bb-say::after{content:"";position:absolute;left:calc(50% + var(--tx,0px));width:.8em;height:.8em;background:#F6F6F8;border:1.5px solid #2A2C33;border-top:0;border-left:0;transform:translateX(-50%) rotate(45deg) skew(12deg,12deg)}
 .bb-say.bb-t::after{bottom:calc(var(--ty,0px) - .47em)}
 .bb-say.bb-b::after{top:calc(var(--ty,0px) - .47em);transform:translateX(-50%) rotate(225deg) skew(12deg,12deg)}
@@ -622,9 +623,11 @@ a.is-now .chap-state{display:grid;background:var(--main);color:var(--on-main)}a.
 .bb-say.bb-off.bb-l::after{inset:50% auto auto -.47em;transform:translateY(-50%) rotate(135deg) skew(12deg,12deg)}
 /* ten: "An" trong kịch bản = tên người nói nhỏ trên đầu câu, dùng khi người đó đứng ngoài khung */
 .bb-ten{display:block;margin:-.25em 0 .1em;font-family:var(--f);font-weight:800;font-size:max(11px,.72em);line-height:1.2;letter-spacing:.02em;text-transform:none;color:#A8281F}
+.bb-narr .bb-ten{color:#FFB9AE;margin-top:0} /* tên người kể trên khung dẫn nền tối */
+.bb.bb-narr.bb-ke{background:#FBF0D6;color:#2B2016;border:1.5px solid #8C7450}.bb-narr.bb-ke .bb-ten{color:#9A2F1F} /* lời nhân vật đang kể ("ke": true): khung giấy kem, khác khung dẫn chuyện nền tối */
 .bb-shout.bb-t::after{bottom:-1.55em}.bb-shout.bb-b::after{top:-1.55em;clip-path:polygon(50% 0,100% 100%,0 100%)}
 
-.bb-shout{background:#fff;border-width:3px;border-radius:.4em;-webkit-text-stroke:0;font-family:var(--sfx);font-size:clamp(17px,3.15cqw,26px);letter-spacing:.04em;padding:.45em .9em;transform:translate(-50%,-50%) rotate(-2deg);box-shadow:5px 5px 0 #15171F}
+.bb-shout{background:none;border:0;border-radius:0;-webkit-text-stroke:0;font-family:var(--sfx);font-size:clamp(17px,3.15cqw,26px);letter-spacing:.04em;padding:.65em 1.2em;transform:translate(-50%,-50%) rotate(-2deg);box-shadow:none;filter:drop-shadow(2px 0 0 #15171F) drop-shadow(-2px 0 0 #15171F) drop-shadow(0 2px 0 #15171F) drop-shadow(0 -2px 0 #15171F) drop-shadow(3px 4px 0 rgba(21,23,31,.55))} /* viền và bóng đổ theo đúng hình răng cưa, không còn ô vuông đen lòi phía sau */
 /* lời dẫn: hộp chú thích nhỏ bám mép trên (y≈2) hoặc mép dưới (y≈98) của khung, không che giữa tranh */
 .bb.bb-narr{left:50%;max-width:72%;border:0;border-radius:4px;-webkit-text-stroke:0;background:rgba(16,18,26,.86);color:#fff;text-transform:none;font-family:var(--f);font-weight:600;font-size:clamp(13px,2cqw,15px);line-height:1.35;letter-spacing:0;padding:.5em .95em;box-shadow:none}
 .bb.bb-narr.bb-t{transform:translate(-50%,0)}.bb.bb-narr.bb-b{transform:translate(-50%,-100%)}

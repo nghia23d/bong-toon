@@ -27,3 +27,54 @@ Thứ tự: dễ hiểu / lời thoại / tranh / muốn đọc tiếp. Hai ngư
   3. Khung 19b, 23: chân đứng ngoài bãi trống, phải là giữa rừng như 16, 20, 21, 22.
   4. Khung 02: đuôi bóng của Mun chỉ vào người trong hồi tưởng.
   5. Khung 13: câu "Em kêu anh đi rước anh Lặng về hả?" đổi thành "Em còn đợi anh Lặng hả? Để anh đi rước ổng về."; khung 16 "Tao thì nhớ. Còn mày tan vô tao rồi, lấy gì mà nhớ."
+
+## 31/12, vòng 1 theo mốc mới (lời, bong bóng ≥ 8,5; tranh ≥ 8) — trước khi sửa
+| Người đọc | Dễ hiểu | Lời | Bong bóng | Tranh | Đọc tiếp |
+|---|---|---|---|---|---|
+| A | 8 | 8 | 7 | 7,5 | 8,5 |
+| B | 8 | 8 | 7,5 | 7 | 8,5 |
+
+## 31/12, vòng 2 (đã sửa tranh, chỗ đặt bong bóng, khung hét, thoại)
+| Người đọc | Dễ hiểu | Lời | Bong bóng | Tranh | Đọc tiếp |
+|---|---|---|---|---|---|
+| A | 8 | 8,5 | 8 | 7,5 | 9 |
+| B | 8 | 8 | 8 | 7,5 | 8,5 |
+Lấy thấp: 8 / 8 / 8 / 7,5 / 8,5 → chưa đăng.
+
+## 31/12, vòng 3 (chữ và bong bóng sửa tiếp, vá tranh) — hai người đọc mới
+| Người đọc | Dễ hiểu | Lời | Bong bóng | Tranh | Đọc tiếp |
+|---|---|---|---|---|---|
+| C | 8 | 8,5 | 8 | 7,5 | 8,5 |
+| D | 8 | 8 | 7,5 | 7 | 9 |
+Lấy thấp: 8 / 8 / 7,5 / 7 / 8,5 → chưa đăng. Vá ảnh không lên điểm tranh, nên vẽ lại 6 khung (07, 09, 12, 14, 18, 21) thay vì vá tiếp.
+
+Vòng 4: đã vẽ lại 6 khung đó, câu dài đổi sang bong bóng bo vuông (`bb-dai`) để dòng đầu không lòi ra ngoài viền.
+| Người đọc | Dễ hiểu | Lời | Bong bóng | Tranh | Đọc tiếp |
+|---|---|---|---|---|---|
+| E | 8 | 8 | 7,5 | 7 | 8,5 |
+| F | 8 | 8 | 8 | 7 | 8,5 |
+Lấy thấp: 8 / 8 / 7,5 / 7 / 8,5 → chưa đăng. Tranh tụt vì khung vẽ lại lệch áo, giày, màu da, cỡ con Cộc so với khung cũ.
+
+Vòng 5: vẽ lại 07 (đổi hẳn góc máy), 09, 12, 17, 18, 21, chỉnh da theo số đo Lab của khung cũ (`tay7d.py`); sửa 10 câu thoại, tách hai bong bóng dài.
+| Người đọc | Dễ hiểu | Lời | Bong bóng | Tranh | Đọc tiếp |
+|---|---|---|---|---|---|
+| G | 7,5 | 8 | 8 | 7 | 9 |
+| H | 7,5 | 8 | 8 | 6,5 | 8,5 |
+Lấy thấp: 7,5 / 8 / 8 / 6,5 / 8,5 → chưa đăng. Lỗi gốc: lời tả viết tay bỏ qua hồ sơ nhân vật nên áo tóc Haru lệch; khung 07 phai màu làm tóc đen ra nâu; thiếu nhịp Rin biết chuyện và nhịp Haru đổi ý.
+
+Vòng 6: vẽ lại 04, 09, 16, 18, 21, 23 và khung mới 19a theo hồ sơ (`ra-hang.py`), thêm hai nhịp thoại, sửa chỗ đặt đuôi bong bóng.
+| Người đọc | Dễ hiểu | Lời | Bong bóng | Tranh | Đọc tiếp |
+|---|---|---|---|---|---|
+| I | 8 | 8,5 | 8 | 6,5 | 8,5 |
+| K | 8,5 | 8 | 8 | 7 | 9 |
+Lấy thấp: 8 / 8 / 8 / 6,5 / 8,5 → chưa đăng. Hai khung nặng nhất (04 đứa em trước cổng, 23 cắt sợi bóng) chưa tả đúng lời; 25 và 19 cắt cao lên vai; Shiro hồi trẻ mỗi khung một kiểu tóc.
+
+## 01/01/2027 chiều, Kẻ Mượn Bóng (dễ hiểu / lời thoại / bong bóng / tranh / đọc tiếp)
+
+| Chương, vòng | Người 1 | Người 2 | Sửa gì sau đó |
+|---|---|---|---|
+| ch7 vòng 1 | 7,5 / 8 / 8 / 7 / 9 | 8,5 / 8 / 8 / 6,5 / 9 | một kiểu cổ áo cho Haru, kẹp tóc về một bên, bỏ nốt ruồi thừa, tròng mắt trắng, sợi bóng dính vào gót |
+| ch7 vòng 2 | 8,5 / 8 / 8 / 7,5 / 9 | 8 / 8 / 8,5 / 7,5 / 9 | khung né không còn cầm cán hái, lưỡi hái cong, khuy áo Rin một màu, ba khung hồi tưởng vẽ lại cùng kiểu tóc |
+| ch8 vòng 1 | 7,5 / 8 / 8 / 7 / 8,5 | 7,5 / 8 / 8 / 7 / 8,5 | ghi tên người nói, Rin có thêm câu trả lời, vẽ lại 8 khung (cổng, đám đông, trang phục) |
+| ch8 vòng 2 | 9 / 8,5 / 8,5 / 7 / 9 | 8,5 / 8,5 / 8,5 / 7 / 8,5 | chữ đã đủ mốc; còn tranh: cảnh cõng, trưởng làng mở cổng, thầy Kumo đứng dậy vẽ lại với dáng đơn giản hơn |
+| ch7 vòng 3 | 8 / 8 / 7,5 / 7,5 / 8,5 | 7,5 / 8 / 8,5 / 7,5 / 8,5 | nói rõ chờ Ngày Trời Tắt mới dính lại; bỏ bóng Haru chen vào khung em chết; cổng khép kín, có tuyết; bỏ cán hái sau hông; vẽ lại khung đôi cánh và hai cận mặt cùng nền thân cây |
