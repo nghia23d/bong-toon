@@ -78,3 +78,16 @@ Lấy thấp: 8 / 8 / 8 / 6,5 / 8,5 → chưa đăng. Hai khung nặng nhất (0
 | ch8 vòng 1 | 7,5 / 8 / 8 / 7 / 8,5 | 7,5 / 8 / 8 / 7 / 8,5 | ghi tên người nói, Rin có thêm câu trả lời, vẽ lại 8 khung (cổng, đám đông, trang phục) |
 | ch8 vòng 2 | 9 / 8,5 / 8,5 / 7 / 9 | 8,5 / 8,5 / 8,5 / 7 / 8,5 | chữ đã đủ mốc; còn tranh: cảnh cõng, trưởng làng mở cổng, thầy Kumo đứng dậy vẽ lại với dáng đơn giản hơn |
 | ch7 vòng 3 | 8 / 8 / 7,5 / 7,5 / 8,5 | 7,5 / 8 / 8,5 / 7,5 / 8,5 | nói rõ chờ Ngày Trời Tắt mới dính lại; bỏ bóng Haru chen vào khung em chết; cổng khép kín, có tuyết; bỏ cán hái sau hông; vẽ lại khung đôi cánh và hai cận mặt cùng nền thân cây |
+
+## 02/01/2027, Kẻ Mượn Bóng (dễ hiểu / lời thoại / bong bóng / tranh / đọc tiếp)
+
+| Chương, vòng | Người 1 | Người 2 | Sửa gì sau đó |
+|---|---|---|---|
+| ch7 vòng 4 | 7,5 / 8 / 8 / 7,5 / 8,5 | 8,5 / 8,5 / 8 / 7,5 / 9 | cánh mọc nhầm sau lưng Rin thì thay bằng bóng hạc; bỏ câu chen vào hồi tưởng; quần, đai Haru một màu |
+| ch7 vòng 5 | 8,5 / 8,5 / 8 / 8 / 9 | 8,5 / 8,5 / 8 / 7,5 / 9 | khoá thắt lưng thành dải vải, đèn trên trụ cổng, đai Shiro, đất thay tuyết |
+| ch7 vòng 6 | 8,5 / 8,5 / 9 / 7,5 / 9 | 8,5 / 8,5 / 8,5 / 7,5 / 9 | cổng hai khung giống nhau, Rin chạy trong rừng cây trụi, bàn tay vẽ hỏng trả lại nét gốc |
+| ch7 vòng 7 | 8 / 8,5 / 8,5 / 7,5 / 9 | 8,5 / 8,5 / 8,5 / 7,5 / 9 | nền vạch tốc độ cho khung đánh, cắt bỏ dép xỏ ngón |
+| ch7 vòng 8 | 8,5 / 8,5 / 8,5 / 7,5 / 9 | 8,5 / 8,5 / 8,5 / 7,5 / 9 | khung cha con Rin sáng lên (tay áo tối bị tưởng là tóc dài) |
+| ch7 vòng 9 | 8 / 8,5 / 8,5 / 7,5 / 9 | 8,5 / 8,5 / 8 / 7,5 / 9 | thêm khung Shiro vung hái (20b), khung cắt bóng có động tác, nói trước sợi bóng nối gót |
+| ch8 vòng 3 | 8,5 / 9 / 8 / 7,5 / 9 | 8,5 / 9 / 8,5 / 7,5 / 9 | chữ LỖI mất dấu thì đổi kiểu bóng, bỏ nửa mặt người lạ, mắt và tóc về một màu, giày Rin trắng |
+| ch9 vòng 1 | 7,5 / 8 / 7 / 7 / 8,5 | 6,5 / 7,5 / 7 / 7 / 8,5 | mặt trời che dần đúng trình tự, diều bóng màu đen, trưởng làng có râu, lồng đèn một kiểu, ghi tên người nói ngoài khung |

@@ -99,7 +99,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Kiểu gõ đó là của tao với em tao.",
+     "text": "Gõ kiểu đó chỉ có tao với em tao.",
      "x": 50.0,
      "y": 66.0
     },
@@ -140,9 +140,9 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Nó gõ là để kiếm ông đó.",
-     "x": 50,
-     "y": 8
+     "text": "Nó gõ là kiếm ông đó.",
+     "x": 50.0,
+     "y": 84.0
     }
    ],
    "sfx": [],
@@ -150,7 +150,8 @@
    "reuse": null,
    "image": "04",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch10-p05",
@@ -179,7 +180,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Em tao ở ngay đây. Mà trong lòng tao không có gì hết.",
+     "text": "Em tao ở ngay đây. Mà tao không thấy gì hết.",
      "x": 50.0,
      "y": 1.5
     },
@@ -220,9 +221,9 @@
     {
      "who": "mun",
      "type": "say",
-     "text": "Tui là bóng của ông mà. Cho ông mượn đó.",
-     "x": 50,
-     "y": 8
+     "text": "Tui là bóng của ông mà. Mượn tui mà thương nó.",
+     "x": 50.0,
+     "y": 88.0
     }
    ],
    "sfx": [],
@@ -230,7 +231,8 @@
    "reuse": null,
    "image": "06",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch10-p07",
@@ -291,7 +293,7 @@
     {
      "who": "",
      "type": "narr",
-     "text": "Mười sáu năm thương nhớ, về hết một lượt.",
+     "text": "Mười sáu năm thương nhớ ùa về một lượt.",
      "x": 50.0,
      "y": 2.0
     }
@@ -353,8 +355,9 @@
      "who": "lang",
      "type": "say",
      "text": "Yuki ơi. Anh Hai về trễ quá.",
-     "x": 50,
-     "y": 8
+     "x": 66.0,
+     "y": 10.0,
+     "than": 28.0
     }
    ],
    "sfx": [],
@@ -362,7 +365,8 @@
    "reuse": null,
    "image": "10",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch10-p11",
@@ -418,16 +422,18 @@
     {
      "who": "du",
      "type": "say",
-     "text": "Mày giữ bóng thằng Haru thì mày lành. Mà Haru mất luôn.",
-     "x": 50,
-     "y": 8
+     "text": "Mày giữ thằng Haru thì mày lành. Mà nó mất luôn.",
+     "x": 30.0,
+     "y": 1.5,
+     "than": 40.0
     },
     {
      "who": "lang",
      "type": "say",
-     "text": "Ấm quá, Kumo. Lâu rồi tao không biết ấm là gì.",
-     "x": 50,
-     "y": 88
+     "text": "Ấm quá, Kumo. Lâu lắm rồi tao mới biết thương.",
+     "x": 66.0,
+     "y": 84.0,
+     "than": 80.0
     }
    ],
    "sfx": [],
@@ -435,7 +441,8 @@
    "reuse": null,
    "image": "12",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch10-p13",
@@ -517,10 +524,10 @@
     {
      "who": "du",
      "type": "shout",
-     "text": "Trời tối quá, đốt nến lên! Shiro, gọi tên nó đi!",
-     "x": 56.0,
-     "y": 42.0,
-     "than": 78.0
+     "text": "Tối quá, đốt nến lên! Mau lên!",
+     "x": 50.0,
+     "y": 91.0,
+     "ten": "Thầy Kumo"
     }
    ],
    "sfx": [],
@@ -588,7 +595,7 @@
      "type": "narr",
      "text": "Buông Haru ra, lòng Shiro trống lại dần. Hắn đứng im.",
      "x": 50.0,
-     "y": 10.0
+     "y": 95.0
     }
    ],
    "sfx": [],
@@ -596,7 +603,8 @@
    "reuse": null,
    "image": "16b",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch10-p17",
@@ -613,15 +621,15 @@
      "who": "",
      "type": "narr",
      "text": "Cả làng gọi thay.",
-     "x": 50,
-     "y": 2
+     "x": 50.0,
+     "y": 2.0
     },
     {
      "who": "all",
      "type": "yell",
      "text": "HARU!",
-     "x": 50,
-     "y": 88
+     "x": 50.0,
+     "y": 90.0
     }
    ],
    "sfx": [],
@@ -629,7 +637,8 @@
    "reuse": null,
    "image": "17",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch10-p18",
@@ -655,7 +664,8 @@
      "text": "Gọi nữa đi! Haru! Haru!",
      "x": 50.0,
      "y": 4.0,
-     "off": true
+     "off": true,
+     "ten": "Rin"
     },
     {
      "who": "",
@@ -690,7 +700,8 @@
      "text": "Phải là người ruột thịt gọi trước…",
      "x": 50.0,
      "y": 88.0,
-     "off": true
+     "off": true,
+     "ten": "Thầy Kumo"
     }
    ],
    "sfx": [],
@@ -914,8 +925,9 @@
      "who": "hac",
      "type": "say",
      "text": "Khóc xấu quá. Tính một lỗi.",
-     "x": 50,
-     "y": 8
+     "x": 24.0,
+     "y": 86.0,
+     "than": 44.0
     }
    ],
    "sfx": [],
@@ -923,7 +935,8 @@
    "reuse": null,
    "image": "25",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch10-p26",
@@ -950,6 +963,13 @@
    "technique": null,
    "dialogue": [
     {
+     "who": "",
+     "type": "narr",
+     "text": "Trưởng làng bỏ cây gậy giữa sân, chạy tới ôm vợ con.",
+     "x": 50.0,
+     "y": 95.0
+    },
+    {
      "who": "dan",
      "type": "say",
      "text": "Rin của mẹ. Con lớn quá rồi.",
@@ -957,13 +977,6 @@
      "y": 66.0,
      "ten": "Mẹ Rin",
      "than": 28.0
-    },
-    {
-     "who": "",
-     "type": "narr",
-     "text": "Trưởng làng bỏ cây gậy giữa sân, chạy tới ôm vợ con.",
-     "x": 50.0,
-     "y": 95.0
     }
    ],
    "sfx": [],
@@ -1031,22 +1044,24 @@
      "who": "",
      "type": "narr",
      "text": "Gặp được anh rồi, Yuki thôi gõ cổng. Cả làng gọi tên tiễn nó đi.",
-     "x": 50,
-     "y": 4
+     "x": 50.0,
+     "y": 3.0
     },
     {
      "who": "all",
      "type": "yell",
      "text": "YUKI!",
-     "x": 50,
-     "y": 80
+     "x": 50.0,
+     "y": 15.0,
+     "ten": "Cả làng",
+     "off": true
     },
     {
      "who": "",
      "type": "narr",
      "text": "Lần này, không ai giả vờ không nghe nữa.",
-     "x": 50,
-     "y": 97
+     "x": 50.0,
+     "y": 95.0
     }
    ],
    "sfx": [],
@@ -1054,7 +1069,8 @@
    "reuse": null,
    "image": "28",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch10-p29",
@@ -1084,15 +1100,17 @@
      "who": "hac",
      "type": "say",
      "text": "Lỗi của ông, tôi đếm cả đời không hết.",
-     "x": 50,
-     "y": 8
+     "x": 74.0,
+     "y": 54.0,
+     "than": 70.0
     },
     {
      "who": "lang",
      "type": "say",
      "text": "…Ừ. Đếm giùm tao.",
-     "x": 50,
-     "y": 88
+     "x": 36.0,
+     "y": 84.0,
+     "than": 34.0
     }
    ],
    "sfx": [],
@@ -1100,7 +1118,8 @@
    "reuse": null,
    "image": "29",
    "inset_portrait": null,
-   "group_with": null
+   "group_with": null,
+   "dat": 1
   },
   {
    "id": "ch10-p30",
@@ -1136,11 +1155,39 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Ngoài kia còn nhiều bóng không ai gọi tên. Tao đi hỏi tên từng người mà gọi, trả nợ.",
+     "text": "Ngoài kia nhiều bóng không ai gọi tên. Tao đi hỏi tên từng đứa rồi gọi. Coi như trả nợ.",
      "x": 40.0,
      "y": 66.0,
-     "than": 36.0
-    },
+     "than": 36.0,
+     "ten": "Shiro"
+    }
+   ],
+   "sfx": [],
+   "gap_after": "short",
+   "reuse": null,
+   "image": "30",
+   "inset_portrait": null,
+   "group_with": null,
+   "dat": 1
+  },
+  {
+   "id": "ch10-p30b",
+   "mood": "A",
+   "place": null,
+   "scene_tint": "",
+   "shot": "",
+   "cast": [
+    {
+     "id": "du",
+     "version": "default",
+     "position": "fg",
+     "expression": ""
+    }
+   ],
+   "action_en": "2boys, from side, full body, dusk, purple sky, {@cong}, gate wide open. The white-haired man: {lang-mat}, long black high-collar robe reaching the ankles, wide sleeves, black gloves, holding a warm glowing paper lantern. The man: {du.ca}, standing in front of him.",
+   "background_en": "",
+   "technique": null,
+   "dialogue": [
     {
      "who": "du",
      "type": "say",
@@ -1155,13 +1202,15 @@
      "text": "…Ừ. Tao biết.",
      "x": 42.0,
      "y": 96.0,
-     "than": 40.0
+     "than": 40.0,
+     "ten": "Shiro",
+     "off": true
     }
    ],
    "sfx": [],
    "gap_after": "short",
    "reuse": null,
-   "image": "30",
+   "image": "30b",
    "inset_portrait": null,
    "group_with": null,
    "dat": 1
@@ -1187,7 +1236,7 @@
     {
      "who": "lang",
      "type": "say",
-     "text": "Lòng tao nguội lại rồi. Mà tao còn nhớ hồi nó ấm.",
+     "text": "Lòng tao nguội lại rồi. Nhưng tao còn nhớ nó từng ấm.",
      "x": 50.0,
      "y": 70.0
     }
@@ -1224,7 +1273,8 @@
      "text": "Chắc mai trời đẹp. Cổng mở sẵn đó, về thì gõ.",
      "x": 46.0,
      "y": 92.0,
-     "off": true
+     "off": true,
+     "ten": "Thầy Kumo"
     }
    ],
    "sfx": [],
@@ -1264,8 +1314,8 @@
      "who": "tre",
      "type": "shout",
      "text": "Anh Haru! Cho mượn bóng!",
-     "x": 88.0,
-     "y": 50.0,
+     "x": 86.0,
+     "y": 49.0,
      "than": 72.0
     }
    ],
@@ -1335,7 +1385,8 @@
      "text": "Cổng mở sẵn mà ai còn gõ vậy ta?",
      "x": 46.0,
      "y": 30.0,
-     "off": true
+     "off": true,
+     "ten": "Haru"
     }
    ],
    "sfx": [
